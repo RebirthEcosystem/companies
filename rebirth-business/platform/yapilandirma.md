@@ -14,6 +14,8 @@ Elif destek talepleri için SMS’i seçmiş. Şirketi SMS kullanımını kapatt
 
 Sistem, müşteri alanı (tenant), şirket, işletme, şube ve kullanıcı düzeylerinden yalnızca ilgili olanlar devreye girer. En özel geçerli değer uygulanır. Üst düzeyde kilitlenen politika alt düzeyde değiştirilemez. Ayar değiştirmek yeni bir işlem yetkisi vermez.
 
+**Ayarları yönetmek, ayarın etkilediği iş kayıtlarını görme yetkisi vermez.** Örneğin fatura numara serisini düzenleyen kişi, faturaları ancak ayrıca okuma yetkisi varsa açabilir. Etki önizlemesi ve değişiklik geçmişi de aynı erişim sınırını korur.
+
 | Ayar türü | Kullanım örneği |
 |---|---|
 | Politika | Şirketin SMS gönderimini sınırlandırması |

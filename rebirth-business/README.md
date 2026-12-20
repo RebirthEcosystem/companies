@@ -30,6 +30,13 @@ Bir kişi AI Mail ve Contacts ile başlayabilir. İş kurduğunda web sitesini C
 
 Bayi “Ödemeyi teslimattan sonra yapacağım” yazdı. [AI Mail](urunler/ai-mail.md) sözü, [ERP](urunler/erp.md) açık faturayı, [Drive](urunler/ai-drive.md) teslim belgesini tutar. [Meridian](urunler/meridian.md) görüşme öncesinde kaynakları bir araya getirir. Teslimat gerçekleştiğinde [Bildirim](urunler/bildirim.md) finans sorumlusuna hatırlatma gönderir. Ajan bir yanıt önerirse yetkili kişi alıcıyı, metni ve güncel bakiyeyi inceler. [İletişim](urunler/iletisim.md) onaylanan iletiyi şirketin yetkili hesabından gönderir. Ödeme bu sırada geldiyse [Otomasyon](urunler/otomasyon.md#onaydan-sonra-ödeme-gelirse) hatırlatmayı durdurur.
 
+### İki katman birlikte nasıl çalışır?
+
+| Katman | Örnek | Harita |
+|---|---|---|
+| [1 · Sistem çekirdeği](platform/cekirdek.md) | Başka şirketin talebini yanıtlarken açık teklifiniz kendi şirketinde kalır. | [Kimlik, kapsam ve işleyiş](platform/gorseller/cekirdek-haritasi.svg) |
+| [2 · Ortak hizmetler](platform/hizmetler.md) | İskonto onayından İngilizce teklifin teslimine kadar her adımı izlersiniz. | [Teklifin onay ve teslim akışı](platform/gorseller/hizmetler-haritasi.svg) |
+
 **Ortak hizmetleri keşfedin**
 
 [Yapılandırma](platform/yapilandirma.md) · [Ticari Kanal Kayıtları](platform/ticari-kanal-kayitlari.md) · [Arama ve Referans](platform/arama-ve-referans.md) · [Yerelleştirme](platform/yerellestirme.md) · [Denetim](platform/denetim.md) · [Lisans Denetimi](platform/lisans-denetimi.md) · [Rebirth AI](platform/rebirth-ai.md)
@@ -105,7 +112,7 @@ Müşterinin [Sistem Yönetim Paneli (Node Admin)](platform/node-admin.md) kendi
 | **[Drive](urunler/ai-drive.md)** | Rebirth uygulamalarının dosyaları referansla bağlamak, sürümleri ve erişimi yönetmek için kullandığı ortak hizmettir. |
 | **[Çıktı Merkezi](urunler/cikti.md)** | Tüm uygulamalarda belge, rapor ve etiket tasarımını, önizlemeyi, baskıyı ve PDF üretimini bir araya getirir. Kesinleşen belgenin özgün hâli korunur. Kalıcı dosya Drive’da saklanır. |
 | **Yönetim** | Şirket yapısını, üyelikleri ve erişim kurallarını uygulamalara sunar. Yöneticiler bu hizmetleri [Yönetim Merkezi](urunler/yonetim.md) üzerinden kullanır. |
-| **[Yapılandırma](platform/yapilandirma.md)** | Politika ve tercihlerin kaynağını gösterir. Tanımları ve numara serilerini yönetir, değişikliklerin etkisini yayımdan önce sınar. |
+| **[Yapılandırma](platform/yapilandirma.md)** | Politika ve tercihlerin kaynağını gösterir. Tanımları ve numara serilerini yönetir, değişikliklerin etkisini yayımdan önce sınar. Ayar yönetimi, ilgili iş kayıtlarını görme yetkisi vermez. |
 | **[Bildirim Merkezi](urunler/bildirim.md)** | Kime, ne zaman ve hangi kanaldan haber verileceğini belirler. Gerektiğinde izinli yedek kanalı seçer. Tüm uygulamaların bildirimlerini tek kutuda toplar ve ilgili kayda götürür. |
 | **[İletişim Merkezi](urunler/iletisim.md)** | E-posta, SMS ve mobil bildirimleri seçilen sağlayıcı üzerinden gönderir. Aynı kanalda izinli yedek sağlayıcıya geçebilir. Teslim durumunu, başarısız denemeleri ve kullanımı izler. |
 | **[Otomasyon hizmeti](platform/hizmetler.md)** | İnsanlar ve ajanlar için ortak kuralları yürütür. Sistemin oluşturduğu görevleri, vekâleti ve onayları izler. İskonto sınırı gibi standart kuralları ilgili uygulama belirler. |

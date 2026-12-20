@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="647" viewBox="0 0 760 647" font-family="Arial,sans-serif" role="img"><title>Ortak hizmetler · Teklif T-826   /   Örnek</title>
+<rect x="0" y="0" width="760" height="647" rx="20" fill="#1b1c22"/>
+<rect x="24" y="22" width="34" height="30" rx="9" fill="#233f3d"/>
+<text x="41" y="43" font-size="15" fill="#74e2c0" font-weight="700" text-anchor="middle">02</text>
+<text x="72" y="44" font-size="22" fill="#f7f8fc" font-weight="700" text-anchor="start">Ortak hizmetler</text>
+<text x="734" y="42" font-size="15" fill="#babfce" font-weight="400" text-anchor="end">Teklif T-826   /   Örnek</text>
+<rect x="24" y="75" width="327" height="83" rx="13" fill="#24354c"/>
+<text x="187.5" y="108" font-size="18" fill="#95c1ff" font-weight="700" text-anchor="middle">ERP   ·   Teklif</text>
+<text x="187.5" y="135" font-size="15" fill="#f7f8fc" font-weight="400" text-anchor="middle">İskonto sınırı aşıldı.</text>
+<rect x="407" y="75" width="329" height="83" rx="13" fill="#282a32"/>
+<text x="571.5" y="108" font-size="18" fill="#95c1ff" font-weight="700" text-anchor="middle">Otomasyon hizmeti</text>
+<text x="571.5" y="135" font-size="15" fill="#f7f8fc" font-weight="400" text-anchor="middle">Kararı satış müdürüne atar.</text>
+<path d="M352 117 L400 117" fill="none" stroke="#95c1ff" stroke-width="2" stroke-linecap="round"/>
+<path d="M394 111 L400 117" fill="none" stroke="#95c1ff" stroke-width="2" stroke-linecap="round"/>
+<path d="M394 123 L400 117" fill="none" stroke="#95c1ff" stroke-width="2" stroke-linecap="round"/>
+<rect x="407" y="193" width="329" height="83" rx="13" fill="#282a32"/>
+<text x="571.5" y="226" font-size="18" fill="#95c1ff" font-weight="700" text-anchor="middle">Bildirim Merkezi</text>
+<text x="571.5" y="253" font-size="15" fill="#f7f8fc" font-weight="400" text-anchor="middle">Müdüre onay isteğini bildirir.</text>
+<path d="M572 158 L572 186" fill="none" stroke="#95c1ff" stroke-width="2" stroke-linecap="round"/>
+<path d="M566 180 L572 186" fill="none" stroke="#95c1ff" stroke-width="2" stroke-linecap="round"/>
+<path d="M578 180 L572 186" fill="none" stroke="#95c1ff" stroke-width="2" stroke-linecap="round"/>
+<rect x="24" y="193" width="327" height="83" rx="13" fill="#3c3226"/>
+<text x="187.5" y="226" font-size="18" fill="#ffd087" font-weight="700" text-anchor="middle">İşlerim   ·   Satış müdürü</text>
+<text x="187.5" y="253" font-size="15" fill="#f7f8fc" font-weight="400" text-anchor="middle">Teklifi inceler ve onaylar.</text>
+<path d="M406 234 L358 234" fill="none" stroke="#ffd087" stroke-width="2" stroke-linecap="round"/>
+<path d="M364 228 L358 234" fill="none" stroke="#ffd087" stroke-width="2" stroke-linecap="round"/>
+<path d="M364 240 L358 234" fill="none" stroke="#ffd087" stroke-width="2" stroke-linecap="round"/>
+<path d="M188 277 L188 302" fill="none" stroke="#ffd087" stroke-width="2" stroke-linecap="round"/>
+<path d="M182 296 L188 302" fill="none" stroke="#ffd087" stroke-width="2" stroke-linecap="round"/>
+<path d="M194 296 L188 302" fill="none" stroke="#ffd087" stroke-width="2" stroke-linecap="round"/>
+<rect x="24" y="309" width="712" height="73" rx="13" fill="#203c38"/>
+<text x="45" y="338" font-size="19" fill="#74e2c0" font-weight="700" text-anchor="start">ERP kararı uygular.</text>
+<text x="45" y="363" font-size="16" fill="#f7f8fc" font-weight="400" text-anchor="start">Temsilci İngilizce belgeyi hazırlamak için onaylanan teklifi seçer.</text>
+<path d="M188 382 L188 407" fill="none" stroke="#74e2c0" stroke-width="2" stroke-linecap="round"/>
+<path d="M182 401 L188 407" fill="none" stroke="#74e2c0" stroke-width="2" stroke-linecap="round"/>
+<path d="M194 401 L188 407" fill="none" stroke="#74e2c0" stroke-width="2" stroke-linecap="round"/>
+<rect x="24" y="414" width="242" height="83" rx="13" fill="#282a32"/>
+<text x="145.0" y="447" font-size="18" fill="#74e2c0" font-weight="700" text-anchor="middle">Yerelleştirme ve Çıktı</text>
+<text x="145.0" y="474" font-size="15" fill="#f7f8fc" font-weight="400" text-anchor="middle">Belgeyi önizlemeye açar.</text>
+<rect x="291" y="414" width="176" height="83" rx="13" fill="#282a32"/>
+<text x="379.0" y="447" font-size="18" fill="#74e2c0" font-weight="700" text-anchor="middle">Drive</text>
+<text x="379.0" y="474" font-size="15" fill="#f7f8fc" font-weight="400" text-anchor="middle">Sürümü saklar.</text>
+<rect x="492" y="414" width="244" height="83" rx="13" fill="#282a32"/>
+<text x="614.0" y="447" font-size="18" fill="#74e2c0" font-weight="700" text-anchor="middle">İletişim Merkezi</text>
+<text x="614.0" y="474" font-size="15" fill="#f7f8fc" font-weight="400" text-anchor="middle">Onayla gönderir ve izler.</text>
+<path d="M267 455 L286 455" fill="none" stroke="#74e2c0" stroke-width="2" stroke-linecap="round"/>
+<path d="M280 449 L286 455" fill="none" stroke="#74e2c0" stroke-width="2" stroke-linecap="round"/>
+<path d="M280 461 L286 455" fill="none" stroke="#74e2c0" stroke-width="2" stroke-linecap="round"/>
+<path d="M468 455 L487 455" fill="none" stroke="#74e2c0" stroke-width="2" stroke-linecap="round"/>
+<path d="M481 449 L487 455" fill="none" stroke="#74e2c0" stroke-width="2" stroke-linecap="round"/>
+<path d="M481 461 L487 455" fill="none" stroke="#74e2c0" stroke-width="2" stroke-linecap="round"/>
+<rect x="24" y="524" width="712" height="94" rx="13" fill="#282a32"/>
+<text x="44" y="556" font-size="17" fill="#f7f8fc" font-weight="700" text-anchor="start">Denetim   /   İşlem Zinciri</text>
+<circle cx="47" cy="588" r="5" fill="#95c1ff"/>
+<text x="61" y="594" font-size="16" fill="#95c1ff" font-weight="700" text-anchor="start">Talep</text>
+<path d="M151 588 L208 588" fill="none" stroke="#667589" stroke-width="2" stroke-linecap="round"/>
+<circle cx="223" cy="588" r="5" fill="#95c1ff"/>
+<text x="237" y="594" font-size="16" fill="#95c1ff" font-weight="700" text-anchor="start">Onay</text>
+<path d="M327 588 L384 588" fill="none" stroke="#667589" stroke-width="2" stroke-linecap="round"/>
+<circle cx="399" cy="588" r="5" fill="#95c1ff"/>
+<text x="413" y="594" font-size="16" fill="#95c1ff" font-weight="700" text-anchor="start">Gönderim</text>
+<path d="M503 588 L560 588" fill="none" stroke="#667589" stroke-width="2" stroke-linecap="round"/>
+<circle cx="575" cy="588" r="5" fill="#95c1ff"/>
+<text x="589" y="594" font-size="16" fill="#95c1ff" font-weight="700" text-anchor="start">Teslim</text></svg>
