@@ -16,7 +16,7 @@ Oturumun süresi dolmuşsa Ece önce kimliğini doğrular ve kaldığı yerden t
 
 ## Yalnızca gerekli seçimleri yapın
 
-Bir uygulamayı doğrudan açtığınızda Login o uygulamada çalışmak için gereken bilgileri kullanır. Tek geçerli seçenek varsa sizi seçim ekranında bekletmez. Birden fazla seçenek varsa yalnızca karar vermeniz gerekenleri gösterir.
+Bir uygulamayı doğrudan açtığınızda Login o uygulamada çalışmak için gereken bilgileri kullanır. Tek geçerli seçenek varsa sizi seçim ekranında bekletmez. Varsayılan şirketiniz erişim hakkı vermez. Merkezi onayı bekleyen şirketler seçilemez. Birden fazla seçenek varsa yalnızca karar vermeniz gerekenleri gösterir.
 
 <img src="gorseller/login-baglam.svg" width="720" alt="ERP’de şube ve dönem, POS’ta terminal ve vardiya, CMS’te site ve ortam seçilir. Kişisel AI Mail doğrudan gelen kutusunu açar.">
 
@@ -28,7 +28,7 @@ Deniz, Mobilya A.Ş. için teklif hazırlarken [Hub](hub.md) üzerinden [AI Driv
 
 <img src="gorseller/login-gecis.svg" width="720" alt="Deniz tek oturumla Mobilya A.Ş.’de ERP ve Drive’a, Kuzey Yazılım’da Destek Masası’na erişiyor.">
 
-**Oturum ortaktır. Aynı anda [tek şirket etkindir](../platform/sirket-yapisi-ve-calisma-baglami.md).** Deniz’in Mobilya A.Ş.’deki satış rolü Kuzey Yazılım’a taşınmaz. Şirket değiştirdiğinde açık teklif [Tezgâh](../platform/tezgah.md) üzerinde Mobilya A.Ş.’ye bağlı kalır.
+**Oturum ortaktır. [Her kurumsal işlem tek bir şirket adına yapılır](../platform/sirket-yapisi-ve-calisma-baglami.md).** Ortak kutuda birden fazla şirketin talepleri görünse bile bir talep açıldığında o şirketin yetkileri kontrol edilir. Deniz’in Mobilya A.Ş.’deki satış rolü Kuzey Yazılım’a taşınmaz. Şirket değiştirdiğinde açık teklif [Tezgâh](../platform/tezgah.md) üzerinde Mobilya A.Ş.’ye bağlı kalır.
 
 ## Aynı bilgisayarda vardiya değiştiğinde
 

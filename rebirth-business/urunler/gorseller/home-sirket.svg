@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440" font-family="Inter, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="440" rx="20" fill="#1c1c1f" stroke="none"/>
+<g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></g>
+<text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Satış özeti</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Home   /   Bu ay</text>
+<path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="86" width="712" height="65" rx="10" fill="#28282d" stroke="none"/>
+<text x="42" y="125" font-size="17" font-weight="700" fill="#8be0be" text-anchor="start">Mobilya A.Ş.</text>
+<rect x="213" y="112" width="354" height="13" rx="6" fill="#8be0be" stroke="none"/>
+<text x="715" y="126" font-size="18" font-weight="700" fill="#fafafa" text-anchor="end">₺180.000</text>
+<rect x="24" y="162" width="712" height="65" rx="10" fill="#28282d" stroke="none"/>
+<text x="42" y="201" font-size="17" font-weight="700" fill="#a5caff" text-anchor="start">Tasarım A.Ş.</text>
+<rect x="213" y="188" width="236" height="13" rx="6" fill="#a5caff" stroke="none"/>
+<text x="715" y="202" font-size="18" font-weight="700" fill="#fafafa" text-anchor="end">₺120.000</text>
+<text x="29" y="272" font-size="18" font-weight="400" fill="#bbbdc6" text-anchor="start">İki şirketin toplamı</text>
+<text x="713" y="272" font-size="22" font-weight="700" fill="#8be0be" text-anchor="end">₺300.000</text>
+<path d="M26 295H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(30 324) scale(0.875)" fill="none" stroke="#a5caff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></g>
+<text x="70" y="342" font-size="18" font-weight="700" fill="#a5caff" text-anchor="start">Tasarım A.Ş. satışlarını aç</text>
+<text x="70" y="375" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">ERP’de yalnızca Tasarım A.Ş. ve bu ayın satışları görünür.</text>
+<text x="70" y="404" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">Kayıt açılırken güncel erişim yetkisi kontrol edilir.</text></svg>

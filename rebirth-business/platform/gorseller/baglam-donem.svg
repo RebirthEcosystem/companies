@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="432" viewBox="0 0 760 432" font-family="Inter, Arial, sans-serif">
 <rect x="0" y="0" width="760" height="432" rx="20" fill="#1c1c1f" stroke="none"/>
 <g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="M8 14h.01"/><path d="M12 14h.01"/><path d="M16 14h.01"/><path d="M8 18h.01"/><path d="M12 18h.01"/><path d="M16 18h.01"/></g>
-<text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Yıl değişirken açık bir fatura</text>
-<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Mobilya A.Ş.   /   Cari hesap</text>
+<text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Faturadan tahsilata</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">ERP   /   Mobilya A.Ş.   /   Cari hesap</text>
 <path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="28" y="109" font-size="21" font-weight="700" fill="#fafafa" text-anchor="start">Deniz Otelcilik</text>
 <text x="730" y="109" font-size="16" font-weight="700" fill="#bbbdc6" text-anchor="end">Fatura F-1048</text>

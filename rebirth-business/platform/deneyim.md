@@ -4,7 +4,9 @@
 
 20 Aralık 2026 · [Rebirth Business](../README.md)
 
-<img src="gorseller/ortak-deneyim.svg" width="760" alt="Hub üzerinden Home, Tezgâh, Store ve yetkili yöneticiler için Yönetim Merkezi’ne erişilir. Tümünde şirket bağlamı, kullanıcı yetkileri ve lisans hakları korunur.">
+<img src="gorseller/ortak-deneyim.svg" width="760" alt="Hub uygulamaları açar. Etkin kapsam şirketi gösterir. Hesap menüsünden profile ve kapsam seçimine ulaşılır.">
+
+[Hub](../urunler/hub.md) ile uygulama açarsınız. Şirket değiştirmek için üst çubuktaki şirket adına dokunur veya hesap menüsünden **Kapsam değiştir** komutunu seçersiniz. [Ortak görünümlerde](sirket-yapisi-ve-calisma-baglami.md) birden fazla şirketi izleyebilir, bir kaydı açtığınızda yalnızca ilgili şirket adına işlem yapabilirsiniz.
 
 ## Deniz Otelcilik için bir teklif
 

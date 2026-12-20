@@ -6,7 +6,7 @@
 
 Rebirth Yönetim Merkezi, şirketinizin organizasyonunu, uygulamalarını ve erişim kurallarını tek panelde yönetmenizi sağlar. Şirket sahibi, BT yöneticisi ve görev verdiğiniz yöneticiler aynı paneli kendi yetkileriyle kullanır. Örneğin bir şube yöneticisi ekibine kullanıcı ekleyebilirken şirketin güvenlik politikalarını yalnızca bu konuda yetkili yönetici değiştirebilir.
 
-Merkezi doğrudan kendi adresinden veya [Hub](hub.md) üzerinden açabilirsiniz. ERP kullanmanız ya da ayrıca Yönetim Merkezi lisansı satın almanız gerekmez. Birden fazla şirket yönetiyorsanız önce hangi şirket adına işlem yapacağınızı seçersiniz.
+Merkezi doğrudan kendi adresinden veya [Hub](hub.md) üzerinden açabilirsiniz. ERP kullanmanız ya da ayrıca Yönetim Merkezi lisansı satın almanız gerekmez. Birden fazla şirket yönetiyorsanız üst çubuktaki şirket adı üzerinden veya hesap menüsünden **Kapsam değiştir** komutuyla işlem yapacağınız şirketi seçersiniz. Bir şirkette yönetici olmanız diğer şirketlerin ayarlarını değiştirme hakkı vermez.
 
 <img src="gorseller/yonetim-genel.svg" width="720" alt="Mobilya A.Ş. genel bakışında 20 ERP hakkından 17’si atanmış. İki davet, süresi dolacak bir vekâlet ve T-826 için erişim incelemesi görünüyor.">
 
@@ -21,6 +21,8 @@ Mobilya A.Ş. perakende ve toptan satış yapıyor. Antalya şubesi iki işletme
 <img src="gorseller/yonetim-organizasyon.svg" width="720" alt="Perakende ve toptan satış işletmeleri aynı Antalya şubesini kullanıyor. Ana depo ile showroom bu şubeye bağlı.">
 
 Şirketin işletmelerini, şubelerini, birimlerini, depolarını ve tesislerini aynı görünümde incelersiniz. Mali takvimi ve dönemleri tanımlar, bağlantısı eksik birimleri görürsünüz. Bir şubenin birden fazla işletmeye hizmet vermesi, çalışanlarına tüm işletmelerin kayıtlarını açmaz.
+
+Birim ağacı müşterinin ekip yapısını gösterir. Örneğin aynı müşteri hizmetleri birimi iki şirkete hizmet verebilir. Çalışanların hangi talepleri görebileceğini ve hangi şirket adına yanıt verebileceğini her şirkette ayrı ayrı belirlersiniz.
 
 ## Kullanıcılar ve Yetkiler
 

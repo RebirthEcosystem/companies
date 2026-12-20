@@ -12,11 +12,11 @@
 
 **[Tenant ve şirket](sirket-yapisi-ve-calisma-baglami.md)** — Her kurumsal müşterinin ayrı bir veritabanı vardır. Şirketler kendi kayıtlarını korur ve yalnızca açıkça belirlenen tanımları paylaşır.
 
-**[Çalışma bağlamı](sirket-yapisi-ve-calisma-baglami.md)** — Aynı anda tek şirket etkindir. Her kayıt kendi şirketinde kalır. Uygulama yalnızca gerekli seçimleri sorar. Grup raporları salt okunurdur.
+**[Çalışma bağlamı](sirket-yapisi-ve-calisma-baglami.md)** — **Çok şirketli görüntüleme, tek şirketli işlem.** Ortak kutular ve özetler yetkili olduğunuz şirketleri birlikte gösterebilir. Her kurumsal işlem yalnızca ilgili şirket adına yapılır. Grup raporları salt okunurdur.
 
 **Olay altyapısı** — Bir yerde olan olayı (ör. yeni cihazdan giriş) ilgilenen hizmetlere iletir.
 
-**İş kuyruğu** — Arka plan işlerini, zamanlanmış işleri ve güvenli tekrar denemeyi yürütür.
+**İş kuyruğu** — Arka plan işlerini ve zamanlanmış görevleri açıkça tanımlanan yetkilerle yürütür. Yeniden denemelerde işin şirketi korunur.
 
 **Gizli anahtarlar** — Parola, API anahtarı ve sağlayıcı kimlik bilgilerini güvenle saklar.
 

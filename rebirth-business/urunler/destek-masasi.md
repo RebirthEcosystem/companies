@@ -14,6 +14,12 @@ WhatsApp Business, sosyal medya, e-posta, telefon, canlı sohbet, müşteri ve b
 
 **Bana atananlar** ile kendi işlerinize, **Yanıt bekleyenler** ile geri dönüş bekleyen müşterilere odaklanın. Bir talebi açtığınızda müşterinin hangi kanaldan yazdığını, önceki görüşmelerini ve ekibinizin son adımını görürsünüz.
 
+### Ortak kutudan doğru şirket adına yanıt verin
+
+Ekin Bayi’nin **#2184** numaralı talebini açtığınızda Mobilya A.Ş. adı ve WhatsApp hattı görünür. Rebirth o şirketteki erişiminizi kontrol eder. Yanıtınız Mobilya A.Ş.’nin yetkili hattından çıkar. Ardından Yazılım A.Ş.’nin lisans talebine geçtiğinizde şirket ve gönderen hesap yeni talebe göre belirlenir. Her talepte şirketi elle seçmeniz gerekmez.
+
+<img src="gorseller/destek-yanit-kapsami.svg" width="720" alt="Üç şirketin talepleri aynı listede. 2184 numaralı talebe yalnızca Mobilya A.Ş. hattından ve yanıt yetkisiyle karşılık veriliyor.">
+
 ## Tek ekip, birden fazla şirket
 
 Her şirket için ayrı destek ekipleri kurabilir, aynı şirket içinde birden fazla masa açabilir veya bütün şirketlerinize tek ekiple hizmet verebilirsiniz. Her şirket kendi markasını, müşteri kayıtlarını, kanal hesaplarını, çalışma takvimini ve hizmet taahhütlerini korur.

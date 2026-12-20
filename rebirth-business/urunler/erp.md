@@ -14,7 +14,17 @@ Kullanıcı teklif satırında ürün rehberini açar, varyantı seçer ve doğr
 
 ## İşletme büyüdüğünde
 
-Satın alma, stok, satış, finans ve muhasebe aynı ticari temelde ilerler. Bayi portalı, mağaza, üretim ve e-ticaret bu temelden yararlanır. Kurum farklı şirketleri karşılaştırırken bile hangi şirkete kayıt yapıldığı görülmeli.
+Satın alma, stok, satış, finans ve muhasebe aynı ticari temelde ilerler. Bayi portalı, mağaza, üretim ve e-ticaret bu temelden yararlanır. Yetkili yöneticiler şirketlerin sonuçlarını salt okunur grup raporunda karşılaştırabilir. Fatura düzenlerken üst çubukta [etkin şirketi](../platform/sirket-yapisi-ve-calisma-baglami.md), şubeyi ve mali dönemi görürsünüz. Şirket değiştirdiğinizde önceki şirketin faturası yeni şirkete taşınmaz.
+
+## Aralıkta kesilen fatura, ocakta gelen ödeme
+
+Mobilya A.Ş. 28 Aralık 2026’da Deniz Otelcilik’e 100.000 TL’lik bir fatura keser. Yıl sonunda alacak hâlâ açıktır. 15 Ocak 2027’de ödeme geldiğinde muhasebeci tahsilatı doğrudan aralık ayındaki faturayla eşleştirir.
+
+<img src="../platform/gorseller/baglam-donem.svg" width="720" alt="28 Aralık 2026 tarihli F-1048 faturası 15 Ocak 2027’de 100.000 TL tahsilatla kapanıyor. Kalan alacak sıfır.">
+
+Aralık sonu raporunda açık alacak görünür. Ocak ayındaki tahsilattan sonra aynı faturanın kalan bakiyesi sıfırdır. Ödeme ocak ayına kaydedilir ve aralık dönemindeki kayıtlar değişmez.
+
+Mali yıl seçimi çalışma tarihlerini ve rapor filtrelerini belirler. Cari hesap, stok, kasa, banka, çek ve senet hareketleri yıllar boyunca aynı geçmişte izlenir. Bu kayıtları yeni yıla kopyalamak gerekmez. Muhasebenin dönem sonu kontrolleri, kapanış ve açılış kayıtları ayrıca yürütülür.
 
 ## Nerede fark yaratmak istiyoruz?
 

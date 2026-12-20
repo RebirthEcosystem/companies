@@ -22,6 +22,12 @@ Antalya şubesinde üç kritik talep açık. Kartı seçtiğinizde [Destek Masas
 
 **Her kart kendi kapsamını korur.** Birden fazla şirkete erişiminiz varsa hangi şirketlerin özete dahil olduğunu görürsünüz. Kart eklemek erişim hakkı vermez. İlgili uygulama, ayrıntıyı açarken yetkinizi yeniden kontrol eder.
 
+## İki şirketin satışlarını tek kartta izleyin
+
+Mobilya A.Ş. bu ay 180.000 TL, Tasarım A.Ş. ise 120.000 TL satış yaptı. Home toplamı ve her şirketin payını aynı kartta gösterir. Tasarım A.Ş. satırını seçtiğinizde ERP o şirketin bu ayki satışlarını açar. Grup toplamı üzerinden kayıt değiştiremezsiniz.
+
+<img src="gorseller/home-sirket.svg" width="720" alt="Home iki şirketin toplam 300.000 TL satışını gösteriyor. Tasarım A.Ş. satırı yalnızca o şirketin satışlarına açılıyor.">
+
 ## Açılış ekranını siz seçin
 
 Home’u başlangıç sayfanız yapabilir veya doğrudan çalıştığınız uygulamayı açabilirsiniz. Sabah sevkiyat ekranıyla başlayan bir çalışan, gün içinde [Hub](hub.md) üzerinden Home’a dönüp diğer işlerine bakabilir.

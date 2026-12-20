@@ -28,7 +28,7 @@ Rebirth’ün yönettiği iletişim paketlerini kullanın veya kendi sağlayıc�
 
 ## Belgeden hazır iletiye
 
-[ERP](erp.md) içinde bir faturayı açıp e-postayla göndermeyi seçin. İletişim Merkezi, şirketinize ait gönderici adresini ve satış faturası şablonunu kullanır. Faturanın numarası konuya, müşterinin adresi alıcı alanına gelir. Belgenin PDF’si iletiye eklenir.
+[ERP](erp.md) içinde bir faturayı açıp e-postayla göndermeyi seçin. İletişim Merkezi, faturanın sahibi olan şirketin yetkili gönderici adresini ve satış faturası şablonunu kullanır. Ortak listede son kullandığınız hesap başka bir şirkete aitse o hesaptan gönderim yapılmaz. Faturanın numarası konuya, müşterinin adresi alıcı alanına gelir. Belgenin PDF’si iletiye eklenir.
 
 <img src="gorseller/iletisim-sablon.svg" width="720" alt="F-2048 faturası için gönderen, alıcı, satış faturası şablonu, ileti metni ve PDF eki">
 

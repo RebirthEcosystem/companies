@@ -26,6 +26,8 @@ Meridian’ın blok tabanlı editöründe metin, görsel, dosya, alıntı ve kon
 
 Kariyerinizdeki dönüm noktalarını, girişimlerinizi ve aldığınız kararları kişisel zaman çizginizde birleştirin. Bir girişimi neden başlattığınızı anlatırken ilk müşteri görüşmesine kadar geri gidin. Ekibinizle ürün sayfasını paylaşırken özel notlarınızı kendi alanınızda tutun. Bir bağlantı kurmak, bağlı kayda erişim izni vermez.
 
+Yetkili olduğunuz iki şirketin sonuçlarını bir arada incelerken her bilginin hangi şirkete ait olduğunu görürsünüz. Kararı bir göreve dönüştürdüğünüzde görev tek şirkete bağlanır. Ajan bu şirket için kendisine verilen işlem yetkisiyle çalışır.
+
 ## Hangi sayfalar birlikte okunsun?
 
 Farklı klasörlerden sayfalar seçin ve bu seçime bir ad verin. **Kaydedilmiş bağlam**, bir konuyu yeniden açtığınızda hangi kaynakların birlikte inceleneceğini hatırlar. Sayfalar yerinde kalır. Aynı sayfayı başka bir soruyu yanıtlarken farklı bir kaynak grubuyla kullanabilirsiniz.
