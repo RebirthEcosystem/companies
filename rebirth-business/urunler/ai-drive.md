@@ -50,6 +50,8 @@ Bir kayıttan bağlantıyı kaldırdığınızda diğer kullanımlar devam eder.
 
 Aynı holdingin iki şirketinde çalışsanız bile bir şirketteki dosyanın adı, önizlemesi ve kullanım geçmişi diğer şirkete kendiliğinden açılmaz. Bir iş kaydını görebilmek de hassas eklerini açma yetkisini otomatik olarak vermez.
 
+Dosya önizlemesindeki [AI özetinde](../platform/rebirth-ai.md#bir-yanıtı-kimler-görebilir) yalnızca güncel kaynak izinlerinizin kapsadığı bilgiler görünür.
+
 ## Drive ve Meridian birlikte nasıl çalışır?
 
 “Deniz Otelcilik’e hangi fotoğrafı gönderdik?” sorusunun yanıtı Drive’daki teklif bağlantısında ve sabitlenmiş sürümdedir. “Müşteri neden yeşil modeli seçti?” sorusu için [Meridian](meridian.md), yetkiniz kapsamındaki görüşme notlarını, seçenekleri ve kararı aynı belgeyle ilişkilendirir.

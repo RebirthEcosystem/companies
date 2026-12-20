@@ -20,7 +20,8 @@ Bir kişi AI Mail ve Contacts ile başlayabilir. İş kurduğunda web sitesini C
 | [Çatı](platform/cati.md) | Hizmetleri kim yönetir? | [Merkez Paneli](platform/merkez-paneli.md) · KontrolSoft Lisans Sistemi · [Rebirth Status](platform/status.md) |
 | [1 · Çekirdek](platform/cekirdek.md) | Kim, hangi kapsamda işlem yapabilir? | [Rebirth Hesabı](urunler/hesap.md) · [Login](urunler/login.md) · [Üyelik ve yetki](urunler/yonetim.md) · [Şirket Yapısı ve Çalışma Bağlamı](platform/sirket-yapisi-ve-calisma-baglami.md) · [Olay ve İşleme Altyapısı](platform/olay-ve-isleme-altyapisi.md) · [Gizli Anahtarlar](platform/gizli-anahtarlar.md) · [Sistem Sağlığı](platform/sistem-sagligi.md) |
 | [2 · Hizmetler](platform/hizmetler.md) | Uygulamalar neyi paylaşır? | [Bildirim](urunler/bildirim.md) · [İletişim](urunler/iletisim.md) · [Otomasyon](urunler/otomasyon.md) · [Drive](urunler/ai-drive.md) · [Çıktı Merkezi](urunler/cikti.md) · [Entegrasyon](urunler/entegrasyon.md) · [Veri Entegrasyon Stüdyosu](urunler/veri-entegrasyon-studyosu.md) |
-| [3 · Deneyim](platform/deneyim.md) | Nereye giderim, ne ekleyebilirim? | [Home](urunler/home.md) · [Hub](urunler/hub.md) · [Store](urunler/store.md) · [Tezgâh](platform/tezgah.md) · [Yönetim Merkezi](urunler/yonetim.md) · [Bağlantılarım](urunler/baglantilarim.md) · [İşlerim](platform/deneyim.md#size-atanan-işler) · [Toplu karar](platform/deneyim.md#toplu-karar-ekranı) |
+| [3 · Deneyim](platform/deneyim.md) | Nereye giderim, ne ekleyebilirim? | [Home](urunler/home.md) · [Hub](urunler/hub.md) · [Store](urunler/store.md) · [Tezgâh](platform/tezgah.md) · [Yönetim Merkezi](urunler/yonetim.md) · [Bağlantılarım](urunler/baglantilarim.md) · [İşlerim](platform/islerim.md) · [Karar ve onay](platform/karar-ve-onay.md) · [AI Asistan](platform/ai-asistan.md) · [Tasarım sistemi](platform/tasarim-sistemi.md) · [Uygulama yaşam döngüsü](platform/uygulama-yasam-dongusu.md) |
+| [SDK / API](platform/platform-sdk-api.md) | Uygulamalar nasıl bağlanır? | Katmanlar arası geliştirici altyapısı |
 | 4a · Temel uygulamalar | Kendi başıma nasıl başlarım? | [Rebirth AI Identity](urunler/ai-identity.md) · [Rebirth AI Mail](urunler/ai-mail.md) · [Rebirth AI Contacts](urunler/ai-contacts.md) · [Rebirth AI Drive](urunler/ai-drive.md) |
 | 4b · İş uygulamaları | İşimi nerede yönetirim? | [ERP](urunler/erp.md) · [Destek Masası](urunler/destek-masasi.md) · [CMS](urunler/cms.md) · [Kanallar](urunler/kanallar.md) · [Meridian](urunler/meridian.md) |
 
@@ -56,7 +57,7 @@ Kendi arayüzü olması, ayrı lisanslanması ve başka uygulama olmadan çalı�
 
 **[Çok şirketli görüntüleme, tek şirketli işlem](platform/sirket-yapisi-ve-calisma-baglami.md).** Görüntüleme kapsamınız, birlikte görebildiğiniz şirketleri belirler. Çalışma şirketiniz, sıfırdan açtığınız yeni faturanın şirketidir. Kayıt bağlamı ise açık belgenin hangi şirkete ait olduğunu gösterir. Mobilya A.Ş.’de çalışırken İnşaat A.Ş.’nin destek talebini açmanız çalışma şirketinizi değiştirmez. İnşaat A.Ş.’nin siparişinden [fatura oluştururken](urunler/erp.md#siparişten-fatura-oluşturma) şirket farkını görür ve işlemi açıkça onaylarsınız. Grup raporları salt okunur.
 
-**[Tek onay, üç görünüm](platform/deneyim.md#size-atanan-işler).** Teklifteki iskonto isteğini Home’da görür, Tezgâh’ta önceki satışlarla karşılaştırır ve İşlerim’de karara bağlarsınız. Üç görünüm de aynı sonucu gösterir. Bildirimi okumak onay vermek anlamına gelmez.
+**[Tek onay, üç görünüm](platform/islerim.md).** Teklifteki iskonto isteğini Home’da görür, Tezgâh’ta önceki satışlarla karşılaştırır ve İşlerim’de karara bağlarsınız. Üç görünüm de aynı sonucu gösterir. Bildirimi okumak onay vermek anlamına gelmez.
 
 **Bulut ve müşteri düğümü.** Kurumsal kayıtlar kendi sunucunuzda veya Rebirth’ün sizin için barındırdığı müşteri düğümünde tutulur. ERP ve Drive her iki kurulumda da kullanılabilir. AI Mail’de bulut, AI Contacts ve AI Identity’de bulut ile cihaz birlikte öne çıkar. Düğümün bağlantı profili kullanılabilen hizmetleri belirler.
 
@@ -136,13 +137,16 @@ Müşterinin [Sistem Yönetim Paneli (Node Admin)](platform/node-admin.md) kendi
 |---|---|
 | **[Home](urunler/home.md)** | Uygulamalarınızı, bildirimlerinizi ve bekleyen işlerinizi görebildiğiniz isteğe bağlı başlangıç sayfasıdır. Karttan ilgili uygulamaya aynı filtrelerle geçersiniz. |
 | **[Hub](urunler/hub.md)** | Belgenizi kapatmadan yetkili olduğunuz uygulamalar arasında geçiş yapabileceğiniz menüdür. Çalışma şirketini üst çubuktan veya hesap menüsündeki **Kapsam değiştir** komutundan seçersiniz. |
-| **[İşlerim](platform/deneyim.md#size-atanan-işler)** | Size atanan sistem görevlerini, onayları ve WORK görevlerini birlikte gösterir. Home’daki **Bekleyen işlerim** özet sunar. Tezgâh’taki **Bekleyenler** ilgili çalışma alanına odaklanır. |
-| **[Toplu karar ekranı](platform/deneyim.md#toplu-karar-ekranı)** | Tek şirketin kayıtlarını satır satır inceler, yalnızca önizlediğiniz seçimi onaylarsınız. Yetki veya dayanak değişirse eski onay kullanılamaz. ERP’de bu ekran için ayrıca Otomasyon, Meridian veya WORK gerekmez. |
+| **[İşlerim](platform/islerim.md)** | Size atanan sistem görevlerini, onayları ve WORK görevlerini birlikte gösterir. Home’daki **Bekleyen işlerim** özet sunar. Tezgâh’taki **Bekleyenler** ilgili çalışma alanına odaklanır. |
+| **[Karar ve Onay Deneyimi](platform/karar-ve-onay.md)** | Tek bir işlemde sonucu ve dayanakları görürsünüz. Toplu kararda tek şirketin kayıtlarını satır satır inceler, yalnızca önizlediğiniz seçimi onaylarsınız. Yetki veya dayanak değişirse eski onay kullanılamaz. ERP’de bu ekran için ayrıca Otomasyon, Meridian veya WORK gerekmez. |
 | **[Store](urunler/store.md)** | İşletme burada uygulama keşfeder ve satın alır, bağlantı kurar, eklentileri etkinleştirir, kullanıcı haklarını artırır ve lisansını yeniler. Satın alınan hakkı kullanıcıya Yönetim Merkezi’nde atarsınız. |
 | **[Yönetim Merkezi](urunler/yonetim.md)** | Yetkili yöneticiler şirketin organizasyonunu, kullanıcılarını, rollerini ve uygulama erişimlerini tek panelden yönetir. |
 | **[Bağlantılarım](urunler/baglantilarim.md)** | Kişisel ve kurumsal bağlantıların izinlerini, sağlığını, tüketimini ve kaldırma etkisini gösterir. Kişisel bağlantılara Rebirth Hesabı’ndan, şirket bağlantılarına Yönetim Merkezi’nden ulaşılır. |
-| **[Rebirth AI Asistan](platform/deneyim.md)** | Uygulamaların içinden açılır ve kullanıcının yetkileriyle çalışır. [Meridian’da](urunler/meridian.md) farklı sayfaları birlikte inceleyebilir, kaynak seçimini saklayabilir ve kararlarını iş planına aktarabilirsin. |
-| **Tasarım sistemi** | Pencere, tablo, form, komut ve tema gibi ortak arayüz parçalarıdır. Aşağıdaki çalışma deneyiminin temelidir. |
+| **[Rebirth AI Asistan](platform/ai-asistan.md)** | Uygulamaların içinden açılır ve kullanıcının yetkileriyle çalışır. [Meridian’da](urunler/meridian.md) farklı sayfaları birlikte inceleyebilir, kaynak seçimini saklayabilir ve kararlarını iş planına aktarabilirsin. |
+| **[Tasarım sistemi](platform/tasarim-sistemi.md)** | Ürüne ve ekrana uyarlanan ortak komutlar, erişim noktaları ve durum dili sunar. |
+| **[Uygulama yaşam döngüsü](platform/uygulama-yasam-dongusu.md)** | Uygulamayı edinir, erişimleri düzenler ve kaldırmadan önce etkilerini incelersiniz. |
+
+**[Rebirth Platform SDK / API](platform/platform-sdk-api.md)** uygulamaları çekirdeğe, ortak hizmetlere ve bu çalışma araçlarına bağlar.
 
 </details>
 

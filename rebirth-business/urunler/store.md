@@ -49,7 +49,7 @@ Store’da ücretsiz ürünler ve deneme lisanslarının yanında tek seferlik s
 
 ### Satın alınan hak kime verilir?
 
-[Lisans Denetimi](../platform/lisans-denetimi.md) kapasiteyi ve işlem hakkını kontrol eder. Ortak aramada edinilebilir uygulamalar ayrı listelenir. Satın alma izni olmayan çalışan, şirket politikası izin verirse yöneticisine talep iletir.
+[Lisans Denetimi](../platform/lisans-denetimi.md) kapasiteyi ve işlem hakkını kontrol eder. Ortak aramada edinilebilir uygulamalar ayrı listelenir. Şirket politikası izin veriyorsa mevcut hak için yetkili şirket yöneticisine, yeni satın alma için Çatı’daki ticari yetkiliye talep gönderirsiniz.
 
 Store’da yaptığınız satın alma, kuruluşunuzun [Çatı](../platform/cati.md) üzerindeki lisansına yansır. Yönetici **Kişiler ve Erişim** bölümünde uygulamayı kullanacak kişileri seçer. Her çalışanın uygulamada hangi işlemleri yapabileceğini kendi yetkileri belirler.
 
@@ -63,9 +63,11 @@ Bir teklif hazırlarken satış ekibinin kullandığı düzene alternatif arıyo
 
 Bir gösterge paketi eklediğinizde ilgili göstergeleri [Home](home.md) sayfanıza yerleştirirsiniz. Yeni bir uygulamaya erişim aldığınızda [Hub](hub.md) üzerinden o uygulamaya geçersiniz. Günlük çalışma alanınızda ekibinizin kullandığı araçlar yer alır. Diğer seçenekleri dilediğiniz zaman Store’da keşfedersiniz.
 
+[Uygulama yaşam döngüsünde](../platform/uygulama-yasam-dongusu.md) kurulumu, erişim atamalarını ve kaldırma öncesi etki analizini inceleyin.
+
 ### Rebirth Platform SDK / API
 
-Store üzerinden dağıtılan uygulamalar, Rebirth’ün kimlik, yetki, lisans, dosya ve iletişim hizmetlerine ortak bir arayüzle bağlanır.
+Store üzerinden dağıtılan uygulamalar [Rebirth Platform SDK / API](../platform/platform-sdk-api.md) aracılığıyla kimlik, yetki, lisans, dosya ve iletişim hizmetlerine bağlanır.
 
 <img src="gorseller/store-platform.svg" width="560" alt="Rebirth Platform SDK ve API üzerinden erişilen on iki ortak hizmet">
 

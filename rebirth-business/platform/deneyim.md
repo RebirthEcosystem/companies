@@ -20,9 +20,11 @@
 
 Doğrudan ERP’deki teklifi açabilirsiniz. Home’a uğramak gerekmez. Hangi yoldan gelirseniz gelin teklif kendi şirketinde kalır ve her işlem için yetkiniz kontrol edilir.
 
+<img src="gorseller/deneyim-teklif.svg" width="800" alt="Teklif T-826 için Home’dan başlayan inceleme, Tezgâh’ta karşılaştırma ve İşlerim’den verilen kararla ERP’ye döner.">
+
 ## Size atanan işler
 
-**İşlerim**, uygulamalarınızdan size gelen görevleri ve onayları bir araya getirir. Mobilya A.Ş.’de satış temsilcisi Deniz Otelcilik’e %8 iskonto teklif eder. Ece Kaya, T-826 için onay isteğini Home’da görür, Tezgâh’ta önceki satışlarla karşılaştırır ve İşlerim’den yanıtlar. Kararı üç yerde de görünür. Satış temsilcisi aynı onayı ikinci kez beklemez.
+**[İşlerim](islerim.md)**, uygulamalarınızdan size gelen görevleri ve onayları bir araya getirir. Mobilya A.Ş.’de satış temsilcisi Deniz Otelcilik’e %8 iskonto teklif eder. Ece Kaya, T-826 için onay isteğini Home’da görür, Tezgâh’ta önceki satışlarla karşılaştırır ve İşlerim’den yanıtlar. Kararı üç yerde de görünür. Satış temsilcisi aynı onayı ikinci kez beklemez.
 
 <img src="gorseller/islerim-tek-onay.svg" width="720" alt="Ece’nin T-826 iskonto onayı Home, İşlerim ve Tezgâh’ta aynı kayda açılır.">
 
@@ -36,6 +38,8 @@ Doğrudan ERP’deki teklifi açabilirsiniz. Home’a uğramak gerekmez. Hangi y
 
 ## Toplu karar ekranı
 
+[Karar ve Onay Deneyimi](karar-ve-onay.md) tek bir teklifte de toplu alımda da aynı soruyu yanıtlar. Onaylarsanız hangi kayıtlar nasıl değişecek?
+
 **Üç satın alma talebinden ikisini bugün onaylayın.** Mobilya A.Ş.’nin ana deposu için sandalye ve masa taleplerini seçtiğinizde toplam 42.600 TL görürsünüz. Üçüncü talebin fiyatı değiştiği için onu ayrıca incelersiniz. Onayınız yalnızca önizlemede gördüğünüz iki talebi kapsar.
 
 <img src="gorseller/toplu-karar-satinalma.svg" width="720" alt="SA-218 ve SA-219 toplam 42.600 TL. Fiyatı değişen SA-220 seçimin dışında.">
@@ -48,10 +52,14 @@ ERP’de bu ekranı **Rebirth Otomasyon, Meridian veya WORK satın almadan** kul
 
 **[Bağlantılarım](../urunler/baglantilarim.md)** — Kişisel ve kurumsal bağlantıların izinlerini, sağlığını, tüketimini ve kaldırma etkisini gösterir. Kişisel bağlantılar Rebirth Hesabı’ndan, şirket bağlantıları Yönetim Merkezi’nden yönetilir.
 
-**Rebirth AI Asistan** — [Ortak yapay zekâ hizmetlerini](rebirth-ai.md) çalıştığınız ekrana taşır. Asistanı kullanmak için [Meridian](../urunler/meridian.md) gerekmez. Meridian, kaynaklarınızı birlikte düzenlediğiniz bağımsız çalışma alanıdır.
+**[Rebirth AI Asistan](ai-asistan.md)** — [Ortak yapay zekâ hizmetlerini](rebirth-ai.md) çalıştığınız ekrana taşır. Asistanı kullanmak için [Meridian](../urunler/meridian.md) gerekmez. Meridian, kaynaklarınızı birlikte düzenlediğiniz bağımsız çalışma alanıdır.
 
 **[Ortak arama](arama-ve-referans.md)** — Üst çubukta yetkili kayıtları ve komutları bulur, İlişkiler Gezgini ile kaynaklarına geçersiniz.
 
-**Tasarım sistemi** — Pencere, tablo, form, komut ve tema gibi ortak arayüz parçalarıdır.
+**[Rebirth Tasarım Sistemi](tasarim-sistemi.md)** — Teklif satırından kasadaki ürün seçimine kadar ortak komutları ve durumları tanırsınız.
+
+**[Uygulama yaşam döngüsü](uygulama-yasam-dongusu.md)** — Edinimden kaldırmaya kadar kullanıcıları, bağlı işleri ve verileri ayrı ayrı değerlendirirsiniz.
+
+[Platform SDK / API](platform-sdk-api.md) uygulamaların bu araçlara nasıl bağlandığını açıklar.
 
 [Ürün haritası](../README.md)

@@ -73,7 +73,7 @@ Hizmet kimliğini, izinleri ve iş devrini Yönetim Merkezi’nde yönetirsiniz.
 
 ### Ajanın yetkisini inceleyin
 
-Bir ajanın hangi şirket adına, hangi uygulamada ve hangi sınırlar içinde çalıştığını inceleyin. Örneğin tahsilat hizmeti bakiyeleri okuyabilir ve öneri hazırlayabilir. Alıcıları kendisi değerlendirdiyse [toplu gönderim](../platform/deneyim.md#toplu-karar-ekranı) insan kararı bekler. Özerklik düzeyini yükseltmek eksik bir izni tamamlamaz.
+Bir ajanın hangi şirket adına, hangi uygulamada ve hangi sınırlar içinde çalıştığını inceleyin. Örneğin tahsilat hizmeti bakiyeleri okuyabilir ve öneri hazırlayabilir. Alıcıları kendisi değerlendirdiyse [toplu gönderim](../platform/karar-ve-onay.md#toplu-karar-ekranı) insan kararı bekler. Özerklik düzeyini yükseltmek eksik bir izni tamamlamaz.
 
 Sizin adınıza çalışan bir ajanın yetki kaydında kendi işlem hakkınızı, kurum politikasını ve ajana devrettiğiniz izinleri birlikte görürsünüz. Şirket, şube, hesap ve kayıt kapsamını, geçerlilik süresini, tutar ve işlem limitlerini kontrol edebilirsiniz. Özerklik seviyesi, ayrıca gereken onay ve yetkiyi geri aldığınızda ne olacağı ayrı ayrı gösterilir. En dar sınır geçerlidir. Ajan sizin yetkinizi aşamaz.
 

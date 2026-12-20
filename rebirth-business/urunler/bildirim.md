@@ -38,9 +38,11 @@ Farklı şirketlerin bildirimlerini aynı listede görebilirsiniz. İki şirketi
 
 Aynı şekilde bir [Destek Masası](destek-masasi.md) bildirimini okumak talebi çözmez. Bir [Drive](ai-drive.md) paylaşımını açtığınızda ise dosyaya o anki erişim haklarınızla ulaşırsınız.
 
+AI tarafından hazırlanan bildirim özetinde [kaynak izinleri](../platform/rebirth-ai.md#bir-yanıtı-kimler-görebilir) alıcıya göre kontrol edilir. Korunan içerik konu satırına veya önizlemeye taşınmaz.
+
 ## Onaycı izinliyse
 
-[Toplu karar ekranında](../platform/deneyim.md#toplu-karar-ekranı) bir tahsilat listesi inceleme bekliyor. [Otomasyon hizmeti](../platform/hizmetler.md) onay görevini izler. Finans sorumlusu izinliyse [Yönetim Merkezi](yonetim.md) üzerinden verilen vekâletin tarihi, işlem kapsamı ve limiti kontrol edilir. Uygun vekil işi [İşlerim](../platform/deneyim.md#size-atanan-işler) listesinde görür. Bildirimi okusa veya kapatsa da karar bekleyen iş listede kalır.
+[Toplu karar ekranında](../platform/karar-ve-onay.md#toplu-karar-ekranı) bir tahsilat listesi inceleme bekliyor. [Otomasyon hizmeti](../platform/hizmetler.md) onay görevini izler. Finans sorumlusu izinliyse [Yönetim Merkezi](yonetim.md) üzerinden verilen vekâletin tarihi, işlem kapsamı ve limiti kontrol edilir. Uygun vekil işi [İşlerim](../platform/islerim.md) listesinde görür. Bildirimi okusa veya kapatsa da karar bekleyen iş listede kalır.
 
 <img src="gorseller/bildirim-onay-atama.svg" width="720" alt="Uygun vekil bulunamazsa yönetici onaycı atar. İş yeni onaycının listesine döner. Atama yapılmazsa süre politikası uygulanır.">
 

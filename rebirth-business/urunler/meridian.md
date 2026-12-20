@@ -42,6 +42,26 @@ Farklı klasörlerden sayfalar seçin ve bu seçime bir ad verin. **Kaydedilmiş
 
 Meridian, yetkileriniz kapsamında [CRM](crm.md) görüşmelerini, [AI Mail](ai-mail.md) yazışmalarını, kişileri ve bağlı araçlardaki belgeleri birlikte kullanır. Yanıttaki bir bulgudan dayandığı kayda geçebilir, kayıt tarihini ve ajanın hangi veriden hangi sonuca vardığını inceleyebilirsiniz.
 
+## Bir analizi saklamak ve paylaşmak
+
+[AI Asistan’da](../platform/ai-asistan.md) hazırladığınız satış karşılaştırmasını **Meridian’da devam et** ile Aralık yönetim raporuna taşıyın. Kaynaklar referanslarıyla gelir. Her bölümün hangi tarihe ve kayıtlara dayandığını görürsünüz.
+
+| İçerik | Ne zaman seçersiniz? | Kim görür? |
+|---|---|---|
+| Canlı referans | Toplantıda en güncel satışları izlerken | Sayfaya ve ilgili kaynağa erişebilenler, kendi kapsamlarında |
+| Anlık görüntü | 20 Aralık toplantısındaki rakamları tarihleriyle korurken | Başlangıçta yalnız siz. Paylaşıldığında yalnızca kaynak yetkisi olan okuyucular |
+| Yayımlanmış rapor | Yönetim kuruluna belirli bir sürümü sunarken | Onaylanmış raporun alıcıları, kaynak uygulamaya erişim kazanmadan |
+
+<img src="gorseller/meridian-yayin.svg" width="800" alt="Aralık raporunda canlı satış verisi, 20 Aralık tarihli görüntü ve onaylı kurul sürümü için farklı erişim koşulları.">
+
+Satış müdürü raporu açtığında satış grafiklerini ve yetkili olduğu yorumları görür. [Kaynak yetkileri](../platform/rebirth-ai.md#bir-yanıtı-kimler-görebilir) değiştiğinde eski analizler de yeniden değerlendirilir. Kapsamı daralan bir sonuç için **Yetkili olduğum verilerle yeniden analiz et** seçeneğini kullanabilirsiniz.
+
+### Kurul için bir sürüm yayımlayın
+
+Yayımlama bir veri dışa aktarımıdır. Kaynaklara erişimi ve yayımlama yetkisi bulunan kişi, paylaşılmasına izin verilen bilgileri seçer. Alıcıların göreceği sürümü önizler, görüntüleme ve indirme izinlerini ayrı belirler, gerekirse erişime süre koyar. Onaylanan sürüm korunur. Yayımlama işlemi [denetim kaydından](../platform/denetim.md) izlenir.
+
+Görüntüleme takibi varsa alıcı raporu açmadan önce bilgilendirilir. Kimlerin görüntülediğini yalnızca yetkili kişiler inceleyebilir. **Erişimi geri çekmek daha önce görülen bilgiyi veya indirilmiş kopyaları geri almaz.** Bu sınır yayımlama onayında gösterilir.
+
 ## Ajanlarla aynı masada karar alın
 
 Uzmanlıklarını, bakış açılarını ve kullanacakları yapay zekâ modellerini seçerek bir ekip kurun. Ajanlar ilk değerlendirmelerini birbirlerinin yanıtını görmeden hazırlar. Toplantıda itirazları dinler, yeni bilgi ekler ve seçenekleri yeniden değerlendirmelerini isteyebilirsiniz.

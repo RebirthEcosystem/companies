@@ -13,7 +13,7 @@
 | Bileşen | Rolü |
 |---|---|
 | Rebirth AI · Katman 2 | İzinli kaynakları, model seçimini, ajan araçlarını, kullanım bütçesini ve yetki kontrollerini uygulamalara sunar. |
-| [Rebirth AI Asistan](deneyim.md) · Katman 3 | Çalıştığınız ekranın bağlamıyla soru sormanızı, kanıtlara dönmenizi ve işlem önizlemesini açmanızı sağlar. |
+| [Rebirth AI Asistan](ai-asistan.md) · Katman 3 | Çalıştığınız ekranın bağlamıyla soru sormanızı, kanıtlara dönmenizi ve işlem önizlemesini açmanızı sağlar. |
 | [Rebirth Meridian](../urunler/meridian.md) · Bağımsız ürün | Sayfalar oluşturur, kaynakları ilişkilendirir, uzman ajanlarla görüşleri karşılaştırır ve kararlarınızı saklarsınız. |
 
 ERP’de yapay zekâdan yararlanmak için Meridian satın almanız gerekmez. Meridian’da kendi sayfalarınızla çalışmak için de ERP gerekmez. Bir uygulamaya erişmek, başka bir uygulamanın içeriğini kendiliğinden açmaz.
@@ -25,6 +25,16 @@ ERP’de yapay zekâdan yararlanmak için Meridian satın almanız gerekmez. Mer
 <img src="gorseller/ai-onay.svg" width="760" alt="Dış istemci önce salt okur. Yazma izni varsa onay sürecine girer. Dayanak değiştiğinde eski onay kullanılmaz.">
 
 Dış yapay zekâ istemcileri varsayılan olarak salt okunur çalışır. Açıkça izin verilen her yazma isteği ortak [Otomasyon hizmetinin](hizmetler.md) onay sürecinden geçer. Uygulama işlemi yapmadan önce yetkiyi, kaynağı ve onayın geçerliliğini yeniden denetler. Model bir e-posta taslağı hazırladığında ileti gönderilmiş sayılmaz.
+
+## Bir yanıtı kimler görebilir?
+
+Her AI çıktısı, dayandığı kaynaklarla ilişkisini korur. Bir sayfayı açtığınızda Rebirth her paragraf, tablo ve grafik için **bugünkü yetkilerinizi** kontrol eder. Önceki görevinizde oluşturduğunuz finansal analizler de bu kontrolden geçer.
+
+Satış ekibi satış adetlerini görebilir. Kârlılık yorumu hem satışa hem maliyete dayanıyorsa iki kaynağa da erişim gerekir. Birbirinden güvenle ayrılamayan içerik birlikte korunur. Gizli bölümlerin başlığı, sayısı, türü ve konumu gösterilmez. Gerektiğinde yalnızca genel bir kapsam uyarısı görürsünüz.
+
+Yönetici özeti ve sonuç paragrafı varsayılan olarak raporun bütün kaynaklarına dayanır. Gizli bir tutarın çıkarılabildiği toplamlar, oranlar ve yorumlar da korunur. **Yetkili olduğum verilerle yeniden analiz et** ayrı bir sonuç üretir. Kısmi toplamın hangi kayıtları ve dönemi kapsadığı açıkça yazılır. İlk rapor değişmez.
+
+Aynı kurallar arama önizlemelerinde, Home kartlarında, bildirim özetlerinde, Drive önizlemelerinde ve [Meridian](../urunler/meridian.md) sayfalarında uygulanır. Kaynak erişimi olmayan bir okuyucuya sonuç sunmak için ayrıca yetkili yayımlama gerekir.
 
 ## Kaynak ve kullanım sınırları
 

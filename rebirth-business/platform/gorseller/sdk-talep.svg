@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="414" viewBox="0 0 800 414" font-family="DejaVu Sans, sans-serif" role="img"><title>T-9042  ·  Hasarlı ürün bildirimi</title>
+<rect x="0" y="0" width="800" height="414" fill="#17191f" rx="18" stroke="none"/>
+<rect x="25" y="23" width="5" height="16" fill="#91caff" rx="2" stroke="none"/>
+<text x="40" y="37" font-size="14" font-weight="700" fill="#91caff" text-anchor="start">PLATFORM SDK / API    /    DESTEK MASASI</text>
+<text x="774" y="37" font-size="13" font-weight="700" fill="#bbc5d0" text-anchor="end">REBIRTH   /   BUSINESS</text>
+<text x="24" y="77" font-size="26" font-weight="700" fill="#fafbfc" text-anchor="start">T-9042  ·  Hasarlı ürün bildirimi</text>
+<rect x="24" y="101" width="752" height="53" fill="#183e43" rx="10" stroke="none"/>
+<text x="400" y="135" font-size="19" font-weight="700" fill="#86e3c4" text-anchor="middle">Destek Masası     →     Rebirth Platform SDK / API</text>
+<path d="M53 154 L53 351" stroke="#86e3c4" stroke-width="2"/>
+<path d="M53 205 L97 205" stroke="#86e3c4" stroke-width="2"/>
+<rect x="45" y="197" width="16" height="16" fill="#86e3c4" rx="8" stroke="none"/>
+<rect x="91" y="176" width="685" height="58" fill="#242931" rx="10" stroke="none"/>
+<text x="110" y="212" font-size="18" font-weight="700" fill="#91caff" text-anchor="start">Ortak deneyim</text>
+<text x="351" y="212" font-size="17" font-weight="400" fill="#fafbfc" text-anchor="start">İşlerim’de inceleme  ·  Home’da özet</text>
+<path d="M53 277 L97 277" stroke="#86e3c4" stroke-width="2"/>
+<rect x="45" y="269" width="16" height="16" fill="#86e3c4" rx="8" stroke="none"/>
+<rect x="91" y="248" width="685" height="58" fill="#242931" rx="10" stroke="none"/>
+<text x="110" y="284" font-size="18" font-weight="700" fill="#91caff" text-anchor="start">Ortak hizmetler</text>
+<text x="351" y="284" font-size="17" font-weight="400" fill="#fafbfc" text-anchor="start">Drive’da fotoğraf  ·  Aramada talep</text>
+<path d="M53 349 L97 349" stroke="#86e3c4" stroke-width="2"/>
+<rect x="45" y="341" width="16" height="16" fill="#86e3c4" rx="8" stroke="none"/>
+<rect x="91" y="320" width="685" height="58" fill="#242931" rx="10" stroke="none"/>
+<text x="110" y="356" font-size="18" font-weight="700" fill="#91caff" text-anchor="start">Sistem çekirdeği</text>
+<text x="351" y="356" font-size="17" font-weight="400" fill="#fafbfc" text-anchor="start">Şirket bağlamı  ·  Yetki  ·  Olaylar</text>
+</svg>

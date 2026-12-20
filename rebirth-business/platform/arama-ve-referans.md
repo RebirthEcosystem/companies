@@ -22,6 +22,8 @@ Faturadaki **İlişkili kayıtlar** bölümünden hangi siparişin faturaya dön
 
 Açık bir kayıttaki bağlantının hedefini görmeye yetkiniz yoksa yalnızca genel bir erişim uyarısı gösterilebilir. Hedefin kimliği, türü ve şirketi açıklanmaz. [Meridian](../urunler/meridian.md) seçtiğiniz ve erişebildiğiniz kaynakları birlikte yorumlayabilir.
 
+Arama önizlemesindeki [AI yorumları](rebirth-ai.md#bir-yanıtı-kimler-görebilir) da kaynakların güncel erişim sınırını taşır. Bir raporu bulmanız bütün bölümlerini açmaz.
+
 ## Geçmiş ve bulut kaynakları
 
 Arama geçmişiniz kişiseldir. Geçmişi kapatabilir veya silebilirsiniz. Denetim kapsamındaki işlemler ayrı kurallara tabidir. Bağlı profilde bulut uygulamalarını ortak aramaya katmak başlangıçta kapalıdır. Müşteri açarsa izinli kaynakların sonuçları sorgu sırasında bir araya gelir. Şirketin bütün kayıtlarını buluta taşımak gerekmez.

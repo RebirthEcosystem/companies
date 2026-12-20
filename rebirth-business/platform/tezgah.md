@@ -41,7 +41,7 @@ Satıştan satın almaya, finansa veya stoğa geçtiğinizde işlemler değişir
 | **Bekleyenler** | İskonto onayını inceleyin. | Onay bekleyen talebe bakın. |
 | **İzleme ve analiz** | Ürün kârlılığını izleyin. | Tedarikçi fiyatlarını karşılaştırın. |
 
-**Bekleyenler**, [İşlerim](deneyim.md#size-atanan-işler) listesinden bu alanda size atanan görevleri ve onayları gösterir. Satışta iskonto onayını burada görürsünüz. Dün yazmaya başladığınız teklif ise **açık ve yarım işler** arasında sizi bekler.
+**Bekleyenler**, [İşlerim](islerim.md) listesinden bu alanda size atanan görevleri ve onayları gösterir. Satışta iskonto onayını burada görürsünüz. Dün yazmaya başladığınız teklif ise **açık ve yarım işler** arasında sizi bekler.
 
 ## Yetki uyarısından incelemeye
 

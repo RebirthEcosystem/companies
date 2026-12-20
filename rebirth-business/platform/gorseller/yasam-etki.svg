@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="415" viewBox="0 0 800 415" font-family="DejaVu Sans, sans-serif" role="img"><title>Destek Masası kapanırsa kim etkilenir?</title>
+<rect x="0" y="0" width="800" height="415" fill="#17191f" rx="18" stroke="none"/>
+<rect x="25" y="23" width="5" height="16" fill="#ffcd82" rx="2" stroke="none"/>
+<text x="40" y="37" font-size="14" font-weight="700" fill="#ffcd82" text-anchor="start">UYGULAMA YAŞAM DÖNGÜSÜ    /    ETKİ ANALİZİ</text>
+<text x="774" y="37" font-size="13" font-weight="700" fill="#bbc5d0" text-anchor="end">REBIRTH   /   BUSINESS</text>
+<text x="24" y="77" font-size="26" font-weight="700" fill="#fafbfc" text-anchor="start">Destek Masası kapanırsa kim etkilenir?</text>
+<rect x="24" y="101" width="244" height="105" fill="#242931" rx="10" stroke="none"/>
+<text x="42" y="149" font-size="32" font-weight="700" fill="#91caff" text-anchor="start">14</text>
+<text x="42" y="182" font-size="17" font-weight="400" fill="#bbc5d0" text-anchor="start">Kullanıcı</text>
+<rect x="278" y="101" width="244" height="105" fill="#242931" rx="10" stroke="none"/>
+<text x="296" y="149" font-size="32" font-weight="700" fill="#ffcd82" text-anchor="start">286</text>
+<text x="296" y="182" font-size="17" font-weight="400" fill="#bbc5d0" text-anchor="start">Açık talep</text>
+<rect x="532" y="101" width="244" height="105" fill="#242931" rx="10" stroke="none"/>
+<text x="550" y="149" font-size="32" font-weight="700" fill="#86e3c4" text-anchor="start">8</text>
+<text x="550" y="182" font-size="17" font-weight="400" fill="#bbc5d0" text-anchor="start">Otomasyon</text>
+<rect x="24" y="216" width="244" height="105" fill="#242931" rx="10" stroke="none"/>
+<text x="42" y="264" font-size="32" font-weight="700" fill="#91caff" text-anchor="start">4</text>
+<text x="42" y="297" font-size="17" font-weight="400" fill="#bbc5d0" text-anchor="start">Bağlantı</text>
+<rect x="278" y="216" width="244" height="105" fill="#242931" rx="10" stroke="none"/>
+<text x="296" y="264" font-size="32" font-weight="700" fill="#ffcd82" text-anchor="start">3</text>
+<text x="296" y="297" font-size="17" font-weight="400" fill="#bbc5d0" text-anchor="start">Home kartı</text>
+<rect x="532" y="216" width="244" height="105" fill="#242931" rx="10" stroke="none"/>
+<text x="550" y="264" font-size="32" font-weight="700" fill="#86e3c4" text-anchor="start">1.245</text>
+<text x="550" y="297" font-size="17" font-weight="400" fill="#bbc5d0" text-anchor="start">Drive dosyası</text>
+<path d="M24 346 L776 346" stroke="#39434f" stroke-width="2"/>
+<text x="24" y="385" font-size="16" font-weight="400" fill="#fafbfc" text-anchor="start">Yalnızca yetkili olduğunuz kapsam gösterilir.</text>
+<text x="775" y="385" font-size="15" font-weight="700" fill="#ffcd82" text-anchor="end">Temsili veriler</text>
+</svg>

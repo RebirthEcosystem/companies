@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="407" viewBox="0 0 800 407" font-family="DejaVu Sans, sans-serif" role="img"><title>Açık siparişleri çıkarırsam ne değişir?</title>
+<rect x="0" y="0" width="800" height="407" fill="#17191f" rx="18" stroke="none"/>
+<rect x="25" y="23" width="5" height="16" fill="#ffcd82" rx="2" stroke="none"/>
+<text x="40" y="37" font-size="14" font-weight="700" fill="#ffcd82" text-anchor="start">KARAR VE ONAY    /    SATIN ALMA</text>
+<text x="774" y="37" font-size="13" font-weight="700" fill="#bbc5d0" text-anchor="end">REBIRTH   /   BUSINESS</text>
+<text x="24" y="77" font-size="26" font-weight="700" fill="#fafbfc" text-anchor="start">Açık siparişleri çıkarırsam ne değişir?</text>
+<rect x="24" y="101" width="752" height="190" fill="#242931" rx="10" stroke="none"/>
+<text x="46" y="140" font-size="18" font-weight="700" fill="#fafbfc" text-anchor="start">31 kalem   ·   İlk seçim</text>
+<text x="752" y="140" font-size="22" font-weight="700" fill="#bbc5d0" text-anchor="end">1.250.000 TL</text>
+<rect x="46" y="156" width="705" height="14" fill="#39434f" rx="6" stroke="none"/>
+<rect x="46" y="156" width="705" height="14" fill="#bbc5d0" rx="6" stroke="none"/>
+<text x="46" y="226" font-size="18" font-weight="700" fill="#fafbfc" text-anchor="start">28 kalem   ·   Yeni seçim</text>
+<text x="752" y="226" font-size="22" font-weight="700" fill="#86e3c4" text-anchor="end">1.085.000 TL</text>
+<rect x="46" y="242" width="705" height="14" fill="#39434f" rx="6" stroke="none"/>
+<rect x="46" y="242" width="612" height="14" fill="#86e3c4" rx="6" stroke="none"/>
+<text x="26" y="333" font-size="17" font-weight="400" fill="#bbc5d0" text-anchor="start">3 kalem çıkarıldı</text>
+<text x="774" y="333" font-size="20" font-weight="700" fill="#86e3c4" text-anchor="end">165.000 TL daha az</text>
+<rect x="25" y="355" width="119" height="30" fill="#17191f" rx="7" stroke="#ffcd82"/>
+<text x="84.5" y="375" font-size="14" font-weight="700" fill="#ffcd82" text-anchor="middle">Önizleme</text>
+<text x="162" y="376" font-size="16" font-weight="400" fill="#fafbfc" text-anchor="start">Sipariş verilmedi. Stok ve belge numaraları değişmedi.</text>
+</svg>

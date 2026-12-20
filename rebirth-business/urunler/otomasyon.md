@@ -92,7 +92,7 @@ Akışı kurarken üç soruyu yanıtlayın. **Ne gönderilecek? Kime? Ne zaman?*
 
 ## Toplu karar ekranı
 
-Otomasyon, tahsilat akışındaki önerileri [ortak toplu karar ekranına](../platform/deneyim.md#toplu-karar-ekranı) getirir. Satın alma taleplerini ERP’de incelerken de aynı ekranı kullanabilirsiniz.
+Otomasyon, tahsilat akışındaki önerileri [ortak toplu karar ekranına](../platform/karar-ve-onay.md#toplu-karar-ekranı) getirir. Satın alma taleplerini ERP’de incelerken de aynı ekranı kullanabilirsiniz.
 
 Pazartesi sabahı ajan 248 müşterinin açık bakiyelerini ve yazışmalarını inceler. **37 müşteriye hatırlatma önerir.** Ödeme sözü bulunan 12 müşteriyi bekletir, açık itirazı olan 8 müşteriyi incelemeye ayırır. Kalan 191 müşteri için işlem gerekmez.
 
@@ -126,7 +126,7 @@ Bir faturanın vadesi geçtiğinde önce açık bakiyeyi ve müşterinin itirazl
 
 ### Onaycı yoksa ne olur?
 
-[Otomasyon hizmeti](../platform/hizmetler.md) işi yetkili onaycıya atar. Onaycı işi [İşlerim](../platform/deneyim.md#size-atanan-işler) listesinde görür. [Bildirim Merkezi](bildirim.md) atamayı haber verir. Onaycı uygun değilse vekâletin süresi, kapsamı ve işlem limiti kontrol edilir. Uygun vekil yoksa yöneticiye atama bildirimi gider. Atanan yetkili kişi aynı işi inceler. Atama veya karar zamanında gelmezse tanımlı süre politikası uygulanır. **Sürenin dolması onay sayılmaz.**
+[Otomasyon hizmeti](../platform/hizmetler.md) işi yetkili onaycıya atar. Onaycı işi [İşlerim](../platform/islerim.md) listesinde görür. [Bildirim Merkezi](bildirim.md) atamayı haber verir. Onaycı uygun değilse vekâletin süresi, kapsamı ve işlem limiti kontrol edilir. Uygun vekil yoksa yöneticiye atama bildirimi gider. Atanan yetkili kişi aynı işi inceler. Atama veya karar zamanında gelmezse tanımlı süre politikası uygulanır. **Sürenin dolması onay sayılmaz.**
 
 ### Onaydan sonra koşullar değişirse
 

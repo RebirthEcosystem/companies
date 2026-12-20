@@ -4,7 +4,7 @@
 
 20 Aralık 2026 · [Rebirth Business](../README.md) · [Katman 1 · Sistem çekirdeği](cekirdek.md)
 
-Mobilya A.Ş. satış ekibi bir otel için İngilizce teklif hazırlıyor. İstenen iskonto satış temsilcisinin sınırını aştığı için ERP onay istiyor. Satış müdürü [İşlerim](deneyim.md#size-atanan-işler) üzerinden teklifi inceliyor. Onay geldiğinde ERP kararı uyguluyor. Temsilci belgeyi önizliyor, alıcıyı doğruluyor ve gönderimi başlatıyor.
+Mobilya A.Ş. satış ekibi bir otel için İngilizce teklif hazırlıyor. İstenen iskonto satış temsilcisinin sınırını aştığı için ERP onay istiyor. Satış müdürü [İşlerim](islerim.md) üzerinden teklifi inceliyor. Onay geldiğinde ERP kararı uyguluyor. Temsilci belgeyi önizliyor, alıcıyı doğruluyor ve gönderimi başlatıyor.
 
 <img src="gorseller/hizmetler-haritasi.svg" width="760" alt="ERP iskonto kararını uygular. Otomasyon hizmeti onayı izler ve Bildirim Merkezi müdüre haber verir. Çıktı Merkezi ve Yerelleştirme teklifi hazırlar. Drive dosyayı saklar, İletişim Merkezi yetkili gönderimi yapar. Denetim bu adımları ilişkilendirir.">
 
@@ -24,7 +24,7 @@ Ayar yönetimi, etkilenen iş kayıtlarını okuma yetkisi vermez. Bir teklifin 
 
 ## Onay ve teslim nasıl izlenir?
 
-**Otomasyon hizmeti (kural ve onay altyapısı)** — Uygulamalar, insanlar ve ajanlar aynı onay altyapısını kullanır. Hizmet, sistemin oluşturduğu onay, inceleme ve devir görevlerinde atamayı, vekâleti, süreyi ve sonucu tek kayıtta izler. [İşlerim](deneyim.md#size-atanan-işler), Home ve Tezgâh aynı kararı gösterir. İskonto sınırını ERP belirler ve kararı teklife ERP uygular.
+**Otomasyon hizmeti (kural ve onay altyapısı)** — Uygulamalar, insanlar ve ajanlar aynı onay altyapısını kullanır. Hizmet, sistemin oluşturduğu onay, inceleme ve devir görevlerinde atamayı, vekâleti, süreyi ve sonucu tek kayıtta izler. [İşlerim](islerim.md), Home ve Tezgâh aynı kararı gösterir. İskonto sınırını ERP belirler ve kararı teklife ERP uygular.
 
 [Rebirth Otomasyon](../urunler/otomasyon.md) ile işletmenize özel kurallar ve akışlar tasarlarsınız. Uygulamaların standart onayları için bu ürünü ayrıca satın almanız gerekmez. [Çekirdekteki zamanlayıcı ve iş kuyruğu](olay-ve-isleme-altyapisi.md) hem uygulamaların hem de özel akışların arka plan işlerini yürütür.
 

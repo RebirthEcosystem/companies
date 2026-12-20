@@ -44,7 +44,7 @@ E-postada açıklama ve dosya eki kullanabilir, SMS’te kısa bir servis bilgis
 
 Kargo kaydı oluştuğunda sipariş sahibine takip numarasını ileten kuralı düşünün. Alıcı, gönderici hesap, zaman ve onaylı şablon önceden belirlenmişse yetkili kural gönderimi otomatik başlatabilir.
 
-Aynı şablonun kime gönderileceğine ajan yazışmaları yorumlayarak karar veriyorsa alıcılar önce [toplu karar ekranında](../platform/deneyim.md#toplu-karar-ekranı) incelenir. Ajan dış iletiyi yazdığında da insan onayı gerekir. İletişim Merkezi, yalnızca onay kapsamındaki iletileri yetkili hesaptan gönderir. Alıcı, içerik, ek, hesap, kapsam, dayanak veya yetki değiştiğinde eski onay kullanılamaz.
+Aynı şablonun kime gönderileceğine ajan yazışmaları yorumlayarak karar veriyorsa alıcılar önce [toplu karar ekranında](../platform/karar-ve-onay.md#toplu-karar-ekranı) incelenir. Ajan dış iletiyi yazdığında da insan onayı gerekir. İletişim Merkezi, yalnızca onay kapsamındaki iletileri yetkili hesaptan gönderir. Alıcı, içerik, ek, hesap, kapsam, dayanak veya yetki değiştiğinde eski onay kullanılamaz.
 
 ## Teslimat geçmişi
 

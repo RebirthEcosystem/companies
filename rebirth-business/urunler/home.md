@@ -30,9 +30,11 @@ Mobilya A.Ş. bu ay 180.000 TL, Tasarım A.Ş. ise 120.000 TL satış yaptı. Ho
 
 <img src="gorseller/home-sirket.svg" width="720" alt="Home iki şirketin toplam 300.000 TL satışını gösteriyor. Tasarım A.Ş. satırı yalnızca o şirketin satışlarına açılıyor.">
 
+Bir karttaki AI özeti ve toplamlar [güncel kaynak yetkilerinize](../platform/rebirth-ai.md#bir-yanıtı-kimler-görebilir) göre görünür. Kısmi toplamda kapsanan şirketler ve dönem belirtilir.
+
 ## Pazartesi sabahı 37 öneri, tek inceleme
 
-**Bekleyen işlerim**, [İşlerim](../platform/deneyim.md#size-atanan-işler) listesindeki görev ve onaylarınızı özetler. [Tahsilat hatırlatmaları](otomasyon.md#toplu-karar-ekranı) kartını açın. [Toplu karar ekranında](../platform/deneyim.md#toplu-karar-ekranı) ajan önerilerini, ödeme sözlerini ve itirazları inceleyin. Kartı açmak hiçbir iletiyi göndermez. Hangi gönderimleri onaylayacağınızı önizlemede siz seçersiniz.
+**Bekleyen işlerim**, [İşlerim](../platform/islerim.md) listesindeki görev ve onaylarınızı özetler. [Tahsilat hatırlatmaları](otomasyon.md#toplu-karar-ekranı) kartını açın. [Toplu karar ekranında](../platform/karar-ve-onay.md#toplu-karar-ekranı) ajan önerilerini, ödeme sözlerini ve itirazları inceleyin. Kartı açmak hiçbir iletiyi göndermez. Hangi gönderimleri onaylayacağınızı önizlemede siz seçersiniz.
 
 ## Açılış ekranını siz seçin
 

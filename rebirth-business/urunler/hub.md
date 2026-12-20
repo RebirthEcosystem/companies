@@ -4,7 +4,7 @@
 
 20 Aralık 2026 · [Ortak çalışma deneyimi](../platform/deneyim.md)
 
-Rebirth Hub, yetkili olduğunuz uygulamaları bir araya getiren geçiş menüsüdür. Çalıştığınız belgeyi kapatmadan başka bir uygulamayı açar, işiniz bittiğinde belgenize dönersiniz. Hub için ayrı lisans gerekmez.
+Rebirth Hub, [ortak çalışma ortamının](../platform/deneyim.md) uygulamalar arası geçiş menüsüdür. Yalnızca yetkili olduğunuz uygulamaları gösterir. Çalıştığınız belgeyi kapatmadan başka bir uygulamayı açar, işiniz bittiğinde belgenize dönersiniz. Hub için ayrı lisans gerekmez.
 
 <img src="gorseller/hub-gecis.svg" width="720" alt="ERP’de T-826 teklifi açıkken Hub’dan AI Drive seçiliyor. Çalışma şirketi, arama, bildirimler ve hesap menüsü üst çubukta ayrı duruyor.">
 
@@ -12,7 +12,7 @@ Rebirth Hub, yetkili olduğunuz uygulamaları bir araya getiren geçiş menüsü
 
 Deniz Otelcilik için teklif hazırlarken müşteri M2 sandalyenin ölçülerini soruyor. Hub’dan [Drive](ai-drive.md) uygulamasını açın, ürün belgesini inceleyin ve [ERP](erp.md) teklifine geri dönün. Açık oturumda teklifiniz ve üzerinde çalıştığınız satır sizi bekler.
 
-[Rebirth Login](login.md) geçerli oturumunuzu uygulamalar arasında korur. Hub hangi uygulamaya geçeceğinizi seçmenizi sağlar. [Tezgâh](../platform/tezgah.md) açık pencerelerinizi ve çalışma düzeninizi korur. Teklifin taslak olarak kaydedilmesini ERP yönetir. Size atanan iskonto onayını [İşlerim](../platform/deneyim.md#size-atanan-işler) listesinde bulursunuz.
+[Rebirth Login](login.md) geçerli oturumunuzu uygulamalar arasında korur. Hub hangi uygulamaya geçeceğinizi seçmenizi sağlar. [Tezgâh](../platform/tezgah.md) açık pencerelerinizi ve çalışma düzeninizi korur. Teklifin taslak olarak kaydedilmesini ERP yönetir. Size atanan iskonto onayını [İşlerim](../platform/islerim.md) listesinde bulursunuz.
 
 ## Üst çubukta hangi işlemi nereden yaparsınız?
 

@@ -59,7 +59,7 @@ Bağlı düğümde banka bağlantısı üzerinden bir ödeme talimatı gönderdi
 
 <img src="gorseller/olay-banka.svg" width="760" alt="Banka durum sorgusu sunuyorsa yalnızca mevcut talimat okunur. Kesin sonuç kaydedilir. Sorgu yoksa veya sonuç belirsizse iş yetkili kişiye gider.">
 
-Banka destekliyorsa Rebirth ilk talimatın referansıyla **yalnızca durumunu sorgular**. Kesin yanıtı işlem geçmişine kaydeder. Banka sorgu sunmuyorsa veya sorguya rağmen sonuç belirsiz kalıyorsa yetkili kişinin [İşlerim](deneyim.md#size-atanan-işler) listesine inceleme görevi düşer. Yetkili kişi talimatı, tutarı ve eldeki son bilgiyi birlikte inceler. İnceleme görevini açmak ödeme başlatmaz.
+Banka destekliyorsa Rebirth ilk talimatın referansıyla **yalnızca durumunu sorgular**. Kesin yanıtı işlem geçmişine kaydeder. Banka sorgu sunmuyorsa veya sorguya rağmen sonuç belirsiz kalıyorsa yetkili kişinin [İşlerim](islerim.md) listesine inceleme görevi düşer. Yetkili kişi talimatı, tutarı ve eldeki son bilgiyi birlikte inceler. İnceleme görevini açmak ödeme başlatmaz.
 
 ## Kapalı ağda 50.000 ürün
 

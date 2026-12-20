@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 932" width="1160" height="932" role="img"><title>Rebirth Business · Ekosistem haritası</title>
-<rect x="0" y="0" width="1160" height="932" rx="18" fill="#0f1216"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 1000" width="1160" height="1000" role="img" font-family="DejaVu Sans, sans-serif"><title>Rebirth Business · Ekosistem haritası</title>
+<rect x="0" y="0" width="1160" height="1000" rx="18" fill="#0f1216"/>
 <rect x="27" y="24" width="6" height="30" rx="2" fill="#d81e2c"/>
 <text x="45" y="48" font-size="29" fill="#F5F6F8" font-weight="700" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Rebirth Business</text>
 <text x="292" y="47" font-size="23" fill="#c3c9d1" font-weight="400" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Ekosistem haritası</text>
@@ -43,7 +43,8 @@
 <text x="978.3333333333333" y="358" font-size="19" fill="#fff" font-weight="700" text-anchor="middle" font-family="IBM Plex Sans,Arial,sans-serif">Pazarlama ve Sadakat</text>
 <rect x="26" y="410" width="761" height="105" rx="12" fill="#1b2129"/>
 <text x="44" y="444" font-size="22" fill="#f1b956" font-weight="700" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">3   Ortak deneyim</text>
-<text x="44" y="486" font-size="20" fill="#F5F6F8" font-weight="400" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Home · Hub · Tezgâh · İşlerim · Toplu karar · Store · Bağlantılarım · Tasarım sistemi</text>
+<text x="44" y="473" font-size="18" font-weight="400" fill="#fafbfc" text-anchor="start">Home · Hub · Tezgâh · İşlerim · Yönetim Merkezi · Store · Bağlantılarım</text>
+<text x="44" y="500" font-size="18" font-weight="400" fill="#fafbfc" text-anchor="start">Karar ve Onay · Tasarım Sistemi · Uygulama Yaşam Döngüsü</text>
 <rect x="26" y="526" width="761" height="149" rx="12" fill="#1b2129"/>
 <text x="44" y="558" font-size="22" fill="#f1b956" font-weight="700" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">2   Ortak hizmetler</text>
 <text x="44" y="594" font-size="19" fill="#F5F6F8" font-weight="400" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Drive   ·   Çıktı   ·   Yönetim   ·   Yapılandırma   ·   Bildirim   ·   İletişim</text>
@@ -61,11 +62,14 @@
 <rect x="26" y="687" width="1108" height="57" rx="12" fill="#1b2129"/>
 <text x="44" y="723" font-size="21" fill="#f1b956" font-weight="700" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">1   Sistem çekirdeği</text>
 <text x="329" y="723" font-size="20" fill="#F5F6F8" font-weight="400" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Hesap, üyelik, şirket, yetki, bağlam, olaylar, iş kuyruğu, gizli anahtarlar, sağlık</text>
-<rect x="26" y="755" width="1108" height="57" rx="12" fill="#1b2129"/>
-<text x="44" y="791" font-size="21" fill="#f1b956" font-weight="700" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Çatı   Merkezi hizmetler</text>
-<text x="329" y="791" font-size="20" fill="#F5F6F8" font-weight="400" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Merkez Paneli   ·   KontrolSoft Lisans Sistemi   ·   Rebirth Status</text>
-<text x="42" y="852" font-size="18" fill="#c3c9d1" font-weight="700" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Bağımlılık kararı açık</text>
-<text x="329" y="852" font-size="19" fill="#F5F6F8" font-weight="400" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">WORK   ·   CRM   ·   HR   ·   LMS</text>
-<text x="42" y="892" font-size="18" fill="#c3c9d1" font-weight="700" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Sonraki fikirler</text>
-<text x="329" y="892" font-size="19" fill="#F5F6F8" font-weight="400" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Servis Yönetimi  /  ertelendi   ·   C2C Pazaryeri  /  uzun vadeli</text>
+<rect x="26" y="755" width="1108" height="57" fill="#183e43" rx="10" stroke="none"/>
+<text x="44" y="791" font-size="21" font-weight="700" fill="#86e3c4" text-anchor="start">Platform SDK / API</text>
+<text x="329" y="791" font-size="20" font-weight="400" fill="#fafbfc" text-anchor="start">Uygulamaları deneyime, hizmetlere ve çekirdeğe bağlar.</text>
+<rect x="26" y="823" width="1108" height="57" rx="12" fill="#1b2129"/>
+<text x="44" y="859" font-size="21" fill="#f1b956" font-weight="700" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Çatı   Merkezi hizmetler</text>
+<text x="329" y="859" font-size="20" fill="#F5F6F8" font-weight="400" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Merkez Paneli   ·   KontrolSoft Lisans Sistemi   ·   Rebirth Status</text>
+<text x="42" y="920" font-size="18" fill="#c3c9d1" font-weight="700" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Bağımlılık kararı açık</text>
+<text x="329" y="920" font-size="19" fill="#F5F6F8" font-weight="400" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">WORK   ·   CRM   ·   HR   ·   LMS</text>
+<text x="42" y="960" font-size="18" fill="#c3c9d1" font-weight="700" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Sonraki fikirler</text>
+<text x="329" y="960" font-size="19" fill="#F5F6F8" font-weight="400" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Servis Yönetimi  /  ertelendi   ·   C2C Pazaryeri  /  uzun vadeli</text>
 </svg>

@@ -24,6 +24,6 @@ C0 kapsamındaki okuma, rapor, dışa aktarma ve yedekleme olanakları kullanıc
 
 ## Edinilebilir uygulamalar
 
-[Ortak aramada](arama-ve-referans.md) önce çalışabildiğiniz kayıt ve uygulamalar gelir. Store’da edinilebilen uygulamalar altta ayrı bir bölümde görünür. Satın alma yetkiniz yoksa kuruluş politikası izin verdiğinde yöneticinize talep gönderebilirsiniz.
+[Ortak aramada](arama-ve-referans.md) önce çalışabildiğiniz kayıt ve uygulamalar gelir. Store’da edinilebilen uygulamalar altta ayrı bir bölümde görünür. Kuruluş politikası izin verdiğinde [iki ayrı talep yolu](uygulama-yasam-dongusu.md) kullanırsınız. Mevcut hak için erişim isteğiniz yetkili şirket yöneticisine, yeni uygulama veya kapasite için satın alma isteğiniz Çatı’daki ticari yetkiliye gider.
 
 [Şirket ve çalışma bağlamı](sirket-yapisi-ve-calisma-baglami.md) · [Ürün haritası](../README.md)
