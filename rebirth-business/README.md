@@ -18,7 +18,7 @@ Bir kişi AI Mail ve Contacts ile başlayabilir. İş kurduğunda web sitesini C
 | Katman | Kullanıcının sorusu | Aç |
 |---|---|---|
 | [Çatı](platform/cati.md) | Kurum hangi hakları edindi? | Lisans, paket, sözleşme ve bayi |
-| [1 · Çekirdek](platform/cekirdek.md) | Kim, hangi şirkette ne yapabilir? | Rebirth Hesabı, üyelik, yetki ve çalışma bağlamı |
+| [1 · Çekirdek](platform/cekirdek.md) | Kim, hangi şirkette ne yapabilir? | [Rebirth Hesabı](urunler/hesap.md), üyelik, yetki ve çalışma bağlamı |
 | [2 · Hizmetler](platform/hizmetler.md) | Uygulamalar neyi paylaşır? | [Bildirim](urunler/bildirim.md) · [İletişim](urunler/iletisim.md) · [Otomasyon](urunler/otomasyon.md) · [Drive](urunler/ai-drive.md) · [Çıktı Merkezi](urunler/cikti.md) · [Entegrasyon](urunler/entegrasyon.md) · [Veri Entegrasyon Stüdyosu](urunler/veri-entegrasyon-studyosu.md) |
 | [3 · Deneyim](platform/deneyim.md) | Nereye giderim, ne ekleyebilirim? | [Home](urunler/home.md) · [Hub](urunler/hub.md) · [Store](urunler/store.md) · [Tezgâh](platform/tezgah.md) · [Bağlantılarım](urunler/baglantilarim.md) |
 | 4a · Temel uygulamalar | Kendi başıma nasıl başlarım? | [Rebirth AI Identity](urunler/ai-identity.md) · [Rebirth AI Mail](urunler/ai-mail.md) · [Rebirth AI Contacts](urunler/ai-contacts.md) · [Rebirth AI Drive](urunler/ai-drive.md) |
@@ -72,7 +72,7 @@ Kendi arayüzü olması, ayrı lisanslanması ve başka uygulama olmadan çalı�
 
 | Bileşen | Ne işe yarar? |
 |---|---|
-| **Rebirth Hesabı** | Kişinin ekosistemdeki küresel kimliğidir. Şirkete bağlı olmadan da var olabilir. |
+| **[Rebirth Hesabı](urunler/hesap.md)** | Her şirket kullanıcısı bir hesaba bağlıdır. Rebirth Hesabı şirket üyeliği olmadan da kullanılabilir. Kapalı ağda yerel hesap kullanılır. |
 | **Hesap türleri** | Kişisel hesabı kişi, yönetilen hesabı kurum yönetir. Yerel hesap müşteri düğümünde kullanılır. |
 | **Üyelik ve yetki** | Kişinin şirketle ilişkisini, rollerini ve şirket içinde yapabileceği işlemleri düğümde tutar. |
 | **Tenant ve şirket** | Holding, şirket ve şube yapısını ve verilerin şirketler arasında ayrılmasını sağlar. |

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="422" viewBox="0 0 760 422" font-family="Inter, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="422" rx="20" fill="#1c1c1f" stroke="none"/>
+<g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M10 12h4"/><path d="M10 8h4"/><path d="M14 21v-3a2 2 0 0 0-4 0v3"/><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"/><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/></g>
+<text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Şirketlerim</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Rebirth Hesabı    /    Deniz Yılmaz</text>
+<path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="29" y="104" font-size="21" font-weight="700" fill="#fafafa" text-anchor="start">Nerede çalışacaksınız?</text>
+<rect x="24" y="128" width="712" height="85" rx="10" fill="#28282d" stroke="#8be0be"/>
+<rect x="43" y="147" width="46" height="46" rx="10" fill="#343439" stroke="none"/>
+<g transform="translate(54 158) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M10 12h4"/><path d="M10 8h4"/><path d="M14 21v-3a2 2 0 0 0-4 0v3"/><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"/><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/></g>
+<text x="105" y="164" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Mobilya A.Ş.</text>
+<text x="105" y="189" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">ERP   /   Antalya   /   Satış</text>
+<rect x="582" y="155" width="129" height="30" rx="15" fill="#303036" stroke="none"/>
+<text x="646.5" y="175" font-size="14" font-weight="700" fill="#8be0be" text-anchor="middle">Seçili</text>
+<rect x="24" y="227" width="712" height="85" rx="10" fill="#28282d" stroke="#404045"/>
+<rect x="43" y="246" width="46" height="46" rx="10" fill="#343439" stroke="none"/>
+<g transform="translate(54 257) scale(1.0)" fill="none" stroke="#cfb1ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M10 12h4"/><path d="M10 8h4"/><path d="M14 21v-3a2 2 0 0 0-4 0v3"/><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"/><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/></g>
+<text x="105" y="263" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Kuzey Yazılım</text>
+<text x="105" y="288" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">Destek Masası   /   Teknik destek</text>
+<rect x="582" y="254" width="129" height="30" rx="15" fill="#303036" stroke="none"/>
+<text x="646.5" y="274" font-size="14" font-weight="700" fill="#cfb1ff" text-anchor="middle">Geçiş yap</text>
+<rect x="24" y="341" width="712" height="57" rx="10" fill="#24322f" stroke="none"/>
+<g transform="translate(42 358) scale(0.875)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></g>
+<text x="78" y="376" font-size="16" font-weight="700" fill="#8be0be" text-anchor="start">Her işlem seçili şirketin yetkileriyle gerçekleşir.</text></svg>

@@ -2,7 +2,7 @@
 
 20 Aralık 2026 · Kısa tanıtımdan
 
-**Rebirth Hesabı** — Kişinin ekosistemdeki küresel kimliğidir; şirkete bağlı olmadan da var olabilir.
+**[Rebirth Hesabı](../urunler/hesap.md)** — Her şirket kullanıcısı bir hesaba bağlıdır. Rebirth Hesabı şirket üyeliği olmadan da kullanılabilir. Kapalı ağda yerel hesap kullanılır.
 
 **Hesap türleri** — Kişisel hesap (sahibi kişidir), yönetilen hesap (şirket alan adını doğrular ve hesapları yönetir) ve kapalı ağdaki yerel hesap.
 
