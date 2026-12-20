@@ -49,7 +49,7 @@ Mobilya A.Ş. her gece banka hareketlerini ERP’ye alır. Muhasebe ekibinin bil
 
 Bir SMS anahtarını yenileyeceksiniz. Aynı bağlantı üzerinden 37 tahsilat hatırlatması ve 12 destek mesajı bekliyor. Dört otomasyon akışı da bu bağlantıyı kullanıyor. Güvenlik uyarıları için kritik kanal olduğunu yenilemeden önce görüyorsunuz.
 
-<img src="gorseller/anahtar-etki.svg" width="760" alt="Örnek Netgsm bağlantısında 49 bekleyen SMS, dört etkin akış ve kritik güvenlik bildirimleri ayrı gösteriliyor.">
+<img src="gorseller/anahtar-etki.svg" width="760" alt="Örnek SMS bağlantısında 49 bekleyen SMS, dört etkin akış ve kritik güvenlik bildirimleri ayrı gösteriliyor.">
 
 **Şirket sahibi dahil hiçbir kullanıcı kaydedilmiş teknik sırrı yönetim ekranından yeniden okuyamaz veya kopyalayamaz.** Yetkili yönetici ne zaman kullanıldığını, son sınamanın sonucunu ve etkilenen hizmetleri görebilir. İşlem geçmişi kimin hangi bağlantıda ne yaptığını gösterir. Anahtarın açık değeri olaylara, hata mesajlarına ve denetim kayıtlarına yazılmaz.
 
