@@ -34,6 +34,16 @@ Her müşterinin veri alanı ayrıdır. Şirket kayıtları kendi sınırlarınd
 
 [Birden çok şirketi görüntüleyebilirsiniz](sirket-yapisi-ve-calisma-baglami.md). Yeni kurumsal kayıt çalışma şirketinizde başlar. Var olan bir kaydı açtığınızda işlem o kaydın şirketinde doğrulanır. Çalışma şirketiniz değişmez. [Arama](arama-ve-referans.md) ve [yapay zekâ özetleri](rebirth-ai.md) aynı izin sınırlarını uygular.
 
+## Tek karttaki bilgiler nereden gelir?
+
+Kurumsal kişi kayıtları müşterinin kendi düğümünde, ait oldukları şirketin veri alanında tutulur. [AI Contacts](../urunler/ai-contacts.md) kartını açtığınızda her kaynak uygulama oturumunuzu ve ilgili şirketteki güncel yetkinizi denetler. Uygulama, gösterebileceği özeti kendi ortamında hazırlar. Cihazınız bu sonuçları aynı kişiye ait ayrı ilişkiler halinde gösterir.
+
+<img src="gorseller/contacts-ortak-cihaz.svg" width="800" alt="Kişisel not, KontrolSoft teklifi ve RIV7 teslim tarihi ayrı izinlerle cihazdaki Ahmet kartında görüntülenir.">
+
+ERP bakiyesi ve destek geçmişi kaynakta kalır. Kartı görüntülemek ticari içeriği Rebirth Bulutu’na göndermez. Şirketin çevrimdışı kullanım izni yalnızca belirlediği alanları ve süreyi kapsar. Bir kaynağa ulaşılamadığında diğer izinli bilgiler kullanılabilir.
+
+Kişisel rehberle şirket arasında bilgi aktarmak için kaynak, hedef ve alanları açıkça seçersiniz. Aktarım her iki tarafın izinlerine bağlıdır. Kişileri eşlemek, kart açmak veya ortak bir e-posta adresi bulmak aktarım başlatmaz.
+
 ## Rehbere eklemek ne sağlar?
 
 Selin’e teklif göndermek için onun adına [Rebirth Hesabı](../urunler/hesap.md) açmanız gerekmez. Bir kişiyle eşleşmek oturum, üyelik, portal erişimi veya imza yetkisi sağlamaz. Çalışanların üyelik ve rollerini [Yönetim Merkezi](../urunler/yonetim.md) yönetir. [AI Identity](../urunler/ai-identity.md) hesap sırlarını kasada korur. Kişi kartında yalnızca paylaşma yetkiniz olan iletişim bilgileri yer alır.

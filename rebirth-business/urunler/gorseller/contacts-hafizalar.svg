@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="426" viewBox="0 0 800 426" role="img" font-family="DejaVu Sans, sans-serif"><title>Tek insan, birden fazla ilişki hafızası</title>
+<rect x="0" y="0" width="800" height="426" rx="18" fill="#15191f"/>
+<rect x="25" y="23" width="8" height="16" rx="3" fill="#86e3c4"/>
+<text x="44" y="36" font-size="14" font-weight="700" fill="#86e3c4" text-anchor="start">AI Contacts   /   Kişi kartı</text>
+<text x="775" y="36" font-size="13" font-weight="400" fill="#c0cbd8" text-anchor="end">Temsili örnek</text>
+<text x="25" y="76" font-size="25" font-weight="700" fill="#f7fafc" text-anchor="start">Tek insan, birden fazla ilişki hafızası</text>
+<circle cx="60" cy="135" r="32" fill="#303a48"/>
+<text x="60" y="142" font-size="20" font-weight="700" fill="#86e3c4" text-anchor="middle">AD</text>
+<text x="110" y="132" font-size="21" font-weight="700" fill="#f7fafc" text-anchor="start">Ahmet Demir</text>
+<text x="110" y="158" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Görmek istediğiniz ilişkiyi seçin</text>
+<rect x="24" y="198" width="242" height="163" rx="12" fill="#212832"/>
+<text x="40" y="227" font-size="17" font-weight="700" fill="#86e3c4" text-anchor="start">Kişisel</text>
+<text x="40" y="260" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">Arkadaşım</text>
+<text x="40" y="286" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Pazar kahvaltısı</text>
+<rect x="40" y="310" width="209" height="1" rx="12" fill="#425063"/>
+<text x="40" y="341" font-size="15" font-weight="700" fill="#86e3c4" text-anchor="start">Yalnızca ben</text>
+<rect x="278" y="198" width="242" height="163" rx="12" fill="#212832"/>
+<text x="294" y="227" font-size="17" font-weight="700" fill="#91caff" text-anchor="start">KontrolSoft</text>
+<text x="294" y="260" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">Müşteri</text>
+<text x="294" y="286" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Lisans yenileme</text>
+<rect x="294" y="310" width="209" height="1" rx="12" fill="#425063"/>
+<text x="294" y="341" font-size="15" font-weight="700" fill="#91caff" text-anchor="start">Yetkili satış ekibi</text>
+<rect x="532" y="198" width="242" height="163" rx="12" fill="#212832"/>
+<text x="548" y="227" font-size="17" font-weight="700" fill="#ffcd82" text-anchor="start">RIV7</text>
+<text x="548" y="260" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">Tedarikçi</text>
+<text x="548" y="286" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Kablo teslimi</text>
+<rect x="548" y="310" width="209" height="1" rx="12" fill="#425063"/>
+<text x="548" y="341" font-size="15" font-weight="700" fill="#ffcd82" text-anchor="start">Yetkili proje ekibi</text>
+<text x="26" y="405" font-size="16" font-weight="700" fill="#86e3c4" text-anchor="start">KontrolSoft ekibi yalnızca kendi müşteri ilişkisini görür.</text>
+</svg>

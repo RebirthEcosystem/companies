@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="390" viewBox="0 0 800 390" role="img" font-family="DejaVu Sans, sans-serif"><title>“Ahmet’e son konuştuğumuz konuyu hatırlat.”</title>
+<rect x="0" y="0" width="800" height="390" rx="18" fill="#15191f"/>
+<rect x="25" y="23" width="8" height="16" rx="3" fill="#cfafff"/>
+<text x="44" y="36" font-size="14" font-weight="700" fill="#cfafff" text-anchor="start">AI Asistan   /   Hatırlatma</text>
+<text x="775" y="36" font-size="13" font-weight="400" fill="#c0cbd8" text-anchor="end">Temsili örnek</text>
+<text x="25" y="76" font-size="25" font-weight="700" fill="#f7fafc" text-anchor="start">“Ahmet’e son konuştuğumuz konuyu hatırlat.”</text>
+<rect x="25" y="105" width="750" height="54" rx="12" fill="#303a48"/>
+<text x="44" y="139" font-size="19" font-weight="700" fill="#cfafff" text-anchor="start">Hangi konuşmayı kastediyorsunuz?</text>
+<rect x="25" y="175" width="750" height="46" rx="12" fill="#212832"/>
+<circle cx="51" cy="198" r="9" fill="#425063"/>
+<circle cx="51" cy="198" r="6" fill="#15191f"/>
+<circle cx="51" cy="198" r="4" fill="#15191f"/>
+<text x="76" y="204" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">Kişisel</text>
+<text x="314" y="204" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Pazar kahvaltısı</text>
+<rect x="25" y="229" width="750" height="46" rx="12" fill="#212832"/>
+<circle cx="51" cy="252" r="9" fill="#425063"/>
+<circle cx="51" cy="252" r="6" fill="#15191f"/>
+<circle cx="51" cy="252" r="4" fill="#15191f"/>
+<text x="76" y="258" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">KontrolSoft</text>
+<text x="314" y="258" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Lisans yenileme</text>
+<rect x="25" y="283" width="750" height="46" rx="12" fill="#212832"/>
+<circle cx="51" cy="306" r="9" fill="#86e3c4"/>
+<circle cx="51" cy="306" r="6" fill="#15191f"/>
+<circle cx="51" cy="306" r="4" fill="#86e3c4"/>
+<text x="76" y="312" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">RIV7</text>
+<text x="314" y="312" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Kablo teslimi</text>
+<text x="750" y="312" font-size="16" font-weight="700" fill="#86e3c4" text-anchor="end">Taslağı hazırla</text>
+<text x="26" y="369" font-size="16" font-weight="700" fill="#86e3c4" text-anchor="start">RIV7 seçildi. Taslak yalnızca proje bilgilerini kullanır. Henüz gönderim yok.</text>
+</svg>

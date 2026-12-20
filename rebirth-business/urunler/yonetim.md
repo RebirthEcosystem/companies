@@ -101,6 +101,8 @@ Yedekleme, güncelleme ve teknik kurtarma işlemleri düğüm yönetiminde yür�
 
 [Kişi ve Kuruluş Hizmeti](../platform/kisi-ve-kurulus.md) ile tanımlanan bir muhatap kendiliğinden şirket kullanıcısı olmaz. [AI Contacts](ai-contacts.md) devirlerinde yönetici kurumsal kapsamı ve sorumluyu seçer. Bu işlem özel notları devretmez ve yöneticiye yazışma okuma yetkisi vermez.
 
+KontrolSoft satış ekibindeki bir çalışan ayrıldığında Ahmet Demir’e verilen yenileme sözü ve şirket adına kaydedilmiş yazışma tercihi yetkili yeni sorumluya geçebilir. Aynı kişinin RIV7 teslimatları ve çalışanın özel arkadaşlık geçmişi devir dışında kalır. Eski sorumlunun KontrolSoft erişimi kapandığında bu ilişkiye ait yapay zekâ özetlerine erişimi de sona erer.
+
 ---
 
 [Rebirth Hesabı](hesap.md) · [Hub](hub.md) · [Tezgâh](../platform/tezgah.md) · [Store](store.md) · [Ortak hizmetler](../platform/hizmetler.md)

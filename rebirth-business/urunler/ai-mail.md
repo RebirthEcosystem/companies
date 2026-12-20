@@ -83,6 +83,8 @@ Tanıdığınız tedarikçiden “Yeni IBAN’a ödeme yapın” iletisi gelse b
 
 **İletişim hafızası** bir kişiyle yürüttüğünüz açık konuları, önceki taahhütleri ve ilgili belgeleri bir arada gösterir. [AI Contacts](ai-contacts.md) bağlıysa kişinin kurum ve ilişki bilgilerini de erişim kapsamınızda inceleyebilirsiniz. Aynı teklif sözü kişi kartında ve İşlerim’de tek göreve bağlanır.
 
+Ahmet Demir’e KontrolSoft hesabından lisans yenilemesi için yazarken asistan bu müşteri ilişkisine ait yazışmaları ve hitap tercihini kullanır. Kişisel sohbetleriniz ve RIV7 adına yaptığınız alımlar taslağa girmez. Gönderen hesabı değiştirirseniz yeni kapsamda kaynaklar yeniden kontrol edilir ve önceki gönderim onayı geçersiz olur.
+
 <img src="gorseller/mail-hafiza.svg" width="800" alt="Deniz Otelcilik görüşmesinde bizden beklenen fiyat, müşteriden beklenen ölçü onayı ve kapanan numune işi.">
 
 Bir yanıt başka bir kanaldan gelmiş olabilir. AI Mail taradığı kutularda yanıt bulamadığında bunu açıkça belirtir. İlgili iletiyi bağlayabilir, yanıt taslağı hazırlayabilir veya takibi kapatabilirsiniz.

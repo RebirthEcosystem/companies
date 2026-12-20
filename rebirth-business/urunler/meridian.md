@@ -90,7 +90,7 @@ Onayladığınız kararı [WORK](work.md) planına aktarın. Her adıma bir soru
 
 ## Görüşmeden proje sayfasına
 
-[AI Contacts](ai-contacts.md) kartındaki bir proje ilişkisini sayfanıza canlı referansla bağlayabilirsiniz. Her okuyucu kendi erişim kapsamındaki güncel bilgiyi görür. Paylaşılmayan özel notlar sayfa özetine girmez.
+[AI Contacts](ai-contacts.md) kartındaki bir proje ilişkisini sayfanıza canlı referansla bağlayabilirsiniz. Her okuyucu kendi erişim kapsamındaki güncel bilgiyi görür. Örneğin RIV7 teslimat sayfasına Ahmet Demir’in tedarikçi ilişkisini bağlarsınız. Kişisel notlarınız ve KontrolSoft müşteri görüşmeleri bu bağlantıyla sayfaya veya özetine girmez.
 
 ---
 

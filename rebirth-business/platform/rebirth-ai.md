@@ -44,6 +44,8 @@ Aynı kurallar arama önizlemelerinde, Home kartlarında, bildirim özetlerinde,
 
 Kuruluşlar kullanıma açık modelleri, sağlayıcıları ve bütçeleri yönetir. Kullanım hakkı ve maliyet seçilen hizmete bağlıdır. Ortak hizmetin uygulamalardan erişilebilir olması sınırsız model kullanımı sağlamaz.
 
-[AI Contacts](../urunler/ai-contacts.md) içinde belirli bir kişiyi yapay zekâ kullanımından çıkarabilir veya dış asistanlara kapatabilirsiniz. [Kişi ve Kuruluş Hizmeti](kisi-ve-kurulus.md) üzerinden bir muhatabı bulabilmek bu sınırı değiştirmez. Kişiye erişim kaldırıldığında ilgili özetler de gizlenir veya izinli kaynaklarla yeniden oluşturulur.
+[AI Contacts](../urunler/ai-contacts.md) içinde belirli bir kişiyi yapay zekâ kullanımından çıkarabilir veya dış asistanlara kapatabilirsiniz. [Kişi ve Kuruluş Hizmeti](kisi-ve-kurulus.md) üzerinden bir muhatabı bulabilmek bu sınırı değiştirmez. Aynı kişiyle birkaç ilişkiniz varsa asistan belirsiz bir istekte hangi ilişkiyi kastettiğinizi sorar. Yalnızca erişebildiğiniz seçenekleri sunar. Kişisel hitabınız, kurumsal yazışma üslubunuz ve projeye özel notlarınız ayrı kalır.
+
+Bir ilişkiye erişiminiz kaldırıldığında o kaynaktan türetilen özetler ve arama önizlemeleri de gizlenir. Birden fazla kaynağı kullanan bir sonuç güvenle ayrıştırılamıyorsa tamamı kapanır. Kalan izinli bilgilerle yeni bir analiz isteyebilirsiniz.
 
 [Meridian](../urunler/meridian.md) · [Rebirth Otomasyon](../urunler/otomasyon.md) · [Ürün haritası](../README.md)

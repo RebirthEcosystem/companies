@@ -60,6 +60,28 @@ Can’ın e-posta imzasında farklı bir cep telefonu belirdi. Kartta eski ve ö
 
 <img src="gorseller/contacts-radar.svg" width="800" alt="Yeni imzadaki numara bağımsız teyit bekliyor, bilinen numara hâlâ geçerli.">
 
+## Tek insan, birden fazla ilişki hafızası
+
+Ahmet Demir arkadaşınız, KontrolSoft’un müşterisi ve RIV7’nin kablo tedarikçisi. Birlikte kahvaltı planladınız, lisans yenilemesini konuştunuz, şantiyeye teslim günü belirlediniz. **Ahmet’in kartını bir kez açar, hangi ilişkinin geçmişine bakacağınızı seçersiniz.**
+
+<img src="gorseller/contacts-hafizalar.svg" width="800" alt="Ahmet’in kartında kişisel kahvaltı planı, KontrolSoft lisans yenilemesi ve RIV7 teslimatı ayrı tutuluyor.">
+
+| İlişki | Hafıza kime ait? | Bu alanda ne kalır? |
+|---|---|---|
+| Arkadaşım | Size | Özel numara, doğum günü notu ve samimi hitabınız |
+| KontrolSoft müşterisi | KontrolSoft’a | Yenileme görüşmesi, verilen fiyat sözü ve müşterinin kurumsal yazışma tercihi |
+| RIV7 tedarikçisi | RIV7’ye | Malzeme listesi, teslim tarihi ve şantiye ekibine verilen söz |
+
+Yeni bir not eklerken kaydın hangi alanda tutulacağını ve kimlerin görebileceğini görürsünüz. Bir ilişkiyi kartınıza bağlamak diğer ilişkileri paylaşmaz. KontrolSoft’taki satış temsilcisi yalnızca yetkili olduğu müşteri geçmişini görür. Özel notlarınızın ve diğer şirketlerdeki ilişkilerinizin varlığı da gizli kalır.
+
+### “Ahmet’e son konuştuğumuz konuyu hatırlat”
+
+Birden fazla konuşma bu tarife uyuyorsa asistan size hangisini kastettiğinizi sorar. RIV7’yi seçtiğinizde cuma günkü kablo teslimi için bir taslak hazırlar. Ahmet’e arkadaş arasında nasıl hitap ettiğinizi veya KontrolSoft’un verdiği fiyatı taslağa taşımaz.
+
+<img src="gorseller/contacts-secim.svg" width="800" alt="Asistan üç izinli konuşmayı ayırıyor. RIV7 seçilince yalnızca teslimat için taslak hazırlıyor.">
+
+Her ilişki için not kullanımı, üslup öğrenme ve dış asistan izinlerini ayrı daraltabilirsiniz. Kişi genelinde kapattığınız bir özellik hiçbir ilişkide açılmaz. İlişki seçimi çalışma şirketinizi değiştirmez. Gönderimden önce şirketi, gönderen hesabı, alıcıyı ve metni birlikte onaylarsınız.
+
 ## İnsanlar iş değiştirir, geçmiş yerinde kalır
 
 **“Atlas Yapı’da bugün satın almaya kim bakıyor?”** sorusuyla **“Haziranda teklifi kime yollamıştık?”** sorusunun yanıtları farklıdır. Kişinin kuruluşla ilişkisi görev ve tarih taşır. Aynı kişi eş zamanlı olarak başka bir kuruluşta danışmanlık da yapabilir.
@@ -137,13 +159,23 @@ Asistan kendini tanıtır ve kimin adına yazdığını açıklar. Özel kişile
 
 “Bakarız” yanıtı açık kalır. Nakliye hariç fiyatla nakliye dahil teklif ayrı görünür. Sonuçta hangi yanıtın hangi koşulu karşıladığını kaynağından kontrol edersiniz. [Otomasyon hizmeti](../platform/hizmetler.md) onayı izler. Tasarruf özetinde ölçülen süre ile tahmini kazanım ayrı gösterilir.
 
+## Şirket düğümüne ulaşamadığınızda
+
+Kişisel rehberiniz bulut ve cihaz arasında eşitlenir. [Kurumsal kişi kayıtları](../platform/kisi-ve-kurulus.md) şirketin kendi veri alanında kalır. Kartı açtığınızda ERP bakiyesini ve destek talebini ilgili uygulamadan kendi oturumunuzla okursunuz. Yetkili bilgiler cihazınızda yan yana gelir. AI Contacts bu ticari kayıtları kendi bulutuna veya kişisel rehberinize kopyalamaz.
+
+<img src="gorseller/contacts-cevrim.svg" width="800" alt="Bağlantı kesildiğinde özel not açık, izinli iş telefonu son eşitleme saatiyle görünüyor. Bakiye ve destek özeti kapalı.">
+
+Şantiyede bağlantı kesildiğinde cihazdaki kişisel numaralarınızı kullanmayı sürdürürsünüz. Şirketiniz çevrimdışı kullanıma izin verdiyse izin kapsamındaki iş telefonu, son eşitleme zamanı ile kurumsal alanda görünür. Güncel yetki doğrulaması gerektiren bakiye alanı **Bağlantı gerekli** olarak işaretlenir. Eksik bakiye sıfır sayılmaz.
+
+Bağlantı geri geldiğinde önce erişim hakları kontrol edilir. Kurumsal erişiminiz sona erdiyse ilgili bilgiler, arama sonuçları ve bunlardan türetilen yapay zekâ özetleri kapanır. Çevrimdışı izin süresi dolmuş bir kaydı açmak için yeniden doğrulama gerekir.
+
 ## Telefon değiştirirken, işten ayrılırken
 
 Yeni telefona geçişte önce kaynakları seçer, yinelenenleri karşılaştırır ve taşınan kayıtları doğrularsınız. vCard ile kişi kartlarını, JSON ile izinli ilişki bilgilerini ve tarihçeyi taşıyabilirsiniz. Eşitlemeyi durdurmak güncellemeleri durdurur. Bağlantıyı kesmek kaynağa erişimi sonlandırır. Kaynağın getirdiği kayıtları kaldırmakla bir kişiyi silmek ayrı işlemlerdir. Her alanın kaynağını, sahibini ve son güncelleme tarihini kontrol edersiniz. Her adımda etkilenecek alanları ve cihazları görürsünüz.
 
 <img src="gorseller/contacts-devir.svg" width="800" alt="Kurumsal devirde teklif ve izinli proje notları yeni sorumluya açılır. Kişisel numara ve aile notları hariç tutulur.">
 
-Kurumsal kişiler kişisel telefona kendiliğinden kopyalanmaz. [Yönetim Merkezi](yonetim.md) üzerinden devri düzenleyen yönetici bu işlemle yazışmaları okuma hakkı kazanmaz. Yeni sorumlu şirketin paylaştığı geçmişi kendi yetkileriyle açar. Kişisel hesabınızdaki rehber ve özel notlar sizinle kalır.
+Kurumsal kişiler kişisel telefona kendiliğinden kopyalanmaz. [Yönetim Merkezi](yonetim.md) üzerinden devri düzenleyen yönetici bu işlemle yazışmaları okuma hakkı kazanmaz. Örneğin KontrolSoft’tan ayrıldığınızda yeni sorumlu kendi yetkileriyle Ahmet’e verilen yenileme sözünü ve kurumsal iletişim tercihlerini devralır. RIV7’deki göreviniz sürüyorsa kablo teslimini takip etmeye devam edersiniz. Kişisel hesabınızdaki rehber ve özel notlar sizinle kalır.
 
 ## Rebirth içinde aynı muhatabı bulmak
 
