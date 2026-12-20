@@ -14,7 +14,7 @@ Tedarikçi teslim tarihini değiştirdiğinde ajan, iletiye bağlı bir takip ö
 
 ## Gönderimden önce ne değişti?
 
-Ajanın yazdığı bir dış iletiyi veya alıcılarını yorumlayarak önerdiği bir gönderimi siz onaylarsınız. Birden fazla alıcı için [toplu karar ekranında](otomasyon.md#toplu-karar-ekranı) her alıcıya gidecek metni görebilirsiniz. Şirket adına tutar, teslim tarihi veya ödeme sözü veren bir yanıt, bu taahhüdü verme yetkisi olan kişiye sunulur.
+Ajanın yazdığı bir dış iletiyi veya alıcılarını yorumlayarak önerdiği bir gönderimi siz onaylarsınız. Birden fazla alıcı için [toplu karar ekranında](../platform/deneyim.md#toplu-karar-ekranı) her alıcıya gidecek metni görebilirsiniz. Şirket adına tutar, teslim tarihi veya ödeme sözü veren bir yanıt, bu taahhüdü verme yetkisi olan kişiye sunulur.
 
 Murat İnşaat için 125.000 TL tutarındaki hatırlatmayı onayladınız. Gönderimden önce 25.000 TL tahsil edildi. AI Mail eski ve yeni bakiyeyi yan yana gösterir. Önceki onayla gönderim yapmaz.
 

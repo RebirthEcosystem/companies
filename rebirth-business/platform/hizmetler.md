@@ -10,6 +10,8 @@
 
 **Yapılandırma** — Numara serileri, tanım tabloları, parametreler ve politikaları tutar.
 
+**Görev ve onay hizmeti** — Görevin kime atandığını, vekâleti, süreyi ve kararı tek kayıtta izler. [İşlerim](deneyim.md#size-atanan-işler), Home ve Tezgâh aynı sonucu gösterir. Örneğin iskonto sınırını ERP belirler ve kararı teklife ERP uygular.
+
 **Bildirim** — Bir olay için kime, ne zaman ve hangi kanaldan haber verileceğine karar verir.
 
 **İletişim** — E-posta, SMS ve push mesajını seçilen sağlayıcı üzerinden fiilen gönderir.

@@ -41,12 +41,12 @@
 <text x="978.3333333333333" y="358" font-size="19" fill="#fff" font-weight="700" text-anchor="middle" font-family="IBM Plex Sans,Arial,sans-serif">Pazarlama ve Sadakat</text>
 <rect x="26" y="410" width="761" height="105" rx="12" fill="#1b2129"/>
 <text x="44" y="444" font-size="22" fill="#f1b956" font-weight="700" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">3   Ortak deneyim</text>
-<text x="44" y="486" font-size="20" fill="#F5F6F8" font-weight="400" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Home   ·   Hub   ·   Store   ·   Bağlantılarım   ·   Tasarım sistemi</text>
+<text x="44" y="486" font-size="20" fill="#F5F6F8" font-weight="400" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Home · Hub · Tezgâh · İşlerim · Toplu karar · Store · Bağlantılarım · Tasarım sistemi</text>
 <rect x="26" y="526" width="761" height="149" rx="12" fill="#1b2129"/>
 <text x="44" y="558" font-size="22" fill="#f1b956" font-weight="700" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">2   Merkezi hizmetler</text>
 <text x="44" y="594" font-size="19" fill="#F5F6F8" font-weight="400" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Drive   ·   Çıktı   ·   Yönetim   ·   Yapılandırma   ·   Bildirim   ·   İletişim</text>
 <text x="44" y="624" font-size="19" fill="#F5F6F8" font-weight="400" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Otomasyon   ·   Entegrasyon   ·   Kanal kayıtları   ·   Arama   ·   Yerelleştirme</text>
-<text x="44" y="654" font-size="19" fill="#F5F6F8" font-weight="400" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Denetim   ·   Sistem yönetimi   ·   Lisans denetimi</text>
+<text x="44" y="654" font-size="19" fill="#F5F6F8" font-weight="400" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Görev ve onay   ·   Denetim   ·   Sistem yönetimi   ·   Lisans denetimi</text>
 <rect x="799" y="410" width="335" height="265" rx="12" fill="#123337"/>
 <text x="819" y="445" font-size="25" fill="#81dacb" font-weight="700" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Meridian</text>
 <text x="819" y="480" font-size="20" fill="#F5F6F8" font-weight="700" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">3   Ortak asistan</text>
@@ -58,7 +58,7 @@
 <text x="819" y="654" font-size="18" fill="#c3c9d1" font-weight="400" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Kullanıcının yetkileriyle erişim</text>
 <rect x="26" y="687" width="1108" height="57" rx="12" fill="#1b2129"/>
 <text x="44" y="723" font-size="21" fill="#f1b956" font-weight="700" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">1   Sistem çekirdeği</text>
-<text x="329" y="723" font-size="20" fill="#F5F6F8" font-weight="400" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Hesap, üyelik, şirket, yetki, çalışma bağlamı, olaylar ve iş kuyruğu</text>
+<text x="329" y="723" font-size="20" fill="#F5F6F8" font-weight="400" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Hesap, üyelik, şirket, yetki, çalışma bağlamı, olaylar ve teknik iş kuyruğu</text>
 <rect x="26" y="755" width="1108" height="57" rx="12" fill="#1b2129"/>
 <text x="44" y="791" font-size="21" fill="#f1b956" font-weight="700" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Çatı   Lisans sistemi</text>
 <text x="329" y="791" font-size="20" fill="#F5F6F8" font-weight="400" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Müşteri, bayi, sözleşme, paket, lisans ve sürüm kanalı</text>

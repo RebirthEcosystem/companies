@@ -16,7 +16,7 @@
 
 **Olay altyapısı** — Bir yerde olan olayı (ör. yeni cihazdan giriş) ilgilenen hizmetlere iletir.
 
-**İş kuyruğu** — Arka plan işlerini ve zamanlanmış görevleri açıkça tanımlanan yetkilerle yürütür. İlk çalıştırmada ve her yeniden denemede [işin şirketi](sirket-yapisi-ve-calisma-baglami.md) korunur. İzinler ve gereken onaylar güncel koşullarla yeniden kontrol edilir.
+**İş kuyruğu** — [Görev ve onay hizmeti](hizmetler.md) kişiye atanan işi izler. Teknik iş kuyruğu arka plan işlemlerini ve zamanlanmış işleri açıkça tanımlanan yetkilerle yürütür. İlk çalıştırmada ve her yeniden denemede [işin şirketi](sirket-yapisi-ve-calisma-baglami.md) korunur. İzinler ve gereken onaylar güncel koşullarla yeniden kontrol edilir.
 
 **Gizli anahtarlar** — Parola, API anahtarı ve sağlayıcı kimlik bilgilerini güvenle saklar.
 

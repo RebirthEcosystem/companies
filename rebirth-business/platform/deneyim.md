@@ -20,6 +20,30 @@
 
 Doğrudan ERP’deki teklifi açabilirsiniz. Home’a uğramak gerekmez. Hangi yoldan gelirseniz gelin teklif kendi şirketinde kalır ve her işlem için yetkiniz kontrol edilir.
 
+## Size atanan işler
+
+**İşlerim**, uygulamalarınızdan size gelen görevleri ve onayları bir araya getirir. Mobilya A.Ş.’de satış temsilcisi Deniz Otelcilik’e %8 iskonto teklif eder. Ece Kaya, T-826 için onay isteğini Home’da görür, Tezgâh’ta önceki satışlarla karşılaştırır ve İşlerim’den yanıtlar. Kararı üç yerde de görünür. Satış temsilcisi aynı onayı ikinci kez beklemez.
+
+<img src="gorseller/islerim-tek-onay.svg" width="720" alt="Ece’nin T-826 iskonto onayı Home, İşlerim ve Tezgâh’ta aynı kayda açılır.">
+
+| Aradığınız | Nerede bulursunuz? |
+|---|---|
+| Benden ne bekleniyor? | **İşlerim** tüm atamalarınızı gösterir. Home’daki **Bekleyen işlerim** bunları özetler. Tezgâh’ta **Bekleyenler** yalnızca bulunduğunuz alanı gösterir. |
+| Nerede kalmıştım? | [Tezgâh](tezgah.md) üzerinde **açık ve yarım işler** arasından taslağınıza dönersiniz. Bir teklifin açık kalması size onay görevi vermez. |
+| Ne oldu? | [Bildirim Merkezi](../urunler/bildirim.md) isteğin geldiğini haber verir. Bildirimi okuduğunuzda onay hâlâ bekler. |
+
+Kararınızı [görev ve onay hizmeti](hizmetler.md) kaydeder. Örneğin onaydan sonra teklifin müşteriye gönderilmesi zamanlandıysa gönderim saatini ve yeniden denemeleri [teknik iş kuyruğu](cekirdek.md) yönetir.
+
+## Toplu karar ekranı
+
+**Üç satın alma talebinden ikisini bugün onaylayın.** Mobilya A.Ş.’nin ana deposu için sandalye ve masa taleplerini seçtiğinizde toplam 42.600 TL görürsünüz. Üçüncü talebin fiyatı değiştiği için onu ayrıca incelersiniz. Onayınız yalnızca önizlemede gördüğünüz iki talebi kapsar.
+
+<img src="gorseller/toplu-karar-satinalma.svg" width="720" alt="SA-218 ve SA-219 toplam 42.600 TL. Fiyatı değişen SA-220 seçimin dışında.">
+
+Her satırda kararın dayanağını ve sonucunu inceleyin. Birden fazla şirketi görseniz bile her toplu kararı tek şirket için verirsiniz. İlgili uygulama işlem anında her kayıt için yetkinizi, kullanım hakkınızı ve iş kurallarını yeniden kontrol eder. Tutar, kapsam, dayanak veya yetki değişirse etkilenen satır eski onayla işleme alınmaz.
+
+ERP’de bu ekranı **Otomasyon, Meridian veya WORK satın almadan** kullanabilirsiniz. Ekip talepleri elle girdiğinde de aynı incelemeyi yaparsınız. [Otomasyon’un tahsilat örneğinde](../urunler/otomasyon.md#toplu-karar-ekranı) ise aynı ekran, ajanın önerdiği alıcıları ve her birine gidecek iletiyi gösterir.
+
 ## Ortak araçlar
 
 **[Bağlantılarım](../urunler/baglantilarim.md)** — Kişisel ve kurumsal bağlantıların izinlerini, sağlığını, tüketimini ve kaldırma etkisini gösterir. Kişisel bağlantılar Rebirth Hesabı’ndan, şirket bağlantıları Yönetim Merkezi’nden yönetilir.

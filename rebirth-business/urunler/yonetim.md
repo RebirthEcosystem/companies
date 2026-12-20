@@ -53,7 +53,7 @@ Rol, grup veya birim değişikliğinde kazanılan ve kaybedilen izinleri karşı
 
 ### Ayrılış ve iş devri
 
-Deniz şirketten ayrıldığında Mobilya A.Ş. erişimini kapatıp açık işlerini inceleyebilirsiniz. Üç satış teklifini ve bir müşteri talebini devralacak kişinin yetkilerini kontrol edersiniz. ERP devri doğruladığında teklifler tamamlanmış görünür. Destek Masası’ndan teyit gelene kadar müşteri talebi bekleyenler arasında kalır.
+Deniz şirketten ayrıldığında Mobilya A.Ş. erişimini kapatıp devredilecek kayıtlarını inceleyebilirsiniz. Üç satış teklifini ve bir müşteri talebini devralacak kişinin yetkilerini kontrol edersiniz. ERP doğruladığında üç teklifin devri tamamlanır. Müşteri talebinin devri ise Destek Masası’ndan teyit bekler.
 
 <img src="gorseller/yonetim-devir.svg" width="720" alt="Ece Kaya’ya devredilen üç teklif ERP tarafından doğrulandı. Bir müşteri talebi için Destek Masası teyidi bekleniyor.">
 
@@ -69,7 +69,7 @@ Sorumlusuz kalan kurumsal akış için sağlık uyarısı açılır. Devir liste
 
 ### Ajanın yetkisini inceleyin
 
-Bir ajanın hangi şirket adına, hangi uygulamada ve hangi sınırlar içinde çalıştığını inceleyin. Örneğin tahsilat hizmeti bakiyeleri okuyabilir ve öneri hazırlayabilir. Alıcıları kendisi değerlendirdiyse [toplu gönderim](otomasyon.md#toplu-karar-ekranı) insan kararı bekler. Özerklik düzeyini yükseltmek eksik bir izni tamamlamaz.
+Bir ajanın hangi şirket adına, hangi uygulamada ve hangi sınırlar içinde çalıştığını inceleyin. Örneğin tahsilat hizmeti bakiyeleri okuyabilir ve öneri hazırlayabilir. Alıcıları kendisi değerlendirdiyse [toplu gönderim](../platform/deneyim.md#toplu-karar-ekranı) insan kararı bekler. Özerklik düzeyini yükseltmek eksik bir izni tamamlamaz.
 
 Sizin adınıza çalışan bir ajanın yetki kaydında kendi işlem hakkınızı, kurum politikasını ve ajana devrettiğiniz izinleri birlikte görürsünüz. Şirket, şube, hesap ve kayıt kapsamını, geçerlilik süresini, tutar ve işlem limitlerini kontrol edebilirsiniz. Özerklik seviyesi, ayrıca gereken onay ve yetkiyi geri aldığınızda ne olacağı ayrı ayrı gösterilir. En dar sınır geçerlidir. Ajan sizin yetkinizi aşamaz.
 

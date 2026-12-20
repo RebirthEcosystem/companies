@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="446" viewBox="0 0 760 446" font-family="Inter, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="446" rx="20" fill="#1c1c1f" stroke="none"/>
+<g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M13 5h8"/><path d="M13 12h8"/><path d="M13 19h8"/><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/></g>
+<text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Tek onay, üç görünüm</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Mobilya A.Ş.   /   Ece Kaya</text>
+<path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="87" width="230" height="118" rx="10" fill="#28282d" stroke="none"/>
+<g transform="translate(126 104) scale(1.0833333333333333)" fill="none" stroke="#a5caff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></g>
+<text x="139" y="158" font-size="18" font-weight="700" fill="#a5caff" text-anchor="middle">Home</text>
+<text x="139" y="184" font-size="15" font-weight="700" fill="#fafafa" text-anchor="middle">Bekleyen işlerim</text>
+<rect x="265" y="87" width="230" height="118" rx="10" fill="#28282d" stroke="none"/>
+<g transform="translate(367 104) scale(1.0833333333333333)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M13 5h8"/><path d="M13 12h8"/><path d="M13 19h8"/><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/></g>
+<text x="380" y="158" font-size="18" font-weight="700" fill="#8be0be" text-anchor="middle">İşlerim</text>
+<text x="380" y="184" font-size="15" font-weight="700" fill="#fafafa" text-anchor="middle">Bana atananlar</text>
+<rect x="506" y="87" width="230" height="118" rx="10" fill="#28282d" stroke="none"/>
+<g transform="translate(608 104) scale(1.0833333333333333)" fill="none" stroke="#cfb1ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></g>
+<text x="621" y="158" font-size="18" font-weight="700" fill="#cfb1ff" text-anchor="middle">Tezgâh</text>
+<text x="621" y="184" font-size="15" font-weight="700" fill="#fafafa" text-anchor="middle">Satış   /   Bekleyenler</text>
+<path d="M139 205v29H621v-29M380 205v53m-6 -6 6 6 6 -6" fill="none" stroke="#bbbdc6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="267" width="712" height="78" rx="10" fill="#28282d" stroke="none"/>
+<rect x="38" y="283" width="46" height="46" rx="10" fill="#343439" stroke="none"/>
+<g transform="translate(49 294) scale(1.0)" fill="none" stroke="#ffce86" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></g>
+<text x="100" y="300" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">T-826   /   %8 iskonto talebi</text>
+<text x="100" y="325" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">Deniz Otelcilik   ·   Satış teklifi</text>
+<rect x="520" y="291" width="195" height="30" rx="15" fill="#303036" stroke="none"/>
+<text x="617.5" y="311" font-size="14" font-weight="700" fill="#ffce86" text-anchor="middle">Onay bekliyor</text>
+<rect x="24" y="367" width="712" height="57" rx="10" fill="#24322f" stroke="none"/>
+<g transform="translate(42 384) scale(0.875)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></g>
+<text x="78" y="402" font-size="16" font-weight="700" fill="#8be0be" text-anchor="start">Ece karar verdiğinde üç görünüm de aynı sonucu gösterir.</text></svg>

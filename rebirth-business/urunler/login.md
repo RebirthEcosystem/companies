@@ -32,7 +32,7 @@ Deniz, Mobilya A.Ş. için teklif hazırlarken [Hub](hub.md) üzerinden [AI Driv
 
 ## Aynı bilgisayarda vardiya değiştiğinde
 
-Kasadaki görevli oturumunu kapatır. Sıradaki görevli kendi hesabıyla giriş yapar. Login, yeni kullanıcının erişebildiği uygulamaları ve çalışma alanlarını yeniden belirler. Önceki görevlinin açık işleri ve yetkileri yeni kullanıcıya geçmez.
+Kasadaki görevli oturumunu kapatır. Sıradaki görevli kendi hesabıyla giriş yapar. Login, yeni kullanıcının erişebildiği uygulamaları ve çalışma alanlarını yeniden belirler. Önceki görevlinin açık belgeleri ve yetkileri yeni kullanıcıya geçmez.
 
 <img src="gorseller/login-cihaz.svg" width="720" alt="Paylaşılan bilgisayarda önceki oturum kapandıktan sonra yeni görevli kendi hesabını doğruluyor.">
 

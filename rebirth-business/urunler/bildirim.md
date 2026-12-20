@@ -40,7 +40,7 @@ Aynı şekilde bir [Destek Masası](destek-masasi.md) bildirimini okumak talebi 
 
 ## Onaycı izinliyse
 
-[Toplu karar ekranında](otomasyon.md#toplu-karar-ekranı) bir tahsilat listesi inceleme bekliyor. Finans sorumlusu izinliyse [Yönetim Merkezi](yonetim.md) üzerinden verilen vekâletin tarihi, işlem kapsamı ve limiti kontrol edilir. Uygun vekil işi **İşlerim** listesinde görür.
+[Toplu karar ekranında](../platform/deneyim.md#toplu-karar-ekranı) bir tahsilat listesi inceleme bekliyor. Finans sorumlusu izinliyse [Yönetim Merkezi](yonetim.md) üzerinden verilen vekâletin tarihi, işlem kapsamı ve limiti kontrol edilir. Uygun vekil işi [İşlerim](../platform/deneyim.md#size-atanan-işler) listesinde görür. Bildirimi okusa veya kapatsa da karar bekleyen iş listede kalır.
 
 <img src="gorseller/bildirim-onay-atama.svg" width="720" alt="Uygun vekil bulunamazsa yönetici onaycı atar. İş yeni onaycının listesine döner. Atama yapılmazsa süre politikası uygulanır.">
 

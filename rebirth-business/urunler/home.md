@@ -30,7 +30,7 @@ Mobilya A.Ş. bu ay 180.000 TL, Tasarım A.Ş. ise 120.000 TL satış yaptı. Ho
 
 ## Pazartesi sabahı 37 öneri, tek inceleme
 
-Bekleyen işlerinizde **Tahsilat hatırlatmaları** kartını açın. [Toplu karar ekranında](otomasyon.md#toplu-karar-ekranı) ajan önerilerini, ödeme sözlerini ve itirazları inceleyin. Kartı açmak hiçbir iletiyi göndermez. Hangi gönderimleri onaylayacağınızı önizlemede siz seçersiniz.
+**Bekleyen işlerim**, [İşlerim](../platform/deneyim.md#size-atanan-işler) listesindeki görev ve onaylarınızı özetler. [Tahsilat hatırlatmaları](otomasyon.md#toplu-karar-ekranı) kartını açın. [Toplu karar ekranında](../platform/deneyim.md#toplu-karar-ekranı) ajan önerilerini, ödeme sözlerini ve itirazları inceleyin. Kartı açmak hiçbir iletiyi göndermez. Hangi gönderimleri onaylayacağınızı önizlemede siz seçersiniz.
 
 ## Açılış ekranını siz seçin
 
