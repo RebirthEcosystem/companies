@@ -4,9 +4,9 @@
 
 20 Aralık 2026 · [Rebirth Business](../README.md)
 
-<img src="gorseller/ortak-deneyim.svg" width="760" alt="Hub uygulamaları açar. Etkin kapsam şirketi gösterir. Hesap menüsünden profile ve kapsam seçimine ulaşılır.">
+<img src="gorseller/ortak-deneyim.svg" width="760" alt="Hub uygulamaları açar. Üst çubuk çalışma şirketini gösterir. Hesap menüsünden profile ve kapsam seçimine ulaşılır.">
 
-[Hub](../urunler/hub.md) ile uygulama açarsınız. Şirket değiştirmek için üst çubuktaki şirket adına dokunur veya hesap menüsünden **Kapsam değiştir** komutunu seçersiniz. [Ortak görünümlerde](sirket-yapisi-ve-calisma-baglami.md) birden fazla şirketi izleyebilir, bir kaydı açtığınızda yalnızca ilgili şirket adına işlem yapabilirsiniz.
+[Hub](../urunler/hub.md) ile uygulama açarsınız. Bir bildirimi açmak veya uygulama değiştirmek çalışma şirketinizi değiştirmez. Yeni işlemler için başka bir şirket seçmek üzere üst çubuktaki şirket adına dokunur veya hesap menüsünden **Kapsam değiştir** komutunu seçersiniz. [Ortak görünümlerde](sirket-yapisi-ve-calisma-baglami.md) birden fazla şirketi izleyebilir, bir kaydı açtığınızda yalnızca ilgili şirket adına işlem yapabilirsiniz.
 
 ## Deniz Otelcilik için bir teklif
 

@@ -24,7 +24,7 @@ Antalya şubesinde üç kritik talep açık. Kartı seçtiğinizde [Destek Masas
 
 ## İki şirketin satışlarını tek kartta izleyin
 
-Mobilya A.Ş. bu ay 180.000 TL, Tasarım A.Ş. ise 120.000 TL satış yaptı. Home toplamı ve her şirketin payını aynı kartta gösterir. Tasarım A.Ş. satırını seçtiğinizde ERP o şirketin bu ayki satışlarını açar. Grup toplamı üzerinden kayıt değiştiremezsiniz.
+Mobilya A.Ş. bu ay 180.000 TL, Tasarım A.Ş. ise 120.000 TL satış yaptı. Home toplamı ve her şirketin payını aynı kartta gösterir. Tasarım A.Ş. satırını seçtiğinizde ERP o şirketin bu ayki satışlarını açar. Grup toplamı üzerinden kayıt değiştiremezsiniz. Tasarım A.Ş.’nin satışlarını incelemek, yeni işlemler için seçtiğiniz çalışma şirketini değiştirmez.
 
 <img src="gorseller/home-sirket.svg" width="720" alt="Home iki şirketin toplam 300.000 TL satışını gösteriyor. Tasarım A.Ş. satırı yalnızca o şirketin satışlarına açılıyor.">
 

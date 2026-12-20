@@ -28,7 +28,7 @@ Deniz, Mobilya A.Ş.’de satış temsilcisi, Kuzey Yazılım’da destek uzman�
 
 <img src="gorseller/hesap-sirket.svg" width="720" alt="Deniz, Mobilya A.Ş. satış ekranından Kuzey Yazılım’ın Destek Masası’na geçebiliyor. Her işlem seçili şirketin yetkileriyle yapılıyor.">
 
-Üst çubuktaki şirket adından veya hesap menüsündeki **Kapsam değiştir** komutundan başka bir şirkete geçtiğinizde yeni şirketin izinleri geçerli olur. Deniz, Kuzey Yazılım’a geçtiğinde Mobilya A.Ş. için hazırladığı teklif kendi şirketinde kalır. Her kayıt işlemi tek bir şirket adına yapılır.
+Üst çubuktaki şirket adından veya hesap menüsündeki **Kapsam değiştir** komutundan başka bir şirkete geçtiğinizde yeni şirketin izinleri geçerli olur. Deniz, Kuzey Yazılım’a geçtiğinde Mobilya A.Ş. için hazırladığı teklif kendi şirketinde kalır. Başka şirkete ait bir kaydı açmak çalışma şirketinizi değiştirmez. Sıfırdan başlatacağınız işlemler için seçiminiz korunur.
 
 ## Hesabınızı ve oturumlarınızı yönetin
 

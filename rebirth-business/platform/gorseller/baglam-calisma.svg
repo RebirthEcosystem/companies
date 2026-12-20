@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="445" viewBox="0 0 760 445" font-family="Inter, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="445" rx="20" fill="#1c1c1f" stroke="none"/>
+<g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M10 12h4"/><path d="M10 8h4"/><path d="M14 21v-3a2 2 0 0 0-4 0v3"/><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"/><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/></g>
+<text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Çalışma şirketi</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Mobilya A.Ş.   /   Antalya</text>
+<path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="82" width="712" height="60" rx="10" fill="#203b32" stroke="none"/>
+<g transform="translate(42 101) scale(0.875)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></g>
+<text x="80" y="119" font-size="18" font-weight="700" fill="#8be0be" text-anchor="start">Mobilya A.Ş.</text>
+<text x="715" y="119" font-size="16" font-weight="700" fill="#8be0be" text-anchor="end">Yeni işlemler için seçili</text>
+<g transform="translate(38 178) scale(1.0416666666666667)" fill="none" stroke="#ffce86" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/></g>
+<text x="82" y="186" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Bildirimden talebi aç</text>
+<text x="82" y="211" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">Destek talebi   /   #2182</text>
+<rect x="523" y="176" width="194" height="30" rx="15" fill="#303036" stroke="none"/>
+<text x="620.0" y="196" font-size="14" font-weight="700" fill="#ffce86" text-anchor="middle">İnşaat A.Ş.</text>
+<path d="M26 225H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(38 252) scale(1.0416666666666667)" fill="none" stroke="#ffce86" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></g>
+<text x="82" y="260" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Müşteriye yanıt ver</text>
+<text x="82" y="285" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">Talebin yetkili hattı</text>
+<rect x="523" y="250" width="194" height="30" rx="15" fill="#303036" stroke="none"/>
+<text x="620.0" y="270" font-size="14" font-weight="700" fill="#ffce86" text-anchor="middle">İnşaat A.Ş.</text>
+<path d="M26 299H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(38 326) scale(1.0416666666666667)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></g>
+<text x="82" y="334" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Menüden yeni fatura aç</text>
+<text x="82" y="359" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">Kaynak belge yok</text>
+<rect x="523" y="324" width="194" height="30" rx="15" fill="#303036" stroke="none"/>
+<text x="620.0" y="344" font-size="14" font-weight="700" fill="#8be0be" text-anchor="middle">Mobilya A.Ş.</text>
+<text x="380" y="410" font-size="17" font-weight="700" fill="#8be0be" text-anchor="middle">Talebi yanıtlamak çalışma şirketinizi değiştirmez.</text></svg>

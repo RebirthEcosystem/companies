@@ -40,6 +40,7 @@ Bu turda Atlas’ı karşılaştırma için oku. **Companies için verilen düze
 - **Bağımsızlık.** Bir ürünün başka bir iş uygulaması olmadan kullanılabilmesi, ayrı lisanslanması ve kendi deneyimine sahip olması üç ayrı konudur. Birinden diğerini çıkarma. Örneğin Destek Masası’nın ERP ile çalışabilmesi ERP satın almayı zorunlu kılmaz.
 - **Katmanlar.** Çekirdeğin uyguladığı kuralı, ortak hizmeti, kullanıcının o hizmete ulaştığı ekranı ve iş uygulamasını ayır. Örneğin Hub uygulamaları açar. Şirket seçimi etkin kapsam alanından veya hesap menüsünden yapılır. Kullanıcı ve rol düzenlemeleri Yönetim Merkezi’nde yürütülür.
 - **Şirket ve yetki sınırları.** Çok şirketli görüntüleme, tek şirketli işlem. Ortak kutuda birkaç şirketin talepleri görülebilir. Bir talebe yalnızca ilgili şirketin yetkili hesabından yanıt verilir. Görmek, işlem yapma yetkisi vermez. Aynı ilke ajanlar ve arka plan işleri için de geçerlidir.
+- **[Çalışma şirketi ve kayıt bağlamı](platform/sirket-yapisi-ve-calisma-baglami.md).** Çalışma şirketi yalnızca kullanıcının bilinçli seçimiyle değişir. Sıfırdan işlem çalışma şirketinde başlar. Mevcut kayıt kendi şirketinde kalır. Farklı şirket adına yeni belge üretmek veya mali sonuç doğuran işlem yapmak açık onay gerektirir. Görüntüleme ve rutin yanıt için şirket farkı tek başına ek onay gerektirmez.
 - **Ürünün özü.** Bir uygulamanın en iyi örneği bile bütün kapsamını tarif etmeyebilir. Örneğin destek talebini yönlendirmek Otomasyon’un kullanım alanlarından biridir. Talebin hizmet süresini ve çözümünü Destek Masası yönetir.
 
 ## Sayfa nasıl okunmalı?

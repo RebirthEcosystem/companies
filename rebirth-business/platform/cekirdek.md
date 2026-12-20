@@ -12,7 +12,7 @@
 
 **[Tenant ve şirket](sirket-yapisi-ve-calisma-baglami.md)** — Her kurumsal müşterinin ayrı bir veritabanı vardır. Şirketler kendi kayıtlarını korur ve yalnızca açıkça belirlenen tanımları paylaşır.
 
-**[Çalışma bağlamı](sirket-yapisi-ve-calisma-baglami.md)** — **Çok şirketli görüntüleme, tek şirketli işlem.** Ortak kutular ve özetler yetkili olduğunuz şirketleri birlikte gösterebilir. Her kurumsal işlem yalnızca ilgili şirket adına yapılır. Grup raporları salt okunurdur.
+**[Çalışma bağlamı](sirket-yapisi-ve-calisma-baglami.md)** — **Çok şirketli görüntüleme, tek şirketli işlem.** Ortak kutular ve özetler yetkili olduğunuz şirketleri birlikte gösterebilir. Sıfırdan başlatılan işlem çalışma şirketinize, mevcut kayıt üzerindeki işlem kaydın şirketine aittir. Bir kaydı açmak çalışma şirketinizi değiştirmez. Grup raporları salt okunurdur.
 
 **Olay altyapısı** — Bir yerde olan olayı (ör. yeni cihazdan giriş) ilgilenen hizmetlere iletir.
 

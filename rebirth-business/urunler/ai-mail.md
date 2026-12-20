@@ -6,7 +6,7 @@ Kişisel ve kurumsal e-posta hesaplarını tek merkezde birleştiren, yapay zek�
 
 ## Tek gelen kutusu, doğru gönderen hesap
 
-Kişisel iletilerinizi ve erişebildiğiniz şirketlerin posta kutularını birlikte izleyin. Her iletinin hangi hesaba geldiğini listede görürsünüz. Tasarım A.Ş.’ye gelen numune teslim mesajını açtığınızda yanıtın gönderen alanında bu şirketin yetkili adresi görünür. Az önce Mobilya A.Ş. için yazdığınız yanıtın adresi yeni iletiye taşınmaz.
+Kişisel iletilerinizi ve erişebildiğiniz şirketlerin posta kutularını birlikte izleyin. Her iletinin hangi hesaba geldiğini listede görürsünüz. Tasarım A.Ş.’ye gelen numune teslim mesajını açtığınızda yanıtın gönderen alanında bu şirketin yetkili adresi görünür. Az önce Mobilya A.Ş. için yazdığınız yanıtın adresi yeni iletiye taşınmaz. Tasarım A.Ş. adına yanıt vermek çalışma şirketinizi değiştirmez.
 
 <img src="gorseller/mail-sirket.svg" width="720" alt="Birleşik kutuda kişisel iletiler ve iki şirketin yazışmaları var. Tasarım A.Ş. için yanıt yalnızca şirketin proje hesabından gönderiliyor.">
 

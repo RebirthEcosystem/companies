@@ -50,19 +50,33 @@ Mobilya A.Ş. adına satış yapan kişi kendi deposunda 80 sandalye görür. Di
 | [Home](../urunler/home.md) | Yetkili olduğunuz şirketlerin satış özetleri | Seçtiğiniz kaydın sahibi olan şirkette, ilgili uygulamada |
 | [Destek Masası](../urunler/destek-masasi.md) | Ortak ekibe gelen, şirket adıyla işaretlenmiş talepler | Açtığınız talebin şirketinde, o şirketin yetkili hattından |
 | [AI Mail](../urunler/ai-mail.md) | Erişebildiğiniz kurumsal kutular ve kişisel iletiler | Kurumsal yanıtta iletinin geldiği şirketin yetkili hesabıyla |
-| [ERP](../urunler/erp.md) | Grup raporunda şirketlerin karşılaştırmalı sonuçları | Grup raporu salt okunur. Belgeyi düzenlemek için ilgili şirkete geçersiniz. |
+| [ERP](../urunler/erp.md) | Grup raporunda şirketlerin karşılaştırmalı sonuçları | Grup raporu salt okunur. Belgeyi açtığınızda işlem yetkiniz belgenin şirketinde kontrol edilir. |
 
-**İşlem sırasında tek şirket etkindir.** Ortak listeden bir kayıt açtığınızda Rebirth kaydın şirketini gösterir ve o şirketteki erişiminizi doğrular. Yanıt vermek için ayrıca elle şirket değiştirmeniz gerekmez. Yeni bir kayıtta şirket belli değilse önce işlem yapacağınız şirketi seçersiniz.
+## Yeni bir işlem hangi şirkette başlar?
 
-## Şirketi nereden değiştirirsiniz?
+**Çalışma şirketiniz yalnızca siz değiştirdiğinizde değişir.** Örneğin Mobilya A.Ş.’de çalışırken İnşaat A.Ş.’nin destek bildirimi geldi. Talebi açıp İnşaat A.Ş.’nin yetkili hattından yanıtladınız. Ardından ERP menüsünden **Yeni fatura** seçtiğinizde formda yine Mobilya A.Ş. görünür.
 
-Ece, üst çubukta görünen şirket adına dokunarak veya hesap menüsünde **Kapsam değiştir** komutunu seçerek Mobilya A.Ş.’den Tasarım A.Ş.’ye geçer. Mobilya A.Ş.’de hazırladığı teklif kendi şirketinde kalır. Ece teklifi düzenlemek için önce o şirkete döner. [Hub](../urunler/hub.md) ise uygulamalar arasında geçiş sağlar.
+<img src="gorseller/baglam-calisma.svg" width="720" alt="Mobilya A.Ş. çalışma şirketi olarak kalır. İnşaat A.Ş. adına 2182 numaralı talep yanıtlanır. Menüden açılan yeni fatura Mobilya A.Ş. adına başlar.">
 
-<img src="gorseller/baglam-etkin.svg" width="720" alt="Üst çubuktaki kapsam seçiminde Mobilya A.Ş. etkin. Ece Tasarım A.Ş.’ye geçebilir. İki şirketin grup raporu salt okunur.">
+| Kavram | Neyi belirler? |
+|---|---|
+| Görüntüleme kapsamı | Hangi şirketlerin kayıtlarını birlikte görebileceğinizi belirler. |
+| Çalışma şirketi | Bir kayda bağlı olmadan başlattığınız yeni işlemlerde formun hangi şirket adına açılacağını belirler. |
+| Kayıt bağlamı | Mevcut kaydın sahibini ve o kayıt üzerinde hangi şirketin yetkilerinin uygulanacağını belirler. |
 
-**Varsayılan şirket yalnızca başlangıç seçiminizdir.** Merkezde onaylanmamış bir şirketi çalışma alanı olarak seçemezsiniz. Rebirth, üyeliği, uygulama hakkını, lisans durumunu ve işlem yetkisini kontrol eder. Erişiminiz kaldırıldığında önceki seçiminizle çalışmaya devam edemezsiniz. Lisans yalnızca okumaya izin veriyorsa kayıtları değiştiremezsiniz.
+**Kaydın içinden başlatılan işlemlerde kaynak belge önemlidir.** İnşaat A.Ş.’nin siparişinden fatura oluşturursanız Rebirth faturanın İnşaat A.Ş. adına düzenleneceğini gösterir. İşlem şirketi çalışma şirketinizden farklıysa yeni belge oluşturmadan veya mali sonuç doğuran bir işlemi gerçekleştirmeden önce açık onay ister. [ERP’de onay örneğini görün.](../urunler/erp.md#siparişten-fatura-oluşturma)
 
-Ajanlar ve arka plan işleri yalnızca açıkça yetkilendirildikleri şirket adına ve kendilerine verilen izinlerle işlem yapar. Bir ajanın iki şirketin raporunu görebilmesi, iki şirkette de kayıt oluşturabileceği anlamına gelmez.
+Bir kaydı görüntülerken veya rutin destek yanıtı verirken sırf şirket farklı diye ek onay gerekmez. Kaydın şirketi görünür ve her işlemde yetkiniz kontrol edilir. Onay, eksik bir yetkinin yerine geçmez.
+
+## Çalışma şirketini değiştirme
+
+Üst çubuktaki şirket adına dokunun veya hesap menüsünden **Kapsam değiştir** komutunu seçin. [Hub](../urunler/hub.md) üzerinden uygulama değiştirmek ya da [Tezgâh](tezgah.md) üzerinde önceki bir teklife dönmek bu seçimi değiştirmez. Teklif kendi şirketinde kalır.
+
+<img src="gorseller/baglam-etkin.svg" width="720" alt="Ece’nin çalışma şirketi Mobilya A.Ş. Ece, Tasarım A.Ş.’yi seçebilir veya iki şirketin salt okunur grup raporunu inceleyebilir.">
+
+**Varsayılan şirket yalnızca başlangıç seçiminizdir.** Merkezde onayı bekleyen veya reddedilen şirketler seçilemez. Geçici kullanım izni verilen şirket seçilebilir, ancak yapısal işlemler (C3) kapalıdır. Rebirth üyeliği, uygulama hakkını, lisansı ve işlem yetkisini kontrol eder. Erişiminiz kaldırıldığında önceki seçiminizle çalışmaya devam edemezsiniz. Lisans yalnızca okumaya izin veriyorsa kayıtları değiştiremezsiniz.
+
+**Ajanlar ve otomasyonlar da aynı kurallara uyar.** Her işin şirketi ve işlem yetkisi açıkça belirlenir. Sonradan çalışma şirketinizi değiştirmeniz, bekleyen bir işi başka şirkete taşımaz. Gerekli onay alınmadan işlem yürütülmez.
 
 ## Her uygulama yalnızca ihtiyacı olan bilgiyi sorar
 

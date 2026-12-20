@@ -16,7 +16,7 @@ WhatsApp Business, sosyal medya, e-posta, telefon, canlı sohbet, müşteri ve b
 
 ### Ortak kutudan doğru şirket adına yanıt verin
 
-Ekin Bayi’nin **#2184** numaralı talebini açtığınızda Mobilya A.Ş. adı ve WhatsApp hattı görünür. Rebirth o şirketteki erişiminizi kontrol eder. Yanıtınız Mobilya A.Ş.’nin yetkili hattından çıkar. Ardından Yazılım A.Ş.’nin lisans talebine geçtiğinizde şirket ve gönderen hesap yeni talebe göre belirlenir. Her talepte şirketi elle seçmeniz gerekmez.
+Ekin Bayi’nin **#2184** numaralı talebini açtığınızda Mobilya A.Ş. adı ve WhatsApp hattı görünür. Rebirth o şirketteki erişiminizi kontrol eder. Yanıtınız Mobilya A.Ş.’nin yetkili hattından çıkar. Ardından Yazılım A.Ş.’nin lisans talebine geçtiğinizde şirket ve gönderen hesap yeni talebe göre belirlenir. Şirket adı ve gönderici hat her talepte görünür. Rutin bir yanıt için şirketi elle değiştirmeniz veya sırf şirket farklı diye ayrıca onay vermeniz gerekmez. Çalışma şirketiniz aynı kalır.
 
 <img src="gorseller/destek-yanit-kapsami.svg" width="720" alt="Üç şirketin talepleri aynı listede. 2184 numaralı talebe yalnızca Mobilya A.Ş. hattından ve yanıt yetkisiyle karşılık veriliyor.">
 

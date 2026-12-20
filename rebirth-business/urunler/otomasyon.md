@@ -78,7 +78,7 @@ Bir faturanın vadesi geçtiğinde önce açık bakiyeyi ve müşterinin itirazl
 
 F-2048 için finans sorumlusu saat 10.16’da onay verdi. Bir dakika sonra ödeme ERP’ye işlendi. Otomasyon gönderim öncesi kaydı yeniden okuduğunda bakiyenin kapandığını gördü. Önceki onay geçerliliğini yitirdi ve müşteri gereksiz bir ödeme hatırlatması almadı.
 
-**Kontrol sizde kalır.** Kuralın hangi şirket adına, kimin verdiği yetkiyle çalıştığını görebilir ve kuralı duraklatabilirsiniz. Zamanlanmış işler ve ajanlar yalnızca açıkça tanımlanan yetkilerle çalışır. İşlem anında ilgili şirketteki izin yeniden kontrol edilir. Akışı başlatan kişi başka bir şirkete geçse bile bekleyen işin şirketi değişmez. Bir adım başarısız olduğunda çalıştırma kaydı, sorunun hangi işlemde yaşandığını ve nedenini gösterir.
+**Kontrol sizde kalır.** Kuralın hangi şirket adına, kimin verdiği yetkiyle çalıştığını görebilir ve kuralı duraklatabilirsiniz. Zamanlanmış işler ve ajanlar yalnızca açıkça tanımlanan yetkilerle çalışır. İşlem anında ilgili şirketteki izin yeniden kontrol edilir. Akışı başlatan kişi başka bir şirkete geçse bile bekleyen işin şirketi değişmez. Ajan ve otomasyon, çalışma şirketinden farklı bir şirket adına yeni belge oluşturmadan veya mali işlem yapmadan önce ilgili şirket için açık onay arar. Gerekli onay yoksa işlem bekler. Bir adım başarısız olduğunda çalıştırma kaydı, sorunun hangi işlemde yaşandığını ve nedenini gösterir.
 
 ---
 

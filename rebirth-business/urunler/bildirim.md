@@ -28,7 +28,7 @@ Bir sipariş onay beklediğinde ilgili yönetici, bir destek talebi atandığın
 
 ## Bildirimden doğrudan işleme
 
-Farklı şirketlerin bildirimlerini aynı listede görebilirsiniz. İki şirketin siparişlerini yönetirken Mobilya A.Ş. için bir satın alma bildirimi aldınız. Bildirimi açtığınızda Rebirth ilgili şirketteki siparişe gider ve güncel erişim yetkinizi kontrol eder. Şirket değiştirip belge numarasını aramanız gerekmez.
+Farklı şirketlerin bildirimlerini aynı listede görebilirsiniz. İki şirketin siparişlerini yönetirken Mobilya A.Ş. için bir satın alma bildirimi aldınız. Bildirimi açtığınızda Rebirth ilgili şirketteki siparişe gider ve güncel erişim yetkinizi kontrol eder. Çalışma şirketiniz değişmez. Siparişi incelemek için ek şirket onayı gerekmez. Çalışma şirketinizden farklı bir şirket adına mali sonuç doğuran işlem yaparsanız Rebirth önce işlem şirketini gösterir ve açık onayınızı ister.
 
 <img src="gorseller/bildirim-kayit.svg" width="720" alt="Mobilya A.Ş. için 50 adetlik M2 siparişi. Bildirim okundu, sipariş onay bekliyor.">
 

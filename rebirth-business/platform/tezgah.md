@@ -14,7 +14,11 @@ Deniz Otelcilik 12 sandalye ve üç masa için fiyat istiyor. Teklifteki M2 sat�
 
 Müşteri geçen sefer ödediği fiyatı soruyor. İlgili cari hesabı ve önceki satışları açıp fiyatı kontrol ediyorsunuz. Teklife döndüğünüzde girdiğiniz miktarlar yerinde. Yeni bir teklif açarsanız ayrı pencerede çalışırsınız. Aynı cari kartını tekrar çağırırsanız Tezgâh açık olan kartı öne getirir.
 
-**Her belge kendi şirketinde kalır.** ERP’de şirket, şube ve mali yıl üst çubukta görünür. Şirket adına tıklayarak veya hesap menüsünden **Kapsam değiştir** seçeneğini kullanarak geçiş yaparsınız. [Şirket değiştirdiğinizde](sirket-yapisi-ve-calisma-baglami.md) açık teklif kendi şirketinde kalır. Teklifi düzenlemeye devam etmek için o şirkete dönersiniz. Pencereyi küçültmek de belgeyi kaydetmez. Kaydedilmemiş değişiklikler kapatma sırasında korunur.
+**Her belge kendi şirketinde kalır.** ERP’nin üst çubuğunda [çalışma şirketiniz](sirket-yapisi-ve-calisma-baglami.md), şube ve mali yıl görünür. Belgenin başlığında ise belgenin şirketi yer alır.
+
+Tasarım A.Ş.’de çalışırken Mobilya A.Ş.’deki açık teklifinize dönerseniz Rebirth bu teklifteki erişiminizi yeniden kontrol eder. Teklifi düzenlemek için çalışma şirketinizi değiştirmeniz gerekmez. Menüden sıfırdan açtığınız bir sonraki teklif yine Tasarım A.Ş. adına başlar.
+
+Pencereyi küçültmek de belgeyi kaydetmez. Kaydedilmemiş değişiklikler kapatma sırasında korunur.
 
 ## Klavyeden elinizi çekmeden çalışın
 

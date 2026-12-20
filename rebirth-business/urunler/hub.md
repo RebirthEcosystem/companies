@@ -6,7 +6,7 @@
 
 Rebirth Hub, yetkili olduğunuz uygulamaları bir araya getiren geçiş menüsüdür. Çalıştığınız belgeyi kapatmadan başka bir uygulamayı açar, işiniz bittiğinde belgenize dönersiniz. Hub için ayrı lisans gerekmez.
 
-<img src="gorseller/hub-gecis.svg" width="720" alt="ERP’de T-826 teklifi açıkken Hub’dan AI Drive seçiliyor. Etkin şirket, arama, bildirimler ve hesap menüsü üst çubukta ayrı duruyor.">
+<img src="gorseller/hub-gecis.svg" width="720" alt="ERP’de T-826 teklifi açıkken Hub’dan AI Drive seçiliyor. Çalışma şirketi, arama, bildirimler ve hesap menüsü üst çubukta ayrı duruyor.">
 
 ## Teklifi kapatmadan ölçülere bakın
 
@@ -25,7 +25,7 @@ Deniz Otelcilik için teklif hazırlarken müşteri M2 sandalyenin ölçülerini
 | Cihazları ve oturumları incelemek | Avatar menüsünden [Rebirth Hesabı](hesap.md) panelini açın. |
 | Şirketin kullanıcılarını yönetmek | Yönetim yetkiniz varsa Hub’dan [Yönetim Merkezi](yonetim.md) uygulamasını açın. |
 
-[Etkin kapsam](../platform/sirket-yapisi-ve-calisma-baglami.md) kimin adına çalıştığınızı gösterir. Şirket değiştirdiğinizde o şirketteki haklarınız geçerli olur. Bireysel kullanımda şirket yönetimi gösterilmez.
+Üst çubuktaki [çalışma şirketi](../platform/sirket-yapisi-ve-calisma-baglami.md) yeni işlemlerin hangi şirkette başlayacağını gösterir. Hub’dan başka bir uygulama açmanız veya başka şirkete ait bir kayda gitmeniz bu seçimi değiştirmez. Bireysel kullanımda şirket yönetimi gösterilmez.
 
 ## Bir ajan sizin adınıza ne yapabilir?
 

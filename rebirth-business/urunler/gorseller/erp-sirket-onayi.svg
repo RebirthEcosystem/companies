@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="445" viewBox="0 0 760 445" font-family="Inter, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="445" rx="20" fill="#1c1c1f" stroke="none"/>
+<g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></g>
+<text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Siparişten fatura oluştur</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Rebirth ERP</text>
+<path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="84" width="712" height="61" rx="10" fill="#392f25" stroke="none"/>
+<g transform="translate(43 102) scale(1.0416666666666667)" fill="none" stroke="#ffce86" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></g>
+<text x="86" y="122" font-size="18" font-weight="700" fill="#ffce86" text-anchor="start">Faturayı farklı bir şirket adına oluşturuyorsunuz.</text>
+<text x="37" y="185" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Çalışma şirketiniz</text>
+<text x="719" y="185" font-size="17" font-weight="700" fill="#fafafa" text-anchor="end">Mobilya A.Ş.</text>
+<text x="37" y="231" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Kaynak belge</text>
+<text x="719" y="231" font-size="17" font-weight="700" fill="#fafafa" text-anchor="end">İnşaat A.Ş.   /   Satış siparişi #1824</text>
+<text x="37" y="277" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Faturanın şirketi</text>
+<text x="719" y="277" font-size="17" font-weight="700" fill="#ffce86" text-anchor="end">İnşaat A.Ş.</text>
+<path d="M26 300H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="37" y="335" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Çalışma şirketiniz Mobilya A.Ş. olarak kalacak.</text>
+<rect x="160" y="367" width="137" height="51" rx="10" fill="#28282d" stroke="#404045"/>
+<text x="228" y="399" font-size="16" font-weight="700" fill="#fafafa" text-anchor="middle">Vazgeç</text>
+<rect x="313" y="367" width="418" height="51" rx="10" fill="#ffce86" stroke="none"/>
+<text x="522" y="399" font-size="17" font-weight="700" fill="#1c1c1f" text-anchor="middle">İnşaat A.Ş. adına devam et</text></svg>

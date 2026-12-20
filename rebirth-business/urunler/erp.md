@@ -14,7 +14,17 @@ Kullanıcı teklif satırında ürün rehberini açar, varyantı seçer ve doğr
 
 ## İşletme büyüdüğünde
 
-Satın alma, stok, satış, finans ve muhasebe aynı ticari temelde ilerler. Bayi portalı, mağaza, üretim ve e-ticaret bu temelden yararlanır. Yetkili yöneticiler şirketlerin sonuçlarını salt okunur grup raporunda karşılaştırabilir. Fatura düzenlerken üst çubukta [etkin şirketi](../platform/sirket-yapisi-ve-calisma-baglami.md), şubeyi ve mali dönemi görürsünüz. Şirket değiştirdiğinizde önceki şirketin faturası yeni şirkete taşınmaz.
+Satın alma, stok, satış, finans ve muhasebe aynı ticari temelde ilerler. Bayi portalı, mağaza, üretim ve e-ticaret bu temelden yararlanır. Yetkili yöneticiler şirketlerin sonuçlarını salt okunur grup raporunda karşılaştırabilir. Üst çubukta [çalışma şirketinizi](../platform/sirket-yapisi-ve-calisma-baglami.md), şubeyi ve mali dönemi görürsünüz. Menüden **Yeni fatura** dediğinizde formda çalışma şirketiniz açıkça gösterilir.
+
+## Siparişten fatura oluşturma
+
+Çalışma şirketiniz Mobilya A.Ş. iken İnşaat A.Ş.’nin **#1824** numaralı siparişini açtınız. Siparişte **Fatura oluştur** komutunu seçtiğinizde Rebirth, kaynak siparişi ve faturanın hangi şirket adına oluşturulacağını gösterir.
+
+<img src="gorseller/erp-sirket-onayi.svg" width="720" alt="Çalışma şirketi Mobilya A.Ş. Sipariş 1824 ve oluşturulacak fatura İnşaat A.Ş.’ye ait. Kullanıcı vazgeçebilir veya İnşaat A.Ş. adına devam edebilir.">
+
+**İnşaat A.Ş. adına devam et** seçeneğiyle yalnızca bu işlemi onaylarsınız. Vazgeçerseniz fatura oluşmaz. Her iki durumda da çalışma şirketiniz Mobilya A.Ş. olarak kalır.
+
+Bir belgeyi **Kopyala** komutuyla çoğaltırken de hedef şirketi açıkça görürsünüz. Kaynak belge yerinde kalır. İşlem şirketi çalışma şirketinizden farklıysa yeni belge üretmek veya mali sonuç doğuran bir işlem yapmak için açık onay gerekir. İlgili şirkette işlem yetkiniz yoksa onayla ilerleyemezsiniz.
 
 ## Aralıkta kesilen fatura, ocakta gelen ödeme
 
