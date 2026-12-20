@@ -19,7 +19,7 @@ Bir kişi AI Mail ve Contacts ile başlayabilir. İş kurduğunda web sitesini C
 |---|---|---|
 | [Çatı](platform/cati.md) | Kurum hangi hakları edindi? | Lisans, paket, sözleşme ve bayi |
 | [1 · Çekirdek](platform/cekirdek.md) | Kim, hangi şirkette ne yapabilir? | Rebirth Hesabı, üyelik, yetki ve çalışma bağlamı |
-| [2 · Hizmetler](platform/hizmetler.md) | Uygulamalar neyi paylaşır? | [Bildirim](urunler/bildirim.md) · [İletişim](urunler/iletisim.md) · [Otomasyon](urunler/otomasyon.md) · [Drive](urunler/ai-drive.md) |
+| [2 · Hizmetler](platform/hizmetler.md) | Uygulamalar neyi paylaşır? | [Bildirim](urunler/bildirim.md) · [İletişim](urunler/iletisim.md) · [Otomasyon](urunler/otomasyon.md) · [Drive](urunler/ai-drive.md) · [Çıktı Merkezi](urunler/cikti.md) |
 | [3 · Deneyim](platform/deneyim.md) | Nereye giderim, ne ekleyebilirim? | [Home](urunler/home.md) · [Hub](urunler/hub.md) · [Store](urunler/store.md) · [Tezgâh](platform/tezgah.md) |
 | 4a · Temel uygulamalar | Kendi başıma nasıl başlarım? | [Rebirth AI Identity](urunler/ai-identity.md) · [Rebirth AI Mail](urunler/ai-mail.md) · [Rebirth AI Contacts](urunler/ai-contacts.md) · [Rebirth AI Drive](urunler/ai-drive.md) |
 | 4b · İş uygulamaları | İşimi nerede yönetirim? | [ERP](urunler/erp.md) · [Destek Masası](urunler/destek-masasi.md) · [CMS](urunler/cms.md) |
@@ -90,7 +90,7 @@ Kendi arayüzü olması, ayrı lisanslanması ve başka uygulama olmadan çalı�
 | Bileşen | Ne işe yarar? |
 |---|---|
 | **Drive** | Rebirth uygulamalarının dosyaları referansla bağlamak, sürümleri ve erişimi yönetmek için kullandığı ortak hizmettir. |
-| **Çıktı** | Belge şablonu, tasarım, yazdırma ve PDF üretimini tek yerden sağlar. |
+| **[Çıktı Merkezi](urunler/cikti.md)** | Tüm uygulamalarda belge, rapor ve etiket tasarımını, önizlemeyi, baskıyı ve PDF üretimini bir araya getirir. |
 | **Yönetim** | Kişileri, erişimleri ve organizasyonu yöneticinin düzenlediği ekranlardır. |
 | **Yapılandırma** | Numara serileri, tanım tabloları, parametreler ve politikaları tutar. |
 | **[Bildirim Merkezi](urunler/bildirim.md)** | Kime, ne zaman ve hangi kanaldan haber verileceğini belirler. Tüm uygulamaların bildirimlerini tek kutuda toplar ve ilgili kayda götürür. |

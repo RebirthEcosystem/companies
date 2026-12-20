@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="441" viewBox="0 0 760 441" font-family="Inter, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="441" rx="20" fill="#1c1c1f" stroke="none"/>
+<g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M10 12h4"/><path d="M10 8h4"/><path d="M14 21v-3a2 2 0 0 0-4 0v3"/><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"/><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/></g>
+<text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Marka ve çıktı profilleri</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Kuzey Yazılım    /    Antalya</text>
+<path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="87" width="230" height="260" rx="10" fill="#faf9f4" stroke="none"/>
+<rect x="44" y="111" width="44" height="44" rx="10" fill="#12645a" stroke="none"/>
+<text x="66" y="141" font-size="24" font-weight="700" fill="#faf9f4" text-anchor="middle">K</text>
+<text x="44" y="192" font-size="21" font-weight="700" fill="#212933" text-anchor="start">Kuzey Yazılım</text>
+<text x="44" y="219" font-size="15" font-weight="400" fill="#53616a" text-anchor="start">Marka profili</text>
+<rect x="44" y="242" width="34" height="26" rx="5" fill="#12645a" stroke="none"/>
+<rect x="86" y="242" width="34" height="26" rx="5" fill="#212933" stroke="none"/>
+<rect x="128" y="242" width="34" height="26" rx="5" fill="#c5dcd4" stroke="none"/>
+<text x="44" y="312" font-size="15" font-weight="700" fill="#12645a" text-anchor="start">Logo   ·   Drive</text>
+<rect x="273" y="87" width="462" height="80" rx="10" fill="#28282d" stroke="none"/>
+<rect x="290" y="103" width="46" height="46" rx="10" fill="#343439" stroke="none"/>
+<g transform="translate(301 114) scale(1.0)" fill="none" stroke="#bbbdc6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M10 12h4"/><path d="M10 8h4"/><path d="M14 21v-3a2 2 0 0 0-4 0v3"/><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"/><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/></g>
+<text x="352" y="120" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Şirket varsayılanı</text>
+<text x="352" y="145" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">Standart teslim formu</text>
+<rect x="273" y="177" width="462" height="80" rx="10" fill="#28282d" stroke="none"/>
+<rect x="290" y="193" width="46" height="46" rx="10" fill="#343439" stroke="none"/>
+<g transform="translate(301 204) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></g>
+<text x="352" y="210" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Müşteriye özel şablon</text>
+<text x="352" y="235" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">Deniz Otelcilik   /   İmzalı teslim</text>
+<rect x="273" y="267" width="462" height="80" rx="10" fill="#28282d" stroke="none"/>
+<rect x="290" y="283" width="46" height="46" rx="10" fill="#343439" stroke="none"/>
+<g transform="translate(301 294) scale(1.0)" fill="none" stroke="#a5caff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"/><rect x="6" y="14" width="12" height="8" rx="1"/></g>
+<text x="352" y="300" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Şube baskı profili</text>
+<text x="352" y="325" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">Antalya   /   Ofis 02   /   A4   /   2 kopya</text>
+<rect x="24" y="364" width="712" height="57" rx="10" fill="#24322f" stroke="none"/>
+<g transform="translate(42 381) scale(0.875)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></g>
+<text x="78" y="399" font-size="16" font-weight="700" fill="#8be0be" text-anchor="start">Seçilen şablon   ·   İmzalı teslim     /     Yazıcı   ·   Ofis 02</text></svg>

@@ -4,7 +4,7 @@
 
 **[Drive](../urunler/ai-drive.md)** — Rebirth uygulamalarının dosyaları referansla bağlamak, sürümleri ve erişimi yönetmek için kullandığı ortak hizmettir.
 
-**Çıktı** — Belge şablonu, tasarım, yazdırma ve PDF üretimini tek yerden sağlar.
+**[Çıktı Merkezi](../urunler/cikti.md)** — Tüm uygulamalarda belge, rapor ve etiket tasarımını, önizlemeyi, baskıyı ve PDF üretimini bir araya getirir.
 
 **Yönetim** — Kişileri, erişimleri ve organizasyonu yöneticinin düzenlediği ekranlardır.
 
@@ -34,10 +34,10 @@
 
 [Ürün haritası](../README.md)
 
-## Bir çıktı fikrinin ilk çizimleri
+## Bir kez tasarlayın, binlerce kez kullanın
 
-Teklif, etiket ve özel belgenin aynı tasarım ortamından hazırlanması hedefleniyor. Satırlar belgeden, logo Drive’dan, yasal bilgiler organizasyondan gelir. Çıktı alındıktan sonra eski belgenin görünümü korunmalı.
+[Çıktı Merkezi’nde](../urunler/cikti.md) tasarımcı işletmeye özel teslim formunu hazırlar. Operatör ERP kaydından çıktıyı alır. Drive kesinleşmiş dosyayı saklar, İletişim Merkezi alıcısına ulaştırır.
 
-[Ortak tasarım fikri](../urunler/gorseller/02.png) · [Belge taslak ekranı](../urunler/gorseller/03.png)
+[Görsel tasarımcı](../urunler/gorseller/cikti-tasarim.svg) · [Operatör ekranı](../urunler/gorseller/cikti-operator.svg) · [Çıktı geçmişi](../urunler/gorseller/cikti-gecmis.svg)
 
 [Bildirim](../urunler/bildirim.md) · [İletişim](../urunler/iletisim.md) · [Otomasyon](../urunler/otomasyon.md) · [Meridian](../urunler/meridian.md)
