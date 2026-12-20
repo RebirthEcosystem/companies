@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="502" viewBox="0 0 760 502" font-family="Inter, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="502" rx="20" fill="#1c1c1f" stroke="none"/>
+<g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/><path d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1"/></g>
+<text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Ekin Bayi   /   İletişim geçmişi</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Mobilya A.Ş.</text>
+<path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="85" width="712" height="92" rx="10" fill="#28282d" stroke="none"/>
+<g transform="translate(42 102) scale(0.875)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/></g>
+<text x="78" y="119" font-size="16" font-weight="700" fill="#8be0be" text-anchor="start">WhatsApp   ·   09.00</text>
+<text x="43" y="152" font-size="17" font-weight="400" fill="#fafafa" text-anchor="start">“M2 sandalyenin menteşesi sıkıştı. Bir de faturamı tekrar yollar mısınız?”</text>
+<path d="M380 177V199H192V219M380 199H568V219" fill="none" stroke="#bbbdc6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="219" width="336" height="111" rx="10" fill="#28282d" stroke="#404045"/>
+<text x="41" y="252" font-size="18" font-weight="700" fill="#8be0be" text-anchor="start">#2184   ·   Menteşe arızası</text>
+<text x="41" y="282" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Satış sonrası</text>
+<text x="41" y="311" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">İncelemede</text>
+<rect x="400" y="219" width="336" height="111" rx="10" fill="#28282d" stroke="#404045"/>
+<text x="417" y="252" font-size="18" font-weight="700" fill="#a5caff" text-anchor="start">#2185   ·   Fatura kopyası</text>
+<text x="417" y="282" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Muhasebe</text>
+<text x="417" y="311" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">Çözüldü   ·   09.08</text>
+<path d="M192 330V374M186 339L192 331L198 339" fill="none" stroke="#8be0be" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="374" width="712" height="101" rx="10" fill="#23332f" stroke="none"/>
+<g transform="translate(42 393) scale(0.875)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></g>
+<text x="78" y="411" font-size="16" font-weight="700" fill="#8be0be" text-anchor="start">E-posta   ·   09.12</text>
+<text x="43" y="449" font-size="18" font-weight="400" fill="#fafafa" text-anchor="start">“İstediğiniz fotoğraf ekte.”</text>
+<rect x="482" y="407" width="232" height="30" rx="15" fill="#303036" stroke="none"/>
+<text x="598.0" y="427" font-size="14" font-weight="700" fill="#8be0be" text-anchor="middle">#2184’e eklendi</text></svg>

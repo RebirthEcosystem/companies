@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="498" viewBox="0 0 760 498" font-family="Inter, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="498" rx="20" fill="#1c1c1f" stroke="none"/>
+<g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"/></g>
+<text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Talepten iş emrine</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">#2184   /   İş emri SE-36</text>
+<path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M49 137V371" fill="none" stroke="#53545e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="29" y="118" width="40" height="40" rx="20" fill="#28282d" stroke="none"/>
+<g transform="translate(38 127) scale(0.9166666666666666)" fill="none" stroke="#a5caff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"/><path d="M21 16v2a4 4 0 0 1-4 4h-5"/></g>
+<text x="85" y="134" font-size="18" font-weight="700" fill="#fafafa" text-anchor="start">Destek Masası   ·   #2184</text>
+<text x="85" y="160" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Bayi arızayı bildirdi ve fotoğrafı gönderdi.</text>
+<text x="725" y="138" font-size="16" font-weight="700" fill="#a5caff" text-anchor="end">1. gün</text>
+<rect x="29" y="196" width="40" height="40" rx="20" fill="#28282d" stroke="none"/>
+<g transform="translate(38 205) scale(0.9166666666666666)" fill="none" stroke="#ffce86" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></g>
+<text x="85" y="212" font-size="18" font-weight="700" fill="#fafafa" text-anchor="start">Servis Yönetimi   ·   SE-36</text>
+<text x="85" y="238" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Teknik ekip randevuyu bayiyle kesinleştirdi.</text>
+<text x="725" y="216" font-size="16" font-weight="700" fill="#ffce86" text-anchor="end">1. gün</text>
+<rect x="29" y="274" width="40" height="40" rx="20" fill="#28282d" stroke="none"/>
+<g transform="translate(38 283) scale(0.9166666666666666)" fill="none" stroke="#cfb1ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"/></g>
+<text x="85" y="290" font-size="18" font-weight="700" fill="#fafafa" text-anchor="start">Yerinde işlem tamamlandı</text>
+<text x="85" y="316" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Menteşe değiştirildi. Servis sonucu talebe eklendi.</text>
+<text x="725" y="294" font-size="16" font-weight="700" fill="#cfb1ff" text-anchor="end">2. gün</text>
+<rect x="29" y="352" width="40" height="40" rx="20" fill="#28282d" stroke="none"/>
+<g transform="translate(38 361) scale(0.9166666666666666)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/></g>
+<text x="85" y="368" font-size="18" font-weight="700" fill="#fafafa" text-anchor="start">Bayi çözümü doğruladı</text>
+<text x="85" y="394" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">“Sandalye artık sorunsuz kapanıyor.”</text>
+<text x="725" y="372" font-size="16" font-weight="700" fill="#8be0be" text-anchor="end">2. gün</text>
+<rect x="24" y="420" width="712" height="57" rx="10" fill="#24322f" stroke="none"/>
+<g transform="translate(42 437) scale(0.875)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></g>
+<text x="78" y="455" font-size="16" font-weight="700" fill="#8be0be" text-anchor="start">Talep kapandı   ·   Servis raporu ve görüşmeler aynı kayıttan açılır.</text></svg>

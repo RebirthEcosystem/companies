@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="478" viewBox="0 0 760 478" font-family="Inter, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="478" rx="20" fill="#1c1c1f" stroke="none"/>
+<g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></g>
+<text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Hizmet süreleri   /   #2184</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Satış sonrası   ·   İlk yanıt</text>
+<path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="27" y="111" font-size="21" font-weight="700" fill="#fafafa" text-anchor="start">İlk yanıt hedefi</text>
+<rect x="550" y="87" width="182" height="30" rx="15" fill="#303036" stroke="none"/>
+<text x="641.0" y="107" font-size="14" font-weight="700" fill="#ffce86" text-anchor="middle">15 dakika hedef</text>
+<rect x="30" y="145" width="700" height="10" rx="5" fill="#46464e" stroke="none"/>
+<rect x="30" y="145" width="280" height="10" rx="5" fill="#8be0be" stroke="none"/>
+<text x="30" y="183" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">09.00   Talep açıldı</text>
+<text x="727" y="183" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">09.15   İlk yanıt sınırı</text>
+<rect x="24" y="211" width="342" height="167" rx="10" fill="#28282d" stroke="none"/>
+<g transform="translate(42 230) scale(0.875)" fill="none" stroke="#cfb1ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/></g>
+<text x="77" y="248" font-size="17" font-weight="700" fill="#cfb1ff" text-anchor="start">İç bildirim</text>
+<text x="42" y="288" font-size="19" font-weight="700" fill="#fafafa" text-anchor="start">Destek temsilcisi</text>
+<text x="42" y="327" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Yetki kontrolünden sonra</text>
+<text x="42" y="352" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">doğrudan #2184 açılır.</text>
+<rect x="394" y="211" width="342" height="167" rx="10" fill="#28282d" stroke="none"/>
+<g transform="translate(412 230) scale(0.875)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></g>
+<text x="447" y="248" font-size="17" font-weight="700" fill="#8be0be" text-anchor="start">Müşteri yanıtı</text>
+<text x="412" y="288" font-size="19" font-weight="700" fill="#fafafa" text-anchor="start">Ekin Bayi</text>
+<text x="412" y="327" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Mobilya A.Ş. WhatsApp</text>
+<text x="412" y="352" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">hattından yanıt verilir.</text>
+<rect x="24" y="399" width="712" height="57" rx="10" fill="#24322f" stroke="none"/>
+<g transform="translate(42 416) scale(0.875)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></g>
+<text x="78" y="434" font-size="16" font-weight="700" fill="#8be0be" text-anchor="start">09.06   ·   Temsilci ilk yanıtı verdi. Çözüm süresi işlemeye devam ediyor.</text></svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="484" viewBox="0 0 760 484" font-family="Inter, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="484" rx="20" fill="#1c1c1f" stroke="none"/>
+<g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 16v5"/><path d="M16 14v7"/><path d="M20 10v11"/><path d="m22 3-8.646 8.646a.5.5 0 0 1-.708 0L9.354 8.354a.5.5 0 0 0-.707 0L2 15"/><path d="M4 18v3"/><path d="M8 14v7"/></g>
+<text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Ekip performansı</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Mobilya A.Ş.   /   Son 30 gün</text>
+<path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="84" width="231" height="101" rx="10" fill="#28282d" stroke="none"/>
+<text x="41" y="118" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Yeni talep</text>
+<text x="41" y="163" font-size="30" font-weight="700" fill="#a5caff" text-anchor="start">120</text>
+<rect x="264" y="84" width="231" height="101" rx="10" fill="#28282d" stroke="none"/>
+<text x="281" y="118" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Ort. ilk yanıt</text>
+<text x="281" y="163" font-size="30" font-weight="700" fill="#8be0be" text-anchor="start">8 dk</text>
+<rect x="504" y="84" width="231" height="101" rx="10" fill="#28282d" stroke="none"/>
+<text x="521" y="118" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Memnuniyet</text>
+<text x="521" y="163" font-size="30" font-weight="700" fill="#ffce86" text-anchor="start">4,7 / 5</text>
+<text x="27" y="228" font-size="18" font-weight="700" fill="#fafafa" text-anchor="start">İlk yanıt hedefini karşılayan talepler</text>
+<text x="730" y="228" font-size="18" font-weight="700" fill="#8be0be" text-anchor="end">114 / 120</text>
+<text x="29" y="276" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">WhatsApp</text>
+<rect x="180" y="264" width="379" height="12" rx="6" fill="#424249" stroke="none"/>
+<rect x="180" y="264" width="341.1" height="12" rx="6" fill="#8be0be" stroke="none"/>
+<text x="727" y="276" font-size="16" font-weight="700" fill="#8be0be" text-anchor="end">54 / 60    ·    %90</text>
+<text x="29" y="319" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">E-posta</text>
+<rect x="180" y="307" width="379" height="12" rx="6" fill="#424249" stroke="none"/>
+<rect x="180" y="307" width="379.0" height="12" rx="6" fill="#a5caff" stroke="none"/>
+<text x="727" y="319" font-size="16" font-weight="700" fill="#a5caff" text-anchor="end">40 / 40    ·    %100</text>
+<text x="29" y="362" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Bayi portalı</text>
+<rect x="180" y="350" width="379" height="12" rx="6" fill="#424249" stroke="none"/>
+<rect x="180" y="350" width="379.0" height="12" rx="6" fill="#cfb1ff" stroke="none"/>
+<text x="727" y="362" font-size="16" font-weight="700" fill="#cfb1ff" text-anchor="end">20 / 20    ·    %100</text>
+<rect x="24" y="403" width="712" height="57" rx="10" fill="#343033" stroke="none"/>
+<g transform="translate(42 420) scale(0.875)" fill="none" stroke="#ffce86" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></g>
+<text x="78" y="438" font-size="16" font-weight="700" fill="#ffce86" text-anchor="start">Hedefi aşan 6 talebin tamamı WhatsApp hattından geldi.</text></svg>

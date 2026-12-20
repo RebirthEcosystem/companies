@@ -153,7 +153,7 @@ Kendi arayüzü olması, ayrı lisanslanması ve başka uygulama olmadan çalı�
 
 | Bileşen | Ne işe yarar? |
 |---|---|
-| **Destek Masası** | Çok kanallı (e-posta, WhatsApp, canlı destek, telefon) talep karşılama, atama ve SLA takibi yapar. |
+| **[Rebirth Destek Masası](urunler/destek-masasi.md)** | Müşteri, bayi ve çalışan taleplerini tek kutuda toplar. Her şirketin erişim sınırlarını koruyarak görüşmeleri, ekip atamalarını, hizmet sürelerini ve çözümü takip eder. |
 | **CMS** | Kurumsal web sitelerinin sayfa, blog, form ve SEO yönetimidir. Ürünleri kendi kataloğundan ya da ERP'den sergiler. |
 | **ERP** | Satıştan tahsilata ve satın almadan ödemeye kadar ticari hareketleri birbirine bağlar. Ürün, fiyat, stok, cari ve finans bilgisini diğer iş uygulamalarıyla paylaşır. |
 | **Kanallar** | Mağaza, B2B, e-ticaret, pazaryeri ve web/CMS kanalları için tek ürün kartından içerik hazırlığını, yayını, stok-fiyat eşitlemesini ve sipariş/performans akışını tek merkezden yönetir. |
@@ -181,7 +181,7 @@ Kendi arayüzü olması, ayrı lisanslanması ve başka uygulama olmadan çalı�
 - **AI Mail** — Gerçek posta hesaplarıyla denendi. AI Identity ve AI Contacts kendi geliştirme aşamalarında.
 - **Gelecek fikirleri** — Servis Yönetimi ertelendi. C2C Pazaryeri uzun vadeli fikir olarak tutuluyor.
 
-[Meridian PDF](urunler/meridian.pdf) · [Store PDF](urunler/store.pdf) · [ERP PDF](urunler/erp.pdf) · [Bildirim PDF](urunler/bildirim.pdf) · [İletişim PDF](urunler/iletisim.pdf) · [Otomasyon PDF](urunler/otomasyon.pdf)
+[Meridian PDF](urunler/meridian.pdf) · [Store PDF](urunler/store.pdf) · [ERP PDF](urunler/erp.pdf) · [Bildirim PDF](urunler/bildirim.pdf) · [İletişim PDF](urunler/iletisim.pdf) · [Otomasyon PDF](urunler/otomasyon.pdf) · [Destek Masası PDF](urunler/destek-masasi.pdf)
 
 <details>
 <summary>Kaynaklar ve GitHub depoları</summary>

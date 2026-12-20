@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="495" viewBox="0 0 760 495" font-family="Inter, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="495" rx="20" fill="#1c1c1f" stroke="none"/>
+<g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"/><path d="M21 16v2a4 4 0 0 1-4 4h-5"/></g>
+<text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Rebirth Destek Masası</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Ortak ekip   /   Gelen kutusu</text>
+<path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="28" y="101" font-size="16" font-weight="700" fill="#8be0be" text-anchor="start">Tümü</text>
+<text x="128" y="101" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Bana atananlar</text>
+<text x="325" y="101" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Yanıt bekleyenler</text>
+<text x="543" y="101" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Takip ettiklerim</text>
+<path d="M26 119H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="26" y="117" width="55" height="3" rx="1" fill="#8be0be" stroke="none"/>
+<rect x="16" y="131" width="728" height="73" rx="10" fill="#23332f" stroke="none"/>
+<rect x="29" y="144" width="46" height="46" rx="10" fill="#343439" stroke="none"/>
+<g transform="translate(40 155) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/></g>
+<text x="91" y="161" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">M2 sandalye kapanmıyor</text>
+<text x="91" y="186" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">WhatsApp   ·   Ekin Bayi   ·   #2184</text>
+<rect x="441" y="153" width="147" height="30" rx="15" fill="#303036" stroke="none"/>
+<text x="514.5" y="173" font-size="14" font-weight="700" fill="#8be0be" text-anchor="middle">Mobilya A.Ş.</text>
+<text x="719" y="174" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Yeni</text>
+<path d="M26 212H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="29" y="233" width="46" height="46" rx="10" fill="#343439" stroke="none"/>
+<g transform="translate(40 244) scale(1.0)" fill="none" stroke="#a5caff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></g>
+<text x="91" y="250" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Lisans yenileme</text>
+<text x="91" y="275" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">E-posta   ·   #2183</text>
+<rect x="441" y="242" width="147" height="30" rx="15" fill="#303036" stroke="none"/>
+<text x="514.5" y="262" font-size="14" font-weight="700" fill="#a5caff" text-anchor="middle">Yazılım A.Ş.</text>
+<text x="719" y="263" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Atandı</text>
+<path d="M26 301H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="29" y="322" width="46" height="46" rx="10" fill="#343439" stroke="none"/>
+<g transform="translate(40 333) scale(1.0)" fill="none" stroke="#ffce86" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></g>
+<text x="91" y="339" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Döşemealtı projesi fiyat bilgisi</text>
+<text x="91" y="364" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">Web formu   ·   #2182</text>
+<rect x="441" y="331" width="147" height="30" rx="15" fill="#303036" stroke="none"/>
+<text x="514.5" y="351" font-size="14" font-weight="700" fill="#ffce86" text-anchor="middle">İnşaat A.Ş.</text>
+<text x="719" y="352" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Yanıtlandı</text>
+<path d="M26 390H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="29" y="411" width="46" height="46" rx="10" fill="#343439" stroke="none"/>
+<g transform="translate(40 422) scale(1.0)" fill="none" stroke="#cfb1ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></g>
+<text x="91" y="428" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Mobil uygulama oturumu</text>
+<text x="91" y="453" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">Uygulama içi sohbet   ·   #2181</text>
+<rect x="441" y="420" width="147" height="30" rx="15" fill="#303036" stroke="none"/>
+<text x="514.5" y="440" font-size="14" font-weight="700" fill="#cfb1ff" text-anchor="middle">Fintech A.Ş.</text>
+<text x="719" y="441" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">İncelemede</text></svg>

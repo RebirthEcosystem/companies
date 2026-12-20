@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="457" viewBox="0 0 760 457" font-family="Inter, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="457" rx="20" fill="#1c1c1f" stroke="none"/>
+<g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></g>
+<text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Şirket ve ekip yönlendirmesi</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Örnek Holding</text>
+<path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="30" y="104" font-size="15" font-weight="700" fill="#bbbdc6" text-anchor="start">Giriş noktası</text>
+<text x="313" y="104" font-size="15" font-weight="700" fill="#bbbdc6" text-anchor="start">Talebin sahibi</text>
+<text x="536" y="104" font-size="15" font-weight="700" fill="#bbbdc6" text-anchor="start">Sorumlu ekip</text>
+<path d="M26 123H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(30 143) scale(0.875)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/></g>
+<text x="64" y="161" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Bayi WhatsApp hattı</text>
+<g transform="translate(258 143) scale(0.9166666666666666)" fill="none" stroke="#bbbdc6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></g>
+<rect x="298" y="138" width="155" height="30" rx="15" fill="#303036" stroke="none"/>
+<text x="375.5" y="158" font-size="14" font-weight="700" fill="#8be0be" text-anchor="middle">Mobilya A.Ş.</text>
+<g transform="translate(481 143) scale(0.9166666666666666)" fill="none" stroke="#bbbdc6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></g>
+<text x="533" y="161" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Satış sonrası</text>
+<path d="M26 184H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(30 204) scale(0.875)" fill="none" stroke="#a5caff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></g>
+<text x="64" y="222" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Lisans posta kutusu</text>
+<g transform="translate(258 204) scale(0.9166666666666666)" fill="none" stroke="#bbbdc6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></g>
+<rect x="298" y="199" width="155" height="30" rx="15" fill="#303036" stroke="none"/>
+<text x="375.5" y="219" font-size="14" font-weight="700" fill="#a5caff" text-anchor="middle">Yazılım A.Ş.</text>
+<g transform="translate(481 204) scale(0.9166666666666666)" fill="none" stroke="#bbbdc6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></g>
+<text x="533" y="222" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Lisans ekibi</text>
+<path d="M26 245H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(30 265) scale(0.875)" fill="none" stroke="#ffce86" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></g>
+<text x="64" y="283" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Proje web formu</text>
+<g transform="translate(258 265) scale(0.9166666666666666)" fill="none" stroke="#bbbdc6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></g>
+<rect x="298" y="260" width="155" height="30" rx="15" fill="#303036" stroke="none"/>
+<text x="375.5" y="280" font-size="14" font-weight="700" fill="#ffce86" text-anchor="middle">İnşaat A.Ş.</text>
+<g transform="translate(481 265) scale(0.9166666666666666)" fill="none" stroke="#bbbdc6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></g>
+<text x="533" y="283" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Satış ve proje</text>
+<path d="M26 306H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(30 326) scale(0.875)" fill="none" stroke="#cfb1ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></g>
+<text x="64" y="344" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Mobil destek</text>
+<g transform="translate(258 326) scale(0.9166666666666666)" fill="none" stroke="#bbbdc6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></g>
+<rect x="298" y="321" width="155" height="30" rx="15" fill="#303036" stroke="none"/>
+<text x="375.5" y="341" font-size="14" font-weight="700" fill="#cfb1ff" text-anchor="middle">Fintech A.Ş.</text>
+<g transform="translate(481 326) scale(0.9166666666666666)" fill="none" stroke="#bbbdc6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></g>
+<text x="533" y="344" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Uygulama desteği</text>
+<rect x="24" y="378" width="712" height="57" rx="10" fill="#343033" stroke="none"/>
+<g transform="translate(42 395) scale(0.875)" fill="none" stroke="#ffce86" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="16" r="1"/><rect x="3" y="10" width="18" height="12" rx="2"/><path d="M7 10V7a5 5 0 0 1 10 0v3"/></g>
+<text x="78" y="413" font-size="16" font-weight="700" fill="#ffce86" text-anchor="start">Ortak hat   ·   Şirket doğrulanana kadar müşteri geçmişi kapalı.</text></svg>

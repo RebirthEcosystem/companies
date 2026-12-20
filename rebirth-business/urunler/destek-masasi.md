@@ -1,11 +1,91 @@
-# Destek Masası
+# Rebirth Destek Masası
 
-20 Aralık 2026 · Ürün yönü
+**Tüm yazılımlardan bağımsız, tüm yazılımlara bağlı.**
 
-Çok kanallı (e-posta, WhatsApp, canlı destek, telefon) talep karşılama, atama ve SLA takibi yapar.
+20 Aralık 2026 · [Ürün tanıtımı PDF](destek-masasi.pdf)
 
-## Kullanım fikri
+Rebirth Destek Masası, müşterilerinize, bayilerinize ve çalışanlarınıza verdiğiniz desteği tek merkezden yönetmenizi sağlar. Farklı kanallardan gelen mesajları bir arada görür, her talebi doğru ekibe atar ve ilk temastan çözümün doğrulanmasına kadar takip edersiniz.
 
-Müşteri web sohbetinde açtığı talebi e-postayla sürdürür. Temsilci siparişi ve önceki yanıtı görür. Saha işi gerekirse ayrı Servis Yönetimi ürününe iş emri aktarılması düşünülüyor.
+<img src="gorseller/destek-kutu.svg" width="720" alt="Ortak gelen kutusunda dört şirketin WhatsApp, e-posta, web formu ve mobil sohbet talepleri ayrı şirket rozetleriyle görünüyor.">
 
-[Ürün haritası](../README.md)
+## Güne tek bir gelen kutusundan başlayın
+
+WhatsApp Business, sosyal medya, e-posta, telefon, canlı sohbet, müşteri ve bayi portalları, mobil uygulamalar ve ERP üzerinden gelen talepleri aynı ekranda karşılayın. Kendi müşteri panelinizi de API üzerinden bağlayın.
+
+**Bana atananlar** ile kendi işlerinize, **Yanıt bekleyenler** ile geri dönüş bekleyen müşterilere odaklanın. Bir talebi açtığınızda müşterinin hangi kanaldan yazdığını, önceki görüşmelerini ve ekibinizin son adımını görürsünüz.
+
+## Tek ekip, birden fazla şirket
+
+Her şirket için ayrı destek ekipleri kurabilir, aynı şirket içinde birden fazla masa açabilir veya bütün şirketlerinize tek ekiple hizmet verebilirsiniz. Her şirket kendi markasını, müşteri kayıtlarını, kanal hesaplarını, çalışma takvimini ve hizmet taahhütlerini korur.
+
+<img src="gorseller/destek-sirket.svg" width="720" alt="Dört kanal, ait oldukları şirket ve sorumlu ekiple eşleşiyor. Şirketi belirsiz ortak hat mesajı ön kabulde bekliyor.">
+
+### Müşterinin yazdığı adres yol gösterir
+
+Kanalı bağlarken şirketi seçin. Döşemealtı projesinin web formundan gelen mesaj İnşaat A.Ş.’ye, bayi WhatsApp hattından gelen mesaj Mobilya A.Ş.’ye ulaşır. Müşteriye yeniden şirket sormadan [Otomasyon](otomasyon.md) kurallarıyla talebi konusuna göre yönlendirin.
+
+Ortak hatta şirket belirsizse mesaj, yetkili temsilci şirketi doğrulayana kadar ön kabulde bekler. Ajanın yönlendirme önerisi müşteri geçmişini açmaz. Aynı temsilci iki şirkete hizmet verse bile her talepte yalnızca ilgili şirketin izin verdiği kayıtları görür. Temsilci değiştiğinde talebin sahibi olan şirket değişmez.
+
+## Bir konuşma, iki ayrı talep
+
+Ekin Bayi tek bir WhatsApp mesajında M2 sandalyenin menteşesinin sıkıştığını bildiriyor ve faturasının bir kopyasını istiyor. Görüşmeyi bölmeden iki iş açın. Satış sonrası ekibi arızayı incelerken muhasebe faturayı iletip kendi talebini kapatsın.
+
+<img src="gorseller/destek-konusma.svg" width="720" alt="WhatsApp mesajından 2184 numaralı arıza ve 2185 numaralı fatura talebi ayrılıyor. Sonradan gelen e-posta yalnızca 2184 ile ilişkilendiriliyor.">
+
+### Kanal değişse de kaldığınız yerden devam edin
+
+Bayi fotoğrafı e-postayla gönderdiğinde ilgili görüşmeyi ve açık arıza talebini bulun. Mesajı **#2184** ile ilişkilendirin. Ekip, WhatsApp’taki açıklamayı ve e-postadaki fotoğrafı aynı zaman çizgisinde görür. Bayi sorunu baştan anlatmaz.
+
+**Mesaj** tek bir iletidir. **Konuşma** karşılıklı yazışmaları bir arada tutar. **Talep** sorumlusu ve sonucu olan iştir. Yeni bir konu için ayrı talep açabilir, aynı konudaki farklı görüşmeleri tek talebe bağlayabilirsiniz.
+
+## Temsilcinin çalışma alanı
+
+Destek Masası kendi müşteri kayıtlarıyla çalışır. Başlamak için ERP lisansı gerekmez. [Rebirth ERP](erp.md) veya başka bir ticari yazılım bağladığınızda temsilci, yetkisi kapsamındaki siparişleri, faturaları, ödemeleri ve servis geçmişini talebin yanında inceler.
+
+<img src="gorseller/destek-temsilci.svg" width="720" alt="M2 sandalye talebinde sipariş ve ödeme bilgileri, bilgi bankası makalesi ve temsilcinin incelemesini bekleyen yapay zekâ taslağı.">
+
+### Bilgi bankası ve yapay zekâ desteği
+
+[Meridian](meridian.md) görüşmeyi özetler, ilgili bilgi bankası makalelerini bulur ve çözüm önerileri sunar. Örnekte temsilci, gelen fotoğrafı M2 menteşe kontrolü makalesiyle birlikte değerlendirir. Ajan, yerinde inceleme için bayiden uygun gün isteyen bir yanıt hazırlar.
+
+**Gönderim kararı temsilcidedir.** Taslağı inceleyin, düzenleyin ve ilgili şirketin yetkili hesabından yanıtlayın. Kanalın izin verdiği ölçüde görüşmeyi aynı hat üzerinden sürdürün. Başka kanaldan devam ettiğinizde de yanıtı ilgili taleple ilişkilendirin.
+
+## İlk yanıt ve çözüm süreleri
+
+Şirketin çalışma takvimine, talebin önceliğine ve müşteriye verdiğiniz hizmet taahhüdüne (SLA) göre ilk yanıt ve çözüm hedeflerini ayrı takip edin. Süre dolmadan sorumlu kişiyi uyarın veya talebi devralacak ekibi belirleyin.
+
+<img src="gorseller/destek-sure.svg" width="720" alt="Saat 09.00’da açılan talep için ilk yanıt hedefi 09.15. Temsilci 09.06’da yanıt veriyor. İç bildirim ve müşteri yanıtı ayrı gösteriliyor.">
+
+### Çalışana bildirim, müşteriye yanıt
+
+[Bildirim Merkezi](bildirim.md) temsilciye yeni talebi duyurur. Temsilci bildirimi açtığında şirket ve erişim yetkisi kontrol edilir, ardından doğrudan ilgili talebe ulaşır. Müşteriye gönderilen yanıt ise şirketin müşteriyle görüştüğü kanalda yer alır. İç uyarılar ve ekip notları müşteriye gitmez.
+
+Örnekte temsilci 15 dakikalık hedef içinde, altıncı dakikada fotoğraf istedi. İlk yanıt hedefi karşılandı. Arıza sürdüğü için çözüm süresi işlemeye devam eder. **Sürenin aşılması tek başına yeni talep oluşturmaz.**
+
+## Destek talebinden saha iş emrine
+
+Yerinde müdahale gerektiğinde [Servis Yönetimi](servis-yonetimi.md) bağlantısıyla mevcut talepten bir iş emri oluşturun. Servis ekibi randevuyu ve saha işlemlerini kendi uygulamasında yönetir. Destek temsilcisi, bağlı iş emrinin durumunu müşterinin talebinden takip eder.
+
+<img src="gorseller/destek-servis.svg" width="720" alt="2184 numaralı talepten SE-36 iş emri açılıyor. Menteşe değiştiriliyor, bayi çözümü doğruluyor ve talep kapanıyor.">
+
+### Servis tamamlandığında müşteriye dönün
+
+M2 sandalye için açılan **SE-36** numaralı iş emrinde teknisyen menteşeyi değiştirdi. Servis sonucu **#2184** numaralı talebe yansıdı. Temsilci raporu inceleyip bayiyle görüştü. Bayi sandalyenin artık sorunsuz kapandığını doğrulayınca temsilci talebi kapattı.
+
+İş emrinin tamamlanması ve müşterinin sorununun çözülmesi ayrı ayrı izlenir. Saha çalışması gerektirmeyen fatura kopyası gibi talepleri doğrudan Destek Masası’nda sonuçlandırırsınız.
+
+## Hizmet kalitesini ölçün
+
+Şirket, ekip ve kanal bazında talep hacmini, ilk yanıt ve çözüm sürelerini, SLA hedeflerine uyumu ve müşteri memnuniyetini karşılaştırın. Gecikmenin nerede yaşandığını görmek için özetten ilgili kayıtlara geçin.
+
+<img src="gorseller/destek-performans.svg" width="720" alt="Örnek 30 günlük raporda 120 talebin 114’ü ilk yanıt hedefini karşıladı. Geciken altı talep WhatsApp üzerinden geldi.">
+
+### Ortalama sürenin arkasındaki altı talep
+
+Örnek raporda Mobilya A.Ş. son 30 günde 120 talep aldı. Ortalama ilk yanıt süresi 8 dakika, müşteri memnuniyeti 5 üzerinden 4,7. Ekip 114 talepte ilk yanıt hedefini karşıladı. Hedefi aşan altı talebin tamamı WhatsApp hattından geldi.
+
+Bu altı talebin geliş ve atama saatlerini inceleyin. Gecikmeler aynı vardiyada yoğunlaşıyorsa o saatlerde ikinci bir temsilci görevlendirin. Sonraki dönemde aynı kanalın sonuçlarını karşılaştırarak değişikliğin etkisini ölçün.
+
+---
+
+[Rebirth Business](../README.md) · [Otomasyon](otomasyon.md) · [Bildirim Merkezi](bildirim.md) · [İletişim Merkezi](iletisim.md) · [Servis Yönetimi](servis-yonetimi.md)
