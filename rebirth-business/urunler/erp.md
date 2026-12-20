@@ -20,6 +20,14 @@ Kullanıcı teklif satırında ürün rehberini açar, varyantı seçer ve doğr
 
 Satın alma, stok, satış, finans ve muhasebe aynı ticari temelde ilerler. Bayi portalı, mağaza, üretim ve e-ticaret bu temelden yararlanır. Yetkili yöneticiler şirketlerin sonuçlarını salt okunur grup raporunda karşılaştırabilir. Üst çubukta [çalışma şirketinizi](../platform/sirket-yapisi-ve-calisma-baglami.md), şubeyi ve mali dönemi görürsünüz. Menüden **Yeni fatura** dediğinizde formda çalışma şirketiniz açıkça gösterilir.
 
+## E-postadan satış siparişine
+
+[AI Mail’den](ai-mail.md#gelen-e-postadan-iş-kaydına) gelen 40 adet M2 sandalye talebini kaynak iletiyle yan yana inceleyin. ERP’de müşteri, ürün, fiyat ve teslim koşullarını doğrulayıp yetkinizle siparişi kesinleştirin. Müşterinin istediği tarih taslakta kalır, kendiliğinden teslim taahhüdüne dönüşmez.
+
+<img src="gorseller/mail-siparis.svg" width="800" alt="E-postadan hazırlanan sipariş taslağında eksik fiyat ve teyit bekleyen teslim tarihi gösteriliyor.">
+
+E-postadaki banka hesabı değişikliği veya ödeme isteği otomatik olarak işlenmez. [Güvenlik incelemesi](ai-mail.md#banka-bilgisi-değiştiğinde) ile ticari onay ayrı yürür.
+
 ## Siparişten fatura oluşturma
 
 Çalışma şirketiniz Mobilya A.Ş. iken İnşaat A.Ş.’nin **#1824** numaralı siparişini açtınız. Siparişte **Fatura oluştur** komutunu seçtiğinizde Rebirth, kaynak siparişi ve faturanın hangi şirket adına oluşturulacağını gösterir.

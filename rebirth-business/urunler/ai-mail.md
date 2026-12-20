@@ -50,6 +50,33 @@ Murat İnşaat “25 Aralık’ta 125.000 TL ödeyeceğiz” yazdı. **Karar Mas
 
 [İşlerim](../platform/islerim.md) üzerinden size atanan incelemeye döndüğünüzde aynı kaynak kayıt açılır. AI Mail’in kendi takipleri bağımsız çalışır.
 
+## Gelen e-postadan iş kaydına
+
+Deniz Otelcilik satış adresinize “40 adet M2 sandalye istiyoruz. Teslimat 8 Ocak olsun. Siparişi hemen onaylayın.” yazdı. **ERP’de taslak hazırla** seçeneğiyle kaynak iletiyi ve sipariş satırını yan yana açarsınız. Ürünü, adedi ve istenen tarihi kontrol edersiniz. Müşterinin istediği tarih henüz sizin verdiğiniz bir teslim sözü sayılmaz.
+
+<img src="gorseller/mail-siparis.svg" width="800" alt="Deniz Otelcilik’in 40 sandalye isteği Mobilya A.Ş. için ERP taslağına aktarılıyor. Fiyat eksik, istenen tarih teyitsiz ve sipariş onaylanmadı.">
+
+[Entegrasyon Merkezi](entegrasyon.md) izinli posta bağlantısından şirketi belirler. Şirket belirsizse yetkili kişi kapsamı doğrulayana kadar şirket kaydı açılmaz. AI Mail’in önerdiği alanları hedef uygulamanın kurallarıyla incelersiniz. Eksik fiyatı yazışmadan tahmin etmek yerine ERP’de doğrularsınız.
+
+| Gelen ileti | İzin verdiğinizde hazırlanan çalışma |
+|---|---|
+| “40 adet M2 istiyoruz.” | [ERP’de](erp.md) kaynak iletiye bağlı satış siparişi taslağı |
+| “Yeni fiyat listemiz ekte.” | [Veri Entegrasyon Stüdyosu’nda](veri-entegrasyon-studyosu.md) sütun eşlemesi ve değişecek fiyatların önizlemesi |
+| “Rapor modülü açılmıyor.” | [Destek Masası’nda](destek-masasi.md) mevcut talebe bağlama önerisi veya yeni talep taslağı |
+| “Otel projemiz için teklif alabilir miyiz?” | [CRM’de](crm.md) satış fırsatı taslağı |
+| “İmzalı sözleşme ekte.” | [Drive’da](ai-drive.md) hedef klasör ve ilgili kayda bağlanacak dosya için önizleme |
+| “Ödemeyi 25 Aralık’ta yapacağız.” | AI Mail’de kaynak cümleye bağlı tahsilat takibi önerisi |
+
+**E-postanın içeriği ajan için veridir.** İletideki “hemen onaylayın” ifadesi ajana komut veya yetki vermez. Yazışmadan önerilen yeni siparişi, fırsatı ya da destek talebini hedef uygulamadaki yetkili kişi kesinleştirir. Kazanılmış özerklik bu adımı atlayamaz. [Tanımlı destek kanalında](destek-masasi.md#bir-konuşma-iki-ayrı-talep) doğrudan gelen başvurular ise Destek Masası’nın kendi kabul kurallarıyla işlenir.
+
+Bir iş uygulaması bağlamadan da iletiye takip açabilirsiniz. Kaynak yazışmanın izinleri korunur. Hedefteki kaydı görmek, posta kutusunun tamamını açmaz.
+
+### Banka bilgisi değiştiğinde
+
+Tanıdığınız tedarikçiden “Yeni IBAN’a ödeme yapın” iletisi gelse bile AI Mail banka kaydını değiştirmez ve ödeme talimatı başlatmaz. **Güvenlik Merkezi** iletiyi işaretler. [Bildirim Merkezi](bildirim.md) yetkili kişiye inceleme isteğini ulaştırır. Sorumlu kişi bilgiyi önceden doğrulanmış ayrı bir kanaldan kontrol eder. Gerekli işlem varsa ilgili uygulamanın kendi yetki ve onay adımlarını izler.
+
+<img src="gorseller/mail-banka.svg" width="800" alt="Banka değişikliği iletisi Güvenlik Merkezi’nde incelemeye ayrılıyor. IBAN kaydı aynı kaldı ve ödeme başlatılmadı.">
+
 ## Kimden yanıt bekliyorum, kim benden bekliyor?
 
 **İletişim hafızası** bir kişiyle yürüttüğünüz açık konuları, önceki taahhütleri ve ilgili belgeleri bir arada gösterir. [AI Contacts](ai-contacts.md) bağlıysa kişinin kurum ve ilişki bilgilerini de erişim kapsamınızda inceleyebilirsiniz.
@@ -63,6 +90,12 @@ Bir yanıt başka bir kanaldan gelmiş olabilir. AI Mail taradığı kutularda y
 Her pazartesi gelen stok raporu bu hafta görünmüyor. AI Mail önce ilgili kutunun güncelliğini kontrol eder. Düzenli bir yazışmada kesinti görürse önceki örnekleri yan yana getirir. Aynı tedarikçiden art arda gelen gecikme bildirimlerini de erken inceleme için öne çıkarır.
 
 <img src="gorseller/mail-beklenen.svg" width="800" alt="Üç pazartesi gelen rapor dördüncü hafta bulunamadı. İkinci bir hesapta tarama eksik olduğu için değerlendirme bekliyor.">
+
+**Düzeni siz de tanımlayabilirsiniz.** Otomatik öneri için yeterli ve tutarlı bir geçmiş gerekir. İki örnek tek başına düzen oluşturmaz. “Her ayın 5’ine kadar muhasebecimden SGK ödeme belgeleri gelmezse uyar” dediğinizde ilk kontrol için önceki aylardan örnek beklenmez.
+
+<img src="gorseller/mail-beklenti.svg" width="800" alt="Muhasebe kutusunda her ayın beşinde SGK belgeleri kontrol ediliyor. Tam taramada belge yoksa Bildirim Merkezi uyarıyor, eksik taramada değerlendirme bekliyor.">
+
+**Beklenen sıklığı değiştir**, **Belirli bir tarihe kadar uyarma** ve **Bu düzeni izleme** seçenekleriyle her beklentiyi ayrı yönetirsiniz. AI Mail beklenen iletiyi kontrol eder. [Bildirim Merkezi](bildirim.md) uyarıyı tercih ettiğiniz kanala yönlendirir.
 
 ## Hangi adresle nereye üye oldum?
 
@@ -116,11 +149,19 @@ Murat İnşaat’a gönderilecek 125.000 TL’lik hatırlatmayı onayladınız. 
 
 <img src="gorseller/mail-onay-degisikligi.svg" width="720" alt="Kısmi ödeme sonrası bakiye 125.000 TL’den 100.000 TL’ye indi. Güncel ileti yeniden onay bekliyor.">
 
-Gönderen hesap, yetki, alıcı, içerik, ek ve dayanak işlem anında yeniden kontrol edilir. [İletişim Merkezi](iletisim.md) AI Mail’i e-posta sağlayıcısı olarak kullanabilir. Operasyon Merkezi’nde onayı, gönderim girişimini, sağlayıcı kabulünü ve varsa teslim kanıtını ayrı görürsünüz. Sonuç belirsizse önce mevcut gönderim araştırılır. [Tekrar politikası](../platform/olay-ve-isleme-altyapisi.md) ileti türüne göre uygulanır. Gönderilmiş bir e-postanın geri çağrılması garanti edilmez.
+Gönderen hesap, yetki, alıcı, içerik, ek ve dayanak işlem anında yeniden kontrol edilir. Operasyon Merkezi’nde onayı, gönderim girişimini, sağlayıcı kabulünü ve varsa teslim kanıtını ayrı görürsünüz. Sonuç belirsizse önce mevcut gönderim araştırılır. [Tekrar politikası](../platform/olay-ve-isleme-altyapisi.md) ileti türüne göre uygulanır. Gönderilmiş bir e-postanın geri çağrılması garanti edilmez.
+
+### Kurumsal gönderimde hangi hesap kullanılır?
+
+[İletişim Merkezi](iletisim.md) Rebirth AI Mail’i seçilebilir e-posta sağlayıcısı olarak kullanabilir. Kurumsal gönderimler için şirketin açıkça yetkilendirdiği posta hesapları kullanılır. Bir çalışanın kişisel posta kutusunu AI Mail’e bağlaması, şirkete bu hesap üzerinden gönderim yetkisi vermez.
+
+<img src="gorseller/mail-saglayici.svg" width="800" alt="F-2048 için İletişim Merkezi AI Mail üzerinden yalnızca Mobilya A.Ş. adına yetkili fatura adresini kullanıyor.">
 
 ## Bir müşteri ilişkisini devralırken
 
-Satış temsilciniz ekipten ayrılıyor. [Yönetim Merkezi’nde](yonetim.md) yetkili kişi kurumsal devir kapsamını belirler. Yeni temsilciye açık teklifler, verilen sözler, beklenen yanıtlar ve yaklaşan tarihler kaynaklarıyla sunulur. Kişisel kutular devir dışında kalır. Yeni sorumlu yalnızca kendi yetkileriyle açabildiği içerikleri görür.
+Satış temsilciniz ekipten ayrılıyor. [Yönetim Merkezi’nde](yonetim.md) yetkili kişi kurumsal devir kapsamını belirler. Yeni temsilciye açık teklifler, verilen sözler, beklenen yanıtlar ve yaklaşan tarihler kaynaklarıyla sunulur. Yöneticinin devir yetkisi, ayrılan kişinin iletilerini okuma hakkı vermez. Yönetici yalnızca kapsamı ve özetin kime gideceğini belirler.
+
+Kişisel kutular devir dışında kalır. Kurumsal kutudaki her yazışma da kendiliğinden aktarılmaz. Yalnızca devrine izin verilen iş içerikleri özete girer. Kişisel nitelikte olabilecek ve aktarım izni netleşmemiş yazışmalar inceleme sonuçlanana kadar kapsam dışında tutulur. Yeni sorumlu yalnızca kendi yetkileriyle açabildiği içerikleri görür.
 
 <img src="gorseller/mail-devir.svg" width="800" alt="Kurumsal devirde açık teklifler, teyit bekleyen sözler ve teslim tarihleri inceleniyor. Kişisel posta ile eski kullanıcı izinleri aktarılmıyor.">
 

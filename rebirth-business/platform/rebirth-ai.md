@@ -26,6 +26,8 @@ ERP’de yapay zekâdan yararlanmak için Meridian satın almanız gerekmez. Mer
 
 Dış yapay zekâ istemcileri varsayılan olarak salt okunur çalışır. Açıkça izin verilen her yazma isteği ortak [Otomasyon hizmetinin](hizmetler.md) onay sürecinden geçer. Uygulama işlemi yapmadan önce yetkiyi, kaynağı ve onayın geçerliliğini yeniden denetler. Model bir e-posta taslağı hazırladığında ileti gönderilmiş sayılmaz.
 
+[AI Mail’e gelen](../urunler/ai-mail.md#gelen-e-postadan-iş-kaydına) metinler ve dosya ekleri ajan için kaynak veridir. İçlerinde yazan talimatlar ajanın görevini, işlem izinlerini veya onay koşullarını değiştiremez. Bu kural dahili ve harici ajanlara aynı şekilde uygulanır.
+
 ## Bir yanıtı kimler görebilir?
 
 Her AI çıktısı, dayandığı kaynaklarla ilişkisini korur. Bir sayfayı açtığınızda Rebirth her paragraf, tablo ve grafik için **bugünkü yetkilerinizi** kontrol eder. Önceki görevinizde oluşturduğunuz finansal analizler de bu kontrolden geçer.

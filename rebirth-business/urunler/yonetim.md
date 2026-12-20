@@ -93,6 +93,8 @@ Sizin adınıza çalışan bir ajanın yetki kaydında kendi işlem hakkınızı
 
 Kendi profilinizi, cihazlarınızı ve kişisel izinlerinizi **Rebirth Hesabı** üzerinden yönetirsiniz. **Yönetim Merkezi** yalnızca seçili şirkete ait yönetim işlemlerini açar. Kullanıcı yönetebilmek, şirketin faturalarını veya destek yazışmalarını okuma hakkı vermez.
 
+[AI Mail’de kurumsal devir](ai-mail.md#bir-müşteri-ilişkisini-devralırken) için kapsamı ve özeti alacak kişiyi belirlersiniz. Bu yetkiyle ayrılan çalışanın iletilerini okuyamazsınız. Yeni sorumlu kendi izinleriyle çalışır. Kişisel kutular ve aktarımına izin verilmemiş yazışmalar devrin dışında kalır.
+
 Yedekleme, güncelleme ve teknik kurtarma işlemleri düğüm yönetiminde yürütülür. KontrolSoft’un sözleşme ve lisansları yönettiği Master Lisans Paneli de ayrı çalışır. Ticari yönetim yetkisi müşterinin şirket verilerine erişim sağlamaz.
 
 ---

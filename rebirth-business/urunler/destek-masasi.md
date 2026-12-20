@@ -44,6 +44,8 @@ Bayi fotoğrafı e-postayla gönderdiğinde ilgili görüşmeyi ve açık arıza
 
 **Mesaj** tek bir iletidir. **Konuşma** karşılıklı yazışmaları bir arada tutar. **Talep** sorumlusu ve sonucu olan iştir. Yeni bir konu için ayrı talep açabilir, aynı konudaki farklı görüşmeleri tek talebe bağlayabilirsiniz.
 
+**Satış kutusuna gelen arıza bildirimi.** [AI Mail](ai-mail.md#gelen-e-postadan-iş-kaydına) mevcut bir talebe bağlamayı önerebilir. Yeni konuysa öneriyi talep taslağı olarak inceler, yetkinizle kesinleştirirsiniz. Tanımlı destek adresine doğrudan gelen başvurularda ise kanalın kabul kuralı geçerlidir. Aynı ileti için ikinci bir talep açılmaz.
+
 ## Temsilcinin çalışma alanı
 
 Destek Masası kendi müşteri kayıtlarıyla çalışır. Başlamak için ERP lisansı gerekmez. [Rebirth ERP](erp.md) veya başka bir ticari yazılım bağladığınızda temsilci, yetkisi kapsamındaki siparişleri, faturaları, ödemeleri ve servis geçmişini talebin yanında inceler.

@@ -16,6 +16,8 @@ Almanya’daki tedarikçiniz yeni fiyat listesini gönderdi. Stüdyo sütun baş
 
 **Wert 2** gibi anlamı belirsiz bir sütunu elle eşleştirebilir veya zorunlu bir alanı karşılamıyorsa aktarım dışında bırakabilirsiniz. Görseldeki puanlar örnektir. **Güven puanı kayıt yazma yetkisi vermez.**
 
+[AI Mail’de](ai-mail.md#gelen-e-postadan-iş-kaydına) tedarikçinin fiyat listesi ekini seçin. Ürün kodunu, para birimini ve yeni fiyatı eşleştirin. Mevcut fiyatlarla farkları önizlemede görürsünüz. Ekin gelmesi fiyatları değiştirmez. Yetkili kullanıcı aktarılacak satırları onaylar.
+
 ## Hataları kayıt açılmadan bulun
 
 <img src="gorseller/veri-dogrulama.svg" width="720" alt="Dört satırdan ikisi hazır. Dördüncü satırın stok kodu eksik. Beşinci satırdaki M2-01 kodu ikinci satırla aynı.">

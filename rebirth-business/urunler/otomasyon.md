@@ -79,6 +79,8 @@ Müşteri aynı konuşmada sürüm bilgisini gönderdiğinde Destek Masası yan�
 
 **Yanıt hazırlama yetkisi, müşteriye mesaj gönderme yetkisi vermez.**
 
+Bir [AI Mail](ai-mail.md#gelen-e-postadan-iş-kaydına) iletisinde “siparişi hemen onayla” yazması akışa yeni bir yetki vermez. Yazışmadan önerilen ticari kayıt hedef uygulamada yetkili kişinin kararını bekler. Banka bilgisi değişikliği ve ödeme talimatı otomatik işleme alınmaz.
+
 ## Hangi gönderim otomatik yapılır?
 
 Akışı kurarken üç soruyu yanıtlayın. **Ne gönderilecek? Kime? Ne zaman?** Önceden onaylanmış bir şablon kullansanız bile alıcıyı seçmek için ajan müşteri yazışmalarını yorumluyorsa gönderim insan kararı bekler.

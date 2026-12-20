@@ -28,6 +28,12 @@ Rebirth’ün yönettiği iletişim paketlerini kullanın veya kendi sağlayıc�
 
 SMS sağlayıcısının API anahtarını [Gizli Anahtarlar](../platform/gizli-anahtarlar.md) korur. Yenilemeden önce bağlantıyı kullanan akışları, bekleyen mesajları ve kritik bildirimleri inceleyin. Gönderimler için çalışanların kişisel kasalarına erişim gerekmez.
 
+### AI Mail üzerinden kurumsal gönderim
+
+E-posta sağlayıcısı olarak [Rebirth AI Mail’i](ai-mail.md#kurumsal-gönderimde-hangi-hesap-kullanılır) seçebilirsiniz. Şirket, ilgili gönderim için hangi kurumsal adresin kullanılacağını açıkça belirler. Bir çalışanın kişisel kutusunu bağlaması bu adresi şirketin gönderici listesine eklemez. Yetkili hesap kullanılamıyorsa kişisel adrese geçilmez.
+
+<img src="gorseller/mail-saglayici.svg" width="800" alt="F-2048, Mobilya A.Ş. için belirlenmiş kurumsal göndericiyle AI Mail üzerinden gönderiliyor.">
+
 ## Belgeden hazır iletiye
 
 [ERP](erp.md) içinde bir faturayı açıp e-postayla göndermeyi seçin. İletişim Merkezi, faturanın sahibi olan şirketin yetkili gönderici adresini ve satış faturası şablonunu kullanır. Ortak listede son kullandığınız hesap başka bir şirkete aitse o hesaptan gönderim yapılmaz. Faturanın numarası konuya, müşterinin adresi alıcı alanına gelir. Belgenin PDF’si iletiye eklenir.

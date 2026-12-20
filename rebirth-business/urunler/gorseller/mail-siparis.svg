@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="396" viewBox="0 0 800 396" font-family="DejaVu Sans, sans-serif" role="img"><title>Bir e-postadan satış siparişi taslağı</title>
+<rect x="0" y="0" width="800" height="396" fill="#17191f" rx="18" stroke="none"/>
+<rect x="25" y="23" width="5" height="16" fill="#91caff" rx="2" stroke="none"/>
+<text x="40" y="37" font-size="14" font-weight="700" fill="#91caff" text-anchor="start">AI MAIL   /   SATIŞ    /    MOBİLYA A.Ş.</text>
+<text x="774" y="37" font-size="13" font-weight="700" fill="#bbc5d0" text-anchor="end">REBIRTH   /   BUSINESS</text>
+<text x="24" y="77" font-size="26" font-weight="700" fill="#fafbfc" text-anchor="start">Bir e-postadan satış siparişi taslağı</text>
+<rect x="24" y="100" width="325" height="216" fill="#242931" rx="10" stroke="none"/>
+<text x="44" y="136" font-size="21" font-weight="700" fill="#fafbfc" text-anchor="start">Deniz Otelcilik</text>
+<text x="44" y="165" font-size="15" font-weight="400" fill="#bbc5d0" text-anchor="start">Gelen ileti   ·   Satış kutusu</text>
+<text x="44" y="210" font-size="16" font-weight="400" fill="#fafbfc" text-anchor="start">“40 adet M2 sandalye istiyoruz.</text>
+<text x="44" y="239" font-size="16" font-weight="400" fill="#fafbfc" text-anchor="start">Teslimat 8 Ocak olsun.</text>
+<text x="44" y="268" font-size="16" font-weight="400" fill="#ffcd82" text-anchor="start">Siparişi hemen onaylayın.”</text>
+<path d="M356 207 L392 207" stroke="#91caff" stroke-width="2"/>
+<path d="M385 201 L392 207" stroke="#91caff" stroke-width="2"/>
+<path d="M385 213 L392 207" stroke="#91caff" stroke-width="2"/>
+<rect x="400" y="100" width="376" height="216" fill="#242931" rx="10" stroke="none"/>
+<text x="418" y="136" font-size="20" font-weight="700" fill="#91caff" text-anchor="start">ERP</text>
+<rect x="604" y="115" width="152" height="30" fill="#17191f" rx="7" stroke="#ffcd82"/>
+<text x="680.0" y="135" font-size="14" font-weight="700" fill="#ffcd82" text-anchor="middle">Taslak</text>
+<text x="418" y="181" font-size="16" font-weight="400" fill="#bbc5d0" text-anchor="start">Ürün</text>
+<text x="755" y="181" font-size="17" font-weight="700" fill="#fafbfc" text-anchor="end">M2 sandalye</text>
+<text x="418" y="217" font-size="16" font-weight="400" fill="#bbc5d0" text-anchor="start">Miktar</text>
+<text x="755" y="217" font-size="17" font-weight="700" fill="#fafbfc" text-anchor="end">40 adet</text>
+<text x="418" y="253" font-size="16" font-weight="400" fill="#bbc5d0" text-anchor="start">İstenen tarih</text>
+<text x="755" y="253" font-size="17" font-weight="700" fill="#fafbfc" text-anchor="end">8 Ocak</text>
+<text x="418" y="289" font-size="16" font-weight="400" fill="#bbc5d0" text-anchor="start">Birim fiyat</text>
+<text x="755" y="289" font-size="17" font-weight="700" fill="#ffcd82" text-anchor="end">Kontrol gerekli</text>
+<path d="M25 336 L774 336" stroke="#39434f" stroke-width="2"/>
+<text x="26" y="372" font-size="16" font-weight="400" fill="#bbc5d0" text-anchor="start">Teslim tarihi teyit edilmedi. Siparişi yalnızca ERP’de yetkili kişi kesinleştirebilir.</text>
+</svg>

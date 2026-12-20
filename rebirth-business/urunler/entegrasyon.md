@@ -16,6 +16,8 @@ Müşteri “Rapor modülü hata veriyor” yazdığında Entegrasyon Merkezi, m
 
 Holdingin genel hattında şirket doğrulanamıyorsa mesaj ön kabulde bekler. Konu bir yönlendirme önerisine yardımcı olur. Şirket kayıtlarına erişim için hedef şirketin doğrulanması ve kullanıcının yetkisi gerekir.
 
+[AI Mail’deki](ai-mail.md#gelen-e-postadan-iş-kaydına) bir sipariş isteğini ERP’ye taşırken bağlayıcı yetkili posta hesabını şirketle eşleştirir. Gönderenin metinde başka bir şirket adı yazması bağlantının kapsamını değiştirmez. Taslağın kesinleşmesini ERP’nin işlem yetkileri belirler.
+
 ## Aynı sağlayıcı hesabı, ayrı şirket bağlantıları
 
 <img src="gorseller/entegrasyon-sirket.svg" width="720" alt="Aynı kargo sağlayıcısı hesabında Mobilya A.Ş. sevkiyat için K-01, Yazılım A.Ş. cihaz iadesi için K-02 bağlantısını kullanıyor.">

@@ -24,6 +24,8 @@ Kişisel alanınızda tuttuğunuz taslakla şirket kitaplığındaki onaylı bel
 
 **Dosya yerinde kalır.** ERP alanına yalnızca dosya kimliği (`id`), küçük önizleme (`thumbnail`) ve dosya adı gelir. ERP bu referansla çalışır. Fotoğrafın aslını kendi deposuna kopyalamaz. Dosyayı açmak istediğinizde Drive, o anki şirket kapsamını ve erişim yetkinizi kontrol eder. Dosya kimliğini bilmek erişim sağlamaz.
 
+[AI Mail’den](ai-mail.md#gelen-e-postadan-iş-kaydına) bir sözleşme ekini kaydederken şirketi, klasörü ve bağlanacak kaydı önizlersiniz. Onayınızla dosya Drive’a kaydedilir. İlgili kayda dosyanın referansı eklenir. Dosyayı paylaşmak kaynak yazışmayı paylaşmaz.
+
 ## Yeni fotoğraf nerelerde görünecek?
 
 Fotoğrafçı yeşil sandalyeyi yeniden çekti. **Kullanım defteri** mevcut görselin bağlı olduğu kayıtları ve kullandıkları sürümleri gösterir. Yeni fotoğrafı yayımlamadan önce **etki önizlemesi** ile sonucu inceleyebilirsiniz.
