@@ -12,6 +12,8 @@ Kişisel iletilerinizi ve erişebildiğiniz şirketlerin posta kutularını birl
 
 Tedarikçi teslim tarihini değiştirdiğinde ajan, iletiye bağlı bir takip önerir. Bir kutuyu okumak, takip oluşturmak ve dışarıya ileti göndermek ayrı izinler gerektirir. Gönderim sırasında ilgili hesap için yetkiniz yeniden kontrol edilir. Kişisel kutunuzda çalışmak için şirket seçmeniz gerekmez.
 
+Örneğin Gmail parolanızı [AI Identity](ai-identity.md) kasanızda tutabilirsiniz. AI Mail’e verdiğiniz kişisel bağlantı izninin erişim belirtecini ise [Gizli Anahtarlar](../platform/gizli-anahtarlar.md) korur. Posta kutunuzu bağlamak AI Mail’e kasa erişimi vermez.
+
 ## Gönderimden önce ne değişti?
 
 Ajanın yazdığı bir dış iletiyi veya alıcılarını yorumlayarak önerdiği bir gönderimi siz onaylarsınız. Birden fazla alıcı için [toplu karar ekranında](../platform/deneyim.md#toplu-karar-ekranı) her alıcıya gidecek metni görebilirsiniz. Şirket adına tutar, teslim tarihi veya ödeme sözü veren bir yanıt, bu taahhüdü verme yetkisi olan kişiye sunulur.

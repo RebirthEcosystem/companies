@@ -10,6 +10,8 @@
 
 **Yapılandırma** — Numara serileri, tanım tabloları, parametreler ve politikaları tutar.
 
+Yapılandırma ve [Bağlantılarım](../urunler/baglantilarim.md) teknik bir değerin tanımlı olup olmadığını gösterir. Değeri [Gizli Anahtarlar](gizli-anahtarlar.md) korur. [AI Identity](../urunler/ai-identity.md) kasalarındaki kayıtlara bu ekranlardan erişilemez.
+
 **Otomasyon hizmeti (kural ve onay altyapısı)** — Uygulamalar, insanlar ve ajanlar aynı onay altyapısını kullanır. Hizmet, sistemin oluşturduğu onay, inceleme ve devir görevlerinde atamayı, vekâleti, süreyi ve sonucu tek kayıtta izler. [İşlerim](deneyim.md#size-atanan-işler), Home ve Tezgâh aynı kararı gösterir. İskonto sınırını ERP belirler ve kararı teklife ERP uygular.
 
 [Rebirth Otomasyon](../urunler/otomasyon.md) ile işletmenize özel kurallar ve akışlar tasarlarsınız. Uygulamaların standart onayları için bu ürünü ayrıca satın almanız gerekmez. [Çekirdekteki zamanlayıcı ve iş kuyruğu](olay-ve-isleme-altyapisi.md) hem uygulamaların hem de özel akışların arka plan işlerini yürütür.

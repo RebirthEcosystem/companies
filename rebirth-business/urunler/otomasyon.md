@@ -45,6 +45,8 @@ Kişisel yetkiler kendiliğinden şirket yetkisine dönüşmez. Kurumsal akışl
 
 **İşin şirketi sabit kalır. Rebirth işlem anında yetkiyi yeniden kontrol eder.** Zamanlanmış işte şirket kuraldan gelir. Olayla başlayan işte doğrulanmış kaynak şirketin kural kapsamına girmesi gerekir. Aynı şablonu beş şirkette kullanabilirsiniz. Her çalıştırma yalnızca ilgili şirketin izinleriyle yürür. Kuralı oluşturan kişinin sonradan seçtiği şirket, kuyruktaki işi etkilemez. Akışın onay koşullarını kural ve şirket politikası belirler.
 
+[Gece banka hareketlerini alan akış](../platform/gizli-anahtarlar.md) için yetkili şirket bağlantısını seçersiniz. Akış tanımına banka parolası yazmazsınız. Teknik anahtar yenilendiğinde bağlantı aynı kalır. [AI Identity](ai-identity.md) ile yönetilen bir web oturumunun izinleri bu bağlantıya taşınmaz.
+
 ## Tek ekip, farklı şirketler
 
 Bir holdingin şirketlerine ayrı ekipler kurabilir veya hepsine tek bir [Destek Masası](destek-masasi.md) üzerinden hizmet verebilirsiniz. Bağlantıyı kurarken şirketi ve varsayılan ekibi seçersiniz. Otomasyon, talebin konusuna göre aynı şirket içinde farklı bir departmana yönlendirme yapar.

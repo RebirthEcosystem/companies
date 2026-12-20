@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="451" viewBox="0 0 760 451" font-family="Inter, Arial, sans-serif">
+<title>Yenileme ve acil iptal · Bağlantı güvenliği</title>
+<rect x="0" y="0" width="760" height="451" rx="20" fill="#1c1c1f" stroke="none"/>
+<g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"/><circle cx="16.5" cy="7.5" r=".5" fill="currentColor"/></g>
+<text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Yenileme ve acil iptal</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Bağlantı güvenliği</text>
+<path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="86" width="350" height="267" rx="10" fill="#28282d" stroke="none"/>
+<text x="41" y="125" font-size="18" font-weight="700" fill="#8be0be" text-anchor="start">Planlı yenileme</text>
+<path d="M54 166v144" fill="none" stroke="#bbbdc6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="39" y="151" width="30" height="30" rx="15" fill="#39393e" stroke="none"/>
+<text x="54" y="171" font-size="14" font-weight="700" fill="#8be0be" text-anchor="middle">1</text>
+<text x="79" y="171" font-size="15" font-weight="400" fill="#fafafa" text-anchor="start">Yeni anahtarı tanımla</text>
+<rect x="39" y="199" width="30" height="30" rx="15" fill="#39393e" stroke="none"/>
+<text x="54" y="219" font-size="14" font-weight="700" fill="#8be0be" text-anchor="middle">2</text>
+<text x="79" y="219" font-size="15" font-weight="400" fill="#fafafa" text-anchor="start">Bağlantıyı sına</text>
+<rect x="39" y="247" width="30" height="30" rx="15" fill="#39393e" stroke="none"/>
+<text x="54" y="267" font-size="14" font-weight="700" fill="#8be0be" text-anchor="middle">3</text>
+<text x="79" y="267" font-size="15" font-weight="400" fill="#fafafa" text-anchor="start">Yeni anahtarı etkinleştir</text>
+<rect x="39" y="295" width="30" height="30" rx="15" fill="#39393e" stroke="none"/>
+<text x="54" y="315" font-size="14" font-weight="700" fill="#8be0be" text-anchor="middle">4</text>
+<text x="79" y="315" font-size="15" font-weight="400" fill="#fafafa" text-anchor="start">Eski anahtarı devreden çıkar</text>
+<rect x="386" y="86" width="350" height="267" rx="10" fill="#28282d" stroke="none"/>
+<text x="403" y="125" font-size="18" font-weight="700" fill="#ff9292" text-anchor="start">Sızıntı şüphesi</text>
+<path d="M416 166v144" fill="none" stroke="#bbbdc6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="401" y="151" width="30" height="30" rx="15" fill="#39393e" stroke="none"/>
+<text x="416" y="171" font-size="14" font-weight="700" fill="#ff9292" text-anchor="middle">1</text>
+<text x="441" y="171" font-size="15" font-weight="400" fill="#fafafa" text-anchor="start">Rebirth’te kullanımı durdur</text>
+<rect x="401" y="199" width="30" height="30" rx="15" fill="#39393e" stroke="none"/>
+<text x="416" y="219" font-size="14" font-weight="700" fill="#ff9292" text-anchor="middle">2</text>
+<text x="441" y="219" font-size="15" font-weight="400" fill="#fafafa" text-anchor="start">Sağlayıcıda iptali doğrula</text>
+<rect x="401" y="247" width="30" height="30" rx="15" fill="#39393e" stroke="none"/>
+<text x="416" y="267" font-size="14" font-weight="700" fill="#ff9292" text-anchor="middle">3</text>
+<text x="441" y="267" font-size="15" font-weight="400" fill="#fafafa" text-anchor="start">Yeni anahtarı tanımla ve sına</text>
+<rect x="401" y="295" width="30" height="30" rx="15" fill="#39393e" stroke="none"/>
+<text x="416" y="315" font-size="14" font-weight="700" fill="#ff9292" text-anchor="middle">4</text>
+<text x="441" y="315" font-size="15" font-weight="400" fill="#fafafa" text-anchor="start">Etkilenen işleri incele</text>
+<rect x="24" y="373" width="712" height="57" rx="10" fill="#343033" stroke="none"/>
+<g transform="translate(42 390) scale(0.875)" fill="none" stroke="#a5caff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></g>
+<text x="78" y="408" font-size="16" font-weight="700" fill="#a5caff" text-anchor="start">Yeni anahtar, bekleyen işlemlerin önceki sonucunu değiştirmez.</text></svg>

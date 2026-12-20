@@ -16,6 +16,10 @@ Kendi Google Drive hesabınızı **Kişisel bağlantılarım** bölümünden yö
 
 [Store](store.md) üzerinden bir bağlayıcı kurduktan sonra **Bağlantı ekle** ile hesabı seçer, hangi kapsamda kullanılacağını belirler ve bağlantıyı sınarsınız. Aynı sağlayıcı hesabını ikinci bir şirket için kullanırken o şirket adına ayrı bir bağlantı kurarsınız.
 
+### Bağlantı anahtarını kim görebilir?
+
+Kişisel bağlantıda erişim izni size, şirket bağlantısında ilgili şirkete bağlıdır. [Gizli Anahtarlar](../platform/gizli-anahtarlar.md) her bağlantının teknik erişim bilgisini kendi kapsamında korur. Yönetim ekranında kayıtlı değer gösterilmez. Yetkiniz varsa bağlantıyı sınayabilir, yenilemenin etkisini inceleyebilir veya kullanımı durdurabilirsiniz. [AI Identity](ai-identity.md) kasanıza kaydettiğiniz parola bağlantıya otomatik aktarılmaz.
+
 ## Aynı hatla farklı işler
 
 Yazılım A.Ş.’nin WhatsApp hattında her uygulama, ajan ve otomasyon kuralına ayrı izin verebilirsiniz. Örneğin satış ekibinin mesaj gönderebilmesi, destek görüşmelerinin tamamını okuyabileceği anlamına gelmez.

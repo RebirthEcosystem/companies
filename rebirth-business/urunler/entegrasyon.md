@@ -22,7 +22,9 @@ Holdingin genel hattında şirket doğrulanamıyorsa mesaj ön kabulde bekler. K
 
 Holdingin tek kargo sözleşmesi olabilir. Mobilya A.Ş. sevkiyatları için **K-01**, Yazılım A.Ş. cihaz iadeleri için **K-02** bağlantısını kullanır. Her bağlantının tek bir sahibi vardır. Bir şirkette verilen izin diğer şirketin gönderilerini, iade kayıtlarını veya işlem geçmişini açmaz.
 
-Hizmete göre Rebirth’ün yönettiği sağlayıcıyı veya kendi sağlayıcı hesabınızı kullanabilirsiniz. Parolalar ve API anahtarları merkezi gizli anahtar hizmetinde saklanır. Entegrasyon Merkezi, bağlantı kaydında bu bilgilere ait referansı tutar.
+Hizmete göre Rebirth’ün yönettiği sağlayıcıyı veya kendi sağlayıcı hesabınızı kullanabilirsiniz. [Gizli Anahtarlar](../platform/gizli-anahtarlar.md), teknik parolaları ve API anahtarlarını bağlantının çalıştığı ortamda korur. Entegrasyon Merkezi bağlantı kaydında yalnızca bu değerlere ait referansı tutar.
+
+K-01 üzerinden kargo durumunu sorgularken kimsenin kişisel kasasını açması gerekmez. Yalnızca web paneli sunan desteklenen hizmetlerde ise [AI Identity](ai-identity.md#ajanlara-işlem-yetkisi) izole oturumu yönetir. Portal parolası bağlantı kaydına kopyalanmaz.
 
 ## Bir veri alışverişinde kim ne yapar?
 

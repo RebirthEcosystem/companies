@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="451" viewBox="0 0 760 451" font-family="Inter, Arial, sans-serif">
+<title>Aynı kargo şirketi, iki erişim yolu · Kargo hesabı</title>
+<rect x="0" y="0" width="760" height="451" rx="20" fill="#1c1c1f" stroke="none"/>
+<g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></g>
+<text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Aynı kargo şirketi, iki erişim yolu</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Kargo hesabı</text>
+<path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="84" width="350" height="100" rx="10" fill="#28282d" stroke="none"/>
+<g transform="translate(44 106) scale(1.0)" fill="none" stroke="#cfb1ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></g>
+<text x="84" y="126" font-size="19" font-weight="700" fill="#cfb1ff" text-anchor="start">Web paneli</text>
+<text x="44" y="160" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Desteklenen sitede giriş</text>
+<path d="M199 184v29m-5 -5 5 5 5 -5" fill="none" stroke="#bbbdc6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="216" width="350" height="87" rx="10" fill="#302b3e" stroke="none"/>
+<text x="199" y="252" font-size="18" font-weight="700" fill="#cfb1ff" text-anchor="middle">Rebirth AI Identity</text>
+<text x="199" y="281" font-size="16" font-weight="400" fill="#fafafa" text-anchor="middle">Kasa kaydı ve kontrollü oturum</text>
+<text x="199" y="344" font-size="16" font-weight="700" fill="#cfb1ff" text-anchor="middle">İzinli panel işlemi</text>
+<rect x="386" y="84" width="350" height="100" rx="10" fill="#28282d" stroke="none"/>
+<g transform="translate(406 106) scale(1.0)" fill="none" stroke="#a5caff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M9 17H7A5 5 0 0 1 7 7h2"/><path d="M15 7h2a5 5 0 1 1 0 10h-2"/><line x1="8" x2="16" y1="12" y2="12"/></g>
+<text x="446" y="126" font-size="19" font-weight="700" fill="#a5caff" text-anchor="start">Resmî API</text>
+<text x="406" y="160" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">K-01 üzerinden sorgulama</text>
+<path d="M561 184v29m-5 -5 5 5 5 -5" fill="none" stroke="#bbbdc6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="386" y="216" width="350" height="87" rx="10" fill="#233244" stroke="none"/>
+<text x="561" y="252" font-size="18" font-weight="700" fill="#a5caff" text-anchor="middle">Gizli Anahtarlar</text>
+<text x="561" y="281" font-size="16" font-weight="400" fill="#fafafa" text-anchor="middle">Bağlantının teknik anahtarı</text>
+<text x="561" y="344" font-size="16" font-weight="700" fill="#a5caff" text-anchor="middle">Entegrasyon Merkezi</text>
+<rect x="24" y="373" width="712" height="57" rx="10" fill="#24322f" stroke="none"/>
+<g transform="translate(42 390) scale(0.875)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></g>
+<text x="78" y="408" font-size="16" font-weight="700" fill="#8be0be" text-anchor="start">Ajan yalnızca izin verilen sonucu alır. Anahtar ve parola paylaşılmaz.</text></svg>

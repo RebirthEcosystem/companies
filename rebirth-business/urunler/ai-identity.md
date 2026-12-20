@@ -97,7 +97,7 @@ Mobilya A.Ş. bu görev için [Meridian](meridian.md) Lojistik Ajanı’na kargo
 
 <img src="gorseller/identity-ajan.svg" width="760" alt="Örnek görevde ajan 30 dakika boyunca yalnızca gönderi durumlarını okuyabiliyor. Resmî API için Entegrasyon Merkezi, desteklenen web paneli için AI Identity kullanılıyor.">
 
-- **Kargo şirketi resmî bir API sunuyorsa** [Entegrasyon Merkezi](entegrasyon.md) Mobilya A.Ş.’nin yetkili bağlantısını kullanır.
+- **Kargo şirketi resmî bir API sunuyorsa** [Entegrasyon Merkezi](entegrasyon.md) Mobilya A.Ş.’nin yetkili bağlantısını kullanır. API anahtarını [Gizli Anahtarlar](../platform/gizli-anahtarlar.md) korur. Bu bağlantı için kişisel kasanın açık olması gerekmez.
 - **Yalnızca web paneli varsa** AI Identity, desteklediği panellerde girişi kendisi yapar ve oturumu kendi kontrolünde, izole bir ortamda tutar.
 
 Her iki durumda da **ajan yalnızca izin verilen işlemi yaptırır ve kapsamındaki sonucu alır.** Parola, doğrulama kodu, API anahtarı ve oturum çerezi ajana verilmez.

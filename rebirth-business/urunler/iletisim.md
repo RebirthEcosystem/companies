@@ -26,6 +26,8 @@ Rebirth’ün yönettiği iletişim paketlerini kullanın veya kendi sağlayıc�
 
 Örnekte ERP ve Destek Masası, 10.000 SMS’lik ortak paketten 2.400 ileti gönderdi. Şirketin kullanabileceği 7.600 SMS kaldı. Kendi sağlayıcınızı kullandığınız gönderimlerde ise o sağlayıcıyla yaptığınız anlaşmanın koşulları geçerlidir.
 
+SMS sağlayıcısının API anahtarını [Gizli Anahtarlar](../platform/gizli-anahtarlar.md) korur. Yenilemeden önce bağlantıyı kullanan akışları, bekleyen mesajları ve kritik bildirimleri inceleyin. Gönderimler için çalışanların kişisel kasalarına erişim gerekmez.
+
 ## Belgeden hazır iletiye
 
 [ERP](erp.md) içinde bir faturayı açıp e-postayla göndermeyi seçin. İletişim Merkezi, faturanın sahibi olan şirketin yetkili gönderici adresini ve satış faturası şablonunu kullanır. Ortak listede son kullandığınız hesap başka bir şirkete aitse o hesaptan gönderim yapılmaz. Faturanın numarası konuya, müşterinin adresi alıcı alanına gelir. Belgenin PDF’si iletiye eklenir.

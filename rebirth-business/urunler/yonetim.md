@@ -69,6 +69,8 @@ Sorumlusuz kalan kurumsal akış için sağlık uyarısı açılır. Devir liste
 
 Hizmet kimliğini, izinleri ve iş devrini Yönetim Merkezi’nde yönetirsiniz. Ticari akışın saatini [Rebirth Otomasyon](otomasyon.md) üzerinden değiştirirsiniz. Düğüm yöneticisi [teknik işleri ve hata kuyruğunu](../platform/olay-ve-isleme-altyapisi.md) Node Admin’de izler.
 
+Şirket bağlantısını yönetme yetkisi, kaydedilmiş [teknik anahtarı](../platform/gizli-anahtarlar.md) okuma hakkı vermez. Yetkili yönetici bağlantıyı sınar, anahtarı yeniler veya erişimi iptal eder. Çalışanın [kişisel kasası](ai-identity.md) bu işlemlerin dışında kalır.
+
 ### Ajanın yetkisini inceleyin
 
 Bir ajanın hangi şirket adına, hangi uygulamada ve hangi sınırlar içinde çalıştığını inceleyin. Örneğin tahsilat hizmeti bakiyeleri okuyabilir ve öneri hazırlayabilir. Alıcıları kendisi değerlendirdiyse [toplu gönderim](../platform/deneyim.md#toplu-karar-ekranı) insan kararı bekler. Özerklik düzeyini yükseltmek eksik bir izni tamamlamaz.

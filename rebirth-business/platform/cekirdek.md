@@ -18,7 +18,7 @@
 
 **[İş kuyruğu ve zamanlayıcı](olay-ve-isleme-altyapisi.md#her-işlem-kendi-tekrar-politikasını-taşır)** — Arka plan işlerini her işlemin kendi tekrar politikasına göre yürütür. Kritik bir uyarıyı izin verilen sınırda yeniden deneyebilir. Her denemede işin kapsamını korur, yetkileri ve gerekli onayları yeniden kontrol eder. Sonucu belirsiz bir ödemeyi tekrarlamaz, mümkünse bankadan durumunu sorgular. Sonuç doğrulanamazsa [Otomasyon hizmeti](hizmetler.md) yetkili kişiye inceleme görevi atar.
 
-**Gizli anahtarlar** — Parola, API anahtarı ve sağlayıcı kimlik bilgilerini güvenle saklar.
+**[Gizli Anahtarlar](gizli-anahtarlar.md)** — Sistemin ve bağlantıların kullandığı teknik sırları çalıştıkları ortamda korur. Kişisel [AI Identity](../urunler/ai-identity.md) kasanızı açmadan yetkili şirket bağlantıları çalışabilir.
 
 **Sistem sağlığı** — Düğümün ve hizmetlerin çalışır durumda olup olmadığını izler.
 

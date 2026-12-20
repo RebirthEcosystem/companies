@@ -33,6 +33,8 @@ Geçici bir kesintide Rebirth tamamlanan adımları ayırır ve güvenle tekrarl
 
 Şirket verisine dokunan her iş ilgili müşteri ve şirket sınırında kalır. Kişisel hesaptaki giriş ve düğümün disk uyarısı gibi olaylar için şirket seçmek gerekmez.
 
+Gece çalışan bir banka bağlantısı, [Gizli Anahtarlar](gizli-anahtarlar.md) üzerinden şirketin teknik erişimini kullanır. Çalışanın kişisel kasasını açması gerekmez. Düğüm gerekli sırrı açamıyorsa iş bekler. İptal edilmiş bir anahtar ise yeniden denenmez.
+
 ## Her işlem kendi tekrar politikasını taşır
 
 G-42’de cihaz kaydının geçersiz olduğunu biliyoruz. Sağlayıcı yanıt vermeseydi uyarı telefona ulaşmış da olabilirdi. **Kesin hata** ile **belirsiz sonuç** arasındaki bu fark, Rebirth’ün bir sonraki adımını belirler.
