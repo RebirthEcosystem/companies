@@ -95,9 +95,12 @@ Bir proje klasörünü [AI Drive](ai-drive.md) üzerinden paylaşabilir, proje p
 
 Mobilya A.Ş. bu görev için [Meridian](meridian.md) Lojistik Ajanı’na kargo hesabında 30 dakikalık okuma izni verir. Ajan gönderi durumunu görebilir. Yeni gönderi oluşturamaz, mevcut gönderiyi iptal edemez. ERP’deki siparişler için ayrıca okuma yetkisi gerekir.
 
-<img src="gorseller/identity-ajan.svg" width="760" alt="Örnek görevde ajan 30 dakika boyunca yalnızca gönderi durumlarını okuyabiliyor. AI Identity oturumu yönetiyor ve izinli sonucu döndürüyor.">
+<img src="gorseller/identity-ajan.svg" width="760" alt="Örnek görevde ajan 30 dakika boyunca yalnızca gönderi durumlarını okuyabiliyor. Resmî API için Entegrasyon Merkezi, desteklenen web paneli için AI Identity kullanılıyor.">
 
-[Entegrasyon Merkezi](entegrasyon.md) ilgili şirketin yetkili bağlantısını kullanır. Desteklenen hizmetlerde AI Identity kimlik doğrulamasını ve oturumu kendi kontrolünde tutar. **Ajan yalnızca izin verilen işlemi yaptırır ve kapsamındaki sonucu alır.** Parola, doğrulama kodu, API anahtarı ve oturum çerezi ajana verilmez.
+- **Kargo şirketi resmî bir API sunuyorsa** [Entegrasyon Merkezi](entegrasyon.md) Mobilya A.Ş.’nin yetkili bağlantısını kullanır.
+- **Yalnızca web paneli varsa** AI Identity, desteklediği panellerde girişi kendisi yapar ve oturumu kendi kontrolünde, izole bir ortamda tutar.
+
+Her iki durumda da **ajan yalnızca izin verilen işlemi yaptırır ve kapsamındaki sonucu alır.** Parola, doğrulama kodu, API anahtarı ve oturum çerezi ajana verilmez.
 
 [Otomasyon hizmeti](../platform/hizmetler.md) gerekli kurumsal onayları izler. Bir onay, kasanın kilidini açmaz veya ajanın erişim sınırını genişletmez. Yetkiyi süresi dolmadan da kaldırabilirsiniz.
 
@@ -121,8 +124,8 @@ Daha önce yetkilendirdiğiniz cihazda, kasa politikasının izin verdiği yerel
 
 Güvendiğiniz kişiyi ve erişimine açılabilecek kayıtları önceden belirleyin. Örneğin bir yakınınızın acil durumda aile belgelerine ulaşmasını sağlayabilir, diğer kişisel kayıtlarınızı kapsam dışında tutabilirsiniz.
 
-<img src="gorseller/identity-miras.svg" width="760" alt="Güvenilir kişinin talebi hesap sahibine bildirilir. Bekleme ve itiraz sürecinden sonra koşullar yalnız seçilen kayıtlar için kontrol edilir.">
+<img src="gorseller/identity-miras.svg" width="760" alt="Güvenilir kişinin talebi hesap sahibine bildirilir. Bekleme ve itiraz sürecinden sonra alıcının kimliği ve erişim anahtarı doğrulanır.">
 
-Talep geldiğinde bildirim, bekleme süresi ve itiraz adımları işler. Sürenin dolması tek başına erişim sağlamaz. Tanımladığınız koşullar karşılandığında yalnızca seçtiğiniz kayıtlar açılır. Şirket kasası kişisel devir planınızın dışında kalır.
+Bir acil erişim talebi geldiğinde size bildirim gönderilir. Bekleme süresi içinde talebe itiraz edebilirsiniz. Bekleme ve itiraz süreci tamamlandıktan sonra güvenilir kişinin kimliği ve erişim anahtarı ayrı ayrı doğrulanır. **Vefat bildirimi veya sürenin dolması tek başına erişim sağlamaz.** Tüm koşullar karşılandığında yalnızca önceden seçtiğiniz kayıtlar açılır. Şirket kasası kişisel devir planınızın dışında kalır.
 
 [Rebirth Hesabı](hesap.md) · [Rebirth Login](login.md) · [Yönetim Merkezi](yonetim.md) · [Ürün haritası](../README.md)

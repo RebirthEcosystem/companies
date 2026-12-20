@@ -5,23 +5,24 @@
 <text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Acil erişim ve dijital miras</text>
 <text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Kişisel kasa   /   Paylaşım planı</text>
 <path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="24" y="85" width="712" height="78" rx="10" fill="#28282d" stroke="none"/>
-<rect x="38" y="101" width="46" height="46" rx="10" fill="#343439" stroke="none"/>
-<g transform="translate(49 112) scale(1.0)" fill="none" stroke="#cfb1ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></g>
-<text x="100" y="118" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Güvenilir kişi   ·   Deniz</text>
-<text x="100" y="143" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">Yalnızca önceden seçilen aile belgeleri</text>
-<rect x="24" y="204" width="231" height="115" rx="10" fill="#28282d" stroke="none"/>
-<g transform="translate(39 219) scale(1.0)" fill="none" stroke="#a5caff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></g>
-<text x="39" y="273" font-size="18" font-weight="700" fill="#a5caff" text-anchor="start">Talep</text>
-<text x="39" y="300" font-size="15" font-weight="400" fill="#fafafa" text-anchor="start">Ece’ye bildirilir</text>
-<rect x="264" y="204" width="231" height="115" rx="10" fill="#28282d" stroke="none"/>
-<g transform="translate(279 219) scale(1.0)" fill="none" stroke="#ffce86" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></g>
-<text x="279" y="273" font-size="18" font-weight="700" fill="#ffce86" text-anchor="start">Bekleme</text>
-<text x="279" y="300" font-size="15" font-weight="400" fill="#fafafa" text-anchor="start">İtiraz edilebilir</text>
-<rect x="504" y="204" width="231" height="115" rx="10" fill="#28282d" stroke="none"/>
-<g transform="translate(519 219) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></g>
-<text x="519" y="273" font-size="18" font-weight="700" fill="#8be0be" text-anchor="start">Koşul kontrolü</text>
-<text x="519" y="300" font-size="15" font-weight="400" fill="#fafafa" text-anchor="start">Seçili kayıtlar</text>
-<rect x="24" y="365" width="712" height="57" rx="10" fill="#24322f" stroke="none"/>
-<g transform="translate(42 382) scale(0.875)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="16" r="1"/><rect x="3" y="10" width="18" height="12" rx="2"/><path d="M7 10V7a5 5 0 0 1 10 0v3"/></g>
-<text x="78" y="400" font-size="16" font-weight="700" fill="#8be0be" text-anchor="start">Kurumsal hesaplar ve diğer kişisel kayıtlar paylaşılmaz.</text></svg>
+<rect x="24" y="81" width="712" height="78" rx="10" fill="#28282d" stroke="none"/>
+<rect x="38" y="97" width="46" height="46" rx="10" fill="#343439" stroke="none"/>
+<g transform="translate(49 108) scale(1.0)" fill="none" stroke="#cfb1ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></g>
+<text x="100" y="114" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Güvenilir kişi   ·   Deniz</text>
+<text x="100" y="139" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">Kapsam   /   Yalnızca Ece’nin seçtiği aile belgeleri</text>
+<rect x="24" y="181" width="231" height="115" rx="10" fill="#28282d" stroke="none"/>
+<g transform="translate(39 196) scale(1.0)" fill="none" stroke="#a5caff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></g>
+<text x="39" y="250" font-size="18" font-weight="700" fill="#a5caff" text-anchor="start">1   Talep</text>
+<text x="39" y="277" font-size="15" font-weight="400" fill="#fafafa" text-anchor="start">Ece’ye bildirilir</text>
+<rect x="264" y="181" width="231" height="115" rx="10" fill="#28282d" stroke="none"/>
+<g transform="translate(279 196) scale(1.0)" fill="none" stroke="#ffce86" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></g>
+<text x="279" y="250" font-size="18" font-weight="700" fill="#ffce86" text-anchor="start">2   Bekleme</text>
+<text x="279" y="277" font-size="15" font-weight="400" fill="#fafafa" text-anchor="start">Ece itiraz edebilir</text>
+<rect x="504" y="181" width="231" height="115" rx="10" fill="#28282d" stroke="none"/>
+<g transform="translate(519 196) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></g>
+<text x="519" y="250" font-size="18" font-weight="700" fill="#8be0be" text-anchor="start">3   Doğrulama</text>
+<text x="519" y="277" font-size="15" font-weight="400" fill="#fafafa" text-anchor="start">Alıcının kimliği ve anahtarı</text>
+<text x="380" y="338" font-size="16" font-weight="700" fill="#fafafa" text-anchor="middle">Vefat bildirimi veya sürenin dolması tek başına erişim sağlamaz.</text>
+<rect x="24" y="374" width="712" height="57" rx="10" fill="#24322f" stroke="none"/>
+<g transform="translate(42 391) scale(0.875)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="16" r="1"/><rect x="3" y="10" width="18" height="12" rx="2"/><path d="M7 10V7a5 5 0 0 1 10 0v3"/></g>
+<text x="78" y="409" font-size="16" font-weight="700" fill="#8be0be" text-anchor="start">Koşullar sağlanınca yalnızca seçilen aile belgeleri açılır.</text></svg>
