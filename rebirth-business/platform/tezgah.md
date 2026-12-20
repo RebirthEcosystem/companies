@@ -1,19 +1,48 @@
-# Tezgâh ve çalışma deneyimi
+# Rebirth Tezgâh
 
-20 Aralık 2026 · Kısa tanıtımdan
+**Faturayı kapatmadan cari hesabı açın, stokla karşılaştırın ve kaldığınız satırdan devam edin.**
 
-**Tezgâh** — Kullanıcının birden fazla iş üzerinde aynı anda çalışabildiği, işlemler arasında bağlamını kaybetmeden geçtiği çalışma ortamıdır.
+20 Aralık 2026 · [Ortak çalışma deneyimi](deneyim.md)
 
-**Yetenek bazlı erişim** — Kullanıcı menüde aramak yerine yapmak istediği işe doğrudan ulaşır.
+Rebirth Tezgâh, birden fazla işi aynı anda yürütebildiğiniz kişisel çalışma alanınızdır. Pencereleri serbestçe taşır, boyutlandırır veya yan yana hizalarsınız. Alt şeritte hangi kayıtların açık olduğunu ve hangi belgelerde kaydedilmemiş değişiklik bulunduğunu görürsünüz.
 
-**İş alanları** — Satış, satın alma, finans, stok gibi alanlar kendi operasyonel ihtiyacına göre düzenlenir.
+<img src="gorseller/tezgah-pencereler.svg" width="720" alt="Deniz Otelcilik teklifi ve M2 stok kartı yan yana. Teklifte kaydedilmemiş değişiklik var. Cari kartı alt şeritten açılabiliyor.">
 
-**Ortak düzen** — Her alanda Başlat (işlem başlatma), Kayıtlar (geçmiş), Bekleyenler (sorumluluklar), İzleme ve analiz (sonuçlar) aynı yerde durur.
+## Müşteri telefondayken
 
-**Yoğun profesyonel kullanım** — Klavyeyle çalışma, hızlı veri girişi, gelişmiş tablolar ve tekrar eden işlemlerin azaltılması.
+Deniz Otelcilik 12 sandalye ve üç masa için fiyat istiyor. Teklifteki M2 satırından stok kartını açıp teklifin yanına yerleştiriyorsunuz. Ana depoda 18 sandalye var. Satış gerçekleşirse altı adet kalacak.
 
-**Bağlamsal çalışma** — İlgili kayıtlar, belgeler, dosyalar, geçmiş işlemler ve analizler çalışılan yerden açılır.
+Müşteri geçen sefer ödediği fiyatı soruyor. İlgili cari hesabı ve önceki satışları açıp fiyatı kontrol ediyorsunuz. Teklife döndüğünüzde girdiğiniz miktarlar yerinde. Yeni bir teklif açarsanız ayrı pencerede çalışırsınız. Aynı cari kartını tekrar çağırırsanız Tezgâh açık olan kartı öne getirir.
 
-**Kişiselleştirme** — Kullanıcı rolüne ve alışkanlığına uygun bir çalışma ortamı kurar.
+**Her belge kendi şirketinde kalır.** Şirket, şube ve mali yıl üst çubukta görünür. Başka bir şirkete geçmek açık teklifi o şirkete taşımaz. Pencereyi küçültmek de belgeyi kaydetmez. Kaydedilmemiş değişiklikler kapatma sırasında korunur.
 
-[Ürün haritası](../README.md)
+## Klavyeden elinizi çekmeden çalışın
+
+<img src="gorseller/tezgah-komut.svg" width="720" alt="Ctrl + K ile açılan komut aramasında ck, Cari kartı komutunu buluyor. Alt + 3 açık Deniz Otelcilik kartına dönüyor.">
+
+**Ctrl + K** ile komut aramasını açın. İşlemin adını, kısa kodunu veya aradığınız kaydı yazın. Örneğin **ck** ve **Enter** ile cari kartına ulaşabilirsiniz. **Alt + 1…9** ile alt şeritteki pencerelere geçebilirsiniz.
+
+Ürün kodunu biliyorsanız satıra doğrudan yazın. Bilmiyorsanız alanın yanındaki seçim rehberini açın, sütunları süzün ve ürünü seçin. Uzun belgelerde sabit başlıklar ve toplamlar görünür kalır. Satırın kısayol menüsünden ilişkili belgelere, dosyalara ve işlem geçmişine ulaşabilirsiniz.
+
+## Dört bölüm, her iş alanında aynı düzen
+
+<img src="gorseller/tezgah-alan.svg" width="720" alt="Satış alanında Başlat, Kayıtlar, Bekleyenler ve İzleme ve analiz bölümleriyle teklif, fatura, onay ve satış sonuçlarına erişim.">
+
+Satıştan satın almaya, finansa veya stoğa geçtiğinizde işlemler değişir, yerleri tanıdık kalır.
+
+| Bölüm | Satışta | Satın almada |
+|---|---|---|
+| **Başlat** | Teklif hazırlayın. | Sipariş oluşturun. |
+| **Kayıtlar** | Önceki faturayı bulun. | Verilen siparişi açın. |
+| **Bekleyenler** | İskonto onayını inceleyin. | Onay bekleyen talebe bakın. |
+| **İzleme ve analiz** | Ürün kârlılığını izleyin. | Tedarikçi fiyatlarını karşılaştırın. |
+
+**Bekleyenler**, İşlerim kuyruğunun o alana ait bölümünü gösterir. Aynı onayı iki yerde de görürsünüz ve bir kez sonuçlandırırsınız.
+
+## Kendi düzeninizi kurun
+
+Sık kullandığınız işlemleri favorilere alın, ihtiyaç duymadıklarınızı panelden kaldırın. Satış kokpitinde günlük satışları ve bekleyen teklifleri öne çıkarın. Yoğun veri girişinde kokpiti gizleyerek alanı belgelere bırakın. Günün tamamını görmek istediğinizde [Hub](../urunler/hub.md) üzerinden [Home](../urunler/home.md) sayfanıza geçin.
+
+---
+
+[Rebirth Business](../README.md) · [ERP](../urunler/erp.md) · [Store](../urunler/store.md)

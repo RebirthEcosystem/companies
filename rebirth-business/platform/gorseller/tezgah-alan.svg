@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="425" viewBox="0 0 760 425" font-family="Inter, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="425" rx="20" fill="#1c1c1f" stroke="none"/>
+<g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></g>
+<text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Satış</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Rebirth Tezgâh    /    Alan paneli</text>
+<path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="84" width="350" height="151" rx="10" fill="#28282d" stroke="none"/>
+<g transform="translate(43 103) scale(0.875)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 12h14"/><path d="M12 5v14"/></g>
+<text x="78" y="120" font-size="18" font-weight="700" fill="#8be0be" text-anchor="start">Başlat</text>
+<text x="45" y="168" font-size="17" font-weight="400" fill="#fafafa" text-anchor="start">Satış teklifi</text>
+<g transform="translate(332 152) scale(0.75)" fill="none" stroke="#bbbdc6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m9 18 6-6-6-6"/></g>
+<text x="45" y="210" font-size="17" font-weight="400" fill="#fafafa" text-anchor="start">Satış faturası</text>
+<g transform="translate(332 194) scale(0.75)" fill="none" stroke="#bbbdc6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m9 18 6-6-6-6"/></g>
+<rect x="386" y="84" width="350" height="151" rx="10" fill="#28282d" stroke="none"/>
+<g transform="translate(405 103) scale(0.875)" fill="none" stroke="#a5caff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M15 2h-4a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8"/><path d="M16.706 2.706A2.4 2.4 0 0 0 15 2v5a1 1 0 0 0 1 1h5a2.4 2.4 0 0 0-.706-1.706z"/><path d="M5 7a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h8a2 2 0 0 0 1.732-1"/></g>
+<text x="440" y="120" font-size="18" font-weight="700" fill="#a5caff" text-anchor="start">Kayıtlar</text>
+<text x="407" y="168" font-size="17" font-weight="400" fill="#fafafa" text-anchor="start">Teklifler</text>
+<g transform="translate(694 152) scale(0.75)" fill="none" stroke="#bbbdc6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m9 18 6-6-6-6"/></g>
+<text x="407" y="210" font-size="17" font-weight="400" fill="#fafafa" text-anchor="start">Faturalar</text>
+<g transform="translate(694 194) scale(0.75)" fill="none" stroke="#bbbdc6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m9 18 6-6-6-6"/></g>
+<rect x="24" y="248" width="350" height="151" rx="10" fill="#28282d" stroke="none"/>
+<g transform="translate(43 267) scale(0.875)" fill="none" stroke="#ffce86" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></g>
+<text x="78" y="284" font-size="18" font-weight="700" fill="#ffce86" text-anchor="start">Bekleyenler</text>
+<text x="45" y="332" font-size="17" font-weight="400" fill="#fafafa" text-anchor="start">İskonto onayları   ·   2</text>
+<g transform="translate(332 316) scale(0.75)" fill="none" stroke="#bbbdc6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m9 18 6-6-6-6"/></g>
+<text x="45" y="374" font-size="17" font-weight="400" fill="#fafafa" text-anchor="start">Teslimatlar   ·   5</text>
+<g transform="translate(332 358) scale(0.75)" fill="none" stroke="#bbbdc6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m9 18 6-6-6-6"/></g>
+<rect x="386" y="248" width="350" height="151" rx="10" fill="#28282d" stroke="none"/>
+<g transform="translate(405 267) scale(0.875)" fill="none" stroke="#cfb1ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="m19 9-5 5-4-4-3 3"/></g>
+<text x="440" y="284" font-size="18" font-weight="700" fill="#cfb1ff" text-anchor="start">İzleme ve analiz</text>
+<text x="407" y="332" font-size="17" font-weight="400" fill="#fafafa" text-anchor="start">Günlük satışlar</text>
+<g transform="translate(694 316) scale(0.75)" fill="none" stroke="#bbbdc6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m9 18 6-6-6-6"/></g>
+<text x="407" y="374" font-size="17" font-weight="400" fill="#fafafa" text-anchor="start">Ürün kârlılığı</text>
+<g transform="translate(694 358) scale(0.75)" fill="none" stroke="#bbbdc6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m9 18 6-6-6-6"/></g></svg>

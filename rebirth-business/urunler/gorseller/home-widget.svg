@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="429" viewBox="0 0 760 429" font-family="Inter, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="429" rx="20" fill="#1c1c1f" stroke="none"/>
+<g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></g>
+<text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Widget kataloğu</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Rebirth Home    /    Düzeni özelleştir</text>
+<path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="83" width="256" height="54" rx="10" fill="#28282d" stroke="#404045"/>
+<g transform="translate(39 100) scale(0.875)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></g>
+<text x="74" y="116" font-size="16" font-weight="700" fill="#fafafa" text-anchor="start">Satış özeti</text>
+<g transform="translate(248 101) scale(0.75)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 12h14"/><path d="M12 5v14"/></g>
+<rect x="24" y="146" width="256" height="54" rx="10" fill="#33312c" stroke="#ffce86"/>
+<g transform="translate(39 163) scale(0.875)" fill="none" stroke="#ffce86" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"/><path d="M21 16v2a4 4 0 0 1-4 4h-5"/></g>
+<text x="74" y="179" font-size="16" font-weight="700" fill="#fafafa" text-anchor="start">Kritik talepler</text>
+<g transform="translate(248 164) scale(0.75)" fill="none" stroke="#ffce86" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></g>
+<rect x="24" y="209" width="256" height="54" rx="10" fill="#28282d" stroke="#404045"/>
+<g transform="translate(39 226) scale(0.875)" fill="none" stroke="#a5caff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M13 5h8"/><path d="M13 12h8"/><path d="M13 19h8"/><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/></g>
+<text x="74" y="242" font-size="16" font-weight="700" fill="#fafafa" text-anchor="start">Görevlerim</text>
+<g transform="translate(248 227) scale(0.75)" fill="none" stroke="#a5caff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 12h14"/><path d="M12 5v14"/></g>
+<rect x="24" y="272" width="256" height="54" rx="10" fill="#28282d" stroke="#404045"/>
+<g transform="translate(39 289) scale(0.875)" fill="none" stroke="#cfb1ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></g>
+<text x="74" y="305" font-size="16" font-weight="700" fill="#fafafa" text-anchor="start">Son dosyalar</text>
+<g transform="translate(248 290) scale(0.75)" fill="none" stroke="#cfb1ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 12h14"/><path d="M12 5v14"/></g>
+<rect x="300" y="83" width="435" height="244" rx="10" fill="#28282d" stroke="none"/>
+<text x="320" y="120" font-size="21" font-weight="700" fill="#fafafa" text-anchor="start">Kritik talepler</text>
+<g transform="translate(688 100) scale(1.0)" fill="none" stroke="#ffce86" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"/><path d="M21 16v2a4 4 0 0 1-4 4h-5"/></g>
+<text x="320" y="164" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Şirket</text>
+<text x="712" y="164" font-size="16" font-weight="700" fill="#fafafa" text-anchor="end">Mobilya A.Ş.</text>
+<text x="320" y="207" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Şube</text>
+<text x="712" y="207" font-size="16" font-weight="700" fill="#fafafa" text-anchor="end">Antalya</text>
+<text x="320" y="250" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Durum</text>
+<text x="712" y="250" font-size="16" font-weight="700" fill="#fafafa" text-anchor="end">Açık</text>
+<text x="320" y="293" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Öncelik</text>
+<text x="712" y="293" font-size="16" font-weight="700" fill="#ffce86" text-anchor="end">Kritik</text>
+<rect x="24" y="349" width="712" height="57" rx="10" fill="#24322f" stroke="none"/>
+<g transform="translate(42 366) scale(0.875)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></g>
+<text x="78" y="384" font-size="16" font-weight="700" fill="#8be0be" text-anchor="start">Destek Masası’nda aynı filtrelerle 3 talebi aç</text></svg>

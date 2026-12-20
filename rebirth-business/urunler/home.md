@@ -1,27 +1,33 @@
 # Rebirth Home
 
-**Bugün nereden başlayayım?**
+**Güne kendi seçtiğiniz işlerle başlayın.**
 
-20 Aralık 2026 · Ürün fikri ve kullanım örnekleri
+20 Aralık 2026 · [Ortak çalışma deneyimi](../platform/deneyim.md)
 
-## İhtiyaç
+Rebirth Home, uygulamalarınızı, bekleyen işlerinizi ve bildirimlerinizi bir araya getiren kişisel başlangıç sayfanızdır. Sabah ilk iş satışları kontrol ediyorsanız ERP’nin satış özetini, müşteri taleplerinden sorumluysanız Destek Masası’nın kritik taleplerini öne alın.
 
-Bir yönetici için günlük satış, kritik talepler ve bekleyen onaylar aynı başlangıç alanında anlamlıdır. Depo çalışanı ise doğrudan sevkiyat ekranında çalışmak isteyebilir. Home isteğe bağlıdır.
+<img src="gorseller/home-gunum.svg" width="720" alt="Mobilya A.Ş. Antalya şubesinin günlük satışları, üç kritik talebi, yedi görevi, bekleyen onayları ve son dosyaları aynı sayfada.">
 
-<img src="gorseller/13.png" width="480" alt="Rebirth Home için kavramsal örnek 13">
+## Sizin için önemli olanı seçin
 
-*Kavramsal çizim · Kadraj 13*
+Uygulamalarınızın sunduğu kartları widget kataloğundan seçin. Kartların yerini ve boyutunu değiştirin. Sık açtığınız uygulamaları elinizin altında tutun. İsterseniz [Drive](ai-drive.md) dosyalarınızı WORK görevlerinizin yanına, satın alma onaylarını da satışların altına yerleştirin.
 
-## Beklenen deneyim
+Bir satış yöneticisi için günün ilk sorusu “Hangi teklifler onayımı bekliyor?” olabilir. Depo sorumlusu içinse “Bugün hangi siparişler çıkacak?” Aynı şirkette iki kişi, kendi sorularına göre farklı başlangıç sayfaları kurar.
 
-Bir özet seçildiğinde ilgili uygulamada aynı kapsam ve filtreyle ayrıntısı açılmalı. Görseldeki sayılar örnektir. Kişiselleştirilmiş kartlar çalışanın erişimini genişletmez.
+## Üç talep görüyorsanız o üç talebi açın
 
-<img src="gorseller/15.png" width="480" alt="Rebirth Home için kavramsal örnek 15">
+<img src="gorseller/home-widget.svg" width="720" alt="Kritik talepler kartında Mobilya A.Ş., Antalya şubesi, açık durum ve kritik öncelik seçili. Aynı filtrelerle üç talep açılıyor.">
 
-*Kavramsal çizim · Kadraj 15*
+Antalya şubesinde üç kritik talep açık. Kartı seçtiğinizde [Destek Masası](destek-masasi.md) doğrudan bu kayıtları listeler. Şirketi, şubeyi, durumu ve önceliği yeniden seçmezsiniz. Satış özetini açtığınızda da [ERP](erp.md) aynı tarih aralığındaki satışları getirir.
+
+**Her kart kendi kapsamını korur.** Birden fazla şirkete erişiminiz varsa hangi şirketlerin özete dahil olduğunu görürsünüz. Kart eklemek erişim hakkı vermez. İlgili uygulama, ayrıntıyı açarken yetkinizi yeniden kontrol eder.
+
+## Açılış ekranını siz seçin
+
+Home’u başlangıç sayfanız yapabilir veya doğrudan çalıştığınız uygulamayı açabilirsiniz. Sabah sevkiyat ekranıyla başlayan bir çalışan, gün içinde [Hub](hub.md) üzerinden Home’a dönüp diğer işlerine bakabilir.
+
+Home’da farklı uygulamalardaki gününüzü görürsünüz. [Tezgâh](../platform/tezgah.md) içindeki satış kokpitinde ise o sırada yürüttüğünüz satış işine odaklanırsınız.
 
 ---
 
-Kaynak · Teknik Değerlendirme Raporu · Ortak hizmetler ve uygulama deneyimi
-
-[Ürün haritası](../README.md) · [Brief rehberi](../rehber.md)
+[Rebirth Business](../README.md) · [Hub](hub.md) · [Tezgâh](../platform/tezgah.md) · [Store](store.md)

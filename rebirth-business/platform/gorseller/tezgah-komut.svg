@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="382" viewBox="0 0 760 382" font-family="Inter, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="382" rx="20" fill="#1c1c1f" stroke="none"/>
+<g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></g>
+<text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Komut araması</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Rebirth Tezgâh    /    Ctrl + K</text>
+<path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="25" y="85" width="710" height="56" rx="10" fill="#28282d" stroke="#8be0be"/>
+<text x="49" y="121" font-size="22" font-weight="700" fill="#fafafa" text-anchor="start">ck</text>
+<path d="M78 100v26" fill="none" stroke="#8be0be" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="707" y="120" font-size="14" font-weight="700" fill="#8be0be" text-anchor="end">Kısa kod</text>
+<rect x="25" y="157" width="710" height="84" rx="10" fill="#243531" stroke="none"/>
+<rect x="41" y="175" width="46" height="46" rx="10" fill="#343439" stroke="none"/>
+<g transform="translate(52 186) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M16 2v2"/><path d="M7 22v-2a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v2"/><path d="M8 2v2"/><circle cx="12" cy="11" r="3"/><rect x="3" y="4" width="18" height="18" rx="2"/></g>
+<text x="103" y="192" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Cari kartı</text>
+<text x="103" y="217" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">ERP    /    Cari hesaplar</text>
+<rect x="627" y="185" width="82" height="30" rx="15" fill="#303036" stroke="none"/>
+<text x="668.0" y="205" font-size="14" font-weight="700" fill="#8be0be" text-anchor="middle">Enter</text>
+<text x="29" y="278" font-size="16" font-weight="700" fill="#bbbdc6" text-anchor="start">Açık pencereler</text>
+<g transform="translate(39 306) scale(0.875)" fill="none" stroke="#a5caff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></g>
+<text x="78" y="324" font-size="18" font-weight="700" fill="#fafafa" text-anchor="start">Deniz Otelcilik   ·   Cari kartı</text>
+<text x="712" y="323" font-size="16" font-weight="700" fill="#a5caff" text-anchor="end">Alt + 3</text>
+<text x="79" y="351" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">Açık karta dön</text></svg>
