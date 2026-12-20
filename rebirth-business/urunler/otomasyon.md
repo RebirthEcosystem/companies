@@ -4,15 +4,15 @@
 
 20 Aralık 2026 · [Ürün tanıtımı PDF](otomasyon.pdf)
 
-Rebirth Otomasyon, Rebirth uygulamalarındaki işlemleri, yapay zekâ ajanlarını ve insan onaylarını tek bir iş akışında birleştirir. Akışı bir olayla veya belirlediğiniz saatte başlatır, koşullara göre hangi adımların çalışacağını seçer ve her işlemin sonucunu izlersiniz.
+**Rebirth Otomasyon, kaynak ile hedef arasındaki işleyişi yönetir.** Akışı başlatan olayı veya zamanı seçer, hangi koşulda hangi uygulamanın ne yapacağını belirlersiniz. Görsel tasarımcıda uygulama işlemlerini, yapay zekâ ajanlarını ve insan onaylarını birbirine bağlar, her adımın sonucunu izlersiniz.
 
 <img src="gorseller/otomasyon-akis.svg" width="720" alt="Görsel akışta WhatsApp mesajı ajan tarafından inceleniyor. Teknik destek ve ön inceleme yolları ekip bildirimi, yanıt taslağı ve temsilci adımında birleşiyor.">
 
-## Bir mesajdan ekip çalışmasına
+## Kaynaktan hedefe bir iş akışı
 
-**Görsel akış tasarımcısında** WhatsApp’tan mesaj geldiğinde çalışacak adımları katalogdan sürükleyip birbirine bağlayın. Ajanın önerdiği konuya göre iki yol çizin. Teknik sorunlar için destek talebi açın. Diğer mesajları ön inceleme ekibine yönlendirin.
+Bu örnekte **kaynak** WhatsApp destek hattı, **hedef** Rebirth Destek Masası’dır. Yeni bir mesaj geldiğinde ajan konuyu inceler. Mesaj teknik bir sorunla ilgiliyse Otomasyon, Destek Masası’nda teknik destek talebi açar. Diğer mesajları ön inceleme ekibine yönlendirir.
 
-İki yol aynı adımlarla devam eder. İlgili ekip haberdar olur, ajan bir yanıt hazırlar ve temsilci metni kontrol ederek müşteriye gönderir.
+Görsel akış tasarımcısında adımları katalogdan sürükleyip iki yolu aynı noktada birleştirin. İlgili ekibe bildirim gitsin, ajan yanıt taslağı hazırlasın ve temsilci metni inceleyip müşteriye göndersin.
 
 ## Katalogdan kural oluşturun
 
@@ -48,7 +48,7 @@ Bir mesajın konusunu belirlemek, içeriğini özetlemek veya yanıt hazırlamak
 
 Yazılım A.Ş.’nin WhatsApp hattına “Güncellemeden sonra faturayı PDF olarak kaydedemiyorum” mesajı geldi. Bağlantı, talebin hangi şirkete ait olduğunu belirler. Ajan, yalnızca bu şirketin izin verdiği kaynakları kullanarak Teknik Destek ekibini önerir.
 
-Kural, 1048 numaralı talebi açar ve ilk yanıt süresini başlatır. Ajan eksik sürüm bilgisini soran bir taslak hazırlar. Temsilci taslağı değiştirebilir. **Yanıt hazırlama yetkisi, müşteriye mesaj gönderme yetkisi vermez.**
+Otomasyon, Destek Masası’nda 1048 numaralı talebi açar. Ajan eksik sürüm bilgisini soran bir taslak hazırlar. Temsilci taslağı değiştirebilir. **Yanıt hazırlama yetkisi, müşteriye mesaj gönderme yetkisi vermez.**
 
 ## Onay gereken adımları belirleyin
 
