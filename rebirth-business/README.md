@@ -5,7 +5,7 @@
 
 Rebirth, bireylerin ve işletmelerin dijital yaşamlarını, iletişimlerini ve ticari faaliyetlerini ortak bir platformda buluşturan, yapay zekâyla birlikte çalışmak üzere tasarlanmış modüler bir yazılım ekosistemidir.
 
-[![Rebirth ekosistemine kuş bakışı. Üstte temel uygulamalar ve iş uygulamaları, ortada deneyim, hizmetler ve Meridian, altta sistem çekirdeği ve lisans sistemi.](platform/ekosistem.svg)](platform/ekosistem.svg)
+[![Rebirth ekosistemine kuş bakışı. Üstte temel uygulamalar ve iş uygulamaları, ortada deneyim, hizmetler ve Meridian, altta sistem çekirdeği ve Çatı.](platform/ekosistem.svg)](platform/ekosistem.svg)
 
 [Haritayı büyüt](platform/ekosistem.svg) · [Ürün haritası](#ürün-haritası) · [Çalışma modeli](#rebirth-nasıl-çalışır) · [Güncel durum](#aralık-2026-görünümü)
 
@@ -17,7 +17,7 @@ Bir kişi AI Mail ve Contacts ile başlayabilir. İş kurduğunda web sitesini C
 
 | Katman | Kullanıcının sorusu | Aç |
 |---|---|---|
-| [Çatı](platform/cati.md) | Kurum hangi hakları edindi? | Lisans, paket, sözleşme ve bayi |
+| [Çatı](platform/cati.md) | Hizmetleri kim yönetir? | [Merkez Paneli](platform/merkez-paneli.md) · KontrolSoft Lisans Sistemi · [Rebirth Status](platform/status.md) |
 | [1 · Çekirdek](platform/cekirdek.md) | Kim, hangi kapsamda işlem yapabilir? | [Rebirth Hesabı](urunler/hesap.md) · [Login](urunler/login.md) · [Üyelik ve yetki](urunler/yonetim.md) · [Şirket Yapısı ve Çalışma Bağlamı](platform/sirket-yapisi-ve-calisma-baglami.md) · [Olay ve İşleme Altyapısı](platform/olay-ve-isleme-altyapisi.md) · [Gizli Anahtarlar](platform/gizli-anahtarlar.md) · [Sistem Sağlığı](platform/sistem-sagligi.md) |
 | [2 · Hizmetler](platform/hizmetler.md) | Uygulamalar neyi paylaşır? | [Bildirim](urunler/bildirim.md) · [İletişim](urunler/iletisim.md) · [Otomasyon](urunler/otomasyon.md) · [Drive](urunler/ai-drive.md) · [Çıktı Merkezi](urunler/cikti.md) · [Entegrasyon](urunler/entegrasyon.md) · [Veri Entegrasyon Stüdyosu](urunler/veri-entegrasyon-studyosu.md) |
 | [3 · Deneyim](platform/deneyim.md) | Nereye giderim, ne ekleyebilirim? | [Home](urunler/home.md) · [Hub](urunler/hub.md) · [Store](urunler/store.md) · [Tezgâh](platform/tezgah.md) · [Yönetim Merkezi](urunler/yonetim.md) · [Bağlantılarım](urunler/baglantilarim.md) · [İşlerim](platform/deneyim.md#size-atanan-işler) · [Toplu karar](platform/deneyim.md#toplu-karar-ekranı) |
@@ -58,7 +58,11 @@ Kendi arayüzü olması, ayrı lisanslanması ve başka uygulama olmadan çalı�
 ## Katmanları tek tek incele
 
 <details>
-<summary>Çatı · Ticari haklar</summary>
+<summary>Çatı · Merkezi hizmetler ve ticari haklar</summary>
+
+[Çatı](platform/cati.md) KontrolSoft’un üretici ve hizmet sağlayıcı operasyonlarını bir araya getirir. [Merkez Paneli](platform/merkez-paneli.md) müşteri, lisans, sürüm ve destek süreçlerini yönetir. [Rebirth Status](platform/status.md) genel hizmet durumunu Login’den bağımsız yayımlar.
+
+Müşterinin [Sistem Yönetim Paneli (Node Admin)](platform/node-admin.md) kendi düğümünde çalışır. Kurulum, yedekleme, bakım ve işletim izinlerini burada yönetirsiniz. Şirket içi roller [Yönetim Merkezi](urunler/yonetim.md) üzerinden atanır.
 
 | Bileşen | Ne işe yarar? |
 |---|---|
@@ -85,7 +89,7 @@ Kendi arayüzü olması, ayrı lisanslanması ve başka uygulama olmadan çalı�
 | **[Olay altyapısı](platform/olay-ve-isleme-altyapisi.md)** | Login’in kaydettiği şüpheli giriş gibi olayları ilgili hizmetlere ulaştırır. Geçmiş olaylardan rapor üretmek ticari işlemi tekrarlamaz. |
 | **[İş kuyruğu ve zamanlayıcı](platform/olay-ve-isleme-altyapisi.md#her-işlem-kendi-tekrar-politikasını-taşır)** | Arka plan işlerinde kapsamı korur, yetki ve onayı yeniden kontrol eder. Her işlem kendi tekrar politikasını taşır. Sonucu belirsiz ödeme yeniden gönderilmez. Kritik uyarı sınırlı olarak yeniden denenebilir. |
 | **[Gizli Anahtarlar](platform/gizli-anahtarlar.md)** | Bağlantıların ve hizmetlerin teknik sırlarını çalıştıkları ortamda korur. Yetkili yönetici kayıtlı değeri görmeden kullanımını inceler, yeniler veya iptal eder. AI Identity kurulumu gerekmez. |
-| **[Sistem Sağlığı](platform/sistem-sagligi.md)** | Düğümün ve hizmetlerin durumunu izler. Teknik ekip hata kuyruğunu Node Admin’de, iş kullanıcıları etkilenen kayıtları kendi uygulamalarında görür. [Rebirth Status](platform/sistem-sagligi.md#rebirth-status) genel hizmet durumunu oturum açmadan gösterir. |
+| **[Sistem Sağlığı](platform/sistem-sagligi.md)** | Düğümün ve hizmetlerin durumunu izler. Teknik ekip hata kuyruğunu [Node Admin](platform/node-admin.md) üzerinden, iş kullanıcıları etkilenen kayıtları kendi uygulamalarında görür. [Rebirth Status](platform/sistem-sagligi.md#rebirth-status) genel hizmet durumunu oturum açmadan gösterir. |
 
 </details>
 
@@ -109,7 +113,7 @@ Kendi arayüzü olması, ayrı lisanslanması ve başka uygulama olmadan çalı�
 | **Yerelleştirme** | Dil çevirisi ile tarih, para ve birim biçimlerini yönetir. |
 | **[Rebirth Meridian](urunler/meridian.md) · Ortak hizmetler** | Sayfalar, kişiler, belgeler ve ticari kayıtlar arasındaki ilişkilerden yararlanır. Ajanlara kullanıcının seçtiği ve erişebildiği kaynakları sunar. Model seçimi ve uzman ajanlar bu katmandadır. |
 | **Denetim** | Kimin neyi ne zaman yaptığını değiştirilemez biçimde kaydeder. |
-| **[Sistem Yönetimi Hizmeti](platform/hizmetler.md)** | Yedekleme, güncelleme ve bakımı yürütür. Yetkili ekip bu işlemleri [Rebirth Sistem Yönetim Paneli (Node Admin)](platform/sistem-sagligi.md#kim-müdahale-eder) üzerinden yönetir. |
+| **[Sistem Yönetimi Hizmeti](platform/hizmetler.md)** | Yedekleme, güncelleme ve bakımı yürütür. Yetkili ekip [müdahaleleri](platform/sistem-sagligi.md#kim-müdahale-eder) [Rebirth Sistem Yönetim Paneli (Node Admin)](platform/node-admin.md) üzerinden yönetir. |
 | **Lisans denetimi** | Uygulama çalışırken kullanıcının o işlem için hakkı olup olmadığını kontrol eder. |
 
 </details>

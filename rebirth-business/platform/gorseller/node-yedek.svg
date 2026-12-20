@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440" font-family="Arial,sans-serif" role="img"><title>Geri yükleme provası · Node Admin   /   Temsili</title>
+<rect x="0" y="0" width="760" height="440" rx="20" fill="#1b1c22"/>
+<rect x="24" y="22" width="34" height="30" rx="9" fill="#233f3d"/>
+<text x="41" y="43" font-size="15" fill="#74e2c0" font-weight="700" text-anchor="middle">03</text>
+<text x="72" y="44" font-size="22" fill="#f7f8fc" font-weight="700" text-anchor="start">Geri yükleme provası</text>
+<text x="734" y="42" font-size="15" fill="#babfce" font-weight="400" text-anchor="end">Node Admin   /   Temsili</text>
+<rect x="24" y="81" width="230" height="130" rx="13" fill="#282a32"/>
+<circle cx="48" cy="105" r="5" fill="#74e2c0"/>
+<text x="42" y="149" font-size="19" fill="#74e2c0" font-weight="700" text-anchor="start">Yedek alındı</text>
+<text x="42" y="184" font-size="16" fill="#babfce" font-weight="400" text-anchor="start">Bugün 03.00</text>
+<rect x="264" y="81" width="230" height="130" rx="13" fill="#282a32"/>
+<circle cx="288" cy="105" r="5" fill="#95c1ff"/>
+<text x="282" y="149" font-size="19" fill="#95c1ff" font-weight="700" text-anchor="start">Prova başlatıldı</text>
+<text x="282" y="184" font-size="16" fill="#babfce" font-weight="400" text-anchor="start">Ayrı ortam</text>
+<rect x="504" y="81" width="230" height="130" rx="13" fill="#282a32"/>
+<circle cx="528" cy="105" r="5" fill="#ffd087"/>
+<text x="522" y="149" font-size="19" fill="#ffd087" font-weight="700" text-anchor="start">Doğrulanamadı</text>
+<text x="522" y="184" font-size="16" fill="#babfce" font-weight="400" text-anchor="start">Kontrol yarıda kaldı</text>
+<rect x="24" y="233" width="712" height="126" rx="13" fill="#24313c"/>
+<text x="44" y="267" font-size="16" fill="#95c1ff" font-weight="700" text-anchor="start">Son doğrulanmış yedek</text>
+<text x="44" y="316" font-size="29" fill="#f7f8fc" font-weight="700" text-anchor="start">Dün 03.00</text>
+<path d="M301 253 L301 339" fill="none" stroke="#353944" stroke-width="2" stroke-linecap="round"/>
+<text x="329" y="279" font-size="17" fill="#f7f8fc" font-weight="400" text-anchor="start">Bugünkü kopya henüz doğrulanmadı.</text>
+<text x="329" y="316" font-size="16" fill="#95c1ff" font-weight="700" text-anchor="start">Prova kaydını aç ve nedeni incele</text>
+<path d="M26 382 L734 382" fill="none" stroke="#353944" stroke-width="2" stroke-linecap="round"/>
+<circle cx="35" cy="411" r="5" fill="#74e2c0"/>
+<text x="50" y="417" font-size="16" fill="#74e2c0" font-weight="700" text-anchor="start">Canlı kayıtlar değişmedi. Geri yükleme ayrıca onay gerektirir.</text></svg>

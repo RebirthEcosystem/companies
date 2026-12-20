@@ -58,10 +58,10 @@
 <text x="819" y="654" font-size="18" fill="#c3c9d1" font-weight="400" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Kullanıcının yetkileriyle erişim</text>
 <rect x="26" y="687" width="1108" height="57" rx="12" fill="#1b2129"/>
 <text x="44" y="723" font-size="21" fill="#f1b956" font-weight="700" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">1   Sistem çekirdeği</text>
-<text x="329" y="723" font-size="20" fill="#F5F6F8" font-weight="400" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Hesap, üyelik, şirket, yetki, bağlam, olaylar, iş kuyruğu, gizli anahtarlar</text>
+<text x="329" y="723" font-size="20" fill="#F5F6F8" font-weight="400" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Hesap, üyelik, şirket, yetki, bağlam, olaylar, iş kuyruğu, gizli anahtarlar, sağlık</text>
 <rect x="26" y="755" width="1108" height="57" rx="12" fill="#1b2129"/>
-<text x="44" y="791" font-size="21" fill="#f1b956" font-weight="700" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Çatı   Lisans sistemi</text>
-<text x="329" y="791" font-size="20" fill="#F5F6F8" font-weight="400" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Müşteri, bayi, sözleşme, paket, lisans ve sürüm kanalı</text>
+<text x="44" y="791" font-size="21" fill="#f1b956" font-weight="700" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Çatı   Merkezi hizmetler</text>
+<text x="329" y="791" font-size="20" fill="#F5F6F8" font-weight="400" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Merkez Paneli   ·   KontrolSoft Lisans Sistemi   ·   Rebirth Status</text>
 <text x="42" y="852" font-size="18" fill="#c3c9d1" font-weight="700" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Bağımlılık kararı açık</text>
 <text x="329" y="852" font-size="19" fill="#F5F6F8" font-weight="400" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">WORK   ·   CRM   ·   HR   ·   LMS</text>
 <text x="42" y="892" font-size="18" fill="#c3c9d1" font-weight="700" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Sonraki fikirler</text>

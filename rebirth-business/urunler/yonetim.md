@@ -67,7 +67,7 @@ Ayrılış ekranında kişinin oluşturduğu akışları, sorumlu olduğu işler
 
 Sorumlusuz kalan kurumsal akış için sağlık uyarısı açılır. Devir listesinde yeni sorumluyu atar, [kişisel bağlantıya bağımlı adımları](baglantilarim.md) incelersiniz. Sorumluyu değiştirmek eski çalışanın izinlerini devretmez. Kullanılamayan bağlantıya bağlı adım, geçerli ve yetkili bir bağlantı sağlanana kadar bekler.
 
-Hizmet kimliğini, izinleri ve iş devrini Yönetim Merkezi’nde yönetirsiniz. Ticari akışın saatini [Rebirth Otomasyon](otomasyon.md) üzerinden değiştirirsiniz. Düğüm yöneticisi [teknik işleri ve hata kuyruğunu](../platform/olay-ve-isleme-altyapisi.md) [Rebirth Sistem Yönetim Paneli (Node Admin)](../platform/sistem-sagligi.md#kim-müdahale-eder) üzerinden izler. Şirket yöneticisi olmak düğüme müdahale yetkisi vermez. Teknik yönetim yetkisi de şirket belgelerini açmaz.
+Hizmet kimliğini, izinleri ve iş devrini Yönetim Merkezi’nde yönetirsiniz. Ticari akışın saatini [Rebirth Otomasyon](otomasyon.md) üzerinden değiştirirsiniz. Düğüm yöneticisi [teknik işleri ve hata kuyruğunu](../platform/olay-ve-isleme-altyapisi.md) [Rebirth Sistem Yönetim Paneli (Node Admin)](../platform/node-admin.md) üzerinden izler. [Sistem müdahaleleri](../platform/sistem-sagligi.md#kim-müdahale-eder) ayrı yetki gerektirir. Şirket yöneticisi olmak düğüme müdahale yetkisi vermez. Teknik yönetim yetkisi de şirket belgelerini açmaz.
 
 Şirket bağlantısını yönetme yetkisi, kaydedilmiş [teknik anahtarı](../platform/gizli-anahtarlar.md) okuma hakkı vermez. Yetkili yönetici bağlantıyı sınar, anahtarı yeniler veya erişimi iptal eder. Çalışanın [kişisel kasası](ai-identity.md) bu işlemlerin dışında kalır.
 

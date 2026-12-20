@@ -65,6 +65,6 @@ Yeni anahtar hazır olduğunda etkilenen işleri inceleyin. Anahtar yenilemek be
 
 ### Düğümdeki anahtara erişilemiyorsa
 
-Düğüm teknik sırları açamadığında ilgili işler bekler. Düğüm yöneticisi Node Admin’de [sağlık uyarısını](sistem-sagligi.md) ve etkilenen hizmetleri görür. Sır gerektirmeyen işler kendi koşulları uygunsa devam eder. Bu durumda kişisel kasanızı açmanız veya Rebirth Hesabı parolanızı sıfırlamanız gerekmez.
+Düğüm teknik sırları açamadığında ilgili işler bekler. Düğüm yöneticisi [Node Admin](node-admin.md) üzerinden [sağlık uyarısını](sistem-sagligi.md) ve etkilenen hizmetleri görür. Sır gerektirmeyen işler kendi koşulları uygunsa devam eder. Bu durumda kişisel kasanızı açmanız veya Rebirth Hesabı parolanızı sıfırlamanız gerekmez.
 
 [Çekirdek](cekirdek.md) · [Bağlantılarım](../urunler/baglantilarim.md) · [AI Identity](../urunler/ai-identity.md) · [Ürün haritası](../README.md)

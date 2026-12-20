@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440" font-family="Arial,sans-serif" role="img"><title>İşletim izni · Node Admin   /   Temsili</title>
+<rect x="0" y="0" width="760" height="440" rx="20" fill="#1b1c22"/>
+<rect x="24" y="22" width="34" height="30" rx="9" fill="#233f3d"/>
+<text x="41" y="43" font-size="15" fill="#74e2c0" font-weight="700" text-anchor="middle">02</text>
+<text x="72" y="44" font-size="22" fill="#f7f8fc" font-weight="700" text-anchor="start">İşletim izni</text>
+<text x="734" y="42" font-size="15" fill="#babfce" font-weight="400" text-anchor="end">Node Admin   /   Temsili</text>
+<rect x="24" y="75" width="712" height="89" rx="13" fill="#21343a"/>
+<text x="44" y="111" font-size="19" fill="#74e2c0" font-weight="700" text-anchor="start">KontrolSoft   /   Güncelleme kurulumu</text>
+<text x="44" y="141" font-size="16" fill="#f7f8fc" font-weight="400" text-anchor="start">Pazar   ·   02.00 – 04.00   ·   Mobilya A.Ş. düğümü</text>
+<rect x="588" y="102" width="126" height="30" rx="15" fill="#21413b"/>
+<text x="651.0" y="122" font-size="14" fill="#74e2c0" font-weight="700" text-anchor="middle">Geri alınabilir</text>
+<rect x="24" y="181" width="712" height="54" rx="13" fill="#282a32"/>
+<text x="44" y="215" font-size="17" fill="#74e2c0" font-weight="700" text-anchor="start">02.15</text>
+<text x="133" y="215" font-size="17" fill="#f7f8fc" font-weight="400" text-anchor="start">İmzalı güncelleme paketi</text>
+<rect x="536" y="193" width="182" height="30" rx="15" fill="#21413b"/>
+<text x="627.0" y="213" font-size="14" fill="#74e2c0" font-weight="700" text-anchor="middle">İzin kapsamında</text>
+<rect x="24" y="244" width="712" height="54" rx="13" fill="#282a32"/>
+<text x="44" y="278" font-size="17" fill="#ff9e9c" font-weight="700" text-anchor="start">02.30</text>
+<text x="133" y="278" font-size="17" fill="#f7f8fc" font-weight="400" text-anchor="start">Yedek indirme isteği</text>
+<rect x="536" y="256" width="182" height="30" rx="15" fill="#472c32"/>
+<text x="627.0" y="276" font-size="14" fill="#ff9e9c" font-weight="700" text-anchor="middle">Kapsam dışında</text>
+<rect x="24" y="307" width="712" height="54" rx="13" fill="#282a32"/>
+<text x="44" y="341" font-size="17" fill="#ffd087" font-weight="700" text-anchor="start">04.10</text>
+<text x="133" y="341" font-size="17" fill="#f7f8fc" font-weight="400" text-anchor="start">Güncelleme isteği</text>
+<rect x="536" y="319" width="182" height="30" rx="15" fill="#423526"/>
+<text x="627.0" y="339" font-size="14" fill="#ffd087" font-weight="700" text-anchor="middle">Saat aralığı dışında</text>
+<path d="M26 382 L734 382" fill="none" stroke="#353944" stroke-width="2" stroke-linecap="round"/>
+<circle cx="35" cy="411" r="5" fill="#95c1ff"/>
+<text x="50" y="417" font-size="16" fill="#95c1ff" font-weight="700" text-anchor="start">Yerel izin her işlemde yeniden kontrol edilir. Sonuç düğüme kaydedilir.</text></svg>

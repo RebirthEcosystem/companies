@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440" font-family="Arial,sans-serif" role="img"><title>Bayi değişikliği · Merkez Paneli   /   Temsili</title>
+<rect x="0" y="0" width="760" height="440" rx="20" fill="#1b1c22"/>
+<rect x="24" y="22" width="34" height="30" rx="9" fill="#233f3d"/>
+<text x="41" y="43" font-size="15" fill="#74e2c0" font-weight="700" text-anchor="middle">03</text>
+<text x="72" y="44" font-size="22" fill="#f7f8fc" font-weight="700" text-anchor="start">Bayi değişikliği</text>
+<text x="734" y="42" font-size="15" fill="#babfce" font-weight="400" text-anchor="end">Merkez Paneli   /   Temsili</text>
+<rect x="24" y="77" width="712" height="87" rx="13" fill="#282a32"/>
+<rect x="24" y="77" width="5" height="87" rx="2" fill="#ff9e9c"/>
+<text x="46" y="109" font-size="18" fill="#ff9e9c" font-weight="700" text-anchor="start">Hemen sonlandır</text>
+<text x="46" y="141" font-size="16" fill="#f7f8fc" font-weight="400" text-anchor="start">Eski kurumun işletim izni şimdi kapanır.</text>
+<rect x="590" y="89" width="123" height="30" rx="15" fill="#472c32"/>
+<text x="651.5" y="109" font-size="14" fill="#ff9e9c" font-weight="700" text-anchor="middle">Hemen</text>
+<rect x="24" y="175" width="712" height="87" rx="13" fill="#282a32"/>
+<rect x="24" y="175" width="5" height="87" rx="2" fill="#ffd087"/>
+<text x="46" y="207" font-size="18" fill="#ffd087" font-weight="700" text-anchor="start">Süreli devir</text>
+<text x="46" y="239" font-size="16" fill="#f7f8fc" font-weight="400" text-anchor="start">Yalnızca seçilen işler, belirlenen süre boyunca açık kalır.</text>
+<rect x="590" y="187" width="123" height="30" rx="15" fill="#423526"/>
+<text x="651.5" y="207" font-size="14" fill="#ffd087" font-weight="700" text-anchor="middle">7 gün</text>
+<rect x="24" y="273" width="712" height="87" rx="13" fill="#282a32"/>
+<rect x="24" y="273" width="5" height="87" rx="2" fill="#74e2c0"/>
+<text x="46" y="305" font-size="18" fill="#74e2c0" font-weight="700" text-anchor="start">Planlı geçiş</text>
+<text x="46" y="337" font-size="16" fill="#f7f8fc" font-weight="400" text-anchor="start">Yeni kurum için ayrıca izin verin. Eski izin takvimle kapanır.</text>
+<rect x="590" y="285" width="123" height="30" rx="15" fill="#21413b"/>
+<text x="651.5" y="305" font-size="14" fill="#74e2c0" font-weight="700" text-anchor="middle">Ayrı izin</text>
+<path d="M26 382 L734 382" fill="none" stroke="#353944" stroke-width="2" stroke-linecap="round"/>
+<circle cx="35" cy="411" r="5" fill="#74e2c0"/>
+<text x="50" y="417" font-size="16" fill="#74e2c0" font-weight="700" text-anchor="start">Devir biçimini müşteri seçer. Lisans, veri ve sahiplik korunur.</text></svg>

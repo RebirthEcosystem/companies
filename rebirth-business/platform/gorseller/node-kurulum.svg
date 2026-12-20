@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440" font-family="Arial,sans-serif" role="img"><title>İlk kurulum · Node Admin   /   Temsili</title>
+<rect x="0" y="0" width="760" height="440" rx="20" fill="#1b1c22"/>
+<rect x="24" y="22" width="34" height="30" rx="9" fill="#233f3d"/>
+<text x="41" y="43" font-size="15" fill="#74e2c0" font-weight="700" text-anchor="middle">01</text>
+<text x="72" y="44" font-size="22" fill="#f7f8fc" font-weight="700" text-anchor="start">İlk kurulum</text>
+<text x="734" y="42" font-size="15" fill="#babfce" font-weight="400" text-anchor="end">Node Admin   /   Temsili</text>
+<path d="M96 105 L657 105" fill="none" stroke="#353944" stroke-width="2" stroke-linecap="round"/>
+<rect x="81" y="90" width="30" height="30" rx="15" fill="#74e2c0"/>
+<text x="96" y="110" font-size="15" fill="#181c26" font-weight="700" text-anchor="middle">1</text>
+<text x="96" y="147" font-size="16" fill="#f7f8fc" font-weight="700" text-anchor="middle">Etkinleştirme</text>
+<rect x="267" y="90" width="30" height="30" rx="15" fill="#74e2c0"/>
+<text x="282" y="110" font-size="15" fill="#181c26" font-weight="700" text-anchor="middle">2</text>
+<text x="282" y="147" font-size="16" fill="#f7f8fc" font-weight="700" text-anchor="middle">Sistem sahibi</text>
+<rect x="455" y="90" width="30" height="30" rx="15" fill="#74e2c0"/>
+<text x="470" y="110" font-size="15" fill="#181c26" font-weight="700" text-anchor="middle">3</text>
+<text x="470" y="147" font-size="16" fill="#f7f8fc" font-weight="700" text-anchor="middle">Bakım planı</text>
+<rect x="642" y="90" width="30" height="30" rx="15" fill="#95c1ff"/>
+<text x="657" y="110" font-size="15" fill="#181c26" font-weight="700" text-anchor="middle">4</text>
+<text x="657" y="147" font-size="16" fill="#95c1ff" font-weight="700" text-anchor="middle">Son kontrol</text>
+<rect x="24" y="172" width="348" height="188" rx="13" fill="#282a32"/>
+<rect x="388" y="172" width="348" height="188" rx="13" fill="#282a32"/>
+<text x="43" y="206" font-size="19" fill="#f7f8fc" font-weight="700" text-anchor="start">Mobilya A.Ş.</text>
+<text x="407" y="206" font-size="19" fill="#f7f8fc" font-weight="700" text-anchor="start">Paylaşım tercihleri</text>
+<text x="43" y="249" font-size="15" fill="#babfce" font-weight="400" text-anchor="start">Profil</text>
+<text x="353" y="249" font-size="16" fill="#f7f8fc" font-weight="700" text-anchor="end">Bağlı</text>
+<text x="43" y="289" font-size="15" fill="#babfce" font-weight="400" text-anchor="start">Sürüm kanalı</text>
+<text x="353" y="289" font-size="16" fill="#f7f8fc" font-weight="700" text-anchor="end">Kararlı</text>
+<text x="43" y="329" font-size="15" fill="#babfce" font-weight="400" text-anchor="start">Günlük yedek</text>
+<text x="353" y="329" font-size="16" fill="#f7f8fc" font-weight="700" text-anchor="end">03.00</text>
+<text x="407" y="247" font-size="16" fill="#f7f8fc" font-weight="400" text-anchor="start">Dış izleme</text>
+<rect x="627" y="226" width="88" height="30" rx="15" fill="#363842"/>
+<text x="671.0" y="246" font-size="14" fill="#babfce" font-weight="700" text-anchor="middle">Kapalı</text>
+<text x="407" y="287" font-size="16" fill="#f7f8fc" font-weight="400" text-anchor="start">Sağlık özeti</text>
+<rect x="627" y="266" width="88" height="30" rx="15" fill="#363842"/>
+<text x="671.0" y="286" font-size="14" fill="#babfce" font-weight="700" text-anchor="middle">Kapalı</text>
+<text x="407" y="333" font-size="15" fill="#babfce" font-weight="400" text-anchor="start">Lisans doğrulaması ayrı yürür.</text>
+<path d="M26 382 L734 382" fill="none" stroke="#353944" stroke-width="2" stroke-linecap="round"/>
+<circle cx="35" cy="411" r="5" fill="#74e2c0"/>
+<text x="50" y="417" font-size="16" fill="#74e2c0" font-weight="700" text-anchor="start">Kurulumu tamamladığınızda bu tercihlerle çalışmaya başlarsınız.</text></svg>
