@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="396" viewBox="0 0 800 396" font-family="DejaVu Sans, sans-serif" role="img"><title>İki yazışma, iki ayrı gönderen</title>
+<rect x="0" y="0" width="800" height="396" fill="#17191f" rx="18" stroke="none"/>
+<rect x="25" y="23" width="5" height="16" fill="#91caff" rx="2" stroke="none"/>
+<text x="40" y="37" font-size="14" font-weight="700" fill="#91caff" text-anchor="start">AI MAIL   /   TASLAK RAFI</text>
+<text x="774" y="37" font-size="13" font-weight="700" fill="#bbc5d0" text-anchor="end">REBIRTH   /   BUSINESS</text>
+<text x="24" y="77" font-size="26" font-weight="700" fill="#fafbfc" text-anchor="start">İki yazışma, iki ayrı gönderen</text>
+<rect x="24" y="100" width="490" height="218" fill="#242931" rx="10" stroke="none"/>
+<text x="44" y="134" font-size="19" font-weight="700" fill="#fafbfc" text-anchor="start">Deniz Otelcilik   /   Revize teklif</text>
+<text x="44" y="173" font-size="16" font-weight="400" fill="#bbc5d0" text-anchor="start">Kimden</text>
+<text x="140" y="173" font-size="17" font-weight="400" fill="#fafbfc" text-anchor="start">satış@mobilya.example</text>
+<text x="44" y="207" font-size="16" font-weight="400" fill="#bbc5d0" text-anchor="start">Kime</text>
+<text x="140" y="207" font-size="17" font-weight="400" fill="#fafbfc" text-anchor="start">alım@deniz.example</text>
+<text x="44" y="241" font-size="16" font-weight="400" fill="#bbc5d0" text-anchor="start">İmza</text>
+<text x="140" y="241" font-size="17" font-weight="400" fill="#fafbfc" text-anchor="start">Mobilya A.Ş.   ·   Satış</text>
+<rect x="43" y="264" width="194" height="30" fill="#17191f" rx="7" stroke="#86e3c4"/>
+<text x="140.0" y="284" font-size="14" font-weight="700" fill="#86e3c4" text-anchor="middle">Teklif-T826.pdf</text>
+<rect x="253" y="264" width="234" height="30" fill="#17191f" rx="7" stroke="#91caff"/>
+<text x="370.0" y="284" font-size="14" font-weight="700" fill="#91caff" text-anchor="middle">Alıcıları kontrol et</text>
+<rect x="528" y="100" width="248" height="218" fill="#242931" rx="10" stroke="none"/>
+<text x="546" y="134" font-size="16" font-weight="700" fill="#bbc5d0" text-anchor="start">Küçültülen taslak</text>
+<path d="M547 154 L756 154" stroke="#39434f" stroke-width="2"/>
+<text x="546" y="191" font-size="20" font-weight="700" fill="#fafbfc" text-anchor="start">Numune yanıtı</text>
+<text x="546" y="222" font-size="17" font-weight="400" fill="#fafbfc" text-anchor="start">Tasarım A.Ş.</text>
+<rect x="546" y="264" width="185" height="30" fill="#17191f" rx="7" stroke="#91caff"/>
+<text x="638.5" y="284" font-size="14" font-weight="700" fill="#91caff" text-anchor="middle">Taslağa dön</text>
+<path d="M25 336 L774 336" stroke="#39434f" stroke-width="2"/>
+<text x="26" y="372" font-size="16" font-weight="400" fill="#bbc5d0" text-anchor="start">İki taslak ayrı saklanır. Hesap değiştirirken imza ve ekler yerinde kalır.</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="396" viewBox="0 0 800 396" font-family="DejaVu Sans, sans-serif" role="img"><title>Hangi ileti için nasıl karar verilir?</title>
+<rect x="0" y="0" width="800" height="396" fill="#17191f" rx="18" stroke="none"/>
+<rect x="25" y="23" width="5" height="16" fill="#cfafff" rx="2" stroke="none"/>
+<text x="40" y="37" font-size="14" font-weight="700" fill="#cfafff" text-anchor="start">AI MAIL   /   KARAR MOTORU</text>
+<text x="774" y="37" font-size="13" font-weight="700" fill="#bbc5d0" text-anchor="end">REBIRTH   /   BUSINESS</text>
+<text x="24" y="77" font-size="26" font-weight="700" fill="#fafbfc" text-anchor="start">Hangi ileti için nasıl karar verilir?</text>
+<rect x="24" y="105" width="752" height="65" fill="#242931" rx="10" stroke="none"/>
+<rect x="24" y="116" width="4" height="43" fill="#86e3c4" rx="2" stroke="none"/>
+<text x="43" y="144" font-size="17" font-weight="700" fill="#fafbfc" text-anchor="start">Bilinen bülten</text>
+<text x="273" y="144" font-size="16" font-weight="400" fill="#bbc5d0" text-anchor="start">Kayıtlı tercihle eşleşti</text>
+<rect x="574" y="122" width="185" height="30" fill="#17191f" rx="7" stroke="#86e3c4"/>
+<text x="666.5" y="142" font-size="14" font-weight="700" fill="#86e3c4" text-anchor="middle">Yerel kural</text>
+<rect x="24" y="179" width="752" height="65" fill="#242931" rx="10" stroke="none"/>
+<rect x="24" y="190" width="4" height="43" fill="#cfafff" rx="2" stroke="none"/>
+<text x="43" y="218" font-size="17" font-weight="700" fill="#fafbfc" text-anchor="start">Teslimat değişikliği</text>
+<text x="273" y="218" font-size="16" font-weight="400" fill="#bbc5d0" text-anchor="start">İzinli metin parçası</text>
+<rect x="574" y="196" width="185" height="30" fill="#17191f" rx="7" stroke="#cfafff"/>
+<text x="666.5" y="216" font-size="14" font-weight="700" fill="#cfafff" text-anchor="middle">Model incelemesi</text>
+<rect x="24" y="253" width="752" height="65" fill="#242931" rx="10" stroke="none"/>
+<rect x="24" y="264" width="4" height="43" fill="#ffcd82" rx="2" stroke="none"/>
+<text x="43" y="292" font-size="17" font-weight="700" fill="#fafbfc" text-anchor="start">Ödeme sözü</text>
+<text x="273" y="292" font-size="16" font-weight="400" fill="#bbc5d0" text-anchor="start">Bağlayıcı yanıt talebi</text>
+<rect x="574" y="270" width="185" height="30" fill="#17191f" rx="7" stroke="#ffcd82"/>
+<text x="666.5" y="290" font-size="14" font-weight="700" fill="#ffcd82" text-anchor="middle">İnsan kararı</text>
+<path d="M25 336 L774 336" stroke="#39434f" stroke-width="2"/>
+<text x="26" y="372" font-size="16" font-weight="400" fill="#bbc5d0" text-anchor="start">Model erişimi hesap ve içerik izniyle sınırlıdır. İşlem yetkisi ayrıca kontrol edilir.</text>
+</svg>

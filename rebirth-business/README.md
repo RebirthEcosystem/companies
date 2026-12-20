@@ -171,7 +171,7 @@ Müşterinin [Sistem Yönetim Paneli (Node Admin)](platform/node-admin.md) kendi
 | Bileşen | Ne işe yarar? |
 |---|---|
 | **[Rebirth AI Identity](urunler/ai-identity.md)** | Rebirth Hesabı ile şirket üyeliği veya ticari lisans olmadan kullanılır. Parolaları, geçiş anahtarlarını ve doğrulama kodlarını yönetir. Identity Graph ile erişim kaybını prova eder, desteklenen sistemlerde ajanlara sırları vermeden işlem yetkisi tanırsınız. |
-| **[Rebirth AI Mail](urunler/ai-mail.md)** | Posta kutularını bir araya getirir, taahhütleri ve takip gerektiren iletileri ayırır. Yanıt taslakları ve yetkilendirilmiş görevlerle çalışır. Yanıt, ilgili kaydın yetkili hesabından çıkar. |
+| **[Rebirth AI Mail](urunler/ai-mail.md)** | Kişisel ve kurumsal kutulardan bekleyen yanıtları, taahhütleri ve yenilemeleri çıkarır. Güvenilirliğini sınadığınız ajanlara hesap bazında rutin işleri devredersiniz. Yazışma arşivlense de takip açık kalır. |
 | **[Rebirth AI Contacts](urunler/ai-contacts.md)** | Kişileri kurumları ve görüşme geçmişleriyle bulmayı, yinelenen kayıtları incelemeyi ve doğru kişiye ulaşmayı hedefler. |
 | **[Rebirth AI Drive](urunler/ai-drive.md)** | Kişisel ve kurumsal dosyalarınızı bağımsız yönetir, hangi kaydın hangi sürümü kullandığını görürsünüz. Özel bulut sunucusu, hibrit, yerel veya Google Drive seçeneklerinde yönetim Rebirth’te kalır. |
 

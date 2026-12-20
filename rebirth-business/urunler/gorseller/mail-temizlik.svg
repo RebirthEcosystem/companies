@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="396" viewBox="0 0 800 396" font-family="DejaVu Sans, sans-serif" role="img"><title>120 iletiyi tek tek okumadan ayırın</title>
+<rect x="0" y="0" width="800" height="396" fill="#17191f" rx="18" stroke="none"/>
+<rect x="25" y="23" width="5" height="16" fill="#91caff" rx="2" stroke="none"/>
+<text x="40" y="37" font-size="14" font-weight="700" fill="#91caff" text-anchor="start">AI MAIL   /   BANA SOR</text>
+<text x="774" y="37" font-size="13" font-weight="700" fill="#bbc5d0" text-anchor="end">REBIRTH   /   BUSINESS</text>
+<text x="24" y="77" font-size="26" font-weight="700" fill="#fafbfc" text-anchor="start">120 iletiyi tek tek okumadan ayırın</text>
+<rect x="24" y="115" width="698" height="23" fill="#86e3c4" rx="3" stroke="none"/>
+<rect x="724" y="115" width="29" height="23" fill="#ffcd82" rx="3" stroke="none"/>
+<rect x="755" y="115" width="17" height="23" fill="#cfafff" rx="3" stroke="none"/>
+<text x="26" y="185" font-size="23" font-weight="700" fill="#86e3c4" text-anchor="start">112</text>
+<text x="119" y="185" font-size="18" font-weight="400" fill="#fafbfc" text-anchor="start">Eski bülten</text>
+<rect x="566" y="163" width="205" height="30" fill="#17191f" rx="7" stroke="#86e3c4"/>
+<text x="668.5" y="183" font-size="14" font-weight="700" fill="#86e3c4" text-anchor="middle">Arşiv seçimi</text>
+<text x="26" y="239" font-size="23" font-weight="700" fill="#ffcd82" text-anchor="start">5</text>
+<text x="119" y="239" font-size="18" font-weight="400" fill="#fafbfc" text-anchor="start">Ödeme iletisi</text>
+<rect x="566" y="217" width="205" height="30" fill="#17191f" rx="7" stroke="#ffcd82"/>
+<text x="668.5" y="237" font-size="14" font-weight="700" fill="#ffcd82" text-anchor="middle">Korundu</text>
+<text x="26" y="293" font-size="23" font-weight="700" fill="#cfafff" text-anchor="start">3</text>
+<text x="119" y="293" font-size="18" font-weight="400" fill="#fafbfc" text-anchor="start">Belirsiz ileti</text>
+<rect x="566" y="271" width="205" height="30" fill="#17191f" rx="7" stroke="#cfafff"/>
+<text x="668.5" y="291" font-size="14" font-weight="700" fill="#cfafff" text-anchor="middle">İncele</text>
+<path d="M25 336 L774 336" stroke="#39434f" stroke-width="2"/>
+<text x="26" y="372" font-size="16" font-weight="400" fill="#bbc5d0" text-anchor="start">Önizleme   ·   Yalnızca seçili 112 bülten arşive taşınacak. Hiçbir ileti silinmeyecek.</text>
+</svg>

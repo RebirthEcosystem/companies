@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="396" viewBox="0 0 800 396" font-family="DejaVu Sans, sans-serif" role="img"><title>Pazartesi raporu bu hafta geldi mi?</title>
+<rect x="0" y="0" width="800" height="396" fill="#17191f" rx="18" stroke="none"/>
+<rect x="25" y="23" width="5" height="16" fill="#ffcd82" rx="2" stroke="none"/>
+<text x="40" y="37" font-size="14" font-weight="700" fill="#ffcd82" text-anchor="start">AI MAIL   /   ERKEN UYARI</text>
+<text x="774" y="37" font-size="13" font-weight="700" fill="#bbc5d0" text-anchor="end">REBIRTH   /   BUSINESS</text>
+<text x="24" y="77" font-size="26" font-weight="700" fill="#fafbfc" text-anchor="start">Pazartesi raporu bu hafta geldi mi?</text>
+<path d="M59 159 L247 159" stroke="#39434f" stroke-width="2"/>
+<text x="27" y="125" font-size="17" font-weight="700" fill="#bbc5d0" text-anchor="start">23 Kasım</text>
+<rect x="42" y="145" width="28" height="28" fill="#86e3c4" rx="14" stroke="none"/>
+<text x="56" y="165" font-size="17" font-weight="700" fill="#17191f" text-anchor="middle">✓</text>
+<text x="27" y="211" font-size="19" font-weight="700" fill="#86e3c4" text-anchor="start">08.10</text>
+<path d="M251 159 L439 159" stroke="#39434f" stroke-width="2"/>
+<text x="219" y="125" font-size="17" font-weight="700" fill="#bbc5d0" text-anchor="start">30 Kasım</text>
+<rect x="234" y="145" width="28" height="28" fill="#86e3c4" rx="14" stroke="none"/>
+<text x="248" y="165" font-size="17" font-weight="700" fill="#17191f" text-anchor="middle">✓</text>
+<text x="219" y="211" font-size="19" font-weight="700" fill="#86e3c4" text-anchor="start">08.15</text>
+<path d="M443 159 L631 159" stroke="#39434f" stroke-width="2"/>
+<text x="411" y="125" font-size="17" font-weight="700" fill="#bbc5d0" text-anchor="start">7 Aralık</text>
+<rect x="426" y="145" width="28" height="28" fill="#86e3c4" rx="14" stroke="none"/>
+<text x="440" y="165" font-size="17" font-weight="700" fill="#17191f" text-anchor="middle">✓</text>
+<text x="411" y="211" font-size="19" font-weight="700" fill="#86e3c4" text-anchor="start">08.05</text>
+<text x="603" y="125" font-size="17" font-weight="700" fill="#bbc5d0" text-anchor="start">14 Aralık</text>
+<rect x="618" y="145" width="28" height="28" fill="#ffcd82" rx="14" stroke="none"/>
+<text x="632" y="165" font-size="17" font-weight="700" fill="#17191f" text-anchor="middle">?</text>
+<text x="603" y="211" font-size="19" font-weight="700" fill="#ffcd82" text-anchor="start">Bulunamadı</text>
+<rect x="24" y="239" width="752" height="76" fill="#242931" rx="10" stroke="none"/>
+<text x="43" y="269" font-size="16" font-weight="700" fill="#fafbfc" text-anchor="start">Depo kutusu</text>
+<text x="248" y="269" font-size="16" font-weight="400" fill="#86e3c4" text-anchor="start">09.00’a kadar tarandı</text>
+<text x="43" y="297" font-size="16" font-weight="700" fill="#fafbfc" text-anchor="start">Satın alma kutusu</text>
+<text x="248" y="297" font-size="16" font-weight="400" fill="#ffcd82" text-anchor="start">Tarama eksik  ·  Değerlendirme bekliyor</text>
+<path d="M25 336 L774 336" stroke="#39434f" stroke-width="2"/>
+<text x="26" y="372" font-size="16" font-weight="400" fill="#bbc5d0" text-anchor="start">Bugün   ·   14 Aralık   /   Önceki üç raporu ve taranan hesapları inceleyin.</text>
+</svg>

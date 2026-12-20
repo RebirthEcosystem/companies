@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="396" viewBox="0 0 800 396" font-family="DejaVu Sans, sans-serif" role="img"><title>Sekiz karardan biri hâlâ açık</title>
+<rect x="0" y="0" width="800" height="396" fill="#17191f" rx="18" stroke="none"/>
+<rect x="25" y="23" width="5" height="16" fill="#86e3c4" rx="2" stroke="none"/>
+<text x="40" y="37" font-size="14" font-weight="700" fill="#86e3c4" text-anchor="start">AI MAIL   /   OPERASYON MERKEZİ    /    18.00</text>
+<text x="774" y="37" font-size="13" font-weight="700" fill="#bbc5d0" text-anchor="end">REBIRTH   /   BUSINESS</text>
+<text x="24" y="77" font-size="26" font-weight="700" fill="#fafbfc" text-anchor="start">Sekiz karardan biri hâlâ açık</text>
+<rect x="24" y="100" width="244" height="94" fill="#242931" rx="10" stroke="none"/>
+<text x="41" y="143" font-size="29" font-weight="700" fill="#86e3c4" text-anchor="start">5</text>
+<text x="41" y="174" font-size="16" font-weight="400" fill="#fafbfc" text-anchor="start">Onaylandı</text>
+<rect x="278" y="100" width="244" height="94" fill="#242931" rx="10" stroke="none"/>
+<text x="295" y="143" font-size="29" font-weight="700" fill="#bbc5d0" text-anchor="start">2</text>
+<text x="295" y="174" font-size="16" font-weight="400" fill="#fafbfc" text-anchor="start">Reddedildi</text>
+<rect x="532" y="100" width="244" height="94" fill="#242931" rx="10" stroke="none"/>
+<text x="549" y="143" font-size="29" font-weight="700" fill="#ffcd82" text-anchor="start">1</text>
+<text x="549" y="174" font-size="16" font-weight="400" fill="#fafbfc" text-anchor="start">İncelemede</text>
+<rect x="24" y="210" width="752" height="47" fill="#242931" rx="10" stroke="none"/>
+<text x="44" y="240" font-size="17" font-weight="700" fill="#fafbfc" text-anchor="start">Teklif gönderimi</text>
+<text x="750" y="240" font-size="17" font-weight="700" fill="#ffcd82" text-anchor="end">Sağlayıcı sonucu belirsiz</text>
+<rect x="24" y="267" width="752" height="47" fill="#242931" rx="10" stroke="none"/>
+<text x="44" y="297" font-size="17" font-weight="700" fill="#fafbfc" text-anchor="start">Murat İnşaat</text>
+<text x="750" y="297" font-size="17" font-weight="700" fill="#91caff" text-anchor="end">100.000 TL  ·  Takip açık</text>
+<path d="M25 336 L774 336" stroke="#39434f" stroke-width="2"/>
+<text x="26" y="372" font-size="16" font-weight="400" fill="#bbc5d0" text-anchor="start">İnsan kararı, teslim sonucu ve ödeme takibi birbirinden bağımsız izlenir.</text>
+</svg>
