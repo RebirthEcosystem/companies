@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="488" viewBox="0 0 760 488" font-family="Inter, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="488" rx="20" fill="#1c1c1f" stroke="none"/>
+<g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="m9 15 2 2 4-4"/></g>
+<text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">İşlem önizlemesi</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Mobilya A.Ş.   /   Tahsilat</text>
+<path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="28" y="106" font-size="23" font-weight="700" fill="#fafafa" text-anchor="start">Vadesi geçen fatura</text>
+<rect x="538" y="83" width="194" height="30" rx="15" fill="#303036" stroke="none"/>
+<text x="635.0" y="103" font-size="14" font-weight="700" fill="#ffce86" text-anchor="middle">Onay bekliyor</text>
+<path d="M26 133H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="29" y="162" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">Kayıt</text>
+<text x="230" y="162" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">ERP   /   F-2048</text>
+<path d="M26 177H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="29" y="206" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">Son kontrol</text>
+<text x="230" y="206" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Bakiye açık   ·   İtiraz bulunamadı</text>
+<path d="M26 221H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="29" y="250" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">Alıcı</text>
+<text x="230" y="250" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">muhasebe@ornek.example</text>
+<path d="M26 265H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="29" y="294" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">İşlem</text>
+<text x="230" y="294" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Ödeme hatırlatmasını e-postayla gönder</text>
+<rect x="25" y="320" width="710" height="74" rx="10" fill="#303035" stroke="none"/>
+<g transform="translate(43 344) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></g>
+<text x="85" y="349" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Finans sorumlusunun onayı gerekiyor.</text>
+<text x="85" y="376" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">Gönderim öncesinde bakiye, itiraz ve yetki yeniden kontrol edilir.</text>
+<text x="30" y="449" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">Son güncelleme  •  10.15</text>
+<rect x="425" y="426" width="140" height="30" rx="15" fill="#303036" stroke="none"/>
+<text x="495.0" y="446" font-size="14" font-weight="700" fill="#ff9292" text-anchor="middle">Geri çevir</text>
+<rect x="579" y="421" width="155" height="40" rx="10" fill="#8be0be" stroke="none"/>
+<text x="656" y="447" font-size="16" font-weight="700" fill="#1c1c1f" text-anchor="middle">Onayla</text></svg>

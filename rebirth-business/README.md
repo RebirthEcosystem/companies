@@ -95,7 +95,7 @@ Kendi arayüzü olması, ayrı lisanslanması ve başka uygulama olmadan çalı�
 | **Yapılandırma** | Numara serileri, tanım tabloları, parametreler ve politikaları tutar. |
 | **[Bildirim Merkezi](urunler/bildirim.md)** | Kime, ne zaman ve hangi kanaldan haber verileceğini belirler. Tüm uygulamaların bildirimlerini tek kutuda toplar ve ilgili kayda götürür. |
 | **[İletişim Merkezi](urunler/iletisim.md)** | E-posta, SMS ve mobil bildirimleri seçilen sağlayıcı üzerinden gönderir. Teslim durumunu, başarısız denemeleri ve kullanımı izler. |
-| **Otomasyon** | "Şu olunca şunu yap" kurallarını uygulamalar arasında çalıştırır. |
+| **[Rebirth Otomasyon](urunler/otomasyon.md)** | Görsel tasarımcıda uygulama işlemlerini, yapay zekâ ajanlarını ve insan onaylarını birleştirir. Akışları bir olayla veya belirlenen saatte çalıştırır. |
 | **Entegrasyon** | Banka, kargo, SMS, e-belge gibi dış sistemlerle bağlantıları kurar ve yönetir. |
 | **Kanal kayıtları** | Hangi şirkete ait hangi mağaza, site, portal ve pazaryeri olduğunu tutan, Kanallar uygulamasının ve CMS gibi diğer uygulamaların ortak kullandığı listedir. |
 | **Arama ve referans** | Yetki kapsamında bütün kayıtlarda arama ve kayıtlar arası bağlantıyı sağlar. |
@@ -181,7 +181,7 @@ Kendi arayüzü olması, ayrı lisanslanması ve başka uygulama olmadan çalı�
 - **AI Mail** — Gerçek posta hesaplarıyla denendi. AI Identity ve AI Contacts kendi geliştirme aşamalarında.
 - **Gelecek fikirleri** — Servis Yönetimi ertelendi. C2C Pazaryeri uzun vadeli fikir olarak tutuluyor.
 
-[Meridian PDF](urunler/meridian.pdf) · [Store PDF](urunler/store.pdf) · [ERP PDF](urunler/erp.pdf) · [Bildirim PDF](urunler/bildirim.pdf) · [İletişim PDF](urunler/iletisim.pdf)
+[Meridian PDF](urunler/meridian.pdf) · [Store PDF](urunler/store.pdf) · [ERP PDF](urunler/erp.pdf) · [Bildirim PDF](urunler/bildirim.pdf) · [İletişim PDF](urunler/iletisim.pdf) · [Otomasyon PDF](urunler/otomasyon.pdf)
 
 <details>
 <summary>Kaynaklar ve GitHub depoları</summary>
