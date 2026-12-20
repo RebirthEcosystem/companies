@@ -114,7 +114,7 @@ Kendi arayüzü olması, ayrı lisanslanması ve başka uygulama olmadan çalı�
 |---|---|
 | **Home** | Kullanıcının uygulamalarını, işlerini ve bildirimlerini gördüğü isteğe bağlı başlangıç alanıdır. |
 | **Hub** | Uygulamalar arası geçişi ve bütün uygulamalarda aynı davranan ortak kabuğu sağlar. |
-| **Store** | Uygulama, eklenti, kullanıcı hakkı, kapasite ve paket satın alınan yerdir. |
+| **[Store](urunler/store.md)** | İşletme burada uygulama keşfeder ve satın alır, bağlantı kurar, eklentileri etkinleştirir, kullanıcı haklarını artırır ve lisansını yeniler. |
 | **Bağlantılarım** | Kurulan entegrasyonların hangi şirkete ait olduğunu ve kimlerin kullandığını gösterir. |
 | **Yapay zekâ asistanı** | Uygulamaların içinden açılır ve kullanıcının yetkileriyle çalışır. [Meridian çalışma alanı fikri](urunler/meridian.md) sayfaları ilişkilendirmeyi, kaynak seçimini saklamayı ve ajanlarla birlikte karar almayı da kapsar. |
 | **Tasarım sistemi** | Pencere, tablo, form, komut ve tema gibi ortak arayüz parçalarıdır. Aşağıdaki çalışma deneyiminin temelidir. |
