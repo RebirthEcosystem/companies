@@ -12,7 +12,7 @@ Rebirth İletişim Merkezi, tüm Rebirth uygulamalarının e-posta, SMS ve mobil
 
 Müşteriniz faturanın ulaşıp ulaşmadığını soruyor. Belge numarasıyla gönderimi bulun. Aynı listeden [Destek Masası](destek-masasi.md) üzerinden gönderilen servis mesajını, [WORK](work.md) görev bildirimini ve CRM’de hazırlanan teklifi izleyin.
 
-**Sırada** olan ileti gönderilmeyi bekler. **Kabul edildi** durumunda sağlayıcı isteği almıştır. **Teslim edildi** durumunda ilgili kanal teslimi doğrulamıştır. **Başarısız** kaydını açtığınızda sorunun nedenini ve hangi adımda oluştuğunu görürsünüz.
+**Sırada** olan ileti gönderilmeyi bekler. **Kabul edildi** durumunda sağlayıcı isteği almıştır. **Teslim edildi** durumunda ilgili kanal teslimi doğrulamıştır. **Başarısız** kaydını açtığınızda sorunun nedenini ve hangi adımda oluştuğunu görürsünüz. **Belirsiz** durumunda sağlayıcının işlemi tamamlayıp tamamlamadığı henüz bilinmez.
 
 ## Sağlayıcıyı siz seçin
 
@@ -46,13 +46,25 @@ Aynı şablonun kime gönderileceğine ajan yazışmaları yorumlayarak karar ve
 
 ## Teslimat geçmişi
 
-[Bildirim Merkezi](bildirim.md#gece-gelen-güvenlik-uyarısı), G-42 güvenlik uyarısını saat 23.14’te hesap sahibinin telefonuna yönlendirdi. Mobil sağlayıcı eski cihaz kaydının geçersiz olduğunu bildirdi. İletişim Merkezi, güvenlik kuralında tanımlı yedek e-posta adresini kullanarak aynı uyarıyı iletti.
+[Bildirim Merkezi](bildirim.md#gece-gelen-güvenlik-uyarısı), G-42 güvenlik uyarısı için saat 23.14’te mobil kanalı seçti. Sağlayıcı cihaz kaydının geçersiz olduğunu bildirdi. İletişim Merkezi bu kesin hatayı Bildirim Merkezi’ne iletti. Bildirim Merkezi güvenlik kuralındaki yedek kanalı seçti ve İletişim Merkezi uyarıyı hesap sahibine e-postayla gönderdi.
 
-<img src="gorseller/iletisim-teslim.svg" width="720" alt="G-42 uyarısında mobil gönderim başarısız oluyor ve yedek e-posta beş saniye içinde alıcı sunucusuna teslim ediliyor">
+<img src="gorseller/iletisim-teslim.svg" width="720" alt="G-42 için mobil teslim hatası doğrulanıyor. Bildirim Merkezi yedek e-postayı seçiyor. İletişim Merkezi gönderiyor ve alıcı sunucusu teslimi doğruluyor.">
+
+### Yedek kanal ve yedek sağlayıcı
+
+G-42’de **kanal** değişti. Mobil uyarıdan e-postaya geçişi Bildirim Merkezi belirledi. Bir servis SMS’inin ilk sağlayıcı tarafından reddedildiğini düşünün. Aynı SMS’i başka bir yetkili sağlayıcıyla göndermeye İletişim Merkezi karar verir. Kanal hâlâ SMS’tir.
+
+<img src="gorseller/iletisim-kanal.svg" width="720" alt="Bildirim Merkezi mobil uyarıdan e-postaya geçebilir. İletişim Merkezi aynı SMS için izinli başka bir sağlayıcı kullanabilir.">
 
 ### Gönderim belirsiz kaldığında
 
-Sağlayıcı yanıt vermediyse İletişim Merkezi mümkün olduğunda mevcut gönderimin durumunu sorgular. [Sonuç belirsizken](../platform/olay-ve-isleme-altyapisi.md#banka-yanıt-vermediğinde) iletiyi yeniden göndermez. Sonuç doğrulanamıyorsa yetkili kişiye inceleme görevi gider. Teslim edilemediği kesinleştiğinde ileti türüne ve politikaya göre güvenli biçimde yeniden dener veya tanımlı yedek kanala geçer.
+İletişim Merkezi mümkünse mevcut gönderimin durumunu sorgular. Sonuç alınamazsa [işlemin tekrar politikası](../platform/olay-ve-isleme-altyapisi.md#her-işlem-kendi-tekrar-politikasını-taşır) uygulanır.
+
+- **Kritik güvenlik uyarısı** aynı uyarı kaydı üzerinden sınırlı olarak yeniden denenebilir. Gerektiğinde Bildirim Merkezi izinli yedek kanalı seçer.
+- **Bilgilendirme e-postası** izin varsa aynı ileti kimliğiyle (`Message-ID`) en fazla bir kez daha gönderilebilir. Alıcının posta sistemi iki kopyayı da gösterebilir.
+- **E-belge gönderimi** belirsiz kaldığında otomatik tekrarlanmaz. Yetkili kişi belgeyi inceler. Faturanın PDF kopyasını e-postayla paylaşmak ayrı bir işlemdir.
+
+Kanal veya sağlayıcı değişse de yetki, onay ve tekrar sınırları geçerlidir. Her denemenin sonucu aynı işlem geçmişine eklenir.
 
 **Kritik uyarılar** için paket tükendiğinde de teslimat takibi sürer. Hiçbir kanaldan ulaşılamazsa nedenini görünür bir kayıtta izlersiniz. G-42 örneğinde alıcı posta sunucusu teslimi doğruladı. Hesap sahibinin e-postayı okuyup okumadığı ise bilinmiyor.
 

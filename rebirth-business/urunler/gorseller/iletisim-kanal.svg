@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="382" viewBox="0 0 760 382" font-family="Inter, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="382" rx="20" fill="#1c1c1f" stroke="none"/>
+<g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></g>
+<text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Kanal mı, sağlayıcı mı?</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">İki ayrı karar</text>
+<path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="87" width="350" height="205" rx="10" fill="#28282d" stroke="none"/>
+<g transform="translate(184 103) scale(1.25)" fill="none" stroke="#cfb1ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/></g>
+<text x="199" y="166" font-size="20" font-weight="700" fill="#cfb1ff" text-anchor="middle">Bildirim Merkezi</text>
+<text x="199" y="195" font-size="16" font-weight="400" fill="#fafafa" text-anchor="middle">Yedek kanalı seçer</text>
+<rect x="38" y="219" width="134" height="49" rx="10" fill="#393940" stroke="none"/>
+<text x="105" y="250" font-size="16" font-weight="700" fill="#fafafa" text-anchor="middle">Mobil uyarı</text>
+<rect x="226" y="219" width="134" height="49" rx="10" fill="#393940" stroke="none"/>
+<text x="293" y="250" font-size="16" font-weight="700" fill="#fafafa" text-anchor="middle">E-posta</text>
+<path d="M180 244h38m-6 -6 6 6 -6 6" fill="none" stroke="#cfb1ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="386" y="87" width="350" height="205" rx="10" fill="#28282d" stroke="none"/>
+<g transform="translate(546 103) scale(1.25)" fill="none" stroke="#a5caff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></g>
+<text x="561" y="166" font-size="20" font-weight="700" fill="#a5caff" text-anchor="middle">İletişim Merkezi</text>
+<text x="561" y="195" font-size="16" font-weight="400" fill="#fafafa" text-anchor="middle">Aynı kanalda sağlayıcı değiştirir</text>
+<rect x="400" y="219" width="134" height="49" rx="10" fill="#393940" stroke="none"/>
+<text x="467" y="250" font-size="16" font-weight="700" fill="#fafafa" text-anchor="middle">SMS  /  A</text>
+<rect x="588" y="219" width="134" height="49" rx="10" fill="#393940" stroke="none"/>
+<text x="655" y="250" font-size="16" font-weight="700" fill="#fafafa" text-anchor="middle">SMS  /  B</text>
+<path d="M542 244h38m-6 -6 6 6 -6 6" fill="none" stroke="#a5caff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="306" width="712" height="57" rx="10" fill="#24322f" stroke="none"/>
+<g transform="translate(42 323) scale(0.875)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></g>
+<text x="78" y="341" font-size="16" font-weight="700" fill="#8be0be" text-anchor="start">Her iki karar da işlemin izin ve tekrar koşullarına bağlıdır.</text></svg>

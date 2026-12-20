@@ -7,7 +7,7 @@
 <rect x="24" y="86" width="712" height="103" rx="10" fill="#28282d" stroke="none"/>
 <g transform="translate(43 110) scale(1.875)" fill="none" stroke="#a5caff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><polyline points="3.29 7 12 12 20.71 7"/><path d="m7.5 4.27 9 5.15"/></g>
 <text x="117" y="128" font-size="26" font-weight="700" fill="#fafafa" text-anchor="start">50.000 ürün</text>
-<text x="117" y="161" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Kaynak kayıtlar müşteri düğümünde kalır.</text>
+<text x="117" y="161" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Dizin yenilemenin kayıtlara etkisi</text>
 <rect x="552" y="122" width="159" height="30" rx="15" fill="#303036" stroke="none"/>
 <text x="631.5" y="142" font-size="14" font-weight="700" fill="#8be0be" text-anchor="middle">Tamamlandı</text>
 <rect x="24" y="220" width="231" height="124" rx="10" fill="#28282d" stroke="none"/>
@@ -17,11 +17,11 @@
 <rect x="264" y="220" width="231" height="124" rx="10" fill="#28282d" stroke="none"/>
 <g transform="translate(366 235) scale(1.0833333333333333)" fill="none" stroke="#a5caff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><polyline points="3.29 7 12 12 20.71 7"/><path d="m7.5 4.27 9 5.15"/></g>
 <text x="380" y="292" font-size="17" font-weight="700" fill="#a5caff" text-anchor="middle">Stok hareketi</text>
-<text x="380" y="321" font-size="15" font-weight="400" fill="#fafafa" text-anchor="middle">0 yeni hareket</text>
+<text x="380" y="321" font-size="15" font-weight="400" fill="#fafafa" text-anchor="middle">0 ek hareket</text>
 <rect x="504" y="220" width="231" height="124" rx="10" fill="#28282d" stroke="none"/>
 <g transform="translate(606 235) scale(1.0833333333333333)" fill="none" stroke="#cfb1ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></g>
 <text x="620" y="292" font-size="17" font-weight="700" fill="#cfb1ff" text-anchor="middle">Muhasebe fişi</text>
-<text x="620" y="321" font-size="15" font-weight="400" fill="#fafafa" text-anchor="middle">0 yeni fiş</text>
+<text x="620" y="321" font-size="15" font-weight="400" fill="#fafafa" text-anchor="middle">0 ek fiş</text>
 <rect x="24" y="370" width="712" height="57" rx="10" fill="#24322f" stroke="none"/>
 <g transform="translate(42 387) scale(0.875)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="16" r="1"/><rect x="3" y="10" width="18" height="12" rx="2"/><path d="M7 10V7a5 5 0 0 1 10 0v3"/></g>
-<text x="78" y="405" font-size="16" font-weight="700" fill="#8be0be" text-anchor="start">Yalnızca arama kayıtları yenilendi. Dışarıya veri gönderilmedi.</text></svg>
+<text x="78" y="405" font-size="16" font-weight="700" fill="#8be0be" text-anchor="start">Dizin yenilenirken satış ve mal kabulü devam eder.</text></svg>

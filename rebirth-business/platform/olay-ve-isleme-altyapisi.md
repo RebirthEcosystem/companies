@@ -14,7 +14,7 @@ Saat 23.14’te [Rebirth Login](../urunler/login.md) yeni bir cihazdan yapılan 
 
 <img src="gorseller/olay-giris.svg" width="760" alt="Login’in G-42 olayı Bildirim Merkezi’ne ulaşır. Hesap sahibinin kutusunda kayıt açılır ve mobil uyarı İletişim Merkezi’ne gider.">
 
-[**Bildirim Merkezi**](../urunler/bildirim.md#gece-gelen-güvenlik-uyarısı) hesap sahibini ve kanalları seçer. [**İletişim Merkezi**](../urunler/iletisim.md#teslimat-geçmişi) mobil sağlayıcıdan eski cihaz kaydının geçersiz olduğu yanıtını alınca tanımlı yedek e-postayı kullanır. Kutunuzdan da e-postadan da aynı oturum kaydına ulaşırsınız.
+[**Bildirim Merkezi**](../urunler/bildirim.md#gece-gelen-güvenlik-uyarısı) hesap sahibini ve ilk kanal olarak mobil uyarıyı seçer. Mobil sağlayıcı eski cihaz kaydının geçersiz olduğunu bildirir. [**İletişim Merkezi**](../urunler/iletisim.md#teslimat-geçmişi) bu kesin teslim hatasını Bildirim Merkezi’ne iletir. Bildirim Merkezi, G-42 için tanımlı yedek kanalı seçer. İletişim Merkezi aynı uyarıyı e-postayla gönderir. Kutunuzdan da e-postadan da aynı oturum kaydına ulaşırsınız.
 
 Her hizmet yalnızca yetkisi kapsamındaki ilgili olayları alır. Bir hizmet geride kaldığında diğerleri çalışmaya devam eder. Aynı kaydın değişiklikleri kendi sırasını korur. Bir olay yeniden ulaştığında hizmet, olayın kimliğinden hangi işlemi daha önce tamamladığını ayırt eder.
 
@@ -33,6 +33,24 @@ Geçici bir kesintide Rebirth tamamlanan adımları ayırır ve güvenle tekrarl
 
 Şirket verisine dokunan her iş ilgili müşteri ve şirket sınırında kalır. Kişisel hesaptaki giriş ve düğümün disk uyarısı gibi olaylar için şirket seçmek gerekmez.
 
+## Her işlem kendi tekrar politikasını taşır
+
+G-42’de cihaz kaydının geçersiz olduğunu biliyoruz. Sağlayıcı yanıt vermeseydi uyarı telefona ulaşmış da olabilirdi. **Kesin hata** ile **belirsiz sonuç** arasındaki bu fark, Rebirth’ün bir sonraki adımını belirler.
+
+İşlemi tanımlayan uygulama veya hizmet, hangi durumda yeniden denenebileceğini ve deneme sınırını belirler. İş kuyruğu bu politikayı uygular. Dış sistem destekliyorsa önce mevcut isteğin durumunu sorgular. Başarı doğrulandığında işlem tamamlanır. Sonuç belirsiz kalırsa işlemin taşıdığı riske göre ilerler.
+
+<img src="gorseller/olay-tekrar.svg" width="760" alt="Belirsiz ödemeler ve e-belgeler incelemeye gider. Güvenlik uyarıları ve bilgi e-postaları sınırlı olarak denenebilir. Tahsilat öncesi güncel kayıt kontrol edilir.">
+
+| İşlem | Sonuç doğrulanamazsa |
+|---|---|
+| Ödeme talimatı veya e-belge gönderimi | Otomatik gönderim tekrarlanmaz. Yetkili kişi mevcut talimatı veya belgeyi inceler. |
+| Kritik güvenlik uyarısı | İzin verilen sınırda yeniden denenebilir. Gerekirse Bildirim Merkezi tanımlı yedek kanalı seçer. |
+| Bilgilendirme e-postası | Politika izin veriyorsa aynı ileti kimliğiyle en fazla bir kez daha gönderilir. Alıcı iki kopya görebilir. |
+| Tahsilat hatırlatması | Bakiye, itirazlar, önceki teslim durumu ve onay yeniden kontrol edilir. Ödeme geldiyse gönderim durur. |
+| Arama dizini veya rapor | Güvenle tekrarlanabilen hesaplama yeniden çalışır. Kaynak işlem tekrarlanmaz. |
+
+Her denemede şirket kapsamı, güncel yetki ve gerekli onaylar korunur. Kanal veya sağlayıcı değiştirmek deneme sınırını sıfırlamaz. [Teslimat geçmişinde](../urunler/iletisim.md#teslimat-geçmişi) aynı bildirime bağlı denemeleri birlikte izleyebilirsiniz.
+
 ## Banka yanıt vermediğinde
 
 Bağlı düğümde banka bağlantısı üzerinden bir ödeme talimatı gönderdiniz. Yanıt gelmeden bağlantı kesildi. Banka ödemeyi gerçekleştirmiş olabilir. Rebirth sonucu **belirsiz** olarak işaretler ve talimatı yeniden göndermez.
@@ -43,9 +61,9 @@ Banka destekliyorsa Rebirth ilk talimatın referansıyla **yalnızca durumunu so
 
 ## Kapalı ağda 50.000 ürün
 
-Arama dizinini yenilediğinizde Rebirth, ürün bilgilerini kendi düğümünüzde yeniden işler. Bu sırada yeni bir mal kabulü yapılmaz, muhasebe fişi oluşmaz. Dışarıya veri çıkmadan ürünleri güncel bilgilerle arayabilirsiniz.
+Kapalı ağda 50.000 ürünün arama dizini kendi düğümünüzde yenilenirken çalışanlar satışa ve mal kabulüne devam edebilir. Yeniden dizinleme kendi başına yeni bir mal kabulü, stok hareketi veya muhasebe fişi oluşturmaz. Ürün bilgileri ağınızda kalır.
 
-<img src="gorseller/olay-dizin.svg" width="760" alt="Kapalı ağda 50.000 ürünün arama kaydı yenilendi. Yeni stok hareketi ve muhasebe fişi sayısı sıfır.">
+<img src="gorseller/olay-dizin.svg" width="760" alt="50.000 ürünün dizini yenilenirken satış ve mal kabulü sürer. Dizinleme ek stok hareketi veya fiş üretmez.">
 
 **Geçmişi yeniden işlerken hangi adımların çalışabileceğini her uygulama işlem bazında tanımlar.** Örneğin aynı uygulamada satış raporu yeniden hesaplanabilirken faturanın gönderimi tekrarlanmaz.
 

@@ -31,7 +31,7 @@ Bir işlem için bağlantı izni, işlemi yapan kişinin veya ajanın yetkisi ve
 
 ## Bir bağlantı aksadığında
 
-Kargo hesabının yetkisi sona erdiğinde, bağlantı kartından son başarılı işlemi ve hata nedenini inceleyin. **Yetkiyi yenile** ile hesabı yeniden doğrulayın. İşlem geçmişinde, hangi gönderiler için sağlayıcıdan yanıt alındığını kontrol edin. Sonucu belirsiz bir gönderiyi yeniden oluşturmadan önce durumunu doğrulayın.
+Kargo hesabının yetkisi sona erdiğinde, bağlantı kartından son başarılı işlemi ve hata nedenini inceleyin. **Yetkiyi yenile** ile hesabı yeniden doğrulayın. İşlem geçmişinde, hangi gönderiler için sağlayıcıdan yanıt alındığını kontrol edin. Bağlantıyı yenilemek kargo kaydını yeniden oluşturmaz. [Tekrar politikası](../platform/olay-ve-isleme-altyapisi.md#her-işlem-kendi-tekrar-politikasını-taşır) kapsamında önce mevcut gönderinin durumunu doğrulayın.
 
 ## Kurumsal akışta kişisel bağlantı kullanılırsa
 

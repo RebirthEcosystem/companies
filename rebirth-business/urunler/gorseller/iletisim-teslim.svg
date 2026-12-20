@@ -12,13 +12,13 @@
 <text x="725" y="138" font-size="16" font-weight="700" fill="#a5caff" text-anchor="end">23.14.00</text>
 <rect x="29" y="196" width="40" height="40" rx="20" fill="#28282d" stroke="none"/>
 <g transform="translate(38 205) scale(0.9166666666666666)" fill="none" stroke="#ff9292" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></g>
-<text x="85" y="212" font-size="18" font-weight="700" fill="#fafafa" text-anchor="start">Mobil gönderim başarısız</text>
-<text x="85" y="238" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Sağlayıcı cihaz kaydının geçersiz olduğunu bildirdi.</text>
+<text x="85" y="212" font-size="18" font-weight="700" fill="#fafafa" text-anchor="start">Mobil teslim başarısız</text>
+<text x="85" y="238" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">İletişim Merkezi teslim hatasını Bildirim Merkezi’ne iletti.</text>
 <text x="725" y="216" font-size="16" font-weight="700" fill="#ff9292" text-anchor="end">23.14.01</text>
 <rect x="29" y="274" width="40" height="40" rx="20" fill="#28282d" stroke="none"/>
 <g transform="translate(38 283) scale(0.9166666666666666)" fill="none" stroke="#ffce86" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></g>
-<text x="85" y="290" font-size="18" font-weight="700" fill="#fafafa" text-anchor="start">Yedek kanal devrede</text>
-<text x="85" y="316" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">E-posta sağlayıcısı iletiyi kabul etti.</text>
+<text x="85" y="290" font-size="18" font-weight="700" fill="#fafafa" text-anchor="start">Bildirim Merkezi yedek kanalı seçti</text>
+<text x="85" y="316" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">İletişim Merkezi uyarıyı e-postayla gönderdi.</text>
 <text x="725" y="294" font-size="16" font-weight="700" fill="#ffce86" text-anchor="end">23.14.02</text>
 <rect x="29" y="352" width="40" height="40" rx="20" fill="#28282d" stroke="none"/>
 <g transform="translate(38 361) scale(0.9166666666666666)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></g>

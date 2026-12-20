@@ -56,7 +56,9 @@ Saat 23.14’te Rebirth Hesabınızda şüpheli bir oturum açıldı. [Olay alty
 
 Telefonunuzdaki kısa uyarıdan ya da merkezi kutudaki kayıttan aynı oturum ayrıntılarına ulaşırsınız. Cihazı, tarayıcıyı ve saati kontrol edebilirsiniz. Hassas ayrıntılar yetki kontrolünden sonra ilgili kayıtta açılır.
 
-**Telefonunuza ulaşılamazsa** İletişim Merkezi tanımlı yedek kanalı dener ve sonucu kaydeder. G-42 örneğinin devamını [İletişim Merkezi’nin teslimat geçmişinde](iletisim.md#teslimat-geçmişi) görebilirsiniz.
+**G-42’de mobil sağlayıcı eski cihaz kaydını reddetti.** İletişim Merkezi teslim hatasını bildirince Bildirim Merkezi bu uyarı için tanımlı yedek kanalı, e-postayı seçti. İletişim Merkezi gönderimi gerçekleştirdi. [Teslimat geçmişinden](iletisim.md#teslimat-geçmişi) her adımı izleyebilirsiniz.
+
+Sağlayıcıdan yanıt gelmemesi tek başına teslim hatası sayılmaz. Sonuç doğrulanamazsa [kritik uyarının tekrar politikası](../platform/olay-ve-isleme-altyapisi.md#her-işlem-kendi-tekrar-politikasını-taşır) sınırlı denemeye veya izin verilen yedek kanala geçişe olanak tanır. Aynı kanal içinde sağlayıcıyı İletişim Merkezi seçer.
 
 ---
 

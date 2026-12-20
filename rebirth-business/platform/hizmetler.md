@@ -14,9 +14,9 @@
 
 [Rebirth Otomasyon](../urunler/otomasyon.md) ile işletmenize özel kurallar ve akışlar tasarlarsınız. Uygulamaların standart onayları için bu ürünü ayrıca satın almanız gerekmez. [Çekirdekteki zamanlayıcı ve iş kuyruğu](olay-ve-isleme-altyapisi.md) hem uygulamaların hem de özel akışların arka plan işlerini yürütür.
 
-**Bildirim** — Bir olay için kime, ne zaman ve hangi kanaldan haber verileceğine karar verir.
+**[Bildirim Merkezi](../urunler/bildirim.md)** — Kime, ne zaman ve hangi kanaldan haber verileceğini belirler. Teslim sonucuna ve olayın politikasına göre izinli yedek kanalı seçer.
 
-**İletişim** — E-posta, SMS ve push mesajını seçilen sağlayıcı üzerinden fiilen gönderir.
+**[İletişim Merkezi](../urunler/iletisim.md)** — Seçilen kanalda yetkili sağlayıcıyı kullanır, teslim sonucunu Bildirim Merkezi’ne iletir. Aynı kanalda yedek sağlayıcıya geçerken [işlemin tekrar politikasını](olay-ve-isleme-altyapisi.md#her-işlem-kendi-tekrar-politikasını-taşır) uygular.
 
 **[Entegrasyon Merkezi](../urunler/entegrasyon.md)** — Dış sistemlerle şirket bazında bağlantı kurar ve yetkili uygulamaların aynı bağlantıyı kullanmasını sağlar. İzinleri [Bağlantılarım](../urunler/baglantilarim.md) ekranından yönetirsiniz.
 

@@ -12,7 +12,7 @@
 <g transform="translate(368 171) scale(1.0)" fill="none" stroke="#bbbdc6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></g>
 <rect x="24" y="205" width="712" height="80" rx="10" fill="#28312f" stroke="#435c55"/>
 <text x="380" y="237" font-size="20" font-weight="700" fill="#8be0be" text-anchor="middle">Bildirim Merkezi</text>
-<text x="380" y="265" font-size="16" font-weight="400" fill="#fafafa" text-anchor="middle">Hesap sahibi    ·    Kritik öncelik    ·    Hemen</text>
+<text x="380" y="265" font-size="16" font-weight="400" fill="#fafafa" text-anchor="middle">Hesap sahibi   ·   Hemen   ·   Mobil uyarı   /   Yedek kanal e-posta</text>
 <path d="M380 285V312H193V339M380 312H567V339" fill="none" stroke="#bbbdc6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="24" y="339" width="338" height="109" rx="10" fill="#28282d" stroke="none"/>
 <g transform="translate(44 360) scale(1.0)" fill="none" stroke="#cfb1ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/></g>
@@ -21,4 +21,4 @@
 <rect x="398" y="339" width="338" height="109" rx="10" fill="#28282d" stroke="none"/>
 <g transform="translate(418 360) scale(1.0)" fill="none" stroke="#a5caff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></g>
 <text x="458" y="380" font-size="18" font-weight="700" fill="#a5caff" text-anchor="start">İletişim Merkezi</text>
-<text x="418" y="418" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Telefona uyarı gönderir</text></svg>
+<text x="418" y="418" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Seçilen kanaldan gönderir</text></svg>

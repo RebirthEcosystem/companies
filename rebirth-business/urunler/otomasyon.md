@@ -134,6 +134,10 @@ Onay, incelediğiniz içeriğe ve dayandığı bilgilere bağlıdır. Alıcı, g
 
 <img src="gorseller/otomasyon-gecmis.svg" width="720" alt="Finans sorumlusu 10.16’da onay veriyor. 10.17’de ödeme kaydedildiği için 10.18’de hatırlatma durduruluyor.">
 
+### Tekrar denemeden önce
+
+Akışın her adımı [kendi tekrar politikasını](../platform/olay-ve-isleme-altyapisi.md#her-işlem-kendi-tekrar-politikasını-taşır) taşır. Tahsilat hatırlatmasının teslimi belirsiz kalırsa Rebirth önceki gönderimi, açık bakiyeyi, itirazları ve onayı kontrol eder. Koşullar değişmişse eski onayla yeniden göndermez. Önceki teslim doğrulanırsa yeni bir hatırlatma göndermez.
+
 ### Onaydan sonra ödeme gelirse
 
 F-2048 için finans sorumlusu saat 10.16’da onay verdi. Bir dakika sonra ödeme ERP’ye işlendi. Otomasyon gönderim öncesi kaydı yeniden okuduğunda bakiyenin kapandığını gördü. Önceki onay geçerliliğini yitirdi ve müşteri gereksiz bir ödeme hatırlatması almadı.
