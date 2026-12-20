@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="408" viewBox="0 0 800 408" role="img" font-family="DejaVu Sans, sans-serif"><title>Bir bulguya ne kadar güvenebilirsiniz?</title>
+<rect x="0" y="0" width="800" height="408" rx="18" fill="#1d1e22"/>
+<rect x="25" y="23" width="8" height="16" rx="3" fill="#cfafff"/>
+<text x="44" y="36" font-size="14" font-weight="700" fill="#cfafff" text-anchor="start">Rebirth AI    /    Kanıt ve kapsam</text>
+<text x="775" y="36" font-size="13" font-weight="400" fill="#c0cbd8" text-anchor="end">Temsili örnek</text>
+<text x="25" y="76" font-size="25" font-weight="700" fill="#f7fafc" text-anchor="start">Bir bulguya ne kadar güvenebilirsiniz?</text>
+<rect x="24" y="103" width="370" height="77" rx="12" fill="#282a30"/>
+<circle cx="46" cy="126" r="6" fill="#86e3c4"/>
+<text x="64" y="132" font-size="17" font-weight="700" fill="#86e3c4" text-anchor="start">Doğrulandı</text>
+<text x="41" y="161" font-size="16" font-weight="400" fill="#f7fafc" text-anchor="start">Kaynakta 120 gün yazıyor.</text>
+<rect x="406" y="103" width="370" height="77" rx="12" fill="#282a30"/>
+<circle cx="428" cy="126" r="6" fill="#cfafff"/>
+<text x="446" y="132" font-size="17" font-weight="700" fill="#cfafff" text-anchor="start">Tahmin</text>
+<text x="423" y="161" font-size="16" font-weight="400" fill="#f7fafc" text-anchor="start">Muhtemel teslim ayı haziran.</text>
+<rect x="24" y="189" width="370" height="77" rx="12" fill="#282a30"/>
+<circle cx="46" cy="212" r="6" fill="#ffcd82"/>
+<text x="64" y="218" font-size="17" font-weight="700" fill="#ffcd82" text-anchor="start">Çelişki</text>
+<text x="41" y="247" font-size="16" font-weight="400" fill="#f7fafc" text-anchor="start">Ek ile sözleşme farklı.</text>
+<rect x="406" y="189" width="370" height="77" rx="12" fill="#282a30"/>
+<circle cx="428" cy="212" r="6" fill="#91caff"/>
+<text x="446" y="218" font-size="17" font-weight="700" fill="#91caff" text-anchor="start">Bulunamadı</text>
+<text x="423" y="247" font-size="16" font-weight="400" fill="#f7fafc" text-anchor="start">Okunan içerikte eşleşme yok.</text>
+<rect x="24" y="275" width="370" height="77" rx="12" fill="#282a30"/>
+<circle cx="46" cy="298" r="6" fill="#ffcd82"/>
+<text x="64" y="304" font-size="17" font-weight="700" fill="#ffcd82" text-anchor="start">İncelenemedi</text>
+<text x="41" y="333" font-size="16" font-weight="400" fill="#f7fafc" text-anchor="start">Tarama okunamıyor.</text>
+<rect x="406" y="275" width="370" height="77" rx="12" fill="#282a30"/>
+<circle cx="428" cy="298" r="6" fill="#c0cbd8"/>
+<text x="446" y="304" font-size="17" font-weight="700" fill="#c0cbd8" text-anchor="start">Kapsam eksik</text>
+<text x="423" y="333" font-size="16" font-weight="400" fill="#f7fafc" text-anchor="start">İnceleme alanı sınırlı.</text>
+<text x="26" y="387" font-size="16" font-weight="700" fill="#86e3c4" text-anchor="start">Kaynağı ve incelenen kapsamı açın. Eksik bilgi kesin bir sonuca dönüşmez.</text>
+</svg>

@@ -161,6 +161,10 @@ Gönderen hesap, yetki, alıcı, içerik, ek ve dayanak işlem anında yeniden k
 
 <img src="gorseller/mail-saglayici.svg" width="800" alt="F-2048 için İletişim Merkezi AI Mail üzerinden yalnızca Mobilya A.Ş. adına yetkili fatura adresini kullanıyor.">
 
+### Ekteki dosya alıcıya uygun mu?
+
+[Dosya Kâhyası](ai-drive.md#güven) teklif taslağında eski fiyat listesini, gizli maliyet sayfasını veya iç yorumları işaretleyebilir. Okunamayan ekler ayrı gösterilir. Yalnızca paylaşmak istediğiniz sayfalarla bir kopya hazırlayıp alıcının göreceği hâli inceleyin. Ek veya dosya sürümü değiştiğinde eski gönderim onayı kullanılamaz.
+
 ## Bir müşteri ilişkisini devralırken
 
 Satış temsilciniz ekipten ayrılıyor. [Yönetim Merkezi’nde](yonetim.md) yetkili kişi kurumsal devir kapsamını belirler. Yeni temsilciye açık teklifler, verilen sözler, beklenen yanıtlar ve yaklaşan tarihler kaynaklarıyla sunulur. Yöneticinin devir yetkisi, ayrılan kişinin iletilerini okuma hakkı vermez. Yönetici yalnızca kapsamı ve özetin kime gideceğini belirler.

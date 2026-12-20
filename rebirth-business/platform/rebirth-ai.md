@@ -28,6 +28,23 @@ Dış yapay zekâ istemcileri varsayılan olarak salt okunur çalışır. Açık
 
 [AI Mail’e gelen](../urunler/ai-mail.md#gelen-e-postadan-iş-kaydına) metinler ve dosya ekleri ajan için kaynak veridir. İçlerinde yazan talimatlar ajanın görevini, işlem izinlerini veya onay koşullarını değiştiremez. Bu kural dahili ve harici ajanlara aynı şekilde uygulanır.
 
+## Bulgular ve kapsam
+
+[AI Drive’da](../urunler/ai-drive.md#belge-karşılaştırma) iki sözleşmeyi karşılaştırdınız. Yeni metnin 120 sayfasından 17’si okunamadı. Asistan teslim süresinin yazdığı sayfayı açar. Gecikme cezası için yalnızca okuyabildiği 103 sayfada eşleşme bulamadığını söyler.
+
+<img src="gorseller/drive-ortak-bulgu.svg" width="800" alt="Kaynakta doğrulanan ifade, tahmin, çelişki, bulunamayan bilgi, incelenemeyen içerik ve kapsam eksikliği ayrı gösterilir.">
+
+| Gösterge | Nasıl okursunuz? |
+|---|---|
+| Doğrulandı | İfadenin dayandığı kaydı, sürümü veya sayfayı açabilirsiniz. Belgede yazan bir ödeme sözü, ödemenin gerçekleştiğini doğrulamaz. |
+| Tahmin | Asistanın hangi verilerden çıkarım yaptığını görürsünüz. |
+| Çelişki | İzinli kaynaklar uyuşmuyorsa ilgili bölümleri karşılaştırabilirsiniz. |
+| Bulunamadı | İncelenen kapsamda eşleşme yoktur. |
+| İncelenemedi | Örneğin tarama okunamadığı için değerlendirme yapılamamıştır. |
+| Kapsam eksik | Sonuç mevcut incelemeyle sınırlıdır. Erişim dışındaki kayıtların adı, sayısı veya içeriği açıklanmaz. |
+
+Aynı ayrım bir e-posta beklentisinde, bir kişinin görev değişikliğinde ve bir dosyanın kullanımında da geçerlidir. [Dosya Kâhyası](../urunler/ai-drive.md#yardım) önerilerini onaylanmış eşlemelerden geliştirir. Yeni bir eşleme için ayrıca yetki ve gerekiyorsa insan onayı aranır. Hassas içerik yalnızca izinli ortamda işlenir. Yerel işlem şartıyla uygun model bulunamazsa inceleme bekler.
+
 ## Bir yanıtı kimler görebilir?
 
 Her AI çıktısı, dayandığı kaynaklarla ilişkisini korur. Bir sayfayı açtığınızda Rebirth her paragraf, tablo ve grafik için **bugünkü yetkilerinizi** kontrol eder. Önceki görevinizde oluşturduğunuz finansal analizler de bu kontrolden geçer.

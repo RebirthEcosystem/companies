@@ -97,6 +97,8 @@ Kendi profilinizi, cihazlarınızı ve kişisel izinlerinizi **Rebirth Hesabı**
 
 Yedekleme, güncelleme ve teknik kurtarma işlemleri düğüm yönetiminde yürütülür. KontrolSoft’un sözleşme ve lisansları yönettiği Master Lisans Paneli de ayrı çalışır. Ticari yönetim yetkisi müşterinin şirket verilerine erişim sağlamaz.
 
+[AI Drive’da](ai-drive.md#güven) kitaplık yönetimi, içerik okuma ve kalıcı imha ayrı izinlerdir. Çalışanın ayrılışında şirkete devredilmiş dosyalar ve kurumsal kopyalar şirkette kalır. Taslaklardaki kişisel bağlantıları inceleyebilirsiniz. Bu inceleme kişisel alanı açmaz.
+
 ## Kişi kaydı ve şirket üyeliği
 
 [Kişi ve Kuruluş Hizmeti](../platform/kisi-ve-kurulus.md) ile tanımlanan bir muhatap kendiliğinden şirket kullanıcısı olmaz. [AI Contacts](ai-contacts.md) devirlerinde yönetici kurumsal kapsamı ve sorumluyu seçer. Bu işlem özel notları devretmez ve yöneticiye yazışma okuma yetkisi vermez.

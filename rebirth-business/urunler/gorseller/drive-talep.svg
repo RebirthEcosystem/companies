@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="383" viewBox="0 0 800 383" role="img" font-family="DejaVu Sans, sans-serif"><title>24 belgenin 18’i teslim edildi</title>
+<rect x="0" y="0" width="800" height="383" rx="18" fill="#1d1e22"/>
+<rect x="25" y="23" width="8" height="16" rx="3" fill="#86e3c4"/>
+<text x="44" y="36" font-size="14" font-weight="700" fill="#86e3c4" text-anchor="start">Dosya Talep Odası    /    RIV7</text>
+<text x="775" y="36" font-size="13" font-weight="400" fill="#c0cbd8" text-anchor="end">Temsili örnek</text>
+<text x="25" y="76" font-size="25" font-weight="700" fill="#f7fafc" text-anchor="start">24 belgenin 18’i teslim edildi</text>
+<text x="25" y="132" font-size="17" font-weight="700" fill="#f7fafc" text-anchor="start">Mimar</text>
+<rect x="249" y="118" width="300" height="13" rx="6" fill="#303a48"/>
+<rect x="249" y="118" width="300.0" height="13" rx="6" fill="#86e3c4"/>
+<text x="576" y="132" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">8 / 8</text>
+<text x="771" y="132" font-size="16" font-weight="700" fill="#86e3c4" text-anchor="end">Teslim edildi</text>
+<text x="25" y="189" font-size="17" font-weight="700" fill="#f7fafc" text-anchor="start">Elektrik mühendisi</text>
+<rect x="249" y="175" width="300" height="13" rx="6" fill="#303a48"/>
+<rect x="249" y="175" width="200.0" height="13" rx="6" fill="#ffcd82"/>
+<text x="576" y="189" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">4 / 6</text>
+<text x="771" y="189" font-size="16" font-weight="700" fill="#ffcd82" text-anchor="end">2 eksik</text>
+<text x="25" y="246" font-size="17" font-weight="700" fill="#f7fafc" text-anchor="start">Makine mühendisi</text>
+<rect x="249" y="232" width="300" height="13" rx="6" fill="#303a48"/>
+<rect x="249" y="232" width="300.0" height="13" rx="6" fill="#86e3c4"/>
+<text x="576" y="246" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">5 / 5</text>
+<text x="771" y="246" font-size="16" font-weight="700" fill="#86e3c4" text-anchor="end">Teslim edildi</text>
+<text x="25" y="303" font-size="17" font-weight="700" fill="#f7fafc" text-anchor="start">Yüklenici</text>
+<rect x="249" y="289" width="300" height="13" rx="6" fill="#303a48"/>
+<rect x="249" y="289" width="60.0" height="13" rx="6" fill="#ffcd82"/>
+<text x="576" y="303" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">1 / 5</text>
+<text x="771" y="303" font-size="16" font-weight="700" fill="#ffcd82" text-anchor="end">4 eksik</text>
+<text x="26" y="362" font-size="16" font-weight="700" fill="#86e3c4" text-anchor="start">Teslim alınan dosyalar taramadan ve yetkili incelemesinden geçer.</text>
+</svg>

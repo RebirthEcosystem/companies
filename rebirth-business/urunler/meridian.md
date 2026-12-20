@@ -88,6 +88,10 @@ Onayladığınız kararı [WORK](work.md) planına aktarın. Her adıma bir soru
 
 “Bugün hangi ürünü öne çıkaralım?” diye sorduğunuzda aynı satış sonuçlarını bu kez stok devir hızı, ürün görselleri ve geçmiş kampanyalarla birlikte kullanın. Yayınladığınız içeriği ve ardından gelen siparişleri kaydedin. Böylece bir satın alma kararı, pazarlama ekibinin de yararlanabildiği bir deneyime dönüşür.
 
+## Aynı dosya, iki soru
+
+“15 Kasım’da hangi proje çizimi kullanılıyordu?” sorusuyla [AI Drive’ın Zaman Çizgisi’ni](ai-drive.md#zaman-çizgisi) açın. “Pencere ölçüsünü neden değiştirdik?” sorusu için Meridian’da o sürüme bağlı toplantı notlarını ve onaylanan kararı inceleyin. Her okuyucu yalnızca yetkili olduğu içeriği görür.
+
 ## Görüşmeden proje sayfasına
 
 [AI Contacts](ai-contacts.md) kartındaki bir proje ilişkisini sayfanıza canlı referansla bağlayabilirsiniz. Her okuyucu kendi erişim kapsamındaki güncel bilgiyi görür. Örneğin RIV7 teslimat sayfasına Ahmet Demir’in tedarikçi ilişkisini bağlarsınız. Kişisel notlarınız ve KontrolSoft müşteri görüşmeleri bu bağlantıyla sayfaya veya özetine girmez.

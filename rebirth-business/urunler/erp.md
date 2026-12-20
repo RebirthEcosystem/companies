@@ -24,6 +24,10 @@ Satın alma, stok, satış, finans ve muhasebe aynı ticari temelde ilerler. Bay
 
 Cari kartta [Kişi ve Kuruluş Hizmeti](../platform/kisi-ve-kurulus.md) üzerinden güncel satın alma sorumlusunu seçersiniz. Muhatap değiştiğinde önceki teklif ve bakiyeler ait oldukları caride kalır. [AI Contacts](ai-contacts.md) kullanıyorsanız son görüşmede verdiğiniz sözü de inceleyebilirsiniz.
 
+## Tekliften dayanağa
+
+Ürün kartında [AI Drive’dan seçtiğiniz fotoğraf](ai-drive.md#bağ) güncel sürümü izler. Gönderdiğiniz teklif müşterinin gördüğü sürümü saklar. Muhasebede ise fişin dayanağı taslak boyunca güncellenebilir. Zorunlu dayanak şirket adına korunup kullanılan sürüme sabitlenmeden fiş kesinleşmez. Bir dekont eklemek kendiliğinden tahsilat oluşturmaz.
+
 ## E-postadan satış siparişine
 
 [AI Mail’den](ai-mail.md#gelen-e-postadan-iş-kaydına) gelen 40 adet M2 sandalye talebini kaynak iletiyle yan yana inceleyin. ERP’de müşteri, ürün, fiyat ve teslim koşullarını doğrulayıp yetkinizle siparişi kesinleştirin. Müşterinin istediği tarih taslakta kalır, kendiliğinden teslim taahhüdüne dönüşmez.

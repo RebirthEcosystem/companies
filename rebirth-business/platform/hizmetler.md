@@ -42,7 +42,9 @@ Müdüre giden onay bildirimi ile müşteriye gönderilen teklif iki ayrı ileti
 
 **[Çıktı Merkezi](../urunler/cikti.md)** — Tüm uygulamalarda belge, rapor ve etiket tasarımını, önizlemeyi, baskıyı ve PDF üretimini bir araya getirir.
 
-**[Drive](../urunler/ai-drive.md)** — Rebirth uygulamalarının dosyaları referansla bağlamak, sürümleri ve erişimi yönetmek için kullandığı ortak hizmettir.
+**Rebirth Drive Hizmeti** — Uygulamalar dosyayı kopyalamadan kayda bağlar. Hizmet dosya kimliğini, sürümleri, erişimi ve kullanım defterini yönetir. Uygulama, kaydın hangi dayanağı istediğini ve ne zaman kesinleşeceğini belirler. Gerekli sürüm korunamıyorsa kesinleşme durur.
+
+[Rebirth AI Drive](../urunler/ai-drive.md) kişisel ve kurumsal kitaplıkları açtığınız bağımsız uygulamadır. Dosya Kâhyası, Dosya Soy Ağacı ve Dosya Talep Odası bu uygulamada yer alır. Örneğin Destek Masası’na ek yüklemek için ayrıca AI Drive satın almanız gerekmez.
 
 [Çıktı Merkezi’nde](../urunler/cikti.md) tasarımcı işletmeye özel teslim formunu hazırlar. Operatör ERP kaydından çıktıyı alır. Drive kesinleşmiş dosyayı saklar, İletişim Merkezi alıcısına ulaştırır.
 

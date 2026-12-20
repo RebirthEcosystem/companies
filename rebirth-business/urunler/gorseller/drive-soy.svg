@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="413" viewBox="0 0 800 413" role="img" font-family="DejaVu Sans, sans-serif"><title>Bir fotoğraftan iki yayın, bir tarihsel kayıt</title>
+<rect x="0" y="0" width="800" height="413" rx="18" fill="#1d1e22"/>
+<rect x="25" y="23" width="8" height="16" rx="3" fill="#86e3c4"/>
+<text x="44" y="36" font-size="14" font-weight="700" fill="#86e3c4" text-anchor="start">Dosya Soy Ağacı    /    M2 yeşil</text>
+<text x="775" y="36" font-size="13" font-weight="400" fill="#c0cbd8" text-anchor="end">Temsili örnek</text>
+<text x="25" y="76" font-size="25" font-weight="700" fill="#f7fafc" text-anchor="start">Bir fotoğraftan iki yayın, bir tarihsel kayıt</text>
+<path d="M224 205 H256 V137 H292 M256 205 V259 H292 M498 137 H552 M498 259 H552" stroke="#91caff" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M126 241 V335 H552" stroke="#ffcd82" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="24" y="169" width="200" height="72" rx="12" fill="#282a30"/>
+<rect x="24" y="182" width="4" height="46" rx="2" fill="#86e3c4"/>
+<text x="38" y="198" font-size="16" font-weight="700" fill="#86e3c4" text-anchor="start">Özgün fotoğraf</text>
+<text x="38" y="223" font-size="15" font-weight="400" fill="#f7fafc" text-anchor="start">D-1048  ·  Sürüm 3</text>
+<rect x="292" y="101" width="206" height="72" rx="12" fill="#282a30"/>
+<rect x="292" y="114" width="4" height="46" rx="2" fill="#91caff"/>
+<text x="306" y="130" font-size="16" font-weight="700" fill="#91caff" text-anchor="start">Kırpıldı</text>
+<text x="306" y="155" font-size="15" font-weight="400" fill="#f7fafc" text-anchor="start">Web görseli</text>
+<rect x="292" y="223" width="206" height="72" rx="12" fill="#282a30"/>
+<rect x="292" y="236" width="4" height="46" rx="2" fill="#91caff"/>
+<text x="306" y="252" font-size="16" font-weight="700" fill="#91caff" text-anchor="start">Renk ayarlandı</text>
+<text x="306" y="277" font-size="15" font-weight="400" fill="#f7fafc" text-anchor="start">Baskı görseli</text>
+<rect x="552" y="101" width="224" height="72" rx="12" fill="#282a30"/>
+<rect x="552" y="114" width="4" height="46" rx="2" fill="#91caff"/>
+<text x="566" y="130" font-size="16" font-weight="700" fill="#91caff" text-anchor="start">CMS</text>
+<text x="566" y="155" font-size="15" font-weight="400" fill="#f7fafc" text-anchor="start">Ürün sayfası</text>
+<rect x="552" y="223" width="224" height="72" rx="12" fill="#282a30"/>
+<rect x="552" y="236" width="4" height="46" rx="2" fill="#91caff"/>
+<text x="566" y="252" font-size="16" font-weight="700" fill="#91caff" text-anchor="start">Katalog</text>
+<text x="566" y="277" font-size="15" font-weight="400" fill="#f7fafc" text-anchor="start">Baskı dosyası</text>
+<rect x="552" y="299" width="224" height="72" rx="12" fill="#282a30"/>
+<rect x="552" y="312" width="4" height="46" rx="2" fill="#ffcd82"/>
+<text x="566" y="328" font-size="16" font-weight="700" fill="#ffcd82" text-anchor="start">T-826   ·   Sabit</text>
+<text x="566" y="353" font-size="15" font-weight="400" fill="#f7fafc" text-anchor="start">Gönderilen teklif</text>
+<text x="146" y="327" font-size="15" font-weight="400" fill="#ffcd82" text-anchor="start">Doğrudan kullanılan sürüm</text>
+<text x="26" y="392" font-size="16" font-weight="700" fill="#86e3c4" text-anchor="start">Yeni türevleri düzenleyebilirsiniz. T-826’nın özgün nüshası korunur.</text>
+</svg>

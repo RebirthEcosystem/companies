@@ -24,6 +24,8 @@ Teknik yönetim yetkisi, faturaları veya müşteri sayılarını görme hakkı 
 
 İş etkisi, ilgili uygulamanın erişiminize açtığı kayıtlardan hesaplanır. [Bildirimden](../urunler/bildirim.md) faturaya geçtiğinizde şirket ve erişim yetkiniz yeniden kontrol edilir. Yapay zekâ, görebildiğiniz bulguları açıklar ve sonraki adımı önerir. Sağlayıcıdan yanıt alınamıyorsa sebep doğrulanana kadar arızanın nerede olduğunu kesinleştirmez.
 
+[AI Drive’da](../urunler/ai-drive.md#olağandışı-hareket-ve-kurtarma) kısa sürede çok sayıda sürüm değiştiğinde teknik ekip olayın zamanını ve sistemdeki etkisini inceler. Belge adları, içerikler ve kişi ayrıntıları yalnızca ilgili izinle açılır. İzleme politikası çalışanlara görünür. Tekil dosya kurtarma provası Drive’da, düğüm yedeğinden dönüş sistem yönetiminde yürütülür.
+
 ## Uyarı yolu da kesilirse
 
 <img src="gorseller/saglik-uyari.svg" width="760" alt="Normal uyarı Bildirim ve İletişim üzerinden gider. Kuyruk veya bildirim hizmeti durursa düğüm ajanı bağımsız kanalı kullanır. Düğümden sinyal kesilirse dış izleyici uyarır.">

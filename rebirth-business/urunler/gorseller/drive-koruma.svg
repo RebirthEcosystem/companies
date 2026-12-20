@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="352" viewBox="0 0 800 352" role="img" font-family="DejaVu Sans, sans-serif"><title>Bu hedef dayanağı saklayabilir mi?</title>
+<rect x="0" y="0" width="800" height="352" rx="18" fill="#1d1e22"/>
+<rect x="25" y="23" width="8" height="16" rx="3" fill="#ffcd82"/>
+<text x="44" y="36" font-size="14" font-weight="700" fill="#ffcd82" text-anchor="start">Depolama    /    Koruma kontrolü</text>
+<text x="775" y="36" font-size="13" font-weight="400" fill="#c0cbd8" text-anchor="end">Temsili örnek</text>
+<text x="25" y="76" font-size="25" font-weight="700" fill="#f7fafc" text-anchor="start">Bu hedef dayanağı saklayabilir mi?</text>
+<rect x="24" y="104" width="368" height="183" rx="12" fill="#282a30"/>
+<text x="40" y="133" font-size="17" font-weight="700" fill="#91caff" text-anchor="start">Belgenin gereksinimi</text>
+<text x="40" y="166" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">Muhasebe fişi   ·   F-119</text>
+<text x="40" y="192" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Sürüm 3 korunmalı</text>
+<text x="40" y="218" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Saklama kuralı uygulanmalı</text>
+<text x="40" y="244" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">İmha engeli gerekli</text>
+<rect x="404" y="104" width="372" height="183" rx="12" fill="#282a30"/>
+<text x="420" y="133" font-size="17" font-weight="700" fill="#ffcd82" text-anchor="start">Seçili dış hesap</text>
+<text x="420" y="166" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">Sürüm koruması doğrulanamadı</text>
+<text x="420" y="192" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">F-119 taslakta kaldı</text>
+<text x="420" y="218" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Dosyanız yerinde duruyor</text>
+<text x="420" y="244" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Uygun hedef seçin</text>
+<text x="26" y="331" font-size="16" font-weight="700" fill="#86e3c4" text-anchor="start">Hedefin koruma özellikleri doğrulanınca işlem yeniden değerlendirilebilir.</text>
+</svg>

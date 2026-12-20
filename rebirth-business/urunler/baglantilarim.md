@@ -20,6 +20,10 @@ Kendi Google Drive hesabınızı **Kişisel bağlantılarım** bölümünden yö
 
 Kişisel bağlantıda erişim izni size, şirket bağlantısında ilgili şirkete bağlıdır. [Gizli Anahtarlar](../platform/gizli-anahtarlar.md) her bağlantının teknik erişim bilgisini kendi kapsamında korur. Yönetim ekranında kayıtlı değer gösterilmez. Yetkiniz varsa bağlantıyı sınayabilir, yenilemenin etkisini inceleyebilir veya kullanımı durdurabilirsiniz. [AI Identity](ai-identity.md) kasanıza kaydettiğiniz parola bağlantıya otomatik aktarılmaz.
 
+### Google Drive hesabını depolama hedefi seçerken
+
+[Rebirth AI Drive](ai-drive.md#dosyanın-nerede-tutulacağını-siz-seçin) için hesabı ve sahiplik alanını seçersiniz. Sürüm koruması, dış paylaşım, saklama, kurtarma ve imha koşullarını inceleyin. Bağlantıyı kesmeden önce etkilenecek kullanımları kontrol edin. Zorunlu korumayı sağlayamayan bir hedef, kesinleşecek dayanak için kullanılamaz. Kısıtlı ve kapalı ağdaki düğümlerde dış depolama bağlantısı açılmaz.
+
 ## Aynı hatla farklı işler
 
 Yazılım A.Ş.’nin WhatsApp hattında her uygulama, ajan ve otomasyon kuralına ayrı izin verebilirsiniz. Örneğin satış ekibinin mesaj gönderebilmesi, destek görüşmelerinin tamamını okuyabileceği anlamına gelmez.

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="331" viewBox="0 0 800 331" role="img" font-family="DejaVu Sans, sans-serif"><title>Üç benzer dosya, üç farklı karar</title>
+<rect x="0" y="0" width="800" height="331" rx="18" fill="#1d1e22"/>
+<rect x="25" y="23" width="8" height="16" rx="3" fill="#86e3c4"/>
+<text x="44" y="36" font-size="14" font-weight="700" fill="#86e3c4" text-anchor="start">Drive   /   Dosya karşılaştırması</text>
+<text x="775" y="36" font-size="13" font-weight="400" fill="#c0cbd8" text-anchor="end">Temsili örnek</text>
+<text x="25" y="76" font-size="25" font-weight="700" fill="#f7fafc" text-anchor="start">Üç benzer dosya, üç farklı karar</text>
+<rect x="24" y="101" width="242" height="175" rx="12" fill="#282a30"/>
+<rect x="39" y="118" width="30" height="4" rx="2" fill="#86e3c4"/>
+<text x="39" y="157" font-size="19" font-weight="700" fill="#86e3c4" text-anchor="start">Aynı içerik</text>
+<text x="39" y="193" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">Teklif (1).pdf</text>
+<text x="39" y="219" font-size="15" font-weight="400" fill="#c0cbd8" text-anchor="start">Aynı içerik, iki kayıt</text>
+<text x="39" y="253" font-size="15" font-weight="700" fill="#86e3c4" text-anchor="start">Kullanımları incele</text>
+<rect x="278" y="101" width="242" height="175" rx="12" fill="#282a30"/>
+<rect x="293" y="118" width="30" height="4" rx="2" fill="#91caff"/>
+<text x="293" y="157" font-size="19" font-weight="700" fill="#91caff" text-anchor="start">Yeni sürüm</text>
+<text x="293" y="193" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">Teklif-revize.pdf</text>
+<text x="293" y="219" font-size="15" font-weight="400" fill="#c0cbd8" text-anchor="start">Teslim tarihi farklı</text>
+<text x="293" y="253" font-size="15" font-weight="700" fill="#91caff" text-anchor="start">Sürümleri karşılaştır</text>
+<rect x="532" y="101" width="242" height="175" rx="12" fill="#282a30"/>
+<rect x="547" y="118" width="30" height="4" rx="2" fill="#ffcd82"/>
+<text x="547" y="157" font-size="19" font-weight="700" fill="#ffcd82" text-anchor="start">İmzalı nüsha</text>
+<text x="547" y="193" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">Teklif-imzali.pdf</text>
+<text x="547" y="219" font-size="15" font-weight="400" fill="#c0cbd8" text-anchor="start">İmza alanı eklendi</text>
+<text x="547" y="253" font-size="15" font-weight="700" fill="#ffcd82" text-anchor="start">Ayrı belgeyi koru</text>
+<text x="26" y="310" font-size="16" font-weight="700" fill="#86e3c4" text-anchor="start">Eşleşme önerisi dosyaları silmez veya birleştirmez.</text>
+</svg>

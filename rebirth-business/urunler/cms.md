@@ -10,4 +10,6 @@ Kurumsal web sitelerinin sayfa, blog, form ve SEO yönetimidir; ürünleri kendi
 
 Bir üretici satışa başlamadan ürünlerini sergiler. Daha sonra aynı sitede ERP kataloğunu kullanmak istediğinde editörün yazdığı tanıtım metni ile stok bilgisinin kaynağı ayrışır.
 
+Ürün fotoğrafını [Drive’dan](ai-drive.md#dosya-soy-ağacı) güncel sürüme bağlayabilir, tarihli kampanya sayfasını belirli bir sürümde tutabilirsiniz. Yeni görseli yayımlamadan önce hangi sayfaların etkileneceğini kontrol edersiniz.
+
 [Ürün haritası](../README.md)

@@ -27,6 +27,8 @@ Satın alma ekibinden fiyat araştırması istediniz. İşi kimin üstlendiğini
 
 Kritik bir uyarı ancak sizden işlem isteniyorsa görevle ilişkilendirilir. Haberi okumak görevi tamamlamaz. Açık bıraktığınız satış taslağını ise Tezgâh’ın **Açık ve yarım işler** bölümünde bulursunuz.
 
+[Dosya Talep Odası’na](../urunler/ai-drive.md#dosya-talep-odası) gelen çizimin güvenlik taraması tamamlandığında size atanan incelemeyi buradan açarsınız. Yükleme bildirimi okunsa bile belge kabul edilmiş sayılmaz. Aynı belge için Drive ve İşlerim tek inceleme kaydını gösterir.
+
 ## Görev nerede saklanır?
 
 [Otomasyon hizmeti](hizmetler.md) sistemin oluşturduğu onay, inceleme ve devir görevlerini, [WORK](../urunler/work.md) ekip ve proje görevlerini yönetir. İşlerim kaynak kaydın kimliğini kullanır, ikinci bir görev oluşturmaz. Bir karar verdiğinizde kaynak hizmet güncel yetkiyi ve işin hâlâ size atanmış olduğunu kontrol eder. Başka bir yetkili işlemi bitirdiyse mevcut sonucu görürsünüz.

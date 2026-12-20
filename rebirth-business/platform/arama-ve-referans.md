@@ -24,6 +24,8 @@ Açık bir kayıttaki bağlantının hedefini görmeye yetkiniz yoksa yalnızca 
 
 Arama önizlemesindeki [AI yorumları](rebirth-ai.md#bir-yanıtı-kimler-görebilir) da kaynakların güncel erişim sınırını taşır. Bir raporu bulmanız bütün bölümlerini açmaz.
 
+[AI Drive](../urunler/ai-drive.md#yardım) izinli bir çizimdeki ölçüyü bulduğunda aramadan ilgili sayfayı açabilirsiniz. Bir faturaya bağlı eki yalnızca o kayıt üzerinden görme izniniz varsa sonuç o sürümle sınırlıdır. Aynı dosyanın diğer sürümleri, kitaplıktaki komşu dosyalar veya başka şirketlerdeki kopyalar bu yolla açılmaz.
+
 ## Geçmiş ve bulut kaynakları
 
 Arama geçmişiniz kişiseldir. Geçmişi kapatabilir veya silebilirsiniz. Denetim kapsamındaki işlemler ayrı kurallara tabidir. Bağlı profilde bulut uygulamalarını ortak aramaya katmak başlangıçta kapalıdır. Müşteri açarsa izinli kaynakların sonuçları sorgu sırasında bir araya gelir. Şirketin bütün kayıtlarını buluta taşımak gerekmez.

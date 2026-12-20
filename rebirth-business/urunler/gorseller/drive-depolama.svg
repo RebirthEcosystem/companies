@@ -2,7 +2,7 @@
 <rect x="0" y="0" width="760" height="451" rx="20" fill="#1c1c1f" stroke="none"/>
 <g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></g>
 <text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Dosya yönetimi</text>
-<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Rebirth AI Drive   +   Ortak Drive hizmeti</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Rebirth AI Drive   +   Rebirth Drive Hizmeti</text>
 <path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="24" y="83" width="172" height="53" rx="10" fill="#28282d" stroke="none"/>
 <g transform="translate(35 99) scale(0.8333333333333334)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"/></g>
@@ -21,7 +21,7 @@
 <text x="603" y="116" font-size="15" font-weight="700" fill="#ffce86" text-anchor="start">Destek Masası</text>
 <path d="M650 136v34" fill="none" stroke="#68747d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="24" y="170" width="712" height="92" rx="10" fill="#233832" stroke="#476c61"/>
-<text x="380" y="205" font-size="21" font-weight="700" fill="#8be0be" text-anchor="middle">Rebirth Drive hizmeti</text>
+<text x="380" y="205" font-size="21" font-weight="700" fill="#8be0be" text-anchor="middle">Rebirth Drive Hizmeti</text>
 <text x="380" y="239" font-size="16" font-weight="700" fill="#fafafa" text-anchor="middle">Dosya kimliği   ·   Sürümler   ·   Yetkiler   ·   İşleme   ·   Kullanımlar</text>
 <text x="380" y="299" font-size="16" font-weight="700" fill="#bbbdc6" text-anchor="middle">Dosya içeriği nerede tutulur?</text>
 <rect x="24" y="321" width="172" height="109" rx="10" fill="#28282d" stroke="none"/>

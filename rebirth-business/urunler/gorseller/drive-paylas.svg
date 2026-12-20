@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="373" viewBox="0 0 800 373" role="img" font-family="DejaVu Sans, sans-serif"><title>Müşteri hangi alanları görecek?</title>
+<rect x="0" y="0" width="800" height="373" rx="18" fill="#1d1e22"/>
+<rect x="25" y="23" width="8" height="16" rx="3" fill="#cfafff"/>
+<text x="44" y="36" font-size="14" font-weight="700" fill="#cfafff" text-anchor="start">Paylaşım asistanı    /    Gönderim öncesi</text>
+<text x="775" y="36" font-size="13" font-weight="400" fill="#c0cbd8" text-anchor="end">Temsili örnek</text>
+<text x="25" y="76" font-size="25" font-weight="700" fill="#f7fafc" text-anchor="start">Müşteri hangi alanları görecek?</text>
+<rect x="24" y="102" width="356" height="211" rx="12" fill="#282a30"/>
+<text x="42" y="137" font-size="18" font-weight="700" fill="#f7fafc" text-anchor="start">Özgün çalışma kitabı</text>
+<rect x="39" y="154" width="326" height="38" rx="6" fill="#1d1e22"/>
+<circle cx="57" cy="173" r="6" fill="#86e3c4"/>
+<text x="75" y="179" font-size="16" font-weight="400" fill="#86e3c4" text-anchor="start">Teklif</text>
+<rect x="39" y="201" width="326" height="38" rx="6" fill="#1d1e22"/>
+<circle cx="57" cy="220" r="6" fill="#ffcd82"/>
+<text x="75" y="226" font-size="16" font-weight="400" fill="#ffcd82" text-anchor="start">Maliyet  ·  Gizli sayfa</text>
+<rect x="39" y="248" width="326" height="38" rx="6" fill="#1d1e22"/>
+<circle cx="57" cy="267" r="6" fill="#ffcd82"/>
+<text x="75" y="273" font-size="16" font-weight="400" fill="#ffcd82" text-anchor="start">İç yorumlar</text>
+<rect x="420" y="102" width="356" height="211" rx="12" fill="#282a30"/>
+<text x="438" y="137" font-size="18" font-weight="700" fill="#f7fafc" text-anchor="start">Paylaşım önizlemesi</text>
+<rect x="435" y="154" width="326" height="38" rx="6" fill="#1d1e22"/>
+<circle cx="453" cy="173" r="6" fill="#86e3c4"/>
+<text x="471" y="179" font-size="16" font-weight="400" fill="#86e3c4" text-anchor="start">Teklif  ·  PDF</text>
+<rect x="435" y="201" width="326" height="38" rx="6" fill="#1d1e22"/>
+<circle cx="453" cy="220" r="6" fill="#91caff"/>
+<text x="471" y="226" font-size="16" font-weight="400" fill="#91caff" text-anchor="start">2 sayfa</text>
+<rect x="435" y="248" width="326" height="38" rx="6" fill="#1d1e22"/>
+<circle cx="453" cy="267" r="6" fill="#91caff"/>
+<text x="471" y="273" font-size="16" font-weight="400" fill="#91caff" text-anchor="start">Alıcı  ·  Deniz Otelcilik</text>
+<text x="400" y="214" font-size="24" font-weight="700" fill="#86e3c4" text-anchor="middle">→</text>
+<text x="26" y="352" font-size="16" font-weight="700" fill="#86e3c4" text-anchor="start">Özgün dosya korundu. Paylaşılacak iki sayfayı inceleyip alıcıyı onaylayın.</text>
+</svg>

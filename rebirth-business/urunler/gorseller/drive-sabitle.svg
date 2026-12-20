@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="358" viewBox="0 0 800 358" role="img" font-family="DejaVu Sans, sans-serif"><title>Taslak günceli izler, kesinleşen fiş sürümü korur</title>
+<rect x="0" y="0" width="800" height="358" rx="18" fill="#1d1e22"/>
+<rect x="25" y="23" width="8" height="16" rx="3" fill="#86e3c4"/>
+<text x="44" y="36" font-size="14" font-weight="700" fill="#86e3c4" text-anchor="start">Kullanım defteri    /    Muhasebe fişi</text>
+<text x="775" y="36" font-size="13" font-weight="400" fill="#c0cbd8" text-anchor="end">Temsili örnek</text>
+<text x="25" y="76" font-size="25" font-weight="700" fill="#f7fafc" text-anchor="start">Taslak günceli izler, kesinleşen fiş sürümü korur</text>
+<text x="114" y="128" font-size="16" font-weight="700" fill="#c0cbd8" text-anchor="middle">Taslak</text>
+<path d="M145 181 h128" stroke="#425063" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="114" cy="181" r="32" fill="#c0cbd8"/>
+<text x="114" y="188" font-size="19" font-weight="700" fill="#1d1e22" text-anchor="middle">S2</text>
+<text x="114" y="244" font-size="15" font-weight="700" fill="#c0cbd8" text-anchor="middle">Dayanak eklendi</text>
+<text x="304" y="128" font-size="16" font-weight="700" fill="#91caff" text-anchor="middle">Düzeltme</text>
+<path d="M335 181 h128" stroke="#425063" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="304" cy="181" r="32" fill="#91caff"/>
+<text x="304" y="188" font-size="19" font-weight="700" fill="#1d1e22" text-anchor="middle">S3</text>
+<text x="304" y="244" font-size="15" font-weight="700" fill="#91caff" text-anchor="middle">Yeni tarama</text>
+<text x="494" y="128" font-size="16" font-weight="700" fill="#86e3c4" text-anchor="middle">Kesinleşme</text>
+<path d="M525 181 h128" stroke="#425063" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="494" cy="181" r="32" fill="#86e3c4"/>
+<text x="494" y="188" font-size="19" font-weight="700" fill="#1d1e22" text-anchor="middle">S3</text>
+<text x="494" y="244" font-size="15" font-weight="700" fill="#86e3c4" text-anchor="middle">Fişe sabitlendi</text>
+<text x="684" y="128" font-size="16" font-weight="700" fill="#cfafff" text-anchor="middle">Sonraki yükleme</text>
+<circle cx="684" cy="181" r="32" fill="#cfafff"/>
+<text x="684" y="188" font-size="19" font-weight="700" fill="#1d1e22" text-anchor="middle">S4</text>
+<text x="684" y="244" font-size="15" font-weight="700" fill="#cfafff" text-anchor="middle">Drive güncellendi</text>
+<rect x="382" y="267" width="394" height="39" rx="12" fill="#303a48"/>
+<text x="579" y="292" font-size="15" font-weight="700" fill="#86e3c4" text-anchor="middle">Drive S4’e geçse de fiş S3’ü açar</text>
+<text x="26" y="337" font-size="16" font-weight="700" fill="#86e3c4" text-anchor="start">Sürüm korunamıyorsa fiş taslakta kalır.</text>
+</svg>

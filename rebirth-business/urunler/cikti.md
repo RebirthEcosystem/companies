@@ -62,6 +62,8 @@ Teslimat onaylandığında [Otomasyon](otomasyon.md) formun üretilmesini başla
 
 [Yerelleştirme](../platform/yerellestirme.md) şirketin ülke paketi ve alıcının belge dili için gerekli biçimleri sunar. Ortak tercihlerin kaynağını [Yapılandırma](../platform/yapilandirma.md) gösterir. Şablon ve baskı seçimini Çıktı Merkezi uygular.
 
+Bir çalışma kitabının yalnızca teklif sayfalarını dışarı göndermek istediğinizde [AI Drive’daki paylaşım incelemesinden](ai-drive.md#güven) seçimi açarsınız. Çıktı Merkezi seçilen sayfalardan ayrı bir PDF üretir. Özgün çalışma kitabı Drive’da kalır. İçeriği ve alıcıyı kontrol ettikten sonra paylaşımı onaylarsınız.
+
 ## Şablon değişse de kesinleşmiş belge korunur
 
 <img src="gorseller/cikti-gecmis.svg" width="720" alt="12 Aralık’ta sürüm 3 ile kesinleşen TF-1048, 15 Aralık’ta sürüm 4 yayımlandıktan sonra da özgün haliyle açılıyor.">

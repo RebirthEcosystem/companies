@@ -19,7 +19,7 @@ Bir kişi [AI Mail](urunler/ai-mail.md) ve [AI Contacts](urunler/ai-contacts.md)
 |---|---|---|
 | [Çatı](platform/cati.md) | Hizmetleri kim yönetir? | [Merkez Paneli](platform/merkez-paneli.md) · KontrolSoft Lisans Sistemi · [Rebirth Status](platform/status.md) |
 | [1 · Çekirdek](platform/cekirdek.md) | Kim, hangi kapsamda işlem yapabilir? | [Rebirth Hesabı](urunler/hesap.md) · [Login](urunler/login.md) · [Üyelik ve yetki](urunler/yonetim.md) · [Şirket Yapısı ve Çalışma Bağlamı](platform/sirket-yapisi-ve-calisma-baglami.md) · [Olay ve İşleme Altyapısı](platform/olay-ve-isleme-altyapisi.md) · [Gizli Anahtarlar](platform/gizli-anahtarlar.md) · [Sistem Sağlığı](platform/sistem-sagligi.md) |
-| [2 · Hizmetler](platform/hizmetler.md) | Uygulamalar neyi paylaşır? | [Kişi ve Kuruluş](platform/kisi-ve-kurulus.md) · [Bildirim](urunler/bildirim.md) · [İletişim](urunler/iletisim.md) · [Otomasyon](urunler/otomasyon.md) · [Drive](urunler/ai-drive.md) · [Çıktı Merkezi](urunler/cikti.md) · [Entegrasyon](urunler/entegrasyon.md) · [Veri Entegrasyon Stüdyosu](urunler/veri-entegrasyon-studyosu.md) |
+| [2 · Hizmetler](platform/hizmetler.md) | Uygulamalar neyi paylaşır? | [Kişi ve Kuruluş](platform/kisi-ve-kurulus.md) · [Bildirim](urunler/bildirim.md) · [İletişim](urunler/iletisim.md) · [Otomasyon](urunler/otomasyon.md) · [Rebirth Drive Hizmeti](platform/hizmetler.md#belge-nasıl-hazırlanır-ve-saklanır) · [Çıktı Merkezi](urunler/cikti.md) · [Entegrasyon](urunler/entegrasyon.md) · [Veri Entegrasyon Stüdyosu](urunler/veri-entegrasyon-studyosu.md) |
 | [3 · Deneyim](platform/deneyim.md) | Nereye giderim, ne ekleyebilirim? | [Home](urunler/home.md) · [Hub](urunler/hub.md) · [Store](urunler/store.md) · [Tezgâh](platform/tezgah.md) · [Yönetim Merkezi](urunler/yonetim.md) · [Bağlantılarım](urunler/baglantilarim.md) · [İşlerim](platform/islerim.md) · [Karar ve onay](platform/karar-ve-onay.md) · [AI Asistan](platform/ai-asistan.md) · [Tasarım sistemi](platform/tasarim-sistemi.md) · [Uygulama yaşam döngüsü](platform/uygulama-yasam-dongusu.md) |
 | [SDK / API](platform/platform-sdk-api.md) | Uygulamalar nasıl bağlanır? | Katmanlar arası geliştirici altyapısı |
 | 4a · Temel uygulamalar | Kendi başıma nasıl başlarım? | [Rebirth AI Identity](urunler/ai-identity.md) · [Rebirth AI Mail](urunler/ai-mail.md) · [Rebirth AI Contacts](urunler/ai-contacts.md) · [Rebirth AI Drive](urunler/ai-drive.md) |
@@ -59,7 +59,7 @@ Kendi arayüzü olması, ayrı lisanslanması ve başka uygulama olmadan çalı�
 
 **[Tek onay, üç görünüm](platform/islerim.md).** Teklifteki iskonto isteğini Home’da görür, Tezgâh’ta önceki satışlarla karşılaştırır ve İşlerim’de karara bağlarsınız. Üç görünüm de aynı sonucu gösterir. Bildirimi okumak onay vermek anlamına gelmez.
 
-**Bulut ve müşteri düğümü.** Kurumsal kayıtlar kendi sunucunuzda veya Rebirth’ün sizin için barındırdığı müşteri düğümünde tutulur. ERP ve Drive her iki kurulumda da kullanılabilir. AI Mail’de bulut, AI Contacts ve AI Identity’de bulut ile cihaz birlikte öne çıkar. Düğümün bağlantı profili kullanılabilen hizmetleri belirler.
+**Bulut ve müşteri düğümü.** Kurumsal kayıtlar kendi sunucunuzda veya Rebirth’ün sizin için barındırdığı müşteri düğümünde tutulur. ERP ve Drive her iki kurulumda da kullanılabilir. [AI Drive’ın hibrit seçeneğinde](urunler/ai-drive.md#dosyanın-nerede-tutulacağını-siz-seçin) içerik müşterinin sunucusunda kalır. Buluta gidecek dosya bilgilerini müşteri onaylar. AI Mail’de bulut, AI Contacts ve AI Identity’de bulut ile cihaz birlikte öne çıkar. Düğümün bağlantı profili kullanılabilen hizmetleri belirler.
 
 | Profil | Bağlantı sınırı |
 |---|---|
@@ -110,7 +110,7 @@ Müşterinin [Sistem Yönetim Paneli (Node Admin)](platform/node-admin.md) kendi
 
 | Bileşen | Ne işe yarar? |
 |---|---|
-| **[Drive](urunler/ai-drive.md)** | Rebirth uygulamalarının dosyaları referansla bağlamak, sürümleri ve erişimi yönetmek için kullandığı ortak hizmettir. |
+| **[Rebirth Drive Hizmeti](platform/hizmetler.md#belge-nasıl-hazırlanır-ve-saklanır)** | Dosyayı kayıtlara referansla bağlar, kullanıldığı sürümü ve erişimi korur. Uygulamalar temel dosya işlemleri için ayrıca AI Drive lisansı gerektirmez. |
 | **[Çıktı Merkezi](urunler/cikti.md)** | Tüm uygulamalarda belge, rapor ve etiket tasarımını, önizlemeyi, baskıyı ve PDF üretimini bir araya getirir. Kesinleşen belgenin özgün hâli korunur. Kalıcı dosya Drive’da saklanır. |
 | **Yönetim** | Şirket yapısını, üyelikleri ve erişim kurallarını uygulamalara sunar. Yöneticiler bu hizmetleri [Yönetim Merkezi](urunler/yonetim.md) üzerinden kullanır. |
 | **[Kişi ve Kuruluş Hizmeti](platform/kisi-ve-kurulus.md)** | Kişiyi, kuruluşu ve tarihli görevini uygulamalara bağlar. Temel muhatap kaydı için AI Contacts gerekmez. |
@@ -174,7 +174,7 @@ Müşterinin [Sistem Yönetim Paneli (Node Admin)](platform/node-admin.md) kendi
 | **[Rebirth AI Identity](urunler/ai-identity.md)** | Rebirth Hesabı ile şirket üyeliği veya ticari lisans olmadan kullanılır. Parolaları, geçiş anahtarlarını ve doğrulama kodlarını yönetir. Identity Graph ile erişim kaybını prova eder, desteklenen sistemlerde ajanlara sırları vermeden işlem yetkisi tanırsınız. |
 | **[Rebirth AI Mail](urunler/ai-mail.md)** | Kişisel ve kurumsal kutulardan bekleyen yanıtları, taahhütleri ve yenilemeleri çıkarır. Güvenilirliğini sınadığınız ajanlara hesap bazında rutin işleri devredersiniz. Yazışma arşivlense de takip açık kalır. [Gelen e-postadan](urunler/ai-mail.md#gelen-e-postadan-iş-kaydına) sipariş, fırsat veya destek talebi taslağı hazırlayabilirsiniz. |
 | **[Rebirth AI Contacts](urunler/ai-contacts.md)** | Adını unuttuğunuz kişiyi birlikte yaptığınız işten bulursunuz. Aynı kartta arkadaşlık, müşteri ve tedarikçi geçmişini ayrı izinlerle görürsünüz. Rehber Kâhyası ile kayıtları düzenler, izin verdiğiniz iletişim işlerini asistana devredersiniz. |
-| **[Rebirth AI Drive](urunler/ai-drive.md)** | Kişisel ve kurumsal dosyalarınızı bağımsız yönetir, hangi kaydın hangi sürümü kullandığını görürsünüz. Özel bulut sunucusu, hibrit, yerel veya Google Drive seçeneklerinde yönetim Rebirth’te kalır. |
+| **[Rebirth AI Drive](urunler/ai-drive.md)** | Dosya Kâhyası ile içeriğinden arayın, [Dosya Soy Ağacı](urunler/ai-drive.md#dosya-soy-ağacı) ile kullanımları izleyin. [Dosya Talep Odası](urunler/ai-drive.md#dosya-talep-odası) eksik belgeleri toplar. Özel bulut, hibrit, yerel ve Google Drive seçeneklerinde yönetim Rebirth’te kalır. |
 
 </details>
 
