@@ -26,15 +26,27 @@ Mobilya A.Ş. her iş günü saat 08.30’da ana depodaki M2 sandalye stokunu ko
 
 Aynı ürün ve depo için açık talep varsa kural burada durur. Yoksa yeni bir talep oluşturur. Ertesi sabah stok hâlâ düşükse ekip aynı ihtiyaç için ikinci bir taleple karşılaşmaz.
 
+## Tek ekip, farklı şirketler
+
+Bir holdingin şirketlerine ayrı ekipler kurabilir veya hepsine tek bir [Destek Masası](destek-masasi.md) üzerinden hizmet verebilirsiniz. Bağlantıyı kurarken şirketi ve varsayılan ekibi seçersiniz. Otomasyon, talebin konusuna göre aynı şirket içinde farklı bir departmana yönlendirme yapar.
+
+<img src="gorseller/otomasyon-yonlendirme.svg" width="720" alt="İnşaat, yazılım ve fintech şirketlerinin dört kanalı aynı ekipte farklı departmanlara yönleniyor. Şirketi belirsiz genel hat mesajı ön kabulde bekliyor.">
+
+### Şirketi bağlantıdan, ekibi konudan belirleyin
+
+Döşemealtı projesi için web formundan gelen fiyat sorusu İnşaat A.Ş.’nin satış ekibine, özel müşteri panelinden gelen hata bildirimi Yazılım A.Ş.’nin teknik ekibine gider. Müşteriye şirket sorulmaz. Temsilci yalnızca yetkili olduğu talepleri şirket rozetleriyle görür. Başka bir talebe geçtiğinde her kayıt kendi şirketinin erişim kurallarıyla açılır.
+
+**Ortak hatta şirket belirsizse** mesajı sınırlı bir ön kabul kuyruğuna yönlendirin. Ajan, mesaj metninden bir ekip önerebilir. Bu öneri müşteri kimliğini doğrulamaz ve şirket kayıtlarına erişim sağlamaz. Yetkili temsilci hedef şirketi doğrulayıp talebi ilgili ekibe aktarır.
+
 ## Yapay zekâ ajanını akışa ekleyin
 
 Bir mesajın konusunu belirlemek, içeriğini özetlemek veya yanıt hazırlamak için akışa bir ajan ekleyin. Hangi bilgileri kullanabileceğini ve çıktısının sonraki adımı nasıl etkileyeceğini belirleyin. Ajan, yalnızca ilgili şirket için yetkili olduğu kaynaklara erişir.
 
 <img src="gorseller/otomasyon-ajan.svg" width="720" alt="Yazılım A.Ş. müşterisinin PDF sorununa teknik destek öneren ajan, 1048 numaralı talep için temsilcinin inceleyeceği bir yanıt hazırlıyor.">
 
-### Müşteriniz şirket seçmeden doğru ekibe ulaşır
+### Temsilciye hazır bir taslak sunun
 
-Bir holdingin yazılım, finans ve inşaat şirketleri aynı [Destek Masası](destek-masasi.md) üzerinden çalışıyor. Müşteri Yazılım A.Ş.’nin WhatsApp hattına yazdığında şirket bilgisi bağlantıdan gelir. Ajan, mesajdaki PDF sorununu teknik destek konusu olarak sınıflandırır. Diğer şirketlerin müşteri geçmişi bu incelemeye açılmaz.
+Yazılım A.Ş.’nin WhatsApp hattına “Güncellemeden sonra faturayı PDF olarak kaydedemiyorum” mesajı geldi. Bağlantı, talebin hangi şirkete ait olduğunu belirler. Ajan, yalnızca bu şirketin izin verdiği kaynakları kullanarak Teknik Destek ekibini önerir.
 
 Kural, 1048 numaralı talebi açar ve ilk yanıt süresini başlatır. Ajan eksik sürüm bilgisini soran bir taslak hazırlar. Temsilci taslağı değiştirebilir. **Yanıt hazırlama yetkisi, müşteriye mesaj gönderme yetkisi vermez.**
 
