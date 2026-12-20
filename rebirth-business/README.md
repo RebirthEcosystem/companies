@@ -20,7 +20,7 @@ Bir kişi AI Mail ve Contacts ile başlayabilir. İş kurduğunda web sitesini C
 | [Çatı](platform/cati.md) | Kurum hangi hakları edindi? | Lisans, paket, sözleşme ve bayi |
 | [1 · Çekirdek](platform/cekirdek.md) | Kim, hangi şirkette ne yapabilir? | [Rebirth Hesabı](urunler/hesap.md), üyelik, yetki ve çalışma bağlamı |
 | [2 · Hizmetler](platform/hizmetler.md) | Uygulamalar neyi paylaşır? | [Bildirim](urunler/bildirim.md) · [İletişim](urunler/iletisim.md) · [Otomasyon](urunler/otomasyon.md) · [Drive](urunler/ai-drive.md) · [Çıktı Merkezi](urunler/cikti.md) · [Entegrasyon](urunler/entegrasyon.md) · [Veri Entegrasyon Stüdyosu](urunler/veri-entegrasyon-studyosu.md) |
-| [3 · Deneyim](platform/deneyim.md) | Nereye giderim, ne ekleyebilirim? | [Home](urunler/home.md) · [Hub](urunler/hub.md) · [Store](urunler/store.md) · [Tezgâh](platform/tezgah.md) · [Bağlantılarım](urunler/baglantilarim.md) |
+| [3 · Deneyim](platform/deneyim.md) | Nereye giderim, ne ekleyebilirim? | [Home](urunler/home.md) · [Hub](urunler/hub.md) · [Store](urunler/store.md) · [Tezgâh](platform/tezgah.md) · [Yönetim Merkezi](urunler/yonetim.md) · [Bağlantılarım](urunler/baglantilarim.md) |
 | 4a · Temel uygulamalar | Kendi başıma nasıl başlarım? | [Rebirth AI Identity](urunler/ai-identity.md) · [Rebirth AI Mail](urunler/ai-mail.md) · [Rebirth AI Contacts](urunler/ai-contacts.md) · [Rebirth AI Drive](urunler/ai-drive.md) |
 | 4b · İş uygulamaları | İşimi nerede yönetirim? | [ERP](urunler/erp.md) · [Destek Masası](urunler/destek-masasi.md) · [CMS](urunler/cms.md) |
 
@@ -91,7 +91,7 @@ Kendi arayüzü olması, ayrı lisanslanması ve başka uygulama olmadan çalı�
 |---|---|
 | **Drive** | Rebirth uygulamalarının dosyaları referansla bağlamak, sürümleri ve erişimi yönetmek için kullandığı ortak hizmettir. |
 | **[Çıktı Merkezi](urunler/cikti.md)** | Tüm uygulamalarda belge, rapor ve etiket tasarımını, önizlemeyi, baskıyı ve PDF üretimini bir araya getirir. |
-| **Yönetim** | Kişileri, erişimleri ve organizasyonu yöneticinin düzenlediği ekranlardır. |
+| **Yönetim** | Şirket yapısını, üyelikleri ve erişim kurallarını uygulamalara sunar. Yöneticiler bu hizmetleri [Yönetim Merkezi](urunler/yonetim.md) üzerinden kullanır. |
 | **Yapılandırma** | Numara serileri, tanım tabloları, parametreler ve politikaları tutar. |
 | **[Bildirim Merkezi](urunler/bildirim.md)** | Kime, ne zaman ve hangi kanaldan haber verileceğini belirler. Tüm uygulamaların bildirimlerini tek kutuda toplar ve ilgili kayda götürür. |
 | **[İletişim Merkezi](urunler/iletisim.md)** | E-posta, SMS ve mobil bildirimleri seçilen sağlayıcı üzerinden gönderir. Teslim durumunu, başarısız denemeleri ve kullanımı izler. |
@@ -116,6 +116,7 @@ Kendi arayüzü olması, ayrı lisanslanması ve başka uygulama olmadan çalı�
 | **Home** | Kullanıcının uygulamalarını, işlerini ve bildirimlerini gördüğü isteğe bağlı başlangıç alanıdır. |
 | **Hub** | Uygulamalar arası geçişi ve bütün uygulamalarda aynı davranan ortak kabuğu sağlar. |
 | **[Store](urunler/store.md)** | İşletme burada uygulama keşfeder ve satın alır, bağlantı kurar, eklentileri etkinleştirir, kullanıcı haklarını artırır ve lisansını yeniler. |
+| **[Yönetim Merkezi](urunler/yonetim.md)** | Yetkili yöneticiler şirketin organizasyonunu, kullanıcılarını, rollerini ve uygulama erişimlerini tek panelden yönetir. |
 | **[Bağlantılarım](urunler/baglantilarim.md)** | Kişisel ve kurumsal bağlantıların izinlerini, sağlığını, tüketimini ve kaldırma etkisini gösterir. |
 | **Yapay zekâ asistanı** | Uygulamaların içinden açılır ve kullanıcının yetkileriyle çalışır. [Meridian’da](urunler/meridian.md) farklı sayfaları birlikte inceleyebilir, kaynak seçimini saklayabilir ve kararlarını iş planına aktarabilirsin. |
 | **Tasarım sistemi** | Pencere, tablo, form, komut ve tema gibi ortak arayüz parçalarıdır. Aşağıdaki çalışma deneyiminin temelidir. |

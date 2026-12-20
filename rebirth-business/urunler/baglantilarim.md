@@ -8,6 +8,8 @@ Bağlantılarım, [Entegrasyon Merkezi](entegrasyon.md) üzerinden çalışan he
 
 <img src="gorseller/baglantilarim-liste.svg" width="720" alt="Yazılım A.Ş. şirket bağlantılarında WhatsApp ve banka bağlantıları etkin. Kargo hesabının yetkisinin yenilenmesi gerekiyor. Kişisel bağlantılar ayrı sekmede.">
 
+Kişisel bağlantılarınızı [Rebirth Hesabı](hesap.md) üzerinden açarsınız. Şirket bağlantılarını yönetmek için [Yönetim Merkezi](yonetim.md) içindeki **Bağlantılar** bölümünü kullanırsınız. Her iki giriş de Bağlantılarım ekranını ilgili kapsamda açar.
+
 ## Kişisel hesap ve şirket hesabı
 
 Kendi Google Drive hesabınızı **Kişisel bağlantılarım** bölümünden yönetirsiniz. Yazılım A.Ş.’nin destek hattı ve kargo hesabı **Şirket bağlantıları** bölümünde görünür. Bir şirkette çalışmanız, kişisel dosyalarınızı şirket uygulamalarına açmaz.

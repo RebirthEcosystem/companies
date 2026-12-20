@@ -6,7 +6,7 @@
 
 Rebirth Hub, tüm Rebirth uygulamalarında aynı yerden açılan ortak erişim menüsüdür. Çalıştığınız ekrandan uygulama değiştirebilir, bir kayıt arayabilir, bildirimlerinizi okuyabilir veya hesap ayarlarınıza ulaşabilirsiniz. Hub her uygulamanın içinde yer alır ve ayrı lisans gerektirmez.
 
-<img src="gorseller/hub-gecis.svg" width="720" alt="ERP’de T-826 teklifi açıkken Hub üzerinden Drive’a, diğer uygulamalara, şirket seçimine ve hesap kontrollerine erişim.">
+<img src="gorseller/hub-gecis.svg" width="720" alt="ERP’de T-826 teklifi açıkken Hub üzerinden Drive’a, diğer uygulamalara, şirket seçimine, Yönetim Merkezi’ne ve hesap kontrollerine erişim.">
 
 ## Teklifi kapatmadan ölçülere bakın
 
@@ -22,6 +22,9 @@ Hub uygulamalar arasında geçişi sağlar. [Tezgâh](../platform/tezgah.md) aç
 | Bekleyen bir onayı incelemek | [Bildirimler](bildirim.md) üzerinden bildirimin ait olduğu belgeye geçin. |
 | Başka bir şirkette çalışmak | Erişiminiz olan şirketlerden birini seçin. Önceki şirketin teklifi kendi şirketinde kalır. |
 | Oturumları kontrol etmek | Hesabınızdan cihaz ve oturumlarınızı inceleyin, dil ve tema tercihlerinizi düzenleyin. |
+| Şirketin kullanıcılarını yönetmek | Seçili şirkette yönetim yetkiniz varsa [Yönetim Merkezi](yonetim.md) seçeneğini açın. |
+
+Avatarınız sizi [Rebirth Hesabı](hesap.md) paneline götürür. Şirket yönetimi için Hub’da ayrı bir giriş bulunur. Şirket değiştirdiğinizde bu giriş yeni şirketteki yetkilerinize göre görünür. Bireysel kullanımda şirket yönetimi gösterilmez.
 
 ## Bir ajan sizin adınıza ne yapabilir?
 
@@ -29,7 +32,7 @@ Hub uygulamalar arasında geçişi sağlar. [Tezgâh](../platform/tezgah.md) aç
 
 Satış asistanı ürün fiyatlarını okuyabilir ve teklif metni önerebilir. Müşteriye göndermek için onayınızı bekler. Satış fiyatını değiştirme yetkisi yoktur.
 
-Hub’dan ajan yetkilerini açarak hangi şirket, şube ve uygulamada hangi işlemlere izin verildiğini görürsünüz. Yönetme yetkiniz varsa kapsamı daraltabilir, onay koşullarını düzenleyebilir veya izni kaldırabilirsiniz. Bu kuralları Rebirth platformu her işlemde uygular.
+Hub’dan **Yönetim Merkezi → Yapay zekâ ve Ajanlar** bölümüne geçersiniz. Yetkiniz kapsamında şirket ajanının çalışabileceği şubeleri ve uygulamaları seçer, onay koşullarını değiştirir veya izni kaldırırsınız. Kendi adınıza verdiğiniz kişisel izinlere ise Rebirth Hesabı üzerinden ulaşırsınız. Bu kuralları Rebirth platformu her işlemde uygular.
 
 ---
 

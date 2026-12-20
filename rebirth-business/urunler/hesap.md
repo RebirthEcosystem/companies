@@ -6,6 +6,14 @@
 
 Rebirth Hesabı, Rebirth uygulamalarında kullandığınız ortak kimliğinizdir. Bir şirket kurmadan veya bir şirkete katılmadan [AI Mail](ai-mail.md), [AI Contacts](ai-contacts.md) ve [AI Drive](ai-drive.md) ile başlayabilirsiniz. Daha sonra bir şirket sizi davet ettiğinde aynı kişisel hesapla ekibe katılabilirsiniz.
 
+## Avatarınızdan kendi hesabınıza
+
+Avatar menüsünden **Rebirth Hesabı**’nı açtığınızda Rebirth Bulutu’ndaki kişisel panelinize ulaşırsınız. Profilinizi, güvenliğinizi, cihazlarınızı ve kişisel izinlerinizi yönetir, davetlerinizi ve şirket üyeliklerinizi görürsünüz. Kapalı ağda yerel hesap işlemleri kendi düğümünüzde kalır.
+
+<img src="gorseller/yonetim-hesap.svg" width="720" alt="Derya Mobilya A.Ş.’de satış temsilcisi. Yönetim Merkezi bağlantısı yalnızca kullanıcı yöneticisi olduğu Kuzey Yazılım’da görünüyor.">
+
+Derya, **Şirketlerim** bölümünden Mobilya A.Ş.’nin satış ekranına geçebilir. Kuzey Yazılım’da kullanıcı yöneticisi olduğu için o şirketin [Yönetim Merkezi](yonetim.md) bağlantısını da görür. Ekibine bir kullanıcı eklemek veya bir rolü değiştirmek için bu bağlantıyla şirket panelini açar.
+
 ## Hesap ve üyelik nasıl çalışır?
 
 **Her şirket kullanıcısının bir Rebirth Hesabı olmalıdır. Bir Rebirth Hesabının ise herhangi bir şirkete üye olması gerekmez.** Bir hesap tek bir şirkete veya birden fazla şirkete bağlanabilir. Kapalı ağda kimlik görevini o düğümdeki yerel hesap üstlenir.

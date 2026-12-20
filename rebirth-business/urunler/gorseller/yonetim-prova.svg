@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="449" viewBox="0 0 760 449" font-family="Inter, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="449" rx="20" fill="#1c1c1f" stroke="none"/>
+<g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M15 6a9 9 0 0 0-9 9V3"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/></g>
+<text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Değişiklik provası</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Organizasyon    /    Mobilya A.Ş.</text>
+<path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="28" y="107" font-size="21" font-weight="700" fill="#fafafa" text-anchor="start">Muhasebe birimini Finans altına taşı</text>
+<rect x="24" y="131" width="347" height="110" rx="10" fill="#28282d" stroke="none"/>
+<text x="41" y="158" font-size="14" font-weight="700" fill="#bbbdc6" text-anchor="start">Şu anda</text>
+<text x="41" y="188" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Genel Müdürlük</text>
+<path d="M51 199v18h19" fill="none" stroke="#bbbdc6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="81" y="223" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Muhasebe</text>
+<rect x="388" y="131" width="347" height="110" rx="10" fill="#28282d" stroke="none"/>
+<text x="405" y="158" font-size="14" font-weight="700" fill="#8be0be" text-anchor="start">Taşınırsa</text>
+<text x="405" y="188" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Finans</text>
+<path d="M415 199v18h19" fill="none" stroke="#bbbdc6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="445" y="223" font-size="16" font-weight="400" fill="#8be0be" text-anchor="start">Muhasebe</text>
+<rect x="24" y="258" width="711" height="93" rx="10" fill="#393026" stroke="none"/>
+<g transform="translate(41 277) scale(0.875)" fill="none" stroke="#ffce86" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></g>
+<text x="76" y="294" font-size="17" font-weight="700" fill="#ffce86" text-anchor="start">Selin Aras ödeme hazırlama yetkisi kazanacak.</text>
+<text x="76" y="327" font-size="15" font-weight="400" fill="#fafafa" text-anchor="start">Kaynak   ·   Finans birimine bağlı rol</text>
+<text x="30" y="408" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Henüz değişiklik yapılmadı.</text>
+<rect x="508" y="386" width="218" height="30" rx="15" fill="#303036" stroke="none"/>
+<text x="617.0" y="406" font-size="14" font-weight="700" fill="#8be0be" text-anchor="middle">Atamaları incele</text></svg>

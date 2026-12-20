@@ -39,6 +39,16 @@ Satıştan satın almaya, finansa veya stoğa geçtiğinizde işlemler değişir
 
 **Bekleyenler**, İşlerim kuyruğunun o alana ait bölümünü gösterir. Aynı onayı iki yerde de görürsünüz ve bir kez sonuçlandırırsınız.
 
+## Yetki uyarısından incelemeye
+
+Deniz, T-826 teklifinde iskonto talep edebilir. Onay vermeye çalıştığında ERP bu işlemin neden durduğunu açıklar. Deniz’in kullanıcı yönetimi yetkisi yoksa ekranda yönetim bağlantısı görünmez.
+
+<img src="../urunler/gorseller/yonetim-gecis.svg" width="720" alt="Yetkili yönetici ERP’deki T-826 uyarısından Erişim Gezgini’ne geçer. Şirket ve yetki açılışta yeniden kontrol edilir.">
+
+Yetkili yönetici aynı uyarıda **Yönetim Merkezi’nde aç** seçeneğini kullanır. [Erişim Gezgini](../urunler/yonetim.md#erişim-gezgini) şirketi ve yöneticinin yetkisini yeniden doğrular, ardından Deniz’in Antalya şubesindeki iskonto onay yetkisini gösterir. Kullanıcıyı veya belgeyi yeniden aramak gerekmez.
+
+Rol ve izin değişiklikleri yalnızca Yönetim Merkezi’nde yapılır. Yönetici Tezgâh’a döndüğünde açık teklif kendi şirketinde, kaldığı yerde durur.
+
 ## Kendi düzeninizi kurun
 
 Sık kullandığınız işlemleri favorilere alın, ihtiyaç duymadıklarınızı panelden kaldırın. Satış kokpitinde günlük satışları ve bekleyen teklifleri öne çıkarın. Yoğun veri girişinde kokpiti gizleyerek alanı belgelere bırakın. Günün tamamını görmek istediğinizde [Hub](../urunler/hub.md) üzerinden [Home](../urunler/home.md) sayfanıza geçin.

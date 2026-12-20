@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="463" viewBox="0 0 760 463" font-family="Inter, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="463" rx="20" fill="#1c1c1f" stroke="none"/>
+<g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M10 12h4"/><path d="M10 8h4"/><path d="M14 21v-3a2 2 0 0 0-4 0v3"/><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"/><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/></g>
+<text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Rebirth Yönetim Merkezi</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Mobilya A.Ş.   /   Antalya</text>
+<path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="16" y="78" width="230" height="39" rx="10" fill="#203b32" stroke="none"/>
+<g transform="translate(28 89) scale(0.7916666666666666)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></g>
+<text x="59" y="106" font-size="15" font-weight="700" fill="#8be0be" text-anchor="start">Genel bakış</text>
+<g transform="translate(28 134) scale(0.7916666666666666)" fill="none" stroke="#bbbdc6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></g>
+<text x="59" y="151" font-size="15" font-weight="400" fill="#fafafa" text-anchor="start">Organizasyon</text>
+<g transform="translate(28 179) scale(0.7916666666666666)" fill="none" stroke="#bbbdc6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><path d="M16 3.128a4 4 0 0 1 0 7.744"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/></g>
+<text x="59" y="196" font-size="15" font-weight="400" fill="#fafafa" text-anchor="start">Kullanıcılar ve Yetkiler</text>
+<g transform="translate(28 224) scale(0.7916666666666666)" fill="none" stroke="#bbbdc6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><polyline points="3.29 7 12 12 20.71 7"/><path d="m7.5 4.27 9 5.15"/></g>
+<text x="59" y="241" font-size="15" font-weight="400" fill="#fafafa" text-anchor="start">Uygulamalar</text>
+<g transform="translate(28 269) scale(0.7916666666666666)" fill="none" stroke="#bbbdc6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></g>
+<text x="59" y="286" font-size="15" font-weight="400" fill="#fafafa" text-anchor="start">Güvenlik</text>
+<g transform="translate(28 314) scale(0.7916666666666666)" fill="none" stroke="#bbbdc6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></g>
+<text x="59" y="331" font-size="15" font-weight="400" fill="#fafafa" text-anchor="start">Ajanlar</text>
+<g transform="translate(28 359) scale(0.7916666666666666)" fill="none" stroke="#bbbdc6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M9 17H7A5 5 0 0 1 7 7h2"/><path d="M15 7h2a5 5 0 1 1 0 10h-2"/><line x1="8" x2="16" y1="12" y2="12"/></g>
+<text x="59" y="376" font-size="15" font-weight="400" fill="#fafafa" text-anchor="start">Bağlantılar</text>
+<g transform="translate(28 404) scale(0.7916666666666666)" fill="none" stroke="#bbbdc6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></g>
+<text x="59" y="421" font-size="15" font-weight="400" fill="#fafafa" text-anchor="start">Denetim</text>
+<path d="M254 83V437" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="277" y="107" font-size="19" font-weight="700" fill="#fafafa" text-anchor="start">ERP kullanıcı hakları</text>
+<text x="726" y="107" font-size="19" font-weight="700" fill="#8be0be" text-anchor="end">17 / 20</text>
+<rect x="277.0" y="129" width="18" height="16" rx="3" fill="#8be0be" stroke="none"/>
+<rect x="299.6" y="129" width="18" height="16" rx="3" fill="#8be0be" stroke="none"/>
+<rect x="322.2" y="129" width="18" height="16" rx="3" fill="#8be0be" stroke="none"/>
+<rect x="344.8" y="129" width="18" height="16" rx="3" fill="#8be0be" stroke="none"/>
+<rect x="367.4" y="129" width="18" height="16" rx="3" fill="#8be0be" stroke="none"/>
+<rect x="390.0" y="129" width="18" height="16" rx="3" fill="#8be0be" stroke="none"/>
+<rect x="412.6" y="129" width="18" height="16" rx="3" fill="#8be0be" stroke="none"/>
+<rect x="435.20000000000005" y="129" width="18" height="16" rx="3" fill="#8be0be" stroke="none"/>
+<rect x="457.8" y="129" width="18" height="16" rx="3" fill="#8be0be" stroke="none"/>
+<rect x="480.4" y="129" width="18" height="16" rx="3" fill="#8be0be" stroke="none"/>
+<rect x="503.0" y="129" width="18" height="16" rx="3" fill="#8be0be" stroke="none"/>
+<rect x="525.6" y="129" width="18" height="16" rx="3" fill="#8be0be" stroke="none"/>
+<rect x="548.2" y="129" width="18" height="16" rx="3" fill="#8be0be" stroke="none"/>
+<rect x="570.8" y="129" width="18" height="16" rx="3" fill="#8be0be" stroke="none"/>
+<rect x="593.4000000000001" y="129" width="18" height="16" rx="3" fill="#8be0be" stroke="none"/>
+<rect x="616.0" y="129" width="18" height="16" rx="3" fill="#8be0be" stroke="none"/>
+<rect x="638.6" y="129" width="18" height="16" rx="3" fill="#8be0be" stroke="none"/>
+<rect x="661.2" y="129" width="18" height="16" rx="3" fill="#404045" stroke="none"/>
+<rect x="683.8" y="129" width="18" height="16" rx="3" fill="#404045" stroke="none"/>
+<rect x="706.4000000000001" y="129" width="18" height="16" rx="3" fill="#404045" stroke="none"/>
+<text x="277" y="175" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">3 kullanıcı daha atanabilir</text>
+<rect x="275" y="195" width="457" height="78" rx="10" fill="#28282d" stroke="none"/>
+<rect x="289" y="211" width="46" height="46" rx="10" fill="#343439" stroke="none"/>
+<g transform="translate(300 222) scale(1.0)" fill="none" stroke="#a5caff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" x2="19" y1="8" y2="14"/><line x1="22" x2="16" y1="11" y2="11"/></g>
+<text x="351" y="228" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">2 davet bekliyor</text>
+<text x="351" y="253" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">Satış ekibi   /   Antalya</text>
+<g transform="translate(690 223) scale(0.875)" fill="none" stroke="#a5caff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m9 18 6-6-6-6"/></g>
+<rect x="275" y="280" width="457" height="78" rx="10" fill="#28282d" stroke="none"/>
+<rect x="289" y="296" width="46" height="46" rx="10" fill="#343439" stroke="none"/>
+<g transform="translate(300 307) scale(1.0)" fill="none" stroke="#ffce86" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></g>
+<text x="351" y="313" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">1 vekâlet sona eriyor</text>
+<text x="351" y="338" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">Finans   /   24 Aralık</text>
+<g transform="translate(690 308) scale(0.875)" fill="none" stroke="#ffce86" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m9 18 6-6-6-6"/></g>
+<rect x="275" y="365" width="457" height="78" rx="10" fill="#28282d" stroke="none"/>
+<rect x="289" y="381" width="46" height="46" rx="10" fill="#343439" stroke="none"/>
+<g transform="translate(300 392) scale(1.0)" fill="none" stroke="#cfb1ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></g>
+<text x="351" y="398" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Erişim incelemesi</text>
+<text x="351" y="423" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">T-826   /   İskonto onayı</text>
+<g transform="translate(690 393) scale(0.875)" fill="none" stroke="#cfb1ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m9 18 6-6-6-6"/></g></svg>

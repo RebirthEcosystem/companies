@@ -6,7 +6,7 @@
 
 **[Çıktı Merkezi](../urunler/cikti.md)** — Tüm uygulamalarda belge, rapor ve etiket tasarımını, önizlemeyi, baskıyı ve PDF üretimini bir araya getirir.
 
-**Yönetim** — Kişileri, erişimleri ve organizasyonu yöneticinin düzenlediği ekranlardır.
+**Yönetim** — Şirket yapısını, üyelikleri ve erişim kurallarını uygulamalara sunar. Yöneticiler bu hizmetleri [Yönetim Merkezi](../urunler/yonetim.md) üzerinden kullanır.
 
 **Yapılandırma** — Numara serileri, tanım tabloları, parametreler ve politikaları tutar.
 

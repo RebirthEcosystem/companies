@@ -1,0 +1,78 @@
+# Rebirth Yönetim Merkezi
+
+**Hangi şirkette, kim, nerede, hangi işlemi yapabilir?**
+
+20 Aralık 2026 · [Rebirth Business](../README.md) · [Ortak çalışma deneyimi](../platform/deneyim.md)
+
+Rebirth Yönetim Merkezi, şirketinizin organizasyonunu, uygulamalarını ve erişim kurallarını tek panelde yönetmenizi sağlar. Şirket sahibi, BT yöneticisi ve görev verdiğiniz yöneticiler aynı paneli kendi yetkileriyle kullanır. Örneğin bir şube yöneticisi ekibine kullanıcı ekleyebilirken şirketin güvenlik politikalarını yalnızca bu konuda yetkili yönetici değiştirebilir.
+
+Merkezi doğrudan kendi adresinden veya [Hub](hub.md) üzerinden açabilirsiniz. ERP kullanmanız ya da ayrıca Yönetim Merkezi lisansı satın almanız gerekmez. Birden fazla şirket yönetiyorsanız önce hangi şirket adına işlem yapacağınızı seçersiniz.
+
+<img src="gorseller/yonetim-genel.svg" width="720" alt="Mobilya A.Ş. genel bakışında 20 ERP hakkından 17’si atanmış. İki davet, süresi dolacak bir vekâlet ve T-826 için erişim incelemesi görünüyor.">
+
+**Genel bakış** bekleyen davetleri, süresi dolan vekâletleri, boş kullanıcı haklarını ve inceleme gerektiren erişimleri bir araya getirir. Yönetici, uyarıyı açarak doğrudan ilgili kişiye veya kurala ulaşır.
+
+## Organizasyon
+
+Mobilya A.Ş. perakende ve toptan satış yapıyor. Antalya şubesi iki işletmeye de hizmet veriyor. Şubeyi bir kez tanımlayıp her iki işletmeyle ilişkilendirirsiniz. Ana depo ile showroom aynı şubeye bağlı kalsa da depo sorumlusunun ve satış ekibinin çalışma alanları farklı olabilir.
+
+<img src="gorseller/yonetim-organizasyon.svg" width="720" alt="Perakende ve toptan satış işletmeleri aynı Antalya şubesini kullanıyor. Ana depo ile showroom bu şubeye bağlı.">
+
+Şirketin işletmelerini, şubelerini, birimlerini, depolarını ve tesislerini aynı görünümde incelersiniz. Mali takvimi ve dönemleri tanımlar, bağlantısı eksik birimleri görürsünüz. Bir şubenin birden fazla işletmeye hizmet vermesi, çalışanlarına tüm işletmelerin kayıtlarını açmaz.
+
+## Kullanıcılar ve Yetkiler
+
+Bir çalışanı organizasyona kaydetmek, ona uygulama erişimi vermekten ayrı bir işlemdir. Örneğin üretim ekibindeki bir çalışan sisteme giriş yapmadan organizasyonda yer alabilir. Dışarıdan hizmet veren bir mali müşavir ise çalışan kadrosuna eklenmeden belirli bir dönem için yetkilendirilebilir.
+
+1. **Davet edin.** Kişinin [Rebirth Hesabı](hesap.md) ile şirket üyeliğini ilişkilendirin. Kapalı ağda düğümün yerel hesabını kullanın.
+2. **Uygulamayı atayın.** Şirketin sahip olduğu kullanıcı haklarından birini kişiye ayırın. Kapasite yetersizse ticari yetkili [Store](store.md) üzerinden ek hak alabilir.
+3. **Kapsamı belirleyin.** Grup ve rollerle hangi şubede, hangi kayıtlar üzerinde, hangi işlemlerin yapılabileceğini ve erişimin süresini belirleyin.
+4. **Sonucu kontrol edin.** Kişinin tüm atamaları birlikte değerlendirildiğinde hangi yetkileri kazanacağını inceleyin.
+
+### Erişim Gezgini
+
+Deniz, Antalya şubesinde T-826 teklifini hazırlıyor. İskonto talep edebiliyor ama onaylayamıyor. **Bu bir yetki eksikliği mi, yoksa şirketin istediği görev ayrımı mı?**
+
+<img src="gorseller/yonetim-erisim.svg" width="720" alt="Deniz’in teklif hazırlama hakkı Antalya Satış grubundan, iskonto talebi satış temsilcisi rolünden geliyor. İskontoyu Ece Kaya onaylayabiliyor.">
+
+Erişim Gezgini iki yönde çalışır. Kişiyi seçtiğinizde her iznin kaynağını ve engelin nedenini görürsünüz. İşlemi seçtiğinizde o kapsamda kimlerin yetkili olduğunu bulursunuz. Bu örnekte yönetici Deniz’in rolünü genişletmeden teklifin onay için Ece Kaya’ya gitmesi gerektiğini görür.
+
+[Tezgâh’ta yetki uyarısından incelemeye geçiş](../platform/tezgah.md#yetki-uyarısından-incelemeye)
+
+### Değişikliği uygulamadan önce etkisini görün
+
+Muhasebe birimini Finans altına taşıdığınızda Selin Aras, Finans’a bağlı bir rolden ödeme hazırlama yetkisi kazanacak. Prova, bu değişikliği kaydetmeden önce gösterir. Selin’in ödeme onaylama yetkisi değişmez.
+
+<img src="gorseller/yonetim-prova.svg" width="720" alt="Muhasebe birimini taşımadan önce Selin’in kazanacağı ödeme hazırlama yetkisi ve kaynak rol gösteriliyor.">
+
+Rol, grup veya birim değişikliğinde kazanılan ve kaybedilen izinleri karşılaştırırsınız. Geçici vekâletlerde kapsamı ve bitiş tarihini seçer, aynı kişide birleşmemesi gereken görevleri kontrol edersiniz.
+
+### Ayrılış ve iş devri
+
+Deniz şirketten ayrıldığında Mobilya A.Ş. erişimini kapatıp açık işlerini inceleyebilirsiniz. Üç satış teklifini ve bir müşteri talebini devralacak kişinin yetkilerini kontrol edersiniz. ERP devri doğruladığında teklifler tamamlanmış görünür. Destek Masası’ndan teyit gelene kadar müşteri talebi bekleyenler arasında kalır.
+
+<img src="gorseller/yonetim-devir.svg" width="720" alt="Ece Kaya’ya devredilen üç teklif ERP tarafından doğrulandı. Bir müşteri talebi için Destek Masası teyidi bekleniyor.">
+
+Kişisel hesap ve diğer şirketlerdeki üyelikler korunur. Şirketin doğrulanmış alan adında oluşturduğu yönetilen hesap ise şirketin denetiminde kalır.
+
+## Şirketin diğer yönetim alanları
+
+| Alan | Burada ne yaparsınız? |
+|---|---|
+| Uygulamalar | Şirkette etkin uygulamaları ve bunlara kimlerin eriştiğini incelersiniz. |
+| Lisanslar ve Abonelikler | Kullanıcı kapasitesini, atamaları ve yenileme tarihlerini izlersiniz. Satın alma ve yenileme için Store’a geçersiniz. |
+| Güvenlik | Şirketin doğrulama koşullarını, erişim risklerini ve yönetici erişimini kurtarma seçeneklerini kontrol edersiniz. |
+| Yapay zekâ ve Ajanlar | Hangi ajanın hangi şirket verisini okuyabileceğini, ne önerebileceğini ve hangi işlemler için onay isteyeceğini belirlersiniz. |
+| Bağlantılar | [Bağlantılarım](baglantilarim.md) üzerinden şirket hesaplarını, kullanım izinlerini ve bir bağlantıyı kaldırmanın etkisini incelersiniz. |
+| Yapılandırma | Şirketin ortak tanımlarını, varsayılanlarını ve uygulamaların kullandığı politikaları düzenlersiniz. |
+| Denetim | Bir yetkiyi kimin, ne zaman ve hangi kapsamda değiştirdiğini izlersiniz. |
+
+## Yönetimin sınırları
+
+Kendi profilinizi, cihazlarınızı ve kişisel izinlerinizi **Rebirth Hesabı** üzerinden yönetirsiniz. **Yönetim Merkezi** yalnızca seçili şirkete ait yönetim işlemlerini açar. Kullanıcı yönetebilmek, şirketin faturalarını veya destek yazışmalarını okuma hakkı vermez.
+
+Yedekleme, güncelleme ve teknik kurtarma işlemleri düğüm yönetiminde yürütülür. KontrolSoft’un sözleşme ve lisansları yönettiği Master Lisans Paneli de ayrı çalışır. Ticari yönetim yetkisi müşterinin şirket verilerine erişim sağlamaz.
+
+---
+
+[Rebirth Hesabı](hesap.md) · [Hub](hub.md) · [Tezgâh](../platform/tezgah.md) · [Store](store.md) · [Ortak hizmetler](../platform/hizmetler.md)
