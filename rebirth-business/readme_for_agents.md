@@ -1,0 +1,62 @@
+# Rebirth Business kataloğunda çalışan ajanlar için rehber
+
+20 Aralık 2026 · [Katalog dizini](README.md) · [Ürün tanıtımından brief’e](rehber.md)
+
+**Companies, Rebirth’ün ne olduğunu ve ürünlerini nasıl tasarladığımızı hatırlamak ve anlatmak için var. Atlas’ın yerini almaz.** Burada önceliğimiz her gün en son geliştirmeyi yansıtmak değil, Rebirth’ü doğru tarif etmektir.
+
+## Bu depoyu neden açtık?
+
+Bir ürünü aylarca konuşup adını, amacını, diğer ürünlerle ilişkisini ve en değerli kullanım örneklerini birlikte geliştiriyoruz. Zaman geçince bu kararlar farklı sohbetlere, görsellere ve teknik belgelere dağılıyor. Yeni bir asistanın belleğinde kalan tek bir örnek, ürünün tamamı sanılabiliyor.
+
+Aylar sonra “Meridian’ı nasıl düşünmüştük?” diye sorduğumuzda eski sohbetleri baştan taramak zorunda kalmayalım. [Meridian sayfasını](urunler/meridian.md) açıp ürünü bir başkasına anlatabilelim. Aynı sayfayı bir araştırmacıya verdiğimizde de hangi kullanıcı deneyimini araştırmasını istediğimizi anlayabilsin.
+
+Bu nedenle geçmiş konuşmalar araştırma kaynağımızdır. Kataloğa fikrin nasıl doğduğunun hikâyesini değil, birlikte olgunlaştırdığımız ve ürün sahibinin onayladığı son hâlini yazarız.
+
+## Hangi soru için nereye bakılır?
+
+| Soru | Başlangıç noktası |
+|---|---|
+| Rebirth nedir? Bu ürün kimin hangi işini çözer? Diğer ürünlerle nasıl çalışır? | Companies’teki [genel tanıtım](README.md), [ürünler](urunler/) ve [platform](platform/) sayfaları |
+| Bu deneyimi neden böyle tasarladık? Sonradan hangi fikri değiştirdik? | Ürün sahibinin açıklamaları, eski sohbetler, paylaşılan Markdown dosyaları ve karar kayıtları |
+| Bugün ne geliştirildi, ne doğrulandı, hangi karar hâlâ açık? | Atlas’taki ilgili kayıtlar ve dayandıkları Engineering, Design Lab, uygulama ve kabul kanıtları |
+| Bu fikirden nasıl geliştirme işi çıkarılır? | Companies’teki ürün tanımını girdi olarak al, güncel Atlas ve Engineering kayıtlarıyla karşılaştır, [brief rehberini](rehber.md) kullan. |
+
+**Katalogda ürün çalışıyormuş gibi anlatılır.** Bu yazım tercihi hedeflenen deneyimi somutlaştırır. Bir cümlenin geniş zamanda yazılması özelliğin bugün üretimde olduğunu, testten geçtiğini, satışa açıldığını veya belirli bir lisans paketine dahil olduğunu kanıtlamaz. Güncel teslim durumu sorulduğunda ilgili kanıtları kontrol et.
+
+## Şimdi nasıl çalışıyoruz?
+
+İlk turda Rebirth Business’ı her ürünü ve platform konusunu ayrı ayrı ele alarak toparlıyoruz. Yeni bir sohbete geçtiğinde aşağıdaki sırayı izle.
+
+1. **Önce mevcut sayfayı ve komşu ürünleri oku.** Ürünün ekosistemdeki yerini, daha önce onaylanmış ayrımları ve kullanılan örnekleri anla. Son istekte hangi aşamada kalındığını kontrol et.
+2. **Fikrin izini sür.** Erişebildiğin belleği, ilgili sohbet geçmişlerini ve proje kayıtlarını tara. İlk fikri bulunca durma. İlgili konuşmayı baştan sona incele, sonraki düzeltmeleri ve vazgeçilen seçenekleri ayır. Eksikleri paylaşılan MD dosyaları, özetler, notlar ve görsel kaynaklarıyla tamamla. Erişemediğin kaynağı okumuş gibi davranma.
+3. **Son olarak güncel Atlas’la karşılaştır.** Ürün orada gelişmiş de olabilir, ilk amacından uzaklaşmış da olabilir. Eski bir örneği, yeni bir prototipi veya bir asistanın önerisini tek başına kesin karar sayma. Claude, GPT ve diğer asistanların değerlendirmelerini aynı ölçütlerle incele. İtirazı kaynakla doğrula, haklıysa al, katılmıyorsan nedenini açıkla.
+4. **Yazmadan önce tek paragrafta mutabakat sağla.** Ürünün özünü, bulduğun sapmaları ve sonucu değiştirecek soruları ürün sahibine anlat. Netleşmeyen noktaları açıkça **belirsiz** diye işaretle. Ürün sahibi “Evet, doğru şeyi bulmuşuz” anlamında açık onay vermeden katalog metnini hazırlama ve GitHub’a yazma. Aynı kapsam için verilmiş açık onayı tekrar isteme.
+5. **Onaydan sonra Companies’e işle.** Metni ve SVG’leri birlikte hazırla. İlgili sayfaları, bağlantıları ve görselleri tutarlılık açısından kontrol et. Görselleri görüntüle, bağlantıları denetle ve yayımlanan değişiklikleri doğrula. Tamamlananlarla açık kalanları ayrı bildir.
+
+Bu turda Atlas’ı karşılaştırma için oku. **Companies için verilen düzenleme onayı Atlas’ı, Engineering’i, Design Lab’i veya uygulama kodunu değiştirme yetkisi vermez.**
+
+## Karşılaştırırken hangi sınırları koruyoruz?
+
+- **Bağımsızlık.** Bir ürünün başka bir iş uygulaması olmadan kullanılabilmesi, ayrı lisanslanması ve kendi deneyimine sahip olması üç ayrı konudur. Birinden diğerini çıkarma. Örneğin Destek Masası’nın ERP ile çalışabilmesi ERP satın almayı zorunlu kılmaz.
+- **Katmanlar.** Çekirdeğin uyguladığı kuralı, ortak hizmeti, kullanıcının o hizmete ulaştığı ekranı ve iş uygulamasını ayır. Örneğin Hub uygulamaları açar. Şirket seçimi etkin kapsam alanından veya hesap menüsünden yapılır. Kullanıcı ve rol düzenlemeleri Yönetim Merkezi’nde yürütülür.
+- **Şirket ve yetki sınırları.** Çok şirketli görüntüleme, tek şirketli işlem. Ortak kutuda birkaç şirketin talepleri görülebilir. Bir talebe yalnızca ilgili şirketin yetkili hesabından yanıt verilir. Görmek, işlem yapma yetkisi vermez. Aynı ilke ajanlar ve arka plan işleri için de geçerlidir.
+- **Ürünün özü.** Bir uygulamanın en iyi örneği bile bütün kapsamını tarif etmeyebilir. Örneğin destek talebini yönlendirmek Otomasyon’un kullanım alanlarından biridir. Talebin hizmet süresini ve çözümünü Destek Masası yönetir.
+
+## Sayfa nasıl okunmalı?
+
+İlk paragrafı okuyan biri ürünü başkasına tarif edebilmeli. Devamında gerçekçi bir örnek üzerinden ne yapacağını, ne göreceğini ve işin nasıl sonuçlanacağını anlamalı. Kullanıcıya hitap et, geniş zaman kullan, bilgi tarihini yaz. Teknik bir ayrıntıyı ancak deneyimi veya önemli bir sınırı açıklıyorsa ekle.
+
+> **Örnek anlatım**  
+> Dört şirketin taleplerini aynı kutuda görürsünüz. Mobilya A.Ş.’ye gelen talebi açtığınızda yanıtın hangi hattan gideceğini görür, müşteriye o şirket adına dönersiniz.
+
+Sohbet dökümlerini, asistan tartışmalarını, geliştirme takvimini ve açık karar listesini ürün anlatımına taşıma. Örnek fiyatları, miktarları ve paketleri kesin ticari taahhüt gibi sunma.
+
+Görseli ilgili açıklamanın yanına yerleştir. Mevcut kaynakları kontrol et, onaylanan deneyimi anlatan SVG’yi yeniden üret ve Markdown’a göm. Tarzı göstermek için gönderilen ekran görüntülerini doğrudan kullanma. Aynı içeriği PDF olarak tekrar üretmek gerekmez. PDF yalnızca ayrıca istendiğinde hazırlanır.
+
+## İlk tur bitince ve sonrasında
+
+**Önce katalog tamamlanacak.** Ardından ürün sahibiyle ayrı bir Atlas incelemesine geçeceğiz. Onaylanan ürün tanımlarını Atlas’taki kararlar ve dayanaklarıyla karşılaştıracağız. Eksik, hatalı veya ürünün amacından sapmış kayıtları belirleyip doğruladığımız hataları Atlas’ın kendi çalışma düzeni içinde düzelteceğiz. Gerçek bir ürün değişikliğini eski vizyona döndürmeden önce farkın nedenini araştıracağız.
+
+**Sonrasında bakım manuel olacak.** Atlas üzerinden geliştirme sürerken iş yoğunluğuna göre 3–5 günde bir veya haftada bir son incelemeden bu yana değişen konulara bakacağız. Ürünün amacı, kapsamı, kullanım biçimi ya da başka ürünlerle ilişkisi değiştiyse ilgili Companies metinlerini ve SVG’lerini birlikte güncelleyeceğiz. Yalnızca teknik uygulama değiştiyse katalog tarihini yenilemek gerekmez. Bu aralık bir çalışma alışkanlığıdır. Otomatik eşitleme veya zamanlanmış görev kurulması talimatı değildir.
+
+**Başarı ölçütümüz** aylar sonra yeni bir insanın ya da asistanın bu depoyu açıp Rebirth’ü doğru anlatabilmesi ve bir sonraki ürün çalışmasına kaldığımız yerden devam edebilmesidir.
