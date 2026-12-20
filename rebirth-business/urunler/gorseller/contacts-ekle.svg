@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="315" viewBox="0 0 800 315" role="img" font-family="DejaVu Sans, sans-serif"><title>“Ahmet tesisatçı Antalya 0555 …”</title>
+<rect x="0" y="0" width="800" height="315" rx="18" fill="#15191f"/>
+<rect x="25" y="23" width="8" height="16" rx="3" fill="#86e3c4"/>
+<text x="44" y="36" font-size="14" font-weight="700" fill="#86e3c4" text-anchor="start">Hızlı kayıt   /   Antalya</text>
+<text x="775" y="36" font-size="13" font-weight="400" fill="#c0cbd8" text-anchor="end">Temsili örnek</text>
+<text x="25" y="76" font-size="25" font-weight="700" fill="#f7fafc" text-anchor="start">“Ahmet tesisatçı Antalya 0555 …”</text>
+<rect x="24" y="97" width="304" height="155" rx="12" fill="#212832"/>
+<text x="40" y="126" font-size="17" font-weight="700" fill="#86e3c4" text-anchor="start">Önizleme</text>
+<text x="40" y="159" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">Ahmet   ·   Tesisatçı</text>
+<text x="40" y="185" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Antalya   ·   0555 …</text>
+<text x="40" y="211" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Kişisel rehber</text>
+<text x="357" y="182" font-size="25" font-weight="700" fill="#86e3c4" text-anchor="middle">→</text>
+<rect x="385" y="97" width="390" height="155" rx="12" fill="#212832"/>
+<text x="401" y="126" font-size="17" font-weight="700" fill="#ffcd82" text-anchor="start">Benzer ad bulundu</text>
+<text x="401" y="159" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">Ahmet Kaya   ·   Elektrikçi</text>
+<text x="401" y="185" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Numara farklı. Aynı kişi mi?</text>
+<text x="401" y="211" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Yeni kişi oluştur   /   Karşılaştır</text>
+<text x="26" y="294" font-size="16" font-weight="700" fill="#86e3c4" text-anchor="start">Soyadı boş kalır. Kaydı ve hedef rehberi siz seçersiniz.</text>
+</svg>

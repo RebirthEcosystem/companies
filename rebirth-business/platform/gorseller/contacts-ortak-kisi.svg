@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="373" viewBox="0 0 800 373" role="img" font-family="DejaVu Sans, sans-serif"><title>Bir muhatap, üç farklı iş kaydı</title>
+<rect x="0" y="0" width="800" height="373" rx="18" fill="#15191f"/>
+<rect x="25" y="23" width="8" height="16" rx="3" fill="#86e3c4"/>
+<text x="44" y="36" font-size="14" font-weight="700" fill="#86e3c4" text-anchor="start">Katman 2   /   Kişi ve Kuruluş Hizmeti</text>
+<text x="775" y="36" font-size="13" font-weight="400" fill="#c0cbd8" text-anchor="end">Temsili örnek</text>
+<text x="25" y="76" font-size="25" font-weight="700" fill="#f7fafc" text-anchor="start">Bir muhatap, üç farklı iş kaydı</text>
+<rect x="130" y="99" width="540" height="62" rx="12" fill="#303a48"/>
+<text x="400" y="137" font-size="19" font-weight="700" fill="#86e3c4" text-anchor="middle">Selin Akın   ·   Atlas Yapı   ·   Satın alma</text>
+<rect x="399" y="161" width="2" height="24" rx="12" fill="#425063"/>
+<rect x="145" y="184" width="510" height="2" rx="12" fill="#425063"/>
+<rect x="144" y="185" width="2" height="27" rx="12" fill="#425063"/>
+<circle cx="145" cy="210" r="6" fill="#86e3c4"/>
+<rect x="24" y="214" width="242" height="116" rx="12" fill="#212832"/>
+<text x="40" y="243" font-size="17" font-weight="700" fill="#86e3c4" text-anchor="start">ERP</text>
+<text x="40" y="276" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">Atlas Yapı carisi</text>
+<text x="40" y="302" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Teklif alıcısı</text>
+<rect x="398" y="185" width="2" height="27" rx="12" fill="#425063"/>
+<circle cx="399" cy="210" r="6" fill="#86e3c4"/>
+<rect x="278" y="214" width="242" height="116" rx="12" fill="#212832"/>
+<text x="294" y="243" font-size="17" font-weight="700" fill="#91caff" text-anchor="start">CRM</text>
+<text x="294" y="276" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">Numune fırsatı</text>
+<text x="294" y="302" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Karar veren</text>
+<rect x="652" y="185" width="2" height="27" rx="12" fill="#425063"/>
+<circle cx="653" cy="210" r="6" fill="#86e3c4"/>
+<rect x="532" y="214" width="242" height="116" rx="12" fill="#212832"/>
+<text x="548" y="243" font-size="17" font-weight="700" fill="#cfafff" text-anchor="start">Destek Masası</text>
+<text x="548" y="276" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">Adres düzeltme</text>
+<text x="548" y="302" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Talebi açan</text>
+<text x="26" y="352" font-size="16" font-weight="700" fill="#86e3c4" text-anchor="start">Kişi bağlantısı ortak. Her kaydın yetkisini kendi uygulaması denetler.</text>
+</svg>

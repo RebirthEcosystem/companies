@@ -20,6 +20,10 @@ Kullanıcı teklif satırında ürün rehberini açar, varyantı seçer ve doğr
 
 Satın alma, stok, satış, finans ve muhasebe aynı ticari temelde ilerler. Bayi portalı, mağaza, üretim ve e-ticaret bu temelden yararlanır. Yetkili yöneticiler şirketlerin sonuçlarını salt okunur grup raporunda karşılaştırabilir. Üst çubukta [çalışma şirketinizi](../platform/sirket-yapisi-ve-calisma-baglami.md), şubeyi ve mali dönemi görürsünüz. Menüden **Yeni fatura** dediğinizde formda çalışma şirketiniz açıkça gösterilir.
 
+## Teklifi kime gönderirsiniz?
+
+Cari kartta [Kişi ve Kuruluş Hizmeti](../platform/kisi-ve-kurulus.md) üzerinden güncel satın alma sorumlusunu seçersiniz. Muhatap değiştiğinde önceki teklif ve bakiyeler ait oldukları caride kalır. [AI Contacts](ai-contacts.md) kullanıyorsanız son görüşmede verdiğiniz sözü de inceleyebilirsiniz.
+
 ## E-postadan satış siparişine
 
 [AI Mail’den](ai-mail.md#gelen-e-postadan-iş-kaydına) gelen 40 adet M2 sandalye talebini kaynak iletiyle yan yana inceleyin. ERP’de müşteri, ürün, fiyat ve teslim koşullarını doğrulayıp yetkinizle siparişi kesinleştirin. Müşterinin istediği tarih taslakta kalır, kendiliğinden teslim taahhüdüne dönüşmez.

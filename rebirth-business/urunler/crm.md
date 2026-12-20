@@ -10,4 +10,6 @@ Bir aday fiyat ister. İlk konuşmadan teklife ve sonuçlanan satışa kadar ned
 
 [AI Mail’deki teklif isteğini](ai-mail.md#gelen-e-postadan-iş-kaydına) satış fırsatı taslağına taşıyın. Kaynak yazışmayı, müşteriyi ve fırsatın ait olduğu şirketi kontrol edin. Fırsatı yetkili satış sorumlusu CRM’de kesinleştirir.
 
+Fırsattaki karar vereni [Kişi ve Kuruluş Hizmeti](../platform/kisi-ve-kurulus.md) üzerinden seçersiniz. [AI Contacts](ai-contacts.md) ile sizi kimin tanıştırdığını ve sıradaki görüşmeye hangi sözle gittiğinizi hatırlarsınız. Özel rehber notlarınız satış ekibine açılmaz.
+
 [Ürün haritası](../README.md)

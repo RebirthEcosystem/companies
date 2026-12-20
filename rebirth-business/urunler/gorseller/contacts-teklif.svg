@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="352" viewBox="0 0 800 352" role="img" font-family="DejaVu Sans, sans-serif"><title>Üç tedarikçiden aynı koşullarda fiyat iste</title>
+<rect x="0" y="0" width="800" height="352" rx="18" fill="#15191f"/>
+<rect x="25" y="23" width="8" height="16" rx="3" fill="#86e3c4"/>
+<text x="44" y="36" font-size="14" font-weight="700" fill="#86e3c4" text-anchor="start">Görev devri   /   RIV7</text>
+<text x="775" y="36" font-size="13" font-weight="400" fill="#c0cbd8" text-anchor="end">Temsili örnek</text>
+<text x="25" y="76" font-size="25" font-weight="700" fill="#f7fafc" text-anchor="start">Üç tedarikçiden aynı koşullarda fiyat iste</text>
+<text x="25" y="115" font-size="17" font-weight="400" fill="#c0cbd8" text-anchor="start">100 m kablo   ·   Nakliye dahil   ·   Cuma teslim   ·   Sipariş yetkisi yok</text>
+<rect x="24" y="141" width="242" height="146" rx="12" fill="#212832"/>
+<text x="39" y="172" font-size="16" font-weight="700" fill="#86e3c4" text-anchor="start">Tedarikçi A</text>
+<text x="39" y="217" font-size="24" font-weight="700" fill="#f7fafc" text-anchor="start">8.400 TL</text>
+<text x="39" y="259" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Cuma teyitli</text>
+<rect x="278" y="141" width="242" height="146" rx="12" fill="#212832"/>
+<text x="293" y="172" font-size="16" font-weight="700" fill="#ffcd82" text-anchor="start">Tedarikçi B</text>
+<text x="293" y="217" font-size="24" font-weight="700" fill="#f7fafc" text-anchor="start">7.950 TL</text>
+<text x="293" y="259" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Nakliye belirsiz</text>
+<rect x="532" y="141" width="242" height="146" rx="12" fill="#212832"/>
+<text x="547" y="172" font-size="16" font-weight="700" fill="#cfafff" text-anchor="start">Tedarikçi C</text>
+<text x="547" y="217" font-size="24" font-weight="700" fill="#f7fafc" text-anchor="start">“Bakarız”</text>
+<text x="547" y="259" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Yanıt eksik</text>
+<text x="26" y="331" font-size="16" font-weight="700" fill="#86e3c4" text-anchor="start">1 karşılaştırılabilir teklif   ·   2 açık soru   ·   0 sipariş</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="366" viewBox="0 0 800 366" role="img" font-family="DejaVu Sans, sans-serif"><title>Asistan bu kişi hakkında ne kullanabilir?</title>
+<rect x="0" y="0" width="800" height="366" rx="18" fill="#15191f"/>
+<rect x="25" y="23" width="8" height="16" rx="3" fill="#86e3c4"/>
+<text x="44" y="36" font-size="14" font-weight="700" fill="#86e3c4" text-anchor="start">Kişiye özel ayarlar   /   Can Yılmaz</text>
+<text x="775" y="36" font-size="13" font-weight="400" fill="#c0cbd8" text-anchor="end">Temsili örnek</text>
+<text x="25" y="76" font-size="25" font-weight="700" fill="#f7fafc" text-anchor="start">Asistan bu kişi hakkında ne kullanabilir?</text>
+<rect x="24" y="98" width="752" height="48" rx="12" fill="#212832"/>
+<circle cx="44" cy="122" r="6" fill="#86e3c4"/>
+<text x="60" y="128" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">İş bilgisi</text>
+<text x="257" y="128" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Ad, meslek ve proje</text>
+<text x="758" y="128" font-size="15" font-weight="700" fill="#86e3c4" text-anchor="end">İzinli</text>
+<rect x="24" y="152" width="752" height="48" rx="12" fill="#212832"/>
+<circle cx="44" cy="176" r="6" fill="#c0cbd8"/>
+<text x="60" y="182" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">Özel notlar</text>
+<text x="257" y="182" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Kişisel görüşmeler</text>
+<text x="758" y="182" font-size="15" font-weight="700" fill="#c0cbd8" text-anchor="end">Kapalı</text>
+<rect x="24" y="206" width="752" height="48" rx="12" fill="#212832"/>
+<circle cx="44" cy="230" r="6" fill="#c0cbd8"/>
+<text x="60" y="236" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">Üslup</text>
+<text x="257" y="236" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Yazışmalardan öğrenme</text>
+<text x="758" y="236" font-size="15" font-weight="700" fill="#c0cbd8" text-anchor="end">Kapalı</text>
+<rect x="24" y="260" width="752" height="48" rx="12" fill="#212832"/>
+<circle cx="44" cy="284" r="6" fill="#c0cbd8"/>
+<text x="60" y="290" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">Dış asistanlar</text>
+<text x="257" y="290" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Görev için veri paylaşımı</text>
+<text x="758" y="290" font-size="15" font-weight="700" fill="#c0cbd8" text-anchor="end">Kapalı</text>
+<text x="26" y="345" font-size="16" font-weight="700" fill="#86e3c4" text-anchor="start">Bu kişi için yapay zekâyı tamamen kapatabilirsiniz.</text>
+</svg>

@@ -11,7 +11,7 @@ Rebirth, bireylerin ve işletmelerin dijital yaşamlarını, iletişimlerini ve 
 
 **Harita ürün vizyonunu gösterir.** Üstte kullanıcıların seçtiği uygulamalar, altta bunların paylaştığı hizmetler ve haklar var. [Rebirth Meridian](urunler/meridian.md) [Rebirth AI](platform/rebirth-ai.md) hizmetlerini kullanan bağımsız bir çalışma alanıdır. Kişisel ve kurumsal hafızanı oluşturur, sayfalarını iş kayıtlarına bağlar ve ajanlarla birlikte karar alırsın.
 
-Bir kişi AI Mail ve Contacts ile başlayabilir. İş kurduğunda web sitesini CMS ile açar, satışlarını ERP’ye taşır ve bayi ağı büyüdüğünde B2B’yi ekler. Bir işletme doğrudan Destek Masası ile de başlayabilir. KontrolSoft Yazılım A.Ş. bu farklı giriş noktalarını aynı çalışma ortamında buluşturuyor.
+Bir kişi [AI Mail](urunler/ai-mail.md) ve [AI Contacts](urunler/ai-contacts.md) ile başlayabilir. İş kurduğunda web sitesini CMS ile açar, satışlarını ERP’ye taşır ve bayi ağı büyüdüğünde B2B’yi ekler. Bir işletme doğrudan Destek Masası ile de başlayabilir. KontrolSoft Yazılım A.Ş. bu farklı giriş noktalarını aynı çalışma ortamında buluşturuyor.
 
 ## Ürün haritası
 
@@ -19,7 +19,7 @@ Bir kişi AI Mail ve Contacts ile başlayabilir. İş kurduğunda web sitesini C
 |---|---|---|
 | [Çatı](platform/cati.md) | Hizmetleri kim yönetir? | [Merkez Paneli](platform/merkez-paneli.md) · KontrolSoft Lisans Sistemi · [Rebirth Status](platform/status.md) |
 | [1 · Çekirdek](platform/cekirdek.md) | Kim, hangi kapsamda işlem yapabilir? | [Rebirth Hesabı](urunler/hesap.md) · [Login](urunler/login.md) · [Üyelik ve yetki](urunler/yonetim.md) · [Şirket Yapısı ve Çalışma Bağlamı](platform/sirket-yapisi-ve-calisma-baglami.md) · [Olay ve İşleme Altyapısı](platform/olay-ve-isleme-altyapisi.md) · [Gizli Anahtarlar](platform/gizli-anahtarlar.md) · [Sistem Sağlığı](platform/sistem-sagligi.md) |
-| [2 · Hizmetler](platform/hizmetler.md) | Uygulamalar neyi paylaşır? | [Bildirim](urunler/bildirim.md) · [İletişim](urunler/iletisim.md) · [Otomasyon](urunler/otomasyon.md) · [Drive](urunler/ai-drive.md) · [Çıktı Merkezi](urunler/cikti.md) · [Entegrasyon](urunler/entegrasyon.md) · [Veri Entegrasyon Stüdyosu](urunler/veri-entegrasyon-studyosu.md) |
+| [2 · Hizmetler](platform/hizmetler.md) | Uygulamalar neyi paylaşır? | [Kişi ve Kuruluş](platform/kisi-ve-kurulus.md) · [Bildirim](urunler/bildirim.md) · [İletişim](urunler/iletisim.md) · [Otomasyon](urunler/otomasyon.md) · [Drive](urunler/ai-drive.md) · [Çıktı Merkezi](urunler/cikti.md) · [Entegrasyon](urunler/entegrasyon.md) · [Veri Entegrasyon Stüdyosu](urunler/veri-entegrasyon-studyosu.md) |
 | [3 · Deneyim](platform/deneyim.md) | Nereye giderim, ne ekleyebilirim? | [Home](urunler/home.md) · [Hub](urunler/hub.md) · [Store](urunler/store.md) · [Tezgâh](platform/tezgah.md) · [Yönetim Merkezi](urunler/yonetim.md) · [Bağlantılarım](urunler/baglantilarim.md) · [İşlerim](platform/islerim.md) · [Karar ve onay](platform/karar-ve-onay.md) · [AI Asistan](platform/ai-asistan.md) · [Tasarım sistemi](platform/tasarim-sistemi.md) · [Uygulama yaşam döngüsü](platform/uygulama-yasam-dongusu.md) |
 | [SDK / API](platform/platform-sdk-api.md) | Uygulamalar nasıl bağlanır? | Katmanlar arası geliştirici altyapısı |
 | 4a · Temel uygulamalar | Kendi başıma nasıl başlarım? | [Rebirth AI Identity](urunler/ai-identity.md) · [Rebirth AI Mail](urunler/ai-mail.md) · [Rebirth AI Contacts](urunler/ai-contacts.md) · [Rebirth AI Drive](urunler/ai-drive.md) |
@@ -40,7 +40,7 @@ Bayi “Ödemeyi teslimattan sonra yapacağım” yazdı. [AI Mail](urunler/ai-m
 
 **Ortak hizmetleri keşfedin**
 
-[Yapılandırma](platform/yapilandirma.md) · [Ticari Kanal Kayıtları](platform/ticari-kanal-kayitlari.md) · [Arama ve Referans](platform/arama-ve-referans.md) · [Yerelleştirme](platform/yerellestirme.md) · [Denetim](platform/denetim.md) · [Lisans Denetimi](platform/lisans-denetimi.md) · [Rebirth AI](platform/rebirth-ai.md)
+[Kişi ve Kuruluş Hizmeti](platform/kisi-ve-kurulus.md) · [Yapılandırma](platform/yapilandirma.md) · [Ticari Kanal Kayıtları](platform/ticari-kanal-kayitlari.md) · [Arama ve Referans](platform/arama-ve-referans.md) · [Yerelleştirme](platform/yerellestirme.md) · [Denetim](platform/denetim.md) · [Lisans Denetimi](platform/lisans-denetimi.md) · [Rebirth AI](platform/rebirth-ai.md)
 
 ## Uygulamaların birbirine bağı
 
@@ -113,6 +113,7 @@ Müşterinin [Sistem Yönetim Paneli (Node Admin)](platform/node-admin.md) kendi
 | **[Drive](urunler/ai-drive.md)** | Rebirth uygulamalarının dosyaları referansla bağlamak, sürümleri ve erişimi yönetmek için kullandığı ortak hizmettir. |
 | **[Çıktı Merkezi](urunler/cikti.md)** | Tüm uygulamalarda belge, rapor ve etiket tasarımını, önizlemeyi, baskıyı ve PDF üretimini bir araya getirir. Kesinleşen belgenin özgün hâli korunur. Kalıcı dosya Drive’da saklanır. |
 | **Yönetim** | Şirket yapısını, üyelikleri ve erişim kurallarını uygulamalara sunar. Yöneticiler bu hizmetleri [Yönetim Merkezi](urunler/yonetim.md) üzerinden kullanır. |
+| **[Kişi ve Kuruluş Hizmeti](platform/kisi-ve-kurulus.md)** | Kişiyi, kuruluşu ve tarihli görevini uygulamalara bağlar. Temel muhatap kaydı için AI Contacts gerekmez. |
 | **[Yapılandırma](platform/yapilandirma.md)** | Politika ve tercihlerin kaynağını gösterir. Tanımları ve numara serilerini yönetir, değişikliklerin etkisini yayımdan önce sınar. Ayar yönetimi, ilgili iş kayıtlarını görme yetkisi vermez. |
 | **[Bildirim Merkezi](urunler/bildirim.md)** | Kime, ne zaman ve hangi kanaldan haber verileceğini belirler. Gerektiğinde izinli yedek kanalı seçer. Tüm uygulamaların bildirimlerini tek kutuda toplar ve ilgili kayda götürür. |
 | **[İletişim Merkezi](urunler/iletisim.md)** | E-posta, SMS ve mobil bildirimleri seçilen sağlayıcı üzerinden gönderir. Aynı kanalda izinli yedek sağlayıcıya geçebilir. Teslim durumunu, başarısız denemeleri ve kullanımı izler. |
@@ -172,7 +173,7 @@ Müşterinin [Sistem Yönetim Paneli (Node Admin)](platform/node-admin.md) kendi
 |---|---|
 | **[Rebirth AI Identity](urunler/ai-identity.md)** | Rebirth Hesabı ile şirket üyeliği veya ticari lisans olmadan kullanılır. Parolaları, geçiş anahtarlarını ve doğrulama kodlarını yönetir. Identity Graph ile erişim kaybını prova eder, desteklenen sistemlerde ajanlara sırları vermeden işlem yetkisi tanırsınız. |
 | **[Rebirth AI Mail](urunler/ai-mail.md)** | Kişisel ve kurumsal kutulardan bekleyen yanıtları, taahhütleri ve yenilemeleri çıkarır. Güvenilirliğini sınadığınız ajanlara hesap bazında rutin işleri devredersiniz. Yazışma arşivlense de takip açık kalır. [Gelen e-postadan](urunler/ai-mail.md#gelen-e-postadan-iş-kaydına) sipariş, fırsat veya destek talebi taslağı hazırlayabilirsiniz. |
-| **[Rebirth AI Contacts](urunler/ai-contacts.md)** | Kişileri kurumları ve görüşme geçmişleriyle bulmayı, yinelenen kayıtları incelemeyi ve doğru kişiye ulaşmayı hedefler. |
+| **[Rebirth AI Contacts](urunler/ai-contacts.md)** | Adını unuttuğunuz kişiyi birlikte yaptığınız işten bulur, görüşme öncesi henüz yerine getirilmemiş sözleri gösterir. Rehber Kâhyası ile kayıtları düzenler, izin verdiğiniz iletişim işlerini asistana devredersiniz. |
 | **[Rebirth AI Drive](urunler/ai-drive.md)** | Kişisel ve kurumsal dosyalarınızı bağımsız yönetir, hangi kaydın hangi sürümü kullandığını görürsünüz. Özel bulut sunucusu, hibrit, yerel veya Google Drive seçeneklerinde yönetim Rebirth’te kalır. |
 
 </details>

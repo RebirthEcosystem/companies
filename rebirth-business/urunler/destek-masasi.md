@@ -96,6 +96,10 @@ M2 sandalye için açılan **SE-36** numaralı iş emrinde teknisyen menteşeyi 
 
 Bu altı talebin geliş ve atama saatlerini inceleyin. Gecikmeler aynı vardiyada yoğunlaşıyorsa o saatlerde ikinci bir temsilci görevlendirin. Sonraki dönemde aynı kanalın sonuçlarını karşılaştırarak değişikliğin etkisini ölçün.
 
+## Talebi açan kişi
+
+[Kişi ve Kuruluş Hizmeti](../platform/kisi-ve-kurulus.md) ile talebi açan kişiyi kuruluşuna bağlarsınız. Ortak bir telefon numarası müşteri kimliğini doğrulamaz. [AI Contacts](ai-contacts.md) kartından bir talebi açtığınızda Destek Masası ilgili şirketteki yetkinizi yeniden denetler.
+
 ---
 
 [Rebirth Business](../README.md) · [Otomasyon](otomasyon.md) · [Bildirim Merkezi](bildirim.md) · [İletişim Merkezi](iletisim.md) · [Servis Yönetimi](servis-yonetimi.md)

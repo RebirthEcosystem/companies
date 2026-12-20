@@ -50,6 +50,8 @@ Müdüre giden onay bildirimi ile müşteriye gönderilen teklif iki ayrı ileti
 
 ## Kayıt ve bağlantılar nasıl paylaşılır?
 
+**[Kişi ve Kuruluş Hizmeti](kisi-ve-kurulus.md)** — Teklifin alıcısını, satış fırsatındaki muhatabı ve destek talebini açan kişiyi kuruluş ve görev geçmişiyle bağlar. Uygulamalar temel kişi kaydını bağımsız kullanır. [AI Contacts](../urunler/ai-contacts.md) bu ilişkileri kişisel rehberiniz ve izinli görüşme geçmişinizle birlikte sunar.
+
 **[Entegrasyon Merkezi](../urunler/entegrasyon.md)** — Dış sistemlerle şirket bazında bağlantı kurar ve yetkili uygulamaların aynı bağlantıyı kullanmasını sağlar. İzinleri [Bağlantılarım](../urunler/baglantilarim.md) ekranından yönetirsiniz.
 
 **[Veri Entegrasyon Stüdyosu](../urunler/veri-entegrasyon-studyosu.md)** — Dosya alanlarını yapay zekâ desteğiyle eşleştirir. Geçiş Asistanı ile kayıtları değiştirmeden aktarım provası yaparsınız.

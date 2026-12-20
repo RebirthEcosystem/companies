@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="318" viewBox="0 0 800 318" role="img" font-family="DejaVu Sans, sans-serif"><title>Satın almaya bugün kim bakıyor?</title>
+<rect x="0" y="0" width="800" height="318" rx="18" fill="#15191f"/>
+<rect x="25" y="23" width="8" height="16" rx="3" fill="#86e3c4"/>
+<text x="44" y="36" font-size="14" font-weight="700" fill="#86e3c4" text-anchor="start">Kuruluş geçmişi   /   Atlas Yapı</text>
+<text x="775" y="36" font-size="13" font-weight="400" fill="#c0cbd8" text-anchor="end">Temsili örnek</text>
+<text x="25" y="76" font-size="25" font-weight="700" fill="#f7fafc" text-anchor="start">Satın almaya bugün kim bakıyor?</text>
+<rect x="135" y="158" width="530" height="3" rx="12" fill="#425063"/>
+<text x="139" y="128" font-size="16" font-weight="700" fill="#c0cbd8" text-anchor="middle">Ocak – Nisan</text>
+<circle cx="139" cy="159" r="10" fill="#c0cbd8"/>
+<text x="139" y="205" font-size="21" font-weight="700" fill="#c0cbd8" text-anchor="middle">Ahmet</text>
+<text x="139" y="233" font-size="15" font-weight="700" fill="#c0cbd8" text-anchor="middle">Eski görev</text>
+<text x="399" y="128" font-size="16" font-weight="700" fill="#c0cbd8" text-anchor="middle">Mayıs – Eylül</text>
+<circle cx="399" cy="159" r="10" fill="#c0cbd8"/>
+<text x="399" y="205" font-size="21" font-weight="700" fill="#c0cbd8" text-anchor="middle">Mehmet</text>
+<text x="399" y="233" font-size="15" font-weight="700" fill="#c0cbd8" text-anchor="middle">Eski görev</text>
+<text x="659" y="128" font-size="16" font-weight="700" fill="#86e3c4" text-anchor="middle">Ekimden beri</text>
+<circle cx="659" cy="159" r="10" fill="#86e3c4"/>
+<text x="659" y="205" font-size="21" font-weight="700" fill="#86e3c4" text-anchor="middle">Selin</text>
+<text x="659" y="233" font-size="15" font-weight="700" fill="#86e3c4" text-anchor="middle">Güncel muhatap</text>
+<text x="26" y="297" font-size="16" font-weight="700" fill="#86e3c4" text-anchor="start">Hazirandaki teklif Mehmet’te kalır. Yeni yazışma için Selin önerilir.</text>
+</svg>

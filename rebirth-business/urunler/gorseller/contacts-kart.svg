@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" role="img" font-family="DejaVu Sans, sans-serif"><title>Aynı kişiye ait iki farklı kart</title>
+<rect x="0" y="0" width="800" height="340" rx="18" fill="#15191f"/>
+<rect x="25" y="23" width="8" height="16" rx="3" fill="#86e3c4"/>
+<text x="44" y="36" font-size="14" font-weight="700" fill="#86e3c4" text-anchor="start">Canlı kartvizit   /   Paylaşım önizlemesi</text>
+<text x="775" y="36" font-size="13" font-weight="400" fill="#c0cbd8" text-anchor="end">Temsili örnek</text>
+<text x="25" y="76" font-size="25" font-weight="700" fill="#f7fafc" text-anchor="start">Aynı kişiye ait iki farklı kart</text>
+<rect x="24" y="99" width="366" height="185" rx="12" fill="#212832"/>
+<text x="40" y="128" font-size="17" font-weight="700" fill="#86e3c4" text-anchor="start">KontrolSoft   /   İş kartı</text>
+<text x="40" y="161" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">Deniz Kaya</text>
+<text x="40" y="187" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Kurumsal e-posta</text>
+<text x="40" y="213" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Ofis telefonu</text>
+<text x="40" y="239" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Güncel karta bağlantı</text>
+<rect x="405" y="99" width="370" height="185" rx="12" fill="#212832"/>
+<text x="421" y="128" font-size="17" font-weight="700" fill="#91caff" text-anchor="start">RIV7   /   Proje kartı</text>
+<text x="421" y="161" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">Deniz Kaya</text>
+<text x="421" y="187" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Proje e-postası</text>
+<text x="421" y="213" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Şantiye telefonu</text>
+<text x="421" y="239" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Sabit vCard kopyası</text>
+<text x="26" y="319" font-size="16" font-weight="700" fill="#86e3c4" text-anchor="start">Kişisel cep telefonu iki kartta da gizli.</text>
+</svg>

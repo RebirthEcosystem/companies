@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="422" viewBox="0 0 800 422" role="img" font-family="DejaVu Sans, sans-serif"><title>Rehberden görüşmeye tek adım</title>
+<rect x="0" y="0" width="800" height="422" rx="18" fill="#15191f"/>
+<rect x="25" y="23" width="8" height="16" rx="3" fill="#86e3c4"/>
+<text x="44" y="36" font-size="14" font-weight="700" fill="#86e3c4" text-anchor="start">Contacts   /   Günlük kullanım</text>
+<text x="775" y="36" font-size="13" font-weight="400" fill="#c0cbd8" text-anchor="end">Temsili örnek</text>
+<text x="25" y="76" font-size="25" font-weight="700" fill="#f7fafc" text-anchor="start">Rehberden görüşmeye tek adım</text>
+<rect x="25" y="96" width="211" height="295" rx="22" fill="#303a48"/>
+<rect x="34" y="105" width="193" height="277" rx="17" fill="#15191f"/>
+<text x="49" y="139" font-size="20" font-weight="700" fill="#f7fafc" text-anchor="start">Kişiler</text>
+<rect x="47" y="154" width="165" height="32" rx="12" fill="#212832"/>
+<text x="59" y="176" font-size="15" font-weight="400" fill="#c0cbd8" text-anchor="start">İsim veya konu</text>
+<circle cx="61" cy="208" r="6" fill="#425063"/>
+<text x="77" y="213" font-size="16" font-weight="400" fill="#f7fafc" text-anchor="start">Ahmet Kaya</text>
+<circle cx="61" cy="244" r="6" fill="#86e3c4"/>
+<text x="77" y="249" font-size="16" font-weight="400" fill="#86e3c4" text-anchor="start">Can Yılmaz</text>
+<circle cx="61" cy="280" r="6" fill="#425063"/>
+<text x="77" y="285" font-size="16" font-weight="400" fill="#f7fafc" text-anchor="start">Emre Çelik</text>
+<circle cx="61" cy="316" r="6" fill="#425063"/>
+<text x="77" y="321" font-size="16" font-weight="400" fill="#f7fafc" text-anchor="start">Selin Akın</text>
+<rect x="48" y="339" width="164" height="31" rx="12" fill="#86e3c4"/>
+<text x="130" y="360" font-size="15" font-weight="700" fill="#15191f" text-anchor="middle">+  Kişi ekle</text>
+<rect x="258" y="151" width="169" height="153" rx="12" fill="#212832"/>
+<text x="274" y="180" font-size="17" font-weight="700" fill="#c0cbd8" text-anchor="start">Liste</text>
+<text x="274" y="213" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">RIV7</text>
+<text x="274" y="239" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Can Yılmaz</text>
+<text x="274" y="265" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Emre Çelik</text>
+<rect x="432" y="151" width="169" height="153" rx="12" fill="#212832"/>
+<text x="448" y="180" font-size="17" font-weight="700" fill="#86e3c4" text-anchor="start">Kişi</text>
+<text x="448" y="213" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">Can Yılmaz</text>
+<text x="448" y="239" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Elektrikçi</text>
+<text x="448" y="265" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Ara   ·   Yaz</text>
+<rect x="606" y="151" width="169" height="153" rx="12" fill="#212832"/>
+<text x="622" y="180" font-size="17" font-weight="700" fill="#91caff" text-anchor="start">Hafıza</text>
+<text x="622" y="213" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">12 Aralık</text>
+<text x="622" y="239" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">İlk kat bitti</text>
+<text x="622" y="265" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Notu aç</text>
+<text x="258" y="126" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Masaüstü   /   Üç bölmenin genişliğini ayarlayın</text>
+<text x="258" y="343" font-size="17" font-weight="700" fill="#91caff" text-anchor="start">Kişiler      Bağlam      Kuruluşlar      Eylemler</text>
+<text x="26" y="401" font-size="16" font-weight="700" fill="#86e3c4" text-anchor="start">Telefonda tek elle arayın. Masada kişi ve görüşme geçmişini yan yana açın.</text>
+</svg>

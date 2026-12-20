@@ -97,6 +97,10 @@ Kendi profilinizi, cihazlarınızı ve kişisel izinlerinizi **Rebirth Hesabı**
 
 Yedekleme, güncelleme ve teknik kurtarma işlemleri düğüm yönetiminde yürütülür. KontrolSoft’un sözleşme ve lisansları yönettiği Master Lisans Paneli de ayrı çalışır. Ticari yönetim yetkisi müşterinin şirket verilerine erişim sağlamaz.
 
+## Kişi kaydı ve şirket üyeliği
+
+[Kişi ve Kuruluş Hizmeti](../platform/kisi-ve-kurulus.md) ile tanımlanan bir muhatap kendiliğinden şirket kullanıcısı olmaz. [AI Contacts](ai-contacts.md) devirlerinde yönetici kurumsal kapsamı ve sorumluyu seçer. Bu işlem özel notları devretmez ve yöneticiye yazışma okuma yetkisi vermez.
+
 ---
 
 [Rebirth Hesabı](hesap.md) · [Hub](hub.md) · [Tezgâh](../platform/tezgah.md) · [Store](store.md) · [Ortak hizmetler](../platform/hizmetler.md)

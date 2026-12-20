@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="366" viewBox="0 0 800 366" role="img" font-family="DejaVu Sans, sans-serif"><title>Satın alma adresi değişirse</title>
+<rect x="0" y="0" width="800" height="366" rx="18" fill="#15191f"/>
+<rect x="25" y="23" width="8" height="16" rx="3" fill="#ffcd82"/>
+<text x="44" y="36" font-size="14" font-weight="700" fill="#ffcd82" text-anchor="start">Değişiklik önizlemesi   /   Atlas Yapı</text>
+<text x="775" y="36" font-size="13" font-weight="400" fill="#c0cbd8" text-anchor="end">Temsili örnek</text>
+<text x="25" y="76" font-size="25" font-weight="700" fill="#f7fafc" text-anchor="start">Satın alma adresi değişirse</text>
+<rect x="24" y="98" width="752" height="48" rx="12" fill="#212832"/>
+<circle cx="44" cy="122" r="6" fill="#ffcd82"/>
+<text x="60" y="128" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">AI Mail</text>
+<text x="257" y="128" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">2 taslakta eski alıcı</text>
+<text x="758" y="128" font-size="15" font-weight="700" fill="#ffcd82" text-anchor="end">Yeniden incele</text>
+<rect x="24" y="152" width="752" height="48" rx="12" fill="#212832"/>
+<circle cx="44" cy="176" r="6" fill="#91caff"/>
+<text x="60" y="182" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">CRM</text>
+<text x="257" y="182" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">1 açık fırsat</text>
+<text x="758" y="182" font-size="15" font-weight="700" fill="#91caff" text-anchor="end">Muhatabı seç</text>
+<rect x="24" y="206" width="752" height="48" rx="12" fill="#212832"/>
+<circle cx="44" cy="230" r="6" fill="#86e3c4"/>
+<text x="60" y="236" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">ERP</text>
+<text x="257" y="236" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">3 kesinleşmiş belge</text>
+<text x="758" y="236" font-size="15" font-weight="700" fill="#86e3c4" text-anchor="end">Geçmiş korunur</text>
+<rect x="24" y="260" width="752" height="48" rx="12" fill="#212832"/>
+<circle cx="44" cy="284" r="6" fill="#cfafff"/>
+<text x="60" y="290" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">Otomasyon</text>
+<text x="257" y="290" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">1 gönderim bekliyor</text>
+<text x="758" y="290" font-size="15" font-weight="700" fill="#cfafff" text-anchor="end">Onayı yenile</text>
+<text x="26" y="345" font-size="16" font-weight="700" fill="#86e3c4" text-anchor="start">Değişiklik henüz uygulanmadı. Eski tekliflerin alıcısı korunur.</text>
+</svg>

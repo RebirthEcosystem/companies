@@ -79,7 +79,9 @@ Tanıdığınız tedarikçiden “Yeni IBAN’a ödeme yapın” iletisi gelse b
 
 ## Kimden yanıt bekliyorum, kim benden bekliyor?
 
-**İletişim hafızası** bir kişiyle yürüttüğünüz açık konuları, önceki taahhütleri ve ilgili belgeleri bir arada gösterir. [AI Contacts](ai-contacts.md) bağlıysa kişinin kurum ve ilişki bilgilerini de erişim kapsamınızda inceleyebilirsiniz.
+[Kişi ve Kuruluş Hizmeti](../platform/kisi-ve-kurulus.md) üzerinden alıcının güncel görevini kontrol edersiniz. Eski bir yazışmayı yanıtladığınızda görev değişmişse alıcıyı yeniden seçebilirsiniz. İmzadaki yeni numara, teyit edilene kadar bir öneri olarak kalır.
+
+**İletişim hafızası** bir kişiyle yürüttüğünüz açık konuları, önceki taahhütleri ve ilgili belgeleri bir arada gösterir. [AI Contacts](ai-contacts.md) bağlıysa kişinin kurum ve ilişki bilgilerini de erişim kapsamınızda inceleyebilirsiniz. Aynı teklif sözü kişi kartında ve İşlerim’de tek göreve bağlanır.
 
 <img src="gorseller/mail-hafiza.svg" width="800" alt="Deniz Otelcilik görüşmesinde bizden beklenen fiyat, müşteriden beklenen ölçü onayı ve kapanan numune işi.">
 

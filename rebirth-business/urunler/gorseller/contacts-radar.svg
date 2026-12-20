@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="312" viewBox="0 0 800 312" role="img" font-family="DejaVu Sans, sans-serif"><title>Yeni numara önerisi geldi</title>
+<rect x="0" y="0" width="800" height="312" rx="18" fill="#15191f"/>
+<rect x="25" y="23" width="8" height="16" rx="3" fill="#91caff"/>
+<text x="44" y="36" font-size="14" font-weight="700" fill="#91caff" text-anchor="start">Çelişki radarı   /   Cep telefonu</text>
+<text x="775" y="36" font-size="13" font-weight="400" fill="#c0cbd8" text-anchor="end">Temsili örnek</text>
+<text x="25" y="76" font-size="25" font-weight="700" fill="#f7fafc" text-anchor="start">Yeni numara önerisi geldi</text>
+<rect x="24" y="98" width="752" height="48" rx="12" fill="#212832"/>
+<circle cx="44" cy="122" r="6" fill="#91caff"/>
+<text x="60" y="128" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">Kayıtlı numara</text>
+<text x="257" y="128" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Son teyit  ·  12 Aralık</text>
+<text x="758" y="128" font-size="15" font-weight="700" fill="#91caff" text-anchor="end">… 42</text>
+<rect x="24" y="152" width="752" height="48" rx="12" fill="#212832"/>
+<circle cx="44" cy="176" r="6" fill="#cfafff"/>
+<text x="60" y="182" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">Yeni öneri</text>
+<text x="257" y="182" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">E-posta imzası  ·  18 Aralık</text>
+<text x="758" y="182" font-size="15" font-weight="700" fill="#cfafff" text-anchor="end">… 87</text>
+<rect x="24" y="206" width="752" height="48" rx="12" fill="#212832"/>
+<circle cx="44" cy="230" r="6" fill="#ffcd82"/>
+<text x="60" y="236" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">Bağımsız teyit</text>
+<text x="257" y="236" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Bilinen numaradan görüşün</text>
+<text x="758" y="236" font-size="15" font-weight="700" fill="#ffcd82" text-anchor="end">Bekliyor</text>
+<text x="26" y="291" font-size="16" font-weight="700" fill="#86e3c4" text-anchor="start">Yeni bilgi henüz rehbere ve bağlı cihazlara yazılmadı.</text>
+</svg>

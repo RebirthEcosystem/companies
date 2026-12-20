@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360" role="img" font-family="DejaVu Sans, sans-serif"><title>“Villanın elektrik tesisatını yapan kimdi?”</title>
+<rect x="0" y="0" width="800" height="360" rx="18" fill="#15191f"/>
+<rect x="25" y="23" width="8" height="16" rx="3" fill="#86e3c4"/>
+<text x="44" y="36" font-size="14" font-weight="700" fill="#86e3c4" text-anchor="start">RIV7   /   İlişki hafızası</text>
+<text x="775" y="36" font-size="13" font-weight="400" fill="#c0cbd8" text-anchor="end">Temsili örnek</text>
+<text x="25" y="76" font-size="25" font-weight="700" fill="#f7fafc" text-anchor="start">“Villanın elektrik tesisatını yapan kimdi?”</text>
+<rect x="24" y="102" width="370" height="193" rx="12" fill="#212832"/>
+<circle cx="68" cy="147" r="27" fill="#303a48"/>
+<text x="68" y="153" font-size="17" font-weight="700" fill="#86e3c4" text-anchor="middle">CY</text>
+<text x="110" y="143" font-size="21" font-weight="700" fill="#f7fafc" text-anchor="start">Can Yılmaz</text>
+<text x="110" y="166" font-size="15" font-weight="700" fill="#86e3c4" text-anchor="start">Uygulama</text>
+<text x="44" y="212" font-size="18" font-weight="400" fill="#f7fafc" text-anchor="start">Birinci katın tesisatını yaptı.</text>
+<text x="44" y="244" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">12 Aralık  ·  Şantiye notunuz</text>
+<rect x="44" y="268" width="330" height="3" rx="12" fill="#86e3c4"/>
+<rect x="406" y="102" width="370" height="193" rx="12" fill="#212832"/>
+<circle cx="450" cy="147" r="27" fill="#303a48"/>
+<text x="450" y="153" font-size="17" font-weight="700" fill="#91caff" text-anchor="middle">EÇ</text>
+<text x="492" y="143" font-size="21" font-weight="700" fill="#f7fafc" text-anchor="start">Emre Çelik</text>
+<text x="492" y="166" font-size="15" font-weight="700" fill="#91caff" text-anchor="start">Malzeme</text>
+<text x="426" y="212" font-size="18" font-weight="400" fill="#f7fafc" text-anchor="start">Kabloları tedarik etti.</text>
+<text x="426" y="244" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">3 Aralık  ·  Teslim notunuz</text>
+<rect x="426" y="268" width="330" height="3" rx="12" fill="#91caff"/>
+<text x="26" y="339" font-size="16" font-weight="700" fill="#86e3c4" text-anchor="start">İki isim, iki ayrı iş. Yanıtı dayandığı notla birlikte açın.</text>
+</svg>
