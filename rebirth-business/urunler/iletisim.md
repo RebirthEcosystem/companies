@@ -38,6 +38,12 @@ E-postada açıklama ve dosya eki kullanabilir, SMS’te kısa bir servis bilgis
 
 İletişim Merkezi, F-2048’in hangi adresten gönderildiğini ve teslim sonucunu faturayla ilişkilendirir. Müşteri bu e-postaya yanıt verdiğinde yazışmayı bağlı posta kutunuzda [AI Mail](ai-mail.md) ile sürdürebilirsiniz.
 
+## Şablon hangi durumda otomatik gönderilir?
+
+Kargo kaydı oluştuğunda sipariş sahibine takip numarasını ileten kuralı düşünün. Alıcı, gönderici hesap, zaman ve onaylı şablon önceden belirlenmişse yetkili kural gönderimi otomatik başlatabilir.
+
+Aynı şablonun kime gönderileceğine ajan yazışmaları yorumlayarak karar veriyorsa alıcılar önce [toplu karar ekranında](otomasyon.md#toplu-karar-ekranı) incelenir. Ajan dış iletiyi yazdığında da insan onayı gerekir. İletişim Merkezi, yalnızca onay kapsamındaki iletileri yetkili hesaptan gönderir. Alıcı, içerik, ek, hesap, kapsam, dayanak veya yetki değiştiğinde eski onay kullanılamaz.
+
 ## Teslimat geçmişi
 
 [Bildirim Merkezi](bildirim.md#gece-gelen-güvenlik-uyarısı), G-42 güvenlik uyarısını saat 23.14’te hesap sahibinin telefonuna yönlendirdi. Mobil sağlayıcı eski cihaz kaydının geçersiz olduğunu bildirdi. İletişim Merkezi, güvenlik kuralında tanımlı yedek e-posta adresini kullanarak aynı uyarıyı iletti.

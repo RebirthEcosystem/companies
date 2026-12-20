@@ -8,13 +8,13 @@ Rebirth, tek şubeli bir işletmeden çok şirketli bir holdinge kadar aynı kur
 
 ## Müşteriye özel veritabanı, şirkete ait kayıtlar
 
-Her kurumsal müşterinin (*tenant*) kendine ait bir veritabanı vardır. Bu veritabanı müşterinin kendi sunucusunda veya Rebirth’ün müşteri için barındırdığı düğümde çalışır. Aynı müşterinin şirketleri ve mali yılları bu veritabanında yer alır. Yeni bir şirket kurduğunuzda veya yeni bir mali yıla başladığınızda ayrı bir veritabanı açmanız gerekmez.
+Her kurumsal müşterinin (*tenant*) kendine ait bir veritabanı vardır. Kurumsal verileriniz kendi sunucunuzda veya Rebirth’ün sizin için barındırdığı müşteri düğümünde tutulur. Aynı müşterinin şirketleri ve mali yılları bu veritabanında yer alır. Yeni bir şirket kurduğunuzda veya yeni bir mali yıla başladığınızda ayrı bir veritabanı açmanız gerekmez.
 
 <img src="gorseller/baglam-musteri.svg" width="720" alt="Akdeniz Grubu’nun iki şirketi ve üç mali yılı aynı veritabanında. Diğer müşteri Kuzey Yazılım’ın veritabanı ayrı.">
 
 Akdeniz Grubu’nda Mobilya A.Ş. ve Tasarım A.Ş. aynı altyapıyı kullanır. Mobilya A.Ş.’ye verilen erişim, Tasarım A.Ş.’nin faturalarını görme hakkı sağlamaz. Rebirth, şirket sınırını hem uygulamada hem de veritabanında korur. Örneğin Mobilya A.Ş.’nin satış belgesine yanlışlıkla Tasarım A.Ş.’nin deposu bağlanamaz.
 
-Kurumsal müşteriler aynı kurallarla kendi sunucularında veya Rebirth Bulutu’nda çalışır. Şirketsiz bir [Rebirth Hesabı](../urunler/hesap.md) kişisel alanda kullanılabilir. Bu hesap tek başına hiçbir şirketin verilerine erişim sağlamaz.
+Şirketsiz bir [Rebirth Hesabı](../urunler/hesap.md) kişisel alanda kullanılabilir. Bu hesap tek başına hiçbir şirketin verilerine erişim sağlamaz.
 
 ## Şirketinizi kendi çalışma düzeninize göre tanımlayın
 
@@ -76,7 +76,20 @@ Bir kaydı görüntülerken veya rutin destek yanıtı verirken sırf şirket fa
 
 **Varsayılan şirket yalnızca başlangıç seçiminizdir.** Merkezde onayı bekleyen veya reddedilen şirketler seçilemez. Geçici kullanım izni verilen şirket seçilebilir, ancak yapısal işlemler (C3) kapalıdır. Rebirth üyeliği, uygulama hakkını, lisansı ve işlem yetkisini kontrol eder. Erişiminiz kaldırıldığında önceki seçiminizle çalışmaya devam edemezsiniz. Lisans yalnızca okumaya izin veriyorsa kayıtları değiştiremezsiniz.
 
-**Ajanlar ve otomasyonlar da aynı kurallara uyar.** Her işin şirketi ve işlem yetkisi açıkça belirlenir. Sonradan çalışma şirketinizi değiştirmeniz, bekleyen bir işi başka şirkete taşımaz. Gerekli onay alınmadan işlem yürütülmez.
+## Gece çalışan iş hangi şirket adına yürür?
+
+**Oturumda sizin adınıza çalışan ajan** sizinle aynı şirket ve işlem sınırlarına uyar. Başka bir şirkette yeni belge üretecek veya mali sonuç doğuracak bir adım için açık onayınızı ister. Özerklik düzeyi, vermediğiniz bir yetkiyi ajana kazandırmaz.
+
+**[Otomasyon](../urunler/otomasyon.md)** ise işin şirketini ve yetkisini kendi tanımından alır. Mobilya A.Ş. için pazartesi 09.00’a kurduğunuz kontrol, siz başka bir şirkette çalışırken veya oturumunuz kapalıyken de Mobilya A.Ş. adına yürür. Onay gereksinimini akışın kuralları ve şirket politikası belirler. Üst çubuktaki seçiminiz bu kararı etkilemez.
+
+| İşlem kaynağı | Şirket ve yetki nasıl belirlenir? |
+|---|---|
+| Sıfırdan başlattığınız işlem | Çalışma şirketiniz ve o şirketteki güncel haklarınız kullanılır. |
+| Mevcut kayıt | Kaydın sahibi olan şirket ve o kayıttaki işlem yetkiniz kontrol edilir. |
+| Sizinle çalışan ajan | İşleminize ait bağlam ve ajana devrettiğiniz sınırlı yetki birlikte uygulanır. |
+| Zamanlanmış akış | Kuraldaki şirket ve çalıştıran kimlik esas alınır. |
+| Olayla başlayan akış | Kaynak olayın doğrulanmış şirketi kuralın izin verdiği kapsamla eşleşmelidir. |
+| Kuyrukta bekleyen iş | İşe bağlanan şirket korunur. Çalıştırma anında yetki ve gerekli onaylar yeniden doğrulanır. |
 
 ## Her uygulama yalnızca ihtiyacı olan bilgiyi sorar
 

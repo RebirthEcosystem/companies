@@ -12,6 +12,16 @@ Kişisel iletilerinizi ve erişebildiğiniz şirketlerin posta kutularını birl
 
 Tedarikçi teslim tarihini değiştirdiğinde ajan, iletiye bağlı bir takip önerir. Bir kutuyu okumak, takip oluşturmak ve dışarıya ileti göndermek ayrı izinler gerektirir. Gönderim sırasında ilgili hesap için yetkiniz yeniden kontrol edilir. Kişisel kutunuzda çalışmak için şirket seçmeniz gerekmez.
 
+## Gönderimden önce ne değişti?
+
+Ajanın yazdığı bir dış iletiyi veya alıcılarını yorumlayarak önerdiği bir gönderimi siz onaylarsınız. Birden fazla alıcı için [toplu karar ekranında](otomasyon.md#toplu-karar-ekranı) her alıcıya gidecek metni görebilirsiniz. Şirket adına tutar, teslim tarihi veya ödeme sözü veren bir yanıt, bu taahhüdü verme yetkisi olan kişiye sunulur.
+
+Murat İnşaat için 125.000 TL tutarındaki hatırlatmayı onayladınız. Gönderimden önce 25.000 TL tahsil edildi. AI Mail eski ve yeni bakiyeyi yan yana gösterir. Önceki onayla gönderim yapmaz.
+
+<img src="gorseller/mail-onay-degisikligi.svg" width="720" alt="Kısmi ödeme sonrası bakiye 125.000 TL’den 100.000 TL’ye indi. Güncel ileti yeniden onay bekliyor.">
+
+Kaynak kaydı ve güncellenen metni kontrol edip yeniden onaya gönderirsiniz. Borç tamamen kapanmışsa hatırlatmaya gerek kalmaz.
+
 [Şirket Yapısı ve Çalışma Bağlamı](../platform/sirket-yapisi-ve-calisma-baglami.md)
 
 [Ürün haritası](../README.md)

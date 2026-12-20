@@ -54,7 +54,9 @@ Destek Masası kendi müşteri kayıtlarıyla çalışır. Başlamak için ERP l
 
 [Meridian](meridian.md) görüşmeyi özetler, ilgili bilgi bankası makalelerini bulur ve çözüm önerileri sunar. Örnekte temsilci, gelen fotoğrafı M2 menteşe kontrolü makalesiyle birlikte değerlendirir. Ajan, yerinde inceleme için bayiden uygun gün isteyen bir yanıt hazırlar.
 
-**Gönderim kararı temsilcidedir.** Taslağı inceleyin, düzenleyin ve ilgili şirketin yetkili hesabından yanıtlayın. Kanalın izin verdiği ölçüde görüşmeyi aynı hat üzerinden sürdürün. Başka kanaldan devam ettiğinizde de yanıtı ilgili taleple ilişkilendirin.
+**Ajanın hazırladığı yanıtta gönderim kararı temsilcidedir.** Tutar, teslim tarihi veya ödeme sözü içeren bir taahhüt için ilgili karar yetkisi gerekir. [Önceden yetkilendirilmiş bir alındı bildirimi](iletisim.md) ise tanımlı kural ve şablonla otomatik gönderilebilir.
+
+Taslağı inceleyin, düzenleyin ve ilgili şirketin yetkili hesabından yanıtlayın. Kanalın izin verdiği ölçüde görüşmeyi aynı hat üzerinden sürdürün. Başka kanaldan devam ettiğinizde de yanıtı ilgili taleple ilişkilendirin.
 
 ## İlk yanıt ve çözüm süreleri
 

@@ -26,6 +26,21 @@ Mobilya A.Ş. her iş günü saat 08.30’da ana depodaki M2 sandalye stokunu ko
 
 Ana depodaki M2 sandalye için açık bir satın alma talebi varsa akış durur. Yoksa Otomasyon ERP’de bir satın alma talebi oluşturur. Ertesi sabah stok hâlâ düşükse önceki talep açık kaldığı sürece yenisi açılmaz.
 
+## Otomasyon kimin adına çalışır?
+
+Pazartesi sabahı saat 09.00’da tahsilat kontrolü başlayacak. Kuralı Deniz oluşturdu, takibini finans ekibi yapıyor. Akış, Mobilya A.Ş.’nin bu iş için yetkilendirdiği **Tahsilat hizmeti** ile çalışıyor. Deniz’in bilgisayarının açık olması gerekmiyor.
+
+<img src="gorseller/otomasyon-kimlik.svg" width="720" alt="Akışı Deniz Yılmaz oluşturdu. Finans ekibi sorumlu. İşlem Mobilya A.Ş. adına Tahsilat hizmetinin izinleriyle yürütülüyor.">
+
+| Çalışma biçimi | Yetki nereden gelir? | Kişi ayrıldığında ne olur? |
+|---|---|---|
+| **Benim adıma** | İşlem anında geçerli kişisel yetkilerinizden. | Şirket erişiminiz kapandığında o şirkette adınıza çalışan iş durur. |
+| **Şirket adına** | Adı ve izinleri yöneticinin görebildiği kurumsal hizmet kimliğinden. | Oluşturan kişinin ayrılması tek başına işi durdurmaz. Gerekli izinler ve bağlantılar geçerliyse iş sürer. |
+
+Kişisel yetkiler kendiliğinden şirket yetkisine dönüşmez. Kurumsal akışlarda [şirket bağlantılarını](baglantilarim.md) seçin. Kişisel bir bağlantı kullanırsanız kurulumda, kişi ayrıldığında hangi adımın duracağı gösterilir. Akış sorumlusuz kalırsa [Yönetim Merkezi](yonetim.md) devir bekleyen işi ve sağlık uyarısını gösterir.
+
+**İşin şirketi sabit kalır. Rebirth işlem anında yetkiyi yeniden kontrol eder.** Zamanlanmış işte şirket kuraldan gelir. Olayla başlayan işte doğrulanmış kaynak şirketin kural kapsamına girmesi gerekir. Aynı şablonu beş şirkette kullanabilirsiniz. Her çalıştırma yalnızca ilgili şirketin izinleriyle yürür. Kuralı oluşturan kişinin sonradan seçtiği şirket, kuyruktaki işi etkilemez. Akışın onay koşullarını kural ve şirket politikası belirler.
+
 ## Tek ekip, farklı şirketler
 
 Bir holdingin şirketlerine ayrı ekipler kurabilir veya hepsine tek bir [Destek Masası](destek-masasi.md) üzerinden hizmet verebilirsiniz. Bağlantıyı kurarken şirketi ve varsayılan ekibi seçersiniz. Otomasyon, talebin konusuna göre aynı şirket içinde farklı bir departmana yönlendirme yapar.
@@ -56,6 +71,37 @@ Müşteri aynı konuşmada sürüm bilgisini gönderdiğinde Destek Masası yan�
 
 **Yanıt hazırlama yetkisi, müşteriye mesaj gönderme yetkisi vermez.**
 
+## Hangi gönderim otomatik yapılır?
+
+Akışı kurarken üç soruyu yanıtlayın. **Ne gönderilecek? Kime? Ne zaman?** Önceden onaylanmış bir şablon kullansanız bile alıcıyı seçmek için ajan müşteri yazışmalarını yorumluyorsa gönderim insan kararı bekler.
+
+| Örnek | Gönderim kararı |
+|---|---|
+| Kargo çıkışı kaydedilince sipariş sahibine onaylı takip mesajı | Önceden yetkilendirilmiş kural otomatik gönderebilir. |
+| Vadesi 15 günden fazla geçmiş, açık bakiyesi 10.000 TL üzerinde, itirazı olmayan ve son 7 günde hatırlatma almayan müşterilere onaylı şablon | Alıcı, içerik ve zaman kesin kurallarla belirlenmişse ve şirket izin verdiyse otomatik gönderilebilir. |
+| Ajan ödeme sözlerini ve yazışmaları yorumlayarak alıcı öneriyor | Yetkili kişi alıcıları ve gönderilecek iletileri birlikte inceler. |
+| Alıcılar belli, yanıtı ajan yazıyor | Dış gönderim insan onayı bekler. Ticari veya mali taahhüt için ilgili karar yetkisi de gerekir. |
+
+## Toplu karar ekranı
+
+Pazartesi sabahı ajan 248 müşterinin açık bakiyelerini ve yazışmalarını inceler. **37 müşteriye hatırlatma önerir.** Ödeme sözü bulunan 12 müşteriyi bekletir, açık itirazı olan 8 müşteriyi incelemeye ayırır. Kalan 191 müşteri için işlem gerekmez.
+
+<img src="gorseller/otomasyon-toplu-karar.svg" width="720" alt="248 müşteriden 37’si için toplam 1.284.500 TL açık bakiye var. Antalya Mobilya ve Murat İnşaat seçili. İkisinin toplamı 173.000 TL.">
+
+**Önerinin nedenini açın.** Deniz Ticaret’in itirazına bağlı kaydı, Akdeniz Gıda’nın ödeme sözü verdiği e-postayı veya bir müşterinin son tahsilatını inceleyin. İstisnaları bekletebilir, seçimden müşteri çıkarabilir veya incelemeyi erteleyebilirsiniz.
+
+### İki müşteriyi seçin, iki ayrı iletiyi görün
+
+Antalya Mobilya ve Murat İnşaat’ı seçtiğinizde 37 önerinin içinden yalnızca bu iki gönderim önizlemeye gelir. Gönderen şirket ve hesabı, alıcı adreslerini, şablon sürümünü, ekleri ve her müşteriye özel metni kontrol edin.
+
+<img src="gorseller/otomasyon-toplu-onay.svg" width="720" alt="Mobilya A.Ş. finans hesabından Antalya Mobilya’ya 48.000 TL ve Murat İnşaat’a 125.000 TL için iki ayrı hatırlatma hazırlanıyor.">
+
+**2 iletiyi onayla** komutu yalnızca gördüğünüz iki gönderimi kapsar. Diğer 35 öneri için izin vermez. Her müşteriye kendi iletisi gider. Bu karar bir sonraki pazartesiye taşınmaz.
+
+Aynı ekranı satın alma önerileri, stok tamamlama, destek taleplerini sınıflandırma ve sözleşme yenileme gibi işlerde de kullanırsınız. Her işlem kendi şirketinin yetki ve onay sınırlarında kalır.
+
+*Bu örnekteki şirketler, tutarlar ve eşikler temsili değerlerdir.*
+
 ## Onay gereken adımları belirleyin
 
 Rutin kontrolleri otomatik çalıştırın. Şirketinizin onay istediği bir adıma gelindiğinde akış durur. Yetkili kişi işlem önizlemesinde hangi kaydın etkileneceğini, kime ulaşılacağını ve onay verdiğinde ne olacağını görür.
@@ -68,6 +114,14 @@ Bir faturanın vadesi geçtiğinde önce açık bakiyeyi ve müşterinin itirazl
 
 [Bildirim Merkezi](bildirim.md) onay bekleyen işi ilgili kişiye duyurur. Bildirimi okumak akışı ilerletmez. Finans sorumlusu onay verdiğinde Otomasyon son kontrolleri yapar. Koşullar hâlâ geçerliyse e-postayı [İletişim Merkezi](iletisim.md) gönderir ve teslim sonucunu izler.
 
+### Onaycı yoksa ne olur?
+
+[İşlerim ve Bildirim Merkezi](bildirim.md) işi yetkili onaycıya ulaştırır. Onaycı uygun değilse vekâletin süresi, kapsamı ve işlem limiti kontrol edilir. Uygun vekil yoksa yöneticiye atama bildirimi gider. Atanan yetkili kişi aynı işi inceler. Atama veya karar zamanında gelmezse tanımlı süre politikası uygulanır. **Sürenin dolması onay sayılmaz.**
+
+### Onaydan sonra koşullar değişirse
+
+Onay, incelediğiniz içeriğe ve dayandığı bilgilere bağlıdır. Alıcı, gönderen hesap, içerik, tutar, ek, şirket kapsamı, kaynak kayıt veya yetki değişirse eski onayla işlem yapılmaz. Rebirth değişen bilgileri önceki değerleriyle birlikte gösterir. Kaynak güncellenir, işlem hâlâ gerekiyorsa ve yetki geçerliyse yeni önizleme [yeniden onaya sunulur](ai-mail.md).
+
 ## Her adımın sonucunu izleyin
 
 Çalıştırma geçmişinde bir kuralı neyin başlattığını, hangi koşulun sağlandığını, kimin onay verdiğini ve son adımın neden çalıştığını veya durduğunu görürsünüz. Her çalıştırmayı ilgili şirket ve kayıt üzerinden inceleyebilirsiniz.
@@ -78,7 +132,7 @@ Bir faturanın vadesi geçtiğinde önce açık bakiyeyi ve müşterinin itirazl
 
 F-2048 için finans sorumlusu saat 10.16’da onay verdi. Bir dakika sonra ödeme ERP’ye işlendi. Otomasyon gönderim öncesi kaydı yeniden okuduğunda bakiyenin kapandığını gördü. Önceki onay geçerliliğini yitirdi ve müşteri gereksiz bir ödeme hatırlatması almadı.
 
-**Kontrol sizde kalır.** Kuralın hangi şirket adına, kimin verdiği yetkiyle çalıştığını görebilir ve kuralı duraklatabilirsiniz. Zamanlanmış işler ve ajanlar yalnızca açıkça tanımlanan yetkilerle çalışır. İşlem anında ilgili şirketteki izin yeniden kontrol edilir. Akışı başlatan kişi başka bir şirkete geçse bile bekleyen işin şirketi değişmez. Ajan ve otomasyon, çalışma şirketinden farklı bir şirket adına yeni belge oluşturmadan veya mali işlem yapmadan önce ilgili şirket için açık onay arar. Gerekli onay yoksa işlem bekler. Bir adım başarısız olduğunda çalıştırma kaydı, sorunun hangi işlemde yaşandığını ve nedenini gösterir.
+**Kontrol sizde kalır.** Akışı duraklatabilir, hangi şirket adına ve hangi kimlikle çalıştığını görebilirsiniz. Bir adım ilerlemediğinde çalıştırma geçmişi eksik yetkiyi, bekleyen onayı veya değişen koşulu gösterir.
 
 ---
 

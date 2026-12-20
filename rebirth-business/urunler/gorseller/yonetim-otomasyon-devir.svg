@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="496" viewBox="0 0 760 496" font-family="Inter, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="496" rx="20" fill="#1c1c1f" stroke="none"/>
+<g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><path d="M16 3.128a4 4 0 0 1 0 7.744"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/></g>
+<text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Ayrılış ve devir</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Yönetim Merkezi   /   Mobilya A.Ş.</text>
+<path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="26" y="103" font-size="21" font-weight="700" fill="#fafafa" text-anchor="start">Sorumlu değişikliği</text>
+<text x="733" y="103" font-size="16" font-weight="700" fill="#bbbdc6" text-anchor="end">Ece Kaya   /   Ayrılış</text>
+<rect x="24" y="130" width="712" height="78" rx="10" fill="#28282d" stroke="none"/>
+<rect x="38" y="146" width="46" height="46" rx="10" fill="#343439" stroke="none"/>
+<g transform="translate(49 157) scale(1.0)" fill="none" stroke="#ff9292" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></g>
+<text x="100" y="163" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Kişisel takip</text>
+<text x="100" y="188" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">Kişisel yetki sona erdi.</text>
+<rect x="535" y="153" width="181" height="30" rx="15" fill="#303036" stroke="none"/>
+<text x="625.5" y="173" font-size="14" font-weight="700" fill="#ff9292" text-anchor="middle">Durdu</text>
+<rect x="24" y="221" width="712" height="78" rx="10" fill="#28282d" stroke="none"/>
+<rect x="38" y="237" width="46" height="46" rx="10" fill="#343439" stroke="none"/>
+<g transform="translate(49 248) scale(1.0)" fill="none" stroke="#ffce86" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M10 12h4"/><path d="M10 8h4"/><path d="M14 21v-3a2 2 0 0 0-4 0v3"/><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"/><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/></g>
+<text x="100" y="254" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Şirketin stok kontrolü</text>
+<text x="100" y="279" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">Hizmet kimliğinin yetkisi geçerli.</text>
+<rect x="535" y="244" width="181" height="30" rx="15" fill="#303036" stroke="none"/>
+<text x="625.5" y="264" font-size="14" font-weight="700" fill="#ffce86" text-anchor="middle">Devir bekliyor</text>
+<rect x="24" y="312" width="712" height="78" rx="10" fill="#28282d" stroke="none"/>
+<rect x="38" y="328" width="46" height="46" rx="10" fill="#343439" stroke="none"/>
+<g transform="translate(49 339) scale(1.0)" fill="none" stroke="#ffce86" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></g>
+<text x="100" y="345" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Kişisel kutuya bağlı adım</text>
+<text x="100" y="370" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">Kurumsal bağlantı gerekli.</text>
+<rect x="535" y="335" width="181" height="30" rx="15" fill="#303036" stroke="none"/>
+<text x="625.5" y="355" font-size="14" font-weight="700" fill="#ffce86" text-anchor="middle">Adım bekliyor</text>
+<rect x="24" y="418" width="712" height="57" rx="10" fill="#24322f" stroke="none"/>
+<g transform="translate(42 435) scale(0.875)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></g>
+<text x="78" y="453" font-size="16" font-weight="700" fill="#8be0be" text-anchor="start">Stok kontrolü sürüyor. Yeni sorumlu atanana kadar uyarı açık.</text></svg>

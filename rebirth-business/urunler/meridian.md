@@ -26,7 +26,7 @@ Meridian’ın blok tabanlı editöründe metin, görsel, dosya, alıntı ve kon
 
 Kariyerinizdeki dönüm noktalarını, girişimlerinizi ve aldığınız kararları kişisel zaman çizginizde birleştirin. Bir girişimi neden başlattığınızı anlatırken ilk müşteri görüşmesine kadar geri gidin. Ekibinizle ürün sayfasını paylaşırken özel notlarınızı kendi alanınızda tutun. Bir bağlantı kurmak, bağlı kayda erişim izni vermez.
 
-Yetkili olduğunuz iki şirketin sonuçlarını bir arada incelerken her bilginin hangi şirkete ait olduğunu görürsünüz. Kararı bir göreve dönüştürdüğünüzde görev tek şirkete bağlanır. Ajan bu şirket için kendisine verilen işlem yetkisiyle çalışır. Başka bir şirketin kayıtlarını incelemek çalışma şirketinizi değiştirmez. Ajan da farklı şirket adına yeni belge üretmeden veya mali işlem yapmadan önce açık onayınızı ister.
+Yetkili olduğunuz iki şirketin sonuçlarını bir arada incelerken her bilginin hangi şirkete ait olduğunu görürsünüz. Kararı bir göreve dönüştürdüğünüzde görev tek şirkete bağlanır. Ajan bu şirket için kendisine verilen işlem yetkisiyle çalışır. Başka bir şirketin kayıtlarını incelemek çalışma şirketinizi değiştirmez. Oturumda sizin adınıza çalışan ajan, çalışma şirketinizden farklı bir şirket adına yeni belge üretmeden veya mali işlem yapmadan önce açık onayınızı ister.
 
 ## Hangi sayfalar birlikte okunsun?
 
@@ -49,6 +49,10 @@ Uzmanlıklarını, bakış açılarını ve kullanacakları yapay zekâ modeller
 **“Ön siparişimiz var.”** Toplantıya eklediğiniz bu bilgi hesabı değiştirir. Gerçekçi ajan, müşterinin taahhüt ettiği miktara göre nakit ihtiyacını yeniden hesaplar. İtirazcı ajan siparişin hangi koşullarda iptal edilebileceğini sorar. Kurucunun bakışını taşıyan ajan, daha önce stok devrine neden öncelik verdiğinizi hatırlatır.
 
 Son sözü siz söylersiniz. Meridian, seçtiğiniz yolu, dayanaklarını ve açık kalan itirazları aynı kararda saklar.
+
+### Şimdi sormak ve düzenli çalıştırmak
+
+“Ödeme sözü veren müşterileri göster” dediğinizde ajan sizin yetkileriniz içinde çalışır ve önerisinin dayandığı yazışmayı gösterir. “Her pazartesi bu incelemeyi tekrarla” dediğinizde [Otomasyon](otomasyon.md) üzerinden şirketi, çalıştıran kimliği ve onay koşullarını tanımlarsınız. Akış siz çevrimdışıyken de çalışabilir. Ajanın seçtiği alıcılara dış ileti gönderilmesi insan onayı bekler.
 
 ## Kararı işe, sonucu hafızaya aktarın
 

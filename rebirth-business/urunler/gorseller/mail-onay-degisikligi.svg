@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="485" viewBox="0 0 760 485" font-family="Inter, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="485" rx="20" fill="#1c1c1f" stroke="none"/>
+<g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></g>
+<text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Önizleme değişti</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">AI Mail   /   Murat İnşaat</text>
+<path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="87" width="712" height="65" rx="10" fill="#372f24" stroke="none"/>
+<g transform="translate(43 108) scale(0.875)" fill="none" stroke="#ffce86" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="M12 8v4"/><path d="M12 16h.01"/></g>
+<text x="82" y="127" font-size="17" font-weight="700" fill="#ffce86" text-anchor="start">Kısmi ödeme geldi. Önceki onay artık geçerli değil.</text>
+<rect x="24" y="177" width="332" height="134" rx="10" fill="#28282d" stroke="none"/>
+<text x="41" y="206" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">10.16   ·   Onay anı</text>
+<text x="41" y="250" font-size="26" font-weight="700" fill="#bbbdc6" text-anchor="start">125.000 TL</text>
+<text x="41" y="287" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Önceki bakiye</text>
+<rect x="404" y="177" width="332" height="134" rx="10" fill="#28282d" stroke="none"/>
+<text x="421" y="206" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">10.17   ·   Yeni durum</text>
+<text x="421" y="250" font-size="26" font-weight="700" fill="#8be0be" text-anchor="start">100.000 TL</text>
+<text x="421" y="287" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">25.000 TL tahsil edildi</text>
+<g transform="translate(369 232) scale(0.875)" fill="none" stroke="#ffce86" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></g>
+<text x="26" y="352" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Taslak güncellendi. Eski tutarla ileti gönderilmedi.</text>
+<text x="26" y="382" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Yeni metni ve dayandığı kaydı inceleyin.</text>
+<rect x="375" y="408" width="361" height="52" rx="10" fill="#ffce86" stroke="none"/>
+<text x="555" y="441" font-size="17" font-weight="700" fill="#1c1c1f" text-anchor="middle">Yeniden onaya gönder</text></svg>

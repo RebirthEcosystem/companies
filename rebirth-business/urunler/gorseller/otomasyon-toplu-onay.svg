@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="624" viewBox="0 0 760 624" font-family="Inter, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="624" rx="20" fill="#1c1c1f" stroke="none"/>
+<g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></g>
+<text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Gönderim önizlemesi</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Mobilya A.Ş.   /   2 seçili</text>
+<path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="27" y="102" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">Gönderen</text>
+<text x="731" y="102" font-size="16" font-weight="700" fill="#fafafa" text-anchor="end">finans@mobilya.example</text>
+<text x="27" y="136" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">Şablon</text>
+<text x="731" y="136" font-size="16" font-weight="700" fill="#fafafa" text-anchor="end">Vadesi geçen ödeme   ·   Sürüm 3</text>
+<path d="M26 157H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="178" width="712" height="136" rx="10" fill="#28282d" stroke="none"/>
+<text x="42" y="209" font-size="18" font-weight="700" fill="#fafafa" text-anchor="start">Antalya Mobilya</text>
+<text x="716" y="209" font-size="15" font-weight="700" fill="#a5caff" text-anchor="end">muhasebe@antalya.example</text>
+<text x="42" y="246" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Merhaba, 48.000 TL tutarındaki ödemenizin vadesi 24 gün önce doldu.</text>
+<text x="42" y="273" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Ödeme durumunu bizimle paylaşabilir misiniz?</text>
+<text x="42" y="297" font-size="14" font-weight="400" fill="#bbbdc6" text-anchor="start">Ek yok</text>
+<rect x="24" y="329" width="712" height="136" rx="10" fill="#28282d" stroke="none"/>
+<text x="42" y="360" font-size="18" font-weight="700" fill="#fafafa" text-anchor="start">Murat İnşaat</text>
+<text x="716" y="360" font-size="15" font-weight="700" fill="#a5caff" text-anchor="end">finans@murat.example</text>
+<text x="42" y="397" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Merhaba, 125.000 TL tutarındaki ödemenizin vadesi 41 gün önce doldu.</text>
+<text x="42" y="424" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Ödeme durumunu bizimle paylaşabilir misiniz?</text>
+<text x="42" y="448" font-size="14" font-weight="400" fill="#bbbdc6" text-anchor="start">Ek yok</text>
+<g transform="translate(26 491) scale(0.875)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></g>
+<text x="59" y="509" font-size="16" font-weight="400" fill="#8be0be" text-anchor="start">Gönderimden önce bakiye, itiraz ve yetki yeniden kontrol edilir.</text>
+<rect x="24" y="550" width="160" height="49" rx="10" fill="#28282d" stroke="none"/>
+<text x="104" y="581" font-size="16" font-weight="700" fill="#fafafa" text-anchor="middle">Listeye dön</text>
+<rect x="200" y="550" width="118" height="49" rx="10" fill="#28282d" stroke="none"/>
+<text x="259" y="581" font-size="16" font-weight="700" fill="#fafafa" text-anchor="middle">Ertele</text>
+<rect x="336" y="550" width="400" height="49" rx="10" fill="#8be0be" stroke="none"/>
+<text x="536" y="581" font-size="17" font-weight="700" fill="#1c1c1f" text-anchor="middle">2 iletiyi onayla</text></svg>

@@ -33,6 +33,10 @@ Bir işlem için bağlantı izni, işlemi yapan kişinin veya ajanın yetkisi ve
 
 Kargo hesabının yetkisi sona erdiğinde, bağlantı kartından son başarılı işlemi ve hata nedenini inceleyin. **Yetkiyi yenile** ile hesabı yeniden doğrulayın. İşlem geçmişinde, hangi gönderiler için sağlayıcıdan yanıt alındığını kontrol edin. Sonucu belirsiz bir gönderiyi yeniden oluşturmadan önce durumunu doğrulayın.
 
+## Kurumsal akışta kişisel bağlantı kullanılırsa
+
+Şirket adına çalışan [otomasyonlar](otomasyon.md) için şirket bağlantısını seçin. İstisna olarak kişisel posta kutusu seçerseniz kurulum sırasında hangi adımın bu kişiye bağlı olduğunu görürsünüz. Kişi şirketten ayrılırsa bu adımdaki gönderim durur. Yetkili yönetici, devir sırasında ilgili adımı uygun bir şirket bağlantısına bağlayabilir. Kişisel kutu veya erişim izni şirkete aktarılmaz.
+
 ## Kaldırmadan önce etkisini görün
 
 <img src="gorseller/baglantilarim-etki.svg" width="720" alt="WhatsApp hattını kaldırmadan önce Destek Masası, CRM ve teknik destek kuralında hangi işlemlerin duracağı gösteriliyor.">

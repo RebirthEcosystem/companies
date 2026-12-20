@@ -28,6 +28,10 @@ Mobilya A.Ş. bu ay 180.000 TL, Tasarım A.Ş. ise 120.000 TL satış yaptı. Ho
 
 <img src="gorseller/home-sirket.svg" width="720" alt="Home iki şirketin toplam 300.000 TL satışını gösteriyor. Tasarım A.Ş. satırı yalnızca o şirketin satışlarına açılıyor.">
 
+## Pazartesi sabahı 37 öneri, tek inceleme
+
+Bekleyen işlerinizde **Tahsilat hatırlatmaları** kartını açın. [Toplu karar ekranında](otomasyon.md#toplu-karar-ekranı) ajan önerilerini, ödeme sözlerini ve itirazları inceleyin. Kartı açmak hiçbir iletiyi göndermez. Hangi gönderimleri onaylayacağınızı önizlemede siz seçersiniz.
+
 ## Açılış ekranını siz seçin
 
 Home’u başlangıç sayfanız yapabilir veya doğrudan çalıştığınız uygulamayı açabilirsiniz. Sabah sevkiyat ekranıyla başlayan bir çalışan, gün içinde [Hub](hub.md) üzerinden Home’a dönüp diğer işlerine bakabilir.

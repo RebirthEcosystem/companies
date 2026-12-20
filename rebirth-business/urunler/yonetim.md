@@ -59,6 +59,20 @@ Deniz şirketten ayrıldığında Mobilya A.Ş. erişimini kapatıp açık işle
 
 Kişisel hesap ve diğer şirketlerdeki üyelikler korunur. Şirketin doğrulanmış alan adında oluşturduğu yönetilen hesap ise şirketin denetiminde kalır.
 
+### Bir çalışan ayrılınca otomasyonları ne olur?
+
+Ayrılış ekranında kişinin oluşturduğu akışları, sorumlu olduğu işleri ve kişisel erişimine bağlı adımları ayrı ayrı görürsünüz. Ece’nin şirket üyeliği sona erdiğinde onun adına yapılan takip durur. Ece’nin sorumlu olduğu stok kontrolü ise şirketin kendi hizmet kimliğiyle çalışıyorsa ve gerekli izinler geçerliyse devam eder.
+
+<img src="gorseller/yonetim-otomasyon-devir.svg" width="720" alt="Ece’nin kişisel takibi durdu. Şirketin stok kontrolü sürüyor ve sorumlu ataması bekliyor. Kişisel kutuya bağlı adım yeni bağlantı bekliyor.">
+
+Sorumlusuz kalan kurumsal akış için sağlık uyarısı açılır. Devir listesinde yeni sorumluyu atar, [kişisel bağlantıya bağımlı adımları](baglantilarim.md) incelersiniz. Sorumluyu değiştirmek eski çalışanın izinlerini devretmez. Kullanılamayan bağlantıya bağlı adım, geçerli ve yetkili bir bağlantı sağlanana kadar bekler.
+
+### Ajanın yetkisini inceleyin
+
+Bir ajanın hangi şirket adına, hangi uygulamada ve hangi sınırlar içinde çalıştığını inceleyin. Örneğin tahsilat hizmeti bakiyeleri okuyabilir ve öneri hazırlayabilir. Alıcıları kendisi değerlendirdiyse [toplu gönderim](otomasyon.md#toplu-karar-ekranı) insan kararı bekler. Özerklik düzeyini yükseltmek eksik bir izni tamamlamaz.
+
+Sizin adınıza çalışan bir ajanın yetki kaydında kendi işlem hakkınızı, kurum politikasını ve ajana devrettiğiniz izinleri birlikte görürsünüz. Şirket, şube, hesap ve kayıt kapsamını, geçerlilik süresini, tutar ve işlem limitlerini kontrol edebilirsiniz. Özerklik seviyesi, ayrıca gereken onay ve yetkiyi geri aldığınızda ne olacağı ayrı ayrı gösterilir. En dar sınır geçerlidir. Ajan sizin yetkinizi aşamaz.
+
 ## Şirketin diğer yönetim alanları
 
 | Alan | Burada ne yaparsınız? |
