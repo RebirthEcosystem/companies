@@ -6,11 +6,11 @@
 
 **Rebirth Otomasyon, kaynak ile hedef arasındaki işleyişi yönetir.** Akışı başlatan olayı veya zamanı seçer, hangi koşulda hangi uygulamanın ne yapacağını belirlersiniz. Görsel tasarımcıda uygulama işlemlerini, yapay zekâ ajanlarını ve insan onaylarını birbirine bağlar, her adımın sonucunu izlersiniz.
 
-<img src="gorseller/otomasyon-akis.svg" width="720" alt="Görsel akışta WhatsApp mesajı ajan tarafından inceleniyor. Teknik destek ve ön inceleme yolları ekip bildirimi, yanıt taslağı ve temsilci adımında birleşiyor.">
+<img src="gorseller/otomasyon-akis.svg" width="720" alt="WhatsApp destek hattından gelen mesajı ajan inceliyor. Her iki yolun hedefi Rebirth Destek Masası. Teknik destek ve ön inceleme yolları ekip bildirimi, yanıt taslağı ve temsilci adımında birleşiyor.">
 
 ## Kaynaktan hedefe bir iş akışı
 
-Bu örnekte **kaynak** WhatsApp destek hattı, **hedef** Rebirth Destek Masası’dır. Yeni bir mesaj geldiğinde ajan konuyu inceler. Mesaj teknik bir sorunla ilgiliyse Otomasyon, Destek Masası’nda teknik destek talebi açar. Diğer mesajları ön inceleme ekibine yönlendirir.
+Bu örnekte **kaynak** WhatsApp destek hattı, **hedef** Rebirth Destek Masası’dır. Şirket doğrulandıktan sonra ajan mesajın konusunu önerir. Otomasyon, teknik sorunları [Destek Masası](destek-masasi.md) içindeki Teknik Destek ekibine, diğer mesajları ön inceleme ekibine yönlendirir.
 
 Görsel akış tasarımcısında adımları katalogdan sürükleyip iki yolu aynı noktada birleştirin. İlgili ekibe bildirim gitsin, ajan yanıt taslağı hazırlasın ve temsilci metni inceleyip müşteriye göndersin.
 
@@ -18,37 +18,43 @@ Görsel akış tasarımcısında adımları katalogdan sürükleyip iki yolu ayn
 
 Tekrarlanan bir iş için önce **ne zaman**, sonra **hangi koşulda**, son olarak **ne yapılacağını** seçin. Katalogda uygulamalarınızın sunduğu işlemleri bulursunuz. Her sabah aynı kontrolü çalıştırabilir veya stok hareketi kaydedildiği anda harekete geçebilirsiniz.
 
-<img src="gorseller/otomasyon-katalog.svg" width="720" alt="Her iş günü 08.30’da ana depodaki M2 sandalye stoku 20 adedin altındaysa açık talep kontrol edilir ve gerekirse satın alma talebi açılır.">
+<img src="gorseller/otomasyon-katalog.svg" width="720" alt="Her iş günü 08.30’da Otomasyon, ERP’de ana depodaki M2 sandalye stokunu kontrol eder. Stok 20 adedin altındaysa ve açık satın alma talebi yoksa yeni talep oluşturur.">
 
-### Aynı ihtiyaç için tek talep
+### ERP’de aynı ürün ve depo için tek açık satın alma talebi
 
 Mobilya A.Ş. her iş günü saat 08.30’da ana depodaki M2 sandalye stokunu kontrol ediyor. [ERP](erp.md) üzerinde belirlenen stok sınırı 20 adettir. Kullanılabilir miktar 18 adede düştüğünde kural açık satın alma taleplerine bakar.
 
-Aynı ürün ve depo için açık talep varsa kural burada durur. Yoksa yeni bir talep oluşturur. Ertesi sabah stok hâlâ düşükse ekip aynı ihtiyaç için ikinci bir taleple karşılaşmaz.
+Ana depodaki M2 sandalye için açık bir satın alma talebi varsa akış durur. Yoksa Otomasyon ERP’de bir satın alma talebi oluşturur. Ertesi sabah stok hâlâ düşükse önceki talep açık kaldığı sürece yenisi açılmaz.
 
 ## Tek ekip, farklı şirketler
 
 Bir holdingin şirketlerine ayrı ekipler kurabilir veya hepsine tek bir [Destek Masası](destek-masasi.md) üzerinden hizmet verebilirsiniz. Bağlantıyı kurarken şirketi ve varsayılan ekibi seçersiniz. Otomasyon, talebin konusuna göre aynı şirket içinde farklı bir departmana yönlendirme yapar.
 
-<img src="gorseller/otomasyon-yonlendirme.svg" width="720" alt="İnşaat, yazılım ve fintech şirketlerinin dört kanalı aynı ekipte farklı departmanlara yönleniyor. Şirketi belirsiz genel hat mesajı ön kabulde bekliyor.">
+<img src="gorseller/otomasyon-yonlendirme.svg" width="720" alt="İnşaat, yazılım ve fintech şirketlerinin dört kanalı aynı ekipte farklı departmanlara yönleniyor. Holdingin genel hattına gelen mesaj, şirket doğrulanana kadar ön kabulde bekliyor.">
 
 ### Şirketi bağlantıdan, ekibi konudan belirleyin
 
 Döşemealtı projesi için web formundan gelen fiyat sorusu İnşaat A.Ş.’nin satış ekibine, özel müşteri panelinden gelen hata bildirimi Yazılım A.Ş.’nin teknik ekibine gider. Müşteriye şirket sorulmaz. Temsilci yalnızca yetkili olduğu talepleri şirket rozetleriyle görür. Başka bir talebe geçtiğinde her kayıt kendi şirketinin erişim kurallarıyla açılır.
 
-**Ortak hatta şirket belirsizse** mesajı sınırlı bir ön kabul kuyruğuna yönlendirin. Ajan, mesaj metninden bir ekip önerebilir. Bu öneri müşteri kimliğini doğrulamaz ve şirket kayıtlarına erişim sağlamaz. Yetkili temsilci hedef şirketi doğrulayıp talebi ilgili ekibe aktarır.
+Fintech A.Ş.’ye bağlı WhatsApp hattında şirketi bağlantı belirler. “Havale itirazı” ifadesi yalnızca İşlem İtirazı ekibinin seçiminde kullanılır.
+
+**Şirket doğrulanamıyorsa** mesaj ön kabulde bekler. Örneğin holdingin genel hattına aynı mesaj geldiğinde şirketlerin müşteri geçmişi kapalı kalır. Ajan, mesaj metninden bir ekip önerebilir. Bu öneri müşteri kimliğini doğrulamaz ve şirket kayıtlarına erişim sağlamaz. Yetkili temsilci hedef şirketi doğrulayıp talebi ilgili ekibe aktarır.
 
 ## Yapay zekâ ajanını akışa ekleyin
 
 Bir mesajın konusunu belirlemek, içeriğini özetlemek veya yanıt hazırlamak için akışa bir ajan ekleyin. Hangi bilgileri kullanabileceğini ve çıktısının sonraki adımı nasıl etkileyeceğini belirleyin. Ajan, yalnızca ilgili şirket için yetkili olduğu kaynaklara erişir.
 
-<img src="gorseller/otomasyon-ajan.svg" width="720" alt="Yazılım A.Ş. müşterisinin PDF sorununa teknik destek öneren ajan, 1048 numaralı talep için temsilcinin inceleyeceği bir yanıt hazırlıyor.">
+<img src="gorseller/otomasyon-ajan.svg" width="720" alt="Yazılım A.Ş. müşterisinin PDF sorununa teknik destek öneren ajan, yeni oluşturulan 1048 numaralı talep için temsilcinin inceleyeceği bir yanıt hazırlıyor.">
 
 ### Temsilciye hazır bir taslak sunun
 
 Yazılım A.Ş.’nin WhatsApp hattına “Güncellemeden sonra faturayı PDF olarak kaydedemiyorum” mesajı geldi. Bağlantı, talebin hangi şirkete ait olduğunu belirler. Ajan, yalnızca bu şirketin izin verdiği kaynakları kullanarak Teknik Destek ekibini önerir.
 
-Otomasyon, Destek Masası’nda 1048 numaralı talebi açar. Ajan eksik sürüm bilgisini soran bir taslak hazırlar. Temsilci taslağı değiştirebilir. **Yanıt hazırlama yetkisi, müşteriye mesaj gönderme yetkisi vermez.**
+Bu örnekte Destek Masası, mesajı mevcut bir taleple eşleştiremez. Otomasyonun yönlendirmesiyle **yeni bir teknik destek talebi oluşturur (#1048)**. Ajan eksik sürüm bilgisini soran bir taslak hazırlar. Temsilci taslağı inceleyip gönderir.
+
+Müşteri aynı konuşmada sürüm bilgisini gönderdiğinde Destek Masası yanıtı **mevcut talebe (#1048) ekler**. İkinci bir talep açılmaz.
+
+**Yanıt hazırlama yetkisi, müşteriye mesaj gönderme yetkisi vermez.**
 
 ## Onay gereken adımları belirleyin
 
