@@ -89,7 +89,7 @@ Kendi arayüzü olması, ayrı lisanslanması ve başka uygulama olmadan çalı�
 
 | Bileşen | Ne işe yarar? |
 |---|---|
-| **Drive** | Bütün uygulamaların dosyalarını saklayan ve paylaşan ortak dosya hizmetidir. |
+| **Drive** | Rebirth uygulamalarının dosyaları referansla bağlamak, sürümleri ve erişimi yönetmek için kullandığı ortak hizmettir. |
 | **Çıktı** | Belge şablonu, tasarım, yazdırma ve PDF üretimini tek yerden sağlar. |
 | **Yönetim** | Kişileri, erişimleri ve organizasyonu yöneticinin düzenlediği ekranlardır. |
 | **Yapılandırma** | Numara serileri, tanım tabloları, parametreler ve politikaları tutar. |
@@ -144,7 +144,7 @@ Kendi arayüzü olması, ayrı lisanslanması ve başka uygulama olmadan çalı�
 | **Rebirth AI Identity** | Parolaları, geçiş anahtarlarını ve doğrulama bilgilerini kullanıcının kontrolünde tutmayı, erişim kaybı riskini önceden göstermeyi hedefler. |
 | **Rebirth AI Mail** | Posta kutularını bir araya getirir, taahhütleri ve takip gerektiren iletileri ayırır. Yanıt taslakları ve yetkilendirilmiş görevlerle çalışır. |
 | **Rebirth AI Contacts** | Kişileri kurumları ve görüşme geçmişleriyle bulmayı, yinelenen kayıtları incelemeyi ve doğru kişiye ulaşmayı hedefler. |
-| **Rebirth AI Drive** | Dosya ve klasörlerle çalışılan uygulamadır. Katman 2’deki Drive hizmetini kullanır. Bulut, hibrit ve yerel kullanım seçenekleri öngörülür. |
+| **Rebirth AI Drive** | Kişisel ve kurumsal dosyalarınızı bağımsız yönetir, hangi kaydın hangi sürümü kullandığını görürsünüz. Özel bulut sunucusu, hibrit, yerel veya Google Drive seçeneklerinde yönetim Rebirth’te kalır. |
 
 </details>
 

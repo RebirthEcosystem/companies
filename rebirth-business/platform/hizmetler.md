@@ -2,7 +2,7 @@
 
 20 Aralık 2026 · Kısa tanıtımdan
 
-**Drive** — Bütün uygulamaların dosyalarını saklayan ve paylaşan ortak dosya hizmetidir.
+**[Drive](../urunler/ai-drive.md)** — Rebirth uygulamalarının dosyaları referansla bağlamak, sürümleri ve erişimi yönetmek için kullandığı ortak hizmettir.
 
 **Çıktı** — Belge şablonu, tasarım, yazdırma ve PDF üretimini tek yerden sağlar.
 

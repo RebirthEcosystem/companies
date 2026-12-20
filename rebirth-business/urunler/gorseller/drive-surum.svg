@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="452" viewBox="0 0 760 452" font-family="Inter, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="452" rx="20" fill="#1c1c1f" stroke="none"/>
+<g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></g>
+<text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Kullanım defteri</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">M2-yesil.jpg    /    D-1048</text>
+<path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="83" width="711" height="90" rx="10" fill="#28282d" stroke="none"/>
+<rect x="40" y="92" width="75" height="71" rx="10" fill="#bbcfc7" stroke="none"/>
+<g transform="translate(43 93) scale(0.58)">
+<ellipse cx="62" cy="108" rx="54" ry="7" fill="#000" opacity=".18"/>
+<path d="M25 21L32 65L23 102 M88 16L97 56L109 97 M52 76L48 111 M97 68L101 106" fill="none" stroke="#2f3841" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20 16Q18 7 28 7L82 3Q91 2 93 10L97 34L24 41Z M28 56L84 47L109 60L51 74Z" fill="#549c83" stroke="#384250" stroke-width="2"/><path d="M28 56L51 74L109 60V68L51 82L28 64Z" fill="#384250"/>
+</g>
+<text x="132" y="119" font-size="19" font-weight="700" fill="#fafafa" text-anchor="start">Yeni fotoğrafı yayımla</text>
+<text x="132" y="148" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Sürüm 3   →   Sürüm 4</text>
+<rect x="546" y="112" width="170" height="30" rx="15" fill="#303036" stroke="none"/>
+<text x="631.0" y="132" font-size="14" font-weight="700" fill="#ffce86" text-anchor="middle">Etki önizlemesi</text>
+<text x="31" y="213" font-size="15" font-weight="700" fill="#bbbdc6" text-anchor="start">Kullanıldığı yer</text>
+<text x="333" y="213" font-size="15" font-weight="700" fill="#bbbdc6" text-anchor="start">Bağlantı</text>
+<text x="555" y="213" font-size="15" font-weight="700" fill="#bbbdc6" text-anchor="start">Yayın sonrası</text>
+<path d="M26 230H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(32 245) scale(0.8333333333333334)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><polyline points="3.29 7 12 12 20.71 7"/><path d="m7.5 4.27 9 5.15"/></g>
+<text x="66" y="261" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">ERP   /   M2 sandalye</text>
+<text x="333" y="261" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Güncel sürüm</text>
+<text x="555" y="261" font-size="16" font-weight="700" fill="#8be0be" text-anchor="start">Sürüm 4</text>
+<path d="M26 279H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(32 294) scale(0.8333333333333334)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></g>
+<text x="66" y="310" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">CMS   /   Ürün sayfası</text>
+<text x="333" y="310" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Güncel sürüm</text>
+<text x="555" y="310" font-size="16" font-weight="700" fill="#8be0be" text-anchor="start">Sürüm 4</text>
+<path d="M26 328H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(32 343) scale(0.8333333333333334)" fill="none" stroke="#ffce86" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="16" r="1"/><rect x="3" y="10" width="18" height="12" rx="2"/><path d="M7 10V7a5 5 0 0 1 10 0v3"/></g>
+<text x="66" y="359" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Teklif   /   T-826</text>
+<text x="333" y="359" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Sabit sürüm</text>
+<text x="555" y="359" font-size="16" font-weight="700" fill="#ffce86" text-anchor="start">Sürüm 3</text>
+<rect x="24" y="378" width="712" height="57" rx="10" fill="#24322f" stroke="none"/>
+<g transform="translate(42 395) scale(0.875)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M10.5 22H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v6"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="m14 20 2 2 4-4"/></g>
+<text x="78" y="413" font-size="16" font-weight="700" fill="#8be0be" text-anchor="start">Müşteriye gönderilen teklif ilk günkü görselini korur.</text></svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="492" viewBox="0 0 760 492" font-family="Inter, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="492" rx="20" fill="#1c1c1f" stroke="none"/>
+<g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><polyline points="3.29 7 12 12 20.71 7"/><path d="m7.5 4.27 9 5.15"/></g>
+<text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">ERP    /    Ürün kartı</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">M2 sandalye    /    Ürün görseli</text>
+<path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="82" width="712" height="60" rx="10" fill="#28282d" stroke="none"/>
+<g transform="translate(42 102) scale(0.875)" fill="none" stroke="#a5caff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></g>
+<text x="78" y="118" font-size="17" font-weight="400" fill="#fafafa" text-anchor="start">Ürün görseli seçin</text>
+<rect x="589" y="93" width="132" height="38" rx="10" fill="#35445d" stroke="none"/>
+<text x="655" y="118" font-size="16" font-weight="700" fill="#a5caff" text-anchor="middle">Gözat</text>
+<path d="M654 132V169m-5 -6l5 6 5 -6" fill="none" stroke="#a5caff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="176" width="712" height="146" rx="10" fill="#242f2e" stroke="#477265"/>
+<rect x="40" y="191" width="125" height="115" rx="10" fill="#bbcfc7" stroke="none"/>
+<g transform="translate(44 192) scale(0.95)">
+<ellipse cx="62" cy="108" rx="54" ry="7" fill="#000" opacity=".18"/>
+<path d="M25 21L32 65L23 102 M88 16L97 56L109 97 M52 76L48 111 M97 68L101 106" fill="none" stroke="#2f3841" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20 16Q18 7 28 7L82 3Q91 2 93 10L97 34L24 41Z M28 56L84 47L109 60L51 74Z" fill="#549c83" stroke="#384250" stroke-width="2"/><path d="M28 56L51 74L109 60V68L51 82L28 64Z" fill="#384250"/>
+</g>
+<text x="184" y="211" font-size="19" font-weight="700" fill="#8be0be" text-anchor="start">Rebirth AI Drive</text>
+<text x="184" y="245" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Ürünler   /   M2 sandalye</text>
+<text x="184" y="283" font-size="18" font-weight="700" fill="#fafafa" text-anchor="start">M2-yesil.jpg</text>
+<rect x="514" y="255" width="203" height="44" rx="10" fill="#8be0be" stroke="none"/>
+<text x="615" y="283" font-size="16" font-weight="700" fill="#1c1c1f" text-anchor="middle">Bu görseli kullan</text>
+<path d="M614 301V347m-5 -6l5 6 5 -6" fill="none" stroke="#8be0be" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="355" width="712" height="115" rx="10" fill="#28282d" stroke="none"/>
+<g transform="translate(42 372) scale(0.875)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M9 17H7A5 5 0 0 1 7 7h2"/><path d="M15 7h2a5 5 0 1 1 0 10h-2"/><line x1="8" x2="16" y1="12" y2="12"/></g>
+<text x="77" y="389" font-size="17" font-weight="700" fill="#8be0be" text-anchor="start">ERP’ye dönen dosya referansı</text>
+<text x="45" y="421" font-size="14" font-weight="400" fill="#bbbdc6" text-anchor="start">id</text>
+<text x="45" y="450" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">D-1048</text>
+<text x="242" y="421" font-size="14" font-weight="400" fill="#bbbdc6" text-anchor="start">thumbnail</text>
+<text x="242" y="450" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start"></text>
+<text x="443" y="421" font-size="14" font-weight="400" fill="#bbbdc6" text-anchor="start">Dosya adı</text>
+<text x="443" y="450" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">M2-yesil.jpg</text>
+<rect x="331" y="401" width="53" height="54" rx="10" fill="#bbcfc7" stroke="none"/>
+<g transform="translate(334 404) scale(0.41)">
+<ellipse cx="62" cy="108" rx="54" ry="7" fill="#000" opacity=".18"/>
+<path d="M25 21L32 65L23 102 M88 16L97 56L109 97 M52 76L48 111 M97 68L101 106" fill="none" stroke="#2f3841" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20 16Q18 7 28 7L82 3Q91 2 93 10L97 34L24 41Z M28 56L84 47L109 60L51 74Z" fill="#549c83" stroke="#384250" stroke-width="2"/><path d="M28 56L51 74L109 60V68L51 82L28 64Z" fill="#384250"/>
+</g></svg>
