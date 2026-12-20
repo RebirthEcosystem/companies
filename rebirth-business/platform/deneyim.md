@@ -48,7 +48,9 @@ ERP’de bu ekranı **Rebirth Otomasyon, Meridian veya WORK satın almadan** kul
 
 **[Bağlantılarım](../urunler/baglantilarim.md)** — Kişisel ve kurumsal bağlantıların izinlerini, sağlığını, tüketimini ve kaldırma etkisini gösterir. Kişisel bağlantılar Rebirth Hesabı’ndan, şirket bağlantıları Yönetim Merkezi’nden yönetilir.
 
-**Yapay zekâ asistanı** — Meridian'ın her uygulamanın içinden açılan, kullanıcının yetkileriyle çalışan yüzüdür.
+**Rebirth AI Asistan** — [Ortak yapay zekâ hizmetlerini](rebirth-ai.md) çalıştığınız ekrana taşır. Asistanı kullanmak için [Meridian](../urunler/meridian.md) gerekmez. Meridian, kaynaklarınızı birlikte düzenlediğiniz bağımsız çalışma alanıdır.
+
+**[Ortak arama](arama-ve-referans.md)** — Üst çubukta yetkili kayıtları ve komutları bulur, İlişkiler Gezgini ile kaynaklarına geçersiniz.
 
 **Tasarım sistemi** — Pencere, tablo, form, komut ve tema gibi ortak arayüz parçalarıdır.
 

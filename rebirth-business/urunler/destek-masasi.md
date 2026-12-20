@@ -52,7 +52,7 @@ Destek Masası kendi müşteri kayıtlarıyla çalışır. Başlamak için ERP l
 
 ### Bilgi bankası ve yapay zekâ desteği
 
-[Meridian](meridian.md) görüşmeyi özetler, ilgili bilgi bankası makalelerini bulur ve çözüm önerileri sunar. Örnekte temsilci, gelen fotoğrafı M2 menteşe kontrolü makalesiyle birlikte değerlendirir. Ajan, yerinde inceleme için bayiden uygun gün isteyen bir yanıt hazırlar.
+[Rebirth AI Asistan](../platform/rebirth-ai.md) görüşmeyi özetler, ilgili bilgi bankası makalelerini bulur ve çözüm önerileri sunar. Örnekte temsilci, gelen fotoğrafı M2 menteşe kontrolü makalesiyle birlikte değerlendirir. Ajan, yerinde inceleme için bayiden uygun gün isteyen bir yanıt hazırlar. Bu incelemeyi [Meridian](meridian.md) içinde ilgili ürün sayfasıyla birlikte sürdürebilirsiniz.
 
 **Ajanın hazırladığı yanıtta gönderim kararı temsilcidedir.** Tutar, teslim tarihi veya ödeme sözü içeren bir taahhüt için ilgili karar yetkisi gerekir. [Önceden yetkilendirilmiş bir alındı bildirimi](iletisim.md) ise tanımlı kural ve şablonla otomatik gönderilebilir.
 

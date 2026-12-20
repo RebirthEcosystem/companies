@@ -93,7 +93,7 @@ Bir proje klasörünü [AI Drive](ai-drive.md) üzerinden paylaşabilir, proje p
 
 > Teslim edilemeyen gönderileri bul ve ERP’deki siparişlerle karşılaştır.
 
-Mobilya A.Ş. bu görev için [Meridian](meridian.md) Lojistik Ajanı’na kargo hesabında 30 dakikalık okuma izni verir. Ajan gönderi durumunu görebilir. Yeni gönderi oluşturamaz, mevcut gönderiyi iptal edemez. ERP’deki siparişler için ayrıca okuma yetkisi gerekir.
+Mobilya A.Ş. bu görev için [Meridian](meridian.md) üzerinden çalışan [Rebirth AI](../platform/rebirth-ai.md) Lojistik Ajanı’na kargo hesabında 30 dakikalık okuma izni verir. Ajan gönderi durumunu görebilir. Yeni gönderi oluşturamaz, mevcut gönderiyi iptal edemez. ERP’deki siparişler için ayrıca okuma yetkisi gerekir.
 
 <img src="gorseller/identity-ajan.svg" width="760" alt="Örnek görevde ajan 30 dakika boyunca yalnızca gönderi durumlarını okuyabiliyor. Resmî API için Entegrasyon Merkezi, desteklenen web paneli için AI Identity kullanılıyor.">
 

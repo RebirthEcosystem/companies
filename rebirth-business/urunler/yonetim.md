@@ -82,12 +82,12 @@ Sizin adınıza çalışan bir ajanın yetki kaydında kendi işlem hakkınızı
 | Alan | Burada ne yaparsınız? |
 |---|---|
 | Uygulamalar | Şirkette etkin uygulamaları ve bunlara kimlerin eriştiğini incelersiniz. |
-| Lisanslar ve Abonelikler | Kullanıcı kapasitesini, atamaları ve yenileme tarihlerini izlersiniz. Satın alma ve yenileme için Store’a geçersiniz. |
+| [Lisanslar ve Abonelikler](../platform/lisans-denetimi.md) | Kullanıcı kapasitesini, atamaları ve yenileme tarihlerini izlersiniz. Satın alma ve yenileme için Store’a geçersiniz. |
 | Güvenlik | Şirketin doğrulama koşullarını, erişim risklerini ve yönetici erişimini kurtarma seçeneklerini kontrol edersiniz. |
-| Yapay zekâ ve Ajanlar | Hangi ajanın hangi şirket verisini okuyabileceğini, ne önerebileceğini ve hangi işlemler için onay isteyeceğini belirlersiniz. |
+| [Yapay zekâ ve Ajanlar](../platform/rebirth-ai.md) | Hangi ajanın hangi şirket verisini okuyabileceğini, ne önerebileceğini ve hangi işlemler için onay isteyeceğini belirlersiniz. |
 | Bağlantılar | [Bağlantılarım](baglantilarim.md) üzerinden şirket hesaplarını, kullanım izinlerini ve bir bağlantıyı kaldırmanın etkisini incelersiniz. |
-| Yapılandırma | Şirketin ortak tanımlarını, varsayılanlarını ve uygulamaların kullandığı politikaları düzenlersiniz. |
-| Denetim | Bir yetkiyi kimin, ne zaman ve hangi kapsamda değiştirdiğini izlersiniz. |
+| [Yapılandırma](../platform/yapilandirma.md) | Şirketin ortak tanımlarını, varsayılanlarını ve uygulamaların kullandığı politikaları düzenlersiniz. |
+| [Denetim](../platform/denetim.md) | Bir yetkiyi kimin, ne zaman ve hangi kapsamda değiştirdiğini izlersiniz. |
 
 ## Yönetimin sınırları
 

@@ -38,7 +38,7 @@ K-01 üzerinden kargo durumunu sorgularken kimsenin kişisel kasasını açması
 
 ## Bağlantı nerede çalışır?
 
-**Bağlı** düğümde izin verilen dış hizmetler kullanılabilir. **Kısıtlı** düğümde dış bağlantılar lisans ve güncellemeyle sınırlıdır. Müşterinin açtığı kanal yayını istisnası sipariş veya stok çekme izni vermez. **Kapalı ağda** dış sağlayıcılara bağlantı kurulmaz. Yerel dosyalar Stüdyo’da düğüm içinde işlenir.
+**Bağlı** düğümde izin verilen dış hizmetler kullanılabilir. **Kısıtlı** düğümde genel kural lisans ve güncelleme trafiğidir. Müşterinin açtığı [ticari kanal](../platform/ticari-kanal-kayitlari.md) yayını istisnası sipariş veya stok çekme izni vermez. **Kapalı ağda** dış sağlayıcılara bağlantı kurulmaz. Yerel dosyalar Stüdyo’da düğüm içinde işlenir.
 
 ---
 

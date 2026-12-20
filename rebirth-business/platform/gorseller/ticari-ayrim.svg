@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="418" viewBox="0 0 760 418" font-family="Arial,sans-serif" role="img"><title>Pazaryeri mağazası · K-04  /  Örnek</title>
+<rect x="0" y="0" width="760" height="418" rx="20" fill="#1b1c22"/>
+<rect x="24" y="22" width="34" height="30" rx="9" fill="#233f3d"/>
+<text x="41" y="43" font-size="15" fill="#74e2c0" font-weight="700" text-anchor="middle">02</text>
+<text x="72" y="44" font-size="22" fill="#f7f8fc" font-weight="700" text-anchor="start">Pazaryeri mağazası</text>
+<text x="734" y="42" font-size="15" fill="#babfce" font-weight="400" text-anchor="end">K-04  /  Örnek</text>
+<text x="43" y="94" font-size="15" fill="#babfce" font-weight="400" text-anchor="start">Ne yönetiliyor?</text>
+<text x="301" y="94" font-size="15" fill="#babfce" font-weight="400" text-anchor="start">Sorumlu</text>
+<text x="538" y="94" font-size="15" fill="#babfce" font-weight="400" text-anchor="start">Örnek</text>
+<rect x="24" y="108" width="712" height="52" rx="13" fill="#282a32"/>
+<text x="43" y="141" font-size="17" fill="#f7f8fc" font-weight="700" text-anchor="start">Yayın yeri</text>
+<text x="301" y="141" font-size="16" fill="#f7f8fc" font-weight="400" text-anchor="start">Ticari Kanal Kayıtları</text>
+<rect x="527" y="119" width="194" height="29" rx="14" fill="#21413b"/>
+<text x="624.0" y="139" font-size="15" fill="#74e2c0" font-weight="700" text-anchor="middle">Mobilya Mağazası</text>
+<rect x="24" y="168" width="712" height="52" rx="13" fill="#282a32"/>
+<text x="43" y="201" font-size="17" fill="#f7f8fc" font-weight="700" text-anchor="start">Sağlayıcı hesabı</text>
+<text x="301" y="201" font-size="16" fill="#f7f8fc" font-weight="400" text-anchor="start">Entegrasyon Merkezi</text>
+<rect x="527" y="179" width="194" height="29" rx="14" fill="#233654"/>
+<text x="624.0" y="199" font-size="15" fill="#95c1ff" font-weight="700" text-anchor="middle">Yetkili bağlantı</text>
+<rect x="24" y="228" width="712" height="52" rx="13" fill="#282a32"/>
+<text x="43" y="261" font-size="17" fill="#f7f8fc" font-weight="700" text-anchor="start">Teknik sır</text>
+<text x="301" y="261" font-size="16" fill="#f7f8fc" font-weight="400" text-anchor="start">Gizli Anahtarlar</text>
+<rect x="527" y="239" width="194" height="29" rx="14" fill="#393c47"/>
+<text x="624.0" y="259" font-size="15" fill="#babfce" font-weight="700" text-anchor="middle">Tanımlı</text>
+<rect x="24" y="288" width="712" height="52" rx="13" fill="#282a32"/>
+<text x="43" y="321" font-size="17" fill="#f7f8fc" font-weight="700" text-anchor="start">Müşteri mesajı</text>
+<text x="301" y="321" font-size="16" fill="#f7f8fc" font-weight="400" text-anchor="start">Destek Masası</text>
+<rect x="527" y="299" width="194" height="29" rx="14" fill="#463624"/>
+<text x="624.0" y="319" font-size="15" fill="#ffd087" font-weight="700" text-anchor="middle">WhatsApp talebi</text>
+<path d="M25 360 L735 360" fill="none" stroke="#353944" stroke-width="2" stroke-linecap="round"/>
+<circle cx="36" cy="389" r="5" fill="#74e2c0"/>
+<text x="51" y="395" font-size="16" fill="#74e2c0" font-weight="700" text-anchor="start">Yayın izni, müşteri mesajlarını okuma izni vermez.</text></svg>

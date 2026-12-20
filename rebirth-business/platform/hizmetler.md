@@ -1,6 +1,8 @@
 # Merkezi hizmetler
 
-20 Aralık 2026 · Kısa tanıtımdan
+20 Aralık 2026 · [Rebirth Business](../README.md)
+
+Ortak hizmetler [çekirdeğin](cekirdek.md) doğruladığı yetkileri uygular. Uygulama kendi iş kuralını belirler. Örneğin ERP iskonto sınırını tanımlar, ortak onay altyapısı kararı izler, sonucu teklife ERP uygular.
 
 **[Drive](../urunler/ai-drive.md)** — Rebirth uygulamalarının dosyaları referansla bağlamak, sürümleri ve erişimi yönetmek için kullandığı ortak hizmettir.
 
@@ -8,7 +10,7 @@
 
 **Yönetim** — Şirket yapısını, üyelikleri ve erişim kurallarını uygulamalara sunar. Yöneticiler bu hizmetleri [Yönetim Merkezi](../urunler/yonetim.md) üzerinden kullanır.
 
-**Yapılandırma** — Numara serileri, tanım tabloları, parametreler ve politikaları tutar.
+**[Yapılandırma](yapilandirma.md)** — Politika ve tercihlerin kaynağını gösterir. Tanımları ve numara serilerini yönetir, değişikliklerin etkisini yayımdan önce sınar.
 
 Yapılandırma ve [Bağlantılarım](../urunler/baglantilarim.md) teknik bir değerin tanımlı olup olmadığını gösterir. Değeri [Gizli Anahtarlar](gizli-anahtarlar.md) korur. [AI Identity](../urunler/ai-identity.md) kasalarındaki kayıtlara bu ekranlardan erişilemez.
 
@@ -24,19 +26,19 @@ Yapılandırma ve [Bağlantılarım](../urunler/baglantilarim.md) teknik bir de�
 
 **[Veri Entegrasyon Stüdyosu](../urunler/veri-entegrasyon-studyosu.md)** — Dosya alanlarını yapay zekâ desteğiyle eşleştirir. Geçiş Asistanı ile kayıtları değiştirmeden aktarım provası yaparsınız.
 
-**Kanal kayıtları** — Hangi şirkete ait hangi mağaza, site, portal ve pazaryeri olduğunu tutan, Kanallar uygulamasının ve CMS gibi diğer uygulamaların ortak kullandığı listedir.
+**[Ticari Kanal Kayıtları](ticari-kanal-kayitlari.md)** — Her mağaza, site ve pazaryerini bir şirkete bağlar. CMS ve [Rebirth Kanallar](../urunler/kanallar.md) aynı kaydı kullanır.
 
-**Arama ve referans** — Yetki kapsamında bütün kayıtlarda arama ve kayıtlar arası bağlantıyı sağlar.
+**[Arama ve Referans](arama-ve-referans.md)** — Yetkili kayıtları, belgeleri ve komutları bulur. İlişkiler Gezgini ile kayıttan kayda geçersiniz.
 
-**Yerelleştirme** — Dil çevirisi ile tarih, para ve birim biçimlerini yönetir.
+**[Yerelleştirme](yerellestirme.md)** — Ekran dili ve bölge tercihlerini, şirketin ülke paketini ve alıcının belge dilini ayrı yönetir.
 
-**Rebirth Meridian (yapay zekâ katmanı)** — Uygulamalardaki insanları, belgeleri, iletişimleri, ticari kayıtları ve kararları birbirine bağlayarak anlamlandıran ortak yapay zekâ katmanıdır. Kullanıcının yetkileri ve çalışma bağlamı içinde farklı uygulamalardan bilgi toplar, sonucun kaynaklarını gösterir, analiz ve öneri üretir. Uzman ajanlar aracılığıyla, kullanıcının tanımladığı yetkiler ve özerklik sınırları içinde işlem yapar; insan onayı gerektiren işlemleri yapmadan önce kullanıcıya sunar. Rebirth'ün kendi yapay zekâsı ile ChatGPT ve Claude gibi dış yapay zekâlar bu katmanda kontrollü ve çift yönlü çalışır. Örnek: "Satışlar arttığı halde neden nakit sıkıntısı yaşıyoruz?" sorusuna satış, tahsilat, vade, satın alma, stok ve ilgili yazışmalardan cevap verir. Ardından "Geciken tahsilatları riske göre sırala, temsilcilere görev aç, müşterilere e-posta taslağı hazırla, göndermeden bana göster" isteğini yerine getirir. Ayrı bir ürün değildir; ERP ile paralel geliştirilir.
+**[Rebirth AI · Ortak Yapay Zekâ Hizmetleri](rebirth-ai.md)** — Model seçimini, izinli kaynakları, ajanları ve kullanım bütçelerini uygulamalara sunar. Rebirth AI Asistan ekran içinde çalışır. [Rebirth Meridian](../urunler/meridian.md) bağımsız bir bilgi ve çalışma alanıdır.
 
-**Denetim** — Kimin neyi ne zaman yaptığını değiştirilemez biçimde kaydeder.
+**[Denetim](denetim.md)** — İşlem Zinciri ile öneriyi, onayı, işlemi ve sonucu izlersiniz. Geçmişe yeni kayıt eklenir. Bütünlük kontrolü geçmişteki değişiklikleri tespit eder.
 
 **Sistem Yönetimi Hizmeti** — Yedekleme, güncelleme ve bakım işlerini yürütür. [Sistem Sağlığı](sistem-sagligi.md) sonucu izler. Düğüm yöneticisi [Rebirth Sistem Yönetim Paneli (Node Admin)](node-admin.md) üzerinden [müdahale eder](sistem-sagligi.md#kim-müdahale-eder).
 
-**Lisans denetimi** — Uygulama çalışırken kullanıcının o işlem için hakkı olup olmadığını kontrol eder.
+**[Lisans Denetimi](lisans-denetimi.md)** — İşlem anında ticari hakkı değerlendirir. Kullanıcı yetkisi ile lisans kapasitesini ayrı açıklar.
 
 [Ürün haritası](../README.md)
 

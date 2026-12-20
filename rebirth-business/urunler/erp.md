@@ -46,7 +46,7 @@ Aynı bayi siparişini iki sistemde baştan sona deneyelim. Kaç bilgi yeniden y
 
 ## Bir adım daha
 
-Kullanıcı “Bu hesap neden açık?” dediğinde Meridian faturayı, kısmi ödemeyi ve iade belgesini ilişkilendirebilmeli. Temsilci işlemi kendisi yapabilir veya yetkili ajandan taslak isteyebilir. İki yol aynı iş kurallarına dayanır.
+Kullanıcı “Bu hesap neden açık?” dediğinde [Rebirth AI Asistan](../platform/rebirth-ai.md) faturayı, kısmi ödemeyi ve iade belgesini ilişkilendirir. Temsilci işlemi kendisi yapabilir veya yetkili ajandan taslak isteyebilir. İki yol aynı iş kurallarına dayanır.
 
 ## Bugün ne gösterilebilir?
 

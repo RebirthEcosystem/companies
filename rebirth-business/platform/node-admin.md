@@ -14,6 +14,8 @@ Kurulum sihirbazı düğümü etkinleştirirken lisansınızı, bağlantı profi
 
 <img src="gorseller/node-kurulum.svg" width="760" alt="Mobilya A.Ş. kurulum özeti. Bağlı profil, kararlı sürüm kanalı ve gece yedeği seçili. İki isteğe bağlı paylaşım da kapalı.">
 
+**Kısıtlı profilde** lisans ve güncelleme trafiği ile müşterinin açtığı [kanal yayını](../urunler/kanallar.md) istisnası bulunur. Merkez Paneli’nden uzaktan işletim, dış sağlık izlemesi ve sipariş veya stok çekme kapalıdır. Kapalı ağda lisans çevrimdışı etkinleştirilir, imzalı güncelleme elle yüklenir.
+
 ## İşletim iznini siz verirsiniz
 
 Örneğin bir iş ortağına pazar sabahları güncelleme kurma izni verebilirsiniz. Kurumu, işlemleri, geçerlilik süresini, bakım saatlerini ve ek onayları kendi düğümünüzde belirlersiniz. İzni dilediğiniz an geri çekersiniz.
@@ -22,7 +24,7 @@ Kurulum sihirbazı düğümü etkinleştirirken lisansınızı, bağlantı profi
 
 <img src="gorseller/node-yetki.svg" width="760" alt="Aynı bakım izniyle saat 02.15’te güncelleme yapılabilir. Saat 04.10’da pencere kapanmıştır. Yedek indirme bu iznin dışında kalır.">
 
-[Merkez Paneli](merkez-paneli.md) personeline düğümde kalıcı kullanıcı açılmaz. Yerel sistem denetim kaydında talep eden kurum ve kişi, işlem, zaman, izin kararı ve sonuç görünür. Olağan kişi, rol ve uygulama atamalarını [Yönetim Merkezi](../urunler/yonetim.md) yürütür. Sistem sahibi olmak şirket belgelerine erişim sağlamaz.
+[Merkez Paneli](merkez-paneli.md) personeline düğümde kalıcı kullanıcı açılmaz. Yerel [sistem denetim kaydında](denetim.md) talep eden kurum ve kişi, işlem, zaman, izin kararı ve sonuç görünür. Olağan kişi, rol ve uygulama atamalarını [Yönetim Merkezi](../urunler/yonetim.md) yürütür. Sistem sahibi olmak şirket belgelerine erişim sağlamaz.
 
 | İşlem | Sistem sahibi | Operatör | Denetçi |
 |---|---|---|---|

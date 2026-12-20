@@ -49,6 +49,8 @@ Store’da ücretsiz ürünler ve deneme lisanslarının yanında tek seferlik s
 
 ### Satın alınan hak kime verilir?
 
+[Lisans Denetimi](../platform/lisans-denetimi.md) kapasiteyi ve işlem hakkını kontrol eder. Ortak aramada edinilebilir uygulamalar ayrı listelenir. Satın alma izni olmayan çalışan, şirket politikası izin verirse yöneticisine talep iletir.
+
 Store’da yaptığınız satın alma, kuruluşunuzun [Çatı](../platform/cati.md) üzerindeki lisansına yansır. Yönetici **Kişiler ve Erişim** bölümünde uygulamayı kullanacak kişileri seçer. Her çalışanın uygulamada hangi işlemleri yapabileceğini kendi yetkileri belirler.
 
 <img src="gorseller/store-haklar.svg" width="560" alt="On ERP hakkının yedisi atanmış, üçü kullanılabilir. Satın alma, lisans ve kişiye atama adımları">

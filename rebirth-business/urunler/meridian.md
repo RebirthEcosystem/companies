@@ -6,6 +6,8 @@
 
 Rebirth Meridian, kişisel ve kurumsal hafızanızı oluşturduğunuz, bilgilerinizi ilişkilendirdiğiniz ve yapay zekâ ajanlarıyla birlikte çalıştığınız akıllı çalışma alanıdır. Kendi notlarınızı Rebirth’teki güncel iş kayıtlarıyla buluşturur, farklı görüşleri aynı masada tartışır ve aldığınız kararların sonuçlarını takip edersiniz.
 
+Meridian’ı ERP olmadan kullanabilirsiniz. [Rebirth AI](../platform/rebirth-ai.md) model ve ajan hizmetlerini, [Arama ve Referans](../platform/arama-ve-referans.md) izinli kayıt bağlantılarını sağlar. Uygulamaların içindeki Rebirth AI Asistan için Meridian satın almanız gerekmez.
+
 ## Bir sayfayla başlayın
 
 Meridian’ın blok tabanlı editöründe metin, görsel, dosya, alıntı ve kontrol listelerini aynı sayfada düzenleyin. Blokları sürükleyerek taşıyın. Ayrıntılandırmak istediğiniz bir başlığı alt sayfaya dönüştürün. Bir kişiyi, e-postayı veya satış kaydını yazdığınız paragrafın yanına bağlayın.

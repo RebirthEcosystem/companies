@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="418" viewBox="0 0 760 418" font-family="Arial,sans-serif" role="img"><title>Dış istemciden gelen istek · Rebirth AI  /  Örnek</title>
+<rect x="0" y="0" width="760" height="418" rx="20" fill="#1b1c22"/>
+<rect x="24" y="22" width="34" height="30" rx="9" fill="#233f3d"/>
+<text x="41" y="43" font-size="15" fill="#74e2c0" font-weight="700" text-anchor="middle">02</text>
+<text x="72" y="44" font-size="22" fill="#f7f8fc" font-weight="700" text-anchor="start">Dış istemciden gelen istek</text>
+<text x="734" y="42" font-size="15" fill="#babfce" font-weight="400" text-anchor="end">Rebirth AI  /  Örnek</text>
+<path d="M54 105 L54 305" fill="none" stroke="#353944" stroke-width="2" stroke-linecap="round"/>
+<rect x="88" y="78" width="648" height="58" rx="13" fill="#282a32"/>
+<rect x="37" y="89" width="34" height="34" rx="17" fill="#95c1ff"/>
+<text x="54" y="112" font-size="15" fill="#181b23" font-weight="700" text-anchor="middle">01</text>
+<text x="105" y="113" font-size="17" fill="#95c1ff" font-weight="700" text-anchor="start">Varsayılan erişim</text>
+<text x="322" y="103" font-size="16" fill="#f7f8fc" font-weight="700" text-anchor="start">Salt okuma</text>
+<text x="322" y="124" font-size="15" fill="#babfce" font-weight="400" text-anchor="start">Yalnızca izinli kaynaklar görünür.</text>
+<rect x="88" y="146" width="648" height="58" rx="13" fill="#282a32"/>
+<rect x="37" y="157" width="34" height="34" rx="17" fill="#ffd087"/>
+<text x="54" y="180" font-size="15" fill="#181b23" font-weight="700" text-anchor="middle">02</text>
+<text x="105" y="181" font-size="17" fill="#ffd087" font-weight="700" text-anchor="start">İşlem talebi</text>
+<text x="322" y="171" font-size="16" fill="#f7f8fc" font-weight="700" text-anchor="start">Yazma için açık izin aranır.</text>
+<text x="322" y="192" font-size="15" fill="#babfce" font-weight="400" text-anchor="start">İzin yoksa işlem burada durur.</text>
+<rect x="88" y="214" width="648" height="58" rx="13" fill="#282a32"/>
+<rect x="37" y="225" width="34" height="34" rx="17" fill="#ffd087"/>
+<text x="54" y="248" font-size="15" fill="#181b23" font-weight="700" text-anchor="middle">03</text>
+<text x="105" y="249" font-size="17" fill="#ffd087" font-weight="700" text-anchor="start">Ortak onay</text>
+<text x="322" y="239" font-size="16" fill="#f7f8fc" font-weight="700" text-anchor="start">Yetkili kişi önizlemeyi inceler.</text>
+<text x="322" y="260" font-size="15" fill="#babfce" font-weight="400" text-anchor="start">Dış istemciye özel bir onay yolu açılmaz.</text>
+<rect x="88" y="282" width="648" height="58" rx="13" fill="#282a32"/>
+<rect x="37" y="293" width="34" height="34" rx="17" fill="#74e2c0"/>
+<text x="54" y="316" font-size="15" fill="#181b23" font-weight="700" text-anchor="middle">04</text>
+<text x="105" y="317" font-size="17" fill="#74e2c0" font-weight="700" text-anchor="start">Uygulama</text>
+<text x="322" y="307" font-size="16" fill="#f7f8fc" font-weight="700" text-anchor="start">Kapsam ve dayanak yeniden doğrulanır.</text>
+<text x="322" y="328" font-size="15" fill="#babfce" font-weight="400" text-anchor="start">Değişiklik varsa eski onay kullanılmaz.</text>
+<path d="M25 360 L735 360" fill="none" stroke="#353944" stroke-width="2" stroke-linecap="round"/>
+<circle cx="36" cy="389" r="5" fill="#95c1ff"/>
+<text x="51" y="395" font-size="16" fill="#95c1ff" font-weight="700" text-anchor="start">Karar ve işlem sonucu Denetim üzerinden izlenir.</text></svg>

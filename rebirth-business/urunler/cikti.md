@@ -60,6 +60,8 @@ Elektronik belgelerin görünümünü aynı merkezde düzenleyin. Mevcut XSLT ş
 
 Teslimat onaylandığında [Otomasyon](otomasyon.md) formun üretilmesini başlatabilir. **Çıktı Merkezi belgeyi üretir, kalıcı dosyayı [Drive](ai-drive.md) saklar.** Çıktı geçmişi ilgili kayıt, şablon sürümü ve Drive’daki dosya referansını bir arada tutar. [İletişim Merkezi](iletisim.md) belgeyi yetkili kanaldan müşteriye gönderir. [Bildirim Merkezi](bildirim.md) ilgili çalışana haber verir.
 
+[Yerelleştirme](../platform/yerellestirme.md) şirketin ülke paketi ve alıcının belge dili için gerekli biçimleri sunar. Ortak tercihlerin kaynağını [Yapılandırma](../platform/yapilandirma.md) gösterir. Şablon ve baskı seçimini Çıktı Merkezi uygular.
+
 ## Şablon değişse de kesinleşmiş belge korunur
 
 <img src="gorseller/cikti-gecmis.svg" width="720" alt="12 Aralık’ta sürüm 3 ile kesinleşen TF-1048, 15 Aralık’ta sürüm 4 yayımlandıktan sonra da özgün haliyle açılıyor.">

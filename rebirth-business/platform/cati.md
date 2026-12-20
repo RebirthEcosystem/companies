@@ -18,6 +18,8 @@ Rebirth Hesabı, AI Mail ve AI Drive kendi ürün alanlarında kalır. Bir hizme
 
 [Store](../urunler/store.md) üzerinden kapasite almak, bir çalışana belge erişimi vermez. Çatı müşterinin iş kayıtlarını toplamaz. Lisans bildirimi, harici izleme ve destek paylaşımı ayrı amaçlara hizmet eder.
 
+[Lisans Denetimi](lisans-denetimi.md) hakkı işlem anında değerlendirir. Bu kontrol kullanıcıya rol atamaz.
+
 ## Ticari haklar ve dağıtım
 
 **Müşteri** — Rebirth'ü kullanan kurumun ticari kaydıdır.

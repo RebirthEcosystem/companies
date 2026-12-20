@@ -63,6 +63,8 @@ Fintech A.Ş.’ye bağlı WhatsApp hattında şirketi bağlantı belirler. “H
 
 ## Yapay zekâ ajanını akışa ekleyin
 
+[Rebirth AI](../platform/rebirth-ai.md) görev için izin verilen kaynak ve araçları sunar. [İşlem Zinciri](../platform/denetim.md) ajanın önerisini, onayı ve şirket adına yürütülen işlemi birbirine bağlar.
+
 Bir mesajın konusunu belirlemek, içeriğini özetlemek veya yanıt hazırlamak için akışa bir ajan ekleyin. Hangi bilgileri kullanabileceğini ve çıktısının sonraki adımı nasıl etkileyeceğini belirleyin. Ajan, yalnızca ilgili şirket için yetkili olduğu kaynaklara erişir.
 
 <img src="gorseller/otomasyon-ajan.svg" width="720" alt="Yazılım A.Ş. müşterisinin PDF sorununa teknik destek öneren ajan, yeni oluşturulan 1048 numaralı talep için temsilcinin inceleyeceği bir yanıt hazırlıyor.">
