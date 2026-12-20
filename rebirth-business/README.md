@@ -9,7 +9,7 @@ Rebirth, bireylerin ve işletmelerin dijital yaşamlarını, iletişimlerini ve 
 
 [Haritayı büyüt](platform/ekosistem.svg) · [Ürün haritası](#ürün-haritası) · [Çalışma modeli](#rebirth-nasıl-çalışır) · [Güncel durum](#aralık-2026-görünümü)
 
-**Harita ürün vizyonunu gösterir.** Üstte kullanıcıların seçtiği uygulamalar, altta bunların paylaştığı hizmetler ve haklar var. [Meridian](urunler/meridian.md) iki katmana yayılır. Kullanıcı asistanı uygulamasında görür. Asistan, bilgiyi ortak altyapıdan kullanıcının yetkileriyle alır.
+**Harita ürün vizyonunu gösterir.** Üstte kullanıcıların seçtiği uygulamalar, altta bunların paylaştığı hizmetler ve haklar var. Haritada Meridian’ın ortak yapay zekâ altyapısı ve asistanı yer alıyor. [Meridian’ın ilk ürün fikrinde](urunler/meridian.md) kendi sayfalarını yazabilir, onları iş kayıtlarına bağlayabilir ve seçtiğin konuyu ajanlarla tartışabilirsin.
 
 Bir kişi AI Mail ve Contacts ile başlayabilir. İş kurduğunda web sitesini CMS ile açar, satışlarını ERP’ye taşır ve bayi ağı büyüdüğünde B2B’yi ekler. Bir işletme doğrudan Destek Masası ile de başlayabilir. KontrolSoft Yazılım A.Ş. bu farklı giriş noktalarını aynı çalışma ortamında buluşturuyor.
 
@@ -100,7 +100,7 @@ Kendi arayüzü olması, ayrı lisanslanması ve başka uygulama olmadan çalı�
 | **Kanal kayıtları** | Hangi şirkete ait hangi mağaza, site, portal ve pazaryeri olduğunu tutan, Kanallar uygulamasının ve CMS gibi diğer uygulamaların ortak kullandığı listedir. |
 | **Arama ve referans** | Yetki kapsamında bütün kayıtlarda arama ve kayıtlar arası bağlantıyı sağlar. |
 | **Yerelleştirme** | Dil çevirisi ile tarih, para ve birim biçimlerini yönetir. |
-| **Rebirth Meridian (yapay zekâ katmanı)** | Kişileri, belgeleri, yazışmaları ve ticari kayıtları ilişkilendirir. Uzman ajanlar ve model seçimi bu katmandadır. |
+| **[Rebirth Meridian](urunler/meridian.md) · Ortak hizmetler** | Sayfalar, kişiler, belgeler ve ticari kayıtlar arasındaki ilişkilerden yararlanır. Ajanlara kullanıcının seçtiği ve erişebildiği kaynakları sunar. Model seçimi ve uzman ajanlar bu katmandadır. |
 | **Denetim** | Kimin neyi ne zaman yaptığını değiştirilemez biçimde kaydeder. |
 | **Sistem yönetimi** | Yedek, güncelleme ve bakım işlerini yürütür. |
 | **Lisans denetimi** | Uygulama çalışırken kullanıcının o işlem için hakkı olup olmadığını kontrol eder. |
@@ -116,7 +116,7 @@ Kendi arayüzü olması, ayrı lisanslanması ve başka uygulama olmadan çalı�
 | **Hub** | Uygulamalar arası geçişi ve bütün uygulamalarda aynı davranan ortak kabuğu sağlar. |
 | **Store** | Uygulama, eklenti, kullanıcı hakkı, kapasite ve paket satın alınan yerdir. |
 | **Bağlantılarım** | Kurulan entegrasyonların hangi şirkete ait olduğunu ve kimlerin kullandığını gösterir. |
-| **Yapay zekâ asistanı** | Meridian'ın her uygulamanın içinden açılan, kullanıcının yetkileriyle çalışan yüzüdür. |
+| **Yapay zekâ asistanı** | Uygulamaların içinden açılır ve kullanıcının yetkileriyle çalışır. [Meridian çalışma alanı fikri](urunler/meridian.md) sayfaları ilişkilendirmeyi, kaynak seçimini saklamayı ve ajanlarla birlikte karar almayı da kapsar. |
 | **Tasarım sistemi** | Pencere, tablo, form, komut ve tema gibi ortak arayüz parçalarıdır. Aşağıdaki çalışma deneyiminin temelidir. |
 
 </details>
