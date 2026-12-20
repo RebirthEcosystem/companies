@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="435" viewBox="0 0 760 435" font-family="Inter, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="435" rx="20" fill="#1c1c1f" stroke="none"/>
+<g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M10.5 22H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v6"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="m14 20 2 2 4-4"/></g>
+<text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Aktarım önizlemesi</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Mobilya A.Ş.    /    Stok kartları</text>
+<path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="85" width="229" height="76" rx="10" fill="#28282d" stroke="none"/>
+<text x="41" y="135" font-size="32" font-weight="700" fill="#8be0be" text-anchor="start">2</text>
+<text x="84" y="131" font-size="16" font-weight="700" fill="#fafafa" text-anchor="start">Hazır</text>
+<rect x="265" y="85" width="229" height="76" rx="10" fill="#28282d" stroke="none"/>
+<text x="282" y="135" font-size="32" font-weight="700" fill="#ffce86" text-anchor="start">1</text>
+<text x="325" y="131" font-size="16" font-weight="700" fill="#fafafa" text-anchor="start">Eksik alan</text>
+<rect x="506" y="85" width="229" height="76" rx="10" fill="#28282d" stroke="none"/>
+<text x="523" y="135" font-size="32" font-weight="700" fill="#cfb1ff" text-anchor="start">1</text>
+<text x="566" y="131" font-size="16" font-weight="700" fill="#fafafa" text-anchor="start">Olası mükerrer</text>
+<text x="29" y="202" font-size="15" font-weight="700" fill="#bbbdc6" text-anchor="start">Satır</text>
+<text x="110" y="202" font-size="15" font-weight="700" fill="#bbbdc6" text-anchor="start">Stok kodu</text>
+<text x="270" y="202" font-size="15" font-weight="700" fill="#bbbdc6" text-anchor="start">Ürün</text>
+<text x="471" y="202" font-size="15" font-weight="700" fill="#bbbdc6" text-anchor="start">Kontrol sonucu</text>
+<path d="M26 218H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="30" y="248" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">2</text>
+<text x="111" y="248" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">M2-01</text>
+<text x="270" y="248" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Yeşil sandalye</text>
+<text x="471" y="248" font-size="16" font-weight="700" fill="#8be0be" text-anchor="start">Hazır</text>
+<path d="M26 266H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="30" y="296" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">3</text>
+<text x="111" y="296" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">M2-02</text>
+<text x="270" y="296" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Kum sandalye</text>
+<text x="471" y="296" font-size="16" font-weight="700" fill="#8be0be" text-anchor="start">Hazır</text>
+<path d="M26 314H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="30" y="344" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">4</text>
+<text x="111" y="344" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">—</text>
+<text x="270" y="344" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Masa</text>
+<text x="471" y="344" font-size="16" font-weight="700" fill="#ffce86" text-anchor="start">Stok kodu eksik</text>
+<path d="M26 362H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="30" y="392" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">5</text>
+<text x="111" y="392" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">M2-01</text>
+<text x="270" y="392" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Sandalye / Yeşil</text>
+<text x="471" y="392" font-size="16" font-weight="700" fill="#cfb1ff" text-anchor="start">2. satırla aynı kod</text></svg>

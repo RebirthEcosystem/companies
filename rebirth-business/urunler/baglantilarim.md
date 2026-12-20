@@ -1,0 +1,42 @@
+# Rebirth Bağlantılarım
+
+**Hangi hesap bağlı, kim kullanıyor, bağlantıyı kaldırırsanız ne durur?**
+
+20 Aralık 2026 · [Rebirth Business](../README.md) · [Ortak çalışma deneyimi](../platform/deneyim.md)
+
+Bağlantılarım, [Entegrasyon Merkezi](entegrasyon.md) üzerinden çalışan hesapları, hatları ve izinleri yönettiğiniz ortak ekrandır. Bir bağlantıyı açtığınızda sahibini, bağlantıyı kuran kişiyi, kullanan uygulamaları, son işlemleri ve tüketimi görürsünüz.
+
+<img src="gorseller/baglantilarim-liste.svg" width="720" alt="Yazılım A.Ş. şirket bağlantılarında WhatsApp ve banka bağlantıları etkin. Kargo hesabının yetkisinin yenilenmesi gerekiyor. Kişisel bağlantılar ayrı sekmede.">
+
+## Kişisel hesap ve şirket hesabı
+
+Kendi Google Drive hesabınızı **Kişisel bağlantılarım** bölümünden yönetirsiniz. Yazılım A.Ş.’nin destek hattı ve kargo hesabı **Şirket bağlantıları** bölümünde görünür. Bir şirkette çalışmanız, kişisel dosyalarınızı şirket uygulamalarına açmaz.
+
+[Store](store.md) üzerinden bir bağlayıcı kurduktan sonra **Bağlantı ekle** ile hesabı seçer, hangi kapsamda kullanılacağını belirler ve bağlantıyı sınarsınız. Aynı sağlayıcı hesabını ikinci bir şirket için kullanırken o şirket adına ayrı bir bağlantı kurarsınız.
+
+## Aynı hatla farklı işler
+
+Yazılım A.Ş.’nin WhatsApp hattında her uygulama, ajan ve otomasyon kuralına ayrı izin verebilirsiniz. Örneğin satış ekibinin mesaj gönderebilmesi, destek görüşmelerinin tamamını okuyabileceği anlamına gelmez.
+
+| Kullanıcı veya uygulama | Örnek izin | Sınır |
+|---|---|---|
+| Destek Masası | Destek mesajlarını alır ve yanıtlar. | Yalnızca yetkili ekibin görüşmelerini açar. |
+| CRM | Müşteriye teklif mesajı gönderir. | Destek görüşmesini devralamaz. |
+| Destek ajanı | İzin verilen mesajdan yanıt taslağı hazırlar. | Taslağı müşteriye gönderemez. |
+| Teknik destek kuralı | Gelen mesajla yönlendirme başlatır. | Hat ayarlarını değiştiremez. |
+
+Bir işlem için bağlantı izni, işlemi yapan kişinin veya ajanın yetkisi ve lisans hakları birlikte kontrol edilir. İzni daraltabilir veya geri çekebilirsiniz.
+
+## Bir bağlantı aksadığında
+
+Kargo hesabının yetkisi sona erdiğinde, bağlantı kartından son başarılı işlemi ve hata nedenini inceleyin. **Yetkiyi yenile** ile hesabı yeniden doğrulayın. İşlem geçmişinde, hangi gönderiler için sağlayıcıdan yanıt alındığını kontrol edin. Sonucu belirsiz bir gönderiyi yeniden oluşturmadan önce durumunu doğrulayın.
+
+## Kaldırmadan önce etkisini görün
+
+<img src="gorseller/baglantilarim-etki.svg" width="720" alt="WhatsApp hattını kaldırmadan önce Destek Masası, CRM ve teknik destek kuralında hangi işlemlerin duracağı gösteriliyor.">
+
+Satış ekibi artık bu hattı kullanmayacaksa yalnızca CRM’in gönderme iznini kaldırabilirsiniz. Destek Masası mesaj almaya ve teknik destek kuralı çalışmaya devam eder. Hattı tamamen kapatacaksanız etkilenen uygulamaları ve kuralları önce başka bir bağlantıya geçirebilirsiniz.
+
+---
+
+[Entegrasyon Merkezi](entegrasyon.md) · [Veri Entegrasyon Stüdyosu](veri-entegrasyon-studyosu.md) · [Hub](hub.md) · [Ürün haritası](../README.md)

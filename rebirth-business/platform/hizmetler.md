@@ -16,7 +16,9 @@
 
 **Otomasyon** — "Şu olunca şunu yap" kurallarını uygulamalar arasında çalıştırır.
 
-**Entegrasyon** — Banka, kargo, SMS, e-belge gibi dış sistemlerle bağlantıları kurar ve yönetir.
+**[Entegrasyon Merkezi](../urunler/entegrasyon.md)** — Dış sistemlerle şirket bazında bağlantı kurar ve yetkili uygulamaların aynı bağlantıyı kullanmasını sağlar. İzinleri [Bağlantılarım](../urunler/baglantilarim.md) ekranından yönetirsiniz.
+
+**[Veri Entegrasyon Stüdyosu](../urunler/veri-entegrasyon-studyosu.md)** — Dosya alanlarını yapay zekâ desteğiyle eşleştirir. Geçiş Asistanı ile kayıtları değiştirmeden aktarım provası yaparsınız.
 
 **Kanal kayıtları** — Hangi şirkete ait hangi mağaza, site, portal ve pazaryeri olduğunu tutan, Kanallar uygulamasının ve CMS gibi diğer uygulamaların ortak kullandığı listedir.
 

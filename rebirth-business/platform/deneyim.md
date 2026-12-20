@@ -19,7 +19,7 @@ Doğrudan ERP’deki teklifi açabilirsiniz. Home’a uğramak gerekmez. Hangi y
 
 ## Ortak araçlar
 
-**Bağlantılarım** — Kurulan entegrasyonların hangi şirkete ait olduğunu ve kimlerin kullandığını gösterir.
+**[Bağlantılarım](../urunler/baglantilarim.md)** — Kişisel ve kurumsal bağlantıların izinlerini, sağlığını, tüketimini ve kaldırma etkisini gösterir.
 
 **Yapay zekâ asistanı** — Meridian'ın her uygulamanın içinden açılan, kullanıcının yetkileriyle çalışan yüzüdür.
 

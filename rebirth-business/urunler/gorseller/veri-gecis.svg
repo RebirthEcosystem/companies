@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="450" viewBox="0 0 760 450" font-family="Inter, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="450" rx="20" fill="#1c1c1f" stroke="none"/>
+<g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></g>
+<text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Rebirth Geçiş Asistanı</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Veri Entegrasyon Stüdyosu    /    Prova</text>
+<path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="25" y="102" font-size="19" font-weight="700" fill="#fafafa" text-anchor="start">Önerilen aktarım sırası</text>
+<rect x="24" y="125" width="341" height="80" rx="10" fill="#28282d" stroke="none"/>
+<rect x="38" y="141" width="46" height="46" rx="10" fill="#343439" stroke="none"/>
+<g transform="translate(49 152) scale(1.0)" fill="none" stroke="#a5caff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><polyline points="3.29 7 12 12 20.71 7"/><path d="m7.5 4.27 9 5.15"/></g>
+<text x="100" y="158" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Stoklar.xlsx</text>
+<text x="100" y="183" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">12.480 hazır</text>
+<path d="M195 205v20H380" fill="none" stroke="#908f99" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="394" y="125" width="341" height="80" rx="10" fill="#28282d" stroke="none"/>
+<rect x="408" y="141" width="46" height="46" rx="10" fill="#343439" stroke="none"/>
+<g transform="translate(419 152) scale(1.0)" fill="none" stroke="#a5caff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><path d="M16 3.128a4 4 0 0 1 0 7.744"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/></g>
+<text x="470" y="158" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Cariler.xlsx</text>
+<text x="470" y="183" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">3.240 hazır</text>
+<path d="M565 205v20H380" fill="none" stroke="#908f99" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M380 225v26m-5 -6l5 6 5 -6" fill="none" stroke="#9295a0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="144" y="257" width="472" height="76" rx="10" fill="#253b34" stroke="#397764"/>
+<g transform="translate(165 282) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></g>
+<text x="208" y="287" font-size="17" font-weight="700" fill="#8be0be" text-anchor="start">Faturalar.xml</text>
+<text x="208" y="314" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">48.720 fatura cari ve stoklarla eşleşti</text>
+<path d="M380 333v22m-5 -6l5 6 5 -6" fill="none" stroke="#9295a0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="144" y="363" width="472" height="68" rx="10" fill="#28282d" stroke="none"/>
+<g transform="translate(165 384) scale(1.0)" fill="none" stroke="#ffce86" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M10 18v-7"/><path d="M11.12 2.198a2 2 0 0 1 1.76.006l7.866 3.847c.476.233.31.949-.22.949H3.474c-.53 0-.695-.716-.22-.949z"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M3 22h18"/><path d="M6 18v-7"/></g>
+<text x="208" y="390" font-size="17" font-weight="700" fill="#ffce86" text-anchor="start">Banka.xlsx</text>
+<text x="208" y="415" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Tahsilatları faturalarla karşılaştır</text></svg>

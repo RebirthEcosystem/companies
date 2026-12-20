@@ -1,0 +1,43 @@
+# Rebirth Entegrasyon Merkezi
+
+**Bir şirket için bağlantıyı bir kez kurun. Hangi uygulamanın ne yapabileceğini ayrı ayrı belirleyin.**
+
+20 Aralık 2026 · [Rebirth Business](../README.md) · [Ortak hizmetler](../platform/hizmetler.md)
+
+Rebirth Entegrasyon Merkezi, banka hesapları, kargo hizmetleri, ödeme sistemleri, pazaryerleri ve iletişim sağlayıcılarıyla kurduğunuz bağlantıları Rebirth uygulamalarının ortak kullanımına sunar. Aynı şirketin Destek Masası ve CRM ekipleri tek bir WhatsApp hattıyla çalışabilir. Her ekip, kendi işinin gerektirdiği işlemlere erişir.
+
+## Bir mesaj hangi şirkete gider?
+
+Yazılım A.Ş. için [Store](store.md) üzerinden WhatsApp Business bağlayıcısını kurun. [Bağlantılarım](baglantilarim.md) üzerinden şirketi seçin, hattı bağlayın ve uygulamalara izin verin. Destek hizmeti için yalnızca [Destek Masası](destek-masasi.md) kullanıyorsanız CRM edinmeniz gerekmez.
+
+<img src="gorseller/entegrasyon-akis.svg" width="720" alt="Store’dan kurulan WhatsApp bağlayıcısı Yazılım A.Ş. hattına bağlanıyor. Entegrasyon Merkezi gelen mesajın şirketini belirliyor. Otomasyon teknik sorunu Destek Masası’na yönlendiriyor.">
+
+Müşteri “Rapor modülü hata veriyor” yazdığında Entegrasyon Merkezi, mesajın geldiği hattı doğrulayarak Yazılım A.Ş.’yi belirler. [Otomasyon](otomasyon.md) konuyu teknik destek ekibine yönlendirir. Destek Masası mesajı mevcut taleple eşleştirir veya yeni talep açar. Müşteri hangi şirketle görüştüğünü tekrar belirtmez.
+
+Holdingin genel hattında şirket doğrulanamıyorsa mesaj ön kabulde bekler. Konu bir yönlendirme önerisine yardımcı olur. Şirket kayıtlarına erişim için hedef şirketin doğrulanması ve kullanıcının yetkisi gerekir.
+
+## Aynı sağlayıcı hesabı, ayrı şirket bağlantıları
+
+<img src="gorseller/entegrasyon-sirket.svg" width="720" alt="Aynı kargo sağlayıcısı hesabında Mobilya A.Ş. sevkiyat için K-01, Yazılım A.Ş. cihaz iadesi için K-02 bağlantısını kullanıyor.">
+
+Holdingin tek kargo sözleşmesi olabilir. Mobilya A.Ş. sevkiyatları için **K-01**, Yazılım A.Ş. cihaz iadeleri için **K-02** bağlantısını kullanır. Her bağlantının tek bir sahibi vardır. Bir şirkette verilen izin diğer şirketin gönderilerini, iade kayıtlarını veya işlem geçmişini açmaz.
+
+Hizmete göre Rebirth’ün yönettiği sağlayıcıyı veya kendi sağlayıcı hesabınızı kullanabilirsiniz. Parolalar ve API anahtarları merkezi gizli anahtar hizmetinde saklanır. Entegrasyon Merkezi, bağlantı kaydında bu bilgilere ait referansı tutar.
+
+## Bir veri alışverişinde kim ne yapar?
+
+| İhtiyaç | Rebirth’teki karşılığı |
+|---|---|
+| Banka bağlantısı edinmek | [Store](store.md) üzerinden bağlayıcıyı seçip kurarsınız. |
+| Hesabı bağlamak ve yetki vermek | [Bağlantılarım](baglantilarim.md) üzerinden hangi şirket ve uygulamanın hesap hareketlerini okuyabileceğini belirlersiniz. |
+| Hareketleri almak | Entegrasyon Merkezi yetkili bağlantıyı kullanır, işlemin sonucunu ve varsa hatayı kaydeder. |
+| Bankanın dosyasındaki sütunları tanımak | [Veri Entegrasyon Stüdyosu](veri-entegrasyon-studyosu.md) içinde sütunları hedef alanlarla eşleştirip doğrularsınız. |
+| Eşitleme aksadığında finans ekibini uyarmak | [Otomasyon](otomasyon.md) kuralı ilgili çalışanlara bildirim gönderilmesini sağlar. |
+
+## Bağlantı nerede çalışır?
+
+**Bağlı** düğümde izin verilen dış hizmetler kullanılabilir. **Kısıtlı** düğümde dış bağlantılar lisans ve güncellemeyle sınırlıdır. Müşterinin açtığı kanal yayını istisnası sipariş veya stok çekme izni vermez. **Kapalı ağda** dış sağlayıcılara bağlantı kurulmaz. Yerel dosyalar Stüdyo’da düğüm içinde işlenir.
+
+---
+
+[Bağlantılarım](baglantilarim.md) · [Veri Entegrasyon Stüdyosu](veri-entegrasyon-studyosu.md) · [Otomasyon](otomasyon.md) · [Ürün haritası](../README.md)
