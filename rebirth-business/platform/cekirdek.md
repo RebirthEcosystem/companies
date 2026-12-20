@@ -14,9 +14,9 @@
 
 **[Çalışma bağlamı](sirket-yapisi-ve-calisma-baglami.md)** — **Çok şirketli görüntüleme, tek şirketli işlem.** Ortak kutular ve özetler yetkili olduğunuz şirketleri birlikte gösterebilir. Sıfırdan başlatılan işlem çalışma şirketinize, mevcut kayıt üzerindeki işlem kaydın şirketine aittir. Bir kaydı açmak çalışma şirketinizi değiştirmez. Grup raporları salt okunurdur.
 
-**Olay altyapısı** — Bir yerde olan olayı (ör. yeni cihazdan giriş) ilgilenen hizmetlere iletir.
+**[Olay ve İşleme Altyapısı](olay-ve-isleme-altyapisi.md)** — Bir uygulamada gerçekleşen olayı ilgilenen hizmetlere iletir. Örneğin Login yeni cihazdan girişi kaydeder, Bildirim Merkezi hesap sahibine nasıl ulaşılacağını belirler.
 
-**İş kuyruğu** — [Görev ve onay hizmeti](hizmetler.md) kişiye atanan işi izler. Teknik iş kuyruğu arka plan işlemlerini ve zamanlanmış işleri açıkça tanımlanan yetkilerle yürütür. İlk çalıştırmada ve her yeniden denemede [işin şirketi](sirket-yapisi-ve-calisma-baglami.md) korunur. İzinler ve gereken onaylar güncel koşullarla yeniden kontrol edilir.
+**[İş kuyruğu ve zamanlayıcı](olay-ve-isleme-altyapisi.md#banka-yanıt-vermediğinde)** — Teknik işleri arka planda yürütür. Her denemede işin kapsamını korur, yetkileri ve gerekli onayları yeniden kontrol eder. Sonucu belirsiz bir ödemeyi tekrarlamaz, mümkünse bankadan durumunu sorgular. Sonuç doğrulanamazsa [Otomasyon hizmeti](hizmetler.md) yetkili kişiye inceleme görevi atar.
 
 **Gizli anahtarlar** — Parola, API anahtarı ve sağlayıcı kimlik bilgilerini güvenle saklar.
 

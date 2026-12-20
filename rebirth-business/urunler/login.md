@@ -38,6 +38,10 @@ Kasadaki görevli oturumunu kapatır. Sıradaki görevli kendi hesabıyla giriş
 
 Girişte kullanabileceğiniz doğrulama yöntemleri cihaza ve kurumunuzun güvenlik kurallarına göre değişir. Yeni bir cihazda veya ek doğrulama gerektiren bir işlemde kimliğinizi yeniden doğrulamanız istenebilir. Açık oturumlarınızı [Rebirth Hesabı](hesap.md) panelinde inceleyebilir ve artık kullanmadığınız cihazdaki oturumu kapatabilirsiniz.
 
+## Yeni bir cihazdan giriş
+
+Login şüpheli bir giriş algıladığında [olay altyapısı](../platform/olay-ve-isleme-altyapisi.md) güvenlik kaydını [Bildirim Merkezi’ne](bildirim.md#gece-gelen-güvenlik-uyarısı) iletir. Kişisel hesabınıza ilişkin uyarıyı almak için bir şirkete bağlı olmanız gerekmez.
+
 ## Kimliğiniz ve şirket erişiminiz
 
 | Soru | Yanıt |

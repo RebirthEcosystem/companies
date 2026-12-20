@@ -40,7 +40,7 @@ Aynı şekilde bir [Destek Masası](destek-masasi.md) bildirimini okumak talebi 
 
 ## Onaycı izinliyse
 
-[Toplu karar ekranında](../platform/deneyim.md#toplu-karar-ekranı) bir tahsilat listesi inceleme bekliyor. Finans sorumlusu izinliyse [Yönetim Merkezi](yonetim.md) üzerinden verilen vekâletin tarihi, işlem kapsamı ve limiti kontrol edilir. Uygun vekil işi [İşlerim](../platform/deneyim.md#size-atanan-işler) listesinde görür. Bildirimi okusa veya kapatsa da karar bekleyen iş listede kalır.
+[Toplu karar ekranında](../platform/deneyim.md#toplu-karar-ekranı) bir tahsilat listesi inceleme bekliyor. [Otomasyon hizmeti](../platform/hizmetler.md) onay görevini izler. Finans sorumlusu izinliyse [Yönetim Merkezi](yonetim.md) üzerinden verilen vekâletin tarihi, işlem kapsamı ve limiti kontrol edilir. Uygun vekil işi [İşlerim](../platform/deneyim.md#size-atanan-işler) listesinde görür. Bildirimi okusa veya kapatsa da karar bekleyen iş listede kalır.
 
 <img src="gorseller/bildirim-onay-atama.svg" width="720" alt="Uygun vekil bulunamazsa yönetici onaycı atar. İş yeni onaycının listesine döner. Atama yapılmazsa süre politikası uygulanır.">
 
@@ -48,7 +48,7 @@ Vekil yoksa yöneticiye onaycı ataması için bildirim gider. Yeni onaycı atan
 
 ## Gece gelen güvenlik uyarısı
 
-Saat 23.14’te Rebirth Hesabınızda şüpheli bir oturum açıldı. Bildirim Merkezi olayın doğrudan hesap sahibini ilgilendirdiğini belirler. Güvenlik kaydını kutunuza ekler ve mobil uyarıyı [İletişim Merkezi’ne](iletisim.md) iletir.
+Saat 23.14’te Rebirth Hesabınızda şüpheli bir oturum açıldı. [Olay altyapısı](../platform/olay-ve-isleme-altyapisi.md) Login’in kaydettiği G-42 olayını Bildirim Merkezi’ne iletir. Bildirim Merkezi olayın doğrudan hesap sahibini ilgilendirdiğini belirler. Güvenlik kaydını kutunuza ekler ve mobil uyarıyı [İletişim Merkezi’ne](iletisim.md) iletir.
 
 <img src="gorseller/bildirim-guvenlik.svg" width="720" alt="G-42 güvenlik olayı hesap sahibinin merkezi kutusuna ekleniyor ve mobil gönderim için İletişim Merkezi’ne aktarılıyor">
 

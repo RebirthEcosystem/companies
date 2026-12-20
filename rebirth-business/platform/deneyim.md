@@ -32,7 +32,7 @@ Doğrudan ERP’deki teklifi açabilirsiniz. Home’a uğramak gerekmez. Hangi y
 | Nerede kalmıştım? | [Tezgâh](tezgah.md) üzerinde **açık ve yarım işler** arasından taslağınıza dönersiniz. Bir teklifin açık kalması size onay görevi vermez. |
 | Ne oldu? | [Bildirim Merkezi](../urunler/bildirim.md) isteğin geldiğini haber verir. Bildirimi okuduğunuzda onay hâlâ bekler. |
 
-Kararınızı [görev ve onay hizmeti](hizmetler.md) kaydeder. Örneğin onaydan sonra teklifin müşteriye gönderilmesi zamanlandıysa gönderim saatini ve yeniden denemeleri [teknik iş kuyruğu](cekirdek.md) yönetir.
+[Otomasyon hizmeti](hizmetler.md) onay, inceleme ve devir görevlerini izler. [WORK](../urunler/work.md) ekip ve proje görevlerini yönetir. İşlerim iki kaynaktaki atamaları birlikte gösterir. Teklifin gönderim saati geldiğinde [teknik iş kuyruğu](olay-ve-isleme-altyapisi.md) arka plan işlemini yürütür.
 
 ## Toplu karar ekranı
 
@@ -42,7 +42,7 @@ Kararınızı [görev ve onay hizmeti](hizmetler.md) kaydeder. Örneğin onaydan
 
 Her satırda kararın dayanağını ve sonucunu inceleyin. Birden fazla şirketi görseniz bile her toplu kararı tek şirket için verirsiniz. İlgili uygulama işlem anında her kayıt için yetkinizi, kullanım hakkınızı ve iş kurallarını yeniden kontrol eder. Tutar, kapsam, dayanak veya yetki değişirse etkilenen satır eski onayla işleme alınmaz.
 
-ERP’de bu ekranı **Otomasyon, Meridian veya WORK satın almadan** kullanabilirsiniz. Ekip talepleri elle girdiğinde de aynı incelemeyi yaparsınız. [Otomasyon’un tahsilat örneğinde](../urunler/otomasyon.md#toplu-karar-ekranı) ise aynı ekran, ajanın önerdiği alıcıları ve her birine gidecek iletiyi gösterir.
+ERP’de bu ekranı **Rebirth Otomasyon, Meridian veya WORK satın almadan** kullanabilirsiniz. Ekip talepleri elle girdiğinde de aynı incelemeyi yaparsınız. [Otomasyon’un tahsilat örneğinde](../urunler/otomasyon.md#toplu-karar-ekranı) ise aynı ekran, ajanın önerdiği alıcıları ve her birine gidecek iletiyi gösterir.
 
 ## Ortak araçlar
 

@@ -10,13 +10,13 @@
 
 **Yapılandırma** — Numara serileri, tanım tabloları, parametreler ve politikaları tutar.
 
-**Görev ve onay hizmeti** — Görevin kime atandığını, vekâleti, süreyi ve kararı tek kayıtta izler. [İşlerim](deneyim.md#size-atanan-işler), Home ve Tezgâh aynı sonucu gösterir. Örneğin iskonto sınırını ERP belirler ve kararı teklife ERP uygular.
+**Otomasyon hizmeti (kural ve onay altyapısı)** — Uygulamalar, insanlar ve ajanlar aynı onay altyapısını kullanır. Hizmet, sistemin oluşturduğu onay, inceleme ve devir görevlerinde atamayı, vekâleti, süreyi ve sonucu tek kayıtta izler. [İşlerim](deneyim.md#size-atanan-işler), Home ve Tezgâh aynı kararı gösterir. İskonto sınırını ERP belirler ve kararı teklife ERP uygular.
+
+[Rebirth Otomasyon](../urunler/otomasyon.md) ile işletmenize özel kurallar ve akışlar tasarlarsınız. Uygulamaların standart onayları için bu ürünü ayrıca satın almanız gerekmez. [Çekirdekteki zamanlayıcı ve iş kuyruğu](olay-ve-isleme-altyapisi.md) hem uygulamaların hem de özel akışların arka plan işlerini yürütür.
 
 **Bildirim** — Bir olay için kime, ne zaman ve hangi kanaldan haber verileceğine karar verir.
 
 **İletişim** — E-posta, SMS ve push mesajını seçilen sağlayıcı üzerinden fiilen gönderir.
-
-**Otomasyon** — "Şu olunca şunu yap" kurallarını uygulamalar arasında çalıştırır.
 
 **[Entegrasyon Merkezi](../urunler/entegrasyon.md)** — Dış sistemlerle şirket bazında bağlantı kurar ve yetkili uygulamaların aynı bağlantıyı kullanmasını sağlar. İzinleri [Bağlantılarım](../urunler/baglantilarim.md) ekranından yönetirsiniz.
 

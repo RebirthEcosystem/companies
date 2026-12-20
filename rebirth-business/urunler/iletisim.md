@@ -52,7 +52,7 @@ Aynı şablonun kime gönderileceğine ajan yazışmaları yorumlayarak karar ve
 
 ### Gönderim belirsiz kaldığında
 
-Sağlayıcı henüz yanıt vermediyse sistem teslim sonucunu bekler. Aynı istek yeniden geldiğinde önceki gönderimi kontrol ederek gereksiz tekrarları önler. Kesin hata alındığında ileti türüne göre yeniden dener veya tanımlı yedek kanala geçer.
+Sağlayıcı yanıt vermediyse İletişim Merkezi mümkün olduğunda mevcut gönderimin durumunu sorgular. [Sonuç belirsizken](../platform/olay-ve-isleme-altyapisi.md#banka-yanıt-vermediğinde) iletiyi yeniden göndermez. Sonuç doğrulanamıyorsa yetkili kişiye inceleme görevi gider. Teslim edilemediği kesinleştiğinde ileti türüne ve politikaya göre güvenli biçimde yeniden dener veya tanımlı yedek kanala geçer.
 
 **Kritik uyarılar** için paket tükendiğinde de teslimat takibi sürer. Hiçbir kanaldan ulaşılamazsa nedenini görünür bir kayıtta izlersiniz. G-42 örneğinde alıcı posta sunucusu teslimi doğruladı. Hesap sahibinin e-postayı okuyup okumadığı ise bilinmiyor.
 

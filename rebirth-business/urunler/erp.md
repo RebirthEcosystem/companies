@@ -8,6 +8,10 @@
 
 Bayi yirmi sandalye sipariş ediyor. On sekizi teslim ediliyor, ikisi sonraya kalıyor. Bayi bir ürünü iade edip kalan tutarın bir kısmını ödüyor. Satış, depo ve finans aynı olayın farklı parçalarını görüyor. Rebirth ERP’nin amacı, herkesin kendi işini yaparken bu parçaların birbirine nasıl bağlandığını da görebilmesi.
 
+## Arka planda çalışan işlemler
+
+[5.000 faturayı dışa aktarırken](../platform/olay-ve-isleme-altyapisi.md) teklif hazırlamaya devam edin. İlerlemeyi ve sonucu ERP’de görün. İskonto sınırınızı ERP’de belirleyin. [Ortak Otomasyon hizmeti](../platform/hizmetler.md) sınırı aşan teklifin onayını izler. Bunun için ayrıca Rebirth Otomasyon satın almanız gerekmez.
+
 ## Tezgâhta çalışma
 
 Kullanıcı teklif satırında ürün rehberini açar, varyantı seçer ve doğru satıra döner. Seçilen varyantın barkodu okutulduysa beden veya renk tekrar sorulmaz. Klavye komutları odaktaki pencereyi izler. Cari hesabı kontrol etmek için teklif kapatılmaz.

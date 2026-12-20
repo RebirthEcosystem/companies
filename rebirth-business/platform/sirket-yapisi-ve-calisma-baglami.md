@@ -89,7 +89,7 @@ Bir kaydı görüntülerken veya rutin destek yanıtı verirken sırf şirket fa
 | Sizinle çalışan ajan | İşleminize ait bağlam ve ajana devrettiğiniz sınırlı yetki birlikte uygulanır. |
 | Zamanlanmış akış | Kuraldaki şirket ve çalıştıran kimlik esas alınır. |
 | Olayla başlayan akış | Kaynak olayın doğrulanmış şirketi kuralın izin verdiği kapsamla eşleşmelidir. |
-| Kuyrukta bekleyen iş | İşe bağlanan şirket korunur. Çalıştırma anında yetki ve gerekli onaylar yeniden doğrulanır. |
+| [Kuyrukta bekleyen iş](olay-ve-isleme-altyapisi.md) | Şirket verisine dokunan işin şirketi korunur. Kişisel ve sistem olayları şirket seçimi gerektirmez. Çalıştırma anında yetki ve gerekli onaylar yeniden doğrulanır. |
 
 ## Her uygulama yalnızca ihtiyacı olan bilgiyi sorar
 

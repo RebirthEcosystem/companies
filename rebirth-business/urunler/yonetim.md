@@ -67,6 +67,8 @@ Ayrılış ekranında kişinin oluşturduğu akışları, sorumlu olduğu işler
 
 Sorumlusuz kalan kurumsal akış için sağlık uyarısı açılır. Devir listesinde yeni sorumluyu atar, [kişisel bağlantıya bağımlı adımları](baglantilarim.md) incelersiniz. Sorumluyu değiştirmek eski çalışanın izinlerini devretmez. Kullanılamayan bağlantıya bağlı adım, geçerli ve yetkili bir bağlantı sağlanana kadar bekler.
 
+Hizmet kimliğini, izinleri ve iş devrini Yönetim Merkezi’nde yönetirsiniz. Ticari akışın saatini [Rebirth Otomasyon](otomasyon.md) üzerinden değiştirirsiniz. Düğüm yöneticisi [teknik işleri ve hata kuyruğunu](../platform/olay-ve-isleme-altyapisi.md) Node Admin’de izler.
+
 ### Ajanın yetkisini inceleyin
 
 Bir ajanın hangi şirket adına, hangi uygulamada ve hangi sınırlar içinde çalıştığını inceleyin. Örneğin tahsilat hizmeti bakiyeleri okuyabilir ve öneri hazırlayabilir. Alıcıları kendisi değerlendirdiyse [toplu gönderim](../platform/deneyim.md#toplu-karar-ekranı) insan kararı bekler. Özerklik düzeyini yükseltmek eksik bir izni tamamlamaz.
