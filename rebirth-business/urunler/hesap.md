@@ -54,7 +54,7 @@ Bulutla girişte Rebirth Bulutu kimliğinizi doğrular. Şirketinizin düğümü
 
 ## Rebirth Hesabı ve AI Identity
 
-Rebirth Hesabı ile Rebirth uygulamalarında oturum açarsınız. [Rebirth AI Identity](ai-identity.md) ise parolalarınızı, geçiş anahtarlarınızı, doğrulama kodlarınızı ve diğer dijital kimliklerinizi yönettiğiniz bağımsız uygulamadır. Rebirth Hesabı kullanmak için AI Identity edinmeniz gerekmez.
+Rebirth Hesabı ile Rebirth uygulamalarında oturum açarsınız. [Rebirth AI Identity](ai-identity.md) ise parolalarınızı, geçiş anahtarlarınızı, doğrulama kodlarınızı ve diğer dijital kimliklerinizi yönettiğiniz bağımsız uygulamadır. Rebirth Hesabı kullanmak için AI Identity edinmeniz gerekmez. AI Identity’ye aynı hesapla, şirket üyeliği veya ticari lisans olmadan başlayabilirsiniz. Kişisel kasanızın kilidi ayrıca açılır. Hesap parolanızı sıfırlamak kasa içeriğini açmaz.
 
 ---
 

@@ -53,6 +53,8 @@ Login şüpheli bir giriş algıladığında [olay altyapısı](../platform/olay
 
 Buluta bağlı kullanımda Rebirth Bulutu kimliğinizi doğrular. Şirketin erişim kurallarını kendi düğümü veya Rebirth’ün o şirket için barındırdığı düğüm uygular. Kısıtlı ağda kurumun bağlantı politikası geçerlidir. Kapalı ağda yerel hesapla, buluta bağlanmadan oturum açarsınız.
 
+[Rebirth AI Identity](ai-identity.md) için de ortak Login kullanılır. Oturum açmanız veya hesabınızı kurtarmanız kasanın kilidini açmaz. Kasa erişimi ve kurtarma adımları AI Identity tarafından ayrıca yönetilir.
+
 Rebirth Finance kendi giriş sistemini kullanır ve bu ortak oturumun dışında kalır.
 
 ---
