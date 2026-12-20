@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="468" viewBox="0 0 760 468" font-family="Inter, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="468" rx="20" fill="#1c1c1f" stroke="none"/>
+<g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></g>
+<text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Fatura gönderimi</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">ERP   /   F-2048</text>
+<path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="28" y="103" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">Gönderen</text>
+<text x="170" y="103" font-size="16" font-weight="700" fill="#fafafa" text-anchor="start">Mobilya A.Ş.   &lt;fatura@mobilya.example&gt;</text>
+<path d="M26 118H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="28" y="149" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">Alıcı</text>
+<text x="170" y="149" font-size="16" font-weight="700" fill="#fafafa" text-anchor="start">satinalma@ornek.example</text>
+<path d="M26 164H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="28" y="195" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">Şablon</text>
+<text x="170" y="195" font-size="16" font-weight="700" fill="#fafafa" text-anchor="start">Satış faturası   ·   Türkçe</text>
+<path d="M26 210H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="29" y="258" font-size="22" font-weight="700" fill="#fafafa" text-anchor="start">F-2048 numaralı faturanız</text>
+<text x="29" y="303" font-size="17" font-weight="400" fill="#fafafa" text-anchor="start">Merhaba,</text>
+<text x="29" y="333" font-size="17" font-weight="400" fill="#fafafa" text-anchor="start">Siparişinize ait faturayı ekte bulabilirsiniz. İyi çalışmalar dileriz.</text>
+<rect x="26" y="368" width="709" height="76" rx="10" fill="#28282d" stroke="none"/>
+<rect x="43" y="383" width="46" height="46" rx="10" fill="#343439" stroke="none"/>
+<g transform="translate(54 394) scale(1.0)" fill="none" stroke="#ff9292" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></g>
+<text x="105" y="400" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">F-2048.pdf</text>
+<text x="105" y="425" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">ERP   /   Satış faturası</text>
+<rect x="568" y="391" width="143" height="30" rx="15" fill="#303036" stroke="none"/>
+<text x="639.5" y="411" font-size="14" font-weight="700" fill="#bbbdc6" text-anchor="middle">1 dosya</text></svg>

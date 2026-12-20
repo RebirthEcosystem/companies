@@ -1,31 +1,55 @@
-# Bildirim Merkezi
+# Rebirth Bildirim Merkezi
 
-**Bir olay kimin dikkatini gerektiriyor?**
+**Tüm uygulamalarınızdan gelen bildirimler tek kutuda.**
 
-20 Aralık 2026 · Ürün fikri ve kullanım örnekleri
+20 Aralık 2026 · [Ürün tanıtımı PDF](bildirim.pdf)
 
-## İhtiyaç
+Rebirth Bildirim Merkezi, sizi ilgilendiren gelişmeleri tek yerde toplar. Bir olayın kimi ilgilendirdiğini, ne kadar acil olduğunu ve size hangi kanaldan ulaşacağını belirler. Uygulamalar arasında dolaşmadan bekleyen onaylarınızı, size atanan işleri, dosya paylaşımlarını ve hesap güvenliği uyarılarını takip edersiniz.
 
-Yeni cihazdan giriş güvenlik ekibini, satın alma talebi ise ilgili yöneticiyi ilgilendirir. Bildirim Merkezi olayın muhatabını, önceliğini, zamanını ve kanalını belirler. Her uygulamanın aynı tercihleri yeniden sorması gereksizdir.
+<img src="gorseller/bildirim-kutu.svg" width="720" alt="Merkezi kutuda yeni cihaz uyarısı, ERP satın alma onayı, destek talebi ve Drive paylaşımı">
 
-<img src="gorseller/07.png" width="480" alt="Bildirim Merkezi için kavramsal örnek 07">
+## Dört uygulama, tek bakış
 
-*Kavramsal çizim · Kadraj 07*
+[ERP](erp.md) üzerinde çalışırken bildirim kutunuzu açın. Sizinle paylaşılan fiyat listesini, az önce size atanan acil destek talebini ve onayınızı bekleyen siparişi aynı listede görürsünüz. Her satırda olayın kaynağı, zamanı ve ilgili kaydı ayırt etmenizi sağlayan bilgiler yer alır.
 
-## Beklenen deneyim
+Güvenlik uyarılarını ayrı incelemek için **Güvenlik** sekmesini seçin. Bekleyen satın alma onayına dönmek için **İşlemler** sekmesine geçin. Bir olayı telefonunuzda da görseniz kutunuzda aynı olay için tek kayıt bulunur.
 
-Kullanıcı ERP’deyken Drive paylaşımı ile kritik oturum uyarısını aynı kutuda görür. Uyarıyı açınca ilgili kayda gider. Bildirimin okunması satın alma talebini onaylamaz.
+## Hangi haber bekleyebilir?
 
-<img src="gorseller/09.png" width="480" alt="Bildirim Merkezi için kavramsal örnek 09">
+Acil bir destek talebinin telefonunuza hemen gelmesini, gün içinde paylaşılan dosyaların ise ertesi sabah tek özette toplanmasını seçebilirsiniz. Bildirim Merkezi, kişisel tercihlerinizi şirketinizin kuralları ve olayın önceliğiyle birlikte değerlendirir.
 
-*Kavramsal çizim · Kadraj 09*
+<img src="gorseller/bildirim-tercihler.svg" width="720" alt="Örnek tercihlerde güvenlik ve acil destek uyarıları hemen, dosya paylaşımları saat 09.00 özetinde gösteriliyor">
 
-## Ayrım
+### Önce doğru kişi, sonra doğru kanal
 
-Bir güvenlik olayı hem uygulama içinde hem telefonda görülürse kullanıcı aynı olayı iki ayrı sorun sanmamalı. Hangi içeriğin kilit ekranına çıkacağı ve kritik olaylarda hangi kanalların zorunlu olduğu ayrıca tanımlanmalı.
+Bir sipariş onay beklediğinde ilgili yönetici, bir destek talebi atandığında ise işi üstlenen kişi haberdar olur. Uygulama içi kutuya ek olarak e-posta, SMS ve mobil bildirim kanallarını olay türüne göre seçersiniz.
+
+**Sessiz saatler** boyunca günlük bildirimleri erteleyebilirsiniz. Örnekte 22.00 ile 08.00 arasında çalışmayı bölen uyarılar bekler. Dosya paylaşımları saat 09.00’da özetlenir. Kritik hesap güvenliği uyarıları ise gece de size ulaşmak üzere hemen gönderilir.
+
+## Bildirimden doğrudan işleme
+
+İki şirketin siparişlerini yönetirken Mobilya A.Ş. için bir satın alma bildirimi aldınız. Bildirimi açtığınızda Rebirth ilgili şirketteki siparişe gider ve güncel erişim yetkinizi kontrol eder. Şirket değiştirip belge numarasını aramanız gerekmez.
+
+<img src="gorseller/bildirim-kayit.svg" width="720" alt="Mobilya A.Ş. için 50 adetlik M2 siparişi. Bildirim okundu, sipariş onay bekliyor.">
+
+### Okundu ve onaylandı ayrı durumlardır
+
+**SA-2026-00421** numaralı siparişin bildirimini okudunuz. Sipariş hâlâ onay bekliyor. ERP’de 50 sandalyenin hangi depoya geleceğini, miktarı ve diğer koşulları incelersiniz. Siparişin durumu ancak yetkili kişi ilgili işlemi yaptığında değişir.
+
+Aynı şekilde bir [Destek Masası](destek-masasi.md) bildirimini okumak talebi çözmez. Bir [Drive](ai-drive.md) paylaşımını açtığınızda ise dosyaya o anki erişim haklarınızla ulaşırsınız.
+
+## Gece gelen güvenlik uyarısı
+
+Saat 23.14’te Rebirth Hesabınızda şüpheli bir oturum açıldı. Bildirim Merkezi olayın doğrudan hesap sahibini ilgilendirdiğini belirler. Güvenlik kaydını kutunuza ekler ve mobil uyarıyı [İletişim Merkezi’ne](iletisim.md) iletir.
+
+<img src="gorseller/bildirim-guvenlik.svg" width="720" alt="G-42 güvenlik olayı hesap sahibinin merkezi kutusuna ekleniyor ve mobil gönderim için İletişim Merkezi’ne aktarılıyor">
+
+### Tek olay, iki erişim yolu
+
+Telefonunuzdaki kısa uyarıdan ya da merkezi kutudaki kayıttan aynı oturum ayrıntılarına ulaşırsınız. Cihazı, tarayıcıyı ve saati kontrol edebilirsiniz. Hassas ayrıntılar yetki kontrolünden sonra ilgili kayıtta açılır.
+
+**Telefonunuza ulaşılamazsa** İletişim Merkezi tanımlı yedek kanalı dener ve sonucu kaydeder. G-42 örneğinin devamını [İletişim Merkezi’nin teslimat geçmişinde](iletisim.md#teslimat-geçmişi) görebilirsiniz.
 
 ---
 
-Kaynak · Teknik Değerlendirme Raporu · Ortak hizmetler ve uygulama deneyimi
-
-[Ürün haritası](../README.md) · [Brief rehberi](../rehber.md)
+[Rebirth Business](../README.md) · [İletişim Merkezi](iletisim.md) · [Otomasyon](otomasyon.md) · [Home](home.md)

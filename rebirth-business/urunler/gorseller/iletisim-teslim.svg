@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="500" viewBox="0 0 760 500" font-family="Inter, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="500" rx="20" fill="#1c1c1f" stroke="none"/>
+<g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></g>
+<text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Teslimat geçmişi</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Güvenlik   /   G-42</text>
+<path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M49 137V371" fill="none" stroke="#53545e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="29" y="118" width="40" height="40" rx="20" fill="#28282d" stroke="none"/>
+<g transform="translate(38 127) scale(0.9166666666666666)" fill="none" stroke="#a5caff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/></g>
+<text x="85" y="134" font-size="18" font-weight="700" fill="#fafafa" text-anchor="start">Güvenlik uyarısı alındı</text>
+<text x="85" y="160" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Bildirim Merkezi mobil kanalı seçti.</text>
+<text x="725" y="138" font-size="16" font-weight="700" fill="#a5caff" text-anchor="end">23.14.00</text>
+<rect x="29" y="196" width="40" height="40" rx="20" fill="#28282d" stroke="none"/>
+<g transform="translate(38 205) scale(0.9166666666666666)" fill="none" stroke="#ff9292" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></g>
+<text x="85" y="212" font-size="18" font-weight="700" fill="#fafafa" text-anchor="start">Mobil gönderim başarısız</text>
+<text x="85" y="238" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Sağlayıcı cihaz kaydının geçersiz olduğunu bildirdi.</text>
+<text x="725" y="216" font-size="16" font-weight="700" fill="#ff9292" text-anchor="end">23.14.01</text>
+<rect x="29" y="274" width="40" height="40" rx="20" fill="#28282d" stroke="none"/>
+<g transform="translate(38 283) scale(0.9166666666666666)" fill="none" stroke="#ffce86" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></g>
+<text x="85" y="290" font-size="18" font-weight="700" fill="#fafafa" text-anchor="start">Yedek kanal devrede</text>
+<text x="85" y="316" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">E-posta sağlayıcısı iletiyi kabul etti.</text>
+<text x="725" y="294" font-size="16" font-weight="700" fill="#ffce86" text-anchor="end">23.14.02</text>
+<rect x="29" y="352" width="40" height="40" rx="20" fill="#28282d" stroke="none"/>
+<g transform="translate(38 361) scale(0.9166666666666666)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></g>
+<text x="85" y="368" font-size="18" font-weight="700" fill="#fafafa" text-anchor="start">Teslim edildi</text>
+<text x="85" y="394" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Alıcı posta sunucusu teslimi doğruladı.</text>
+<text x="725" y="372" font-size="16" font-weight="700" fill="#8be0be" text-anchor="end">23.14.05</text>
+<rect x="24" y="421" width="712" height="57" rx="10" fill="#343033" stroke="none"/>
+<g transform="translate(42 438) scale(0.875)" fill="none" stroke="#a5caff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></g>
+<text x="78" y="456" font-size="16" font-weight="700" fill="#a5caff" text-anchor="start">İletinin okunup okunmadığı bilinmiyor.</text></svg>

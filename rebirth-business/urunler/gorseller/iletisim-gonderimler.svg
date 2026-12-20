@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="460" viewBox="0 0 760 460" font-family="Inter, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="460" rx="20" fill="#1c1c1f" stroke="none"/>
+<g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></g>
+<text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Gönderimler</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Mobilya A.Ş.   /   Bugün</text>
+<path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="29" y="87" width="46" height="46" rx="10" fill="#343439" stroke="none"/>
+<g transform="translate(40 98) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></g>
+<text x="91" y="104" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Fatura   ·   F-2048</text>
+<text x="91" y="129" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">ERP   /   E-posta</text>
+<rect x="490" y="96" width="151" height="30" rx="15" fill="#303036" stroke="none"/>
+<text x="565.5" y="116" font-size="14" font-weight="700" fill="#8be0be" text-anchor="middle">Teslim edildi</text>
+<text x="727" y="116" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="end">14.26</text>
+<path d="M26 150H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="29" y="167" width="46" height="46" rx="10" fill="#343439" stroke="none"/>
+<g transform="translate(40 178) scale(1.0)" fill="none" stroke="#a5caff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/></g>
+<text x="91" y="184" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Servis kaydı   ·   1048</text>
+<text x="91" y="209" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">Destek Masası   /   SMS</text>
+<rect x="490" y="176" width="151" height="30" rx="15" fill="#303036" stroke="none"/>
+<text x="565.5" y="196" font-size="14" font-weight="700" fill="#a5caff" text-anchor="middle">Kabul edildi</text>
+<text x="727" y="196" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="end">14.25</text>
+<path d="M26 230H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="29" y="247" width="46" height="46" rx="10" fill="#343439" stroke="none"/>
+<g transform="translate(40 258) scale(1.0)" fill="none" stroke="#ffce86" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></g>
+<text x="91" y="264" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Yeni görev   ·   302</text>
+<text x="91" y="289" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">WORK   /   Mobil</text>
+<rect x="490" y="256" width="151" height="30" rx="15" fill="#303036" stroke="none"/>
+<text x="565.5" y="276" font-size="14" font-weight="700" fill="#ffce86" text-anchor="middle">Sırada</text>
+<text x="727" y="276" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="end">14.24</text>
+<path d="M26 310H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="29" y="327" width="46" height="46" rx="10" fill="#343439" stroke="none"/>
+<g transform="translate(40 338) scale(1.0)" fill="none" stroke="#ff9292" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></g>
+<text x="91" y="344" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Teklif   ·   T-714</text>
+<text x="91" y="369" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">CRM   /   E-posta</text>
+<rect x="490" y="336" width="151" height="30" rx="15" fill="#303036" stroke="none"/>
+<text x="565.5" y="356" font-size="14" font-weight="700" fill="#ff9292" text-anchor="middle">Başarısız</text>
+<text x="727" y="356" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="end">14.19</text>
+<path d="M26 390H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="30" y="433" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">4 gönderim    ·    1 gönderi işlem gerektiriyor</text></svg>

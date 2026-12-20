@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="465" viewBox="0 0 760 465" font-family="Inter, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="465" rx="20" fill="#1c1c1f" stroke="none"/>
+<g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 22v-5"/><path d="M15 8V2"/><path d="M17 8a1 1 0 0 1 1 1v4a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1z"/><path d="M9 8V2"/></g>
+<text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Sağlayıcılar ve kullanım</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Mobilya A.Ş.</text>
+<path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="25" y="88" width="710" height="162" rx="10" fill="#28282d" stroke="none"/>
+<rect x="44" y="107" width="46" height="46" rx="10" fill="#343439" stroke="none"/>
+<g transform="translate(55 118) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/></g>
+<text x="106" y="124" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Rebirth SMS   ·   10.000 ileti</text>
+<text x="106" y="149" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">ERP ve Destek Masası</text>
+<text x="711" y="130" font-size="19" font-weight="700" fill="#8be0be" text-anchor="end">7.600 kaldı</text>
+<rect x="44" y="179" width="669" height="10" rx="5" fill="#45464c" stroke="none"/>
+<rect x="44" y="179" width="161" height="10" rx="5" fill="#8be0be" stroke="none"/>
+<text x="44" y="222" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">2.400 gönderim</text>
+<text x="711" y="222" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="end">%24 kullanıldı</text>
+<rect x="25" y="269" width="710" height="94" rx="10" fill="#28282d" stroke="none"/>
+<rect x="44" y="292" width="46" height="46" rx="10" fill="#343439" stroke="none"/>
+<g transform="translate(55 303) scale(1.0)" fill="none" stroke="#a5caff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></g>
+<text x="106" y="309" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Kurumsal e-posta</text>
+<text x="106" y="334" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">Microsoft 365   /   fatura@mobilya.example</text>
+<rect x="584" y="300" width="127" height="30" rx="15" fill="#303036" stroke="none"/>
+<text x="647.5" y="320" font-size="14" font-weight="700" fill="#8be0be" text-anchor="middle">Bağlı</text>
+<g transform="translate(31 402) scale(0.875)" fill="none" stroke="#bbbdc6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"/><circle cx="12" cy="12" r="3"/></g>
+<text x="67" y="420" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Bağlantılarım</text>
+<text x="245" y="420" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Hesaplar, yetkili uygulamalar ve bağlantı durumu</text></svg>

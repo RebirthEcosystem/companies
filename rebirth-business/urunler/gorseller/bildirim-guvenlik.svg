@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="477" viewBox="0 0 760 477" font-family="Inter, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="477" rx="20" fill="#1c1c1f" stroke="none"/>
+<g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="M12 8v4"/><path d="M12 16h.01"/></g>
+<text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Şüpheli oturum</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Rebirth Hesabı   /   Güvenlik</text>
+<path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="84" width="712" height="77" rx="10" fill="#28282d" stroke="none"/>
+<rect x="41" y="100" width="46" height="46" rx="10" fill="#343439" stroke="none"/>
+<g transform="translate(52 111) scale(1.0)" fill="none" stroke="#ff9292" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></g>
+<text x="103" y="117" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Yeni cihazdan giriş   ·   23.14</text>
+<text x="103" y="142" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">Windows   /   Chrome                                    Olay G-42</text>
+<g transform="translate(368 171) scale(1.0)" fill="none" stroke="#bbbdc6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></g>
+<rect x="24" y="205" width="712" height="80" rx="10" fill="#28312f" stroke="#435c55"/>
+<text x="380" y="237" font-size="20" font-weight="700" fill="#8be0be" text-anchor="middle">Bildirim Merkezi</text>
+<text x="380" y="265" font-size="16" font-weight="400" fill="#fafafa" text-anchor="middle">Hesap sahibi    ·    Kritik öncelik    ·    Hemen</text>
+<path d="M380 285V312H193V339M380 312H567V339" fill="none" stroke="#bbbdc6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="339" width="338" height="109" rx="10" fill="#28282d" stroke="none"/>
+<g transform="translate(44 360) scale(1.0)" fill="none" stroke="#cfb1ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/></g>
+<text x="84" y="380" font-size="18" font-weight="700" fill="#cfb1ff" text-anchor="start">Merkezi kutu</text>
+<text x="44" y="418" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Güvenlik kaydını açın</text>
+<rect x="398" y="339" width="338" height="109" rx="10" fill="#28282d" stroke="none"/>
+<g transform="translate(418 360) scale(1.0)" fill="none" stroke="#a5caff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></g>
+<text x="458" y="380" font-size="18" font-weight="700" fill="#a5caff" text-anchor="start">İletişim Merkezi</text>
+<text x="418" y="418" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Telefona uyarı gönderir</text></svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="453" viewBox="0 0 760 453" font-family="Inter, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="453" rx="20" fill="#1c1c1f" stroke="none"/>
+<g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M10 5H3"/><path d="M12 19H3"/><path d="M14 3v4"/><path d="M16 17v4"/><path d="M21 12h-9"/><path d="M21 19h-5"/><path d="M21 5h-7"/><path d="M8 10v4"/><path d="M8 12H3"/></g>
+<text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Bildirim tercihleri</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Mobilya A.Ş.   /   Kişisel ayarlar</text>
+<path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="29" y="103" font-size="15" font-weight="700" fill="#bbbdc6" text-anchor="start">Olay</text>
+<text x="340" y="103" font-size="15" font-weight="700" fill="#bbbdc6" text-anchor="start">Zaman</text>
+<text x="512" y="103" font-size="15" font-weight="700" fill="#bbbdc6" text-anchor="start">Kanallar</text>
+<path d="M26 124H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(29 140) scale(0.875)" fill="none" stroke="#ff9292" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="M12 8v4"/><path d="M12 16h.01"/></g>
+<text x="67" y="157" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Şüpheli oturum</text>
+<text x="340" y="157" font-size="16" font-weight="400" fill="#ff9292" text-anchor="start">Hemen</text>
+<text x="512" y="157" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Kutu ve mobil</text>
+<path d="M26 179H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(29 195) scale(0.875)" fill="none" stroke="#ffce86" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></g>
+<text x="67" y="212" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Satın alma onayı</text>
+<text x="340" y="212" font-size="16" font-weight="400" fill="#ffce86" text-anchor="start">Hemen</text>
+<text x="512" y="212" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Kutu ve e-posta</text>
+<path d="M26 234H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(29 250) scale(0.875)" fill="none" stroke="#a5caff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"/><path d="M21 16v2a4 4 0 0 1-4 4h-5"/></g>
+<text x="67" y="267" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Acil destek talebi</text>
+<text x="340" y="267" font-size="16" font-weight="400" fill="#a5caff" text-anchor="start">Hemen</text>
+<text x="512" y="267" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Kutu ve mobil</text>
+<path d="M26 289H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(29 305) scale(0.875)" fill="none" stroke="#cfb1ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></g>
+<text x="67" y="322" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Dosya paylaşımı</text>
+<text x="340" y="322" font-size="16" font-weight="400" fill="#cfb1ff" text-anchor="start">09.00 özeti</text>
+<text x="512" y="322" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Kutu</text>
+<rect x="24" y="355" width="712" height="77" rx="10" fill="#28282d" stroke="none"/>
+<rect x="42" y="370" width="46" height="46" rx="10" fill="#343439" stroke="none"/>
+<g transform="translate(53 381) scale(1.0)" fill="none" stroke="#cfb1ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></g>
+<text x="104" y="387" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Sessiz saatler   ·   22.00 – 08.00</text>
+<text x="104" y="412" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">Kritik güvenlik uyarıları bekletilmez.</text></svg>
