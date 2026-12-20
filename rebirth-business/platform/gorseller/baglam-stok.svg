@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430" font-family="Inter, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="430" rx="20" fill="#1c1c1f" stroke="none"/>
+<g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M18 21V10a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1v11"/><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 1.132-1.803l7.95-3.974a2 2 0 0 1 1.837 0l7.948 3.974A2 2 0 0 1 22 8z"/><path d="M6 13h12"/><path d="M6 17h12"/></g>
+<text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Aynı tesis, ayrı stoklar</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Antalya   /   M2 sandalye</text>
+<path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="84" width="712" height="72" rx="10" fill="#302b3c" stroke="none"/>
+<g transform="translate(43 105) scale(1.2083333333333333)" fill="none" stroke="#cfb1ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><polyline points="3.29 7 12 12 20.71 7"/><path d="m7.5 4.27 9 5.15"/></g>
+<text x="90" y="113" font-size="18" font-weight="700" fill="#cfb1ff" text-anchor="start">Paylaşılan ürün tanımı</text>
+<text x="90" y="139" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">M2 sandalye   ·   Ürün kodu ve ölçüler</text>
+<text x="707" y="129" font-size="16" font-weight="700" fill="#cfb1ff" text-anchor="end">İki şirket</text>
+<path d="M380 156V179M196 200V179H564V200" fill="none" stroke="#85858f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="200" width="344" height="137" rx="10" fill="#28282d" stroke="none"/>
+<g transform="translate(42 220) scale(0.875)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M18 21V10a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1v11"/><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 1.132-1.803l7.95-3.974a2 2 0 0 1 1.837 0l7.948 3.974A2 2 0 0 1 22 8z"/><path d="M6 13h12"/><path d="M6 17h12"/></g>
+<text x="77" y="237" font-size="18" font-weight="700" fill="#fafafa" text-anchor="start">Mobilya A.Ş.</text>
+<text x="42" y="275" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Ana depo</text>
+<text x="42" y="312" font-size="23" font-weight="700" fill="#8be0be" text-anchor="start">80 adet</text>
+<rect x="174" y="266" width="28" height="21" rx="4" fill="#8be0be" stroke="none"/>
+<rect x="208" y="266" width="28" height="21" rx="4" fill="#8be0be" stroke="none"/>
+<rect x="242" y="266" width="28" height="21" rx="4" fill="#8be0be" stroke="none"/>
+<rect x="276" y="266" width="28" height="21" rx="4" fill="#8be0be" stroke="none"/>
+<rect x="310" y="266" width="28" height="21" rx="4" fill="#8be0be" stroke="none"/>
+<rect x="174" y="293" width="28" height="21" rx="4" fill="#8be0be" stroke="none"/>
+<rect x="208" y="293" width="28" height="21" rx="4" fill="#8be0be" stroke="none"/>
+<rect x="242" y="293" width="28" height="21" rx="4" fill="#8be0be" stroke="none"/>
+<rect x="276" y="293" width="28" height="21" rx="4" fill="#414147" stroke="none"/>
+<rect x="310" y="293" width="28" height="21" rx="4" fill="#414147" stroke="none"/>
+<rect x="392" y="200" width="344" height="137" rx="10" fill="#28282d" stroke="none"/>
+<g transform="translate(410 220) scale(0.875)" fill="none" stroke="#a5caff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M18 21V10a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1v11"/><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 1.132-1.803l7.95-3.974a2 2 0 0 1 1.837 0l7.948 3.974A2 2 0 0 1 22 8z"/><path d="M6 13h12"/><path d="M6 17h12"/></g>
+<text x="445" y="237" font-size="18" font-weight="700" fill="#fafafa" text-anchor="start">Tasarım A.Ş.</text>
+<text x="410" y="275" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Proje deposu</text>
+<text x="410" y="312" font-size="23" font-weight="700" fill="#a5caff" text-anchor="start">20 adet</text>
+<rect x="542" y="266" width="28" height="21" rx="4" fill="#a5caff" stroke="none"/>
+<rect x="576" y="266" width="28" height="21" rx="4" fill="#a5caff" stroke="none"/>
+<rect x="610" y="266" width="28" height="21" rx="4" fill="#414147" stroke="none"/>
+<rect x="644" y="266" width="28" height="21" rx="4" fill="#414147" stroke="none"/>
+<rect x="678" y="266" width="28" height="21" rx="4" fill="#414147" stroke="none"/>
+<rect x="542" y="293" width="28" height="21" rx="4" fill="#414147" stroke="none"/>
+<rect x="576" y="293" width="28" height="21" rx="4" fill="#414147" stroke="none"/>
+<rect x="610" y="293" width="28" height="21" rx="4" fill="#414147" stroke="none"/>
+<rect x="644" y="293" width="28" height="21" rx="4" fill="#414147" stroke="none"/>
+<rect x="678" y="293" width="28" height="21" rx="4" fill="#414147" stroke="none"/>
+<text x="380" y="388" font-size="16" font-weight="700" fill="#bbbdc6" text-anchor="middle">Her şirket kendi deposundaki miktarı ve stok değerini yönetir.</text></svg>

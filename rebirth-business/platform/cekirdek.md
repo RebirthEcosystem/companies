@@ -10,9 +10,9 @@
 
 **Üyelik ve yetki** — Kişinin şirketle ilişkisini, rollerini ve şirket içinde yapabileceği işlemleri düğümde tutar.
 
-**Tenant ve şirket** — Holding, şirket ve şube yapısını ve verilerin şirketler arasında ayrılmasını sağlar.
+**[Tenant ve şirket](sirket-yapisi-ve-calisma-baglami.md)** — Her kurumsal müşterinin ayrı bir veritabanı vardır. Şirketler kendi kayıtlarını korur ve yalnızca açıkça belirlenen tanımları paylaşır.
 
-**Çalışma bağlamı** — Uygulamaya göre şirket, şube ve dönem, terminal ve vardiya ya da site ve ortam gibi seçimleri belirler.
+**[Çalışma bağlamı](sirket-yapisi-ve-calisma-baglami.md)** — Aynı anda tek şirket etkindir. Her kayıt kendi şirketinde kalır. Uygulama yalnızca gerekli seçimleri sorar. Grup raporları salt okunurdur.
 
 **Olay altyapısı** — Bir yerde olan olayı (ör. yeni cihazdan giriş) ilgilenen hizmetlere iletir.
 

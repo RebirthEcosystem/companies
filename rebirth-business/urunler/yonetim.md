@@ -14,6 +14,8 @@ Merkezi doğrudan kendi adresinden veya [Hub](hub.md) üzerinden açabilirsiniz.
 
 ## Organizasyon
 
+[Şirket yapısı ve çalışma bağlamı](../platform/sirket-yapisi-ve-calisma-baglami.md) hangi şirket adına, hangi işletme ve şubede çalıştığınızı belirler.
+
 Mobilya A.Ş. perakende ve toptan satış yapıyor. Antalya şubesi iki işletmeye de hizmet veriyor. Şubeyi bir kez tanımlayıp her iki işletmeyle ilişkilendirirsiniz. Ana depo ile showroom aynı şubeye bağlı kalsa da depo sorumlusunun ve satış ekibinin çalışma alanları farklı olabilir.
 
 <img src="gorseller/yonetim-organizasyon.svg" width="720" alt="Perakende ve toptan satış işletmeleri aynı Antalya şubesini kullanıyor. Ana depo ile showroom bu şubeye bağlı.">

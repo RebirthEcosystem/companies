@@ -28,7 +28,7 @@ Deniz, Mobilya A.Ş. için teklif hazırlarken [Hub](hub.md) üzerinden [AI Driv
 
 <img src="gorseller/login-gecis.svg" width="720" alt="Deniz tek oturumla Mobilya A.Ş.’de ERP ve Drive’a, Kuzey Yazılım’da Destek Masası’na erişiyor.">
 
-**Oturum ortaktır. Her şirket kendi yetkilerini belirler.** Deniz’in Mobilya A.Ş.’deki satış rolü Kuzey Yazılım’a taşınmaz. Şirket değiştirdiğinde açık teklif [Tezgâh](../platform/tezgah.md) üzerinde Mobilya A.Ş.’ye bağlı kalır.
+**Oturum ortaktır. Aynı anda [tek şirket etkindir](../platform/sirket-yapisi-ve-calisma-baglami.md).** Deniz’in Mobilya A.Ş.’deki satış rolü Kuzey Yazılım’a taşınmaz. Şirket değiştirdiğinde açık teklif [Tezgâh](../platform/tezgah.md) üzerinde Mobilya A.Ş.’ye bağlı kalır.
 
 ## Aynı bilgisayarda vardiya değiştiğinde
 

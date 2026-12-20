@@ -14,7 +14,7 @@ Deniz Otelcilik 12 sandalye ve üç masa için fiyat istiyor. Teklifteki M2 sat�
 
 Müşteri geçen sefer ödediği fiyatı soruyor. İlgili cari hesabı ve önceki satışları açıp fiyatı kontrol ediyorsunuz. Teklife döndüğünüzde girdiğiniz miktarlar yerinde. Yeni bir teklif açarsanız ayrı pencerede çalışırsınız. Aynı cari kartını tekrar çağırırsanız Tezgâh açık olan kartı öne getirir.
 
-**Her belge kendi şirketinde kalır.** Şirket, şube ve mali yıl üst çubukta görünür. Başka bir şirkete geçmek açık teklifi o şirkete taşımaz. Pencereyi küçültmek de belgeyi kaydetmez. Kaydedilmemiş değişiklikler kapatma sırasında korunur.
+**Her belge kendi şirketinde kalır.** Şirket, şube ve mali yıl üst çubukta görünür. [Şirket değiştirdiğinizde](sirket-yapisi-ve-calisma-baglami.md) açık teklif kendi şirketinde kalır. Teklifi düzenlemeye devam etmek için o şirkete dönersiniz. Pencereyi küçültmek de belgeyi kaydetmez. Kaydedilmemiş değişiklikler kapatma sırasında korunur.
 
 ## Klavyeden elinizi çekmeden çalışın
 
