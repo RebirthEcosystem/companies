@@ -42,7 +42,7 @@ Kurumsal kişi kayıtları müşterinin kendi düğümünde, ait oldukları şir
 
 ERP bakiyesi ve destek geçmişi kaynakta kalır. Kartı görüntülemek ticari içeriği Rebirth Bulutu’na göndermez. Şirketin çevrimdışı kullanım izni yalnızca belirlediği alanları ve süreyi kapsar. Bir kaynağa ulaşılamadığında diğer izinli bilgiler kullanılabilir.
 
-Kişisel rehberle şirket arasında bilgi aktarmak için kaynak, hedef ve alanları açıkça seçersiniz. Aktarım her iki tarafın izinlerine bağlıdır. Kişileri eşlemek, kart açmak veya ortak bir e-posta adresi bulmak aktarım başlatmaz.
+Kişisel rehberle şirket arasında yalnızca iki tarafın da aktarımına izin verdiği iletişim alanlarını paylaşabilirsiniz. Kaynağı, hedefi ve alanları açıkça seçersiniz. Kurumsal görüşme notları kişisel rehbere taşınamaz veya kopyalanamaz. Kişileri eşlemek, kart açmak veya ortak bir e-posta adresi bulmak aktarım başlatmaz.
 
 ## Rehbere eklemek ne sağlar?
 

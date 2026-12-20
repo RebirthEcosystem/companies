@@ -72,7 +72,7 @@ Ahmet Demir arkadaşınız, KontrolSoft’un müşterisi ve RIV7’nin kablo ted
 | KontrolSoft müşterisi | KontrolSoft’a | Yenileme görüşmesi, verilen fiyat sözü ve müşterinin kurumsal yazışma tercihi |
 | RIV7 tedarikçisi | RIV7’ye | Malzeme listesi, teslim tarihi ve şantiye ekibine verilen söz |
 
-Yeni bir not eklerken kaydın hangi alanda tutulacağını ve kimlerin görebileceğini görürsünüz. Bir ilişkiyi kartınıza bağlamak diğer ilişkileri paylaşmaz. KontrolSoft’taki satış temsilcisi yalnızca yetkili olduğu müşteri geçmişini görür. Özel notlarınızın ve diğer şirketlerdeki ilişkilerinizin varlığı da gizli kalır.
+Yeni bir not eklerken kaydın hangi alanda tutulacağını ve kimlerin görebileceğini görürsünüz. **Şirket adına kaydettiğiniz not şirkette kalır.** Örneğin Ahmet’e verilen yenileme sözünü kişisel rehberinize taşıyamaz veya kopyalayamazsınız. Bir ilişkiyi kartınıza bağlamak diğer ilişkileri paylaşmaz. KontrolSoft’taki satış temsilcisi yalnızca yetkili olduğu müşteri geçmişini görür. Özel notlarınızın ve diğer şirketlerdeki ilişkilerinizin varlığı da gizli kalır.
 
 ### “Ahmet’e son konuştuğumuz konuyu hatırlat”
 

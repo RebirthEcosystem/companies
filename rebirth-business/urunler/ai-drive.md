@@ -122,7 +122,7 @@ Klasörü bir ekiple, dosyayı seçtiğiniz kişilerle paylaşabilirsiniz. Taş�
 
 | Yerleşim | Nerede çalışır? |
 |---|---|
-| Bulut | Dosyalarınız size ayrılan özel bulut sunucusunda tutulur. |
+| Bulut | Kişisel dosyalarınızı bulutta saklayabilirsiniz. Kurumsal bulut yerleşiminde şirketinize ayrılmış özel sunucu seçebilirsiniz. |
 | Hibrit | İçerik kendi sunucunuzda kalır ve doğrudan oradan indirilir. Arayüz bulutta çalışır. Dosya adları, klasörler ve etiketler gibi buluta gidecek bilgileri görerek bu seçimi onaylarsınız. |
 | Yerel | Dosya içeriği, bilgileri ve yönetim arayüzü kendi düğümünüzde kalır. |
 
@@ -138,7 +138,11 @@ Bir müşteriye teklif gönderiyorsunuz. Dosya Kâhyası çalışma kitabında g
 
 <img src="gorseller/drive-paylas.svg" width="800" alt="Maliyet sayfası ve iç yorumlar kaynağında kalıyor. Yalnızca iki teklif sayfası dış paylaşım için hazırlanıyor.">
 
-Hassas alanları maskeleyebilir, incelenemeyen kısımları kontrol edebilir veya paylaşımı durdurabilirsiniz. Özgün dosya korunur. Hazırlanan kopyayı ve alıcıyı ayrıca doğrularsınız. Dış paylaşım yetkili kişinin onayını bekler. [AI Mail](ai-mail.md) eklerinde de aynı önizlemeyi açabilirsiniz. Dış bağlantıyı süreli verebilir ve erişimi geri çekebilirsiniz. Daha önce indirilmiş kopyalar alıcıda kalır.
+Hassas alanları maskeleyebilir, incelenemeyen kısımları kontrol edebilir veya paylaşımı durdurabilirsiniz. Özgün dosya korunur. Hazırlanan kopyayı ve alıcıyı ayrıca doğrularsınız. [AI Mail](ai-mail.md) eklerinde de aynı önizlemeyi açabilirsiniz.
+
+**Kişisel dosyanızı** kiminle paylaşacağınıza siz karar verirsiniz. **Kurumsal dosyada** şirket politikası dış paylaşımı sınırlar. Paylaşıma izin veriliyorsa ve ek onay gerekiyorsa bağlantı ancak yetkili kişi onayladığında açılır. Dosya Kâhyası alıcı seçtiğinde veya dışarıya gidecek bir ileti hazırladığında gönderim için insan onayı gerekir.
+
+Bağlantıya süre sınırı koyabilir ve erişimi geri çekebilirsiniz. Daha önce indirilmiş kopyalar alıcıda kalır.
 
 ### Bağlantıyı kaldırmak, arşivlemek ve imha etmek
 
@@ -150,9 +154,11 @@ Kalıcı imha ayrı yetki ister. Saklama süresi, hukuki koruma ve tarihsel kull
 
 <img src="gorseller/drive-kurtarma.svg" width="800" alt="Sekiz dakikada 1.247 değişiklik için inceleme ve geri yükleme provası.">
 
-Toplu silme ve beklenmedik sürüm değişikliklerinde [Sistem Sağlığı](../platform/sistem-sagligi.md) yetkili ekibi uyarır. Önce etkilenen dosyaları ve geri dönüşün sonuçlarını incelersiniz. Kurtarma provası içeriği değiştirmez. Tek bir belgenin eski sürümünü Drive’dan açarsınız. Düğümün tamamını kurtarmak için doğrulanmış sistem yedeğini kullanırsınız.
+**Rebirth Drive Hizmeti** toplu silmeleri ve beklenmedik sürüm değişikliklerini tespit eder. [Bildirim Merkezi](bildirim.md) inceleme yetkisi olan ekibe haber verir. [Sistem Sağlığı](../platform/sistem-sagligi.md) düğümde yalnızca olayın zaman aralığını ve değişiklik sayısını gösterir.
 
-İzleme politikası çalışanlara açıktır. Uyarı dosya olaylarına odaklanır. Kişi bilgilerini yalnızca inceleme yetkisi olanlar açabilir. Çalışanların davranışları sürekli profillenmez.
+Dosya adlarını ve ilgili kişileri yalnızca Drive’da inceleme yetkisi olanlar görebilir. Dosyanın içeriğini açmak için ayrıca okuma izni gerekir. Kurtarma öncesinde etkilenen sürümleri ve geri dönüşün sonuçlarını incelersiniz. Kurtarma provası içeriği değiştirmez. Tek bir belgenin eski sürümünü Drive’dan açarsınız. Düğümün tamamını kurtarmak için doğrulanmış sistem yedeğini kullanırsınız.
+
+İzleme politikası çalışanlara açıktır. Drive dosya olaylarını izler, çalışanlar için sürekli davranış profili oluşturmaz.
 
 ## Yardım
 

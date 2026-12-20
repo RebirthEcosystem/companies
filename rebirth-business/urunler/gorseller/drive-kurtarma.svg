@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360" role="img" font-family="DejaVu Sans, sans-serif"><title>8 dakikada 1.247 dosya değişti</title>
 <rect x="0" y="0" width="800" height="360" rx="18" fill="#1d1e22"/>
 <rect x="25" y="23" width="8" height="16" rx="3" fill="#ffcd82"/>
-<text x="44" y="36" font-size="14" font-weight="700" fill="#ffcd82" text-anchor="start">Sistem Sağlığı    /    Olağandışı hareket</text>
+<text x="44" y="36" font-size="14" font-weight="700" fill="#ffcd82" text-anchor="start">Rebirth Drive Hizmeti    /    Olağandışı hareket</text>
 <text x="775" y="36" font-size="13" font-weight="400" fill="#c0cbd8" text-anchor="end">Temsili örnek</text>
 <text x="25" y="76" font-size="25" font-weight="700" fill="#f7fafc" text-anchor="start">8 dakikada 1.247 dosya değişti</text>
 <rect x="35" y="248" width="14" height="11" rx="3" fill="#425063"/>
@@ -33,5 +33,5 @@
 <text x="482" y="192" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Önceki hâlle karşılaştır</text>
 <text x="482" y="218" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Korunan belgeleri ayır</text>
 <text x="482" y="244" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Yetkiliye inceleme gönder</text>
-<text x="26" y="339" font-size="16" font-weight="700" fill="#86e3c4" text-anchor="start">Uyarı incelemeyi başlatır. Henüz hiçbir sürüm geri alınmadı.</text>
+<text x="26" y="339" font-size="16" font-weight="700" fill="#86e3c4" text-anchor="start">Sistem Sağlığı yalnızca zaman aralığını ve değişiklik sayısını gösterir.</text>
 </svg>
