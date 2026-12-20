@@ -24,7 +24,7 @@ Deniz, Mobilya A.Ş.’de satış temsilcisi, Kuzey Yazılım’da destek uzman�
 
 ## Girişten doğrudan işe
 
-Geçerli bir oturumunuz varsa ve açmak istediğiniz kayıt için tek bir yetkili çalışma alanı bulunuyorsa doğrudan kayda ulaşırsınız. [Home](home.md) sayfasından geçmeniz gerekmez. Şirket, şube veya dönem seçimi gerektiğinde ilgili uygulama size uygun seçenekleri gösterir.
+[Rebirth Login](login.md) oturumunuzu kontrol eder. Geçerli bir oturumunuz varsa ve açmak istediğiniz kayıt için tek bir yetkili çalışma alanı bulunuyorsa doğrudan kayda ulaşırsınız. [Home](home.md) sayfasından geçmeniz gerekmez. Şirket, şube veya dönem seçimi gerektiğinde ilgili uygulama size uygun seçenekleri gösterir.
 
 <img src="gorseller/hesap-sirket.svg" width="720" alt="Deniz, Mobilya A.Ş. satış ekranından Kuzey Yazılım’ın Destek Masası’na geçebiliyor. Her işlem seçili şirketin yetkileriyle yapılıyor.">
 

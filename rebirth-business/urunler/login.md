@@ -1,0 +1,56 @@
+# Rebirth Login
+
+**Bir kez giriş yapın. Yetkiniz olan her yerde çalışın.**
+
+20 Aralık 2026 · [Rebirth Business](../README.md) · [Sistem çekirdeği](../platform/cekirdek.md)
+
+Rebirth Login, web’de, masaüstünde ve mobilde Rebirth uygulamalarına ortak giriş sağlar. Bir uygulamayı, bildirimi veya size gönderilen bir kayıt bağlantısını açtığınızda oturumunuzu kontrol eder. Oturumunuz geçerliyse ve hedef belliyse yeniden parola girmeden, şirket seçmeden veya [Home](home.md) üzerinden geçmeden doğrudan işinize ulaşırsınız.
+
+## Bir bildirime dokunun, ilgili teklif açılsın
+
+Deniz, Antalya şubesinde hazırladığı T-826 numaralı teklif için iskonto istiyor. Ece, [Bildirim Merkezi](bildirim.md) üzerinden gelen isteğe dokunuyor. Bağlantı hangi şirketteki hangi teklife gidileceğini belirtiyor. Ece’nin oturumu geçerli ve Mobilya A.Ş.’nin Antalya şubesinde iskonto onaylama yetkisi var. [ERP](erp.md) doğrudan teklifi açıyor.
+
+<img src="gorseller/login-teklif.svg" width="720" alt="Ece’nin oturumu, Antalya şubesi ve iskonto onay yetkisi kontrol edildikten sonra T-826 teklifi incelemeye açılıyor.">
+
+Oturumun süresi dolmuşsa Ece önce kimliğini doğrular ve kaldığı yerden teklife döner. Yetkisi kaldırılmışsa bağlantı kaydı açmaz. Teklifi incelemek ve iskontoyu onaylamak ayrı işlemlerdir.
+
+## Yalnızca gerekli seçimleri yapın
+
+Bir uygulamayı doğrudan açtığınızda Login o uygulamada çalışmak için gereken bilgileri kullanır. Tek geçerli seçenek varsa sizi seçim ekranında bekletmez. Birden fazla seçenek varsa yalnızca karar vermeniz gerekenleri gösterir.
+
+<img src="gorseller/login-baglam.svg" width="720" alt="ERP’de şube ve dönem, POS’ta terminal ve vardiya, CMS’te site ve ortam seçilir. Kişisel AI Mail doğrudan gelen kutusunu açar.">
+
+Örneğin iki şubede satış yapabiliyor ancak yalnızca bir mali dönemde çalışabiliyorsanız ERP size sadece şubeyi sorar. Kişisel [AI Mail](ai-mail.md) hesabınızın gelen kutusuna ulaşmak için bir şirkete üye olmanız bile gerekmez.
+
+## Uygulama değiştirirken oturumunuzu koruyun
+
+Deniz, Mobilya A.Ş. için teklif hazırlarken [Hub](hub.md) üzerinden [AI Drive](ai-drive.md) uygulamasına geçer ve ürünün ölçülerini kontrol eder. Ardından Kuzey Yazılım’daki bir müşteri talebini incelemek için [Destek Masası](destek-masasi.md) uygulamasını açar. Aynı cihazdaki geçerli oturumuyla her iki şirkette de çalışabilir.
+
+<img src="gorseller/login-gecis.svg" width="720" alt="Deniz tek oturumla Mobilya A.Ş.’de ERP ve Drive’a, Kuzey Yazılım’da Destek Masası’na erişiyor.">
+
+**Oturum ortaktır. Her şirket kendi yetkilerini belirler.** Deniz’in Mobilya A.Ş.’deki satış rolü Kuzey Yazılım’a taşınmaz. Şirket değiştirdiğinde açık teklif [Tezgâh](../platform/tezgah.md) üzerinde Mobilya A.Ş.’ye bağlı kalır.
+
+## Aynı bilgisayarda vardiya değiştiğinde
+
+Kasadaki görevli oturumunu kapatır. Sıradaki görevli kendi hesabıyla giriş yapar. Login, yeni kullanıcının erişebildiği uygulamaları ve çalışma alanlarını yeniden belirler. Önceki görevlinin açık işleri ve yetkileri yeni kullanıcıya geçmez.
+
+<img src="gorseller/login-cihaz.svg" width="720" alt="Paylaşılan bilgisayarda önceki oturum kapandıktan sonra yeni görevli kendi hesabını doğruluyor.">
+
+Girişte kullanabileceğiniz doğrulama yöntemleri cihaza ve kurumunuzun güvenlik kurallarına göre değişir. Yeni bir cihazda veya ek doğrulama gerektiren bir işlemde kimliğinizi yeniden doğrulamanız istenebilir. Açık oturumlarınızı [Rebirth Hesabı](hesap.md) panelinde inceleyebilir ve artık kullanmadığınız cihazdaki oturumu kapatabilirsiniz.
+
+## Kimliğiniz ve şirket erişiminiz
+
+| Soru | Yanıt |
+|---|---|
+| Hangi kimlikle çalışıyorum? | **[Rebirth Hesabı](hesap.md)** kişisel veya kurum tarafından yönetilen kimliğinizi ve üyeliklerinizi gösterir. |
+| Oturumum geçerli mi? | **Rebirth Login** gerektiğinde kimliğinizi doğrular ve sizi açmak istediğiniz uygulamaya veya kayda götürür. |
+| Bu şirkette ne yapabilirim? | Yetkili yöneticiler [Yönetim Merkezi](yonetim.md) üzerinden rollerinizi ve erişim kapsamınızı belirler. Şirketin düğümü bu kuralları uygular. |
+| Başka bir uygulamaya nasıl geçerim? | **[Hub](hub.md)** çalıştığınız ekrandan erişebildiğiniz uygulamaları açar. |
+
+Buluta bağlı kullanımda Rebirth Bulutu kimliğinizi doğrular. Şirketin erişim kurallarını kendi düğümü veya Rebirth’ün o şirket için barındırdığı düğüm uygular. Kısıtlı ağda kurumun bağlantı politikası geçerlidir. Kapalı ağda yerel hesapla, buluta bağlanmadan oturum açarsınız.
+
+Rebirth Finance kendi giriş sistemini kullanır ve bu ortak oturumun dışında kalır.
+
+---
+
+[Rebirth Hesabı](hesap.md) · [Yönetim Merkezi](yonetim.md) · [Hub](hub.md) · [Home](home.md)

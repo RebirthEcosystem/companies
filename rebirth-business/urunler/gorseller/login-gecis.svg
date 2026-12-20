@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="402" viewBox="0 0 760 402" font-family="Inter, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="402" rx="20" fill="#1c1c1f" stroke="none"/>
+<g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></g>
+<text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Ortak oturum</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Deniz Yılmaz   /   Dizüstü bilgisayar</text>
+<path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="87" width="712" height="69" rx="10" fill="#203b32" stroke="none"/>
+<g transform="translate(44 109) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></g>
+<text x="84" y="128" font-size="19" font-weight="700" fill="#fafafa" text-anchor="start">Deniz Yılmaz</text>
+<text x="711" y="128" font-size="16" font-weight="700" fill="#8be0be" text-anchor="end">Oturum geçerli</text>
+<path d="M380 156V186M137 209V186H623V209M380 186V209" fill="none" stroke="#85858f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="209" width="226" height="158" rx="10" fill="#28282d" stroke="none"/>
+<g transform="translate(124 228) scale(1.0833333333333333)" fill="none" stroke="#a5caff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></g>
+<text x="137" y="284" font-size="18" font-weight="700" fill="#a5caff" text-anchor="middle">ERP</text>
+<text x="137" y="312" font-size="15" font-weight="700" fill="#bbbdc6" text-anchor="middle">Mobilya A.Ş.</text>
+<text x="137" y="341" font-size="16" font-weight="700" fill="#fafafa" text-anchor="middle">Teklif hazırla</text>
+<rect x="267" y="209" width="226" height="158" rx="10" fill="#28282d" stroke="none"/>
+<g transform="translate(367 228) scale(1.0833333333333333)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></g>
+<text x="380" y="284" font-size="18" font-weight="700" fill="#8be0be" text-anchor="middle">AI Drive</text>
+<text x="380" y="312" font-size="15" font-weight="700" fill="#bbbdc6" text-anchor="middle">Mobilya A.Ş.</text>
+<text x="380" y="341" font-size="16" font-weight="700" fill="#fafafa" text-anchor="middle">Ürün belgesini aç</text>
+<rect x="510" y="209" width="226" height="158" rx="10" fill="#28282d" stroke="none"/>
+<g transform="translate(610 228) scale(1.0833333333333333)" fill="none" stroke="#cfb1ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"/><path d="M21 16v2a4 4 0 0 1-4 4h-5"/></g>
+<text x="623" y="284" font-size="18" font-weight="700" fill="#cfb1ff" text-anchor="middle">Destek Masası</text>
+<text x="623" y="312" font-size="15" font-weight="700" fill="#bbbdc6" text-anchor="middle">Kuzey Yazılım</text>
+<text x="623" y="341" font-size="16" font-weight="700" fill="#fafafa" text-anchor="middle">Talebi incele</text></svg>

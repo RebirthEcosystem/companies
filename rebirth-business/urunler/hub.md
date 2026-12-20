@@ -12,7 +12,7 @@ Rebirth Hub, tüm Rebirth uygulamalarında aynı yerden açılan ortak erişim m
 
 Deniz Otelcilik için teklif hazırlarken müşteri M2 sandalyenin ölçülerini soruyor. Hub’dan [Drive](ai-drive.md) uygulamasını açın, ürün belgesini inceleyin ve [ERP](erp.md) teklifine geri dönün. Açık oturumda teklifiniz ve üzerinde çalıştığınız satır sizi bekler.
 
-Hub uygulamalar arasında geçişi sağlar. [Tezgâh](../platform/tezgah.md) açık pencerelerinizi ve çalışma düzeninizi korur. Teklifin taslak olarak kaydedilmesini ERP yönetir.
+[Rebirth Login](login.md) geçerli oturumunuzu uygulamalar arasında korur. Hub hangi uygulamaya geçeceğinizi seçmenizi sağlar. [Tezgâh](../platform/tezgah.md) açık pencerelerinizi ve çalışma düzeninizi korur. Teklifin taslak olarak kaydedilmesini ERP yönetir.
 
 ## Hangi uygulamada olursanız olun
 

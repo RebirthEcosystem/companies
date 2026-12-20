@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="402" viewBox="0 0 760 402" font-family="Inter, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="402" rx="20" fill="#1c1c1f" stroke="none"/>
+<g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></g>
+<text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Hangi hesapla devam edeceksiniz?</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Paylaşılan bilgisayar</text>
+<path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="86" width="712" height="78" rx="10" fill="#28282d" stroke="none"/>
+<rect x="38" y="102" width="46" height="46" rx="10" fill="#343439" stroke="none"/>
+<g transform="translate(49 113) scale(1.0)" fill="none" stroke="#bbbdc6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></g>
+<text x="100" y="119" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Önceki oturum kapatıldı</text>
+<text x="100" y="144" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">Önceki kullanıcının şirketi ve açık işleri yeni oturuma taşınmaz.</text>
+<rect x="24" y="184" width="712" height="99" rx="10" fill="#222f40" stroke="#415e7b"/>
+<g transform="translate(47 217) scale(1.3333333333333333)" fill="none" stroke="#a5caff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 10a2 2 0 0 0-2 2c0 1.02-.1 2.51-.26 4"/><path d="M14 13.12c0 2.38 0 6.38-1 8.88"/><path d="M17.29 21.02c.12-.6.43-2.3.5-3.02"/><path d="M2 12a10 10 0 0 1 18-6"/><path d="M2 16h.01"/><path d="M21.8 16c.2-2 .131-5.354 0-6"/><path d="M5 19.5C5.5 18 6 15 6 12a6 6 0 0 1 .34-2"/><path d="M8.65 22c.21-.66.45-1.32.57-2"/><path d="M9 6.8a6 6 0 0 1 9 5.2v2"/></g>
+<text x="100" y="224" font-size="20" font-weight="700" fill="#a5caff" text-anchor="start">Kendi hesabınızla giriş yapın</text>
+<text x="100" y="253" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Bu cihazda izin verilen yöntemle kimliğinizi doğrulayın.</text>
+<g transform="translate(687 220) scale(1.0833333333333333)" fill="none" stroke="#a5caff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></g>
+<rect x="24" y="313" width="712" height="57" rx="10" fill="#24322f" stroke="none"/>
+<g transform="translate(42 330) scale(0.875)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></g>
+<text x="78" y="348" font-size="16" font-weight="700" fill="#8be0be" text-anchor="start">Uygulamalar ve yetkiler yeni kullanıcı için yeniden kontrol edilir.</text></svg>
