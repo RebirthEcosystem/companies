@@ -2,82 +2,64 @@
 
 **Yapay zekâyla işine hâkim ol.**
 
-İlk fikir 9 Aralık 2026 · İlk fazın tarifi 20 Aralık 2026 · Ürün vizyonu · [PDF](meridian.pdf)
+20 Aralık 2026 · [Ürün tanıtımı PDF](meridian.pdf)
 
-Rebirth Meridian, kendi hikâyeni ve şirketinin hafızasını yazdığın, sayfaları canlı iş kayıtlarıyla ilişkilendirdiğin ve seçtiğin bilgiler üzerinden yapay zekâ ajanlarıyla karar aldığın çalışma alanıdır.
+Rebirth Meridian, kişisel ve kurumsal hafızanızı oluşturduğunuz, bilgilerinizi ilişkilendirdiğiniz ve yapay zekâ ajanlarıyla birlikte çalıştığınız akıllı çalışma alanıdır. Kendi notlarınızı Rebirth’teki güncel iş kayıtlarıyla buluşturur, farklı görüşleri aynı masada tartışır ve aldığınız kararların sonuçlarını takip edersiniz.
 
-## Her seferinde baştan anlatmak
+## Bir sayfayla başlayın
 
-Bir kurucu, yıllar içinde kurduğu şirketleri anlatmak için yapay zekâdan yardım istiyor. Ajan şirketlerin adlarını biliyor. Peki ilk şirketin kazancı hangi girişimi mümkün kıldı? Kurucu başka bir projeyi neden yavaşlattı? O gün aldığı karar bugün hâlâ geçerli mi?
+Meridian’ın blok tabanlı editöründe metin, görsel, dosya, alıntı ve kontrol listelerini aynı sayfada düzenleyin. Blokları sürükleyerek taşıyın. Ayrıntılandırmak istediğiniz bir başlığı alt sayfaya dönüştürün. Bir kişiyi, e-postayı veya satış kaydını yazdığınız paragrafın yanına bağlayın.
 
-Meridian fikri böyle bir konuşmadan doğdu. Şirketlerin her birinde yüzlerce kayıt vardı. Kurucunun zihninde ise o kayıtları birbirine bağlayan bir hikâye vardı. **Meridian’da bu hikâyeyi kurucu yazabilir, dayanaklarını bağlayabilir ve farklı sorular için farklı bölümlerini kullanabilir.**
+<img src="gorseller/meridian-editor.svg" width="720" alt="M2 sandalye sayfasında ürün çizimi, kontrol listesi, tedarikçi e-postası ve ilişkili kayıtlar">
 
-## Boş bir sayfadan başla
+**Örnek çalışma · Mobilya A.Ş.** Geçen yıl sattığınız katlanır sandalyenin menteşesi kırıldığı için müşteriler ürünü iade etti. Tedarikçiniz yeni modelde pimi güçlendirdiğini söylüyor. Yeni teklifi incelerken eski fotoğrafları, tedarikçinin sözünü ve numunede kontrol edilecekleri bir arada görüyorsunuz.
 
-“Yeni ürün fikri” adında bir sayfa aç. Fuarda gördüğün ürünü kendi cümlelerinle anlat. Fotoğrafları yan yana koy, tedarikçinin sözünü alıntıla, cevap bekleyen soruları bir kontrol listesine yaz. Paragrafları, görselleri ve listeleri bloklar hâlinde taşı. Bir başlık kendi başına büyüdüğünde onu alt sayfaya dönüştür.
+## Bilgiler arasındaki bağı gösterin
 
-Yazarken geçen yılki denemeyi hatırladın. Sayfayı bulup bugünkü fikre bağla ve aralarındaki ilişkiyi yaz. **“Bu model, geçen yıl iade edilen ürünün yenilenmiş sürümü.”** Eski sayfadan baktığında da bu ürünü hangi yeni çalışmada ele aldığını görebil.
+İlişki görünümünde her sayfa, kişi, belge veya karar bir karttır. Bir karttan diğerine çizgi çekin ve bu ikisini neden bağladığınızı yazın. Bağlantıyı iki yönde de izleyebilir, bir kaydın hangi çalışmalarda ve hangi gerekçeyle kullanıldığını görebilirsiniz.
 
-## İki ayrı dal, tek bir soru
+<img src="gorseller/meridian-iliskiler.svg" width="720" alt="Teklif, geçmiş iadeler, kırık menteşe fotoğrafı ve numune testi arasındaki ilişkiler">
 
-İlk konuşmadaki dört belgeyi bir satın alma örneğine uyarlayalım. Sayfalar iki farklı yerde duruyor.
+[Destek Masası](destek-masasi.md) kaydına bağlı bir fotoğraf, müşterinin neden iade yaptığını gösterir. Aynı fotoğrafı numune testine bağladığınızda kalite ekibi hangi parçayı inceleyeceğini görür. Fotoğrafın tek kopyası [Drive](ai-drive.md) üzerinden açılır.
 
-| Ürün araştırması | Geçen yılın satışları |
-|---|---|
-| **1** · Fuarda görülen tüm ürünler | **3** · Önceki modelin satış sonuçları |
-| ↳ **2** · Yeni modelin teklifi | ↳ **4** · İade nedenleri ve fotoğraflar |
+### Kendi geçmişiniz, şirketleriniz ve ekibiniz
 
-**“Yeni model eski sorunu çözüyor mu?”** sorusu için 2, 3 ve 4’ü seç. Fuarın tamamını anlatan 1 dışarıda kalsın. Bu seçimi “Yeni model incelemesi” adıyla sakla. Sayfalar yerinde kalır. İade fotoğraflarını kalite toplantısında da kullanabilirsin.
+Kariyerinizdeki dönüm noktalarını, girişimlerinizi ve aldığınız kararları kişisel zaman çizginizde birleştirin. Bir girişimi neden başlattığınızı anlatırken ilk müşteri görüşmesine kadar geri gidin. Ekibinizle ürün sayfasını paylaşırken özel notlarınızı kendi alanınızda tutun. Bir bağlantı kurmak, bağlı kayda erişim izni vermez.
 
-## Çizginin bir anlamı var
+## Hangi sayfalar birlikte okunsun?
 
-İlk tasvirde her sayfa, kişi, belge veya karar bir kart gibi görünüyordu. İki kart arasında çizgi sürükleyerek bağ kuruyordun. Aynı fotoğraf bir iadenin nedenini belgelerken başka bir sayfada yeni numunenin kontrol ölçütünü gösterebilir. Çizginin üzerine yazdığın birkaç kelime, ajana o fotoğrafı neden seçtiğini anlatır.
+Farklı klasörlerden sayfalar seçin ve bu seçime bir ad verin. **Kaydedilmiş bağlam**, bir konuyu yeniden açtığınızda hangi kaynakların birlikte inceleneceğini hatırlar. Sayfalar yerinde kalır. Aynı sayfayı başka bir soruyu yanıtlarken farklı bir kaynak grubuyla kullanabilirsiniz.
 
-## Rebirth’ün avantajı
+<img src="gorseller/meridian-baglam.svg" width="720" alt="İki ayrı daldan 2, 3 ve 4 numaralı sayfalar M2 incelemesine alınıyor. Fuar notları dışarıda kalıyor.">
 
-“Ürün iyi sattı” diye not düşmüş olabilirsin. [ERP](erp.md) satışları ve iadeleri, [CRM](crm.md) müşterinin yeniden sipariş için öne sürdüğü şartı, [Destek Masası](destek-masasi.md) hangi parçanın kırıldığını gösterir. [Drive](ai-drive.md) fotoğrafı, [AI Mail](ai-mail.md) tedarikçinin yanıtını saklar. Meridian’da bunları aynı soruya bağlarsın.
+**M2 incelemesi** için yeni teklifi, M1 satışlarını ve iadeleri seçin. Fuarın tamamına ait notları dışarıda bırakın. Ajan, tedarikçinin ne söylediğini yazışmadan, kaç ürün satıldığını [ERP](erp.md) üzerinden, arızanın ne olduğunu servis kayıtlarından gösterir. Test raporu henüz gelmediyse eksik kanıtı belirtir.
 
-Tedarikçi “Parçayı güçlendirdik” yazmışsa ajan bunu bir beyan olarak aktarır. Numune testi yoksa eksik kanıtı söyler. Güncel satış adedini ERP’den okurken karar günündeki sayıyı ve tarihini de korur. Bağlantıyı açarak her iddianın kaynağına dönebilirsin.
+### Güncel bilgiye kaynağından ulaşın
 
-Rebirth Drive standart dosya alanıdır. Google Drive gibi araçlar isteğe bağlı ek kaynaklar olarak bağlanabilir. Her kullanıcı ve ajan yalnızca yetkili olduğu bilgiyi görür. Bir kartı paylaşmak, bağlı şirket kayıtlarına erişim vermez.
+Meridian, yetkileriniz kapsamında [CRM](crm.md) görüşmelerini, [AI Mail](ai-mail.md) yazışmalarını, kişileri ve bağlı araçlardaki belgeleri birlikte kullanır. Yanıttaki bir bulgudan dayandığı kayda geçebilir, kayıt tarihini ve ajanın hangi veriden hangi sonuca vardığını inceleyebilirsiniz.
 
-## Aynı hafızayla başka neler yaparsın?
+## Ajanlarla aynı masada karar alın
 
-**Kendi hikâyeni anlat.** Girişimlerini, insanları, varlıklarını ve dönüm noktalarını bir zaman çizgisinde birleştir. Kişisel profilini hazırlarken yalnızca paylaşmak istediğin bölümleri seç. Özel notların ve şirket içi gerekçelerin sende kalsın.
+Uzmanlıklarını, bakış açılarını ve kullanacakları yapay zekâ modellerini seçerek bir ekip kurun. Ajanlar ilk değerlendirmelerini birbirlerinin yanıtını görmeden hazırlar. Toplantıda itirazları dinler, yeni bilgi ekler ve seçenekleri yeniden değerlendirmelerini isteyebilirsiniz.
 
-**Bir görüşmeye hazırlan.** Müşterinin hangi faturaya itiraz ettiğini, teslim fotoğrafını ve izinle eklediğin görüşme dökümünü birlikte aç. Ajan hangi sözün verildiğini ve geçen konuşmada hangi ifadenin gerilimi artırdığını kaynaklarıyla göstersin.
+<img src="gorseller/meridian-toplanti.svg" width="720" alt="İtirazcı, gerçekçi ve kurucunun bakışını taşıyan ajan, şirket sahibiyle 500 adetlik ithalat kararını tartışıyor">
 
-**“Mobilya A.Ş. bugün ne paylaşsın?”** Stokta biriken ürünleri, güncel fiyatları, görselleri, eski kampanyaları ve pazar eğilimlerini karşılaştır. Yayınladığın içeriği ve ardından gelen siparişleri aynı sayfaya bağla. Bir sonraki seçimde önceki önerinin nasıl sonuçlandığını da görebil.
+**“Ön siparişimiz var.”** Toplantıya eklediğiniz bu bilgi hesabı değiştirir. Gerçekçi ajan, müşterinin taahhüt ettiği miktara göre nakit ihtiyacını yeniden hesaplar. İtirazcı ajan siparişin hangi koşullarda iptal edilebileceğini sorar. Kurucunun bakışını taşıyan ajan, daha önce stok devrine neden öncelik verdiğinizi hatırlatır.
 
-## Üç ajan, bir kurucu, bir karar
+Son sözü siz söylersiniz. Meridian, seçtiğiniz yolu, dayanaklarını ve açık kalan itirazları aynı kararda saklar.
 
-Çin’deki tedarikçi yeni model için teklif verdi. **“500 adet getirelim mi?”** Kaydettiğin incelemeyi açıp bir ajan grubu kuruyorsun. Her ajan önce diğerlerinin yanıtını görmeden kendi görüşünü hazırlıyor. Sonra aynı masada birbirlerinin dayanaklarını sorguluyorlar.
+## Kararı işe, sonucu hafızaya aktarın
 
-- **İtirazcı** — “İadelerin nedeni kırılan parçaydı. Teklifte yeni malzeme yazıyor. Dayanıklılık testini gördük mü?”
-- **Gerçekçi** — “500 adette birim maliyet düşüyor. 50 adetle denersek ne kadar nakit serbest kalır? İki seçeneği navlun ve bekleme süresiyle karşılaştıralım.”
-- **Kurucunun bakışını taşıyan ajan** — “Geçen yıl bu kategoride hızlı stok devrini yüksek marja tercih ettik. O hedef hâlâ geçerli mi?”
-- **Sen** — “Bu kez müşterinin ön siparişi var. Ama numuneyi görmeden taahhüt vermeyelim. Testi geçerse 50 adetle başlayalım.”
+Onayladığınız kararı [WORK](work.md) planına aktarın. Her adıma bir sorumlu, tarih ve tamamlanma koşulu ekleyin. Kalite ekibi numuneyi test eder. Test olumlu sonuçlandığında satın alma ekibi 50 adetlik deneme siparişini başlatır. Satış ekibi 90 gün sonra sonuçları değerlendirir.
 
-Ön sipariş bilgisiyle gerçekçi ajan hesabını yeniler. İtirazcı, siparişin koşullarını sorar. Kurucunun bakışını taşıyan ajan, önceki kararın hangi varsayımının değiştiğini gösterir. Son sözü sen söylersin.
+<img src="gorseller/meridian-sonuc.svg" width="720" alt="Örnek denemede 50 sandalyeden 44’ü satıldı. İki iadenin hiçbiri menteşe arızasından kaynaklanmadı.">
 
-## Üç ay sonra aynı sayfayı aç
+**90 gün sonra** aynı sayfayı açtığınızda karar günündeki beklentiyi gerçekleşen satış ve iadelerle karşılaştırırsınız. Örnekte 50 sandalyeden 44’ü satıldı. İki müşteri ürünü iade etti. İkisinde de menteşe sorunu görülmedi. Yeni siparişi tartışırken ekip, geçen toplantıyı baştan anlatmadan iki iadenin nedenlerini inceleyerek devam eder.
 
-Onayladığın kararı, gerekçesini ve açık kalan itirazı kaydet. Numune kontrolünü, sorumlusunu ve değerlendirme tarihini [WORK](work.md) planına taşı. Üç ay sonra kaç adet sattığını, kaçının iade edildiğini ve aynı parçanın tekrar kırılıp kırılmadığını ilk beklentinle karşılaştır. Bir sonraki siparişte artık kendi deneyiminden hareket edebilirsin.
+### Bir sonraki sorunuz
 
-## İlk fazda neyi başarmalıyız?
-
-**20 Aralık 2026 · Ürün sahibinin önceliği.** Notion benzeri gelişmiş bir editörde rahatça yazmak, farklı sayfalar arasında anlamlı bağlar kurmak ve seçilen sayfaları ortak bir bağlam olarak tekrar kullanmak. Kullanıcının kendi veritabanlarını tasarlaması sonraki fazlara kalabilir.
-
-İlk deneme basit. Yarın yeni bir oturum açtığında 2, 3 ve 4’ü tek seçimle geri çağırabiliyor musun? Ajan 1’i karıştırmadan, her iddiayı doğru sayfaya bağlayarak hâlâ neyi bilmediğimizi söyleyebiliyor mu?
-
-Ajan toplantıları, geniş entegrasyonlar, finansal planlama ve ileride Rebirth Finance ile birlikte çalışma uzun vadeli vizyonun parçaları. Hangi iş kayıtlarının ilk günden canlı bağlanacağı açık bir soru.
+“Bugün hangi ürünü öne çıkaralım?” diye sorduğunuzda aynı satış sonuçlarını bu kez stok devir hızı, ürün görselleri ve geçmiş kampanyalarla birlikte kullanın. Yayınladığınız içeriği ve ardından gelen siparişleri kaydedin. Böylece bir satın alma kararı, pazarlama ekibinin de yararlanabildiği bir deneyime dönüşür.
 
 ---
 
-### Fikrin geçmişi
-
-- **9 Aralık 2026** · Kurucu Biyografi Raporu sohbeti ve Rebirth Meridian keşif brief’i. Kurucu, ilişkili kartları ve üç ajanla aynı masada karar alma fikrini tarif etti. Ajanların ilk görüşlerini bağımsız hazırlaması ve 500 ile 50 adet karşılaştırması bu fikri geliştiren önerilerdi.
-- **Aralık 2026** · [AI-003](https://github.com/RebirthEcosystem/rebirth-engineering/blob/main/knowledge/decisions/DEC-EKOSISTEM-AI-003.json) Meridian adını ortak yapay zekâ katmanı için kullandı. İlk keşifte ise kullanıcıya ait çalışma alanı ve diğer uygulamaların yararlanabileceği ortak hafıza hizmeti ayrı ele alınmıştı.
-- **20 Aralık 2026** · Bu sayfa ilk ürün fikrini ve editör önceliğini korur. Ortak asistanla çalışma alanının nasıl bir araya geleceği, mimari yerleşim ve lisanslama ayrıca değerlendirilecek.
-
-[Ürün haritası](../README.md) · [Brief rehberi](../rehber.md)
+[Rebirth Business](../README.md) · [ERP](erp.md) · [Drive](ai-drive.md) · [WORK](work.md)

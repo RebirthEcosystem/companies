@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="470" viewBox="0 0 760 470" font-family="Inter, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="470" rx="20" fill="#1c1c1f" stroke="none"/>
+<g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></g>
+<text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Sayfa ilişkileri</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">M2 incelemesi</text>
+<path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="92" width="280" height="92" rx="10" fill="#28282d" stroke="#404045"/>
+<g transform="translate(39 109) scale(1.0)" fill="none" stroke="#a5caff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></g>
+<text x="75" y="129" font-size="18" font-weight="700" fill="#fafafa" text-anchor="start">M2 teklifi</text>
+<text x="75" y="158" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">Tedarikçi  ·  AI Mail</text>
+<rect x="456" y="92" width="280" height="92" rx="10" fill="#28282d" stroke="#404045"/>
+<g transform="translate(471 109) scale(1.0)" fill="none" stroke="#ffce86" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M15 2h-4a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8"/><path d="M16.706 2.706A2.4 2.4 0 0 0 15 2v5a1 1 0 0 0 1 1h5a2.4 2.4 0 0 0-.706-1.706z"/><path d="M5 7a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h8a2 2 0 0 0 1.732-1"/></g>
+<text x="507" y="129" font-size="18" font-weight="700" fill="#fafafa" text-anchor="start">M1 iade kayıtları</text>
+<text x="507" y="158" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">Destek Masası</text>
+<rect x="24" y="277" width="280" height="92" rx="10" fill="#28282d" stroke="#404045"/>
+<g transform="translate(39 294) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></g>
+<text x="75" y="314" font-size="18" font-weight="700" fill="#fafafa" text-anchor="start">Numune testi</text>
+<text x="75" y="343" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">Kalite ekibi  ·  WORK</text>
+<rect x="456" y="277" width="280" height="92" rx="10" fill="#28282d" stroke="#404045"/>
+<g transform="translate(471 294) scale(1.0)" fill="none" stroke="#cfb1ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z"/><circle cx="12" cy="13" r="3"/></g>
+<text x="507" y="314" font-size="18" font-weight="700" fill="#fafafa" text-anchor="start">Kırık menteşe</text>
+<text x="507" y="343" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">İade fotoğrafı  ·  Drive</text>
+<path d="M304 138H456M449 132L456 138L449 144" fill="none" stroke="#bbbdc6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="380" y="116" font-size="13" font-weight="400" fill="#bbbdc6" text-anchor="middle">iadelerle kıyaslanır</text>
+<path d="M164 184V276" fill="none" stroke="#bbbdc6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M159 269l5 6 5 -6" fill="none" stroke="#bbbdc6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="96" y="214" width="136" height="32" rx="10" fill="#1c1c1f" stroke="none"/>
+<text x="164" y="235" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="middle">test gerektirir</text>
+<path d="M596 184V276" fill="none" stroke="#bbbdc6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M591 269l5 6 5 -6" fill="none" stroke="#bbbdc6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="528" y="214" width="136" height="32" rx="10" fill="#1c1c1f" stroke="none"/>
+<text x="596" y="235" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="middle">fotoğrafı içerir</text>
+<path d="M456 323H304M311 317L304 323L311 329" fill="none" stroke="#bbbdc6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="380" y="307" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="middle">ölçüt belirler</text>
+<path d="M24 393H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(27 419) scale(0.875)" fill="none" stroke="#cfb1ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></g>
+<text x="63" y="436" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Aynı fotoğraf hem iadeyi belgeliyor hem de testte neye bakılacağını gösteriyor.</text></svg>

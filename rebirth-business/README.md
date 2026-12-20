@@ -9,7 +9,7 @@ Rebirth, bireylerin ve işletmelerin dijital yaşamlarını, iletişimlerini ve 
 
 [Haritayı büyüt](platform/ekosistem.svg) · [Ürün haritası](#ürün-haritası) · [Çalışma modeli](#rebirth-nasıl-çalışır) · [Güncel durum](#aralık-2026-görünümü)
 
-**Harita ürün vizyonunu gösterir.** Üstte kullanıcıların seçtiği uygulamalar, altta bunların paylaştığı hizmetler ve haklar var. Haritada Meridian’ın ortak yapay zekâ altyapısı ve asistanı yer alıyor. [Meridian’ın ilk ürün fikrinde](urunler/meridian.md) kendi sayfalarını yazabilir, onları iş kayıtlarına bağlayabilir ve seçtiğin konuyu ajanlarla tartışabilirsin.
+**Harita ürün vizyonunu gösterir.** Üstte kullanıcıların seçtiği uygulamalar, altta bunların paylaştığı hizmetler ve haklar var. [Rebirth Meridian](urunler/meridian.md) ekosistemin ortak yapay zekâ yeteneklerini tek bir çalışma alanında bir araya getirir. Kişisel ve kurumsal hafızanı oluşturur, sayfalarını iş kayıtlarına bağlar ve ajanlarla birlikte karar alırsın.
 
 Bir kişi AI Mail ve Contacts ile başlayabilir. İş kurduğunda web sitesini CMS ile açar, satışlarını ERP’ye taşır ve bayi ağı büyüdüğünde B2B’yi ekler. Bir işletme doğrudan Destek Masası ile de başlayabilir. KontrolSoft Yazılım A.Ş. bu farklı giriş noktalarını aynı çalışma ortamında buluşturuyor.
 
@@ -116,7 +116,7 @@ Kendi arayüzü olması, ayrı lisanslanması ve başka uygulama olmadan çalı�
 | **Hub** | Uygulamalar arası geçişi ve bütün uygulamalarda aynı davranan ortak kabuğu sağlar. |
 | **[Store](urunler/store.md)** | İşletme burada uygulama keşfeder ve satın alır, bağlantı kurar, eklentileri etkinleştirir, kullanıcı haklarını artırır ve lisansını yeniler. |
 | **Bağlantılarım** | Kurulan entegrasyonların hangi şirkete ait olduğunu ve kimlerin kullandığını gösterir. |
-| **Yapay zekâ asistanı** | Uygulamaların içinden açılır ve kullanıcının yetkileriyle çalışır. [Meridian çalışma alanı fikri](urunler/meridian.md) sayfaları ilişkilendirmeyi, kaynak seçimini saklamayı ve ajanlarla birlikte karar almayı da kapsar. |
+| **Yapay zekâ asistanı** | Uygulamaların içinden açılır ve kullanıcının yetkileriyle çalışır. [Meridian’da](urunler/meridian.md) farklı sayfaları birlikte inceleyebilir, kaynak seçimini saklayabilir ve kararlarını iş planına aktarabilirsin. |
 | **Tasarım sistemi** | Pencere, tablo, form, komut ve tema gibi ortak arayüz parçalarıdır. Aşağıdaki çalışma deneyiminin temelidir. |
 
 </details>
