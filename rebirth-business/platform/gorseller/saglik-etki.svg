@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" font-family="Arial,sans-serif" role="img"><title>Aynı olay, üç farklı görünüm · Mobilya A.Ş.  /  14.50</title>
+<rect x="0" y="0" width="760" height="420" rx="20" fill="#1b1c22"/>
+<rect x="24" y="22" width="34" height="30" rx="9" fill="#233f3d"/>
+<text x="41" y="43" font-size="15" fill="#74e2c0" font-weight="700" text-anchor="middle">02</text>
+<text x="72" y="44" font-size="22" fill="#f7f8fc" font-weight="700" text-anchor="start">Aynı olay, üç farklı görünüm</text>
+<text x="734" y="42" font-size="15" fill="#babfce" font-weight="400" text-anchor="end">Mobilya A.Ş.  /  14.50</text>
+<rect x="24" y="73" width="712" height="90" rx="13" fill="#282a32"/>
+<rect x="24" y="73" width="5" height="90" rx="2" fill="#ffd087"/>
+<text x="44" y="100" font-size="15" fill="#babfce" font-weight="400" text-anchor="start">Düğüm yöneticisi</text>
+<text x="44" y="140" font-size="29" fill="#ffd087" font-weight="700" text-anchor="start">18 dk</text>
+<path d="M225 89 L225 147" fill="none" stroke="#353944" stroke-width="2" stroke-linecap="round"/>
+<text x="249" y="109" font-size="19" fill="#f7f8fc" font-weight="700" text-anchor="start">Bağlantı yanıt vermiyor</text>
+<text x="249" y="138" font-size="16" fill="#babfce" font-weight="400" text-anchor="start">Teknik ayrıntıları ve hata kuyruğunu inceleyin.</text>
+<rect x="24" y="174" width="712" height="90" rx="13" fill="#282a32"/>
+<rect x="24" y="174" width="5" height="90" rx="2" fill="#95c1ff"/>
+<text x="44" y="201" font-size="15" fill="#babfce" font-weight="400" text-anchor="start">Muhasebe ekibi</text>
+<text x="44" y="241" font-size="29" fill="#95c1ff" font-weight="700" text-anchor="start">37</text>
+<path d="M225 190 L225 248" fill="none" stroke="#353944" stroke-width="2" stroke-linecap="round"/>
+<text x="249" y="210" font-size="19" fill="#f7f8fc" font-weight="700" text-anchor="start">Fatura gönderimi bekliyor</text>
+<text x="249" y="239" font-size="16" fill="#babfce" font-weight="400" text-anchor="start">Yetkiniz kapsamındaki faturaları ERP’de açın.</text>
+<rect x="24" y="275" width="712" height="90" rx="13" fill="#282a32"/>
+<rect x="24" y="275" width="5" height="90" rx="2" fill="#74e2c0"/>
+<text x="44" y="302" font-size="15" fill="#babfce" font-weight="400" text-anchor="start">İşletme sahibi</text>
+<text x="44" y="342" font-size="29" fill="#74e2c0" font-weight="700" text-anchor="start">12</text>
+<path d="M225 291 L225 349" fill="none" stroke="#353944" stroke-width="2" stroke-linecap="round"/>
+<text x="249" y="311" font-size="19" fill="#f7f8fc" font-weight="700" text-anchor="start">Müşteriye belge iletimi gecikti</text>
+<text x="249" y="340" font-size="16" fill="#babfce" font-weight="400" text-anchor="start">Bu olayda satış ve stok işlemleri devam ediyor.</text>
+<text x="28" y="396" font-size="16" fill="#95c1ff" font-weight="700" text-anchor="start">Teknik erişim, ticari kayıtları görme yetkisi vermez.</text></svg>

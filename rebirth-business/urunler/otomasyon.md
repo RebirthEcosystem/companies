@@ -8,7 +8,7 @@
 
 **Standart kurallar uygulamanızda, özel akışlar Rebirth Otomasyon’da.** ERP’de iskonto sınırını, Destek Masası’nda hizmet süresini tanımlarsınız. Rebirth Otomasyon ile örneğin sınırı aşan teklife özel bir inceleme adımı eklersiniz. Ortak [Otomasyon hizmeti](../platform/hizmetler.md) kuralları yürütür ve kararları tek yerde izler. Standart uygulama onayları için ayrıca Rebirth Otomasyon satın almanız gerekmez.
 
-Ticari akışın saatini ve çalıştırma geçmişini burada yönetirsiniz. [Zamanlayıcı ve iş kuyruğu](../platform/olay-ve-isleme-altyapisi.md) arka planda çalışır. Teknik işlerin ve hata kuyruğunun takibi Node Admin’dedir.
+Ticari akışın saatini ve çalıştırma geçmişini burada yönetirsiniz. [Zamanlayıcı ve iş kuyruğu](../platform/olay-ve-isleme-altyapisi.md) arka planda çalışır. Teknik işlerin ve hata kuyruğunun takibi [Node Admin](../platform/sistem-sagligi.md) üzerinden yapılır.
 
 <img src="gorseller/otomasyon-akis.svg" width="720" alt="WhatsApp destek hattından gelen mesajı ajan inceliyor. Her iki yolun hedefi Rebirth Destek Masası. Teknik destek ve ön inceleme yolları ekip bildirimi, yanıt taslağı ve temsilci adımında birleşiyor.">
 

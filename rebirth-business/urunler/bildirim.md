@@ -46,6 +46,10 @@ Aynı şekilde bir [Destek Masası](destek-masasi.md) bildirimini okumak talebi 
 
 Vekil yoksa yöneticiye onaycı ataması için bildirim gider. Yeni onaycı atandığında karar sırası ona geçer. Atama yapmak veya bildirimi okumak gönderime izin vermez. Süre dolarsa akışın kuralına göre iş bekler ya da üst yetkiliye iletilir. **Süre dolması onay sayılmaz.**
 
+## Sistem uyarısı kime gider?
+
+[Sistem Sağlığı](../platform/sistem-sagligi.md) teknik sorumluya bağlantı sorununu, iş kullanıcısına ise yalnızca yetkili olduğu kayıtların durumunu bildirir. Ortak bildirim yolu çalışmıyorsa düğüm ajanı önceden tanımlanan bağımsız acil durum kanalını kullanır.
+
 ## Gece gelen güvenlik uyarısı
 
 Saat 23.14’te Rebirth Hesabınızda şüpheli bir oturum açıldı. [Olay altyapısı](../platform/olay-ve-isleme-altyapisi.md) Login’in kaydettiği G-42 olayını Bildirim Merkezi’ne iletir. Bildirim Merkezi olayın doğrudan hesap sahibini ilgilendirdiğini belirler. Güvenlik kaydını kutunuza ekler ve mobil uyarıyı [İletişim Merkezi’ne](iletisim.md) iletir.

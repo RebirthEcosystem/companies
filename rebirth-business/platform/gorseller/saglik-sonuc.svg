@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="453" viewBox="0 0 760 453" font-family="Arial,sans-serif" role="img"><title>Bağlantı düzeldi, takip sürüyor · Muhasebe  /  14.55</title>
+<rect x="0" y="0" width="760" height="453" rx="20" fill="#1b1c22"/>
+<rect x="24" y="22" width="34" height="30" rx="9" fill="#233f3d"/>
+<text x="41" y="43" font-size="15" fill="#74e2c0" font-weight="700" text-anchor="middle">05</text>
+<text x="72" y="44" font-size="22" fill="#f7f8fc" font-weight="700" text-anchor="start">Bağlantı düzeldi, takip sürüyor</text>
+<text x="734" y="42" font-size="15" fill="#babfce" font-weight="400" text-anchor="end">Muhasebe  /  14.55</text>
+<path d="M48 110 L388 110" fill="none" stroke="#ffd087" stroke-width="4" stroke-linecap="round"/>
+<path d="M388 110 L706 110" fill="none" stroke="#95c1ff" stroke-width="4" stroke-linecap="round"/>
+<circle cx="48" cy="110" r="5" fill="#ffd087"/>
+<text x="48" y="93" font-size="15" fill="#ffd087" font-weight="700" text-anchor="start">14.32   Kesinti başladı</text>
+<circle cx="388" cy="110" r="5" fill="#74e2c0"/>
+<text x="388" y="93" font-size="15" fill="#74e2c0" font-weight="700" text-anchor="middle">14.55   Hizmet döndü</text>
+<circle cx="706" cy="110" r="5" fill="#95c1ff"/>
+<text x="706" y="93" font-size="15" fill="#95c1ff" font-weight="700" text-anchor="end">İş takibi açık</text>
+<rect x="24" y="139" width="712" height="209" rx="13" fill="#282a32"/>
+<text x="46" y="174" font-size="19" fill="#f7f8fc" font-weight="700" text-anchor="start">37 faturanın durumu</text>
+<text x="710" y="174" font-size="15" fill="#babfce" font-weight="400" text-anchor="end">23 dakika kesinti</text>
+<rect x="46" y="194" width="573" height="16" rx="4" fill="#74e2c0"/>
+<circle cx="53" cy="240" r="5" fill="#74e2c0"/>
+<text x="71" y="246" font-size="17" fill="#f7f8fc" font-weight="400" text-anchor="start">Teslimi doğrulandı</text>
+<text x="708" y="246" font-size="21" fill="#74e2c0" font-weight="700" text-anchor="end">32</text>
+<rect x="622" y="194" width="51" height="16" rx="4" fill="#95c1ff"/>
+<circle cx="53" cy="277" r="5" fill="#95c1ff"/>
+<text x="71" y="283" font-size="17" fill="#f7f8fc" font-weight="400" text-anchor="start">Gönderim sırası bekliyor</text>
+<text x="708" y="283" font-size="21" fill="#95c1ff" font-weight="700" text-anchor="end">3</text>
+<rect x="676" y="194" width="33" height="16" rx="4" fill="#ffd087"/>
+<circle cx="53" cy="314" r="5" fill="#ffd087"/>
+<text x="71" y="320" font-size="17" fill="#f7f8fc" font-weight="400" text-anchor="start">Sonucu doğrulanamadı</text>
+<text x="708" y="320" font-size="21" fill="#ffd087" font-weight="700" text-anchor="end">2</text>
+<text x="30" y="385" font-size="18" fill="#ffd087" font-weight="700" text-anchor="start">İki fatura için önce sağlayıcıdan durum bilgisi istenir.</text>
+<text x="30" y="416" font-size="16" fill="#babfce" font-weight="400" text-anchor="start">Sonuç belirsiz kalırsa yeniden göndermeden yetkili incelemesine ayrılır.</text></svg>

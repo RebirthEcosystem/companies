@@ -20,6 +20,6 @@
 
 **[Gizli Anahtarlar](gizli-anahtarlar.md)** — Sistemin ve bağlantıların kullandığı teknik sırları çalıştıkları ortamda korur. Kişisel [AI Identity](../urunler/ai-identity.md) kasanızı açmadan yetkili şirket bağlantıları çalışabilir.
 
-**Sistem sağlığı** — Düğümün ve hizmetlerin çalışır durumda olup olmadığını izler.
+**[Sistem Sağlığı](sistem-sagligi.md)** — Düğüm ve hizmetlerdeki aksaklıkları izler. Teknik kesintinin bitişini ve etkilenen işlerin tamamlanmasını ayrı ayrı takip eder. [Rebirth Status](sistem-sagligi.md#rebirth-status) genel hizmet durumunu gösterir.
 
 [Ürün haritası](../README.md)

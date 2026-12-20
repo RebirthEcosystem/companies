@@ -37,6 +37,8 @@ Bir işlem için bağlantı izni, işlemi yapan kişinin veya ajanın yetkisi ve
 
 Kargo hesabının yetkisi sona erdiğinde, bağlantı kartından son başarılı işlemi ve hata nedenini inceleyin. **Yetkiyi yenile** ile hesabı yeniden doğrulayın. İşlem geçmişinde, hangi gönderiler için sağlayıcıdan yanıt alındığını kontrol edin. Bağlantıyı yenilemek kargo kaydını yeniden oluşturmaz. [Tekrar politikası](../platform/olay-ve-isleme-altyapisi.md#her-işlem-kendi-tekrar-politikasını-taşır) kapsamında önce mevcut gönderinin durumunu doğrulayın.
 
+Bağlantının yeniden çalışması, bekleyen tüm gönderimlerin tamamlandığı anlamına gelmez. [Sistem Sağlığı](../platform/sistem-sagligi.md) üzerinden olayın etkisini, ilgili uygulamadan işlem sonuçlarını izleyebilirsiniz.
+
 ## Kurumsal akışta kişisel bağlantı kullanılırsa
 
 Şirket adına çalışan [otomasyonlar](otomasyon.md) için şirket bağlantısını seçin. İstisna olarak kişisel posta kutusu seçerseniz kurulum sırasında hangi adımın bu kişiye bağlı olduğunu görürsünüz. Kişi şirketten ayrılırsa bu adımdaki gönderim durur. Yetkili yönetici, devir sırasında ilgili adımı uygun bir şirket bağlantısına bağlayabilir. Kişisel kutu veya erişim izni şirkete aktarılmaz.

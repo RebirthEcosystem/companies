@@ -34,7 +34,7 @@ Yapılandırma ve [Bağlantılarım](../urunler/baglantilarim.md) teknik bir de�
 
 **Denetim** — Kimin neyi ne zaman yaptığını değiştirilemez biçimde kaydeder.
 
-**Sistem yönetimi** — Yedek, güncelleme ve bakım işlerini yürütür.
+**Sistem Yönetimi Hizmeti** — Yedekleme, güncelleme ve bakım işlerini yürütür. [Sistem Sağlığı](sistem-sagligi.md) sonucu izler. Düğüm yöneticisi [Rebirth Sistem Yönetim Paneli (Node Admin)](sistem-sagligi.md#kim-müdahale-eder) üzerinden müdahale eder.
 
 **Lisans denetimi** — Uygulama çalışırken kullanıcının o işlem için hakkı olup olmadığını kontrol eder.
 

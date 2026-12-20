@@ -22,6 +22,8 @@ Antalya şubesinde üç kritik talep açık. Kartı seçtiğinizde [Destek Masas
 
 **Her kart kendi kapsamını korur.** Birden fazla şirkete erişiminiz varsa hangi şirketlerin özete dahil olduğunu görürsünüz. Kart eklemek erişim hakkı vermez. İlgili uygulama, ayrıntıyı açarken yetkinizi yeniden kontrol eder.
 
+[Sistem Sağlığı](../platform/sistem-sagligi.md) bir kesinti bildirdiğinde Home, erişebildiğiniz işlere etkisini gösterir. E-belge bağlantısı geri geldiğinde hâlâ sonuç bekleyen faturaları aynı şirket ve durum filtresiyle açabilirsiniz.
+
 ## İki şirketin satışlarını tek kartta izleyin
 
 Mobilya A.Ş. bu ay 180.000 TL, Tasarım A.Ş. ise 120.000 TL satış yaptı. Home toplamı ve her şirketin payını aynı kartta gösterir. Tasarım A.Ş. satırını seçtiğinizde ERP o şirketin bu ayki satışlarını açar. Grup toplamı üzerinden kayıt değiştiremezsiniz. Tasarım A.Ş.’nin satışlarını incelemek, yeni işlemler için seçtiğiniz çalışma şirketini değiştirmez.

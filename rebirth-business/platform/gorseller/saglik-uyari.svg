@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="437" viewBox="0 0 760 437" font-family="Arial,sans-serif" role="img"><title>Uyarı hangi yoldan ulaşır? · Bağımsız izleme</title>
+<rect x="0" y="0" width="760" height="437" rx="20" fill="#1b1c22"/>
+<rect x="24" y="22" width="34" height="30" rx="9" fill="#233f3d"/>
+<text x="41" y="43" font-size="15" fill="#74e2c0" font-weight="700" text-anchor="middle">03</text>
+<text x="72" y="44" font-size="22" fill="#f7f8fc" font-weight="700" text-anchor="start">Uyarı hangi yoldan ulaşır?</text>
+<text x="734" y="42" font-size="15" fill="#babfce" font-weight="400" text-anchor="end">Bağımsız izleme</text>
+<rect x="24" y="77" width="184" height="62" rx="13" fill="#282a32"/>
+<text x="116" y="114" font-size="16" fill="#f7f8fc" font-weight="700" text-anchor="middle">Normal akış</text>
+<path d="M209 108 L236 108" fill="none" stroke="#74e2c0" stroke-width="2" stroke-linecap="round"/>
+<path d="M230 102 L236 108" fill="none" stroke="#74e2c0" stroke-width="2" stroke-linecap="round"/>
+<path d="M230 114 L236 108" fill="none" stroke="#74e2c0" stroke-width="2" stroke-linecap="round"/>
+<rect x="245" y="77" width="222" height="62" rx="13" fill="#282a32"/>
+<text x="355" y="114" font-size="17" fill="#74e2c0" font-weight="700" text-anchor="middle">Bildirim Merkezi</text>
+<path d="M468 108 L495 108" fill="none" stroke="#74e2c0" stroke-width="2" stroke-linecap="round"/>
+<path d="M489 102 L495 108" fill="none" stroke="#74e2c0" stroke-width="2" stroke-linecap="round"/>
+<path d="M489 114 L495 108" fill="none" stroke="#74e2c0" stroke-width="2" stroke-linecap="round"/>
+<rect x="504" y="77" width="232" height="62" rx="13" fill="#282a32"/>
+<text x="614" y="114" font-size="17" fill="#74e2c0" font-weight="700" text-anchor="middle">İletişim Merkezi</text>
+<rect x="24" y="155" width="184" height="62" rx="13" fill="#282a32"/>
+<text x="116" y="192" font-size="16" fill="#f7f8fc" font-weight="700" text-anchor="middle">Kuyruk durmuş</text>
+<path d="M209 186 L236 186" fill="none" stroke="#ffd087" stroke-width="2" stroke-linecap="round"/>
+<path d="M230 180 L236 186" fill="none" stroke="#ffd087" stroke-width="2" stroke-linecap="round"/>
+<path d="M230 192 L236 186" fill="none" stroke="#ffd087" stroke-width="2" stroke-linecap="round"/>
+<rect x="245" y="155" width="222" height="62" rx="13" fill="#282a32"/>
+<text x="355" y="192" font-size="17" fill="#ffd087" font-weight="700" text-anchor="middle">Düğüm ajanı</text>
+<path d="M468 186 L495 186" fill="none" stroke="#ffd087" stroke-width="2" stroke-linecap="round"/>
+<path d="M489 180 L495 186" fill="none" stroke="#ffd087" stroke-width="2" stroke-linecap="round"/>
+<path d="M489 192 L495 186" fill="none" stroke="#ffd087" stroke-width="2" stroke-linecap="round"/>
+<rect x="504" y="155" width="232" height="62" rx="13" fill="#282a32"/>
+<text x="614" y="192" font-size="17" fill="#ffd087" font-weight="700" text-anchor="middle">Bağımsız kanal</text>
+<rect x="24" y="233" width="184" height="62" rx="13" fill="#282a32"/>
+<text x="116" y="270" font-size="16" fill="#f7f8fc" font-weight="700" text-anchor="middle">Sinyal kesilmiş</text>
+<path d="M209 264 L236 264" fill="none" stroke="#95c1ff" stroke-width="2" stroke-linecap="round"/>
+<path d="M230 258 L236 264" fill="none" stroke="#95c1ff" stroke-width="2" stroke-linecap="round"/>
+<path d="M230 270 L236 264" fill="none" stroke="#95c1ff" stroke-width="2" stroke-linecap="round"/>
+<rect x="245" y="233" width="222" height="62" rx="13" fill="#282a32"/>
+<text x="355" y="270" font-size="17" fill="#95c1ff" font-weight="700" text-anchor="middle">Dış izleyici</text>
+<path d="M468 264 L495 264" fill="none" stroke="#95c1ff" stroke-width="2" stroke-linecap="round"/>
+<path d="M489 258 L495 264" fill="none" stroke="#95c1ff" stroke-width="2" stroke-linecap="round"/>
+<path d="M489 270 L495 264" fill="none" stroke="#95c1ff" stroke-width="2" stroke-linecap="round"/>
+<rect x="504" y="233" width="232" height="62" rx="13" fill="#282a32"/>
+<text x="614" y="270" font-size="17" fill="#95c1ff" font-weight="700" text-anchor="middle">İletişim uyarısı</text>
+<rect x="24" y="318" width="712" height="96" rx="13" fill="#212f44"/>
+<text x="44" y="348" font-size="17" fill="#95c1ff" font-weight="700" text-anchor="start">Dış izleme yalnızca müşteri açtığında çalışır.</text>
+<text x="44" y="376" font-size="16" fill="#f7f8fc" font-weight="400" text-anchor="start">Sinyal kesildiğinde sunucunun kapandığı kesinleşmez.</text>
+<text x="44" y="398" font-size="16" fill="#f7f8fc" font-weight="400" text-anchor="start">Lisans yenileme trafiği izleme amacıyla kullanılmaz.</text></svg>
