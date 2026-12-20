@@ -1,82 +1,74 @@
 # Rebirth Store
 
-**Rebirth’ü işinle birlikte büyüt.**
+**Rebirth ekosisteminin ticari ve teknolojik dağıtım merkezi**
 
-Ürün vizyonu · 7 Aralık 2026’da kabul edilen yön · 20 Aralık 2026’da derlendi · [PDF](store.pdf)
+20 Aralık 2026 · [Ürün tanıtımı PDF](store.pdf)
 
-Rebirth Store, işletmenin Rebirth’e yeni uygulamalar eklediği, kullandığı yazılımları eklentiler ve bağlantılarla genişlettiği, kullanıcı haklarını artırıp lisanslarını yenilediği yerdir. Bir şirket ilk yazılımını buradan alabilir. Aynı şirket yıllar sonra tek bir rapor şablonu için de Store’a dönebilir.
+Rebirth Store’da işletmeniz için yazılım satın alır, kullandığınız uygulamalara yeni özellikler ekler ve lisanslarınızı yönetirsiniz. İlk ERP lisansınızı aldığınız yerden yeni şubeniz için kullanıcı hakkı ekleyebilir, kargo hesabınızı bağlayabilir veya satış ekibinize yeni teklif şablonları sunabilirsiniz.
 
-## “1000 tane entegrasyonumuz olsa burada listeleyecek miyiz?”
+<img src="gorseller/store-kesfet.svg" width="560" alt="Rebirth Store’da uygulamalar, sağlayıcı bağlantıları, lisanslar ve ek hizmetler">
 
-Eski ERP’nin ana menüsünde Hepsiburada, N11 ve diğer pazaryerleri alt alta sıralanıyordu. Bir satırda sağlayıcı adı, yanında stok aktarımı, biraz aşağıda kategori eşitleme vardı. Her yeni anlaşmada bu ağaç biraz daha büyüyecekti. Tek pazaryerinde çalışan bir satıcı da hepsinin arasından kendi işini bulacaktı.
+## Mağazada gezinme
 
-Store fikri bu menüye bakarken doğdu. **Rebirth’ün sunabildiği her şeyi Store’da keşfet. Günlük işinde kendi şirketinin seçtiği araçlarla çalış.** Yüz yeni kargo firması eklendiğinde sevkiyat görevlisinin menüsü aynı sadelikte kalabilsin.
+**Keşfet** bölümünde uygulama, eklenti veya hizmet arayın. Bir ürünün ne işe yaradığını, hangi uygulamayla çalıştığını ve nasıl ücretlendirildiğini inceleyin.
 
-## Bir güvenlik uyarısı mağazaya nasıl bağlandı?
+**Uygulamalarım** şirketinizin edindiği yazılımları gösterir. Kurulumu tamamlayabilir veya etkin bir uygulamayı açabilirsiniz.
 
-Yeni bir cihazdan giriş yapıldığında kullanıcıya haber vermek istiyoruz. Şirketin zaten bir SMS sağlayıcısı var. Yönetici Store’da o sağlayıcıyı bulup bağlantıyı kuruyor. Şirket hesabını bir kez tanımlıyor. İzin verdiği uygulamalar aynı iletişim hizmetini kullanabiliyor.
+**Lisanslarım** sahip olduğunuz hakları ve kullanılabilir kapasiteyi gösterir. Ek kullanıcı almadan önce kaç boş hakkınız olduğunu buradan kontrol edin.
 
-İlk çizimde ERP ve Destek Masası’nın yanında bu yüzden bir SMS bağlantısı, bir e-posta sağlayıcısı ve bir şablon paketi de var. Yeni bir sağlayıcı eklendiğinde her uygulama ekibi aynı bağlantıyı baştan geliştirmek zorunda kalmıyor.
+**Aboneliklerim** bölümünde kullanım dönemlerini ve yaklaşan yenilemeleri takip eder, lisansınızı yenilersiniz.
 
-<img src="gorseller/08.png" width="480" alt="İlk Store çiziminde iş uygulamaları, iletişim bağlantıları ve diğer uzantılar">
+## Store’dan ne edinebilirsiniz?
 
-*Kadraj 08 · İlk kavramsal çizim. Sağlayıcı adları örnektir.*
+| Ürün türü | Örnek | İşletmenizde ne değişir? |
+|---|---|---|
+| Uygulama | Rebirth ERP | Kuruluşunuz ERP kullanım hakkı kazanır. |
+| Modül | Üretim yönetimi | Üretim planlama işlevleri ERP’ye eklenir. |
+| Eklenti | Gelişmiş barkod | Stok işlemlerinde yeni barkod seçenekleri açılır. |
+| Entegrasyon | Kargo bağlantısı | Kendi taşıyıcı hesabınızla sevkiyat hazırlarsınız. |
+| Kullanıcı hakkı | 5 ek ERP kullanıcısı | Beş kişiye daha erişim atayabilirsiniz. |
+| Kapasite | 100 GB Drive alanı | Dosya saklama sınırınız 100 GB artar. |
+| Tüketim paketi | 10.000 SMS | Gönderim yaptıkça azalan bir bakiye edinirsiniz. |
+| Abonelik | Yıllık ERP lisansı | Lisansınız yeni kullanım dönemini kapsar. |
+| İçerik paketi | Teklif şablonları | Yeni düzenler teklifin çıktı seçeneklerinde görünür. |
+| Hizmet | Eğitim veya premium destek | Ekibiniz satın aldığınız hizmetten yararlanır. |
 
-## İlk satın almadan yıllar sonra
+### Aynı ihtiyacı iki farklı yoldan karşılayın
 
-Kurucunun ikinci sorusu kapsamı büyüttü. Müşteri eklenti alabildiği yerde neden yazılımını da satın alamasın, iki yeni çalışan için hak ekleyemesin veya lisansını yenileyemesin?
+Kendi SMS sağlayıcınızla çalışıyorsanız Store’dan sağlayıcının bağlantısını kurun. Hesap bilgilerinizi **Bağlantılarım** bölümünde bir kez tanımlayın. Hangi şirketin hesabını bağladığınızı, hangi uygulamaların bu bağlantıyı kullandığını ve bağlantının durumunu buradan izleyin.
 
-İkinci çizimde bu nedenle dört bölüm var. **Keşfet** yeni seçenekleri gösteriyor. **Uygulamalarım** şirketin edindiği yazılımları, **Lisanslarım** hangi haklara sahip olduğunu, **Aboneliklerim** yaklaşan yenilemeleri gösteriyor. Bu ayrım, aynı ürüne bakan iki müşterinin farklı ihtiyaçlarına karşılık veriyor.
+Gönderimleri Rebirth üzerinden yapıyorsanız bir SMS paketi seçin. Paket, gönderim bakiyenizi artırır. Her iki durumda da ekibiniz mesajı çalıştığı uygulamanın içinden gönderir.
 
-<img src="gorseller/11.png" width="480" alt="İkinci Store çiziminde Keşfet, Uygulamalarım, Lisanslarım ve Aboneliklerim ile ek haklar">
+## Lisansınızı ekibinize göre düzenleyin
 
-*Kadraj 11 · İkinci kavramsal çizim. Bölümler ve paketler tasarım önerisidir.*
+Store’da ücretsiz ürünler ve deneme lisanslarının yanında tek seferlik satın alma, aylık veya yıllık abonelik, kullanıcı başına ücret ve kullandıkça ödeme seçenekleri bulunur. Ürünleri paket hâlinde de edinebilirsiniz.
 
-## Müşteri ne alır, işinde ne değişir?
+<img src="gorseller/store-paket.svg" width="560" alt="Örnek ERP lisans hesabında 39 ek kullanıcı seçili, SMS ve depolama seçili değil, toplam 58.800 TL">
 
-İlk görüşmelerde konuşulan katalog örnekleri aşağıda. Her satırın sonucu farklı. İlk sürümün satış listesi ve fiyatları henüz bu örneklerden çıkarılamaz.
+**Örnek hesap.** Yıllık 12.000 TL tutarındaki temel aboneliğe, kişi başı 1.200 TL’den 39 ek kullanıcı eklediğinizde toplam 58.800 TL olur. SMS ve ek depolama seçilmediği için toplama girmez. Tutarlar yalnızca hesaplama örneğidir.
 
-| Seçim | Kullanıcının göreceği sonuç |
-|---|---|
-| Uygulama · ERP veya Destek Masası | Kuruluş uygulamayı kullanma hakkı edinir. Yönetici ekibini atayabilir. |
-| Modül veya eklenti · Gelişmiş barkod | İlgili stok ekranında yeni bir işlem kullanılabilir. |
-| Bağlantı · Banka, kargo veya SMS | Şirket kendi sağlayıcı hesabını bağlayabilir. |
-| Ek kullanıcı hakkı | Mevcut lisansın kullanıcı kapasitesi artar. |
-| Ek kapasite · 100 GB Drive alanı | Dosya alanının sınırı yükselir. |
-| Tüketim paketi · 10.000 SMS | Gönderim yaptıkça azalan bir bakiye oluşur. |
-| Abonelik veya lisans yenileme | Yeni kullanım dönemi ve koşulları görünür. |
-| Widget, şablon veya otomasyon paketi | Home’a bir gösterge, teklif ekranına bir çıktı düzeni veya bir iş akışına hazır kural eklenebilir. |
-| Eğitim, danışmanlık veya destek | Müşteri hizmetin kapsamını ve nasıl yararlanacağını görür. |
+### Satın alınan hak kime verilir?
 
-**SMS örneğindeki fark önemli.** Kendi hesabını bağlayan şirket gönderim ücretini sağlayıcısıyla yaptığı anlaşmaya göre öder. Rebirth üzerinden paket almayı tercih eden şirket ise kalan gönderim sayısını izlemek ister. İlk görüşmede iki yol da önerildi. Güvenlik uyarılarının bakiye bittiğinde nasıl ulaştırılacağı ayrıca ele alınmalı.
+Store’da yaptığınız satın alma, kuruluşunuzun [Çatı](../platform/cati.md) üzerindeki lisansına yansır. Yönetici **Kişiler ve Erişim** bölümünde uygulamayı kullanacak kişileri seçer. Her çalışanın uygulamada hangi işlemleri yapabileceğini kendi yetkileri belirler.
 
-## Satın almadan önce boş hakkı göster
+<img src="gorseller/store-haklar.svg" width="560" alt="On ERP hakkının yedisi atanmış, üçü kullanılabilir. Satın alma, lisans ve kişiye atama adımları">
 
-Bir işletmenin 10 kişilik ERP lisansı var. Yedi kişi atanmış. Pazartesi iki kişi daha başlıyor. Store’un en yararlı cevabı **“Üç boş hakkınız var. İki çalışanı şimdi atayabilirsiniz.”** olur. Atamadan sonra bir hak kalır.
+10 kişilik ERP lisansınızın 7 hakkı atanmışsa 3 boş hakkınız vardır. İki yeni çalışanı hemen ekleyebilirsiniz. Bir hakkınız boş kalır. Yeni çalışanlardan yalnızca biri fatura kesecekse bu yetkiyi o kişiye verirsiniz.
 
-Bir ay sonra iki çalışan daha gelirse bu kez yalnızca bir ek hak gerekir. Satın almaya yetkili kişi hangi kuruluş için işlem yaptığını, ek bedeli, dönemi ve yeni toplamı görür. İşlem tamamlandığında [Çatı](../platform/cati.md) kuruluşun hakkını 11’e çıkarır. Yönetici Kişiler ve Erişim’den iki çalışanı atar. Kimin fatura kesebileceğini ERP’deki işlem yetkileri belirler.
+## Eklediğiniz özellik işinize nasıl katılır?
 
-## Store’dan çıktıktan sonra
+Bir teklif hazırlarken satış ekibinin kullandığı düzene alternatif arıyorsunuz. Store’da bir şablon paketi bulup etkinleştiriyorsunuz. Açık teklife döndüğünüzde yeni şablonu çıktı seçeneklerinden seçip aynı müşteri ve ürün bilgileriyle teklifinizi hazırlıyorsunuz.
 
-**Kargo bağlantısı.** Bir yönetici Store’dan bir kargo bağlantısı edinir. Bağlantılarım’da hangi şirket hesabının bağlı olduğunu, hangi uygulamaların onu kullandığını ve son bağlantı durumunu görür. Sevkiyat görevlisi gönderisini ERP’den hazırlar. Bağlantı koparsa yönetici mevcut hesabın ayarlarına gider. Aynı bağlantıyı tekrar satın alması gerekmez.
+Bir gösterge paketi eklediğinizde ilgili göstergeleri [Home](home.md) sayfanıza yerleştirirsiniz. Yeni bir uygulamaya erişim aldığınızda [Hub](hub.md) üzerinden o uygulamaya geçersiniz. Günlük çalışma alanınızda ekibinizin kullandığı araçlar yer alır. Diğer seçenekleri dilediğiniz zaman Store’da keşfedersiniz.
 
-**Teklif şablonu.** Satış ekibi yeni bir teklif düzeni arıyor. Yetkili kişi paketi Store’da inceliyor ve etkinleştiriyor. Çalışan açık teklifine dönüp çıktı seçeneklerinde yeni şablonu görüyor. Bu örnekte başarı ölçüsü, çalışanın o şablonla ilk teklifini hazırlayabilmesi.
+### Rebirth Platform SDK / API
 
-[Hub](hub.md) erişebildiğin uygulamalar arasında geçiş yapmanı sağlar. [Home](home.md) günlük işlerini ve seçtiğin göstergeleri bir araya getirir. Store’a ise yeni bir imkân aradığında veya mevcut hakkını değiştirmek istediğinde dönersin.
+Store üzerinden dağıtılan uygulamalar, Rebirth’ün kimlik, yetki, lisans, dosya ve iletişim hizmetlerine ortak bir arayüzle bağlanır.
 
-## Kararın sınırı
+<img src="gorseller/store-platform.svg" width="560" alt="Rebirth Platform SDK ve API üzerinden erişilen on iki ortak hizmet">
 
-**7 Aralık 2026’da kabul edilen vizyon.** Store, Rebirth ekosisteminin ticari ve teknolojik dağıtım merkezidir. Yazılım satın alma, kullanıcı hakkı artırma, lisans yenileme ve ek hizmetlere erişim bu vizyonun parçasıdır. Dış geliştiricilerin ürün yayımlaması, başvurular ve komisyon sistemi şimdilik kapsam dışındadır. Başka bir firmanın hizmetine bağlanmak ile o firmanın Store’da ürün yayımlaması ayrı konulardır.
-
-**Brief öncesinde açık kalanlar.** İlk katalogda neler sunulacak? Şirketsiz hesap ne edinebilecek? Satın alma yetkisini kim verecek? Bayi müşterisinin ödemesini kim alacak? Yenileme nasıl işleyecek ve ödeme geciktiğinde haklara ne olacak? Ücretsiz seçenekler, tek seferlik ödemeler ve abonelikler konuşuldu. Örneklerden kesin bir fiyat politikası çıkarılmamalı.
+Örneğin [Destek Masası](destek-masasi.md) bir talebi doğru ekibe atar, yanıt süresini izler ve çözümü kaydeder. Talebin eklerini Drive saklar, müşteriye giden e-postayı İletişim gönderir. Aynı hizmetleri ERP de kullanır. Ekibiniz her yeni uygulamada dosya alanını ve gönderici hesabını yeniden kurmadan çalışmaya başlar.
 
 ---
 
-### Fikrin izini sürmek için
-
-- **Rebirth Yazılım Özeti** · 253. mesajda eski pazaryeri menüsü ve bin entegrasyon sorusu, 373. mesajda widget’lara kadar uzanan mağaza fikri.
-- **Teknik Değerlendirme Raporu** · 23–30. mesajlarda güvenlik bildirimi, sağlayıcı seçimi, iki Store çizimi, lisanslar ve Bağlantılarım.
-- **Arge incelemesi sonucu** · İstişarenin aktarımı ve [7 Aralık tarihli STORE-001 kararı](https://github.com/RebirthEcosystem/rebirth-engineering/blob/main/knowledge/decisions/DEC-EKOSISTEM-STORE-001.json).
-- **Organizasyon Değerlendirmesi** · Store’dan edinilen şablonun ERP ekranında kullanılmasına kadar izlenen örnek. Bu anlatıda teklif şablonuna uyarlandı.
-
-[Ürün haritası](../README.md) · [Brief rehberi](../rehber.md)
+[Rebirth Business](../README.md) · [ERP](erp.md) · [Drive](ai-drive.md) · [İletişim](iletisim.md)

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="473" viewBox="0 0 600 473" font-family="Inter, Arial, sans-serif"><rect width="600" height="473" rx="18" fill="#1c1c1e"/>
+<text x="22" y="44" font-size="21" font-weight="700" fill="#fafafa" text-anchor="start">Rebirth Platform SDK / API</text>
+<rect x="22" y="67" width="272" height="47" rx="10" fill="#2d2d30" stroke="none"/>
+<g transform="translate(34 80) scale(0.875)" fill="none" stroke="#f4f4f5" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M12 10a2 2 0 0 0-2 2c0 1.02-.1 2.51-.26 4"/><path d="M14 13.12c0 2.38 0 6.38-1 8.88"/><path d="M17.29 21.02c.12-.6.43-2.3.5-3.02"/><path d="M2 12a10 10 0 0 1 18-6"/><path d="M2 16h.01"/><path d="M21.8 16c.2-2 .131-5.354 0-6"/><path d="M5 19.5C5.5 18 6 15 6 12a6 6 0 0 1 .34-2"/><path d="M8.65 22c.21-.66.45-1.32.57-2"/><path d="M9 6.8a6 6 0 0 1 9 5.2v2"/></g>
+<text x="66" y="96" font-size="14" font-weight="400" fill="#fafafa" text-anchor="start">Kimlik ve oturum</text>
+<rect x="306" y="67" width="272" height="47" rx="10" fill="#2d2d30" stroke="none"/>
+<g transform="translate(318 80) scale(0.875)" fill="none" stroke="#f4f4f5" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></g>
+<text x="350" y="96" font-size="14" font-weight="400" fill="#fafafa" text-anchor="start">Yetkilendirme</text>
+<rect x="22" y="124" width="272" height="47" rx="10" fill="#2d2d30" stroke="none"/>
+<g transform="translate(34 137) scale(0.875)" fill="none" stroke="#f4f4f5" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"/><circle cx="16.5" cy="7.5" r=".5" fill="currentColor"/></g>
+<text x="66" y="153" font-size="14" font-weight="400" fill="#fafafa" text-anchor="start">Lisans ve kullanım hakları</text>
+<rect x="306" y="124" width="272" height="47" rx="10" fill="#2d2d30" stroke="none"/>
+<g transform="translate(318 137) scale(0.875)" fill="none" stroke="#f4f4f5" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></g>
+<text x="350" y="153" font-size="14" font-weight="400" fill="#fafafa" text-anchor="start">Drive ve dosyalar</text>
+<rect x="22" y="181" width="272" height="47" rx="10" fill="#2d2d30" stroke="none"/>
+<g transform="translate(34 194) scale(0.875)" fill="none" stroke="#f4f4f5" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/></g>
+<text x="66" y="210" font-size="14" font-weight="400" fill="#fafafa" text-anchor="start">Bildirimler</text>
+<rect x="306" y="181" width="272" height="47" rx="10" fill="#2d2d30" stroke="none"/>
+<g transform="translate(318 194) scale(0.875)" fill="none" stroke="#f4f4f5" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></g>
+<text x="350" y="210" font-size="14" font-weight="400" fill="#fafafa" text-anchor="start">E-posta ve SMS</text>
+<rect x="22" y="238" width="272" height="47" rx="10" fill="#2d2d30" stroke="none"/>
+<g transform="translate(34 251) scale(0.875)" fill="none" stroke="#f4f4f5" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"/><circle cx="12" cy="12" r="3"/></g>
+<text x="66" y="267" font-size="14" font-weight="400" fill="#fafafa" text-anchor="start">Sistem yapılandırması</text>
+<rect x="306" y="238" width="272" height="47" rx="10" fill="#2d2d30" stroke="none"/>
+<g transform="translate(318 251) scale(0.875)" fill="none" stroke="#f4f4f5" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"/><rect x="6" y="14" width="12" height="8" rx="1"/></g>
+<text x="350" y="267" font-size="14" font-weight="400" fill="#fafafa" text-anchor="start">Çıktı ve şablonlar</text>
+<rect x="22" y="295" width="272" height="47" rx="10" fill="#2d2d30" stroke="none"/>
+<g transform="translate(34 308) scale(0.875)" fill="none" stroke="#f4f4f5" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><rect width="8" height="8" x="3" y="3" rx="2"/><path d="M7 11v4a2 2 0 0 0 2 2h4"/><rect width="8" height="8" x="13" y="13" rx="2"/></g>
+<text x="66" y="324" font-size="14" font-weight="400" fill="#fafafa" text-anchor="start">Otomasyon</text>
+<rect x="306" y="295" width="272" height="47" rx="10" fill="#2d2d30" stroke="none"/>
+<g transform="translate(318 308) scale(0.875)" fill="none" stroke="#f4f4f5" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></g>
+<text x="350" y="324" font-size="14" font-weight="400" fill="#fafafa" text-anchor="start">Denetim kayıtları</text>
+<rect x="22" y="352" width="272" height="47" rx="10" fill="#2d2d30" stroke="none"/>
+<g transform="translate(34 365) scale(0.875)" fill="none" stroke="#f4f4f5" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M12 22v-5"/><path d="M15 8V2"/><path d="M17 8a1 1 0 0 1 1 1v4a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1z"/><path d="M9 8V2"/></g>
+<text x="66" y="381" font-size="14" font-weight="400" fill="#fafafa" text-anchor="start">Entegrasyonlar</text>
+<rect x="306" y="352" width="272" height="47" rx="10" fill="#2d2d30" stroke="none"/>
+<g transform="translate(318 365) scale(0.875)" fill="none" stroke="#f4f4f5" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M16 14v2.2l1.6 1"/><path d="M16 2v4"/><path d="M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5"/><path d="M3 10h5"/><path d="M8 2v4"/><circle cx="16" cy="16" r="6"/></g>
+<text x="350" y="381" font-size="14" font-weight="400" fill="#fafafa" text-anchor="start">Zamanlanmış işler</text>
+<rect x="22" y="419" width="556" height="1" rx="0" fill="#414145" stroke="none"/>
+<text x="22" y="450" font-size="13" font-weight="400" fill="#bcbcc1" text-anchor="start">Uygulamalar ortak hizmetlere aynı arayüz üzerinden erişir.</text></svg>

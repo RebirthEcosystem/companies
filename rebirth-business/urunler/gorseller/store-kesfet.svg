@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1053" viewBox="0 0 600 1053" font-family="Inter, Arial, sans-serif"><rect width="600" height="1053" rx="18" fill="#1c1c1e"/>
+<g transform="translate(22 19) scale(1.0833333333333333)" fill="none" stroke="#f4f4f5" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5"/><path d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244"/><path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05"/></g>
+<text x="59" y="41" font-size="23" font-weight="700" fill="#fafafa" text-anchor="start">Rebirth Store</text>
+<rect x="22" y="62" width="556" height="42" rx="10" fill="none" stroke="#414145"/>
+<g transform="translate(35 74) scale(0.75)" fill="none" stroke="#f4f4f5" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></g>
+<text x="65" y="88" font-size="14" font-weight="400" fill="#bcbcc1" text-anchor="start">Uygulama, eklenti ve hizmetleri keşfet...</text>
+<text x="23" y="138" font-size="14" font-weight="700" fill="#fafafa" text-anchor="start">Keşfet</text>
+<text x="100" y="138" font-size="14" font-weight="400" fill="#bcbcc1" text-anchor="start">Uygulamalarım</text>
+<text x="246" y="138" font-size="14" font-weight="400" fill="#bcbcc1" text-anchor="start">Lisanslarım</text>
+<text x="357" y="138" font-size="14" font-weight="400" fill="#bcbcc1" text-anchor="start">Aboneliklerim</text>
+<rect x="22" y="157" width="556" height="1" rx="0" fill="#414145" stroke="none"/>
+<rect x="23" y="155" width="48" height="3" rx="10" fill="#fafafa" stroke="none"/>
+<text x="22" y="192" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">İş uygulamaları</text>
+<rect x="22" y="208" width="178" height="142" rx="10" fill="none" stroke="#414145"/>
+<rect x="30" y="216" width="162" height="57" rx="7" fill="#2d2d30" stroke="none"/>
+<g transform="translate(96 229) scale(1.25)" fill="none" stroke="#f4f4f5" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M12 16v5"/><path d="M16 14v7"/><path d="M20 10v11"/><path d="m22 3-8.646 8.646a.5.5 0 0 1-.708 0L9.354 8.354a.5.5 0 0 0-.707 0L2 15"/><path d="M4 18v3"/><path d="M8 14v7"/></g>
+<text x="33" y="295" font-size="14" font-weight="700" fill="#fafafa" text-anchor="start">Rebirth ERP</text>
+<text x="33" y="314" font-size="13" font-weight="400" fill="#bcbcc1" text-anchor="start">Ticari yönetim</text>
+<text x="33" y="337" font-size="12" font-weight="400" fill="#bcbcc1" text-anchor="start">İncele</text>
+<rect x="211" y="208" width="178" height="142" rx="10" fill="none" stroke="#414145"/>
+<rect x="219" y="216" width="162" height="57" rx="7" fill="#2d2d30" stroke="none"/>
+<g transform="translate(285 229) scale(1.25)" fill="none" stroke="#f4f4f5" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/></g>
+<text x="222" y="295" font-size="14" font-weight="700" fill="#fafafa" text-anchor="start">Rebirth WORK</text>
+<text x="222" y="314" font-size="13" font-weight="400" fill="#bcbcc1" text-anchor="start">İş yönetimi</text>
+<text x="222" y="337" font-size="12" font-weight="400" fill="#bcbcc1" text-anchor="start">İncele</text>
+<rect x="400" y="208" width="178" height="142" rx="10" fill="none" stroke="#414145"/>
+<rect x="408" y="216" width="162" height="57" rx="7" fill="#2d2d30" stroke="none"/>
+<g transform="translate(474 229) scale(1.25)" fill="none" stroke="#f4f4f5" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"/><path d="M21 16v2a4 4 0 0 1-4 4h-5"/></g>
+<text x="411" y="295" font-size="14" font-weight="700" fill="#fafafa" text-anchor="start">Rebirth Support</text>
+<text x="411" y="314" font-size="13" font-weight="400" fill="#bcbcc1" text-anchor="start">Destek masası</text>
+<text x="411" y="337" font-size="12" font-weight="400" fill="#bcbcc1" text-anchor="start">İncele</text>
+<rect x="22" y="360" width="178" height="142" rx="10" fill="none" stroke="#414145"/>
+<rect x="30" y="368" width="162" height="57" rx="7" fill="#2d2d30" stroke="none"/>
+<g transform="translate(96 381) scale(1.25)" fill="none" stroke="#f4f4f5" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></g>
+<text x="33" y="447" font-size="14" font-weight="700" fill="#fafafa" text-anchor="start">Rebirth CMS</text>
+<text x="33" y="466" font-size="13" font-weight="400" fill="#bcbcc1" text-anchor="start">İçerik yönetimi</text>
+<text x="33" y="489" font-size="12" font-weight="400" fill="#bcbcc1" text-anchor="start">İncele</text>
+<rect x="211" y="360" width="178" height="142" rx="10" fill="none" stroke="#414145"/>
+<rect x="219" y="368" width="162" height="57" rx="7" fill="#2d2d30" stroke="none"/>
+<g transform="translate(285 381) scale(1.25)" fill="none" stroke="#f4f4f5" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5"/><path d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244"/><path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05"/></g>
+<text x="222" y="447" font-size="14" font-weight="700" fill="#fafafa" text-anchor="start">Rebirth POS</text>
+<text x="222" y="466" font-size="13" font-weight="400" fill="#bcbcc1" text-anchor="start">Perakende</text>
+<text x="222" y="489" font-size="12" font-weight="400" fill="#bcbcc1" text-anchor="start">İncele</text>
+<rect x="400" y="360" width="178" height="142" rx="10" fill="none" stroke="#414145"/>
+<rect x="408" y="368" width="162" height="57" rx="7" fill="#2d2d30" stroke="none"/>
+<g transform="translate(474 381) scale(1.25)" fill="none" stroke="#f4f4f5" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><path d="M16 3.128a4 4 0 0 1 0 7.744"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/></g>
+<text x="411" y="447" font-size="14" font-weight="700" fill="#fafafa" text-anchor="start">Rebirth CRM</text>
+<text x="411" y="466" font-size="13" font-weight="400" fill="#bcbcc1" text-anchor="start">Müşteri yönetimi</text>
+<text x="411" y="489" font-size="12" font-weight="400" fill="#bcbcc1" text-anchor="start">İncele</text>
+<rect x="22" y="521" width="556" height="1" rx="0" fill="#414145" stroke="none"/>
+<text x="22" y="555" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Bağlantılar ve entegrasyonlar</text>
+<rect x="22" y="573" width="42" height="42" rx="10" fill="#303033" stroke="none"/>
+<g transform="translate(32 583) scale(0.9166666666666666)" fill="none" stroke="#f4f4f5" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/></g>
+<text x="78" y="589" font-size="15" font-weight="700" fill="#fafafa" text-anchor="start">Netgsm</text>
+<text x="78" y="609" font-size="13" font-weight="400" fill="#bcbcc1" text-anchor="start">SMS ve iletişim</text>
+<rect x="508" y="578" width="70" height="31" rx="10" fill="none" stroke="#414145"/>
+<text x="543" y="598" font-size="13" font-weight="400" fill="#fafafa" text-anchor="middle">İncele</text>
+<rect x="22" y="629" width="42" height="42" rx="10" fill="#303033" stroke="none"/>
+<g transform="translate(32 639) scale(0.9166666666666666)" fill="none" stroke="#f4f4f5" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></g>
+<text x="78" y="645" font-size="15" font-weight="700" fill="#fafafa" text-anchor="start">Microsoft 365</text>
+<text x="78" y="665" font-size="13" font-weight="400" fill="#bcbcc1" text-anchor="start">Kurumsal kimlik ve e-posta</text>
+<rect x="508" y="634" width="70" height="31" rx="10" fill="none" stroke="#414145"/>
+<text x="543" y="654" font-size="13" font-weight="400" fill="#fafafa" text-anchor="middle">İncele</text>
+<rect x="22" y="685" width="42" height="42" rx="10" fill="#303033" stroke="none"/>
+<g transform="translate(32 695) scale(0.9166666666666666)" fill="none" stroke="#f4f4f5" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M10 18v-7"/><path d="M11.12 2.198a2 2 0 0 1 1.76.006l7.866 3.847c.476.233.31.949-.22.949H3.474c-.53 0-.695-.716-.22-.949z"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M3 22h18"/><path d="M6 18v-7"/></g>
+<text x="78" y="701" font-size="15" font-weight="700" fill="#fafafa" text-anchor="start">Banka bağlantıları</text>
+<text x="78" y="721" font-size="13" font-weight="400" fill="#bcbcc1" text-anchor="start">Hesap hareketleri ve finans</text>
+<rect x="508" y="690" width="70" height="31" rx="10" fill="none" stroke="#414145"/>
+<text x="543" y="710" font-size="13" font-weight="400" fill="#fafafa" text-anchor="middle">İncele</text>
+<rect x="22" y="741" width="42" height="42" rx="10" fill="#303033" stroke="none"/>
+<g transform="translate(32 751) scale(0.9166666666666666)" fill="none" stroke="#f4f4f5" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></g>
+<text x="78" y="757" font-size="15" font-weight="700" fill="#fafafa" text-anchor="start">Kargo bağlantıları</text>
+<text x="78" y="777" font-size="13" font-weight="400" fill="#bcbcc1" text-anchor="start">Gönderi ve teslimat</text>
+<rect x="508" y="746" width="70" height="31" rx="10" fill="none" stroke="#414145"/>
+<text x="543" y="766" font-size="13" font-weight="400" fill="#fafafa" text-anchor="middle">İncele</text>
+<rect x="22" y="805" width="556" height="1" rx="0" fill="#414145" stroke="none"/>
+<text x="22" y="840" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Lisanslar ve ek hizmetler</text>
+<rect x="22" y="858" width="272" height="51" rx="10" fill="none" stroke="#414145"/>
+<g transform="translate(36 873) scale(0.875)" fill="none" stroke="#f4f4f5" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" x2="19" y1="8" y2="14"/><line x1="22" x2="16" y1="11" y2="11"/></g>
+<text x="70" y="889" font-size="14" font-weight="700" fill="#fafafa" text-anchor="start">Ek kullanıcı hakkı</text>
+<rect x="306" y="858" width="272" height="51" rx="10" fill="none" stroke="#414145"/>
+<g transform="translate(320 873) scale(0.875)" fill="none" stroke="#f4f4f5" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></g>
+<text x="354" y="889" font-size="14" font-weight="700" fill="#fafafa" text-anchor="start">Lisans yenileme</text>
+<rect x="22" y="919" width="272" height="51" rx="10" fill="none" stroke="#414145"/>
+<g transform="translate(36 934) scale(0.875)" fill="none" stroke="#f4f4f5" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M10 16h.01"/><path d="M2.212 11.577a2 2 0 0 0-.212.896V18a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5.527a2 2 0 0 0-.212-.896L18.55 5.11A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/><path d="M21.946 12.013H2.054"/><path d="M6 16h.01"/></g>
+<text x="70" y="950" font-size="14" font-weight="700" fill="#fafafa" text-anchor="start">Drive depolama alanı</text>
+<rect x="306" y="919" width="272" height="51" rx="10" fill="none" stroke="#414145"/>
+<g transform="translate(320 934) scale(0.875)" fill="none" stroke="#f4f4f5" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/><path d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1"/></g>
+<text x="354" y="950" font-size="14" font-weight="700" fill="#fafafa" text-anchor="start">SMS paketleri</text>
+<rect x="22" y="980" width="272" height="51" rx="10" fill="none" stroke="#414145"/>
+<g transform="translate(36 995) scale(0.875)" fill="none" stroke="#f4f4f5" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/><circle cx="4" cy="20" r="2"/></g>
+<text x="70" y="1011" font-size="14" font-weight="700" fill="#fafafa" text-anchor="start">Yapay zekâ kredileri</text>
+<rect x="306" y="980" width="272" height="51" rx="10" fill="none" stroke="#414145"/>
+<g transform="translate(320 995) scale(0.875)" fill="none" stroke="#f4f4f5" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"/><path d="M21 16v2a4 4 0 0 1-4 4h-5"/></g>
+<text x="354" y="1011" font-size="14" font-weight="700" fill="#fafafa" text-anchor="start">Premium destek</text></svg>
