@@ -128,7 +128,7 @@ Kasada mağaza içi kampanya bilgisini açar, puan kazandırır, kullandırır v
 |---|---|---|---|
 | Kitle kurma | Gönderimde izin doğrulanır | Kitle kurulur, dış izin “Doğrulanamadı” görünür | Kitle kurulur, dış doğrulama yoktur |
 | Ticari ileti | İletişim Merkezi üzerinden | Gönderilmez | Gönderilmez |
-| Bilgilendirme | İzinli kanaldan | Profil ve kurum izin veriyorsa | Yalnızca yerel ağ |
+| Bilgilendirme | İzinli kanaldan | Yok | Yalnızca yerel ağ |
 | Kasada puan kazanma, harcama ve bakiye | Var | Var | Var |
 | Kontrol grubu ve ölçüm | Var | Var | Var |
 | Yapay zekâ | İzinli model | Yerel model varsa | Yerel model varsa |

@@ -34,7 +34,7 @@ Stok, rezervasyon ve teslim tahmini ERP’den gelir. Satıcı uygun miktarı tam
 
 <img src="gorseller/b2b-dosya.svg" width="800" alt="Ekin Bayi’nin dosyasındaki üç koddan ikisi yüksek güvenle eşleşti. Ece, EK-MASA satırı için önerilen T4 modelini kontrol edecek.">
 
-Excel dosyanızı, PDF’nizi veya sipariş mesajınızı portala bırakın. B2B kendi ürün kodlarınızı ve geçmiş siparişlerinizi kullanarak sepet taslağı hazırlar. Her eşleşmenin güven düzeyini görür, gerekirse modeli değiştirir ve sepeti siz gönderirsiniz. Dosyadaki talimatlar sipariş metni olarak okunur, sistemde işlem başlatamaz.
+Tablo dosyanızı, PDF’nizi veya sipariş mesajınızı portala bırakın. B2B kendi ürün kodlarınızı ve geçmiş siparişlerinizi kullanarak sepet taslağı hazırlar. Her eşleşmenin güven düzeyini görür, gerekirse modeli değiştirir ve sepeti siz gönderirsiniz. Dosyadaki talimatlar sipariş metni olarak okunur, sistemde işlem başlatamaz.
 
 “Son üç ayın her birinde 40 M2 aldınız. Bu ay sepete eklemek ister misiniz?” gibi hatırlatmalar yalnız sizin kayıtlarınıza dayanır. Başka bir bayinin verisi veya o veriden çıkarılmış bir sonuç size gösterilmez.
 

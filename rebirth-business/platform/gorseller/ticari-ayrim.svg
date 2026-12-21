@@ -26,7 +26,7 @@
 <text x="43" y="321" font-size="17" fill="#f7f8fc" font-weight="700" text-anchor="start">Müşteri mesajı</text>
 <text x="301" y="321" font-size="16" fill="#f7f8fc" font-weight="400" text-anchor="start">Destek Masası</text>
 <rect x="527" y="299" width="194" height="29" rx="14" fill="#463624"/>
-<text x="624.0" y="319" font-size="15" fill="#ffd087" font-weight="700" text-anchor="middle">WhatsApp talebi</text>
+<text x="624.0" y="319" font-size="15" fill="#ffd087" font-weight="700" text-anchor="middle">Mesaj talebi</text>
 <path d="M25 360 L735 360" fill="none" stroke="#353944" stroke-width="2" stroke-linecap="round"/>
 <circle cx="36" cy="389" r="5" fill="#74e2c0"/>
 <text x="51" y="395" font-size="16" fill="#74e2c0" font-weight="700" text-anchor="start">Yayın izni, müşteri mesajlarını okuma izni vermez.</text></svg>

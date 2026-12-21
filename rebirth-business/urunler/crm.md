@@ -40,7 +40,7 @@ Her aşamada aranan kanıtı şirketiniz belirler. Karar vericiyle görüşme i�
 
 T-826’yı CRM fırsatından gönderdiğinizde [İletişim Merkezi](iletisim.md) Mobilya A.Ş.’nin yetkilendirdiği hesabı kullanır. Gönderimden önce kişinin ilgili kanaldaki izin ve ret durumu kontrol edilir. Metni ajan yazdıysa insan onayı gerekir.
 
-[Bağlantılarım’da](baglantilarim.md) ortak WhatsApp hattını kapatmadan CRM’in gönderme iznini kaldırabilirsiniz. Bu hattan gönderme izni, destek görüşmelerini okuma hakkı vermez. Yeni koleksiyonu bir kitleye duyurmak istediğinizde [Pazarlama ve Sadakat’i](pazarlama-sadakat.md) kullanırsınız.
+[Bağlantılarım’da](baglantilarim.md) ortak mesajlaşma hattını kapatmadan CRM’in gönderme iznini kaldırabilirsiniz. Bu hattan gönderme izni, destek görüşmelerini okuma hakkı vermez. Yeni koleksiyonu bir kitleye duyurmak istediğinizde [Pazarlama ve Sadakat’i](pazarlama-sadakat.md) kullanırsınız.
 
 <a id="hesap"></a>
 
@@ -134,10 +134,10 @@ Yöneticinin açıkça verdiği yetkiyle iki şirketin aynı müşteriye açtı�
 |---|---|---|---|
 | Fırsat panosu, hesap planı, tahmin ve taahhüt | Var | Var | Var |
 | ERP teklif ve sipariş bağlantısı | Var | Var | Var |
-| AI Mail’den fırsat taslağı | Var | Profil ve kurum izin veriyorsa | Yok |
-| E-posta, mesaj ve takvim | İletişim Merkezi ve Bağlantılarım | İzinli kanal varsa | Yalnızca yerel ağ |
+| AI Mail’den fırsat taslağı | Var | Yok | Yok |
+| E-posta, mesaj ve takvim | İletişim Merkezi ve Bağlantılarım | Dış ileti yok | Yalnızca yerel ağ |
 | Telefonda fırsat takibi | Var | Var | Yerel ağda |
-| Bayi tescili | B2B portalı | B2B portalı | Yok |
+| Bayi tescili | B2B portalı | Portal yayımlanmaz | Yok |
 | Yapay zekâ | İzinli model | Yerel model varsa | Yerel model varsa |
 
 [Ürün haritası](../README.md) · [Rebirth ERP](erp.md) · [Rebirth AI Mail](ai-mail.md) · [Rebirth Pazarlama ve Sadakat](pazarlama-sadakat.md)

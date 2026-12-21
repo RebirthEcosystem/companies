@@ -2,7 +2,7 @@
 <rect x="0" y="0" width="760" height="542" rx="20" fill="#1c1c1f" stroke="none"/>
 <g transform="translate(25 20) scale(1.0)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect width="8" height="8" x="3" y="3" rx="2"/><path d="M7 11v4a2 2 0 0 0 2 2h4"/><rect width="8" height="8" x="13" y="13" rx="2"/></g>
 <text x="61" y="39" font-size="20" font-weight="700" fill="#fafafa" text-anchor="start">Görsel akış tasarımcısı</text>
-<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Yazılım A.Ş.   /   WhatsApp destek hattı</text>
+<text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Yazılım A.Ş.   /   destek mesajlaşma hattı</text>
 <path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="20" y="80" width="2" height="2" rx="1" fill="#38383e" stroke="none"/>
 <rect x="20" y="100" width="2" height="2" rx="1" fill="#38383e" stroke="none"/>
@@ -857,7 +857,7 @@
 <rect x="740" y="520" width="2" height="2" rx="1" fill="#38383e" stroke="none"/>
 <rect x="21" y="95" width="210" height="82" rx="10" fill="#28282d" stroke="#404045"/>
 <g transform="translate(34 109) scale(0.875)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/></g>
-<text x="65" y="126" font-size="15" font-weight="700" fill="#8be0be" text-anchor="start">Kaynak · WhatsApp</text>
+<text x="65" y="126" font-size="15" font-weight="700" fill="#8be0be" text-anchor="start">Kaynak · Mesajlaşma</text>
 <text x="35" y="157" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Yeni mesaj geldi</text>
 <rect x="275" y="95" width="210" height="82" rx="10" fill="#28282d" stroke="#404045"/>
 <g transform="translate(288 109) scale(0.875)" fill="none" stroke="#cfb1ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/><circle cx="4" cy="20" r="2"/></g>

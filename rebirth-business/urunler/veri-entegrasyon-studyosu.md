@@ -4,7 +4,7 @@
 
 21 Aralık 2026 · [Rebirth Business](../README.md) · [Entegrasyon Merkezi](entegrasyon.md)
 
-Veri Entegrasyon Stüdyosu, hazır aktarım şablonu bulunmayan Excel, XML ve JSON dosyalarını stok, cari, fatura ve diğer iş kayıtlarına dönüştürmenizi sağlar. Stüdyo’yu **Tümü** menüsündeki ortak araçlardan veya çalıştığınız kayıt ekranından açabilirsiniz. Stok ekranından başladığınızda hedef kayıt türü hazır gelir.
+Veri Entegrasyon Stüdyosu, hazır aktarım şablonu bulunmayan tablo dosyalarını, XML ve JSON verilerini stok, cari, fatura ve diğer iş kayıtlarına dönüştürmenizi sağlar. Stüdyo’yu **Tümü** menüsündeki ortak araçlardan veya çalıştığınız kayıt ekranından açabilirsiniz. Stok ekranından başladığınızda hedef kayıt türü hazır gelir.
 
 ## Yapay zekâ alanları önerir, eşlemeyi siz seçersiniz
 

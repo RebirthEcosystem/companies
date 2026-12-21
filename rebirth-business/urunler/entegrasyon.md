@@ -4,13 +4,13 @@
 
 21 Aralık 2026 · [Rebirth Business](../README.md) · [Ortak hizmetler](../platform/hizmetler.md)
 
-Rebirth Entegrasyon Merkezi, banka hesapları, kargo hizmetleri, ödeme sistemleri, pazaryerleri ve iletişim sağlayıcılarıyla kurduğunuz bağlantıları Rebirth uygulamalarının ortak kullanımına sunar. Aynı şirketin Destek Masası ve CRM ekipleri tek bir WhatsApp hattıyla çalışabilir. Her ekip, kendi işinin gerektirdiği işlemlere erişir.
+Rebirth Entegrasyon Merkezi, banka hesapları, kargo hizmetleri, ödeme sistemleri, pazaryerleri ve iletişim sağlayıcılarıyla kurduğunuz bağlantıları Rebirth uygulamalarının ortak kullanımına sunar. Aynı şirketin Destek Masası ve CRM ekipleri tek bir mesajlaşma hattıyla çalışabilir. Her ekip, kendi işinin gerektirdiği işlemlere erişir.
 
 ## Bir mesaj hangi şirkete gider?
 
-Yazılım A.Ş. için [Store](store.md) üzerinden WhatsApp Business bağlayıcısını kurun. [Bağlantılarım](baglantilarim.md) üzerinden şirketi seçin, hattı bağlayın ve uygulamalara izin verin. Destek hizmeti için yalnızca [Destek Masası](destek-masasi.md) kullanıyorsanız CRM edinmeniz gerekmez.
+Yazılım A.Ş. için [Store](store.md) üzerinden kurumsal mesajlaşma bağlayıcısını kurun. [Bağlantılarım](baglantilarim.md) üzerinden şirketi seçin, hattı bağlayın ve uygulamalara izin verin. Destek hizmeti için yalnızca [Destek Masası](destek-masasi.md) kullanıyorsanız CRM edinmeniz gerekmez.
 
-<img src="gorseller/entegrasyon-akis.svg" width="720" alt="Store’dan kurulan WhatsApp bağlayıcısı Yazılım A.Ş. hattına bağlanıyor. Entegrasyon Merkezi gelen mesajın şirketini belirliyor. Otomasyon teknik sorunu Destek Masası’na yönlendiriyor.">
+<img src="gorseller/entegrasyon-akis.svg" width="720" alt="Store’dan kurulan mesajlaşma bağlayıcısı Yazılım A.Ş. hattına bağlanıyor. Entegrasyon Merkezi gelen mesajın şirketini belirliyor. Otomasyon teknik sorunu Destek Masası’na yönlendiriyor.">
 
 Müşteri “Rapor modülü hata veriyor” yazdığında Entegrasyon Merkezi, mesajın geldiği hattı doğrulayarak Yazılım A.Ş.’yi belirler. [Otomasyon](otomasyon.md) konuyu teknik destek ekibine yönlendirir. Destek Masası mesajı mevcut taleple eşleştirir veya yeni talep açar. Müşteri hangi şirketle görüştüğünü tekrar belirtmez.
 

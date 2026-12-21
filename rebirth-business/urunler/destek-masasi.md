@@ -6,17 +6,17 @@
 
 Rebirth Destek Masası, müşterilerinize, bayilerinize ve çalışanlarınıza verdiğiniz desteği tek merkezden yönetmenizi sağlar. Farklı kanallardan gelen mesajları bir arada görür, her talebi doğru ekibe atar ve ilk temastan çözümün doğrulanmasına kadar takip edersiniz.
 
-<img src="gorseller/destek-kutu.svg" width="720" alt="Ortak gelen kutusunda dört şirketin WhatsApp, e-posta, web formu ve mobil sohbet talepleri ayrı şirket rozetleriyle görünüyor.">
+<img src="gorseller/destek-kutu.svg" width="720" alt="Ortak gelen kutusunda dört şirketin mesajlaşma, e-posta, web formu ve mobil sohbet talepleri ayrı şirket rozetleriyle görünüyor.">
 
 ## Güne tek bir gelen kutusundan başlayın
 
-WhatsApp Business, sosyal medya, e-posta, telefon, canlı sohbet, müşteri ve bayi portalları, mobil uygulamalar ve ERP üzerinden gelen talepleri aynı ekranda karşılayın. Kendi müşteri panelinizi de API üzerinden bağlayın. [B2B portalından](b2b.md) gelen bayi talebini veya arıza bildirimini ilgili satıcı şirketin kutusunda karşılayın. Siparişi ERP’de, görüşmeyi Destek Masası’nda izleyin.
+Kurumsal mesajlaşma, sosyal medya, e-posta, telefon, canlı sohbet, müşteri ve bayi portalları, mobil uygulamalar ve ERP üzerinden gelen talepleri aynı ekranda karşılayın. Kendi müşteri panelinizi de API üzerinden bağlayın. [B2B portalından](b2b.md) gelen bayi talebini veya arıza bildirimini ilgili satıcı şirketin kutusunda karşılayın. Siparişi ERP’de, görüşmeyi Destek Masası’nda izleyin.
 
 **Bana atananlar** ile kendi işlerinize, **Yanıt bekleyenler** ile geri dönüş bekleyen müşterilere odaklanın. Bir talebi açtığınızda müşterinin hangi kanaldan yazdığını, önceki görüşmelerini ve ekibinizin son adımını görürsünüz.
 
 ### Ortak kutudan doğru şirket adına yanıt verin
 
-Ekin Bayi’nin **#2184** numaralı talebini açtığınızda Mobilya A.Ş. adı ve WhatsApp hattı görünür. Rebirth o şirketteki erişiminizi kontrol eder. Yanıtınız Mobilya A.Ş.’nin yetkili hattından çıkar. Ardından Yazılım A.Ş.’nin lisans talebine geçtiğinizde şirket ve gönderen hesap yeni talebe göre belirlenir. Şirket adı ve gönderici hat her talepte görünür. Rutin bir yanıt için şirketi elle değiştirmeniz veya sırf şirket farklı diye ayrıca onay vermeniz gerekmez. Çalışma şirketiniz aynı kalır.
+Ekin Bayi’nin **#2184** numaralı talebini açtığınızda Mobilya A.Ş. adı ve mesajlaşma hattı görünür. Rebirth o şirketteki erişiminizi kontrol eder. Yanıtınız Mobilya A.Ş.’nin yetkili hattından çıkar. Ardından Yazılım A.Ş.’nin lisans talebine geçtiğinizde şirket ve gönderen hesap yeni talebe göre belirlenir. Şirket adı ve gönderici hat her talepte görünür. Rutin bir yanıt için şirketi elle değiştirmeniz veya sırf şirket farklı diye ayrıca onay vermeniz gerekmez. Çalışma şirketiniz aynı kalır.
 
 <img src="gorseller/destek-yanit-kapsami.svg" width="720" alt="Üç şirketin talepleri aynı listede. 2184 numaralı talebe yalnızca Mobilya A.Ş. hattından ve yanıt yetkisiyle karşılık veriliyor.">
 
@@ -28,7 +28,7 @@ Her şirket için ayrı destek ekipleri kurabilir, aynı şirket içinde birden 
 
 ### Müşterinin yazdığı adres yol gösterir
 
-Kanalı bağlarken şirketi seçin. Döşemealtı projesinin web formundan gelen mesaj İnşaat A.Ş.’ye, bayi WhatsApp hattından gelen mesaj Mobilya A.Ş.’ye ulaşır. Müşteriye yeniden şirket sormadan [Otomasyon](otomasyon.md) kurallarıyla talebi konusuna göre yönlendirin.
+Kanalı bağlarken şirketi seçin. Döşemealtı projesinin web formundan gelen mesaj İnşaat A.Ş.’ye, bayi mesajlaşma hattından gelen mesaj Mobilya A.Ş.’ye ulaşır. Müşteriye yeniden şirket sormadan [Otomasyon](otomasyon.md) kurallarıyla talebi konusuna göre yönlendirin.
 
 [Rebirth CMS’te](cms.md#formlar) yalnızca destek için yönlendirdiğiniz başvurular bu akışa girer. Genel iletişim formuna yazılan bir soru CMS’te yanıtlanabilir.
 
@@ -36,13 +36,13 @@ Ortak hatta şirket belirsizse mesaj, yetkili temsilci şirketi doğrulayana kad
 
 ## Bir konuşma, iki ayrı talep
 
-Ekin Bayi tek bir WhatsApp mesajında M2 sandalyenin menteşesinin sıkıştığını bildiriyor ve faturasının bir kopyasını istiyor. Görüşmeyi bölmeden iki iş açın. Satış sonrası ekibi arızayı incelerken muhasebe faturayı iletip kendi talebini kapatsın.
+Ekin Bayi tek bir mesajda M2 sandalyenin menteşesinin sıkıştığını bildiriyor ve faturasının bir kopyasını istiyor. Görüşmeyi bölmeden iki iş açın. Satış sonrası ekibi arızayı incelerken muhasebe faturayı iletip kendi talebini kapatsın.
 
-<img src="gorseller/destek-konusma.svg" width="720" alt="WhatsApp mesajından 2184 numaralı arıza ve 2185 numaralı fatura talebi ayrılıyor. Sonradan gelen e-posta yalnızca 2184 ile ilişkilendiriliyor.">
+<img src="gorseller/destek-konusma.svg" width="720" alt="Tek bir mesajdan 2184 numaralı arıza ve 2185 numaralı fatura talebi ayrılıyor. Sonradan gelen e-posta yalnızca 2184 ile ilişkilendiriliyor.">
 
 ### Kanal değişse de kaldığınız yerden devam edin
 
-Bayi fotoğrafı e-postayla gönderdiğinde ilgili görüşmeyi ve açık arıza talebini bulun. Mesajı **#2184** ile ilişkilendirin. Ekip, WhatsApp’taki açıklamayı ve e-postadaki fotoğrafı aynı zaman çizgisinde görür. Bayi sorunu baştan anlatmaz.
+Bayi fotoğrafı e-postayla gönderdiğinde ilgili görüşmeyi ve açık arıza talebini bulun. Mesajı **#2184** ile ilişkilendirin. Ekip, ilk mesajdaki açıklamayı ve e-postadaki fotoğrafı aynı zaman çizgisinde görür. Bayi sorunu baştan anlatmaz.
 
 **Mesaj** tek bir iletidir. **Konuşma** karşılıklı yazışmaları bir arada tutar. **Talep** sorumlusu ve sonucu olan iştir. Yeni bir konu için ayrı talep açabilir, aynı konudaki farklı görüşmeleri tek talebe bağlayabilirsiniz.
 
@@ -110,11 +110,11 @@ Servis iş emri tamamlandığında talep kendiliğinden kapanmaz. Saha çalışm
 
 Şirket, ekip ve kanal bazında talep hacmini, ilk yanıt ve çözüm sürelerini, SLA hedeflerine uyumu ve müşteri memnuniyetini karşılaştırın. Gecikmenin nerede yaşandığını görmek için özetten ilgili kayıtlara geçin.
 
-<img src="gorseller/destek-performans.svg" width="720" alt="Örnek 30 günlük raporda 120 talebin 114’ü ilk yanıt hedefini karşıladı. Geciken altı talep WhatsApp üzerinden geldi.">
+<img src="gorseller/destek-performans.svg" width="720" alt="Örnek 30 günlük raporda 120 talebin 114’ü ilk yanıt hedefini karşıladı. Geciken altı talep mesajlaşma hattından geldi.">
 
 ### Ortalama sürenin arkasındaki altı talep
 
-Örnek raporda Mobilya A.Ş. son 30 günde 120 talep aldı. Ortalama ilk yanıt süresi 8 dakika, müşteri memnuniyeti 5 üzerinden 4,7. Ekip 114 talepte ilk yanıt hedefini karşıladı. Hedefi aşan altı talebin tamamı WhatsApp hattından geldi.
+Örnek raporda Mobilya A.Ş. son 30 günde 120 talep aldı. Ortalama ilk yanıt süresi 8 dakika, müşteri memnuniyeti 5 üzerinden 4,7. Ekip 114 talepte ilk yanıt hedefini karşıladı. Hedefi aşan altı talebin tamamı mesajlaşma hattından geldi.
 
 Bu altı talebin geliş ve atama saatlerini inceleyin. Gecikmeler aynı vardiyada yoğunlaşıyorsa o saatlerde ikinci bir temsilci görevlendirin. Sonraki dönemde aynı kanalın sonuçlarını karşılaştırarak değişikliğin etkisini ölçün.
 

@@ -2,7 +2,7 @@
 
 **“Sandalyeleri şimdi alalım. Masayı 24 Aralık’ta getirebilir misiniz?”**
 
-Antalya mağazasında müşteri dört ceviz sandalye seçiyor. Masanın istediği modeli mağazada yok, dağıtım merkezinde var. Kasiyer aynı sepette sandalyeleri teslim ediyor, masa için sipariş açıp kaparoyu alıyor. Müşteri kapıdan çıktığında hangi ürünü yanında götürdüğü, hangisini beklediği ve ne kadar ödediği belli.
+Antalya mağazasında müşteri dört ceviz sandalye seçiyor. Masanın istediği modeli mağazada yok, dağıtım merkezinde var. Kasiyer aynı sepette sandalyeleri teslim ediyor, masa için sipariş açıp kaporayı alıyor. Müşteri kapıdan çıktığında hangi ürünü yanında götürdüğü, hangisini beklediği ve ne kadar ödediği belli.
 
 <img src="gorseller/pos-kasa.svg" width="800" alt="Antalya mağazasında Kasa 02. M2 ceviz satırında dört sandalye için 10.000 TL ara toplam görünüyor. Dokunmatik ürünler ve barkod alanı aynı ekranda.">
 
@@ -28,9 +28,9 @@ Barkod alanı bir sonraki ürün için hazır kalır. Ürünü dokunarak da seç
 
 ### Dört sandalye şimdi, masa sonra
 
-**Şimdi teslim** seçilen sandalyeler mağaza deposundan çıkar. **Sonra teslim** seçilen masa için ERP’de sipariş açılır ve stok ayrılır. Müşteriden aldığınız 2.000 TL kaparayı S-184 siparişine bağlarsınız.
+**Şimdi teslim** seçilen sandalyeler mağaza deposundan çıkar. **Sonra teslim** seçilen masa için ERP’de sipariş açılır ve stok ayrılır. Müşteriden aldığınız 2.000 TL kaporayı S-184 siparişine bağlarsınız.
 
-<img src="gorseller/pos-teslim.svg" width="800" alt="Aynı sepette dört M2 sandalye müşteriye veriliyor. T4 masa S-184 siparişine dönüştü. 2.000 TL kaparo bu siparişe bağlı. 24 Aralık tahmini teslim tarihi.">
+<img src="gorseller/pos-teslim.svg" width="800" alt="Aynı sepette dört M2 sandalye müşteriye veriliyor. T4 masa S-184 siparişine dönüştü. 2.000 TL kapora bu siparişe bağlı. 24 Aralık tahmini teslim tarihi.">
 
 24 Aralık’ın yanındaki **Tahmin** etiketi müşteriye henüz söz vermediğinizi gösterir. Teslim sözünü ve sevkiyatı ERP’de, paketleri ve teslim kanıtını [Lojistik’te](lojistik.md) izlersiniz.
 
@@ -56,7 +56,7 @@ Mağaza müdürü yeni fiyatlar yürürlüğe girmeden önce [Çıktı Merkezi�
 
 ## 11.42 · Kart cihazından yanıt gelmedi
 
-Dört sandalyenin indirimli tutarı 9.200 TL. Masanın 2.000 TL kaparosuyla birlikte müşteri bugün **11.200 TL** ödüyor. Kartını okuttu, ancak cihazdan yanıt gelmedi. Müşteri “Bir daha okutayım mı?” diye soruyor.
+Dört sandalyenin indirimli tutarı 9.200 TL. Masanın 2.000 TL kaporasıyla birlikte müşteri bugün **11.200 TL** ödüyor. Kartını okuttu, ancak cihazdan yanıt gelmedi. Müşteri “Bir daha okutayım mı?” diye soruyor.
 
 <img src="gorseller/pos-belirsiz.svg" width="800" alt="Satış 184’te 11.200 TL ödeme belirsiz. POS ilk isteğin durumunu sorguluyor. İkinci çekim başlamadı.">
 
@@ -155,7 +155,7 @@ Evet. Kapalı ağdaki kasa kendi düğümüne erişiyorsa yerel kayıtlarla iade
 | Satış, iade, vardiya ve gün sonu | Var | Var | Var |
 | Mali cihaz ve kart cihazı | Cihazın kendi kanalı | Cihazın kendi kanalı | Cihazın kendi kanalı |
 | Kanal siparişini mağazada iade | Sipariş ticari çekirdekteyse | Sipariş ticari çekirdekteyse | İçe alınmış siparişlerde |
-| Müşteriye e-belge e-postası | İletişim Merkezi | Profil ve kurum izin veriyorsa | Yok |
+| Müşteriye e-belge e-postası | İletişim Merkezi | Yok | Yok |
 | Müdür için gün sonu özeti | İzinli model | Yerel model varsa | Yerel model varsa |
 
 Mali cihaz ve kart cihazı kendi iletişim kanallarını kullanır. Bu bağlantılar Rebirth düğümüne dış ağ erişimi açmaz.

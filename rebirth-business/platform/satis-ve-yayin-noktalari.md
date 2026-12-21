@@ -26,7 +26,7 @@ Bir pazaryerinde “Mobilya Mağazası” ürünün sergilendiği yerdir. Bu ma�
 
 <img src="gorseller/ticari-ayrim.svg" width="760" alt="Bir pazaryeri mağazası için satış noktası, sağlayıcı bağlantısı ve teknik sır ayrı tutulur. Destek mesajı ayrı akıştan gelir.">
 
-SMS veya e-posta [iletişim kanalıdır](../urunler/iletisim.md). Mağazaya gelen bir WhatsApp mesajı [Destek Masası](../urunler/destek-masasi.md) için talebin kaynağıdır. Bir mağazanın yayın izni, mesaj gönderme ya da destek kaydı okuma izni sağlamaz.
+SMS veya e-posta [iletişim kanalıdır](../urunler/iletisim.md). Mağazaya gelen bir mesaj [Destek Masası](../urunler/destek-masasi.md) için talebin kaynağıdır. Bir mağazanın yayın izni, mesaj gönderme ya da destek kaydı okuma izni sağlamaz.
 
 ## Bir atama, iki ekran
 

@@ -15,7 +15,7 @@
 <text x="521" y="163" font-size="30" font-weight="700" fill="#ffce86" text-anchor="start">4,7 / 5</text>
 <text x="27" y="228" font-size="18" font-weight="700" fill="#fafafa" text-anchor="start">İlk yanıt hedefini karşılayan talepler</text>
 <text x="730" y="228" font-size="18" font-weight="700" fill="#8be0be" text-anchor="end">114 / 120</text>
-<text x="29" y="276" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">WhatsApp</text>
+<text x="29" y="276" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Mesajlaşma</text>
 <rect x="180" y="264" width="379" height="12" rx="6" fill="#424249" stroke="none"/>
 <rect x="180" y="264" width="341.1" height="12" rx="6" fill="#8be0be" stroke="none"/>
 <text x="727" y="276" font-size="16" font-weight="700" fill="#8be0be" text-anchor="end">54 / 60    ·    %90</text>
@@ -29,4 +29,4 @@
 <text x="727" y="362" font-size="16" font-weight="700" fill="#cfb1ff" text-anchor="end">20 / 20    ·    %100</text>
 <rect x="24" y="403" width="712" height="57" rx="10" fill="#343033" stroke="none"/>
 <g transform="translate(42 420) scale(0.875)" fill="none" stroke="#ffce86" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></g>
-<text x="78" y="438" font-size="16" font-weight="700" fill="#ffce86" text-anchor="start">Hedefi aşan 6 talebin tamamı WhatsApp hattından geldi.</text></svg>
+<text x="78" y="438" font-size="16" font-weight="700" fill="#ffce86" text-anchor="start">Hedefi aşan 6 talebin tamamı mesajlaşma hattından geldi.</text></svg>

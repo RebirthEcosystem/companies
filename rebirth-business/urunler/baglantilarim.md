@@ -6,7 +6,7 @@
 
 Bağlantılarım, [Entegrasyon Merkezi](entegrasyon.md) üzerinden çalışan hesapları, hatları ve izinleri yönettiğiniz ortak ekrandır. Bir bağlantıyı açtığınızda sahibini, bağlantıyı kuran kişiyi, kullanan uygulamaları, son işlemleri ve tüketimi görürsünüz.
 
-<img src="gorseller/baglantilarim-liste.svg" width="720" alt="Yazılım A.Ş. şirket bağlantılarında WhatsApp ve banka bağlantıları etkin. Kargo hesabının yetkisinin yenilenmesi gerekiyor. Kişisel bağlantılar ayrı sekmede.">
+<img src="gorseller/baglantilarim-liste.svg" width="720" alt="Yazılım A.Ş. şirket bağlantılarında mesajlaşma ve banka bağlantıları etkin. Kargo hesabının yetkisinin yenilenmesi gerekiyor. Kişisel bağlantılar ayrı sekmede.">
 
 Kişisel bağlantılarınızı [Rebirth Hesabı](hesap.md) üzerinden açarsınız. Şirket bağlantılarını yönetmek için [Yönetim Merkezi](yonetim.md) içindeki **Bağlantılar** bölümünü kullanırsınız. Her iki giriş de Bağlantılarım ekranını ilgili kapsamda açar.
 
@@ -26,7 +26,7 @@ Kişisel bağlantıda erişim izni size, şirket bağlantısında ilgili şirket
 
 ## Aynı hatla farklı işler
 
-Yazılım A.Ş.’nin WhatsApp hattında her uygulama, ajan ve otomasyon kuralına ayrı izin verebilirsiniz. Örneğin satış ekibinin mesaj gönderebilmesi, destek görüşmelerinin tamamını okuyabileceği anlamına gelmez.
+Yazılım A.Ş.’nin mesajlaşma hattında her uygulama, ajan ve otomasyon kuralına ayrı izin verebilirsiniz. Örneğin satış ekibinin mesaj gönderebilmesi, destek görüşmelerinin tamamını okuyabileceği anlamına gelmez.
 
 | Kullanıcı veya uygulama | Örnek izin | Sınır |
 |---|---|---|
@@ -49,7 +49,7 @@ Bağlantının yeniden çalışması, bekleyen tüm gönderimlerin tamamlandığ
 
 ## Kaldırmadan önce etkisini görün
 
-<img src="gorseller/baglantilarim-etki.svg" width="720" alt="WhatsApp hattını kaldırmadan önce Destek Masası, CRM ve teknik destek kuralında hangi işlemlerin duracağı gösteriliyor.">
+<img src="gorseller/baglantilarim-etki.svg" width="720" alt="Mesajlaşma hattını kaldırmadan önce Destek Masası, CRM ve teknik destek kuralında hangi işlemlerin duracağı gösteriliyor.">
 
 Satış ekibi artık bu hattı kullanmayacaksa yalnızca CRM’in gönderme iznini kaldırabilirsiniz. Destek Masası mesaj almaya ve teknik destek kuralı çalışmaya devam eder. Hattı tamamen kapatacaksanız etkilenen uygulamaları ve kuralları önce başka bir bağlantıya geçirebilirsiniz.
 

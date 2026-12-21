@@ -28,7 +28,7 @@ Birim ve yönetici ilişkilerini geçerlilik tarihleriyle burada tutarsınız. [
 
 ## Kullanıcılar ve Yetkiler
 
-Bir çalışanı organizasyona kaydetmek, ona uygulama erişimi vermekten ayrı bir işlemdir. Örneğin Rebirth Hesabı olmayan bir usta, organizasyon kaydına bağlı kartı veya PIN’iyle [MRP atölye istasyonunda](mrp.md#atolye) yetkisi kapsamındaki işi bildirebilir. Kişi ve cihaz ayrı kaydedilir. İstasyonun tanınması tek başına işlem yetkisi vermez. Dışarıdan hizmet veren bir mali müşavir ise çalışan kadrosuna eklenmeden belirli bir dönem için yetkilendirilebilir.
+Bir çalışanı organizasyona kaydetmek, ona uygulama erişimi vermekten ayrı bir işlemdir. Örneğin Rebirth Hesabı olmayan bir usta, organizasyon kaydına bağlı kartı veya PIN’iyle MRP atölye istasyonunda yetkili olduğu [üretim iş emrine](mrp.md#atolye) çalışma bildirimi yapabilir. Kişi ve cihaz ayrı kaydedilir. İstasyonun tanınması tek başına işlem yetkisi vermez. Dışarıdan hizmet veren bir mali müşavir ise çalışan kadrosuna eklenmeden belirli bir dönem için yetkilendirilebilir.
 
 1. **Davet edin.** Kişinin [Rebirth Hesabı](hesap.md) ile şirket üyeliğini ilişkilendirin. Kapalı ağda düğümün yerel hesabını kullanın.
 2. **Uygulamayı atayın.** Şirketin sahip olduğu kullanıcı haklarından birini kişiye ayırın. Kapasite yetersizse ticari yetkili [Store](store.md) üzerinden ek hak alabilir.

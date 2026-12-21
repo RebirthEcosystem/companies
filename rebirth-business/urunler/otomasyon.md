@@ -10,11 +10,11 @@
 
 Ticari akışın saatini ve çalıştırma geçmişini burada yönetirsiniz. [Zamanlayıcı ve iş kuyruğu](../platform/olay-ve-isleme-altyapisi.md) arka planda çalışır. Teknik işlerin ve hata kuyruğunun takibi [Sistem Sağlığı](../platform/sistem-sagligi.md) ve [Node Admin](../platform/node-admin.md) üzerinden yapılır.
 
-<img src="gorseller/otomasyon-akis.svg" width="720" alt="WhatsApp destek hattından gelen mesajı ajan inceliyor. Her iki yolun hedefi Rebirth Destek Masası. Teknik destek ve ön inceleme yolları ekip bildirimi, yanıt taslağı ve temsilci adımında birleşiyor.">
+<img src="gorseller/otomasyon-akis.svg" width="720" alt="Destek hattından gelen mesajı ajan inceliyor. Her iki yolun hedefi Rebirth Destek Masası. Teknik destek ve ön inceleme yolları ekip bildirimi, yanıt taslağı ve temsilci adımında birleşiyor.">
 
 ## Kaynaktan hedefe bir iş akışı
 
-Bu örnekte **kaynak** WhatsApp destek hattı, **hedef** Rebirth Destek Masası’dır. Şirket doğrulandıktan sonra ajan mesajın konusunu önerir. Otomasyon, teknik sorunları [Destek Masası](destek-masasi.md) içindeki Teknik Destek ekibine, diğer mesajları ön inceleme ekibine yönlendirir.
+Bu örnekte **kaynak** destek mesajlaşma hattı, **hedef** Rebirth Destek Masası’dır. Şirket doğrulandıktan sonra ajan mesajın konusunu önerir. Otomasyon, teknik sorunları [Destek Masası](destek-masasi.md) içindeki Teknik Destek ekibine, diğer mesajları ön inceleme ekibine yönlendirir.
 
 Görsel akış tasarımcısında adımları katalogdan sürükleyip iki yolu aynı noktada birleştirin. İlgili ekibe bildirim gitsin, ajan yanıt taslağı hazırlasın ve temsilci metni inceleyip müşteriye göndersin.
 
@@ -57,7 +57,7 @@ Bir holdingin şirketlerine ayrı ekipler kurabilir veya hepsine tek bir [Destek
 
 Döşemealtı projesi için [web formundan](cms.md#formlar) gelen fiyat sorusu İnşaat A.Ş.’nin satış ekibine, özel müşteri panelinden gelen hata bildirimi Yazılım A.Ş.’nin teknik ekibine gider. Müşteriye şirket sorulmaz. Temsilci yalnızca yetkili olduğu talepleri şirket rozetleriyle görür. Başka bir talebe geçtiğinde her kayıt kendi şirketinin erişim kurallarıyla açılır.
 
-Fintech A.Ş.’ye bağlı WhatsApp hattında şirketi bağlantı belirler. “Havale itirazı” ifadesi yalnızca İşlem İtirazı ekibinin seçiminde kullanılır.
+Fintech A.Ş.’ye bağlı mesajlaşma hattında şirketi bağlantı belirler. “Havale itirazı” ifadesi yalnızca İşlem İtirazı ekibinin seçiminde kullanılır.
 
 **Şirket doğrulanamıyorsa** mesaj ön kabulde bekler. Örneğin holdingin genel hattına aynı mesaj geldiğinde şirketlerin müşteri geçmişi kapalı kalır. Ajan, mesaj metninden bir ekip önerebilir. Bu öneri müşteri kimliğini doğrulamaz ve şirket kayıtlarına erişim sağlamaz. Yetkili temsilci hedef şirketi doğrulayıp talebi ilgili ekibe aktarır.
 
@@ -71,7 +71,7 @@ Bir mesajın konusunu belirlemek, içeriğini özetlemek veya yanıt hazırlamak
 
 ### Temsilciye hazır bir taslak sunun
 
-Yazılım A.Ş.’nin WhatsApp hattına “Güncellemeden sonra faturayı PDF olarak kaydedemiyorum” mesajı geldi. Bağlantı, talebin hangi şirkete ait olduğunu belirler. Ajan, yalnızca bu şirketin izin verdiği kaynakları kullanarak Teknik Destek ekibini önerir.
+Yazılım A.Ş.’nin mesajlaşma hattına “Güncellemeden sonra faturayı PDF olarak kaydedemiyorum” mesajı geldi. Bağlantı, talebin hangi şirkete ait olduğunu belirler. Ajan, yalnızca bu şirketin izin verdiği kaynakları kullanarak Teknik Destek ekibini önerir.
 
 Bu örnekte Destek Masası, mesajı mevcut bir taleple eşleştiremez. Otomasyonun yönlendirmesiyle **yeni bir teknik destek talebi oluşturur (#1048)**. Ajan eksik sürüm bilgisini soran bir taslak hazırlar. Temsilci taslağı inceleyip gönderir.
 

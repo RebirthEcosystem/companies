@@ -20,7 +20,7 @@ Satış veya [bayi siparişi](b2b.md) taslağındaki **23 Aralık** tarihinin ya
 
 ### Ayak profili üç gün gecikirse
 
-Tedarikçi 18 Aralık’taki teslimatı 21 Aralık’a çekiyor. Profil satırını açtığınızda üç iş emrinin, iki siparişin ve iki müşterinin aynı malzemeyi beklediğini görürsünüz. Ekin Bayi’nin kesim ve montaj işleri aynı siparişe bağlı. Diğer kesim işi Deniz Otelcilik için.
+Tedarikçi 18 Aralık’taki teslimatı 21 Aralık’a çekiyor. Profil satırını açtığınızda üç üretim iş emrinin, iki siparişin ve iki müşterinin aynı malzemeyi beklediğini görürsünüz. Ekin Bayi’nin kesim ve montaj işleri aynı siparişe bağlı. Diğer kesim işi Deniz Otelcilik için.
 
 <img src="gorseller/mrp-etki.svg" width="800" alt="Ayak profili İE-41 ve İE-42 üzerinden Ekin Bayi’ye, İE-56 üzerinden Deniz Otelcilik’e bağlanıyor. Öncelik değişirse ikinci sipariş iki gün gecikiyor.">
 
@@ -40,7 +40,7 @@ Gece çalışan hesap, reçeteyi [ERP’nin kullanılabilir stoğu ve beklenen h
 
 ### Hat durduğunda iki planı yan yana açın
 
-Salı sabahı Montaj 1 arızalandı. Planlamacı, İE-42’yi Montaj 2’ye taşıyor. Aynı gün üretimi bitirmek için ek mesai gerekiyor. Çizelgenin solunda atölyeye verilmiş plan, sağında değişikliğin etkisi var.
+Salı sabahı Montaj 1 arızalandı. Planlamacı, İE-42 numaralı üretim iş emrini Montaj 2’ye taşıyor. Aynı gün üretimi bitirmek için ek mesai gerekiyor. Çizelgenin solunda atölyeye verilmiş plan, sağında değişikliğin etkisi var.
 
 <img src="gorseller/mrp-plan.svg" width="840" alt="İş merkezi ve gün bazında iki çizelge. 22 Aralık’ta Montaj 1 arızalı. İE-42 alternatif planda Montaj 2’ye ve ek mesaiye taşınıyor.">
 
@@ -54,7 +54,7 @@ MRP’de İE-41 bir **üretim iş emridir**. Bir müşterinin ürününe müdaha
 
 ## Siparişten üretim reçetesine
 
-Tek kişilik atölyede bir reçete hazırlayıp iş emri açabilir ve **Üretildi** kaydıyla başlayabilirsiniz. İhtiyaç duydukça operasyon sırasını, iş merkezlerini, kapasiteyi, fason adımlarını ve lot veya seri takibini devreye alırsınız.
+Tek kişilik atölyede bir reçete hazırlayıp üretim iş emri açabilir ve **Üretildi** kaydıyla başlayabilirsiniz. İhtiyaç duydukça operasyon sırasını, iş merkezlerini, kapasiteyi, fason adımlarını ve lot veya seri takibini devreye alırsınız.
 
 ### “Aynı koltuk olsun, ama 210 santim ve adaçayı yeşili”
 
@@ -82,7 +82,7 @@ Kurulum doğrulayıcısı, teslim süresi tanımlanmamış ürünleri, reçetesi
 
 ## Atölyede ustanın önünde tek iş var
 
-İstasyon 04’te usta kartını okutup İE-42’yi açıyor. **Başlat** dediğinde sayaç çalışıyor. Bir süre sonra ekranda 120 sandalyenin 84’ünün tamamlandığını görüyor. İş sürerken adet ve fireyi bildiriyor. Durduğunda **Duraklat** ile nedeni kaydediyor. Son parçayı tamamladığında **Bitir** ile operasyonu kapatıyor.
+İstasyon 04’te usta kartını okutup İE-42 numaralı üretim iş emrini açıyor. **Başlat** dediğinde sayaç çalışıyor. Bir süre sonra ekranda 120 sandalyenin 84’ünün tamamlandığını görüyor. İş sürerken adet ve fireyi bildiriyor. Durduğunda **Duraklat** ile nedeni kaydediyor. Son parçayı tamamladığında **Bitir** ile operasyonu kapatıyor.
 
 <img src="gorseller/mrp-atolye.svg" width="800" alt="Montaj 2 tabletinde 84 bölü 120 sayacı ve büyük işlem düğmeleri. Bağlantı kesilince son üç bildirim cihazda bekliyor.">
 
@@ -96,11 +96,11 @@ Operasyonda **Kabul**, **Ret** veya **Yeniden işleme** sonucunu kaydedersiniz. 
 
 Planlamacı [Rebirth Hesabı](hesap.md) ile oturum açar. Hesabı olmayan usta [Yönetim Merkezi’ndeki](yonetim.md) organizasyon kaydıyla, paylaşılan istasyonda kart veya PIN kullanarak bildirim yapar. Biyometrik giriş kullanılmaz. Her işlemde kişi ve cihaz ayrı kaydedilir. Cihazın tanınması kişiye yetki vermez.
 
-Süre ve fireyi varsayılan olarak iş emri ve operasyon üzerinden incelersiniz. Kişi bazlı raporları yalnızca ilgili role sahip çalışanlar açabilir.
+Süre ve fireyi varsayılan olarak üretim iş emri ve operasyon üzerinden incelersiniz. Kişi bazlı raporları yalnızca ilgili role sahip çalışanlar açabilir.
 
 ### Boyaya 100 gövde gitti. İkisi nerede?
 
-Fason boya, iş emrindeki bir operasyondur. B-17 partisinde ERP’nin gidiş irsaliyesi 100 gövde gösteriyor. Dönüşte 98 adet teslim alınmış. İki gövdenin başına ne geldiği henüz bilinmiyor.
+Fason boya, üretim iş emrindeki bir operasyondur. B-17 partisinde ERP’nin gidiş irsaliyesi 100 gövde gösteriyor. Dönüşte 98 adet teslim alınmış. İki gövdenin başına ne geldiği henüz bilinmiyor.
 
 <img src="gorseller/mrp-fason.svg" width="800" alt="Antalya tesisinden fasoncuya 100 gövde gönderildi, 98 gövde geri geldi. İki adet için inceleme görevi açıldı.">
 
@@ -114,7 +114,7 @@ Fason boya, iş emrindeki bir operasyondur. B-17 partisinde ERP’nin gidiş irs
 
 <img src="gorseller/mrp-maliyet.svg" width="800" alt="Birim maliyetin malzeme, işçilik ve genel üretim gideri payları karşılaştırılıyor. Profil kesimindeki 6 metre firenin 2 metresi şirket sınırını aşıyor.">
 
-Genel üretim giderlerini şirketin seçtiği dağıtım anahtarına göre paylaştırırsınız. Örnekte iş emrinin profil kesiminde şirketin normal kabul ettiği fire 4 metre. Gerçekleşen 6 metrenin sınırı aşan 2 metresi anormal fire olarak onaya gider.
+Genel üretim giderlerini şirketin seçtiği dağıtım anahtarına göre paylaştırırsınız. Örnekte üretim iş emrinin profil kesiminde şirketin normal kabul ettiği fire 4 metre. Gerçekleşen 6 metrenin sınırı aşan 2 metresi anormal fire olarak onaya gider.
 
 **Maliyet ayrı yetki ister.** Operatörün adet bildirmesi veya planlamacının çizelgeyi değiştirmesi maliyet kartını açmaz. Yetkisi olmayan kullanıcıya yapay zekâ da kârlılık yorumu göstermez. MRP maliyet unsurlarını sağlar. Resmî stok değerlemesi ve muhasebe kaydı ERP’de yapılır.
 
@@ -122,7 +122,7 @@ Genel üretim giderlerini şirketin seçtiği dağıtım anahtarına göre payla
 
 ## Rafta 100 ayak var. Neden 10 tane eksik?
 
-Antalya tesisinde iki şirketin stoklarını görmeye yetkiliyseniz 100 sandalye ayağının kime ait olduğunu da görürsünüz. Mobilya A.Ş.’nin 90 ayak isteyen İE-77 iş emri yalnız kendi şirketinin 80 ayağını kullanabilir.
+Antalya tesisinde iki şirketin stoklarını görmeye yetkiliyseniz 100 sandalye ayağının kime ait olduğunu da görürsünüz. Mobilya A.Ş.’nin 90 ayak isteyen İE-77 üretim iş emri yalnız kendi şirketinin 80 ayağını kullanabilir.
 
 <img src="gorseller/mrp-sirket.svg" width="800" alt="Aynı tesisteki 100 ayağın 80’i Mobilya A.Ş.’ye, 20’si Tasarım A.Ş.’ye ait. Mobilya A.Ş. için 10 adet açık kalıyor.">
 
@@ -135,7 +135,7 @@ Tasarım A.Ş.’nin 20 ayağı diğer şirket adına rezerve edilemez veya tük
 | Reçete, rota, üretim iş emri, plan, teslim tarihi provası ve maliyet | Var | Var | Var |
 | Atölye bildirimi | Yerel ağda, kopmada kuyruk | Yerel ağda, kopmada kuyruk | Yerel ağda, kopmada kuyruk |
 | Fason irsaliyesi | ERP’nin e-belge bağlantısı | ERP’nin profile uygun e-belge yolu | ERP’nin profile uygun e-belge yolu |
-| Bayiye veya fasoncuya dış ileti | İletişim Merkezi, insan onayıyla | Profil ve kurum izin veriyorsa insan onayıyla | Yok |
+| Bayiye veya fasoncuya dış ileti | İletişim Merkezi, insan onayıyla | Yok | Yok |
 | Yapay zekâ | İzinli model | Yerel model varsa | Yerel model varsa |
 
 Mevcut ERP’nizle çalışıyorsanız [Entegrasyon Merkezi](entegrasyon.md) dış verileri Rebirth modeline eşler. MRP planlama ve atölye işlemlerinde Rebirth ERP’nin ticari çekirdeğini kullanır.
