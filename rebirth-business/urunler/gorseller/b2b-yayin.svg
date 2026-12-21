@@ -22,7 +22,7 @@
 <text x="333.5" y="307" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="middle">Düğüm bekleyen isteği çeker</text>
 <circle cx="105" cy="316" r="5" fill="#7fe3c3" stroke="none" stroke-width="1"/>
 <path d="M105 316H562l-7 -6m7 6l-7 6" fill="none" stroke="#7fe3c3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<text x="333.5" y="350" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="middle">ERP sonucunu yayımlar</text>
+<text x="333.5" y="350" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="middle">Sipariş sonucunu yayımlar</text>
 <circle cx="105" cy="359" r="5" fill="#7fe3c3" stroke="none" stroke-width="1"/>
 <path d="M105 359H562l-7 -6m7 6l-7 6" fill="none" stroke="#7fe3c3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
 <text x="676.5" y="393" font-size="15" font-weight="700" fill="#90c5ff" text-anchor="middle">Sipariş durumu</text>

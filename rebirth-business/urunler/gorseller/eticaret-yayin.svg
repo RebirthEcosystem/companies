@@ -27,7 +27,7 @@
 <text x="283.5" y="348" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="middle">Düğüm siparişi çeker</text>
 <circle cx="128" cy="412" r="4" fill="#7fe3c3" stroke="none" stroke-width="1"/>
 <path d="M128 412H439l-7 -6m7 6l-7 6" fill="none" stroke="#7fe3c3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<text x="283.5" y="400" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="middle">ERP durumunu yayımlar</text>
+<text x="283.5" y="400" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="middle">Sipariş durumunu yayımlar</text>
 <rect x="623" y="323" width="235" height="81" fill="#392e47" rx="10" stroke="none"/>
 <text x="740" y="354" font-size="16" font-weight="700" fill="#d0afff" text-anchor="middle">Kart bilgisi yalnız</text>
 <text x="740" y="380" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="middle">bu sayfaya girilir.</text>

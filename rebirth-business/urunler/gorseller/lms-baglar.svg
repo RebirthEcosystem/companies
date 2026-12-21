@@ -16,17 +16,17 @@
 <path d="M427 206H462V186H494" fill="none" stroke="#3b404b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 6"/>
 <circle cx="494" cy="186" r="5" fill="#90c5ff" stroke="none" stroke-width="1"/>
 <text x="510" y="192" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="start">HR</text>
-<text x="614" y="192" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Çalışan olayları</text>
+<text x="662" y="192" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Çalışan olayları</text>
 <path d="M427 206H462V252H494" fill="none" stroke="#3b404b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 6"/>
 <circle cx="494" cy="252" r="5" fill="#90c5ff" stroke="none" stroke-width="1"/>
-<text x="510" y="258" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="start">ERP</text>
-<text x="614" y="258" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Ürün ve sipariş</text>
+<text x="510" y="258" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="start">Ticari Çekirdek</text>
+<text x="662" y="258" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Ürün ve sipariş</text>
 <path d="M427 206H462V318H494" fill="none" stroke="#3b404b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 6"/>
 <circle cx="494" cy="318" r="5" fill="#90c5ff" stroke="none" stroke-width="1"/>
 <text x="510" y="324" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="start">CMS</text>
-<text x="614" y="324" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Tanıtım sayfası</text>
+<text x="662" y="324" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Tanıtım sayfası</text>
 <path d="M427 206H462V384H494" fill="none" stroke="#3b404b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 6"/>
 <circle cx="494" cy="384" r="5" fill="#90c5ff" stroke="none" stroke-width="1"/>
 <text x="510" y="390" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="start">Destek</text>
-<text x="614" y="390" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Konu önerileri</text>
+<text x="662" y="390" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Konu önerileri</text>
 </svg>
