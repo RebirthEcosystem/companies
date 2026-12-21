@@ -118,6 +118,19 @@ Servis iş emri tamamlandığında talep kendiliğinden kapanmaz. Saha çalışm
 
 Bu altı talebin geliş ve atama saatlerini inceleyin. Gecikmeler aynı vardiyada yoğunlaşıyorsa o saatlerde ikinci bir temsilci görevlendirin. Sonraki dönemde aynı kanalın sonuçlarını karşılaştırarak değişikliğin etkisini ölçün.
 
+<a id="baglanti"></a>
+
+## Bağlantı profiline göre
+
+| Kanal | Bağlı | Kısıtlı | Kapalı ağ |
+|---|---|---|---|
+| E-posta, mesajlaşma, canlı sohbet | Kullanılabilir | Yok; dış kanal çalışmaz | Yok |
+| Çalışanların iç talepleri, ERP ve diğer uygulamalardan açılan talepler | Kullanılabilir | Kullanılabilir | Yerel ağda |
+| Müşteriye yanıt bildirimi | İletişim Merkezi | Gönderilmez | Gönderilmez |
+| Yapay zekâ önerileri | İzinli model | Yerel model varsa | Yerel model varsa |
+
+Kısıtlı profilin genel kuralı [README](../README.md#veri-yeri)’dedir.
+
 ## Talebi açan kişi
 
 [Kişi ve Kuruluş Hizmeti](../platform/kisi-ve-kurulus.md) ile talebi açan kişiyi kuruluşuna bağlarsınız. Ortak bir telefon numarası müşteri kimliğini doğrulamaz. [AI Contacts](ai-contacts.md) kartından bir talebi açtığınızda Destek Masası ilgili şirketteki yetkinizi yeniden denetler.

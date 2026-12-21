@@ -69,8 +69,23 @@ Mevcut ERP’nizi kullanmaya devam edebilirsiniz. [Entegrasyon Merkezi](urunler/
 | Profil | Bağlantı sınırı |
 |---|---|
 | Bağlı | Yetkili entegrasyonlar ve çevrimiçi hizmetler kullanılabilir. |
-| Kısıtlı | Genel kural lisans ve güncellemedir. Müşterinin açtığı kanal yayını bağlantısı özel bir istisnadır. Bu istisna sipariş veya stok çekme ve uzaktan işletim yetkisi vermez. |
+| Kısıtlı | Yalnız üç akış vardır: lisans, güncelleme ve müşterinin açtığı **herkese açık yayın noktası yayını**. Gelen başvuru, form, sipariş veya stok çekme, dış ileti, dış yapay zekâ modeli ve uzaktan işletim yoktur. Bu profil kurumun dijital satış yapmadığı durum içindir. |
 | Kapalı ağ | Yerel hesapla çalışılır. Lisans ve güncelleme çevrimdışı taşınır. |
+
+Bu liste bütün ürünler için tek kaynaktır; ürün sayfalarındaki profil tabloları buna bağlıdır. Nokta türlerine göre ayrıntı [Satış ve Yayın Noktaları](platform/satis-ve-yayin-noktalari.md#profil)’nda.
+
+<a id="veri-yeri"></a>
+
+**Hangi veri nerede durur?**
+
+| Nerede? | Örnekler |
+|---|---|
+| Müşteri düğümü | Cari, ürün, stok, sipariş, fatura, çalışan, destek talebi, kurumsal dosya ve bütün kurumsal kayıtlar |
+| Yayın ortamında geçici | Sitedeki sepet ve ödeme adımı, satış kotası, bayi siparişi, başvuru ve dış katılımcı yanıtı; düğüm çekene kadar şifreli bekler |
+| Yayın ortamında kalıcı | Yayımlanan vitrin, sayfa ve ders sürümleri; pazar üyeliği ve ilanları |
+| Bulut uygulaması | Kişisel AI Mail, AI Contacts, AI Identity kasası ve kişisel AI Drive alanı |
+
+Yayın ortamında bekleyen kişisel veri sınırlı süre tutulur. Düğüm süre içinde çekmezse başvuru reddedilir, kişiye bildirilir ve veri silinir. Ödeme veya ticari yükümlülük doğuran işlem ise reddedilmez, inceleme ve mutabakata gider. Sonucu belirsiz işlem sessizce silinmez. Yayın ortamında, harici ERP’den gelen ya da çevrimdışı cihazda görünen bilgi son güncellenme zamanıyla gösterilir.
 
 ## Katmanları tek tek incele
 

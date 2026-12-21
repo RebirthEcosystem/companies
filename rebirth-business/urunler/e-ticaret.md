@@ -141,7 +141,7 @@ Müşteri ödeme kuruluşunun güvenli sayfasına geçer. **Kart bilgisi Rebirth
 | Profil | Müşteri ne görür? | Sipariş ve ödeme |
 |---|---|---|
 | Bağlı | İşletmenin onayladığı çevrimiçi mağaza | Canlı satış yapılır. |
-| Kısıtlı | Vitrin ve izin verilen iletişim ya da teklif yönlendirmesi | Canlı satış kapalıdır. Ödeme alınmaz. |
+| Kısıtlı | Yalnız vitrin yayını; form ve teklif başvurusu alınmaz | Canlı satış kapalıdır. Ödeme alınmaz. |
 | Kapalı ağ | Dosyayla taşınabilen statik vitrin | Canlı satış kapalıdır. Ödeme alınmaz. |
 
 Ürün, satış belgesi, fatura ve e-Arşiv kayıtları [ERP’de](erp.md) kalır. Siteyi satışa açarken bağlantı profili uygun değilse nedenini görürsünüz. Harici ERP kullanıyorsanız [Entegrasyon Merkezi](entegrasyon.md) üzerinden Ticari Çekirdek’e bağlarsınız. Her alanın kaynağını ayrı belirlersiniz. Fatura, e-Arşiv ve stok düşümü varsayılan olarak harici ERP’de yapılır; bağlantıyı kurarken belge türü bazında başka bir seçim yapabilirsiniz. Aktarım yapılsa da müşterinin sipariş numarası değişmez.

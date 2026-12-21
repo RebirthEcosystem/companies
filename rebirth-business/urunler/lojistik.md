@@ -131,7 +131,7 @@ Koli ve sefer kayıtlarını yerel ağda yönetebilir, saha kayıtlarını içer
 | Etiket ve takip | İzinli taşıyıcı bağlantısıyla canlı | Taşıyıcının kendi panelinden veya dosyadan aktarım | Dışarıda hazırlanan dosyanın yerel aktarımı |
 | Teklif karşılaştırma | Canlı teklif | Yerel tarife | Yerel tarife |
 | Koli, sefer, teslim kanıtı ve mutabakat | Kullanılabilir | Kullanılabilir | Yerel ağda kullanılabilir |
-| Takip mesajı | İletişim Merkezi | Profilin ve kurumun izin verdiği kanal varsa | Yalnızca yerel ağ |
+| Takip mesajı | İletişim Merkezi | Gönderilmez; taşıyıcının kendi takibi kullanılır | Yalnızca yerel ağ |
 | Yapay zekâ | İzinli model | Yerel model varsa | Yerel model varsa |
 
 

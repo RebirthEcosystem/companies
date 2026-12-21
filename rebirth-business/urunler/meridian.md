@@ -96,6 +96,15 @@ Onayladığınız kararı [WORK](work.md) planına aktarın. Plan kararın o gü
 
 [AI Contacts](ai-contacts.md) kartındaki bir proje ilişkisini sayfanıza canlı referansla bağlayabilirsiniz. Her okuyucu kendi erişim kapsamındaki güncel bilgiyi görür. Örneğin RIV7 teslimat sayfasına Ahmet Demir’in tedarikçi ilişkisini bağlarsınız. Kişisel notlarınız ve KontrolSoft müşteri görüşmeleri bu bağlantıyla sayfaya veya özetine girmez.
 
+
+## Bağlantı profiline göre
+
+| İşlem | Bağlı | Kısıtlı | Kapalı ağ |
+|---|---|---|---|
+| Sayfa, karar ve canlı referans | Kullanılabilir | Kullanılabilir | Yerel ağda |
+| Ajanlarla analiz | İzinli model | Yerel model varsa | Yerel model varsa |
+| Dış kaynak bağlantısı | Yetkili entegrasyonla | Yok | Yok |
+
 ---
 
 [Rebirth Business](../README.md) · [ERP](erp.md) · [Drive](ai-drive.md) · [WORK](work.md)

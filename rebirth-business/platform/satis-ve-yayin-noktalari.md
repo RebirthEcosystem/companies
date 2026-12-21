@@ -28,6 +28,23 @@ Bir pazaryerinde “Mobilya Mağazası” ürünün sergilendiği yerdir. Bu ma�
 
 SMS veya e-posta [iletişim kanalıdır](../urunler/iletisim.md). Mağazaya gelen bir mesaj [Destek Masası](../urunler/destek-masasi.md) için talebin kaynağıdır. Bir mağazanın yayın izni, mesaj gönderme ya da destek kaydı okuma izni sağlamaz.
 
+<a id="profil"></a>
+
+## Hangi nokta hangi profilde açılır?
+
+| Nokta | Bağlı | Kısıtlı | Kapalı ağ |
+|---|---|---|---|
+| CMS sitesi | Yayın ve formlar | Yalnız yayın; form ve başvuru alınmaz | Dosyayla taşınan statik yayın |
+| E-Ticaret vitrini | Canlı satış | Yalnız vitrin; sipariş, ödeme ve teklif başvurusu yok | Dosyayla taşınan statik vitrin |
+| B2B portalı | Sipariş ve ekstre | Kapalı | Yerel ağda |
+| LMS akademisi | Dış katılımcılara açık | Dış katılımcılara kapalı | Dış katılımcılara kapalı |
+| C2C Pazaryeri | Açık | Kapalı | Kapalı |
+| WORK dış katılımcı görünümü | Açık | Kapalı | Kapalı |
+| Pazaryeri mağazası | Entegrasyonla | Kapalı | Kapalı |
+| POS satış noktası | Açık | Açık | Açık |
+
+Kısıtlı profilin genel listesi [README](../README.md#veri-yeri)’dedir. Yayın ortamında ya da dışarıdan gelen bilgi son güncellenme zamanıyla görünür.
+
 ## Bir atama, iki ekran
 
 M2 sandalyeyi pazaryerindeki A mağazasına atar, B mağazasını kapsam dışında bırakırsınız. [ERP](../urunler/erp.md) Ürün Kartı’nda **Yayına Hazırlık** ile yaptığınız seçim [Rebirth Orbit](../urunler/orbit.md) **Yayın Matrisi**’nde de görünür. İki ekran aynı ürün–nokta kaydını düzenler. Dışarıdan alınan ürünler dahil, hazırlığı Ticari Çekirdek hesaplar. Her ürün–nokta eşleşmesinin tek bir hazırlık sonucu vardır. Atama tek başına ürünü yayımlamaz.

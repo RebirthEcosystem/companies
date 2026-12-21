@@ -140,11 +140,23 @@ Dağıtım merkezindeki 100 sandalyenin 80’i Mobilya A.Ş.’ye, 20’si Tasar
 
 ## Mağazanın düğümle bağlantısı kesilirse
 
-Nakit satışa ve kart cihazının kendi kanalıyla onayladığı ödemelere devam edebilirsiniz. Bağlantı geri gelene kadar fişli ve fişsiz iade, puan harcama ve mağaza kredisi kullanımı durur.
+Nakit satışa ve kart cihazının kendi kanalıyla onayladığı ödemelere devam edebilirsiniz. Bağlantı geri gelene kadar fişli ve fişsiz iade, puan harcama ve mağaza kredisi kullanımı durur. Çevrimdışı satışta kazanılan puan, bağlantı dönünce müşterinin hesabına işlenir.
 
-<img src="gorseller/pos-baglanti.svg" width="800" alt="Düğümle bağlantı kesildiğinde nakit ve cihaz onaylı kart satışı açık kalır. Üç satış eşitleme beklediği için vardiya kapatılamaz.">
+Düğüme ulaşılamaması internetin olmadığı anlamına gelmez. Satışın kaydı, mali belgenin düzenlenmesi ve belgenin müşteriye iletilmesi ayrı adımlardır:
 
-Bağlantı dönünce her satış kendi numarasıyla bir kez eşitlenir. Numara çakışmaz. Eşitlenmemiş satış varken vardiya kapanmaz.
+| Belge yolu | Kesinti sırasında |
+|---|---|
+| Mali cihaz belgesi | Cihaz belgeyi kendi kanalıyla düzenler, satış tamamlanır. |
+| Düğümden geçen e-belge | Satış **Kaydedildi · Belge bekliyor** olur, belge kuyruğa girer. Müşteriye verilen kâğıt mali belge olmadığını söyler. Belge numarası çevrimdışı harcanmaz; satış yerel kimlikle tutulur, numara bağlantı dönünce verilir. |
+| Belge yolu yok | O satış türü kapanır, kasiyer nedenini görür. |
+
+Kuyruk [ülke paketindeki](../platform/yerellestirme.md) süreye göre uyarı ve inceleme üretir. Kalan süre güvenli eşiğin altındaysa e-belge gerektiren satış baştan engellenir. Kapalı ağda e-belge gerektiren satış türü kurulumda açılmaz.
+
+<img src="gorseller/pos-baglanti.svg" width="800" alt="Düğümle bağlantı kesildiğinde nakit ve cihaz onaylı kart satışı açık kalır. Üç satış eşitleme bekliyor; vardiya kapanabilir, finansal mutabakat açık kalır.">
+
+Bağlantı dönünce her satış kendi yerel kimliğiyle bir kez eşitlenir. Numara çakışmaz.
+
+**Vardiya kesinti yüzünden kilitlenmez.** Üç durum ayrıdır: kasa sayımı, vardiyanın operasyonel kapanışı ve finansal mutabakatın kesinleşmesi. Kasa sayımı ve mali cihaz gün sonu yapılır, vardiya kapanır. Bekleyen belge ve eşitleme yalnız finansal mutabakatı açık tutar. Belge kuyruğunun sorumluluğu sonraki vardiyaya ve müdürün [İşlerim](../platform/islerim.md)’ine kayıtlı olarak devredilir.
 
 ### Kapalı ağdaki mağazada iade alabilir miyim?
 

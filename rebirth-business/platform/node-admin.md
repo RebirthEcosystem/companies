@@ -14,7 +14,7 @@ Kurulum sihirbazı düğümü etkinleştirirken lisansınızı, bağlantı profi
 
 <img src="gorseller/node-kurulum.svg" width="760" alt="Mobilya A.Ş. kurulum özeti. Bağlı profil, kararlı sürüm kanalı ve gece yedeği seçili. İki isteğe bağlı paylaşım da kapalı.">
 
-**Kısıtlı profilde** lisans ve güncelleme trafiği ile müşterinin açtığı [kanal yayını](../urunler/orbit.md) istisnası bulunur. Merkez Paneli’nden uzaktan işletim, dış sağlık izlemesi ve sipariş veya stok çekme kapalıdır. Kapalı ağda lisans çevrimdışı etkinleştirilir, imzalı güncelleme elle yüklenir.
+**Kısıtlı profilde** lisans ve güncelleme trafiği ile müşterinin açtığı [herkese açık yayın noktası yayını](../README.md#veri-yeri) bulunur. Merkez Paneli’nden uzaktan işletim, dış sağlık izlemesi ve sipariş veya stok çekme kapalıdır. Kapalı ağda lisans çevrimdışı etkinleştirilir, imzalı güncelleme elle yüklenir.
 
 ## İşletim iznini siz verirsiniz
 
