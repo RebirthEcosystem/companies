@@ -127,7 +127,7 @@ Dış katılımcı [Rebirth Hesabı](hesap.md) ile kuruluşu adına, [dış tara
 
 **Evet.** LMS ortak Rebirth altyapısında çalışır. ERP’nin ticari modülleri, HR ve CMS gerekmez. Örneğin tek şubeli bir işletme çalışan eğitimlerini organizasyon kaydıyla yönetebilir, yüz yüze oturum açabilir ve belgelerini saklayabilir.
 
-<img src="gorseller/lms-baglar.svg" width="800" alt="LMS ortak organizasyon, kişi, dosya, çıktı ve erişim hizmetlerini kullanıyor. HR, ERP, CMS ve Destek Masası isteğe bağlı bağlantılar sağlıyor.">
+<img src="gorseller/lms-baglar.svg" width="800" alt="LMS ortak organizasyon, kişi, dosya, çıktı ve erişim hizmetlerini kullanıyor. HR, Ticari Çekirdek, CMS ve Destek Masası isteğe bağlı bağlantılar sağlıyor.">
 
 Yönetim, kaynak sürümleri, kitle kuralları, kanıtlar ve belgeler müşteri düğümündedir. Dış akademi ve belge doğrulama sayfası Rebirth’ün yayın ortamında çalışır. Düğüm seçilen ders sürümünü yayımlar ve sınav denemelerine ait olayları kendisi çeker. Düğüme dışarıdan bağlantı açılmaz.
 

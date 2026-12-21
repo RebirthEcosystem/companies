@@ -109,7 +109,7 @@ Bayi kendi çalışanlarına sipariş verme, onaylama ve ekstre görme rollerini
 <a id="yayin"></a>
 ## Bayilerim internetten sipariş verirken hangi bilgilerim dışarı çıkar?
 
-<img src="gorseller/b2b-yayin.svg" width="800" alt="Bağlı profilde düğüm imzalı paketi yayımlar. Bayi siparişi yayın ortamına bırakır. Düğüm isteği kendisi çeker ve ERP sonucunu geri yayımlar.">
+<img src="gorseller/b2b-yayin.svg" width="800" alt="Bağlı profilde düğüm imzalı paketi yayımlar. Bayi siparişi yayın ortamına bırakır. Düğüm isteği kendisi çeker ve sipariş sonucunu geri yayımlar.">
 
 Bağlı profilde portal Rebirth’ün yayın ortamında çalışır. Dışarıdan düğüme bağlantı açılmaz. Satıcı hangi alanların yayımlanacağını seçer. Düğüm bayiye özel net fiyatı, uygunluğu, sipariş durumunu ve cari özetini bu seçimle sınırlı, imzalı ve sürümlü bir paketle gönderir. Maliyet, kârlılık ve başka bayilerin bilgileri pakete girmez.
 
