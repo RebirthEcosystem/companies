@@ -8,6 +8,8 @@ Rebirth Store’da işletmeniz için yazılım satın alır, kullandığınız u
 
 <img src="gorseller/store-kesfet.svg" width="560" alt="Rebirth Store’da uygulamalar, sağlayıcı bağlantıları, lisanslar ve ek hizmetler">
 
+Rebirth uygulamalarını ve üçüncü taraf uygulamalarını Store’da keşfedersiniz. Kendi markanız altında alıcılarla satıcıları buluşturmak için [Rebirth C2C Pazaryeri](c2c.md) kullanırsınız.
+
 ## Mağazada gezinme
 
 **Keşfet** bölümünde uygulama, eklenti veya hizmet arayın. Bir ürünün ne işe yaradığını, hangi uygulamayla çalıştığını ve nasıl ücretlendirildiğini inceleyin.

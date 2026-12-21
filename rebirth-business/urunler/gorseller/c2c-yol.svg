@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="330" viewBox="0 0 880 330" role="img" font-family="DejaVu Sans, sans-serif"><title>Bu pazarda neyi yönetiyorsunuz?</title>
+<rect x="0" y="0" width="880" height="330" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">M2   /   İKİ ROL</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Mobilya A.Ş.    ·    İkinci el</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Bu pazarda neyi yönetiyorsunuz?</text>
+<rect x="334" y="111" width="212" height="180" fill="#eed8b6" rx="10" stroke="none"/>
+<g transform="translate(387 121) scale(0.8)">
+<ellipse cx="61" cy="152" rx="62" ry="12" fill="#193331" opacity=".2"/>
+<path d="M22 82L13 146M94 77L100 135M45 72L44 126M71 95L74 155" fill="none" stroke="#724127" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M20 85L9 9M86 75L75 3" fill="none" stroke="#97603e" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M2 9Q40 -4 82 2L86 35Q48 31 7 45Z" fill="#d69459" stroke="#8c5432" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M7 17Q43 6 74 10M16 32Q42 23 64 25" fill="none" stroke="#b97746" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M15 77L87 65L118 84V92L52 106L14 87Z" fill="#935832" stroke="#7b462b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M14 77L87 63L118 83L52 97Z" fill="#efb171" stroke="#965329" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+</g>
+<text x="440" y="276" font-size="16" font-weight="700" fill="#3c3021" text-anchor="middle">M2 ürün kartı</text>
+<text x="26" y="139" font-size="15" font-weight="700" fill="#90c5ff" text-anchor="start">SATICI</text>
+<text x="26" y="177" font-size="25" font-weight="700" fill="#fafbfd" text-anchor="start">Orbit</text>
+<text x="26" y="215" font-size="17" font-weight="400" fill="#b8bfcc" text-anchor="start">Mağazam</text>
+<text x="26" y="245" font-size="17" font-weight="400" fill="#b8bfcc" text-anchor="start">Fiyatım ve stoğum</text>
+<text x="26" y="275" font-size="17" font-weight="400" fill="#b8bfcc" text-anchor="start">Yayınladığım ilanlar</text>
+<text x="607" y="139" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">OPERATÖR</text>
+<text x="607" y="177" font-size="25" font-weight="700" fill="#fafbfd" text-anchor="start">C2C Pazaryeri</text>
+<text x="607" y="215" font-size="17" font-weight="400" fill="#b8bfcc" text-anchor="start">Kategori ağacım</text>
+<text x="607" y="245" font-size="17" font-weight="400" fill="#b8bfcc" text-anchor="start">Satıcı kabul kurallarım</text>
+<text x="607" y="275" font-size="17" font-weight="400" fill="#b8bfcc" text-anchor="start">Ücret ve itiraz politikam</text>
+<path d="M322 195H262l7 -6m-7 6l7 6" fill="none" stroke="#90c5ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M558 195H594l-7 -6m7 6l-7 6" fill="none" stroke="#7fe3c3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+</svg>

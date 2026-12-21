@@ -7,6 +7,8 @@ Rebirth Orbit ile mağaza, toptan satış, e-ticaret sitesi, kurumsal web sitesi
 
 Mobilya A.Ş. aynı sandalyeyi web sitesinde fiyat göstermeden sergiliyor, bayilerine kolilerle, Antalya mağazasında tek tek satıyor. İki pazaryeri mağazasından yalnızca birinde satışa açıyor. Ürün kartı bütün bu kullanımlarda aynı kalıyor.
 
+**Pazarda hangi taraftasınız?** Başka bir işletmenin [Rebirth C2C Pazaryeri](c2c.md) üzerinden satış yapıyorsanız kendi ürün kartınızı Orbit ile o pazara yayımlarsınız. Pazarın kategori ağacını, ilan kurallarını ve itirazları ise pazarı işleten şirket yönetir.
+
 *Görsellerdeki işletme, işlem ve tutarlar temsilidir.*
 
 ## Kontrol Merkezi

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="374" viewBox="0 0 880 374" role="img" font-family="DejaVu Sans, sans-serif"><title>İki hesap, aynı satış fiyatı</title>
+<rect x="0" y="0" width="880" height="374" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">M2   /   ÜCRET POLİTİKASI   /   ÖRNEK</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Mobilya A.Ş.    ·    İkinci el</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">İki hesap, aynı satış fiyatı</text>
+<rect x="26" y="111" width="402" height="231" fill="#d7eaff" rx="7" stroke="none"/>
+<text x="47" y="147" font-size="21" font-weight="700" fill="#191b21" text-anchor="start">Alıcı</text>
+<text x="47" y="182" font-size="17" font-weight="400" fill="#191b21" text-anchor="start">Takım</text>
+<text x="406" y="182" font-size="17" font-weight="700" fill="#191b21" text-anchor="end">12.000 TL</text>
+<text x="47" y="212" font-size="17" font-weight="400" fill="#191b21" text-anchor="start">Koruma  ·  %2</text>
+<text x="406" y="212" font-size="17" font-weight="700" fill="#191b21" text-anchor="end">+ 240 TL</text>
+<text x="47" y="242" font-size="17" font-weight="400" fill="#191b21" text-anchor="start">Kargo</text>
+<text x="406" y="242" font-size="17" font-weight="700" fill="#191b21" text-anchor="end">+ 300 TL</text>
+<path d="M46 264h362" fill="none" stroke="#637572" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 6"/>
+<text x="47" y="313" font-size="19" font-weight="700" fill="#191b21" text-anchor="start">Öder</text>
+<text x="406" y="313" font-size="30" font-weight="700" fill="#191b21" text-anchor="end">12.540 TL</text>
+<rect x="450" y="111" width="402" height="231" fill="#c9f3de" rx="7" stroke="none"/>
+<text x="471" y="147" font-size="21" font-weight="700" fill="#191b21" text-anchor="start">Deniz</text>
+<text x="471" y="182" font-size="17" font-weight="400" fill="#191b21" text-anchor="start">Takım</text>
+<text x="830" y="182" font-size="17" font-weight="700" fill="#191b21" text-anchor="end">12.000 TL</text>
+<text x="471" y="212" font-size="17" font-weight="400" fill="#191b21" text-anchor="start">Komisyon  ·  %8</text>
+<text x="830" y="212" font-size="17" font-weight="700" fill="#191b21" text-anchor="end">− 960 TL</text>
+<path d="M470 264h362" fill="none" stroke="#637572" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 6"/>
+<text x="471" y="313" font-size="19" font-weight="700" fill="#191b21" text-anchor="start">Alır</text>
+<text x="830" y="313" font-size="30" font-weight="700" fill="#191b21" text-anchor="end">11.040 TL</text>
+</svg>

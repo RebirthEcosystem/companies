@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="371" viewBox="0 0 880 371" role="img" font-family="DejaVu Sans, sans-serif"><title>Konuşma size özel kalır</title>
+<rect x="0" y="0" width="880" height="371" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">M2   /   ALICININ EKRANI</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Mobilya A.Ş.    ·    İkinci el</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Konuşma size özel kalır</text>
+<rect x="26" y="109" width="540" height="56" fill="#323641" rx="21" stroke="none"/>
+<text x="49" y="144" font-size="19" font-weight="400" fill="#fafbfd" text-anchor="start">Havale yaparsan biraz daha indirim yaparım.</text>
+<rect x="161" y="185" width="692" height="105" fill="#382e24" rx="15" stroke="none"/>
+<path d="M185 251L205 210L225 251Z" fill="none" stroke="#ffd183" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="205" y="244" font-size="23" font-weight="700" fill="#ffd183" text-anchor="middle">!</text>
+<text x="245" y="224" font-size="18" font-weight="700" fill="#ffd183" text-anchor="start">Pazar dışı ödeme teklifi</text>
+<text x="245" y="250" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Pazar dışındaki ödemeyi bu işlemden takip edemezsiniz.</text>
+<text x="26" y="335" font-size="17" font-weight="400" fill="#b8bfcc" text-anchor="start">Bu uyarıyı yalnız siz görüyorsunuz.</text>
+<rect x="575" y="309" width="250" height="40" fill="#7fe3c3" rx="8" stroke="none"/>
+<text x="592" y="335" font-size="16" font-weight="700" fill="#191b21" text-anchor="start">Pazardaki ödemeye dön</text>
+</svg>

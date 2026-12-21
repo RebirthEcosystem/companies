@@ -8,6 +8,8 @@ Kişi ve Kuruluş Hizmeti, Rebirth uygulamalarının aynı kişi ve kuruluşla i
 
 <img src="gorseller/contacts-ortak-kisi.svg" width="800" alt="Selin Akın ortak kişi bağlantısıyla ERP’de teklif alıcısı, CRM’de karar veren ve Destek Masası’nda talep sahibi.">
 
+[C2C Pazaryeri’nde](../urunler/c2c.md) bireysel üyelik pazarda kalır. Operatör üyeye bir hizmet faturası kesecekse kişi ortak kayda bağlanır. Kurumsal satıcının kuruluş bilgisi burada, ticari hesabı ERP’de tutulur.
+
 ## Kişiyi bir kez tanıyın, görevini tarihiyle saklayın
 
 | Bilgi | Örnek | Ne değişebilir? |

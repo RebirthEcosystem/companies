@@ -12,6 +12,8 @@ Rebirth E-Ticaret, kendi markanızla açtığınız çevrimiçi mağazadır. Mü
 
 *Şirketler, ürünler, tutarlar ve tarihler örnektir. Fiyat değişikliği, indirim ve parçalı teslim senaryoları ayrı alışverişleri gösterir.*
 
+Mobilya A.Ş. yeni sandalyeyi kendi mağazasında sattığında sipariş kendi ERP’sine girer. Müşterisi aynı sandalyeyi markanın [C2C Pazaryeri’nde](c2c.md) başka bir üyeye sattığında Mobilya A.Ş. pazarı işletir. Bu kez şirket kendi komisyonunu ve hizmet ücretlerini kaydeder.
+
 <a id="vitrin"></a>
 
 ## Vitrinimden satışa nasıl geçerim?

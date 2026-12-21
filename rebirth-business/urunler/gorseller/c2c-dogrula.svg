@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="373" viewBox="0 0 880 373" role="img" font-family="DejaVu Sans, sans-serif"><title>Bir işaret neyi kanıtlar?</title>
+<rect x="0" y="0" width="880" height="373" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">M2   /   DOĞRULAMA</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Mobilya A.Ş.    ·    İkinci el</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Bir işaret neyi kanıtlar?</text>
+<circle cx="49" cy="127" r="15" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<path d="M42 127l5 5 9 -11" fill="none" stroke="#191b21" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="83" y="133" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="start">Satıcı</text>
+<text x="244" y="133" font-size="17" font-weight="400" fill="#90c5ff" text-anchor="start">Kimlik doğrulaması</text>
+<text x="498" y="133" font-size="17" font-weight="400" fill="#fafbfd" text-anchor="start">Deniz’in kimliği doğrulandı.</text>
+<path d="M26 159H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="49" cy="193" r="15" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<path d="M42 193l5 5 9 -11" fill="none" stroke="#191b21" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="83" y="199" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="start">Kategori</text>
+<text x="244" y="199" font-size="17" font-weight="400" fill="#90c5ff" text-anchor="start">Ülke paketi</text>
+<text x="498" y="199" font-size="17" font-weight="400" fill="#fafbfd" text-anchor="start">İlan için gereken kontroller tamam.</text>
+<path d="M26 225H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="49" cy="259" r="15" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<path d="M42 259l5 5 9 -11" fill="none" stroke="#191b21" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="83" y="265" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="start">Ürün</text>
+<text x="244" y="265" font-size="17" font-weight="400" fill="#90c5ff" text-anchor="start">Markanın satış kaydı</text>
+<text x="498" y="265" font-size="17" font-weight="400" fill="#fafbfd" text-anchor="start">M2 bu markadan alınmış.</text>
+<path d="M26 291H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="28" y="337" font-size="18" font-weight="700" fill="#ffd183" text-anchor="start">Bugünkü durum için satıcının fotoğraflarını ve açıklamasını inceleyin.</text>
+</svg>

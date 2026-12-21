@@ -48,10 +48,9 @@ Bayi “Ödemeyi teslimattan sonra yapacağım” yazdı. [AI Mail](urunler/ai-m
 
 **Her kurumsal kurulumda** sistem çekirdeği kimliği, şirketi ve yetkiyi doğrular. ERP’nin ticari çekirdeği cari hesap, ürün, stok ve fiyat için ortak kayıtları ve iş kurallarını sağlar. Edisyonlar ve ürün paketleri kullanabileceğiniz işlemleri belirler. Bir paketi ayrı edinebilir, ilgili uygulamayı kendi ekranından açabilirsiniz.
 
-- [Destek Masası](urunler/destek-masasi.md), [CMS](urunler/cms.md) ve [Servis Yönetimi](urunler/servis-yonetimi.md) ihtiyaç duydukları çekirdek yetenekleriyle tekil paket olarak edinilebilir. Ayrıca ERP edisyonu satın almak gerekmez.
+- [Destek Masası](urunler/destek-masasi.md), [CMS](urunler/cms.md), [Servis Yönetimi](urunler/servis-yonetimi.md) ve [C2C Pazaryeri](urunler/c2c.md) ihtiyaç duydukları çekirdek yetenekleriyle tekil paket olarak edinilebilir. Ayrıca ERP edisyonu satın almak gerekmez.
 - [Orbit](urunler/orbit.md), [Meridian](urunler/meridian.md), [WORK](urunler/work.md), [CRM](urunler/crm.md), [HR](urunler/hr.md) ve [LMS](urunler/lms.md) kendi işlerine odaklanır ve yetkileri ölçüsünde ortak kayıtları kullanır.
-- [MRP / Üretim](urunler/mrp.md), [POS](urunler/pos.md), [B2B](urunler/b2b.md), [B2C / E-Ticaret](urunler/e-ticaret.md), [Lojistik](urunler/lojistik.md), [Servis Yönetimi](urunler/servis-yonetimi.md) ve [Pazarlama ve Sadakat](urunler/pazarlama-sadakat.md) aynı ticari temel üzerinde çalışır.
-- [C2C Pazaryeri](urunler/c2c.md) uzun vadeli kapsamda ayrıca ele alınır.
+- [MRP / Üretim](urunler/mrp.md), [POS](urunler/pos.md), [B2B](urunler/b2b.md), [B2C / E-Ticaret](urunler/e-ticaret.md), [C2C Pazaryeri](urunler/c2c.md), [Lojistik](urunler/lojistik.md), [Servis Yönetimi](urunler/servis-yonetimi.md) ve [Pazarlama ve Sadakat](urunler/pazarlama-sadakat.md) aynı ticari temel üzerinde çalışır.
 
 Mevcut ERP’nizi kullanmaya devam edebilirsiniz. [Entegrasyon Merkezi](urunler/entegrasyon.md) üzerinden gelen ticari veriler Rebirth modeline eşlenir. Örneğin fiyatın kaynağı harici ERP ise Orbit bu fiyatı Rebirth’ün ticari çekirdeğinden alır. Kaynaklar çelişirse yetkili kişi farkı inceler.
 
@@ -186,7 +185,7 @@ Müşterinin [Sistem Yönetim Paneli (Node Admin)](platform/node-admin.md) kendi
 </details>
 
 <details>
-<summary>4b · İş uygulamaları ve uzun vadeli fikirler</summary>
+<summary>4b · İş uygulamaları</summary>
 
 | Bileşen | Ne işe yarar? |
 |---|---|
@@ -206,7 +205,7 @@ Müşterinin [Sistem Yönetim Paneli (Node Admin)](platform/node-admin.md) kendi
 | **[Rebirth HR](urunler/hr.md)** | İşe girişten ayrılışa kadar istihdamı, izni, puantajı ve özlük belgelerini izler. Bordro girdisini doğrular ve mühürler. ERP’nin ticari modüllerini gerektirmez. |
 | **[Rebirth LMS](urunler/lms.md)** | Çalışan, bayi ve müşterilerin hangi ders sürümünü tamamladığını gösterir. Kaynak değiştiğinde etkilenen kişilere fark eğitimi atayabilirsiniz. Ortak Rebirth altyapısında çalışır. CMS, HR ve ERP’nin ticari modülleri gerekmez. |
 | **[Servis Yönetimi](urunler/servis-yonetimi.md)** | Saha ve atölye onarımlarını, sözleşmeli bakımı ve yetkili servis ağını yönetir. Servis iş emrinde ziyaretleri, parça kullanımını, imzalı raporu ve faturaya aday işleri izlersiniz. |
-| **[C2C Pazaryeri](urunler/c2c.md)** | Rebirth'ün kendi pazaryeri altyapısıdır (Orbit’teki dış pazaryeri entegrasyonundan farklı). İlk vizyonda vardı, güncel önceliklerde yok. |
+| **[Rebirth C2C Pazaryeri](urunler/c2c.md)** | Kendi markanızla bireysel ve kurumsal satıcıları buluşturursunuz. İlanları doğrular, ödeme kuruluşunda bekleyen tutarları izler ve itirazları satış anındaki kanıtlarla çözersiniz. |
 
 </details>
 
@@ -217,7 +216,6 @@ Müşterinin [Sistem Yönetim Paneli (Node Admin)](platform/node-admin.md) kendi
 - **Çatı** — 19 Aralık’ta [canlı kurulum doğrulandı](https://github.com/RebirthEcosystem/rebirth-engineering/blob/main/knowledge/product-research/lisans-sistemi-canli-kurulum-2026-12-19.md). Bu kayıt gerçek müşteri kullanımını doğrulamıyor.
 - **ERP, Drive, Yönetim ve Çıktı** — Araştırma ve kullanıcı deneyimi prototipleri mevcut.
 - **AI Mail** — Gerçek posta hesaplarıyla denendi. AI Identity ve AI Contacts kendi geliştirme aşamalarında.
-- **Gelecek fikirleri** — C2C Pazaryeri uzun vadeli fikir olarak tutuluyor.
 
 [Meridian PDF · önceki sürüm](urunler/meridian.pdf) · [Bildirim PDF](urunler/bildirim.pdf) · [İletişim PDF](urunler/iletisim.pdf) · [Otomasyon PDF](urunler/otomasyon.pdf) · [Destek Masası PDF · önceki sürüm](urunler/destek-masasi.pdf)
 

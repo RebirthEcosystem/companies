@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="371" viewBox="0 0 880 371" role="img" font-family="DejaVu Sans, sans-serif"><title>Fotoğraftan ilan taslağına</title>
+<rect x="0" y="0" width="880" height="371" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">M2   /   AI ASİSTAN</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Mobilya A.Ş.    ·    İkinci el</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Fotoğraftan ilan taslağına</text>
+<rect x="26" y="110" width="205" height="224" fill="#dbc7af" rx="10" stroke="none"/>
+<g transform="translate(53 121) scale(1.22)">
+<ellipse cx="61" cy="152" rx="62" ry="12" fill="#193331" opacity=".2"/>
+<path d="M22 82L13 146M94 77L100 135M45 72L44 126M71 95L74 155" fill="none" stroke="#724127" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M20 85L9 9M86 75L75 3" fill="none" stroke="#97603e" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M2 9Q40 -4 82 2L86 35Q48 31 7 45Z" fill="#d69459" stroke="#8c5432" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M7 17Q43 6 74 10M16 32Q42 23 64 25" fill="none" stroke="#b97746" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M15 77L87 65L118 84V92L52 106L14 87Z" fill="#935832" stroke="#7b462b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M14 77L87 63L118 83L52 97Z" fill="#efb171" stroke="#965329" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+</g>
+<rect x="43" y="287" width="164" height="30" fill="#191b21" rx="15" stroke="none"/>
+<text x="56" y="307" font-size="14" font-weight="700" fill="#fafbfd" text-anchor="start">Deniz’in fotoğrafı</text>
+<text x="263" y="133" font-size="18" font-weight="700" fill="#7fe3c3" text-anchor="start">Ev  /  Yemek odası  /  Sandalye</text>
+<text x="263" y="159" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">M2 ceviz sandalye takımı  ·  4 adet</text>
+<rect x="262" y="180" width="83" height="30" fill="#382e24" rx="15" stroke="none"/>
+<text x="275" y="200" font-size="14" font-weight="700" fill="#ffd183" text-anchor="start">Tahmin</text>
+<text x="370" y="202" font-size="21" font-weight="700" fill="#fafbfd" text-anchor="start">12.000 TL</text>
+<text x="263" y="239" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Benzer takımlar    11.500 TL    /    12.500 TL</text>
+<path d="M263 260H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="264" y="294" width="21" height="21" fill="#323641" rx="4" stroke="#b8bfcc"/>
+<text x="298" y="311" font-size="17" font-weight="400" fill="#fafbfd" text-anchor="start">İlan bilgilerini teyit ediyorum</text>
+<rect x="661" y="282" width="188" height="46" fill="#323641" rx="10" stroke="none"/>
+<text x="755" y="312" font-size="18" font-weight="700" fill="#b8bfcc" text-anchor="middle">Yayımla</text>
+</svg>

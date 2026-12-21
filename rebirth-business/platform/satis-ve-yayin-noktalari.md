@@ -8,6 +8,8 @@ Mobilya A.Ş. kurumsal web sitesinde ürünlerini sergiliyor, Antalya mağazası
 
 <img src="gorseller/ticari-kayit.svg" width="760" alt="Mobilya A.Ş. adına açılan vitrin, fiziksel mağaza ve bayi portalı farklı uygulamalarda aynı nokta kayıtlarıyla kullanılıyor.">
 
+Mobilya A.Ş.’nin ikinci el [C2C Pazaryeri](../urunler/c2c.md) operatör şirketin ayrı bir satış ve yayın noktasıdır. Aynı pazara [Orbit](../urunler/orbit.md) ile ürün gönderen satıcı kendi şirketinden yayın yapar. Bu bağlantı satıcıya pazarın yönetimini açmaz.
+
 ## Bir şirket, birden fazla yayın yeri
 
 Her kayıt tek şirkete bağlıdır. CMS, ERP, B2B ve e-ticaret uygulamaları aynı kimliğe başvurur. Aynı gruptaki başka bir şirket aynı sağlayıcıyı kullansa bile kendi noktasını ve bağlantısını tanımlar. Ortak kayıt hizmeti için ayrı bir satın alma gerekmez. [CMS](../urunler/cms.md) tekil paketle bir vitrin açabilir.

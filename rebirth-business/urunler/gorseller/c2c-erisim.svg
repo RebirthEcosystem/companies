@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="380" viewBox="0 0 880 380" role="img" font-family="DejaVu Sans, sans-serif"><title>Kim hangi kaydı açabilir?</title>
+<rect x="0" y="0" width="880" height="380" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">M2   /   ÖRNEK YETKİ DAĞILIMI</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Mobilya A.Ş.    ·    İkinci el</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Kim hangi kaydı açabilir?</text>
+<text x="345" y="138" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="middle">Rol atama</text>
+<text x="488" y="138" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="middle">İlan</text>
+<text x="631" y="138" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="middle">Dosya mesajı</text>
+<text x="774" y="138" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="middle">Ödeme</text>
+<path d="M26 153H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="27" y="181" font-size="17" font-weight="400" fill="#fafbfd" text-anchor="start">Pazar yöneticisi</text>
+<circle cx="345" cy="175" r="12" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<path d="M339 175l4 4 8 -9" fill="none" stroke="#191b21" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M482 175h12" fill="none" stroke="#b8bfcc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M625 175h12" fill="none" stroke="#b8bfcc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M768 175h12" fill="none" stroke="#b8bfcc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M26 201H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="27" y="229" font-size="17" font-weight="400" fill="#fafbfd" text-anchor="start">İlan moderatörü</text>
+<path d="M339 223h12" fill="none" stroke="#b8bfcc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="488" cy="223" r="12" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<path d="M482 223l4 4 8 -9" fill="none" stroke="#191b21" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M625 223h12" fill="none" stroke="#b8bfcc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M768 223h12" fill="none" stroke="#b8bfcc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M26 249H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="27" y="277" font-size="17" font-weight="400" fill="#fafbfd" text-anchor="start">Uyuşmazlık yetkilisi</text>
+<path d="M339 271h12" fill="none" stroke="#b8bfcc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="488" cy="271" r="12" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<path d="M482 271l4 4 8 -9" fill="none" stroke="#191b21" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="631" cy="271" r="12" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<path d="M625 271l4 4 8 -9" fill="none" stroke="#191b21" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M768 271h12" fill="none" stroke="#b8bfcc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M26 297H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="27" y="325" font-size="17" font-weight="400" fill="#fafbfd" text-anchor="start">Finans sorumlusu</text>
+<path d="M339 319h12" fill="none" stroke="#b8bfcc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M482 319h12" fill="none" stroke="#b8bfcc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M625 319h12" fill="none" stroke="#b8bfcc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="774" cy="319" r="12" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<path d="M768 319l4 4 8 -9" fill="none" stroke="#191b21" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+</svg>
