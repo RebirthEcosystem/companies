@@ -46,7 +46,7 @@ Bereket Gıda kooperatiflerden ve üreticilerden aldığı zeytinyağı, kuru me
 
 Liman Dış Ticaret Uzak Doğu’dan küçük ev aletleri ithal eder, kendi markasıyla sitede ve pazaryerlerinde satar. Muhasebesini ve faturasını yıllardır kullandığı başka bir ERP’de tutar; Rebirth’e satış noktalarını ve ekibin günlük işini taşır.
 
-**Harici ERP ile.** [Entegrasyon Merkezi](urunler/entegrasyon.md)’nde bağlantıyı kurarken varsayılan sahipliği kabul eder: sipariş ve satış noktası kaydı Rebirth’te, fatura, e-belge ve stok düşümü kendi ERP’sinde. Ürün kodları ve fiyatlar eşlenir; iki sistem çelişirse yetkili kişi farkı inceler. Rebirth uygulamaları harici ERP’nin veri yapısını bilmez.
+**Harici ERP ile.** [Entegrasyon Merkezi](urunler/entegrasyon.md)’nde bağlantıyı kurarken varsayılan kaynak sistem ayarını kabul eder: sipariş ve satış noktası kaydı Rebirth’te, fatura, e-belge ve stok düşümü kendi ERP’sinde. Ürün kodları ve fiyatlar eşlenir; iki sistem çelişirse yetkili kişi farkı inceler. Rebirth uygulamaları harici ERP’nin veri yapısını bilmez.
 
 **Tedarikçi takibi.** Tedarikçi proforma faturayı ve yükleme tarihini e-postayla gönderir. [AI Mail](urunler/ai-mail.md)’de yükleme belgesi için bir beklenti tanımlanır; belge tarihinde gelmezse hatırlatma düşer. Döviz cinsinden fiyat listesi eki [Veri Entegrasyon Stüdyosu](urunler/veri-entegrasyon-studyosu.md)’nda para birimiyle birlikte eşlenir. Ürünlerin dolar fiyatı korunur; Türk lirası satışta belge kuru ve kur politikası [ERP](urunler/erp.md#doviz)’de anlatıldığı gibi uygulanır.
 
@@ -54,7 +54,7 @@ Liman Dış Ticaret Uzak Doğu’dan küçük ev aletleri ithal eder, kendi mark
 
 | İhtiyaç | Ürün |
 |---|---|
-| Harici ERP ile belge türü bazında sahiplik | [Entegrasyon Merkezi](urunler/entegrasyon.md) |
+| Harici ERP ile belge türü bazında kaynak sistem | [Entegrasyon Merkezi](urunler/entegrasyon.md) |
 | Dövizli fiyat listesinin eşlenmesi | [Veri Entegrasyon Stüdyosu](urunler/veri-entegrasyon-studyosu.md) |
 | Tedarikçiden beklenen belge | [AI Mail](urunler/ai-mail.md#beklediğiniz-ileti-gelmediğinde) |
 | Site ve pazaryeri kotası, mutabakat | [Orbit](urunler/orbit.md), [E-Ticaret](urunler/e-ticaret.md#stok) |
