@@ -1,0 +1,29 @@
+# Satış ve Yayın Noktaları
+
+**Mağaza, site, portal ve pazaryeri mağazalarınızı bir kez tanımlayın. Her uygulama ürünün nerede satıldığını veya sergilendiğini aynı kayıttan görür.**
+
+21 Aralık 2026 · [Ortak hizmetler](hizmetler.md) · [Rebirth Business](../README.md)
+
+Mobilya A.Ş. kurumsal web sitesinde ürünlerini sergiliyor, Antalya mağazasında perakende satış yapıyor, bayi portalında toptan fiyat yayımlıyor. Bu üç nokta aynı şirkete ait. İkinci web sitesi açılırsa kendi nokta kaydı olur.
+
+<img src="gorseller/ticari-kayit.svg" width="760" alt="Mobilya A.Ş. adına açılan vitrin, fiziksel mağaza ve bayi portalı farklı uygulamalarda aynı kanal kimlikleriyle kullanılıyor.">
+
+## Bir şirket, birden fazla yayın yeri
+
+Her kayıt tek şirkete bağlıdır. CMS, ERP, B2B ve e-ticaret uygulamaları aynı kimliğe başvurur. Aynı gruptaki başka bir şirket aynı sağlayıcıyı kullansa bile kendi noktasını ve bağlantısını tanımlar. Ortak kayıt hizmeti için ayrı bir satın alma gerekmez. [CMS](../urunler/cms.md) tek başına bir vitrin açabilir.
+
+## Hangi nokta, hangi bağlantı?
+
+Bir pazaryerinde “Mobilya Mağazası” ürünün sergilendiği yerdir. Bu mağazaya ulaşmak için kullanılan sağlayıcı hesabı [Entegrasyon Merkezi](../urunler/entegrasyon.md) tarafından yönetilir. [Bağlantılarım](../urunler/baglantilarim.md) üzerinden izni inceler, değişiklikten etkilenecek uygulamaları görürsünüz. Erişim anahtarı [Gizli Anahtarlar](gizli-anahtarlar.md) hizmetinde kalır.
+
+<img src="gorseller/ticari-ayrim.svg" width="760" alt="Bir pazaryeri mağazası için satış noktası, sağlayıcı bağlantısı ve teknik sır ayrı tutulur. Destek mesajı ayrı akıştan gelir.">
+
+SMS veya e-posta [iletişim kanalıdır](../urunler/iletisim.md). Mağazaya gelen bir WhatsApp mesajı [Destek Masası](../urunler/destek-masasi.md) için talebin kaynağıdır. Bir mağazanın yayın izni, mesaj gönderme ya da destek kaydı okuma izni sağlamaz.
+
+## Bir atama, iki ekran
+
+M2 sandalyeyi pazaryerindeki A mağazasına atar, B mağazasını kapsam dışında bırakırsınız. [ERP](../urunler/erp.md) Ürün Kartı’nda **Yayına Hazırlık** ile yaptığınız seçim [Rebirth Orbit](../urunler/orbit.md) **Yayın Matrisi**’nde de görünür. İki ekran aynı ürün–nokta kaydını düzenler. ERP’nin hesapladığı hazırlık sonucunu Orbit de kullanır. Atama tek başına ürünü yayımlamaz.
+
+Noktaya özel başlığı, görseli, kategori eşlemesini ve satışa sunulan miktarı Orbit yönetir. ERP’de **Satış Noktası Performansı** satış belgesindeki noktayı esas alır. Bir satış noktasını tanımlamak için Orbit satın almanız gerekmez.
+
+[Entegrasyon Merkezi](../urunler/entegrasyon.md) · [Ürün haritası](../README.md)

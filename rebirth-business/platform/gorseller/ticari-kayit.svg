@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="418" viewBox="0 0 760 418" font-family="Arial,sans-serif" role="img"><title>Ortak kanal kayıtları · Mobilya A.Ş.  /  Örnek</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="418" viewBox="0 0 760 418" font-family="Arial,sans-serif" role="img"><title>Satış ve Yayın Noktaları · Mobilya A.Ş.  /  Örnek</title>
 <rect x="0" y="0" width="760" height="418" rx="20" fill="#1b1c22"/>
 <rect x="24" y="22" width="34" height="30" rx="9" fill="#233f3d"/>
 <text x="41" y="43" font-size="15" fill="#74e2c0" font-weight="700" text-anchor="middle">01</text>
-<text x="72" y="44" font-size="22" fill="#f7f8fc" font-weight="700" text-anchor="start">Ortak kanal kayıtları</text>
+<text x="72" y="44" font-size="22" fill="#f7f8fc" font-weight="700" text-anchor="start">Satış ve Yayın Noktaları</text>
 <text x="734" y="42" font-size="15" fill="#babfce" font-weight="400" text-anchor="end">Mobilya A.Ş.  /  Örnek</text>
 <path d="M134 137 H380 V210" stroke="#74e2c0" stroke-width="2" fill="none"/>
 <rect x="25" y="85" width="219" height="104" rx="13" fill="#282a32"/>
@@ -23,10 +23,10 @@
 <rect x="517" y="231" width="219" height="104" rx="13" fill="#282a32"/>
 <circle cx="538" cy="260" r="5" fill="#74e2c0"/>
 <text x="554" y="266" font-size="16" fill="#74e2c0" font-weight="700" text-anchor="start">K-04   Pazaryeri</text>
-<text x="533" y="307" font-size="16" fill="#f7f8fc" font-weight="400" text-anchor="start">Kanallar  ·  Satış</text>
+<text x="533" y="307" font-size="16" fill="#f7f8fc" font-weight="400" text-anchor="start">Orbit  ·  Satış</text>
 <rect x="267" y="160" width="226" height="97" rx="13" fill="#19413d"/>
 <text x="380" y="200" font-size="19" fill="#74e2c0" font-weight="700" text-anchor="middle">Tek şirket</text>
-<text x="380" y="229" font-size="15" fill="#f7f8fc" font-weight="400" text-anchor="middle">Dört ayrı kanal</text>
+<text x="380" y="229" font-size="15" fill="#f7f8fc" font-weight="400" text-anchor="middle">Dört ayrı nokta</text>
 <path d="M25 360 L735 360" fill="none" stroke="#353944" stroke-width="2" stroke-linecap="round"/>
 <circle cx="36" cy="389" r="5" fill="#74e2c0"/>
-<text x="51" y="395" font-size="16" fill="#74e2c0" font-weight="700" text-anchor="start">Her uygulama aynı kanal kimliğini kullanır. Sahip şirket değişmez.</text></svg>
+<text x="51" y="395" font-size="16" fill="#74e2c0" font-weight="700" text-anchor="start">Her uygulama aynı nokta kimliğini kullanır. Sahip şirket değişmez.</text></svg>

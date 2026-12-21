@@ -4,7 +4,7 @@
 
 Kurumsal web sitelerinin sayfa, blog, form ve SEO yönetimidir; ürünleri kendi kataloğundan ya da ERP'den sergiler.
 
-[Ticari Kanal Kayıtları](../platform/ticari-kanal-kayitlari.md) her siteyi kendi şirketine bağlar. Bir vitrin için ERP veya [Kanallar](kanallar.md) satın almanız gerekmez.
+[Satış ve Yayın Noktaları](../platform/satis-ve-yayin-noktalari.md) her siteyi kendi şirketine bağlar. Bir vitrin için ERP veya [Rebirth Orbit](orbit.md) satın almanız gerekmez.
 
 ## Kullanım fikri
 

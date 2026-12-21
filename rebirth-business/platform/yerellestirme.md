@@ -12,7 +12,7 @@ Dubai’de çalışan Deniz, Türkiye’deki şirketi için bir teklif hazırlar
 
 Kişisel [tercihleriniz](yapilandirma.md) arayüz dilini, bölgesel gösterimi ve ekranda gördüğünüz saati belirler. Şirketin yasal saat dilimi ve ülke paketi kendi kayıtlarında tanımlanır. Dışarı gönderilen belgenin dili alıcıya ve belgeye göre seçilir.
 
-Türkçe ve İngilizce arayüzler aynı kayıtlarla çalışır. Sayı, para, tarih ve ölçü birimi gösterimleri seçtiğiniz bölgeye uyar. Birimi farklı biçimde göstermek stok miktarını değiştirmez. Ürünlerin farklı dillerdeki açıklamalarını [Kanallar](../urunler/kanallar.md) üzerinden ayrıca düzenlersiniz.
+Türkçe ve İngilizce arayüzler aynı kayıtlarla çalışır. Sayı, para, tarih ve ölçü birimi gösterimleri seçtiğiniz bölgeye uyar. Birimi farklı biçimde göstermek stok miktarını değiştirmez. Ürünlerin farklı dillerdeki açıklamalarını [Rebirth Orbit](../urunler/orbit.md) üzerinden ayrıca düzenlersiniz.
 
 ## Gece yarısını hangi saat belirler?
 

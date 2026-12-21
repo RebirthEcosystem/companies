@@ -58,7 +58,7 @@ Müdüre giden onay bildirimi ile müşteriye gönderilen teklif iki ayrı ileti
 
 **[Veri Entegrasyon Stüdyosu](../urunler/veri-entegrasyon-studyosu.md)** — Dosya alanlarını yapay zekâ desteğiyle eşleştirir. Geçiş Asistanı ile kayıtları değiştirmeden aktarım provası yaparsınız.
 
-**[Ticari Kanal Kayıtları](ticari-kanal-kayitlari.md)** — Her mağaza, site ve pazaryerini bir şirkete bağlar. CMS ve [Rebirth Kanallar](../urunler/kanallar.md) aynı kaydı kullanır.
+**[Satış ve Yayın Noktaları](satis-ve-yayin-noktalari.md)** — Mağaza, site, portal ve pazaryeri mağazalarını şirket bazında tanımlar. ERP, CMS ve [Rebirth Orbit](../urunler/orbit.md) aynı kaydı kullanır.
 
 ## Bilgiyi nasıl bulur ve yorumlarsınız?
 

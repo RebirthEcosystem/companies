@@ -23,7 +23,7 @@
 <rect x="490.0" y="221" width="203.0" height="44" rx="7" fill="#252e39"/>
 <text x="591.5" y="250" font-size="19" fill="#fff" font-weight="700" text-anchor="middle" font-family="IBM Plex Sans,Arial,sans-serif">CMS</text>
 <rect x="701.0" y="221" width="203.0" height="44" rx="7" fill="#252e39"/>
-<text x="802.5" y="250" font-size="19" fill="#fff" font-weight="700" text-anchor="middle" font-family="IBM Plex Sans,Arial,sans-serif">Kanallar</text>
+<text x="802.5" y="250" font-size="19" fill="#fff" font-weight="700" text-anchor="middle" font-family="IBM Plex Sans,Arial,sans-serif">Orbit</text>
 <rect x="912.0" y="221" width="203.0" height="44" rx="7" fill="#252e39"/>
 <text x="1013.5" y="250" font-size="19" fill="#fff" font-weight="700" text-anchor="middle" font-family="IBM Plex Sans,Arial,sans-serif">Meridian</text>
 <rect x="44" y="276" width="220" height="102" rx="12" fill="#f7f5f0"/>
@@ -48,7 +48,7 @@
 <rect x="26" y="526" width="761" height="149" rx="12" fill="#1b2129"/>
 <text x="44" y="553" font-size="22" fill="#f1b956" font-weight="700" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">2   Ortak hizmetler</text>
 <text x="44" y="582" font-size="19" fill="#F5F6F8" font-weight="400" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Drive   ·   Çıktı   ·   Yönetim   ·   Yapılandırma   ·   Bildirim   ·   İletişim</text>
-<text x="44" y="609" font-size="19" fill="#F5F6F8" font-weight="400" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Entegrasyon  ·  Ticari Kanal Kayıtları  ·  Arama ve Referans  ·  Yerelleştirme</text>
+<text x="44" y="609" font-size="19" fill="#F5F6F8" font-weight="400" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Entegrasyon  ·  Satış ve Yayın Noktaları  ·  Arama ve Referans  ·  Yerelleştirme</text>
 <text x="44" y="636" font-size="19" fill="#F5F6F8" font-weight="400" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Otomasyon ve onay   ·   Denetim   ·   Sistem yönetimi   ·   Lisans denetimi</text>
 <rect x="799" y="410" width="335" height="265" rx="12" fill="#123337"/>
 <text x="819" y="445" font-size="25" fill="#81dacb" font-weight="700" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Rebirth AI</text>
@@ -72,5 +72,5 @@
 <text x="42" y="920" font-size="18" fill="#c3c9d1" font-weight="700" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Bağımlılık kararı açık</text>
 <text x="329" y="920" font-size="19" fill="#F5F6F8" font-weight="400" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">WORK   ·   CRM   ·   HR   ·   LMS</text>
 <text x="42" y="960" font-size="18" fill="#c3c9d1" font-weight="700" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Sonraki fikirler</text>
-<text x="329" y="960" font-size="19" fill="#F5F6F8" font-weight="400" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Servis Yönetimi  /  ertelendi   ·   C2C Pazaryeri  /  uzun vadeli</text>
+<text x="329" y="960" font-size="19" fill="#F5F6F8" font-weight="400" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Servis Yönetimi  /  ertelendi   ·   C2C Pazaryeri A  /  uzun vadeli</text>
 </svg>

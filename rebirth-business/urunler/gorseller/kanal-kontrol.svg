@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="418" viewBox="0 0 760 418" font-family="Arial,sans-serif" role="img"><title>Yayın öncesi kontrol · Pazaryeri  /  Örnek</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="418" viewBox="0 0 760 418" font-family="Arial,sans-serif" role="img"><title>Yayın öncesi kontrol · Pazaryeri A  /  Örnek</title>
 <rect x="0" y="0" width="760" height="418" rx="20" fill="#1b1c22"/>
 <rect x="24" y="22" width="34" height="30" rx="9" fill="#233f3d"/>
-<text x="41" y="43" font-size="15" fill="#74e2c0" font-weight="700" text-anchor="middle">02</text>
+<text x="41" y="43" font-size="15" fill="#74e2c0" font-weight="700" text-anchor="middle">03</text>
 <text x="72" y="44" font-size="22" fill="#f7f8fc" font-weight="700" text-anchor="start">Yayın öncesi kontrol</text>
-<text x="734" y="42" font-size="15" fill="#babfce" font-weight="400" text-anchor="end">Pazaryeri  /  Örnek</text>
+<text x="734" y="42" font-size="15" fill="#babfce" font-weight="400" text-anchor="end">Pazaryeri A  /  Örnek</text>
 <text x="43" y="94" font-size="15" fill="#babfce" font-weight="400" text-anchor="start">Kontrol</text>
 <text x="301" y="94" font-size="15" fill="#babfce" font-weight="400" text-anchor="start">M2 sandalye</text>
 <text x="538" y="94" font-size="15" fill="#babfce" font-weight="400" text-anchor="start">Sonuç</text>
@@ -18,7 +18,7 @@
 <rect x="527" y="179" width="194" height="29" rx="14" fill="#21413b"/>
 <text x="624.0" y="199" font-size="15" fill="#74e2c0" font-weight="700" text-anchor="middle">Uygun</text>
 <rect x="24" y="228" width="712" height="52" rx="13" fill="#282a32"/>
-<text x="43" y="261" font-size="17" fill="#f7f8fc" font-weight="700" text-anchor="start">Kanal fiyatı</text>
+<text x="43" y="261" font-size="17" fill="#f7f8fc" font-weight="700" text-anchor="start">Yayın fiyatı</text>
 <text x="301" y="261" font-size="16" fill="#f7f8fc" font-weight="400" text-anchor="start">11.000 TL</text>
 <rect x="527" y="239" width="194" height="29" rx="14" fill="#21413b"/>
 <text x="624.0" y="259" font-size="15" fill="#74e2c0" font-weight="700" text-anchor="middle">Uygun</text>

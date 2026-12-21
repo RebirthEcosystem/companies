@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 384" width="800" height="384" font-family="Arial,sans-serif" role="img"><title>Stok yayın politikası · M2 sandalye    /    Kategori eşlemesi sonrası    /    Örnek</title>
+<rect x="0" y="0" width="800" height="384" rx="20" fill="#191c24"/>
+<ellipse cx="42" cy="41" rx="24" ry="11" transform="rotate(-38 42 41)" stroke="#74e2c0" fill="none" stroke-width="2"/><circle cx="42" cy="41" r="6" fill="#74e2c0"/>
+<text x="82" y="38" fill="#f7f8fc" font-size="23" font-weight="700" text-anchor="start">Stok yayın politikası</text>
+<text x="82" y="60" fill="#b3bfce" font-size="15" font-weight="400" text-anchor="start">M2 sandalye    /    Kategori eşlemesi sonrası    /    Örnek</text>
+<text x="772" y="43" fill="#74e2c0" font-size="14" font-weight="700" text-anchor="end">ORBIT   /   04</text>
+<text x="30" y="116" fill="#f7f8fc" font-size="32" font-weight="700" text-anchor="start">100 adet</text>
+<text x="181" y="114" fill="#b3bfce" font-size="18" font-weight="400" text-anchor="start">kullanılabilir stok</text>
+<text x="770" y="113" fill="#74e2c0" font-size="19" font-weight="700" text-anchor="end">95 satışta   +   5 yedek</text>
+<rect x="30" y="140" width="367.0" height="46" rx="6" fill="#74e2c0"/>
+<text x="213.0" y="170" fill="#171b24" font-size="18" font-weight="700" text-anchor="middle">50</text>
+<rect x="32" y="214" width="13" height="13" rx="4" fill="#74e2c0"/>
+<text x="56" y="227" fill="#f7f8fc" font-size="16" font-weight="400" text-anchor="start">Pazaryeri A</text>
+<text x="362" y="227" fill="#74e2c0" font-size="17" font-weight="700" text-anchor="end">50 adet</text>
+<rect x="400.0" y="140" width="145.0" height="46" rx="6" fill="#87bdff"/>
+<text x="472.0" y="170" fill="#171b24" font-size="18" font-weight="700" text-anchor="middle">20</text>
+<rect x="410" y="214" width="13" height="13" rx="4" fill="#87bdff"/>
+<text x="434" y="227" fill="#f7f8fc" font-size="16" font-weight="400" text-anchor="start">Antalya mağazası</text>
+<text x="740" y="227" fill="#87bdff" font-size="17" font-weight="700" text-anchor="end">20 adet</text>
+<rect x="548.0" y="140" width="108.0" height="46" rx="6" fill="#bcabff"/>
+<text x="601.5" y="170" fill="#171b24" font-size="18" font-weight="700" text-anchor="middle">15</text>
+<rect x="32" y="251" width="13" height="13" rx="4" fill="#bcabff"/>
+<text x="56" y="264" fill="#f7f8fc" font-size="16" font-weight="400" text-anchor="start">E-ticaret sitesi</text>
+<text x="362" y="264" fill="#bcabff" font-size="17" font-weight="700" text-anchor="end">15 adet</text>
+<rect x="659.0" y="140" width="71.0" height="46" rx="6" fill="#ffd087"/>
+<text x="694.0" y="170" fill="#171b24" font-size="18" font-weight="700" text-anchor="middle">10</text>
+<rect x="410" y="251" width="13" height="13" rx="4" fill="#ffd087"/>
+<text x="434" y="264" fill="#f7f8fc" font-size="16" font-weight="400" text-anchor="start">Bayi portalı</text>
+<text x="740" y="264" fill="#ffd087" font-size="17" font-weight="700" text-anchor="end">10 adet</text>
+<rect x="733.0" y="140" width="34.0" height="46" rx="6" fill="#b3bfce"/>
+<text x="749.5" y="170" fill="#171b24" font-size="18" font-weight="700" text-anchor="middle">5</text>
+<rect x="32" y="288" width="13" height="13" rx="4" fill="#b3bfce"/>
+<text x="56" y="301" fill="#f7f8fc" font-size="16" font-weight="400" text-anchor="start">Yayın dışı</text>
+<text x="362" y="301" fill="#b3bfce" font-size="17" font-weight="700" text-anchor="end">5 adet</text>
+<rect x="26" y="324" width="748" height="1" rx="0" fill="#394250"/>
+<text x="30" y="360" fill="#74e2c0" font-size="17" font-weight="700" text-anchor="start">Yayın miktarı değişti. Depodaki fiziksel stok aynı kaldı.</text>
+</svg>

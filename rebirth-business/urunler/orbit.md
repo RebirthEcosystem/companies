@@ -1,0 +1,99 @@
+# Rebirth Orbit
+
+**Çok kanallı ticaret yönetimi · 21 Aralık 2026**  
+[Rebirth Business](../README.md) · [Satış ve Yayın Noktaları](../platform/satis-ve-yayin-noktalari.md) · [ERP](erp.md)
+
+Rebirth Orbit ile mağaza, toptan satış, bayi portalı, e-ticaret sitesi, kurumsal web sitesi ve pazaryeri mağazalarınızı tek merkezden yönetirsiniz. Bir ürünün nerede yer alacağını seçer, her nokta için sunumunu, fiyatını ve satışa açılan miktarını düzenlersiniz. Siparişten iadeye kadar hareketleri izler, pazaryerinin hesabınıza yatırdığı tutarı satışlarla karşılaştırırsınız.
+
+Mobilya A.Ş. aynı sandalyeyi web sitesinde fiyat göstermeden sergiliyor, bayilerine kolilerle, Antalya mağazasında tek tek satıyor. İki pazaryeri mağazasından yalnızca birinde satışa açıyor. Ürün kartı bütün bu kullanımlarda aynı kalıyor.
+
+*Görsellerdeki işletme, işlem ve tutarlar temsilidir.*
+
+## Kontrol Merkezi
+
+Güne, müdahale bekleyen işleri görerek başlarsınız. Bir mağazada yayını bekleyen ürünlere, başka bir sitede geciken stok eşitlemesine veya tutarı uyuşmayan hakedişe doğrudan gidersiniz. Yetkili olduğunuz şirketleri birlikte izleyebilirsiniz. Her değişiklik ilgili şirketin kayıtlarında yapılır.
+
+## Yayın Matrisi
+
+Satırlarda ürünler, sütunlarda tek tek satış ve yayın noktaları yer alır. Bir hücreyi açtığınızda ürünün oraya atanıp atanmadığını, hazırlık durumunu ve son yayın sonucunu görürsünüz.
+
+<img src="gorseller/orbit-matris.svg" width="800" alt="M2 sandalye sitede ve bayi portalında yayında. A mağazası kategori bekliyor. B mağazası bilerek kapsam dışında.">
+
+**Kapsam dışı** bıraktığınız ürün eksik işler listesine düşmez. **Hazır** olan ürünün yayını henüz doğrulanmamış olabilir. Örnekte A mağazasının kategori eşlemesini tamamladığınızda yalnızca o mağazadaki yayını başlatabilirsiniz.
+
+[Satış ve Yayın Noktaları](../platform/satis-ve-yayin-noktalari.md) ürünle nokta arasındaki atamayı bir kez tutar. ERP Ürün Kartı’ndaki **Yayına Hazırlık** ve Orbit’teki **Yayın Matrisi** aynı kaydı düzenler. ERP’de hazırlanan ürünün eksiklerini ERP hesaplar. Orbit aynı sonucu gösterir. Bir ekranda seçtiğiniz ürünü diğerinde yeniden seçmezsiniz.
+
+## Aynı ürünün her noktadaki sunumu
+
+<img src="gorseller/kanal-vitrin.svg" width="760" alt="M2 sandalye mağazada 10.000 TL, e-ticarette 9.500 TL, bayi portalında 8.000 TL. CMS fiyat göstermiyor. Pazaryeri A kategori bekliyor.">
+
+Ölçüleri ve malzemeyi ana karttan alır, bayi portalına koli bilgisini, kurumsal siteye tasarım hikâyesini eklersiniz. Orbit’te her noktanın başlığını, açıklamasını, dilini, görsellerini, belgelerini, kategori eşlemesini, fiyatını ve satılabilir varyantlarını seçersiniz. Ana karttan gelen alanlarla yalnızca o noktaya özgü düzenlemeleri ayırt edersiniz.
+
+<img src="gorseller/kanal-kontrol.svg" width="760" alt="A mağazasında açıklama, görseller ve fiyat hazır. Eksik kategori eşlemesi diğer yayınları durdurmuyor.">
+
+**Vitrin sıralaması** ile kendi sitenizde yeni koleksiyonu en üste sabitler, ürünleri sürükleyerek sıralar, tükenenleri aşağı taşırsınız. Bayi portalında farklı bir sıra kullanabilirsiniz. Dış pazaryerlerinde yalnızca sağlayıcının açtığı vitrin alanlarını düzenlersiniz.
+
+## Satışa kaç adet açılsın?
+
+Fiziksel stok, rezervasyon ve stok hareketlerini yetkilendirdiğiniz ticari sistem yönetir. Orbit, kullanılabilir miktarın ne kadarını hangi noktada satışa sunacağınızı belirler. Sabit adet veya oran kullanabilir, güncel rezervasyon bilgisi sağlayan bir kaynakla ortak havuzdan çalışabilirsiniz.
+
+<img src="gorseller/orbit-stok.svg" width="800" alt="100 sandalyenin 20’si mağazaya, 50’si pazaryeri A’ya, 15’i siteye ve 10’u bayilere ayrıldı. 5 adet yayın dışında.">
+
+M2 için kategori eşlemesi tamamlandıktan sonra bu dağılımı uygularsınız. Dağılımı değiştirmek depolar arasında mal taşımaz. Stok ve fiyat eşitlemesinde son güncelleme zamanını ve bekleyen değişiklikleri görürsünüz. Bağlantı güncelliğini kaybettiğinde son bilinen miktar tarih bilgisiyle gösterilir.
+
+## Sipariş ve iadeler
+
+Siparişi hangi mağazanın aldığını, hangi ticari kayda aktarıldığını ve hangi satırların kargoya verildiğini tek ekranda izlersiniz. Aynı mağazadan aynı sipariş tekrar geldiğinde Orbit mevcut kaydı bulur. Sonucu belirsiz bir aktarımı tekrarlamadan önce hedefteki durumu kontrol eder.
+
+Örneğin dört sandalyeden üçünü teslim ettiniz. Müşteri birini iade etti, henüz göndermediğiniz dördüncüyü iptal etti. Orbit iki işlemi ilgili sipariş satırlarıyla ilişkilendirir. Geri gelen ürünün stok kabulünü ve para iadesini kendi kaynaklarından ayrı ayrı izlersiniz.
+
+## Pazaryeri mutabakatı
+
+Satışlar ile iadeleri, komisyonları, kargoyu ve diğer kesintileri pazaryerinin hesap özetiyle eşleştirirsiniz. Beklenen tutar ile hesabınıza geçen ödeme farklıysa kesintiden ilgili siparişe kadar inebilirsiniz.
+
+<img src="gorseller/orbit-mutabakat.svg" width="800" alt="Bir milyon TL satıştan 218 bin TL kesinti sonrası beklenen 782 bin TL. Gelen 780 bin TL. İki bin TL fark incelemede.">
+
+Farkın kaynağı doğrulanıncaya kadar inceleme açık kalır. Orbit farkı kendiliğinden gider yazmaz.
+
+**Satış noktası kârlılığı.** Finans yetkinizle ürün maliyetini ve noktaya özgü giderleri düşerek satışın ne kadar katkı bıraktığını karşılaştırırsınız. Eksik maliyet sıfır sayılmaz. Tahmini giderler doğrulanan tutarlardan ayrı görünür.
+
+## Ticaret Kâhyası
+
+[Rebirth AI](../platform/rebirth-ai.md) ile çalışan Ticaret Kâhyası, erişebildiğiniz kayıtları inceleyerek eksik başlıkları, güncelliğini kaybeden görselleri ve eşitleme sorunlarını ilgili ürünlere bağlar. Önerdiği açıklamayı inceleyip düzenlersiniz. Öneri tek başına yayını değiştirmez.
+
+Perakende fiyatı yetkiniz kapsamında görebildiğiniz bayi fiyatının altına düşüyorsa Kâhya sizi uyarır. Toplu değişikliğin hangi ürün ve noktaları etkileyeceğini [Karar ve Onay](../platform/karar-ve-onay.md) ekranında yayımlamadan önce incelersiniz.
+
+## Rebirth ERP olmadan kullanım
+
+Orbit’i bağımsız edinebilir, ürün, fiyat ve stok için esas alınacak kaynakları seçebilirsiniz.
+
+| Kaynak | Orbit’te çalışma |
+|---|---|
+| Rebirth ERP | Ürün kartı ve ortak atamalarla çalışır, siparişleri ilgili şirketin satış sürecine aktarırsınız. |
+| Harici ERP | Yetkili bağlantının desteklediği alanları eşitler, siparişleri tanımlı hedefe yönlendirirsiniz. Canlı stok ve rezervasyon kapsamı bağlantıya bağlıdır. |
+| Onaylı dosya | Eşlemeyi doğrular, toplu yayın yapar, siparişleri izleyip dışa aktarırsınız. Dosya yalnızca alındığı anın miktarını gösterir. Canlı stok veya rezervasyon sağlamaz. |
+
+Orbit müşterinin düğümünde veya müşterinin seçtiği yerleşimde çalışır. Siparişler, maliyetler, komisyonlar ve kârlılık verileri müşteri onayı olmadan Rebirth Bulutu’na taşınmaz. Maliyet ve kârlılığı yalnızca finans yetkisi bulunan kişiler görür.
+
+**Bağlı profilde** izin verilen bağlantılarla çalışırsınız. **Kısıtlı profilde** Orbit’in dışarıya açılan tek işlemi müşterinin etkinleştirdiği yayındır. Sipariş ve stok çekilmez. **Kapalı ağda** dış bağlantı kurulmaz, aktarım dosyayla yapılır.
+
+## Hangi iş nerede yapılır?
+
+| Ürün veya hizmet | Sorumluluk |
+|---|---|
+| [Satış ve Yayın Noktaları](../platform/satis-ve-yayin-noktalari.md) | Mağaza, site, portal ve pazaryeri mağazasının şirketini, kimliğini ve ürün atamasını tutar. |
+| [Rebirth ERP](erp.md) | Ürün kartı, hazırlık hesabı, ticari kayıtlar, stok, maliyet, fiyat ve finansı yönetir. Satış Noktası Performansı satışları karşılaştırır. |
+| **Rebirth Orbit** | Noktaya özel sunumu, yayını, vitrin sırasını, stok ve fiyat eşitlemesini, siparişleri, iadeleri ve mutabakatı yönetir. |
+| [CMS](cms.md) | Web sitesinin sayfalarını, içeriğini ve düzenini yönetir. |
+| [E-Ticaret](e-ticaret.md) | Çevrimiçi mağaza, sepet, ödeme ve müşteri deneyimini sunar. |
+| [B2B](b2b.md) | Bayi ve kurumsal müşterilerin sipariş deneyimini sunar. |
+| [POS](pos.md) | Fiziksel mağazada satış işlemlerini yürütür. |
+| [CRM](crm.md) | Müşteri ilişkilerini ve satış fırsatlarını yönetir. |
+| [Pazarlama ve Sadakat](pazarlama-sadakat.md) | Kampanyaları, müşteri gruplarını ve sadakat programlarını yönetir. |
+| [Entegrasyon Merkezi](entegrasyon.md) | Sağlayıcı bağlantılarını ve veri iletişimini yönetir. |
+| [Veri Entegrasyon Stüdyosu](veri-entegrasyon-studyosu.md) | Kaynak alanlarını eşler, dönüştürür ve doğrular. |
+| [AI Drive](ai-drive.md) | Ürün görsellerini, belgelerini ve sürümlerini yönetir. |
+| [Otomasyon](otomasyon.md) | İşletmenin tanımladığı özel iş akışlarını yürütür. |
+| [Rebirth AI](../platform/rebirth-ai.md) | Ticaret Kâhyası’nın kullandığı ortak yapay zekâ hizmetlerini sağlar. |
+
+[Ürün haritası](../README.md) · [Bağlantılarım](baglantilarim.md)

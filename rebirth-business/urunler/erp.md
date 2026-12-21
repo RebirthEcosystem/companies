@@ -20,6 +20,12 @@ Kullanıcı teklif satırında ürün rehberini açar, varyantı seçer ve doğr
 
 Satın alma, stok, satış, finans ve muhasebe aynı ticari temelde ilerler. Bayi portalı, mağaza, üretim ve e-ticaret bu temelden yararlanır. Yetkili yöneticiler şirketlerin sonuçlarını salt okunur grup raporunda karşılaştırabilir. Üst çubukta [çalışma şirketinizi](../platform/sirket-yapisi-ve-calisma-baglami.md), şubeyi ve mali dönemi görürsünüz. Menüden **Yeni fatura** dediğinizde formda çalışma şirketiniz açıkça gösterilir.
 
+## Ürün nerede satışa çıkacak?
+
+Ürün Kartı’nda **Yayına Hazırlık** ile mağaza, site, portal ve pazaryeri mağazalarını seçer, her noktada eksik olan bilgileri görürsünüz. ERP hazırlığı hesaplar. [Rebirth Orbit](orbit.md) kullanıyorsanız Yayın Matrisi aynı [ürün–nokta atamasını](../platform/satis-ve-yayin-noktalari.md) açar. Noktaya özel sunumu Orbit’te yönetirsiniz.
+
+Ürün analizlerindeki **Satış Noktası Performansı**, satışları belgede kayıtlı noktaya göre karşılaştırır. Siparişin çıktığı depo tek başına satışın nereden geldiğini göstermez.
+
 ## Teklifi kime gönderirsiniz?
 
 Cari kartta [Kişi ve Kuruluş Hizmeti](../platform/kisi-ve-kurulus.md) üzerinden güncel satın alma sorumlusunu seçersiniz. Muhatap değiştiğinde önceki teklif ve bakiyeler ait oldukları caride kalır. [AI Contacts](ai-contacts.md) kullanıyorsanız son görüşmede verdiğiniz sözü de inceleyebilirsiniz.

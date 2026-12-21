@@ -60,7 +60,7 @@ Dış izlemeyi açtığınızda düğüm, seçtiğiniz Rebirth izleyicisine veya
 | Profil | Lisans ve güncelleme | İzleme ve işletim |
 |---|---|---|
 | Bağlı | Çevrimiçi doğrulama ve sürüm kontrolü | Dış izleme isteğe bağlıdır. Uzaktan işletim yerel izin gerektirir. |
-| Kısıtlı | Lisans ve güncelleme dışında yalnızca müşterinin açtığı [kanal yayını](../urunler/kanallar.md) istisnası vardır. Sipariş ve stok çekilemez. | Yerel izleme sürer. Merkez Paneli üzerinden uzaktan işletim, destek oturumu veya dış sağlık bildirimi açılamaz. |
+| Kısıtlı | Lisans ve güncelleme dışında yalnızca müşterinin açtığı [kanal yayını](../urunler/orbit.md) istisnası vardır. Sipariş ve stok çekilemez. | Yerel izleme sürer. Merkez Paneli üzerinden uzaktan işletim, destek oturumu veya dış sağlık bildirimi açılamaz. |
 | Kapalı ağ | Lisans imzalı dosya veya çevrimdışı kodla etkinleşir. Güncelleme elle yüklenir. | Dış bağlantı yoktur. Panel, izleme ve bakım kurum içinde çalışır. |
 
 ## Kim müdahale eder?

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 384" width="800" height="384" font-family="Arial,sans-serif" role="img"><title>Pazaryeri mutabakatı · A mağazası    /    Aralık hakedişi    /    Örnek tutarlar TL</title>
+<rect x="0" y="0" width="800" height="384" rx="20" fill="#191c24"/>
+<ellipse cx="42" cy="41" rx="24" ry="11" transform="rotate(-38 42 41)" stroke="#74e2c0" fill="none" stroke-width="2"/><circle cx="42" cy="41" r="6" fill="#74e2c0"/>
+<text x="82" y="38" fill="#f7f8fc" font-size="23" font-weight="700" text-anchor="start">Pazaryeri mutabakatı</text>
+<text x="82" y="60" fill="#b3bfce" font-size="15" font-weight="400" text-anchor="start">A mağazası    /    Aralık hakedişi    /    Örnek tutarlar TL</text>
+<text x="772" y="43" fill="#74e2c0" font-size="14" font-weight="700" text-anchor="end">ORBIT   /   05</text>
+<rect x="26" y="89" width="342" height="216" rx="10" fill="#242935"/>
+<text x="46" y="125" fill="#b3bfce" font-size="17" font-weight="400" text-anchor="start">Brüt satış</text>
+<text x="346" y="125" fill="#f7f8fc" font-size="18" font-weight="700" text-anchor="end">1.000.000</text>
+<text x="46" y="164" fill="#b3bfce" font-size="17" font-weight="400" text-anchor="start">Komisyon</text>
+<text x="346" y="164" fill="#f7f8fc" font-size="18" font-weight="700" text-anchor="end">−145.000</text>
+<text x="46" y="203" fill="#b3bfce" font-size="17" font-weight="400" text-anchor="start">Kargo</text>
+<text x="346" y="203" fill="#f7f8fc" font-size="18" font-weight="700" text-anchor="end">−32.000</text>
+<text x="46" y="242" fill="#b3bfce" font-size="17" font-weight="400" text-anchor="start">İade</text>
+<text x="346" y="242" fill="#f7f8fc" font-size="18" font-weight="700" text-anchor="end">−25.000</text>
+<text x="46" y="281" fill="#b3bfce" font-size="17" font-weight="400" text-anchor="start">Diğer kesintiler</text>
+<text x="346" y="281" fill="#f7f8fc" font-size="18" font-weight="700" text-anchor="end">−16.000</text>
+<rect x="386" y="89" width="388" height="64" rx="10" fill="#242935"/>
+<text x="406" y="128" fill="#87bdff" font-size="17" font-weight="700" text-anchor="start">Beklenen</text>
+<text x="752" y="130" fill="#87bdff" font-size="25" font-weight="700" text-anchor="end">782.000</text>
+<rect x="386" y="165" width="388" height="64" rx="10" fill="#242935"/>
+<text x="406" y="204" fill="#74e2c0" font-size="17" font-weight="700" text-anchor="start">Hesaba geçen</text>
+<text x="752" y="206" fill="#74e2c0" font-size="25" font-weight="700" text-anchor="end">780.000</text>
+<rect x="386" y="241" width="388" height="64" rx="10" fill="#44362a"/>
+<text x="406" y="280" fill="#ffd087" font-size="17" font-weight="700" text-anchor="start">Açık fark</text>
+<text x="752" y="282" fill="#ffd087" font-size="25" font-weight="700" text-anchor="end">2.000</text>
+<rect x="26" y="324" width="748" height="1" rx="0" fill="#394250"/>
+<text x="30" y="360" fill="#74e2c0" font-size="17" font-weight="700" text-anchor="start">2.000 TL incelemede   /   İlgili siparişleri ve kesinti satırlarını karşılaştırın.</text>
+</svg>
