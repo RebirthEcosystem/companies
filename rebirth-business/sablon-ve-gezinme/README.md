@@ -9,7 +9,7 @@ Ekranı olan her Rebirth ürününün gezinmesini yazılı hâle getiriyoruz: ü
 | Tur | Belge | Durum |
 |---|---|---|
 | — | [00 · Ekran ve şablon haritası](00-ekran-ve-sablon-haritasi.md) | Taslak 2.1 |
-| — | [01 · Ortak gezinme kuralları](01-ortak-gezinme-kurallari.md) | **Sürüm 1.3, mutabık**; P9'daki üç **Ö** satırı hariç |
+| — | [01 · Ortak gezinme kuralları](01-ortak-gezinme-kurallari.md) | **Sürüm 1.4, mutabık**; P11'i ChatGPT henüz görmedi |
 | — | [02 · İlk deneme](02-deneme-erp-crm-cms.md) | Tarihsel; okumak gerekmez |
 | — | [03 · ERP](03-erp.md) | Taslak 2 |
 | — | [04 · CRM](04-crm.md) | Taslak 2.1; kapanış ve erteleme kararları onaylı |
@@ -18,9 +18,9 @@ Ekranı olan her Rebirth ürününün gezinmesini yazılı hâle getiriyoruz: ü
 | 2 | [07 · Yönetim ailesi](07-yonetim.md): Yönetim Merkezi · Store · Bağlantılarım · Lisans Merkezi (müşteri yetkilisi) | Taslak 2; değerlendirme işlendi, kararlar onaylı |
 | 3 | [08 · Ticari aile](08-ticari-aile.md): Orbit · POS · B2B · E-Ticaret · Lojistik · Pazarlama ve Sadakat | Taslak 2; değerlendirme işlendi, kararlar onaylı |
 | 4 | [09 · Operasyon ailesi](09-operasyon.md): Destek Masası · Servis Yönetimi · MRP · C2C | Taslak 2; değerlendirme işlendi, karar onaylı |
-| 5 | [10 · Çalışan ve bilgi ailesi](10-calisan-ve-bilgi.md): HR · WORK · LMS · Meridian | **Taslak 1; değerlendirme bekleniyor** |
-| 6 | AI Mail · AI Contacts · AI Drive · AI Identity | Sırada; mevcut arayüzleri de incelenecek |
-| 7 | Otomasyon · Entegrasyon Merkezi · Veri Entegrasyon Stüdyosu · Çıktı Merkezi · İletişim Merkezi · Satış ve Yayın Noktaları · Sistem Sağlığı · Node Admin · Merkez Paneli · Login · Rebirth Status | |
+| 5 | [10 · Çalışan ve bilgi ailesi](10-calisan-ve-bilgi.md): HR · WORK · LMS · Meridian | Taslak 2; değerlendirme işlendi, kararlar onaylı |
+| 6 | [11 · AI uygulamaları](11-ai-uygulamalari.md): AI Mail · AI Contacts · AI Drive · AI Identity. **Yalnız ekleme istekleri** (P11) | **Taslak 1; değerlendirme bekleniyor** |
+| 7 | Otomasyon · Entegrasyon Merkezi · Veri Entegrasyon Stüdyosu · Çıktı Merkezi · İletişim Merkezi · Satış ve Yayın Noktaları · Sistem Sağlığı · Node Admin · Merkez Paneli · Login · Rebirth Status | Sırada |
 | 8 | Çapraz denetim ve prototip brief'i | Her şey yazıldıktan sonra |
 
 Sıra Mustafa tarafından onaylandı (21 Aralık).
@@ -29,13 +29,15 @@ Sıra Mustafa tarafından onaylandı (21 Aralık).
 
 **ChatGPT**
 
-1. [10 · Çalışan ve bilgi ailesi](10-calisan-ve-bilgi.md): bölüm 1 (iki şapka, karışan sözcükler, çelişkiler), dört ürün, **bölüm 9** (yedi soru).
-2. [01 · Kurallar](01-ortak-gezinme-kurallari.md): yalnız **(1.3)** işaretli yerler (K8 tablosu, P9 güvenlik sınırı).
-3. [09 · Operasyon ailesi](09-operasyon.md): yalnız **§4.2** (iş emrinin dört durumu), **§4.3** (Başka işe geç), **§5.1** ve **§9**.
+> **Önce bunu bil (Mustafa'nın yönü, 21 Aralık):** AI Mail, AI Contacts, AI Drive ve AI Identity öteki yazılımlardan çok farklı bir şablona sahip ve neredeyse bitmiş ürünler. Baştan şablon değiştirmeleri istenmeyecek; yalnız **eklenmesini istediklerimiz** iletilecek. Kural P11 ve belge 11 buna göre yazıldı.
+
+1. [11 · AI uygulamaları](11-ai-uygulamalari.md): tamamı; **bölüm 10** (yedi soru). Eklenmesini istediğin başka bir şey varsa yaz; şablon değişikliği önerme.
+2. [01 · Kurallar](01-ortak-gezinme-kurallari.md): yalnız **(1.4)** işaretli yerler (P9 tablosu, P10, P11).
+3. [10 · Çalışan ve bilgi ailesi](10-calisan-ve-bilgi.md): yalnız **§3.3** (tamamlama politikası), **§5.1–5.2** (sayfanın sahibi, WORK'e aktarım) ve **§9**.
 
 **Gemini (dış göz, ilk okuma)**
 
-1. Bu sayfa → [01 · Kurallar](01-ortak-gezinme-kurallari.md) → [06 · Ortak ekranlar](06-ortak-ekranlar.md) → [07 · Yönetim ailesi](07-yonetim.md) → [08 · Ticari aile](08-ticari-aile.md) → [09 · Operasyon ailesi](09-operasyon.md) → [10 · Çalışan ve bilgi ailesi](10-calisan-ve-bilgi.md).
+1. Bu sayfa → [01 · Kurallar](01-ortak-gezinme-kurallari.md) → [06 · Ortak ekranlar](06-ortak-ekranlar.md) → [07 · Yönetim ailesi](07-yonetim.md) → [08 · Ticari aile](08-ticari-aile.md) → [09 · Operasyon ailesi](09-operasyon.md) → [10 · Çalışan ve bilgi ailesi](10-calisan-ve-bilgi.md) → [11 · AI uygulamaları](11-ai-uygulamalari.md) (yalnız ekleme; şablonları değişmez).
 2. Aranan: birbirini tutmayan yerler, ilk kez kullananın takılacağı adımlar, gereksiz karmaşıklık. Rebirth ürün işletmez, ürün sağlar; değerlendirme buna göre yapılır.
 
 Yanıtta belge ve bölüm numarası ver ("06 §9.1"). Metnin tamamını yeniden yazma; yalnız itirazını, gerekçesini ve önerini yaz. Klasöre kimin yazacağını Mustafa belirler.
@@ -46,7 +48,7 @@ Yanıtta belge ve bölüm numarası ver ("06 §9.1"). Metnin tamamını yeniden 
 2. Yalnız o turun ürünlerinin Companies sayfaları.
 3. 06, ortak ekranlarla kesişen yerlerde.
 
-Son okunan kaynak sürümleri: Companies `c954ae0`, Design Lab `dbb7025`. Kaynak o günden beri değişmediyse yeniden okunmaz; değiştiyse yalnız farkı okunur.
+Son okunan kaynak sürümleri: Companies `c954ae0`, Design Lab `dbb7025`, rebirth-identity `70ed778` (0.34.0), Atlas `db69929`. Kaynak o günden beri değişmediyse yeniden okunmaz; değiştiyse yalnız farkı okunur.
 
 ## Çalışma kuralları
 
@@ -59,17 +61,18 @@ Son okunan kaynak sürümleri: Companies `c954ae0`, Design Lab `dbb7025`. Kaynak
 
 ## Bekleyen kararlar
 
-1. Meridian'da klavyeyle açılan sayfanın varsayılan olarak kişisel olması ve kişisel sayfadaki kararın WORK'e aktarılması (10 §5.1). ChatGPT'nin görüşünden sonra.
 1. "Cari"nin İngilizce karşılığı.
 1. `G` sonrası kısayol harfleri (kullanıcı testi) ve Tezgâh'taki sınırı (06 S3).
 
 **Onaylananlar (Mustafa, 21 Aralık):** CRM kapanış sonuçları, iki başarı oranı ve erteleme · ilk açılış ekranı (06 §2.1) · Store'da fiyatı görme ile satın almanın ayrı yetki olması (07 §4.1) · düğümler arasında kontrollü hak tahsisi (07 §6.1) · B2B'de salt okunur "Bayi gözüyle gör" (08 §4) · güvenli çevrimdışı saha (01 P9). İlk onaydan sonraki beşi ChatGPT'nin belirttiği kapsam ve güvenlik koşullarıyla.
 Tur 4: ustanın yayımlanmış plan içinde kontrollü olarak başka işe geçebilmesi (09 §4.3), aynı koşullarla.
+Tur 5: Meridian sayfasının sahibinin bağlama göre belirlenmesi ve kişisel karardan WORK'e açık sahiplik geçişi (10 §5.1–5.2) · çevrimdışı güvenlik sınırı (01 P9), ek koşullarla.
+Tur 6 yönü: AI uygulamalarının şablonu değiştirilmez, yalnız ekleme istenir (01 P11).
 
 ## Katalog sayfalarına sonra işlenecekler
 
 - `crm.md`: "ERP’de teklif hazırla" → "Teklif hazırla". `#sonuc`: üç kapanış sonucu, iki başarı oranı, ertelenen fırsat.
 - Bekleyenler tanımı (06 S1): `sozluk.md`, `tezgah.md`, `islerim.md`, `deneyim.md`, README, `readme_for_agents.md`, `kisa-tanitim.md`.
 - `bildirim.md`: "İşlemler" sekmesi → "Onaylar".
-- Tur 2'nin notları: 07 §13. Tur 3'ün notları: 08 §12. Tur 4'ün notları: 09 §10. Tur 5'in notları: 10 §10.
+- Tur 2'nin notları: 07 §13. Tur 3'ün notları: 08 §12. Tur 4'ün notları: 09 §10. Tur 5'in notları: 10 §10. Tur 6'nın notları: 11 §11.
 - `ai-contacts.md`: kişisel söz İşlerim'de yalnız WORK görevine bağlıysa görünür.

@@ -1,8 +1,10 @@
-# Ortak gezinme kuralları · Sürüm 1.3 (mutabık)
+# Ortak gezinme kuralları · Sürüm 1.4 (mutabık)
 
 21 Aralık 2026 · Proje belgesi. Bu klasör dışında hiçbir depoya aktarılmaz; kalıcı yeri sonra belirlenir (Mustafa, 21 Aralık). Bütün ürünlerin menüleri bu kurallarla yazılır.
 
-**Sürüm 1.3 (21 Aralık, Tur 4 sonucu):** K8 kayıt türü bazında netleşti, P9'a güvenlik sınırı eklendi. Yeni yerler **(1.3)** ile işaretlidir. P9'da **Ö** yazan üç satır Claude'un önerisidir, henüz mutabık değildir.
+**Sürüm 1.4 (21 Aralık, Tur 5 sonucu):** P9'un güvenlik sınırı onaylandı ve düzeltildi; yeni kurallar **P10** (kendi sayfam) ve **P11** (bitmiş ürünün şablonu değiştirilmez). P11 Mustafa'nın yönüdür, ChatGPT henüz değerlendirmedi. Yeni yerler **(1.4)** ile işaretlidir.
+
+**Sürüm 1.3 (21 Aralık, Tur 4 sonucu):** K8 kayıt türü bazında netleşti, P9'a güvenlik sınırı eklendi. Yeni yerler **(1.3)** ile işaretlidir.
 
 **Sürüm 1.2 (21 Aralık, Tur 3 sonucu):** yeni kurallar **K8** (ERP zorunlu kapı değildir) ve **P9** (çevrimdışı saha); P5a onaylandı. Yeni yerler **(1.2)** ile işaretlidir.
 
@@ -275,15 +277,20 @@ Hiçbir liste kalmazsa grup çizilmez. Ürün belgelerindeki "Ortak kayıtlar" t
 - Yeniden aktarım ikinci kayıt oluşturmaz. Çakışan ya da artık geçerli olmayan iş **incelemeye** düşer, sessizce silinmez.
 - Bekleyen kayıt sayısı ekranda sürekli görünür; oturum kapatılırken söylenir.
 
-**Güvenlik sınırı (1.3).** Sahada işi bitirmek ile merkezdeki kaydı kesinleştirmek ayrı şeylerdir. Çevrimdışı cihaz yeni yetki veremez; önceden doğrulanmış yetkinin içinde çalışır.
+**Güvenlik sınırı (1.3; Mustafa ek koşullarla onayladı, 21 Aralık, 1.4).** Sahada işi bitirmek ile merkezdeki kaydı kesinleştirmek ayrı şeylerdir. Çevrimdışı cihaz yeni yetki veremez; önceden doğrulanmış yetkinin içinde çalışır.
 
 | Olay | Cihazda | Bağlantı gelince |
 |---|---|---|
-| Çevrimdışı yetki süresi doldu | Yeni iş başlatılamaz. Başlamış işin kanıtı alınmaya devam eder, "İncelenecek" yazar (Ö) | Kayıt incelemeye gider (Ö) |
-| Cihazda kişi değişti | Öncekinin bekleyenleri kilitli kalır; yeni kişi yalnız sayısını görür, içeriğini açamaz (Ö) | Her kayıt onu yapan kişinin adıyla aktarılır |
+| Çevrimdışı yetki süresi doldu | Yeni iş başlamaz, yeni hassas veri açılmaz, mali işlem ve stok kesinleştirmesi yapılmaz. Yalnız başlamış işin izin verilen kanıtı kaydedilir | Yetki ve kaydın durumu yeniden kontrol edilir; gerekiyorsa incelemeye gider |
+| Cihazda kişi değişti | Öncekinin kayıtları şifreli ve kilitli kalır. Yeni kişi müşteri, ürün, şirket ya da **sayı görmez**; yalnız "Eşitleme bekliyor" yazar | Her kayıt onu yapan kişinin adıyla aktarılır |
 | Kişinin yetkisi kaldırıldı | Cihaz bunu bağlanınca öğrenir | Bekleyen kayıtlar **kendiliğinden kesinleşmez**, incelemeye gider |
 | Stok ya da seri no çakıştı | Sarf "geçici" yazar | İncelemeye gider |
-| Aynı iş iki cihazdan bildirildi | — | Tek işlem olur; ikincisi ilkine bağlanır, fark varsa incelemeye gider |
+| Aynı **bildirim** yeniden aktarıldı | — | Tek işlem olur; ölçüt bildirimin kimliğidir, iş emri değil |
+| Aynı işe iki kişi ayrı bildirim yaptı | — | **İkisi de korunur** (iki ustanın adetleri toplanır). Çelişenler incelemeye gider |
+
+**P10 · Kendi sayfam (1.4).** Kişinin kendisiyle ilgili kayıtları, başkalarının kaydını yönettiği ekranlardan ayrı bir yüzdür: HR'da **Benim**, LMS'te **Eğitimlerim**. İkinci uygulama ya da hesap gerekmez. Uzman ve yönetici menüsünde **Ayarlar'ın hemen üstünde** durur; menü uzunsa bu iki satır altta sabit kalır, kaydırınca kaybolmaz. Kişi bu yüzde yönetici yetkisini kendi talebi için kullanamaz. Ayrıntı: 10 §1.1.
+
+**P11 · Bitmiş ürünün şablonu değiştirilmez (1.4; Mustafa'nın yönü, 21 Aralık).** AI Mail, AI Contacts, AI Drive ve AI Identity kendi şablonlarıyla geliştirildi ve büyük ölçüde tamamlandı. Bu belgeler onlardan yerleşim, menü sırası, renk, kısayol ya da alt çubuk değişikliği **istemez**; yalnız **ekleme** ister. Ekleme var olan bir yere yapılır, var olanı yerinden oynatmaz; ürün aynı işi başka yolla zaten yapıyorsa istek karşılanmış sayılır. Ortak kurallardan yalnız yetki (Y), ortak kayıt (K1, K4), geçiş (U) ve ekosisteme çıkış yolu zorunludur. Ayrıntı: 11.
 
 **P6 · Tezgâh bir çalışma ortamıdır, uygulama değildir.** Kullanıcı ERP'yi açarak Tezgâh'a girer ve orada CRM fırsatını da açabilir (U5). Hub'da ayrı kutucuk yoktur. **(1.1)** Tek Tezgâh vardır: ray seçili ürünündür, etkin pencereye göre değişmez; başka ürün seçilince pencereler ve iş rafı yerinde kalır (06 §9.1).
 

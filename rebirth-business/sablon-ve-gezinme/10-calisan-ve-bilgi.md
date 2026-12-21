@@ -1,6 +1,6 @@
-# Çalışan ve bilgi ailesi gezinmesi · Taslak 1
+# Çalışan ve bilgi ailesi gezinmesi · Taslak 2
 
-21 Aralık 2026 · Tur 5. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.3'e ve [ortak ekranlara](06-ortak-ekranlar.md) dayanır; onlarda yazılan burada yinelenmez.
+21 Aralık 2026 · Tur 5; ChatGPT değerlendirmesi işlendi, sonuçlar bölüm 9'da. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.4'e ve [ortak ekranlara](06-ortak-ekranlar.md) dayanır; onlarda yazılan burada yinelenmez.
 
 **Kapsam:** [HR](#hr) (İK, yönetici, çalışan) · [WORK](#work) · [LMS](#lms) (koordinatör, eğitici, öğrenen) · [Meridian](#meridian). Bir ürünün ekranını yapan yalnız bölüm 1'i ve o ürünün bölümünü okur.
 
@@ -14,12 +14,12 @@
 
 Bu ailede kullanıcı çoğu zaman iki rolle gelir: İK uzmanı da izin ister, eğitim koordinatörü de ders alır. Öte yandan çalışanların çoğunun **kullanıcı koltuğu yoktur** (K: HR'da kendi işlemi, LMS'te öğrenme koltuk istemez).
 
-**Öneri kural · Kendi sayfam.** HR ve LMS'te kişinin **kendisiyle ilgili** kayıtları, başkalarının kaydını yönettiği ekranlardan ayrı bir yüzdür:
+**Kural P10 · Kendi sayfam.** HR ve LMS'te kişinin **kendisiyle ilgili** kayıtları, başkalarının kaydını yönettiği ekranlardan ayrı bir yüzdür:
 
 | Kullanıcı | HR'ı açınca | LMS'i açınca |
 |---|---|---|
 | Koltuğu olmayan çalışan | Doğrudan **Benim** (Cep) | Doğrudan **Eğitimlerim** (Cep) |
-| Yönetici ya da uzman | Kendi iş ekranı; sol gezinmenin en altında, Ayarlar'ın üstünde **Benim** | Aynı yerde **Eğitimlerim** |
+| Yönetici ya da uzman | Kendi iş ekranı; sol gezinmede Ayarlar'ın hemen üstünde, altta sabit **Benim** | Aynı yerde **Eğitimlerim** |
 | Uygulama hesabı olmayan çalışan (Hasan) | Açmaz; işlemini İK ya da ortak terminal yapar (K) | Eğitici oturumda organizasyondan seçer (K) |
 
 - "Benim" ekranında uzmanın yetkileri **çalışmaz**: kendi ücretini uzman ekranından değil buradan görür, kendi iznini onaylayamaz (K).
@@ -29,7 +29,8 @@ Bu ailede kullanıcı çoğu zaman iki rolle gelir: İK uzmanı da izin ister, e
 
 | Sözcük | Ayrım | Menüde yazan |
 |---|---|---|
-| **Görev** | Yapılacak iş (WORK) · kişinin unvanı (`sozluk.md`) | Yalın "Görev" yalnız iştir; unvan **Pozisyon** yazar |
+| **Görev** | Yapılacak iş · kişinin organizasyondaki yeri (`sozluk.md`: "Görev (pozisyon)") | Yalın "Görev" yalnız iştir |
+| **Pozisyon · Unvan · Rol** | Organizasyondaki görev yeri · mesleki ya da kurumsal unvan · sistem erişimi ve işlem yetkisi | Üçü ayrı alandır; birbirinin yerine yazılmaz |
 | **Karar** | Meridian'daki gerekçeli iş kararı · İşlerim'deki onay | Meridian'da **Kararlar**; onayda **Onayımda** |
 | **Toplantı** | İnsanların toplantısı (WORK) · ajanlarla tartışma (Meridian) | WORK'te **Toplantılar**; Meridian'da **Değerlendirmeler** |
 | **Süre** | Mesai (HR) · görev eforu (WORK) · iş emri işçiliği (MRP) · kasa oturumu (POS) | Hiçbiri ötekine akmaz (K). HR'da **Devam ve puantaj**, WORK'te **Efor** |
@@ -44,7 +45,9 @@ Bu ailede kullanıcı çoğu zaman iki rolle gelir: İK uzmanı da izin ister, e
 | "Menteşe testini yap" | WORK: hangi toplantıda, hangi projede, neye bağlı |
 | "M2 fark modülü" | LMS: dersin kendisi, öteki eğitimlerim |
 
-Meridian İşlerim'e iş koymaz; karar WORK'e aktarılınca görev doğar.
+İki ekranın **aynı** görevi göstermesi tekrar değildir; ayrı kayıt üretmeleri tekrar olurdu.
+
+Meridian'daki karar kendiliğinden görev doğurmaz; WORK'e aktarılınca doğar. Ama zamanlanmış bir değerlendirme insan incelemesi ya da onayı bekliyorsa bu bir sistem işidir ve **WORK edinilmese de** İşlerim'de görünür.
 
 ### 1.4 Bir karar dört ürünü nasıl geçer?
 
@@ -101,13 +104,14 @@ Hiçbiri Tezgâh değildir. DS 03 WORK'e isteğe bağlı çoklu pencere tanır; 
 | **Bordro dönemleri** | Farkı incelemek, mühürlemek, sonucu almak | Bugün | Dönemlik iş; ayrı yetki | K |
 | **Süreler** | Bildirim, izin yenileme, muayene | İşlerim | Kanıtla kapanan yükümlülükler | K |
 | **Özlük belgeleri** (Eksik · Süresi dolan · İmha önerisi) | Belge tamlığı | Çalışan kartı | Bütün çalışanlar için kuyruk | K |
-| **Ayarlar** | İzin ve kadro kuralları · çalışma düzenleri · belge türleri ve saklama · dış müşavir erişimi | Komut | A7 | K |
 | **Benim** | Kendi iznim, pusulam | Hesap menüsü | §1.1 | Ö |
+| **Ayarlar** | İzin ve kadro kuralları · çalışma düzenleri · belge türleri ve saklama · dış müşavir erişimi | Komut | A7 | K |
 
-**Sade (tek kişi İK'ya da bakıyorsa):** Bugün · Çalışanlar · Talepler · Bordro dönemleri · Ayarlar · Benim. Hedefler (T2a): *İlk çalışanımı ekle · İzin kuralımı seç · İlk bordro girdimi hazırla*.
+**Sade (tek kişi İK'ya da bakıyorsa):** Bugün · Çalışanlar · Talepler · Bordro dönemleri · Benim · Ayarlar. Hedefler (T2a): *İlk çalışanımı ekle · İzin kuralımı seç · İlk bordro girdimi hazırla*.
 **Ücret, Sağlık ve Hukuki** için menüde satır yoktur; çalışan kartında bölmedir. Yetkisi olmayana bölmenin adı da sayısı da çizilmez (K).
 
-**Çalışan kartı sekmeleri:** Özet · İstihdam · İzin · Devam · Belgeler · Zimmet · (yetkiyle) Ücret · Sağlık · Hukuki · Geçmiş.
+**Çalışan kartı sekmeleri:** Özet · İstihdam · İzin · Devam · Belgeler · Zimmet · (ayrı yetkiyle) **Hedefler ve değerlendirmeler** · Ücret · Sağlık · Hukuki · Geçmiş.
+**Hedefler ve değerlendirmeler:** dönem hedefleri, insanın yazdığı değerlendirme ve görüşme notları (K). Çalışan kendisininkini Benim'de görür (Ö). Puan, sıralama ya da yapay zekâ yorumu yoktur.
 Üstte ne zamandan beri, hangi şirkette yazar. **Ne zaman geçerli?** her değişikliğin ilk sorusudur; geçmişe tarihli değişiklik kapanmış dönemi değiştirmez, fark satırı önerir (K).
 
 | Kayıt | Birincil | Daha fazla |
@@ -127,7 +131,7 @@ Hiçbiri Tezgâh değildir. DS 03 WORK'e isteğe bağlı çoklu pencere tanır; 
 
 **Ekibim:** bugün kim var, bekleyen talepler, eksik giriş. İzin kararı karar kartındadır (06 §5) ve kart HR'da ya da İşlerim'de aynıdır: hak ve bakiye · **o gün kalanlar** · asgari kadro · geri alma koşulu (K). Kart açıkken kadro değişirse düğme kapanır, "Kadro değişti, yeniden bak" yazar (K).
 
-Yöneticide Ücret, Sağlık ve Özlük yoktur; ekip yöneticisi olmak bunları açmaz (K).
+Yönetici ekibinin **Hedefler ve değerlendirmeler**ine yetkisi varsa çalışan kartından girer. Ücret, Sağlık ve Özlük yoktur; ekip yöneticisi olmak bunları açmaz (K).
 
 ### 2.3 Çalışan
 
@@ -174,6 +178,7 @@ Yöneticide Ücret, Sağlık ve Özlük yoktur; ekip yöneticisi olmak bunları 
 Sekmeler: **Genel bakış · Görevler · Toplantılar · Dosyalar · Kişiler**.
 Görevler sekmesinde görünüm seçici: `Liste | Pano | Zaman çizelgesi | Takvim`. Seçim kişiye özeldir; dört görünüm de aynı süzgeci korur.
 
+- Bir görev **aynı şirketin** birden çok projesinde görünebilir (K). Farklı şirketlerin projeleri tek kayıtta birleşmez; **ilişkili proje** ve **ilişkili görev** bağıyla yürür, her biri kendi şirketinin yetkisiyle açılır (K).
 - Projenin **şirketi** başlıkta her zaman yazar; menüden açılan yeni proje çalışma şirketindedir (K).
 - Panoda sütuna taşımak durumu değiştirir; **Tamamlandı'ya sürüklenemez**, çünkü tamamlanma koşula ve kabule bağlıdır. Sürüklenirse "Teslim et" açılır.
 - Zaman çizelgesinde bağımlı görev kayınca etkilenen tarihler taslak görünür, onaylanınca işlenir.
@@ -192,13 +197,16 @@ Görevler sekmesinde görünüm seçici: `Liste | Pano | Zaman çizelgesi | Takv
 |---|---|---|
 | Kendi görevim | **Tamamla** | — |
 | Bana verilen görev | **Teslim et** → "Tamamlanmaya aday" (K) | **Kabul et** · Geri gönder (nedenli) |
+| Doğrulanabilir koşul (ör. sipariş kesinleşti) | — ; koşul gerçekleşince kendiliğinden tamamlanır, nedeni yazar (K) | — |
 | Bağımsız onay isteniyor | **Teslim et** | **Kabul et** → "Onay bekliyor" (K) |
+
+Hangi satırın geçerli olduğunu **görev türü ya da proje politikası** belirler; küçük ekip kabul adımını politikadan kapatabilir. Kişi, zorunlu kabulü ya da bağımsız onayı kendi görevinde kaldıramaz.
 
 **Dayanağı değişti:** görevin üstünde şerit; `Karşılaştır` · `Yeni sürüme göre sürdür` · `Gerekmiyor, kapat`. Kaynağı göremeyen yalnız değiştiğini öğrenir (K).
 
 | Kayıt | Birincil | Daha fazla |
 |---|---|---|
-| Görev | Tabloya göre | Alt görev · Başka projede de göster · Başkasına ver · Efor gir · Dış yükleme iste · Kopyala |
+| Görev | Tabloya göre | Alt görev · Aynı şirketin başka projesinde de göster · İlişkili görev bağla · Başkasına ver · Efor gir · Dış yükleme iste · Kopyala |
 | Toplantı | **Cümleyi göreve dönüştür** | Sözleri öner (AI taslak) · Meridian'da tartış · Sonraki toplantıyı aç |
 | Proje | Görev ekle | Şablon yap · Bağlı finansal proje · Dış katılımcı davet et · Kapat |
 
@@ -226,12 +234,12 @@ Görevler sekmesinde görünüm seçici: `Liste | Pano | Zaman çizelgesi | Takv
 | **Yükümlülükler** (Mevzuat · Şirket kuralı · Öneri) | Kimin neyi, ne zamana kadar alması gerektiği | HR çalışan kartı; İşlerim | Takvimi LMS yönetir (K) | K |
 | **Oturumlar** | Yüz yüze eğitimin yeri, katılımı, tutanağı | Yükümlülük kartı | Zaman eksenli iştir | K |
 | **Değerlendirme** (yetkiyle) | Açık uçlu yanıt, itiraz, saat sapması | İşlerim | Sınav cevabı ayrı izindir (K) | K |
-| **Değişiklik etkisi** | Çizim değişti: hangi ders, kimler | Eğitim kartındaki uyarı | Ürünün ayırt edici işi; bir kayda değil birçok derse bakar | K |
+| **Değişiklik etkisi** | Çizim değişti: hangi ders, kimler | Bugün'deki uyarı doğrudan buraya gelir; eğitim kartı | Ürünün ayırt edici işi; bir kayda değil birçok derse bakar | K |
 | **Akademi** (varsa) | Dışa açık programlar, ücretli eğitim, konu önerileri | Satış ve Yayın Noktaları | Dış öğrenenin gördüğü yer | K |
-| **Ayarlar** | Kitle kuralları · geçme ve deneme · sapma eşiği · tutanak şablonu | Komut | A7 | K |
 | **Eğitimlerim** | Kendi eğitimim | İşlerim (zorunlu) | §1.1 | Ö |
+| **Ayarlar** | Kitle kuralları · geçme ve deneme · sapma eşiği · tutanak şablonu | Komut | A7 | K |
 
-**Sade:** Bugün · Eğitimler · Atamalar · Oturumlar · Ayarlar · Eğitimlerim. Hedefler: *İlk dersimi hazırla · Birine ata · İlk oturumumu aç*.
+**Sade:** Bugün · Eğitimler · Atamalar · Oturumlar · Eğitimlerim · Ayarlar. Hedefler: *İlk dersimi hazırla · Birine ata · İlk oturumumu aç*.
 **Ekip yöneticisi** LMS'te yalnız `Ekibimin eğitimleri` ve `Eğitimlerim`i görür: kim tamam, kim eksik; sınav yanıtı görünmez (K).
 
 | Kayıt | Birincil | Daha fazla |
@@ -261,7 +269,7 @@ Uygulanamayan seçenek gizlenmez: ülke kuralı tam tekrar istiyorsa "Yalnız de
 | Eğitimlerim | En üstte **Devam et**; altında zorunlular (tarihiyle), sonra isteğe bağlılar |
 | Ders | Bölümler, ilerleme, `Asistana sor` (yalnız ders kaynaklarından, K) |
 | Ne değişti? | Eski ve yeni çizim yan yana; yalnız değişen adım |
-| **Sınav** | Ortak çubuk, bildirim, arama ve AI Asistan **kalkar** (K: asistan kapalı). Kalan süre, soru, `Sonraki`, `Bitir`. Bağlantı koparsa yanıt cihazda kalır |
+| **Sınav** | Ortak çubuk, bildirim, arama ve AI Asistan **kalkar** (K: asistan kapalı). Kalan süre, soru, `Sonraki`, `Bitir`. Kısıt düğme gizlemekten ibaret değildir: oturum sürerken asistan, arama, kısayol yolları ve cevap anahtarı **yetki düzeyinde** kapalıdır. Çevrimdışı bitirince "Cihazda kaydedildi" yazar; belge ancak merkez doğrulayınca oluşur |
 | Belgelerim | Belge, hangi sürüm, geçerlilik; `Doğrulama bağlantısı` |
 
 `+` yoktur: öğrenen bir şey başlatmaz. **Dış öğrenen** aynı üç ekranı işletmenin markasıyla görür; Rebirth ortak çubuğu yoktur.
@@ -293,7 +301,14 @@ Meridian'da **sayfa ağacı menünün kendisidir** (P7). Üstte dört sabit sat�
 
 **Sade:** Son açılanlar · Kararlar · Kişisel · Şirket. Ötekiler ilk kullanımda belirir. Hedefler: *İlk sayfamı yaz · Bir kayıt bağla · Bir soru sor*.
 
-**En önemli kural: nerede yazdığım hiç belirsiz kalmaz.** Sayfa başlığının üstünde sürekli "Kişisel · yalnız siz" ya da "Mobilya A.Ş. · Ürün ekibi" yazar. `+` ağaçta hangi başlığın altındaysa orada açılır; klavyeyle açılan yeni sayfa **kişiseldir** (Ö: güvenli varsayılan).
+**En önemli kural: nerede yazdığım hiç belirsiz kalmaz.** Sayfa başlığının üstünde sürekli "Kişisel · yalnız siz" ya da "Mobilya A.Ş. · Ürün ekibi" yazar. Yeni sayfanın sahibi açıldığı yere göre belirlenir; kullanıcı oluştururken görür ve yetkisi içinde değiştirir (Mustafa onayladı, 21 Aralık):
+
+| Yeni sayfa nereden açıldı? | Sahibi |
+|---|---|
+| Meridian başlangıcı, kişisel sayfa ya da klasör | Kişisel |
+| Kurumsal sayfa ya da klasör | O şirket ya da ekip |
+| Başka üründen geçiş | Açıkça gösterilen ilgili şirket |
+| Bağlam belirsiz | Kişisel; kapsam görünür |
 
 ### 5.2 Sayfa
 
@@ -303,6 +318,7 @@ Meridian'da **sayfa ağacı menünün kendisidir** (P7). Üstte dört sabit sat�
 | Orta | Bloklar. `/` blok ekler, `@` kişi ya da kayıt bağlar |
 | Sağ (P8) | Kaynaklar · Bağlananlar (bu sayfa nerede, hangi gerekçeyle) · AI Asistan |
 
+- Kişisel sayfaya bağlanan kurumsal kaynak **kişisel olmaz**. Bu, canlı referans kadar ondan üretilen özet, analiz, grafik ve anlık görüntü için de geçerlidir. Çalışan ayrılınca kendi notları kalır; kurumsal kaynaktan üretilmiş, aktarılmasına izin verilmemiş içerik kapanır.
 - Bağlanan kaydın nasıl duracağı eklerken seçilir: **Canlı** ya da **Bugünkü hâli** (tarihiyle) (K).
 - Okuyucunun göremediği kaynak yerinde "Bu kaynağı görme yetkiniz yok" yazar; adı ve türü yazmaz (K `arama-ve-referans.md`).
 - İki sayfa arasındaki çizgi gerekçe ister; atlanabilir ama boş kalan bağ "gerekçesiz" görünür (Ö).
@@ -316,13 +332,26 @@ Meridian'da **sayfa ağacı menünün kendisidir** (P7). Üstte dört sabit sat�
 
 **Paylaş ile Rapor yayımla ayrıdır** ve aynı pencerede sunulmaz: ilki sayfayı kaynak yetkileriyle açar, ikincisi veriyi **dışa çıkarır** ve bunu söyler (K).
 
+**Kişisel karardan şirket planına** (Mustafa onayladı, 21 Aralık). `WORK planına aktar` kişisel sayfada bir **sahiplik geçişidir** ve önizleme açar:
+
+| Önizlemede | Kural |
+|---|---|
+| Hedef şirket ve proje | Seçilmeden ilerlemez |
+| Paylaşılacak karar metni | Yalnız bu metin şirkete geçer; düzenlenebilir |
+| Kaynaklar | Yalnız izin verilenler; erişilemeyen ya da özel olan işaretsiz ve kapalıdır |
+| Sorumlular ve tamamlanma koşulları | WORK'ün kuralıyla |
+
+- Özel notlar, ajan görüşmeleri ve sayfanın kalanı kişiselde kalır.
+- Sonuçta şirkete ait **kurumsal karar** oluşur; WORK görevleri onun o günkü sürümüne bağlanır. Kişisel sayfanın sonradan değişmesi onu değiştirmez; yeni sürüm için yeniden aktarılır.
+- Çalışan ayrılsa da kurumsal karar şirkette kalır.
+
 ### 5.3 Değerlendirme ekranı
 
 Üstte soru ve bağlam; ortada ajanların görüşleri **yan yana** (ilk tur birbirini görmeden, K); altta kullanıcının yazım alanı; sağda açık itirazlar. Son söz kullanıcının düğmesidir: **Kararımı yaz**. Ajan kararı yazamaz. "Her pazartesi yinele" burada kurulur; şirket, kimlik ve onay koşulu sorulur (K).
 
 **AI Asistan ile fark:** Asistan açık sayfaya yardım eder, tek yanıtı vardır. Değerlendirme, seçilmiş birden çok ajanla yürütülen ve saklanan bir çalışmadır. Yazım alanları aynı ekranda birlikte açık durmaz.
 
-**Kısayollar:** `Alt N` yeni kişisel sayfa · `/` blok · `@` bağla · `Ctrl K` ara.
+**Kısayollar:** `Alt N` yeni sayfa (sahibi yukarıdaki tabloya göre) · `/` blok · `@` bağla · `Ctrl K` ara.
 **Sağ tık (ağaç):** Aç · Yeni pencerede aç · Alt sayfa ekle · Taşı · Paylaş · Bağlama ekle.
 **Telefon:** `Son açılanlar | Sayfalar | + | Kararlar | Ara`; `+`: Not (kişisel) · Fotoğraf · Ses notu (Ö). İlişki görünümü telefonda liste olur.
 **Ayrılan çalışan:** kişisel sayfaları onundur, kurumsal referansları kapanır (K). Bu yüzden Kişisel ağacın en altında kısa bir açıklama durur.
@@ -341,8 +370,8 @@ Kâğıt üzerinde yürütüldü.
 |---|---|---|
 | İlk kez kullanan işletme sahibi | Altı çalışanın iznini tutmak | Çalışanlar → ekle → kural seç; çalışan telefondan ister. **Risk:** hem İK hem yönetici hem çalışan aynı kişi; menüde "Benim" bu üç rolü ayırır |
 | Deneyimli operasyon çalışanı | Ay sonu bordro girdisi | Bordro dönemleri → farklar → mühürle; kapanmış döneme dokunmadan fark satırı |
-| Kurumsal yönetici | Üç şirkette ortak proje, gizli proje | Şirket başlıkta; gizli proje sayıdan bile anlaşılmaz |
-| Yapay zekâya iş devreden | "Bu siparişi tartışalım, sonra plana dök" | Değerlendirme → kararı insan yazar → WORK planı. **Risk:** kişisel sayfaya yazılan kararı ekip göremez; aktarırken kapsam sorulmalı |
+| Kurumsal yönetici | Üç şirketin birbirine bağlı üç projesi, biri gizli | Her proje kendi şirketinde, ilişkili proje bağıyla; gizli proje sayıdan bile anlaşılmaz |
+| Yapay zekâya iş devreden | "Bu siparişi tartışalım, sonra plana dök" | Değerlendirme → kararı insan yazar → WORK planı. Kişisel sayfadaysa aktarım önizlemesi kapsamı sorar |
 
 ## 8. En sık işlemler (R2)
 
@@ -358,19 +387,23 @@ Hepsi **varsayım**.
 | Öğrenen | Devam etmek · belge göstermek |
 | Meridian | Not yazmak · kayıt bağlamak · eski kararı bulmak |
 
-## 9. Değerlendirme için sorular
+## 9. Değerlendirme sonucu (ChatGPT, 21 Aralık)
 
-1. **§1.1:** "Kendi sayfam" ortak kural (01, P10) olsun mu? Yöneticide "Benim"in en altta durması doğru mu?
-2. **§1.2:** Meridian'da "Toplantı" yerine **Değerlendirme**, unvan için **Pozisyon** kabul mü?
-3. **§3.1:** WORK'teki **Görevler** ile İşlerim yeterince ayrışıyor mu, yoksa kullanıcı iki liste arasında mı kalır?
-4. **§3.3:** "Teslim et / Kabul et" ayrımı küçük ekipte fazla mı? Kapatılabilir mi olmalı?
-5. **§4.1:** "Değişiklik etkisi" menüde satır mı kalmalı, yoksa Bugün'de kuyruk mu olmalı?
-6. **§5.1:** Klavyeyle açılan sayfanın varsayılan olarak **kişisel** olması doğru mu? Kişisel sayfadaki karar WORK'e aktarılırken ne olmalı? (yeni ürün davranışı; Mustafa)
-7. **01 P9:** (1.3) tablosunda **Ö** yazan üç davranış (yetki süresi dolunca yeni iş başlamaz, bekleyen kilitlenir) kabul mü?
+| Konu | Sonuç |
+|---|---|
+| Kendi sayfam | Ortak kural oldu (**P10**); Ayarlar'ın hemen üstünde sabit |
+| Toplantılar · Değerlendirmeler | Kabul. Pozisyon, Unvan ve Rol ayrı tutuldu |
+| Görevler ve İşlerim | Kabul; Meridian'ın sistem işleri İşlerim'e düşebilir |
+| Teslim et · Kabul et | Varsayılan; politika ile esner, otomatik koşul eklendi |
+| Değişiklik etkisi | Ayrı menü kalır |
+| Meridian sayfasının sahibi ve WORK'e aktarım | Bağlama göre varsayılan; aktarım açık sahiplik geçişi. **Onaylandı** (Mustafa) |
+| Çevrimdışı güvenlik | Ek koşullarla. **Onaylandı** (Mustafa); 01 P9 |
+| Türetilmiş içerik · hedef ve değerlendirmeler · şirketler arası proje · bildirim bazında tekilleştirme · sınav yetkisi | Düzeltildi (§5.2, §2.1, §3.2, 01 P9, §4.3) |
 
 ## 10. Katalog sayfalarına sonra işlenecekler
 
 - `work.md`: "saha iş emrini" → "servis iş emrini"; `hr.md`: "MRP iş emrine" → "üretim iş emrine" (Ç11).
 - `meridian.md`, `lms.md`: dosyanın yeri Drive Hizmeti (Ç12). `meridian.md`: ajanlarla "toplantı" → "değerlendirme", kabul edilirse.
 - `hr.md`: demirbaş, avans ve ödemenin ERP yokken nasıl kapandığı (Ç13).
+- `sozluk.md`: "Görev (pozisyon)" tanımı unvan ve rolü birlikte sayıyor; Pozisyon, Unvan ve Rol ayrılmalı.
 - `hr.md`, `mrp.md`: "fazla mesai", "ek mesai" → "fazla çalışma" (Ç14).
