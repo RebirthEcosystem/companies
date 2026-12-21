@@ -200,7 +200,7 @@ Satırda: iş · kaynak kayıt · uygulama · şirket · son tarih · (varsa) ki
 | Onay | Karar kartında "%8 iskontoyu onayla" · Reddet | **Burada** (karar kartı tektir) |
 | İnceleme (belirsiz ödeme, e-belge, eksik bilgi) | İncele | Kaynak kayıtta; sonuç doğrulanınca kapanır |
 | Devir | Devralanı ata | Yönetim Merkezi |
-| WORK görevi | Tamamla · Görevi aç | **Burada** ya da WORK'te |
+| WORK görevi | Görevi açan da benimse **Tamamla**, değilse **Teslim et** (10 §3.3) · Görevi aç | **Burada** ya da WORK'te |
 | Zorunlu eğitim | Eğitimi aç | LMS |
 | Destek talebi · Servis ziyareti · Lojistik istisnası | Talebi aç · İş emrini aç · Gönderiyi aç | Kendi uygulaması |
 | Veri talebi | Adımı aç | Kişi ve Kuruluş |

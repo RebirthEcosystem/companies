@@ -1,6 +1,6 @@
-# Operasyon ailesi gezinmesi · Taslak 1
+# Operasyon ailesi gezinmesi · Taslak 2
 
-21 Aralık 2026 · Tur 4. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.2'ye ve [ortak ekranlara](06-ortak-ekranlar.md) dayanır; onlarda yazılan burada yinelenmez.
+21 Aralık 2026 · Tur 4; ChatGPT değerlendirmesi işlendi, sonuçlar bölüm 9'da. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.3'e ve [ortak ekranlara](06-ortak-ekranlar.md) dayanır; onlarda yazılan burada yinelenmez.
 
 **Kapsam:** [Destek Masası](#destek) · [Servis Yönetimi](#servis) (planlama, saha, atölye) · [MRP](#mrp) (planlama, istasyon) · [C2C Pazaryeri](#c2c) (operatör, moderatör). Bir ürünün ekranını yapan yalnız bölüm 1'i ve o ürünün bölümünü okur.
 
@@ -18,7 +18,7 @@ Bu ailede en çok karışan şey sözcüktür. Menüde, düğmede ve bildirimde 
 |---|---|---|---|
 | **Destek talebi** `#2184` | Müşterinin sorunu çözüldü mü? | Destek Masası | Temsilci, müşteriden doğrulayınca |
 | **Servis iş emri** `SE-36` | Teknik müdahale yapıldı mı? | Servis Yönetimi | Teknik tamamlama; talebi kapatmaz (K) |
-| **Üretim iş emri** `İE-41` | Ürün üretildi mi? | MRP | Son operasyon bitince |
+| **Üretim iş emri** `İE-41` | Ürün üretildi mi? | MRP | Yetkili kişi, kontroller bitince. **Son operasyonun bitmesi iş emrini kapatmaz** (§4.2) |
 | **Görev** | Ekipten kim, ne yapacak? | WORK | Görevin sahibi |
 
 ### 1.2 Bir arıza dört ürünü nasıl geçer?
@@ -49,12 +49,12 @@ Her geçişte dönüş yeri açılan kayıttır (U4). Aynı istek yinelenirse ye
 
 ### 1.4 Ortak kayıtlar (K8)
 
-ERP erişimi olmayan kullanıcıda görünen grup:
+En geniş hâli; ekran 01 K8'in üç koşuluyla daralır:
 
 | Ürün | Listeler |
 |---|---|
 | Destek Masası | Cariler · Siparişler · Hizmet faturaları (tekil paketin kendi faturası, K) |
-| Servis Yönetimi | Cariler · Kurulu cihazlar · Stok ve araç deposu · Servis faturaları |
+| Servis Yönetimi | Cariler · Stok ve araç deposu · Servis faturaları |
 | MRP | Ürünler · Stok durumu · Siparişler · Satın alma talepleri |
 | C2C Pazaryeri | Ürünler · Cariler (kurumsal satıcılar) · Komisyon faturaları |
 
@@ -101,6 +101,12 @@ Temsilci bütün gün kuyrukta çalışır; bu yüzden gelen kutusunun görünü
 
 **Yanıt alanı iki kiptir ve karıştırılamaz:** *Müşteriye yanıt* ("Mobilya A.Ş. mesajlaşma hattından") ile *İç not*. Kip adı düğmede de yazar: **Müşteriye gönder** / **Not ekle**. İç notun zemini farklıdır, ama ayrımı yalnız renk taşımaz.
 
+Ayrım davranışta da vardır:
+
+- Yanıt ve iç not **ayrı taslaklardır**. Kip değişince yazılan metin öteki alana taşınmaz; geri dönünce yerinde durur.
+- Taslak talebe bağlıdır. Başka talebe geçince o talebin kendi taslağı gelir.
+- `Ctrl Enter` yalnız etkin talebin etkin kipindeki eylemi çalıştırır.
+
 ### 2.3 Eylemler
 
 | Kayıt | Birincil | Dönüşümler | Daha fazla |
@@ -142,12 +148,12 @@ Temsilci bütün gün kuyrukta çalışır; bu yüzden gelen kutusunun görünü
 
 **Sade:** Bugün · Servis iş emirleri · Cihazlar · Ayarlar.
 
-**Servis iş emri** kartında iki şerit hep görünür:
+**Servis iş emri** kartında iki şerit vardır. **Etkin aşama ayrıntılı, öteki tek satır özettir** ("Kapanış: henüz başlamadı", "Hazırlık tamamlandı"); özet tıklanınca açılır.
 
 | Şerit | İçerik |
 |---|---|
 | **Hazır mı?** | Parça · teknisyen · garanti · randevu teyidi. Eksik olan yazar. **Eksikle yola çıkar** gerekçe ister (K) |
-| **Kapanış** | Teknik tamamlama · müşteri kabulü · fatura · tahsilat. Dördü ayrıdır, tek "Tamamlandı" yoktur (K) |
+| **Kapanış** | Teknik tamamlama · müşteri kabulü · fatura · tahsilat. Dördü ayrıdır, tek "Tamamlandı" yoktur (K). Garanti ya da sözleşme kapsamında fatura ve tahsilat **Gerekmiyor** yazar |
 
 | Kayıt | Birincil | Daha fazla |
 |---|---|---|
@@ -177,7 +183,7 @@ Ziyaret tek akıştır; bir sonraki adım hep en alttaki büyük düğmedir:
 | Konum | Yalnız Yola çıktım, Vardım, Bitirdim anında; ekranda söylenir (K) |
 
 Teknisyen yalnız o günkü kendi işlerini ve izinli cihaz geçmişini görür; iç maliyet çizilmez (K). Yetkili servisin teknisyeni aynı akışı kendi kuruluşu adına kullanır; İşlerim yerine kendi atamalarını görür (K).
-**AI Asistan:** Rapor taslağı ve önceki onarımlardan adımlar. Garanti reddi, ücret ve sarf önerilmez, karar insandadır (K).
+**AI Asistan:** Rapor taslağı ve önceki onarımlardan adımlar. **Parça önerebilir**, dayanağıyla (K); sarfı kesinleştiremez. Garanti, ücret, stok hareketi ve fatura kararı yetkili kişidedir (K).
 
 ### 3.3 Atölye istasyonu
 
@@ -199,15 +205,15 @@ Rayı MRP getirir (06 §9). Alan panelleri dört yuvalıdır (P2): Başlat · Ka
 |---|---|---|---|---|
 | `ANA` Başlangıç | — | — | Bugün başlayacak, durmuş hat, malzeme bekleyen, geciken sipariş | Kokpit |
 | `İŞ` İşlerim · `FAV` Favoriler | — | — | Ortak (06 §5) | — |
-| `PL` **Planlama** | Yeni plan taslağı · Tarih provası | **Çizelge** · Yayımlanmış planlar | Onay bekleyen plan · Fazla mesai talebi | Kapasite doluluğu · Plan–gerçekleşen |
-| `İE` **Üretim iş emirleri** | Yeni üretim iş emri | Üretim iş emirleri | Malzeme bekleyen · Başlayabilir · Anormal fire onayı | Gecikme nedenleri |
+| `PL` **Planlama** | Yeni plan taslağı · Tarih provası | **Çizelge** · Yayımlanmış planlar | Onay bekleyen plan · Fazla çalışma talebi | Kapasite doluluğu · Plan–gerçekleşen |
+| `İE` **Üretim iş emirleri** (ne üreteceğiz, hazır mı?) | Yeni üretim iş emri | Üretim iş emirleri | Malzeme bekleyen · Başlayabilir · Kapanışı bekleyen · Anormal fire onayı | Gecikme nedenleri |
 | `RÇ` **Reçeteler** | Yeni reçete · Yeni sürüm | Reçeteler · Rotalar · İş merkezleri | Eksik bilgi (kurulum doğrulayıcısı) | Nerede kullanılıyor |
-| `AT` **Atölye** | — | İstasyonlar · Bildirimler | Kalite kararı bekleyen · İncelemeye düşen bildirim | İş merkezi durumu |
+| `AT` **Atölye** (canlı durum: şu anda ne oluyor?) | — | İstasyonlar · Bildirimler | Kalite kararı bekleyen · İncelemeye düşen bildirim | İş merkezi durumu |
 | `FS` **Fason** | Gidiş irsaliyesi hazırla | Fason partileri | Eksik dönen · Geciken | Fasoncu performansı |
 | `ML` **Maliyet** (yalnız yetkiyle, K) | — | Maliyet kartları | — | Plan–gerçekleşen fark · Fire |
 | `TÜM` Tümü | — | Keşfet · Çalışma düzenim · **Üretim Ayarları** (A7) · Yönetim bağlantıları | — | — |
 
-ERP erişimi olmayan planlamacıda raya `KY` **Ortak kayıtlar** eklenir (K8).
+ERP'de açamadığı yetkili listeler varsa raya `KY` **Ortak kayıtlar** eklenir (K8).
 
 **Sade profil (tek kişilik atölye):** `ANA` · `İŞ` · `İE` · `RÇ` · `TÜM`. İş merkezi, kapasite, fason ve lot kullanılmaya başlanınca belirir (K: "ihtiyaç duydukça"). Hedefler: *İlk reçetemi yaz · İlk üretim iş emrimi aç · Üretildi de*.
 
@@ -217,7 +223,7 @@ ERP erişimi olmayan planlamacıda raya `KY` **Ortak kayıtlar** eklenir (K8).
 |---|---|
 | Çizelge penceresi | İş merkezi × gün; tam genişlikte açılır, siparişe ve reçeteye yan pencerede bakılır |
 | Taslak ve yayımlanmış plan | Başlıkta sürekli yazar. Atölye **yalnız yayımlananı** görür (K) |
-| Taşıma | Taslağı değiştirir. Sağ panel: kayan siparişler, öne çekilecek satın alma, ek mesai |
+| Taşıma | Taslağı değiştirir. Sağ panel: kayan siparişler, öne çekilecek satın alma, fazla çalışma |
 | **Karşılaştır** | İki plan yan yana (K) |
 | **Yayımla** | Etkilenen iş ve siparişlerle son kontrol. Ajan yayımlayamaz (K) |
 
@@ -227,6 +233,17 @@ ERP erişimi olmayan planlamacıda raya `KY` **Ortak kayıtlar** eklenir (K8).
 | Tarih provası | **Dayanakları gör** | Satışa "Tahmin" olarak bildir. Söz verme eylemi yoktur; sözü satış verir (K) |
 | Reçete | Yeni sürüm | Etkilenen iş emirleri · Kullanıldığı yerler |
 | Fason partisi | Dönüşü kaydet | Eksik için inceleme aç. "Fireye yaz" sonuç netleşmeden kapalıdır (K) |
+
+**Üretim iş emri dört ayrı durumdan geçer:**
+
+| Durum | Ne zaman | Kim |
+|---|---|---|
+| Operasyon tamamlandı | Usta **Bitir** dedi; yalnız o operasyon | Usta |
+| Üretim tamamlandı | Bütün operasyonlar bitti, miktar girildi | Sistem hesaplar |
+| Kontroller tamamlandı | Kalite, üretim girişi, sarf ve bekleyen çevrimdışı bildirimler | İlgili yetkililer |
+| **Kapatıldı** | Eksik kalmadı | Yetkili kişi; "Kapat" eksik varken nedenini yazar ve kapalıdır |
+
+Sade profildeki **Üretildi** bu durumları tek adımda geçirir; açık kontrol varsa geçirmez ve hangisinin eksik olduğunu yazar.
 
 **Kısayollar:** Tezgâh'ınkiler (06 §9.4) ve çizelgede `← → ↑ ↓` seçim, `Alt ←/→` bir gün kaydır (taslakta), `Enter` ayrıntı.
 **Telefon (planlamacı):** `Bugün | İş emirleri | Ara`. Çizelge okunur; plan masaüstünde yayımlanır.
@@ -240,12 +257,26 @@ ERP erişimi olmayan planlamacıda raya `KY` **Ortak kayıtlar** eklenir (K8).
 |---|---|
 | Üst | İstasyon adı · kişi · bağlantı ve **bekleyen bildirim sayısı** · Değiştir |
 | Orta | Ürün, çizim, büyük sayaç: **84 / 120** |
-| Alt | Altı büyük düğme: **Başlat / Duraklat · Adet bildir · Fire · Kalite · Talimat · Bitir** |
+| Alt | Altı büyük düğme: **Başlat / Duraklat · Adet bildir · Fire · Kalite · Talimat · Bitir**. Bitir yalnız **bu operasyonu** bitirir |
 
 - Giriş kart ya da PIN ile; cihazın tanınması kişiye yetki vermez (K). Hareketsizlikte kişi düşer, **iş ve sayaç durur sanılmaz**: sayacın sürdüğü yazar.
 - Duraklat neden ister; en sık dört neden büyük düğmedir.
 - Yanlış bildirim silinmez: **Son bildirimi düzelt** yeni kayıt ekler (K).
 - Menü, Hub, bildirim ve AI Asistan yoktur. Sıradaki iş "Bitir"den sonra kendiliğinden gelir; usta yayımlanmış sırayı görür, değiştiremez.
+
+**Başka işe geç (Mustafa onayladı, 21 Aralık).** Duran bir iş bütün istasyonu bekletmez. Yedinci düğme değildir; Duraklat'ta neden seçilince çıkar.
+
+| Adım | Ekran |
+|---|---|
+| 1 · Duraklat | Neden seçilir; süre ve gerçekleşen miktar korunur |
+| 2 · **Başka işe geç** | Yayımlanmış planda bu istasyonda yapılabilecek **hazır** işler |
+| 3 · Seç | Politika serbestse iş açılır; değilse "Vardiya amirinin kararı bekleniyor" |
+| 4 · **Önceki işe dön** | Üstte duran iş çubuğu; kaldığı adet, reçete sürümü ve bildirimler aynen |
+
+- Usta yayımlanmamış işe başlayamaz, başka istasyonun işini alamaz, operasyon sırasını ve malzeme tahsisini değiştiremez, kalite ve güvenlik engelini aşamaz, planı yayımlayamaz.
+- Çevrimdışıyken yalnız önceden yetkilendirilmiş, cihazda doğrulanabilen işler görünür; ötekiler için geçiş isteği bekler.
+- Planlamacı geçişi Atölye › Bildirimler'de görür; çizelge kendiliğinden değişmez.
+- Uygun iş yoksa boş liste yerine nedeni yazar: "Bu istasyonda hazır başka iş yok".
 
 ---
 
@@ -276,11 +307,15 @@ Alıcı ve satıcının pazarı işletmenin kimliğindedir, bu dilin dışındad
 | Bölge | İçerik |
 |---|---|
 | Üst | Tutar nerede bekliyor · kalan süre · iki taraf |
-| Orta | **Yan yana karşılaştırma:** satış anındaki ilan ve alıcının kanıtı. İlanın bugünkü hâli gösterilmez (K) |
+| Orta | **Karşılaştırma:** satış anındaki ilan · alıcının kanıtı · **satıcının kanıtı**, eşit ağırlıkta. Satıcı kanıt sunmadıysa "Yanıt bekleniyor" ve son tarih yazar. İlanın bugünkü hâli gösterilmez (K) |
 | Sağ | Yazışma (yalnız dosyaya bağlı) · kargo hareketleri · AI Asistan: Doğrulandı, Çelişki, İncelenemedi (K) |
 | Alt | **Karar ver ▾** Tam iade · Ürün iadesiyle iade · Kısmi iade · Satıcı lehine |
 
-Karar düğmesi sonucu yazar: "Kısmi iade · alıcıya 3.000 TL, satıcıya 8.280 TL". Gerekçe zorunludur. Para talimatı **bağımsız onaya** gider (K). Moderatör taraflardan biriyse dosya açılmaz, başka yetkiliye geçer (K). Ajan karar veremez (K).
+Karar düğmesi sonucu yazar: "Kısmi iade · alıcıya 3.000 TL, satıcıya 8.280 TL". Gerekçe zorunludur. Karar vermeden önce önizleme, geçerli olanları gösterir: ürün iadesi koşulu · iade kargosunu ödeyecek taraf · komisyon ve koruma bedelinin durumu · ödeme kuruluşuna gidecek talimat · bağımsız onay gereği.
+
+**Karar ile para ayrı durumlardır:** Karar verildi → Onay bekliyor → Talimat iletildi → **Para aktarıldı** (yalnız ödeme kuruluşu doğrulayınca).
+
+Para talimatı **bağımsız onaya** gider (K). Küçük pazarda aynı kişi hem moderatör hem finans olabilir; kendi kararını yine de onaylayamaz, ikinci bir yetkili gerekir. Moderatör taraflardan biriyse dosya açılmaz, başka yetkiliye geçer (K). Ajan karar veremez (K).
 
 | Kayıt | Birincil | Daha fazla |
 |---|---|---|
@@ -322,15 +357,18 @@ Hepsi **varsayım**.
 | İstasyon | Adet bildirmek · duraklatmak · bitirmek |
 | C2C | İlan kararı · uyuşmazlık kararı · satıcı doğrulamak |
 
-## 9. Değerlendirme için sorular
+## 9. Değerlendirme sonucu (ChatGPT, 21 Aralık)
 
-1. **§1.3:** Yalnız MRP planlamasının Tezgâh olması doğru mu? Servis takvimi de Tezgâh ister mi?
-2. **§2.1:** Gelen kutusu görünümlerinin menüde klasör olması (G4 istisnası) kabul mü?
-3. **§3.1:** "Hazır mı?" ve "Kapanış" şeritleri birlikte fazla mı? Şerit duruma göre biri mi olmalı?
-4. **§4.1:** Atölye ile Üretim iş emirleri iki ayrı alan mı kalmalı, tek alan mı olmalı?
-5. **§4.3:** Usta sıradaki işi değiştiremiyor. Hat beklerken "başka işe geç" gerekir mi? (yeni ürün davranışı; Mustafa)
-6. **§5:** Küçük pazarda Moderasyon ile Uyuşmazlıklar tek kuyruk olabilir mi, yoksa para etkisi ayrımı korunmalı mı?
-7. **K8 · Ortak kayıtlar grubu** (Claude'un eki): ölçütün kurum değil kullanıcı olması doğru mu?
+| Konu | Sonuç |
+|---|---|
+| Yalnız MRP Tezgâh | Kabul. Servis takvimi tam genişlikte açılabilir, ürün tek yüzey kalır |
+| Destek klasörleri (G4 istisnası) | Kabul; aynı kutunun görünümleridir, öteki ürünlere yayılmaz |
+| Hazırlık ve Kapanış | Etkin aşama ayrıntılı, öteki özet; "Gerekmiyor" durumu eklendi |
+| Atölye ve Üretim iş emirleri | Ayrı kalır; aynı kayıtlara bağlıdır |
+| Ustanın başka işe geçmesi | Kontrollü geçiş. **Onaylandı** (Mustafa) |
+| Moderasyon ve Uyuşmazlıklar | Ayrı kalır; Başlangıç'ta özetleri birlikte |
+| K8 | Kayıt türü bazında karar; yinelenen listeler çıkarıldı (01, 1.3) |
+| İş emrinin kapanması · iç not taslağı · P9 sınırı · parça önerisi · satıcı kanıtı | Düzeltildi (§4.2, §2.2, 01 P9, §3.2, §5.1) |
 
 ## 10. Katalog sayfalarına sonra işlenecekler
 

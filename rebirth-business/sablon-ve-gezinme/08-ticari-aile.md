@@ -26,14 +26,14 @@ Altısı da Ticari Çekirdek'in kayıtlarını kullanır. Menülerde aynı sözc
 | Fatura, tahsilat, geri ödeme, finansal kesinleşme | ERP Finans (ya da harici ERP) | Durumu okunur |
 | Mesaj gönderimi, izin denetimi | İletişim Merkezi | Pazarlama planlar, İletişim gönderir |
 
-**"ERP" yazan yollar kural K8'e göre açılır:** kullanıcının ERP erişimi yoksa aynı kaydın ortak Ticari Çekirdek ekranı gelir. Bu altı ürünün **Ortak kayıtlar** grubu (yalnız ERP erişimi olmayan kullanıcıda):
+**"ERP" yazan yollar kural K8'e göre açılır:** kullanıcı o kaydı ERP'de açamıyor ama yetkisi varsa ortak Ticari Çekirdek ekranı gelir. Bu altı ürünün **Ortak kayıtlar** grubu, en geniş hâliyle:
 
 | Ürün | Listeler |
 |---|---|
 | Orbit | Ürünler · Fiyat listeleri · Stok durumu |
 | POS müdürü | Ürünler · Stok durumu |
 | B2B | Ürünler · Cariler · Fiyat listeleri ve koşullar · Teklifler |
-| E-Ticaret | Ürünler · Fiyat listeleri ve koşullar · Stok durumu |
+| E-Ticaret | Fiyat listeleri ve koşullar · Stok durumu |
 | Lojistik | Siparişler ve sevkiyatlar |
 | Pazarlama ve Sadakat | Fiyat kuralları |
 

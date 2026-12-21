@@ -11,7 +11,7 @@ Taslak 2: ChatGPT'nin 21 Aralık değerlendirmesi işlendi (toplu değişiklik, 
 1. **Kip:** Tek yüzey (Y · St). Yönetim ekranı ile ziyaretçinin gördüğü site ayrı ortamlardır (`cms.md#yayin`); yayımlanan site ortak çubuk taşımaz (şablon haritası bölüm 4).
 2. **Tasarım değişir, içerik kalır.** Gezinme bu ayrımı izler: içerik (sayfalar, yazılar, vitrin, diller) ile tasarım (tema, paket, bileşen) ayrı öğelerdir.
 3. **Atama, hazırlık ve yayın ayrı adımlardır** (`cms.md#vitrin`); tasarımı değiştirmek de yayına almak değildir (K5).
-4. **CMS satış yapmaz, fatura kesmez.** Ürün kartı ve teklif Ticari Çekirdek'tedir; CMS'ten açılır (K1, Y1). ERP erişimi olmayan kullanıcıda sol gezinmede **Ortak kayıtlar** grubu görünür: Ürünler · Fiyat listeleri · Teklifler (K8).
+4. **CMS satış yapmaz, fatura kesmez.** Ürün kartı ve teklif Ticari Çekirdek'tedir; CMS'ten açılır (K1, Y1). ERP'de açamadığı ama yetkili olduğu listeler için sol gezinmede **Ortak kayıtlar** grubu görünür: Ürünler · Fiyat listeleri · Teklifler (K8).
 5. **Derinlik katmanlı** (T1). Ürün vitrini ürün sergileyen sitede, Diller birden çok dilde, çoklu site seçimi birden çok sitesi olan kurumda görünür.
 
 ## 1. Profiller

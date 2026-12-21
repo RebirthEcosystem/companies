@@ -1,6 +1,8 @@
-# Ortak gezinme kuralları · Sürüm 1.2 (mutabık)
+# Ortak gezinme kuralları · Sürüm 1.3 (mutabık)
 
 21 Aralık 2026 · Proje belgesi. Bu klasör dışında hiçbir depoya aktarılmaz; kalıcı yeri sonra belirlenir (Mustafa, 21 Aralık). Bütün ürünlerin menüleri bu kurallarla yazılır.
+
+**Sürüm 1.3 (21 Aralık, Tur 4 sonucu):** K8 kayıt türü bazında netleşti, P9'a güvenlik sınırı eklendi. Yeni yerler **(1.3)** ile işaretlidir. P9'da **Ö** yazan üç satır Claude'un önerisidir, henüz mutabık değildir.
 
 **Sürüm 1.2 (21 Aralık, Tur 3 sonucu):** yeni kurallar **K8** (ERP zorunlu kapı değildir) ve **P9** (çevrimdışı saha); P5a onaylandı. Yeni yerler **(1.2)** ile işaretlidir.
 
@@ -212,14 +214,24 @@ Kaydetmeden önce şunlar gösterilir: etkilenen kayıtlar, mevcut ve yeni değe
 
 **K8 · ERP, ortak ticari kaydın yönetim yüzlerinden biridir; o kayda ulaşmanın zorunlu kapısı değildir (1.2).** Ürünler kendi haklarıyla edinilebilir; kurumda ya da kullanıcıda ERP olmayabilir. Belgelerde "ERP'de aç" yazan her yol şu sırayla çalışır:
 
-| Durum | Açılan |
+**(1.3) Karar kullanıcı için ve her kayıt türü için ayrı verilir.** "ERP'ye girebiliyor" olmak yetmez: ERP'yi açan bir kullanıcının fiyat listesi ekranına erişimi olmayabilir.
+
+| Bu kayıt türü için durum | Davranış |
 |---|---|
-| Kullanıcının ERP erişimi var | Kaydın ERP görünümü |
-| ERP yok, yetenek ve yetki var | Aynı kaydın **ortak Ticari Çekirdek ekranı** (K1); üst çubuk açan ürününkidir |
-| Yetenek yok | Neden açılmadığı ve hak talebi ya da edinim yolu (07 §0.1) |
+| ERP üzerinden yetkili erişim var | ERP görünümü açılır |
+| ERP erişimi yok, ortak kayıt yetkisi var | Aynı kaydın **ortak Ticari Çekirdek ekranı** (K1); üst çubuk açan ürününkidir |
+| ERP var, bu kaydın ekranı kullanıcıya açık değil | Ortak kayıt yetkisi varsa ortak ekran, yalnız yetkili olduğu alanlarla |
+| Yetenek yok | Hak talebi ya da edinim yolu (07 §0.1) |
+| Kayıt yetkisi yok | **Kayıt, adı ve sayısı gösterilmez** (Y) |
 | Esas kaynak harici ERP | Kayıt okunur; değişikliğin hangi sistemde yapılacağı yazar |
 
-**Ortak kayıtlar grubu.** ERP erişimi olmayan kullanıcı, fiyat listesine ya da carilere yalnız bir kaydın içinden değil, listeden de ulaşabilmelidir. Bu kullanıcıda ürünün sol gezinmesinde, Ayarlar'ın hemen üstünde **Ortak kayıtlar** grubu görünür: ürünün işi için gereken listeler (ör. Ürünler, Cariler, Fiyat listeleri, Teklifler). ERP erişimi olan kullanıcıda grup çizilmez; aynı listeler ERP'dedir. Ölçüt kurum değil, **kullanıcıdır**.
+**Ortak kayıtlar grubu.** Kullanıcı, işi için gereken listeye yalnız bir kaydın içinden değil, listeden de ulaşabilmelidir. Sol gezinmede Ayarlar'ın hemen üstünde durur. Bir liste ancak üç koşulda bu grupta görünür **(1.3)**:
+
+1. Kullanıcının o kayıt türüne **zaten yetkisi vardır**. Grup yeni yetki kazandırmaz, var olan yetkiye yol açar.
+2. Liste o kullanıcıya ERP'de açık değildir.
+3. Ürünün kendi menüsünde aynı liste yoktur (Servis'te Cihazlar, E-Ticaret'te Ürünler yinelenmez).
+
+Hiçbir liste kalmazsa grup çizilmez. Ürün belgelerindeki "Ortak kayıtlar" tabloları **en geniş hâldir**; ekran bu üç koşulla daralır.
 
 **K4 · Kişi ve Kuruluş kartı da ortak karttır, sahipliği ayrıdır (K6).** CRM, Destek Masası, AI Contacts, HR, B2B ve Servis Yönetimi arasındaki ana geçiş buradadır. Karttan ticari hesaba (cari) geçiş ayrıca gösterilir; her kişi cari değildir.
 
@@ -262,6 +274,16 @@ Kaydetmeden önce şunlar gösterilir: etkilenen kayıtlar, mevcut ve yeni değe
 - Cihazda yalnız atanmış işin verisi, şifreli durur. Kayıt zamanı ile ulaşma zamanı ayrı tutulur.
 - Yeniden aktarım ikinci kayıt oluşturmaz. Çakışan ya da artık geçerli olmayan iş **incelemeye** düşer, sessizce silinmez.
 - Bekleyen kayıt sayısı ekranda sürekli görünür; oturum kapatılırken söylenir.
+
+**Güvenlik sınırı (1.3).** Sahada işi bitirmek ile merkezdeki kaydı kesinleştirmek ayrı şeylerdir. Çevrimdışı cihaz yeni yetki veremez; önceden doğrulanmış yetkinin içinde çalışır.
+
+| Olay | Cihazda | Bağlantı gelince |
+|---|---|---|
+| Çevrimdışı yetki süresi doldu | Yeni iş başlatılamaz. Başlamış işin kanıtı alınmaya devam eder, "İncelenecek" yazar (Ö) | Kayıt incelemeye gider (Ö) |
+| Cihazda kişi değişti | Öncekinin bekleyenleri kilitli kalır; yeni kişi yalnız sayısını görür, içeriğini açamaz (Ö) | Her kayıt onu yapan kişinin adıyla aktarılır |
+| Kişinin yetkisi kaldırıldı | Cihaz bunu bağlanınca öğrenir | Bekleyen kayıtlar **kendiliğinden kesinleşmez**, incelemeye gider |
+| Stok ya da seri no çakıştı | Sarf "geçici" yazar | İncelemeye gider |
+| Aynı iş iki cihazdan bildirildi | — | Tek işlem olur; ikincisi ilkine bağlanır, fark varsa incelemeye gider |
 
 **P6 · Tezgâh bir çalışma ortamıdır, uygulama değildir.** Kullanıcı ERP'yi açarak Tezgâh'a girer ve orada CRM fırsatını da açabilir (U5). Hub'da ayrı kutucuk yoktur. **(1.1)** Tek Tezgâh vardır: ray seçili ürünündür, etkin pencereye göre değişmez; başka ürün seçilince pencereler ve iş rafı yerinde kalır (06 §9.1).
 
