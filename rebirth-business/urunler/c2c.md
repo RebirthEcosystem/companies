@@ -88,6 +88,17 @@ Yasaklı ilanlar, sahte ürün bildirimleri ve hak sahibi şikâyetleri moderasy
 
 <a id="erisim"></a>
 
+
+### Uyuşmazlık kararından sonra
+
+| Karar | Para | Kargo | Koruma bedeli ve komisyon |
+|---|---|---|---|
+| Tam iade | Tutarın tamamı alıcıya döner | Ürün iadesi istenmez | Koruma bedeli ve komisyon iade edilir |
+| Ürün iadesiyle iade | Ürün satıcıya ulaşınca tutar alıcıya döner | İade kargosu karar kaydında belirlenen tarafça ödenir | Koruma bedeli ve komisyon iade edilir |
+| Kısmi iade | Kararlaştırılan tutar alıcıya döner, kalanı satıcıya aktarılır | Ürün alıcıda kalır | Komisyon kalan tutar üzerinden yeniden hesaplanır |
+| Satıcı lehine | Tutar satıcıya aktarılır | — | Değişmez |
+
+Ödeme kuruluşuna giden her talimat [bağımsız onay](../platform/karar-ve-onay.md#teyit) ister. Komisyon değişirse operatörün komisyon faturası iade belgesiyle düzeltilir.
 ## Pazarın yöneticisi mesajlarımı görebilir mi?
 
 Yönetici rolü özel yazışmaları açmaz. İlanı incelemek, kimlik sonucunu görmek, uyuşmazlığa bağlı mesajları okumak ve ödeme bilgisine erişmek ayrı yetkiler gerektirir.

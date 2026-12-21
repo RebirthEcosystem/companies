@@ -120,7 +120,7 @@ ERP’de teklifin reddedilme nedeni fırsatın kapanışında öneri olarak geli
 
 Fırsata yazılan kurumsal görüşme notu şirkette kalır. [AI Contacts’taki](ai-contacts.md) kişisel rehber ve özel notlar çalışana aittir. Özel notlar satış ekibine, arama önizlemesine ve yapay zekâ özetlerine açılmaz.
 
-Devri yapan yönetici bu işlemle fırsat içeriğini okuma hakkı kazanmaz. Toplu fırsat dışa aktarımı ayrı yetki gerektirir ve denetim kaydında görünür.
+Fırsata bağlanmış ödeme sözü ve takipler kurumsal kayıt olarak fırsatla birlikte yeni sorumluya geçer; önceki temsilcinin AI Mail’deki kişisel takipleri devre girmez. Devri yapan yönetici bu işlemle fırsat içeriğini okuma hakkı kazanmaz. Toplu fırsat dışa aktarımı ayrı yetki gerektirir ve denetim kaydında görünür.
 
 ### İnşaat A.Ş. de aynı müşteriye mi satış yapıyor?
 

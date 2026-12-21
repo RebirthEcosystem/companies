@@ -60,7 +60,7 @@ Saat 16.25’te bayi K2’yi açıyor. On sandalyeyi kabul ediyor, hasarlı onun
 
 <img src="gorseller/lojistik-ret.svg" width="800" alt="K2’nin hasar fotoğrafı ve kabul edilen 10 adetle reddedilen 10 adet aynı tutanakta. ERP’de yeniden sevk, iade ve kalanı kapatma seçenekleri var.">
 
-Ret kaydı siparişi veya stoku değiştirmez. Yetkili kişi ERP’de yeniden sevk, iade veya kalanı kapatma kararı verir. Lojistik teslim fotoğrafını ERP’ye kanıt olarak sunar. Yetkili kişi veya bu işlem için yetkilendirilmiş ajan kanıtı kabul edince ERP teslim olayını kaydeder. Faturalama süresini ilgili ülke paketine göre hesaplar.
+Ret kaydı siparişi veya stoku değiştirmez. Yetkili kişi ERP’de yeniden sevk, iade veya kalanı kapatma kararı verir. Reddedilen miktar faturalanmışsa ERP iade faturasını ve e-belge düzeltmesini önerir. Lojistik teslim fotoğrafını ERP’ye kanıt olarak sunar. Yetkili kişi veya bu işlem için yetkilendirilmiş ajan kanıtı kabul edince ERP teslim olayını kaydeder. Faturalama süresini ilgili ülke paketine göre hesaplar.
 
 ### Şoförün telefonunda bugünkü duraklar
 

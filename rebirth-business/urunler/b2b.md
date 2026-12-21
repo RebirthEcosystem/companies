@@ -44,7 +44,7 @@ Tablo dosyanızı, PDF’nizi veya sipariş mesajınızı portala bırakın. B2B
 
 Gönderirken fiyat, uygunluk, risk ve ürünün hâlâ bu portala atanmış olup olmadığı yeniden kontrol edilir. Ece yalnızca değişen satırlarla ilgilenir. Masanın yeni fiyatını teyit eder, artık sipariş edilemeyen kılıfı çıkarır. Sandalyelere dokunmaz.
 
-**Alındı, doğrulanıyor** mesajı isteğin ulaştığını bildirir. Bağlantı kesilip Ece aynı isteği iki kez gönderse bile ERP’de tek satış siparişi oluşur. B2B sepeti ve gönderilmemiş taslağı tutar. Siparişin tek kaydı ERP’dedir.
+**Alındı, doğrulanıyor** mesajı isteğin ulaştığını bildirir. Bağlantı kesilip Ece aynı isteği iki kez gönderse bile ERP’de tek satış siparişi oluşur. Düğüm siparişi çektiğinde fiyat veya risk durumu değişmişse sipariş **Teyit gerekiyor** olur ve bayiye bildirim gider; bayi yeni koşulları görüp teyit eder ya da vazgeçer. B2B sepeti ve gönderilmemiş taslağı tutar. Siparişin tek kaydı ERP’dedir.
 
 <a id="onay"></a>
 ## Plasiyer benim adıma sipariş girdi. Haberim olur mu?
@@ -63,7 +63,7 @@ Atlas Yapı’nın portal yöneticisi, satın alma sorumlusu için bir tutar eş
 
 <img src="gorseller/b2b-risk.svg" width="800" alt="Ekin Bayi S-100 için onay bekliyor durumunu görüyor. Satıcı tarafında istisna finans sorumlusuna yönlendirildi.">
 
-Ekin Bayi’nin siparişi ERP Cari’deki risk sınırını aşınca [Otomasyon](otomasyon.md) kararı satıcının yetkili finans sorumlusuna iletir. **Talep sahibi de plasiyer de bu istisnayı onaylayamaz.** Bayi “Onay bekliyor” durumunu görür. Limit ayrıntılarını satıcının politikası belirler. Ülke paketinin desteklediği doğrudan borçlandırma gibi banka limitleri risk ekranında yer alır.
+Ekin Bayi’nin siparişi ERP Cari’deki risk sınırını aşınca [Otomasyon](otomasyon.md) kararı satıcının yetkili finans sorumlusuna iletir. **Talep sahibi de plasiyer de bu istisnayı onaylayamaz.** Onaylanan istisna [tutar tavanı ve süresiyle](erp.md#03--bayiye-yeni-bir-vadeli-satış-yapabilir-miyim) kaydedilir; kapsamı içindeki kısmi sevkler yeniden onay istemez. Bayi “Onay bekliyor” durumunu görür. Limit ayrıntılarını satıcının politikası belirler. Ülke paketinin desteklediği doğrudan borçlandırma gibi banka limitleri risk ekranında yer alır.
 
 [AI Asistan](../platform/ai-asistan.md) alışılmışın çok üzerinde bir siparişi veya uzun aradan sonra dönen bir bayiyi kaynak kayıtlarıyla satış ekibine gösterir. Kararı yetkili kişi verir.
 

@@ -44,4 +44,6 @@ Onay anında toplamlar yeniden hesaplanır. İşlemden hemen önce yetki, kapsam
 
 Düşük riskli, geri alınabilir ve ek onay gerektirmeyen işlemlerde doğrudan **Geri al** sunulur. Dış gönderimde veya geri dönüşsüz bir işlemde **Ctrl + Enter** son kontrolü açar. İşlem geri alınamıyorsa olası telafi yolu önceden görünür. Süre dolması onay sayılmaz.
 
+**Onay, onaylanan sürüme bağlıdır.** Onaydan sonra teklif tutarı, fiyat, ödeme hesabı veya bağlı belge değişirse eski onay yeni sürüme taşınmaz. Değişiklik onay sınırını etkiliyorsa karar yeniden istenir.
+
 İş kuralını ilgili uygulama belirler. Ortak [Otomasyon hizmeti](hizmetler.md) onaycıyı, vekâleti, süreyi ve kararı yönetir. Bu ekran aynı süreci farklı uygulamalarda kullanmanızı sağlar. Standart onaylar için ayrıca Rebirth Otomasyon, Meridian veya WORK gerekmez.

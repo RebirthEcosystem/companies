@@ -39,7 +39,7 @@ Gece çalışan bir banka bağlantısı, [Gizli Anahtarlar](gizli-anahtarlar.md)
 
 G-42’de cihaz kaydının geçersiz olduğunu biliyoruz. Sağlayıcı yanıt vermeseydi uyarı telefona ulaşmış da olabilirdi. **Kesin hata** ile **belirsiz sonuç** arasındaki bu fark, Rebirth’ün bir sonraki adımını belirler.
 
-İşlemi tanımlayan uygulama veya hizmet, hangi durumda yeniden denenebileceğini ve deneme sınırını belirler. İş kuyruğu bu politikayı uygular. Dış sistem destekliyorsa önce mevcut isteğin durumunu sorgular. Başarı doğrulandığında işlem tamamlanır. Sonuç belirsiz kalırsa işlemin taşıdığı riske göre ilerler.
+İşlemi tanımlayan uygulama veya hizmet, hangi durumda yeniden denenebileceğini ve deneme sınırını belirler. Her ticari istek bir işlem kimliği taşır. Aynı istek ekrandan, API’den, ajandan veya otomasyondan tekrar gelse de tek ticari sonuç doğar. İş kuyruğu bu politikayı uygular. Dış sistem destekliyorsa önce mevcut isteğin durumunu sorgular. Başarı doğrulandığında işlem tamamlanır. Sonuç belirsiz kalırsa işlemin taşıdığı riske göre ilerler.
 
 <img src="gorseller/olay-tekrar.svg" width="760" alt="Belirsiz ödemeler ve e-belgeler incelemeye gider. Güvenlik uyarıları ve bilgi e-postaları sınırlı olarak denenebilir. Tahsilat öncesi güncel kayıt kontrol edilir.">
 
@@ -50,6 +50,8 @@ G-42’de cihaz kaydının geçersiz olduğunu biliyoruz. Sağlayıcı yanıt ve
 | Bilgilendirme e-postası | Politika izin veriyorsa aynı ileti kimliğiyle en fazla bir kez daha gönderilir. Alıcı iki kopya görebilir. |
 | Tahsilat hatırlatması | Bakiye, itirazlar, önceki teslim durumu ve onay yeniden kontrol edilir. Ödeme geldiyse gönderim durur. |
 | Arama dizini veya rapor | Güvenle tekrarlanabilen hesaplama yeniden çalışır. Kaynak işlem tekrarlanmaz. |
+
+**Ürünler arası bir iş yarıda kalırsa** tamamlanan adımlar geri silinmez. Örneğin sipariş oluştu ama sevkiyat açılamadıysa sipariş kalır, kalan adım sorumlunun İşlerim’ine düşer. Geri dönüş gerekiyorsa iptal, iade veya düzeltme ayrı bir hareketle yapılır ve ilk kayda bağlanır.
 
 Her denemede şirket kapsamı, güncel yetki ve gerekli onaylar korunur. Kanal veya sağlayıcı değiştirmek deneme sınırını sıfırlamaz. [Teslimat geçmişinde](../urunler/iletisim.md#teslimat-geçmişi) aynı bildirime bağlı denemeleri birlikte izleyebilirsiniz.
 

@@ -98,7 +98,7 @@ S-104’teki 10.000 TL’lik satışın 4.000 TL’lik bölümü geri geldi. Mü
 
 Defterde satış satırını, iadeyi, puan süresinin dolmasını veya elle yapılan düzeltmeyi kaynağına kadar izleyebilirsiniz. Hiçbir hareket silinmez. Düzeltme yeni bir hareket olarak eklenir.
 
-Puan önceden harcanmışsa şirket politikanıza göre bakiye eksiye düşebilir veya karşılığı iade tutarından düşülebilir. Politika seçilmemişse sistem kendiliğinden seçim yapmaz. Satış belgesinde puan kullanımını ERP gösterir. Dağıtılan, harcanan ve süresi dolan puanların tutarları ERP muhasebesine aktarılır.
+Puan önceden harcanmışsa şirket politikanıza göre bakiye eksiye düşebilir veya karşılığı iade tutarından düşülebilir. Programı açarken bu politikayı seçmek zorunlu adımdır; seçim yapılmadan program yayına alınmaz. Kısmi iadede puan, ödemedeki payı oranında geri döner. Satış belgesinde puan kullanımını ERP gösterir. Dağıtılan, harcanan ve süresi dolan puanların tutarları ERP muhasebesine aktarılır.
 
 <a id="olcum"></a>
 

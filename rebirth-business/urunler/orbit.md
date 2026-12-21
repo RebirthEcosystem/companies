@@ -61,7 +61,7 @@ Satışlar ile iadeleri, komisyonları, kargoyu ve diğer kesintileri pazaryerin
 
 <img src="gorseller/orbit-mutabakat.svg" width="800" alt="Bir milyon TL satıştan 218 bin TL kesinti sonrası beklenen 782 bin TL. Gelen 780 bin TL. İki bin TL fark incelemede.">
 
-Farkın kaynağı doğrulanıncaya kadar inceleme açık kalır. Orbit farkı kendiliğinden gider yazmaz.
+Farkın kaynağı doğrulanıncaya kadar inceleme açık kalır. Orbit farkı kendiliğinden gider yazmaz. Mutabakat tamamlanınca Orbit, ERP Finans’a pazaryeri hakediş belgesini gönderir. Komisyon, kargo ve diğer kesintiler alış veya gider belgesi olarak işlenir; kalan fark incelemesi ERP’de kapanır.
 
 **Satış noktası kârlılığı.** Finans yetkinizle ürün maliyetini ve noktaya özgü giderleri düşerek satışın ne kadar katkı bıraktığını karşılaştırırsınız. Eksik maliyet sıfır sayılmaz. Tahmini giderler doğrulanan tutarlardan ayrı görünür.
 

@@ -92,7 +92,9 @@ Müşteri web sitesinden aldığı dört yeşil sandalyenin birini iade ediyor. 
 
 <img src="gorseller/pos-iade.svg" width="800" alt="E-763 siparişinden bir yeşil sandalye iade edildi. 2.500 TL özgün karta döndü, bir sandalye Antalya mağazası deposuna girdi. Üç adet daha iade edilebilir.">
 
-İade aynı satış satırına bağlanır. Ürün mağaza deposuna kabul edilir. Para özgün ödeme yöntemine, o yöntemle ödenen tutarı aşmadan döner. Satışın bir bölümü puanla ödendiyse puan hareketini [Pazarlama ve Sadakat’in iade kuralı](pazarlama-sadakat.md#puan) düzenler.
+İade aynı satış satırına bağlanır. Ürün mağaza deposuna kabul edilir. Para özgün ödeme yöntemine, o yöntemle ödenen tutarı aşmadan döner. Satışta indirim veya kupon kullanıldıysa iade tutarı satırlara orantılı dağıtılmış indirimle hesaplanır. Taksitli ödemenin iadesi ödeme sağlayıcısında yürür.
+
+**Başka mağazadan alınan ürün.** Ürün iadeyi alan mağazanın deposuna girer. Nakit iade o mağazanın açık vardiyasından ödenir. Kart iadesi kart cihazı destekliyorsa özgün karta yapılır. Desteklemiyorsa mağaza kredisi kendiliğinden önerilmez: iade yöntemi müşterinin tercihine, şirket politikasına ve ülke paketine göre seçilir; sonuçlanamayan iade finans incelemesine gider. Satış Noktası Performansı iadeyi asıl satış noktasına yazar. Farklı şirketin mağazasında yalnız o şirketin satışı iade alınır. Satışın bir bölümü puanla ödendiyse puan hareketini [Pazarlama ve Sadakat’in iade kuralı](pazarlama-sadakat.md#puan) düzenler.
 
 ### Fiş yanında değilse
 

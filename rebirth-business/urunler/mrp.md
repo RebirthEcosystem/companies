@@ -90,7 +90,7 @@ Kurulum doğrulayıcısı, teslim süresi tanımlanmamış ürünleri, reçetesi
 
 Usta sırasıyla 4, 5 ve 3 adet bildirdi. Ekrandaki 84 adede bu 12 sandalye de dahil. Bağlantı dönünce bekleyen üç kayıt birer kez işlenir. Usta miktarları tekrar girmez. Yanlış bildirim varsa eski kayıt silinmeden düzeltme eklenir.
 
-Operasyonda **Kabul**, **Ret** veya **Yeniden işleme** sonucunu kaydedersiniz. MRP malzeme rezervasyonunu ERP’den ister. Tüketim, fire ve üretim girişi ERP stok defterine işlenir. Lot ve seri numaraları üretim girişinde ERP’de atanır. İş emri föyünü, mamul ve yarı mamul etiketlerini [Çıktı Merkezi’nden](cikti.md) basarsınız.
+Operasyonda **Kabul**, **Ret** veya **Yeniden işleme** sonucunu kaydedersiniz. Reddedilen mamul ERP’de [karantina](erp.md#stok) durumuna geçer ve kullanılabilir stoktan düşer; hurda kararında maliyet iş emrine yansır. MRP malzeme rezervasyonunu ERP’den ister. Tüketim, fire ve üretim girişi ERP stok defterine işlenir. Lot ve seri numaraları üretim girişinde ERP’de atanır. İş emri föyünü, mamul ve yarı mamul etiketlerini [Çıktı Merkezi’nden](cikti.md) basarsınız.
 
 ### Paylaşılan tablet, kişiye ait işlem
 

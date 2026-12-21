@@ -12,7 +12,7 @@ Rebirth ERP, işletmenizin satıştan tahsilata ve satın almadan ödemeye uzana
 
 ## 01 · İşletmemin tamamını nasıl izlerim?
 
-Tek başınıza çalışırken tekliften tahsilata kadar bütün adımları siz izlersiniz. İkinci bir depo açtığınızda stokları depo bazında takip eder, ekibiniz büyüdükçe satış, sevk ve tahsilat sorumluluklarını [Yönetim Merkezi’nde](yonetim.md) paylaştırırsınız. Birden fazla şirkette çalışıyorsanız ortak raporda sonuçları karşılaştırır, işlem için ilgili şirketin kaydına geçersiniz.
+Tek başınıza çalışırken tekliften tahsilata kadar bütün adımları siz izlersiniz. İkinci bir depo açtığınızda stokları depo bazında takip eder, ekibiniz büyüdükçe satış, sevk ve tahsilat sorumluluklarını [Yönetim Merkezi’nde](yonetim.md) paylaştırırsınız. Birden fazla şirkette çalışıyorsanız ortak raporda sonuçları karşılaştırır, işlem için ilgili şirketin kaydına geçersiniz. Grup raporu şirketler arası işlemleri işaretler ve **Brüt toplam** ile **Grup içi arındırılmış** tutarı ayrı gösterir. Karşı kaydı eşleşmeyen şirketler arası belgeler ayrıca işaretlenir.
 
 Bayi 100 adet M2 sandalye istiyor. Satış ekibi teslim tarihini belirlerken depodaki kullanılabilir miktarı, satın alma ekibi ise tedarikçiden beklenen ürünleri görür. Müşteriye kesilen fatura ile tedarikçiden gelen fatura kendi cari hesaplarında ilerler. İki yönde de tutardan belgeye, belgeden ilgili stok hareketine geçebilirsiniz.
 
@@ -32,7 +32,7 @@ Uzun bir ürün listesinde yalnızca kullanılabilir stoğu olan varyantları s�
 
 ## 03 · Bayiye yeni bir vadeli satış yapabilir miyim?
 
-Cari kartta 120.000 TL açık alacağın yalnızca 30.000 TL’sinin vadesini geçtiğini görürsünüz. İlgili faturayı açıp ödeme sözlerini, tahsilatları ve kalan tutarı incelersiniz. Yeni siparişi değerlendirirken açık siparişleri, risk durumunu ve kredi limitini de hesaba katarsınız. Limit artışı isteyen kişi kendi talebini onaylayamaz. Talebi sizin adınıza bir ajan açsa da [bağımsız onay](../platform/karar-ve-onay.md#teyit) başka bir yetkiliye gider.
+Cari kartta 120.000 TL açık alacağın yalnızca 30.000 TL’sinin vadesini geçtiğini görürsünüz. İlgili faturayı açıp ödeme sözlerini, tahsilatları ve kalan tutarı incelersiniz. Yeni siparişi değerlendirirken açık siparişleri, risk durumunu ve kredi limitini de hesaba katarsınız. Limit artışı isteyen kişi kendi talebini onaylayamaz. Talebi sizin adınıza bir ajan açsa da [bağımsız onay](../platform/karar-ve-onay.md#teyit) başka bir yetkiliye gider. Onaylanan **risk istisnası** belge, tutar tavanı ve geçerlilik süresi taşıyan bir kayıttır. Kapsamı içindeki kısmi sevkler ve faturalar yeniden onay istemez; tavanı veya süreyi aşan işlem yeni onay ister.
 
 <img src="gorseller/erp-03-cari.svg" width="840" alt="120 bin TL açık alacağın 30 bini gecikmiş, 90 bininin vadesi gelmemiş. İki kalem ayrı ayrı açılabilir.">
 
@@ -62,7 +62,13 @@ ERP Ürünler fiyat geçmişini satış kanalı bazında tutar. [E-Ticaret](e-ti
 
 <img src="gorseller/erp-05-stok.svg" width="840" alt="120 elde, 35 siparişe rezerve, 5 taslak transferde. Kullanılabilir 80 ve beklenen 50 ile tahmini miktar 130.">
 
+**Gelen mal hangi siparişe ayrılır?** Mal kabulünde tahsis önizlemesi, gelen miktarın bekleyen siparişlere nasıl dağılacağını gösterir. Varsayılan sıra sipariş tarihidir; şirket önceliği değiştirebilir. Bayi bekleyen kalanı iptal edebilir. MRP’de üretilen mamul, üretimi doğuran siparişe ayrılır.
+
+**Karantina** ayrı bir stok durumudur. Kalite kontrolünde reddedilen veya incelemedeki ürün kullanılabilir stoktan düşer; karar sonrası kullanılabilir stoğa döner ya da hurdaya ayrılır ve maliyeti ilgili iş emrine yansır.
+
 Ürün kartında **Kullanıldığı yerler** ile parçanın bağlı olduğu [üretim reçetelerini](mrp.md#recete) görür, beklenen giriş ve çıkışlardan [üretim iş emrine](mrp.md#atolye), Tedarik masasındaki **Üretim ihtiyacı** satırından da ihtiyacı doğuran işe geçersiniz.
+
+**Yeniden sipariş noktası** ERP’nin standart yeteneğidir; ayrı ürün gerektirmez. ERP’nin stok analizi, MRP’nin gece hesabı ve Rebirth Otomasyon akışları Tedarik masasına aynı mükerrerlik kuralıyla yazar: aynı ürün ve depo için açık bir talep varsa yenisi açılmaz, mevcut talep güncellenir.
 
 <a id="kurulu-cihaz"></a>
 
@@ -88,6 +94,8 @@ Tekliften iadeye kadar aynı belge düzenleyicisini kullanırsınız. **Faturala
 
 **Koliyi takip edin.** ERP’de tek taşıyıcıdan etiket ve takip numarası alabilirsiniz. [Rebirth Lojistik](lojistik.md) ile aynı sevkiyatın kolilerini ayrı izler, taşıyıcıları karşılaştırır, seferleri ve iade taşımasını yönetir, maliyet ve tahsilat farklarını incelersiniz. Sevkiyat ve irsaliye ERP’de ayrı ama bağlantılı kayıtlardır. Kolilerin teslimi yeni bir stok çıkışı oluşturmaz.
 
+**Teslimde reddedilen faturalı miktar.** [Lojistik’te](lojistik.md) bayi faturalanmış sevkiyattan on sandalyeyi geri çevirirse ERP ret kararında iade faturasını ve e-belge düzeltmesini önerir. Yetkili kişi yeniden sevk, iade veya kalanı kapatma kararını verir.
+
 **Tahsilata kadar izleyin.** İade ikinci faturadan düşülür. Bayi ilk faturanın bir bölümünü ödediğinde doğrulanmış tahsilatı o faturaya dağıtır, kalan alacağı aynı siparişten açarsınız. Tahsilat, sevk ve fatura bekleyen miktarları değiştirmez.
 
 ## 07 · Sipariş ettiğim, teslim aldığım ve faturalanan miktarlar aynı mı?
@@ -97,6 +105,8 @@ Satın alma talebinden tedarikçi tekliflerine geçer, fiyat ve teslim koşullar
 <img src="gorseller/erp-07-eslesme.svg" width="840" alt="50 sipariş ve 50 fatura karşısında 48 kabul. İkinci kabulde 2 adet daha gelir. Eşleşmeden sonra ödeme açık borca bağlanır.">
 
 **Ödemeye kadar izleyin.** Kalan iki sandalyeyi teslim aldığınızda ikinci mal kabulünü aynı siparişe bağlarsınız. Eşleşmeyi yenileyip farkın kapandığını görür, onaylanan alış faturasından tedarikçinin açık kalemine geçersiniz. Bankada doğrulanan ödemeyi bu kaleme bağlayarak borcu kapatırsınız.
+
+**Tedarikçiye iade.** Mal kabulünde iki sandalyenin kusurlu olduğu anlaşılırsa iade irsaliyesini aynı siparişten açarsınız. Stok çıkışı irsaliyeyle yapılır. Tedarikçiden gelen alış iade belgesi tedarikçinin açık borcundan mahsup edilir. Dönüş gönderisini [Lojistik](lojistik.md) taşır.
 
 ## 08 · Bayi ödeme yaptığını söylüyor. Para geldi mi?
 
@@ -124,7 +134,7 @@ Defterinizi Rebirth’te tutabilir veya kayıtları mali müşavirinize aktarabi
 
 ## 10 · Elektronik faturam karşı tarafa ulaştı mı?
 
-e-Dönüşüm alanında gelen ve giden belgeleri, yanıt bekleyenleri ve gönderim hatalarını izlersiniz. Sağlayıcıya iletilen faturanın teslim teyidi henüz gelmediyse son durumu sorgularsınız. Sonucu belirsiz belge kendiliğinden yeniden gönderilmez. İlgili ülke paketi belge türüne göre geçerli süreleri ve yaklaşan yükümlülükleri gösterir.
+e-Dönüşüm alanında gelen ve giden belgeleri, yanıt bekleyenleri ve gönderim hatalarını izlersiniz. Sağlayıcıya iletilen faturanın teslim teyidi henüz gelmediyse son durumu sorgularsınız. Sonucu belirsiz belge kendiliğinden yeniden gönderilmez. Belirsiz belgenin inceleme görevi [İşlerim](../platform/islerim.md)’de açılır ve ülke paketindeki süreye yaklaştıkça yükselir. İlgili ülke paketi belge türüne göre geçerli süreleri ve yaklaşan yükümlülükleri gösterir.
 
 <img src="gorseller/erp-10-ebelge.svg" width="840" alt="Fatura gönderildi. Teslim bilgisi bekleniyor. Yanıt gelmeden ikinci bir gönderim başlatılmıyor.">
 
@@ -144,6 +154,10 @@ Satış hedefiyle gerçekleşeni karşılaştırırken ekip ve temsilci hedefler
 
 <a id="ajan"></a>
 
+<a id="proje"></a>
+
+**Proje boyutu.** Gelir, maliyet ve bütçeyi finansal proje boyutuyla izlersiniz. [WORK](work.md) operasyonel projenin sahibidir; birden fazla WORK projesi aynı finansal projeye bağlanabilir, finansal karşılığı olmayan WORK projesi de açılabilir. WORK’ten gelen faturalanabilir efor bu boyuta yazılır.
+
 ## 12 · Yapay zekâya hangi işi devredebilirim?
 
 **ERP hesaplar, [AI Asistan](../platform/ai-asistan.md) açıklar.** “S–100’de sevk edilmiş ama faturalanmamış satırları bul. Yalnızca taslak hazırla.” dediğinizde asistan ikinci irsaliyedeki 30 adetten faturalanan 15’i gösterir. Kalan 15 adet için fatura taslağı hazırlar ve orada durur. Daha geniş yetkisi olsa da bu talimatı aşamaz.
@@ -162,7 +176,7 @@ Sevk, faturalama, tahsilat ve iptal için izinler ayrı tanımlanır. Ajanın ye
 
 ## 13 · Şirket ya da mali yıl değişince açık işlerime ne olur?
 
-Şirketleri salt okunur grup raporunda karşılaştırırsınız. Her işlem tek şirket adına yürür. Üst çubukta [çalışma şirketinizi](../platform/sirket-yapisi-ve-calisma-baglami.md), şubeyi ve dönemi, açık belgede ise kaydın şirketini görürsünüz.
+Şirketleri salt okunur grup raporunda karşılaştırırsınız. Her işlem tek şirket adına yürür. Grup içi alımda alıcı şirketteki satın alma siparişi, satıcının siparişiyle eşleşik doğar ve alıcının kendi onay eşiğinden geçer. Bir taraf fiyatı değiştirirse karşı kayıt **Eşleşmiyor** olarak işaretlenir. Üst çubukta [çalışma şirketinizi](../platform/sirket-yapisi-ve-calisma-baglami.md), şubeyi ve dönemi, açık belgede ise kaydın şirketini görürsünüz.
 
 <img src="gorseller/erp-13-baglam.svg" width="840" alt="Çalışma şirketi Mobilya A.Ş. İnşaat A.Ş. siparişini faturalamak için kullanıcı teyidi gerekir. Aralık faturası ocakta tahsil edilir.">
 
