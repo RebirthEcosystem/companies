@@ -2,7 +2,7 @@
 
 **Teklifi ERP’de hazırlayın. Onayı, belgeyi ve teslim sonucunu aynı işin parçaları olarak izleyin.**
 
-20 Aralık 2026 · [Rebirth Business](../README.md) · [Katman 1 · Sistem çekirdeği](cekirdek.md)
+21 Aralık 2026 · [Rebirth Business](../README.md) · [Katman 1 · Sistem çekirdeği](cekirdek.md)
 
 Mobilya A.Ş. satış ekibi bir otel için İngilizce teklif hazırlıyor. İstenen iskonto satış temsilcisinin sınırını aştığı için ERP onay istiyor. Satış müdürü [İşlerim](islerim.md) üzerinden teklifi inceliyor. Onay geldiğinde ERP kararı uyguluyor. Temsilci belgeyi önizliyor, alıcıyı doğruluyor ve gönderimi başlatıyor.
 
@@ -25,6 +25,8 @@ Ayar yönetimi, etkilenen iş kayıtlarını okuma yetkisi vermez. Bir teklifin 
 ## Onay ve teslim nasıl izlenir?
 
 **Otomasyon hizmeti (kural ve onay altyapısı)** — Uygulamalar, insanlar ve ajanlar aynı onay altyapısını kullanır. Hizmet, sistemin oluşturduğu onay, inceleme ve devir görevlerinde atamayı, vekâleti, süreyi ve sonucu tek kayıtta izler. [İşlerim](islerim.md), Home ve Tezgâh aynı kararı gösterir. İskonto sınırını ERP belirler ve kararı teklife ERP uygular.
+
+[Teyit ve bağımsız onay](karar-ve-onay.md#teyit) ayrı değerlendirilir. Ajanın bir kişi adına başlattığı talepte hizmet, o kişiyi talep sahibi olarak dikkate alır ve bağımsız onayı başka bir yetkiliye yönlendirir.
 
 [Rebirth Otomasyon](../urunler/otomasyon.md) ile işletmenize özel kurallar ve akışlar tasarlarsınız. Uygulamaların standart onayları için bu ürünü ayrıca satın almanız gerekmez. [Çekirdekteki zamanlayıcı ve iş kuyruğu](olay-ve-isleme-altyapisi.md) hem uygulamaların hem de özel akışların arka plan işlerini yürütür.
 

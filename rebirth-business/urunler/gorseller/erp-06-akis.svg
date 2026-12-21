@@ -1,30 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="356" viewBox="0 0 840 356" font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="ttl dsc"><title id="ttl">Belge akışı  /  100 adetlik sipariş</title><desc id="dsc">80 adet sevk edildi, 20 adet sevk bekliyor. Sevk edilenlerin 65’i faturalandı, 15’i fatura bekliyor. Beş iade sonrası net 60.</desc>
-<rect x="0" y="0" width="840" height="356" rx="19" fill="#101925"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="430" viewBox="0 0 840 430" font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="ttl dsc"><title id="ttl">S–100  /  Sevk, fatura ve tahsilat</title><desc id="dsc">100 sipariş, 80 sevk, 65 fatura, 5 iade. İkinci sevkte 15 adet fatura, siparişte 20 adet sevk bekliyor. İlk faturada kısmi tahsilat var.</desc>
+<rect x="0" y="0" width="840" height="430" rx="18" fill="#101925"/>
 <rect x="24" y="21" width="44" height="35" rx="10" fill="#194339"/>
 <text x="46" y="45" fill="#63e4c2" font-size="17" font-weight="700" text-anchor="middle">06</text>
-<text x="83" y="46" fill="#f3f6fc" font-size="22" font-weight="700" text-anchor="start">Belge akışı  /  100 adetlik sipariş</text>
+<text x="83" y="46" fill="#f3f6fc" font-size="22" font-weight="700" text-anchor="start">S–100  /  Sevk, fatura ve tahsilat</text>
 <text x="812" y="44" fill="#b1bfd1" font-size="13" font-weight="700" text-anchor="end">REBIRTH ERP   /   ÖRNEK</text>
-<text x="26" y="105" fill="#f3f6fc" font-size="16" font-weight="700" text-anchor="start">Sipariş</text>
-<rect x="152" y="78" width="392" height="38" rx="6" fill="#1b2b3e"/>
-<rect x="152" y="78" width="392.0" height="38" rx="6" fill="#87bcff"/>
-<text x="166" y="104" fill="#101925" font-size="17" font-weight="700" text-anchor="start">100 adet</text>
-<text x="570" y="104" fill="#b1bfd1" font-size="17" font-weight="700" text-anchor="start">Sipariş S–100</text>
-<text x="26" y="159" fill="#f3f6fc" font-size="16" font-weight="700" text-anchor="start">Sevk</text>
-<rect x="152" y="132" width="392" height="38" rx="6" fill="#1b2b3e"/>
-<rect x="152" y="132" width="313.6" height="38" rx="6" fill="#63e4c2"/>
-<text x="166" y="158" fill="#101925" font-size="17" font-weight="700" text-anchor="start">80 adet</text>
-<text x="570" y="158" fill="#ffcd82" font-size="17" font-weight="700" text-anchor="start">20 adet sevk bekliyor</text>
-<text x="26" y="213" fill="#f3f6fc" font-size="16" font-weight="700" text-anchor="start">Fatura</text>
-<rect x="152" y="186" width="392" height="38" rx="6" fill="#1b2b3e"/>
-<rect x="152" y="186" width="254.79999999999998" height="38" rx="6" fill="#c3aaff"/>
-<text x="166" y="212" fill="#101925" font-size="17" font-weight="700" text-anchor="start">65 adet</text>
-<text x="570" y="212" fill="#ffcd82" font-size="17" font-weight="700" text-anchor="start">15 adet fatura bekliyor</text>
-<text x="26" y="267" fill="#f3f6fc" font-size="13" font-weight="700" text-anchor="start">Net faturalanan</text>
-<rect x="152" y="240" width="392" height="38" rx="6" fill="#1b2b3e"/>
-<rect x="152" y="240" width="235.2" height="38" rx="6" fill="#63e4c2"/>
-<text x="166" y="266" fill="#101925" font-size="17" font-weight="700" text-anchor="start">60 adet</text>
-<text x="570" y="266" fill="#ffcd82" font-size="17" font-weight="700" text-anchor="start">5 adet iade edildi</text>
-<rect x="26" y="301" width="788" height="1" rx="0.5" fill="#35475e"/>
-<rect x="28" y="323" width="8" height="8" rx="4.0" fill="#63e4c2"/>
-<text x="48" y="333" fill="#63e4c2" font-size="16" font-weight="700" text-anchor="start">20 adet henüz sevk edilmedi. Sevk edilen 15 adet için fatura bekleniyor.</text>
+<text x="28" y="94" fill="#b1bfd1" font-size="14" font-weight="700" text-anchor="start">TEKLİF → SİPARİŞ</text>
+<text x="229" y="94" fill="#b1bfd1" font-size="14" font-weight="700" text-anchor="start">İRSALİYE</text>
+<text x="430" y="94" fill="#b1bfd1" font-size="14" font-weight="700" text-anchor="start">FATURA</text>
+<text x="631" y="94" fill="#b1bfd1" font-size="14" font-weight="700" text-anchor="start">SON DURUM</text>
+<path d="M175 189H199V143H230 M199 189V235H230 M199 235V318H230 M374 143H628 M374 235H628 M399 235V318H433" stroke="#87bcff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="26" y="151" width="149" height="68" rx="10" fill="#1b2b3e"/>
+<text x="38" y="174" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">S–100</text>
+<text x="38" y="201" fill="#f3f6fc" font-size="18" font-weight="700" text-anchor="start">100 adet</text>
+<rect x="226" y="110" width="150" height="68" rx="10" fill="#1b2b3e"/>
+<text x="238" y="133" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">1. sevk</text>
+<text x="238" y="160" fill="#87bcff" font-size="18" font-weight="700" text-anchor="start">50 adet</text>
+<rect x="226" y="202" width="150" height="68" rx="10" fill="#1b2b3e"/>
+<text x="238" y="225" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">2. sevk</text>
+<text x="238" y="252" fill="#87bcff" font-size="18" font-weight="700" text-anchor="start">30 adet</text>
+<rect x="428" y="110" width="150" height="68" rx="10" fill="#1b2b3e"/>
+<text x="440" y="133" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">1. fatura</text>
+<text x="440" y="160" fill="#63e4c2" font-size="18" font-weight="700" text-anchor="start">50 adet</text>
+<rect x="428" y="202" width="150" height="68" rx="10" fill="#1b2b3e"/>
+<text x="440" y="225" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">2. fatura</text>
+<text x="440" y="252" fill="#63e4c2" font-size="18" font-weight="700" text-anchor="start">15 adet</text>
+<rect x="626" y="110" width="189" height="68" rx="10" fill="#1b2b3e"/>
+<text x="638" y="133" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">Kısmi tahsilat</text>
+<text x="638" y="160" fill="#ffcd82" font-size="18" font-weight="700" text-anchor="start">Bakiye açık</text>
+<rect x="626" y="202" width="189" height="68" rx="10" fill="#1b2b3e"/>
+<text x="638" y="225" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">5 adet iade</text>
+<text x="638" y="252" fill="#63e4c2" font-size="18" font-weight="700" text-anchor="start">Net 10 adet</text>
+<rect x="226" y="288" width="150" height="68" rx="10" fill="#1b2b3e"/>
+<text x="238" y="311" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">Sevk bekliyor</text>
+<text x="238" y="338" fill="#ffcd82" font-size="18" font-weight="700" text-anchor="start">20 adet</text>
+<rect x="428" y="288" width="150" height="68" rx="10" fill="#1b2b3e"/>
+<text x="440" y="311" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">Fatura bekliyor</text>
+<text x="440" y="338" fill="#ffcd82" font-size="18" font-weight="700" text-anchor="start">15 adet</text>
+<rect x="26" y="377" width="788" height="1" rx="0.5" fill="#35475e"/>
+<text x="28" y="409" fill="#63e4c2" font-size="16" font-weight="700" text-anchor="start">Net faturalı miktar   50 + 15 − 5 = 60 adet     •     İrsaliye çıkışı ikinci kez yazılmaz.</text>
 </svg>

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="356" viewBox="0 0 840 356" font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="ttl dsc"><title id="ttl">Şirket ve dönem  /  İki ayrı karar</title><desc id="dsc">Çalışma şirketi Mobilya A.Ş. İnşaat A.Ş. siparişini faturalamak için ayrı onay gerekir. Aralık faturası ocakta tahsil edilir.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="356" viewBox="0 0 840 356" font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="ttl dsc"><title id="ttl">Şirket ve dönem  /  İki ayrı karar</title><desc id="dsc">Çalışma şirketi Mobilya A.Ş. İnşaat A.Ş. siparişini faturalamak için kullanıcı teyidi gerekir. Aralık faturası ocakta tahsil edilir.</desc>
 <rect x="0" y="0" width="840" height="356" rx="19" fill="#101925"/>
 <rect x="24" y="21" width="44" height="35" rx="10" fill="#194339"/>
 <text x="46" y="45" fill="#63e4c2" font-size="17" font-weight="700" text-anchor="middle">13</text>
@@ -8,7 +8,7 @@
 <text x="42" y="106" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">Yeni fatura  /  Çalışma şirketi</text>
 <text x="42" y="144" fill="#87bcff" font-size="21" font-weight="700" text-anchor="start">Mobilya A.Ş.</text>
 <rect x="400" y="80" width="414" height="80" rx="10" fill="#1b2b3e"/>
-<text x="416" y="106" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">Sipariş 1824  /  İşlem için onay gerekir</text>
+<text x="416" y="106" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">Sipariş 1824  /  Şirketi teyit edin</text>
 <text x="416" y="144" fill="#ffcd82" font-size="21" font-weight="700" text-anchor="start">İnşaat A.Ş.</text>
 <text x="28" y="197" fill="#f3f6fc" font-size="15" font-weight="700" text-anchor="start">Mobilya A.Ş.    /    F–1048    /    100.000 TL</text>
 <path d="M60 226 H778" stroke="#35475e" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>

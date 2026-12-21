@@ -2,7 +2,7 @@
 
 **Açık faturada bir soru sorun. Yanıtın hangi kayıtlara dayandığını görün ve bir sonraki adımı siz seçin.**
 
-20 Aralık 2026 · [Ortak hizmetler](hizmetler.md) · [Rebirth Business](../README.md)
+21 Aralık 2026 · [Ortak hizmetler](hizmetler.md) · [Rebirth Business](../README.md)
 
 “Bu hesap neden hâlâ açık?” diye sorduğunuzda Rebirth AI Asistan erişebildiğiniz faturayı, tahsilatı ve iadeyi birlikte inceler. Örneğin 120.000 TL’lik faturadan 80.000 TL ödeme ve 10.000 TL iade düşüldüğünde 30.000 TL kalır. Yanıttaki her tutardan ilgili kayda dönebilirsiniz.
 
@@ -25,6 +25,8 @@ ERP’de yapay zekâdan yararlanmak için Meridian satın almanız gerekmez. Mer
 <img src="gorseller/ai-onay.svg" width="760" alt="Dış istemci önce salt okur. Yazma izni varsa onay sürecine girer. Dayanak değiştiğinde eski onay kullanılmaz.">
 
 Dış yapay zekâ istemcileri varsayılan olarak salt okunur çalışır. Açıkça izin verilen her yazma isteği ortak [Otomasyon hizmetinin](hizmetler.md) onay sürecinden geçer. Uygulama işlemi yapmadan önce yetkiyi, kaynağı ve onayın geçerliliğini yeniden denetler. Model bir e-posta taslağı hazırladığında ileti gönderilmiş sayılmaz.
+
+[ERP’de akşam faturalaması](../urunler/erp.md#ajan) için tanımlanan sınırlı yetki yalnızca o görevi yürüten ajana aittir. Dış istemciye yazma izni sağlamaz. Hiçbir ajan [zorunlu insan onayını](karar-ve-onay.md#teyit) üstlenemez.
 
 [AI Mail’e gelen](../urunler/ai-mail.md#gelen-e-postadan-iş-kaydına) metinler ve dosya ekleri ajan için kaynak veridir. İçlerinde yazan talimatlar ajanın görevini, işlem izinlerini veya onay koşullarını değiştiremez. Bu kural dahili ve harici ajanlara aynı şekilde uygulanır.
 

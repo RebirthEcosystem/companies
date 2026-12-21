@@ -59,6 +59,8 @@ Kendi arayüzü olması, ayrı lisanslanması ve başka uygulama olmadan çalı�
 
 **[Tek onay, üç görünüm](platform/islerim.md).** Teklifteki iskonto isteğini Home’da görür, Tezgâh’ta önceki satışlarla karşılaştırır ve İşlerim’de karara bağlarsınız. Üç görünüm de aynı sonucu gösterir. Bildirimi okumak onay vermek anlamına gelmez.
 
+**[Teyit ve bağımsız onay](platform/karar-ve-onay.md#teyit).** Kendi işleminizi teyit edebilirsiniz. Ajanın sizin adınıza açtığı bir talepte bağımsız onay gerekiyorsa karar başka bir yetkiliye gider.
+
 **Bulut ve müşteri düğümü.** Kurumsal kayıtlar kendi sunucunuzda veya Rebirth’ün sizin için barındırdığı müşteri düğümünde tutulur. ERP ve Drive her iki kurulumda da kullanılabilir. [AI Drive’ın hibrit seçeneğinde](urunler/ai-drive.md#dosyanın-nerede-tutulacağını-siz-seçin) içerik müşterinin sunucusunda kalır. Buluta gidecek dosya bilgilerini müşteri onaylar. AI Mail’de bulut, AI Contacts ve AI Identity’de bulut ile cihaz birlikte öne çıkar. Düğümün bağlantı profili kullanılabilen hizmetleri belirler.
 
 | Profil | Bağlantı sınırı |
@@ -185,7 +187,7 @@ Müşterinin [Sistem Yönetim Paneli (Node Admin)](platform/node-admin.md) kendi
 |---|---|
 | **[Rebirth Destek Masası](urunler/destek-masasi.md)** | Müşteri, bayi ve çalışan taleplerini tek kutuda toplar. Her şirketin erişim sınırlarını koruyarak görüşmeleri, ekip atamalarını, hizmet sürelerini ve çözümü takip eder. Ortak ekip her talebi kendi şirketi adına yanıtlar. Hizmet süresinin dolması tek başına yeni talep açmaz. |
 | **[CMS](urunler/cms.md)** | Kurumsal web sitelerinin sayfa, blog, form ve SEO yönetimidir. Ürünleri kendi kataloğundan ya da ERP'den sergiler. |
-| **[Rebirth ERP](urunler/erp.md)** | Satıştan tahsilata, satın almadan ödemeye kadar ürün, stok, cari hesap, finans, muhasebe ve e-belgeleri birlikte yönetirsiniz. [Siparişin kalanını](urunler/erp.md#belge-akisi) ve [kârın nasıl oluştuğunu](urunler/erp.md#analiz) kaynak satırlarına kadar izlersiniz. [Mali yıl değiştiğinde](urunler/erp.md#aralıkta-kesilen-fatura-ocakta-gelen-ödeme) ticari geçmiş korunur. |
+| **[Rebirth ERP](urunler/erp.md)** | Satıştan tahsilata, satın almadan ödemeye kadar ürün, stok, cari hesap, finans, muhasebe ve e-belgeleri birlikte yönetirsiniz. [Tekliften tahsilata](urunler/erp.md#belge-akisi) her satırı izler, [kâr düşüşünden alış faturasına](urunler/erp.md#analiz) iner ve satın alma talebi hazırlarsınız. [Mali yıl değiştiğinde](urunler/erp.md#aralıkta-kesilen-fatura-ocakta-gelen-ödeme) ticari geçmiş korunur. |
 | **[Meridian](urunler/meridian.md)** | İlişkili sayfalarda belgeleri, yazışmaları ve kararları bir araya getirir. Uzman ajanlarla seçenekleri değerlendirirsiniz. |
 | **[Rebirth Orbit](urunler/orbit.md)** | Mağaza, site, bayi portalı ve pazaryerlerinde ürün sunumunu, yayını, stok ve fiyat eşitlemesini, siparişleri, iadeleri ve mutabakatı tek merkezden yönetir. Rebirth ERP, harici ERP veya onaylı dosyayla çalışır. |
 | **[MRP / Üretim](urunler/mrp.md)** | Ürün ağacı, üretim planı ve iş emirleriyle üretimi yönetir. |

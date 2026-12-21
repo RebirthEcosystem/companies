@@ -1,27 +1,125 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="356" viewBox="0 0 840 356" font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="ttl dsc"><title id="ttl">Tezgâh  /  Teklif açık kalır</title><desc id="dsc">Teklifin üçüncü satırında F2 ile ürün rehberi açılır. M2 ceviz seçilince odak aynı satırın miktar alanına döner.</desc>
-<rect x="0" y="0" width="840" height="356" rx="19" fill="#101925"/>
-<rect x="24" y="21" width="44" height="35" rx="10" fill="#194339"/>
-<text x="46" y="45" fill="#63e4c2" font-size="17" font-weight="700" text-anchor="middle">02</text>
-<text x="83" y="46" fill="#f3f6fc" font-size="22" font-weight="700" text-anchor="start">Tezgâh  /  Teklif açık kalır</text>
-<text x="812" y="44" fill="#b1bfd1" font-size="13" font-weight="700" text-anchor="end">REBIRTH ERP   /   ÖRNEK</text>
-<rect x="26" y="78" width="498" height="203" rx="10" fill="#1b2b3e"/>
-<rect x="26" y="78" width="498" height="41" rx="10" fill="#254063"/>
-<text x="44" y="105" fill="#f3f6fc" font-size="17" font-weight="700" text-anchor="start">T–826    /    Satış teklifi</text>
-<text x="50" y="153" fill="#b1bfd1" font-size="17" font-weight="700" text-anchor="start">01    M1   ·   Masa</text>
-<text x="50" y="196" fill="#b1bfd1" font-size="17" font-weight="700" text-anchor="start">02    S1    ·   Sehpa</text>
-<rect x="38" y="211" width="386" height="43" rx="10" fill="#16443e"/>
-<text x="50" y="239" fill="#63e4c2" font-size="17" font-weight="700" text-anchor="start">03    M2   ·   Ceviz</text>
-<rect x="282" y="219" width="86" height="27" rx="4" fill="#63e4c2"/>
-<text x="325" y="239" fill="#101925" font-size="15" font-weight="700" text-anchor="middle">100  ▏</text>
-<rect x="432" y="103" width="382" height="182" rx="10" fill="#314967"/>
-<text x="452" y="134" fill="#f3f6fc" font-size="18" font-weight="700" text-anchor="start">F2    Ürün rehberi</text>
-<text x="457" y="173" fill="#f3f6fc" font-size="16" font-weight="400" text-anchor="start">M2   /   Meşe</text>
-<rect x="444" y="188" width="358" height="42" rx="10" fill="#17453c"/>
-<text x="457" y="215" fill="#63e4c2" font-size="16" font-weight="400" text-anchor="start">M2   /   Ceviz</text>
-<text x="457" y="257" fill="#f3f6fc" font-size="16" font-weight="400" text-anchor="start">M2   /   Siyah</text>
-<text x="774" y="215" fill="#63e4c2" font-size="15" font-weight="700" text-anchor="end">Enter</text>
-<path d="M432 209 H401 V232 H378 m8 -6 l-8 6 8 6" stroke="#63e4c2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="26" y="301" width="788" height="1" rx="0.5" fill="#35475e"/>
-<rect x="28" y="323" width="8" height="8" rx="4.0" fill="#63e4c2"/>
-<text x="48" y="333" fill="#63e4c2" font-size="16" font-weight="700" text-anchor="start">Seçimden sonra imleç teklifin 3. satırındaki miktar alanına döner.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="646" viewBox="0 0 1160 646" font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="ttl dsc"><title id="ttl">Tezgâh  /  Satış düzeni</title><desc id="dsc">Dört pencere yan yana. M2 ceviz seçimi teklifin üçüncü satırına döner. Cari hesapta 30.000 TL gecikmiş, stokta 80 adet kullanılabilir.</desc>
+<rect x="0" y="0" width="1160" height="646" rx="18" fill="#101925"/>
+<rect x="0" y="0" width="1160" height="646" rx="9" fill="#171d24"/>
+<rect x="0" y="0" width="1160" height="49" rx="6" fill="#0d1116"/>
+<text x="14" y="31" fill="#f3f6fc" font-size="16" font-weight="700" text-anchor="start">REBIRTH</text>
+<text x="103" y="31" fill="#b1bfd1" font-size="14" font-weight="400" text-anchor="start">ERP</text>
+<rect x="150" y="9" width="352" height="31" rx="5" fill="#242d39"/>
+<text x="164" y="30" fill="#f3f6fc" font-size="15" font-weight="400" text-anchor="start">Mobilya A.Ş.    ›    Merkez    ›    2026</text>
+<rect x="514" y="9" width="314" height="31" rx="5" fill="#242d39"/>
+<text x="530" y="30" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">Ekran, kayıt veya komut ara…</text>
+<text x="858" y="30" fill="#f3f6fc" font-size="14" font-weight="400" text-anchor="start">Görevler   3       Bildirimler   2       A. Kaya</text>
+<text x="29" y="81" fill="#b1bfd1" font-size="13" font-weight="700" text-anchor="middle">ANA</text>
+<text x="29" y="126" fill="#b1bfd1" font-size="13" font-weight="700" text-anchor="middle">İŞ</text>
+<text x="29" y="171" fill="#b1bfd1" font-size="13" font-weight="700" text-anchor="middle">FAV</text>
+<rect x="5" y="193" width="48" height="36" rx="4" fill="#24534f"/>
+<text x="29" y="216" fill="#63e4c2" font-size="13" font-weight="700" text-anchor="middle">SA</text>
+<text x="29" y="261" fill="#b1bfd1" font-size="13" font-weight="700" text-anchor="middle">AL</text>
+<text x="29" y="306" fill="#b1bfd1" font-size="13" font-weight="700" text-anchor="middle">CR</text>
+<text x="29" y="351" fill="#b1bfd1" font-size="13" font-weight="700" text-anchor="middle">ÜR</text>
+<text x="29" y="396" fill="#b1bfd1" font-size="13" font-weight="700" text-anchor="middle">DP</text>
+<text x="29" y="441" fill="#b1bfd1" font-size="13" font-weight="700" text-anchor="middle">FN</text>
+<text x="29" y="486" fill="#b1bfd1" font-size="13" font-weight="700" text-anchor="middle">MH</text>
+<text x="29" y="531" fill="#b1bfd1" font-size="13" font-weight="700" text-anchor="middle">ED</text>
+<text x="29" y="576" fill="#b1bfd1" font-size="13" font-weight="700" text-anchor="middle">TÜM</text>
+<rect x="60" y="60" width="538" height="263" rx="5" fill="#faf9f6"/>
+<rect x="60" y="60" width="538" height="37" rx="3" fill="#242d39"/>
+<text x="74" y="85" fill="#f3f6fc" font-size="16" font-weight="700" text-anchor="start">Satış teklifi   •   Taslak</text>
+<text x="580" y="84" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="end">–     □     ×</text>
+<text x="74" y="126" fill="#1e2933" font-size="16" font-weight="700" text-anchor="start">Bayi satışı     /     Fiyat listesi · TL</text>
+<rect x="60" y="139" width="538" height="33" rx="0" fill="#eeeee9"/>
+<path d="M60 139h538" stroke="#d6dcdc" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="73" y="161" fill="#52616d" font-size="14" font-weight="400" text-anchor="start">#</text>
+<text x="113" y="161" fill="#52616d" font-size="14" font-weight="400" text-anchor="start">Ürün</text>
+<text x="347" y="161" fill="#52616d" font-size="14" font-weight="400" text-anchor="start">Miktar</text>
+<text x="464" y="161" fill="#52616d" font-size="14" font-weight="400" text-anchor="start">Birim fiyat</text>
+<path d="M60 172h538" stroke="#d6dcdc" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="73" y="194" fill="#1e2933" font-size="15" font-weight="400" text-anchor="start">1</text>
+<text x="113" y="194" fill="#1e2933" font-size="15" font-weight="400" text-anchor="start">Masa · Meşe</text>
+<text x="347" y="194" fill="#1e2933" font-size="15" font-weight="400" text-anchor="start">4</text>
+<text x="464" y="194" fill="#1e2933" font-size="15" font-weight="400" text-anchor="start">14.000,00</text>
+<path d="M60 205h538" stroke="#d6dcdc" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="73" y="227" fill="#1e2933" font-size="15" font-weight="400" text-anchor="start">2</text>
+<text x="113" y="227" fill="#1e2933" font-size="15" font-weight="400" text-anchor="start">Sehpa · Ceviz</text>
+<text x="347" y="227" fill="#1e2933" font-size="15" font-weight="400" text-anchor="start">6</text>
+<text x="464" y="227" fill="#1e2933" font-size="15" font-weight="400" text-anchor="start">3.600,00</text>
+<rect x="60" y="238" width="538" height="33" rx="0" fill="#cdebe7"/>
+<path d="M60 238h538" stroke="#d6dcdc" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="73" y="260" fill="#00685d" font-size="15" font-weight="700" text-anchor="start">3</text>
+<text x="113" y="260" fill="#00685d" font-size="15" font-weight="700" text-anchor="start">M2 sandalye · Ceviz</text>
+<text x="347" y="260" fill="#00685d" font-size="15" font-weight="700" text-anchor="start">100</text>
+<text x="464" y="260" fill="#00685d" font-size="15" font-weight="700" text-anchor="start">8.000,00</text>
+<path d="M60 271h538" stroke="#d6dcdc" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M340 239h89v31h-89Z" stroke="#00685d" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="74" y="298" fill="#00685d" font-size="15" font-weight="700" text-anchor="start">03    /    Seçim tamamlandı. Odak miktar alanında.</text>
+<rect x="609" y="60" width="538" height="263" rx="5" fill="#faf9f6"/>
+<rect x="609" y="60" width="538" height="37" rx="3" fill="#242d39"/>
+<text x="623" y="85" fill="#f3f6fc" font-size="16" font-weight="700" text-anchor="start">Ürün rehberi   /   F2</text>
+<text x="1129" y="84" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="end">–     □     ×</text>
+<text x="623" y="126" fill="#1e2933" font-size="16" font-weight="700" text-anchor="start">Ara   ›   M2      ·      Görünüm   /   Stoktakiler</text>
+<rect x="609" y="139" width="538" height="33" rx="0" fill="#eeeee9"/>
+<path d="M609 139h538" stroke="#d6dcdc" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="622" y="161" fill="#52616d" font-size="14" font-weight="400" text-anchor="start">Kod</text>
+<text x="752" y="161" fill="#52616d" font-size="14" font-weight="400" text-anchor="start">Varyant</text>
+<text x="929" y="161" fill="#52616d" font-size="14" font-weight="400" text-anchor="start">Birim</text>
+<text x="1036" y="161" fill="#52616d" font-size="14" font-weight="400" text-anchor="start">Kullanılabilir</text>
+<rect x="609" y="172" width="538" height="33" rx="0" fill="#cdebe7"/>
+<path d="M609 172h538" stroke="#d6dcdc" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="622" y="194" fill="#00685d" font-size="15" font-weight="700" text-anchor="start">M2–CV</text>
+<text x="752" y="194" fill="#00685d" font-size="15" font-weight="700" text-anchor="start">Ceviz</text>
+<text x="929" y="194" fill="#00685d" font-size="15" font-weight="700" text-anchor="start">Adet</text>
+<text x="1036" y="194" fill="#00685d" font-size="15" font-weight="700" text-anchor="start">80</text>
+<path d="M609 205h538" stroke="#d6dcdc" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="622" y="227" fill="#1e2933" font-size="15" font-weight="400" text-anchor="start">M2–MS</text>
+<text x="752" y="227" fill="#1e2933" font-size="15" font-weight="400" text-anchor="start">Meşe</text>
+<text x="929" y="227" fill="#1e2933" font-size="15" font-weight="400" text-anchor="start">Adet</text>
+<text x="1036" y="227" fill="#1e2933" font-size="15" font-weight="400" text-anchor="start">42</text>
+<path d="M609 238h538" stroke="#d6dcdc" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="622" y="260" fill="#1e2933" font-size="15" font-weight="400" text-anchor="start">M2–SY</text>
+<text x="752" y="260" fill="#1e2933" font-size="15" font-weight="400" text-anchor="start">Siyah</text>
+<text x="929" y="260" fill="#1e2933" font-size="15" font-weight="400" text-anchor="start">Adet</text>
+<text x="1036" y="260" fill="#1e2933" font-size="15" font-weight="400" text-anchor="start">15</text>
+<path d="M609 271h538" stroke="#d6dcdc" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="623" y="298" fill="#00685d" font-size="15" font-weight="700" text-anchor="start">M2–CV    →    Teklifin 3. satırına</text>
+<rect x="60" y="334" width="538" height="263" rx="5" fill="#faf9f6"/>
+<rect x="60" y="334" width="538" height="37" rx="3" fill="#242d39"/>
+<text x="74" y="359" fill="#f3f6fc" font-size="16" font-weight="700" text-anchor="start">Stok ve depo   /   M2–CV</text>
+<text x="580" y="358" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="end">–     □     ×</text>
+<text x="74" y="400" fill="#1e2933" font-size="16" font-weight="700" text-anchor="start">Merkez depo     ·     Siparişten önce</text>
+<text x="74" y="433" fill="#1e2933" font-size="15" font-weight="400" text-anchor="start">Eldeki</text>
+<rect x="216" y="421" width="276.0" height="13" rx="5" fill="#52616d"/>
+<text x="570" y="433" fill="#52616d" font-size="16" font-weight="700" text-anchor="end">120</text>
+<text x="74" y="469" fill="#1e2933" font-size="15" font-weight="400" text-anchor="start">Ayrılan</text>
+<rect x="216" y="457" width="92.0" height="13" rx="5" fill="#b47723"/>
+<text x="570" y="469" fill="#b47723" font-size="16" font-weight="700" text-anchor="end">40</text>
+<text x="74" y="505" fill="#1e2933" font-size="15" font-weight="400" text-anchor="start">Kullanılabilir</text>
+<rect x="216" y="493" width="184.0" height="13" rx="5" fill="#00685d"/>
+<text x="570" y="505" fill="#00685d" font-size="16" font-weight="700" text-anchor="end">80</text>
+<text x="74" y="541" fill="#1e2933" font-size="15" font-weight="400" text-anchor="start">Beklenen</text>
+<rect x="216" y="529" width="114.99999999999999" height="13" rx="5" fill="#3876b5"/>
+<text x="570" y="541" fill="#3876b5" font-size="16" font-weight="700" text-anchor="end">50</text>
+<rect x="609" y="334" width="538" height="263" rx="5" fill="#faf9f6"/>
+<rect x="609" y="334" width="538" height="37" rx="3" fill="#242d39"/>
+<text x="623" y="359" fill="#f3f6fc" font-size="16" font-weight="700" text-anchor="start">Cari hesap   /   Bayi</text>
+<text x="1129" y="358" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="end">–     □     ×</text>
+<text x="623" y="400" fill="#1e2933" font-size="16" font-weight="700" text-anchor="start">Açık alacak     ·     120.000 TL</text>
+<rect x="609" y="413" width="538" height="33" rx="0" fill="#eeeee9"/>
+<path d="M609 413h538" stroke="#d6dcdc" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="623" y="435" fill="#52616d" font-size="14" font-weight="400" text-anchor="start">Fatura</text>
+<text x="751" y="435" fill="#52616d" font-size="14" font-weight="400" text-anchor="start">Vade durumu</text>
+<text x="964" y="435" fill="#52616d" font-size="14" font-weight="400" text-anchor="start">Açık tutar</text>
+<rect x="609" y="446" width="538" height="33" rx="0" fill="#cdebe7"/>
+<path d="M609 446h538" stroke="#d6dcdc" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="623" y="468" fill="#00685d" font-size="15" font-weight="700" text-anchor="start">F–201</text>
+<text x="751" y="468" fill="#00685d" font-size="15" font-weight="700" text-anchor="start">Vadesi geçti</text>
+<text x="964" y="468" fill="#00685d" font-size="15" font-weight="700" text-anchor="start">30.000 TL</text>
+<path d="M609 479h538" stroke="#d6dcdc" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="623" y="501" fill="#1e2933" font-size="15" font-weight="400" text-anchor="start">F–215</text>
+<text x="751" y="501" fill="#1e2933" font-size="15" font-weight="400" text-anchor="start">Vadesi gelmedi</text>
+<text x="964" y="501" fill="#1e2933" font-size="15" font-weight="400" text-anchor="start">90.000 TL</text>
+<path d="M609 512h538" stroke="#d6dcdc" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="623" y="555" fill="#00685d" font-size="15" font-weight="700" text-anchor="start">F–201    →    Hareketleri incele</text>
+<rect x="0" y="607" width="1160" height="39" rx="0" fill="#0d1116"/>
+<text x="18" y="633" fill="#f3f6fc" font-size="15" font-weight="400" text-anchor="start">Satış    /    1  Teklif  •        2  Ürün rehberi        3  Stok ve depo        4  Cari hesap</text>
+<text x="1140" y="633" fill="#b1bfd1" font-size="14" font-weight="400" text-anchor="end">Izgara    /    Temsili çalışma düzeni</text>
 </svg>

@@ -10,21 +10,27 @@ Rebirth ERP, işletmenizin satıştan tahsilata ve satın almadan ödemeye uzana
 
 ## 01 · İşletmemin tamamını nasıl izlerim?
 
+Tek başınıza çalışırken tekliften tahsilata kadar bütün adımları siz izlersiniz. İkinci bir depo açtığınızda stokları depo bazında takip eder, ekibiniz büyüdükçe satış, sevk ve tahsilat sorumluluklarını [Yönetim Merkezi’nde](yonetim.md) paylaştırırsınız. Birden fazla şirkette çalışıyorsanız ortak raporda sonuçları karşılaştırır, işlem için ilgili şirketin kaydına geçersiniz.
+
 Bayi 100 adet M2 sandalye istiyor. Satış ekibi teslim tarihini belirlerken depodaki kullanılabilir miktarı, satın alma ekibi ise tedarikçiden beklenen ürünleri görür. Müşteriye kesilen fatura ile tedarikçiden gelen fatura kendi cari hesaplarında ilerler. İki yönde de tutardan belgeye, belgeden ilgili stok hareketine geçebilirsiniz.
 
-<img src="gorseller/erp-01-harita.svg" width="840" alt="Siparişi karşılamak için eksik ürünler satın alınır. Satış ve alış belgeleri cari hesap, finans ve muhasebeye bağlanır.">
+<img src="gorseller/erp-01-harita.svg" width="840" alt="100 M2 için satış ve tedarik akışları. Bayi alacağı ve tedarikçi borcu kendi belgelerine bağlıdır.">
 
 <a id="tezgah"></a>
 
 ## 02 · Müşteri telefondayken teklifimi kapatmadan ne yapabilirim?
 
+Satış düzeninizde teklif, ürün rehberi, stok ve cari hesap yan yana açık. Komut paletinden bir kayıt veya işlem bulup açabilir, pencereleri yan yana dizebilir ve yarım bıraktığınız teklife dönebilirsiniz. Satın alma için farklı bir pencere düzeni kullanabilirsiniz.
+
 [Tezgâh’ta](../platform/tezgah.md) teklifin üçüncü satırındayken **F2** ile ürün rehberini açın. Ceviz rengindeki M2’yi seçtiğinizde imleç aynı satırın miktar alanına döner. Barkod varyantı ve birimi belirliyorsa seçim tekrarlanmaz. Cari hesabı yan pencerede incelerken kısayollar odaktaki pencereyi izler. [5.000 faturanın dışa aktarımı](../platform/olay-ve-isleme-altyapisi.md) arka planda sürerken teklif üzerinde çalışabilirsiniz.
 
-<img src="gorseller/erp-02-tezgah.svg" width="840" alt="Teklifin üçüncü satırında F2 ile ürün rehberi açılır. M2 ceviz seçilince odak aynı satırın miktar alanına döner.">
+Uzun bir ürün listesinde yalnızca kullanılabilir stoğu olan varyantları süzün. Kod, renk ve miktar sütunlarını yan yana getirip bu görünümü kaydedin. Bir sonraki teklifte aynı düzeni açarak klavyeyle satırdan satıra ilerleyin.
+
+<img src="gorseller/erp-02-tezgah.svg" width="1160" alt="Dört pencere yan yana. M2 ceviz seçimi teklifin üçüncü satırına döner. Cari hesapta 30.000 TL gecikmiş, stokta 80 adet kullanılabilir.">
 
 ## 03 · Bayiye yeni bir vadeli satış yapabilir miyim?
 
-Cari kartta 120.000 TL açık alacağın yalnızca 30.000 TL’sinin vadesini geçtiğini görürsünüz. İlgili faturayı açıp ödeme sözlerini, tahsilatları ve kalan tutarı incelersiniz. Yeni siparişi değerlendirirken açık siparişleri, risk durumunu ve kredi limitini de hesaba katarsınız. Limit artışı isteyen kişi kendi talebini onaylayamaz.
+Cari kartta 120.000 TL açık alacağın yalnızca 30.000 TL’sinin vadesini geçtiğini görürsünüz. İlgili faturayı açıp ödeme sözlerini, tahsilatları ve kalan tutarı incelersiniz. Yeni siparişi değerlendirirken açık siparişleri, risk durumunu ve kredi limitini de hesaba katarsınız. Limit artışı isteyen kişi kendi talebini onaylayamaz. Talebi sizin adınıza bir ajan açsa da [bağımsız onay](../platform/karar-ve-onay.md#teyit) başka bir yetkiliye gider.
 
 <img src="gorseller/erp-03-cari.svg" width="840" alt="120 bin TL açık alacağın 30 bini gecikmiş, 90 bininin vadesi gelmemiş. İki kalem ayrı ayrı açılabilir.">
 
@@ -50,27 +56,35 @@ M2 ailesinden ceviz varyantını seçtiğinizde o varyantın stok kodunu, birime
 
 **Belge Akışı** panelinde teklifi, siparişi, irsaliyeleri, faturaları ve iadeleri satır satır izlersiniz. Depo önce 50, sonra 30 sandalye gönderdi. İlk sevkiyatın tamamı, ikincisinin 15 adedi faturalandı. Müşteri faturalanmış ürünlerden 5’ini iade ettiğinde net faturalı miktar 60’a iner. Sevk bekleyen 20 adet ve fatura bekleyen 15 adet ayrı kalır.
 
-<img src="gorseller/erp-06-akis.svg" width="840" alt="80 adet sevk edildi, 20 adet sevk bekliyor. Sevk edilenlerin 65’i faturalandı, 15’i fatura bekliyor. Beş iade sonrası net 60.">
+<img src="gorseller/erp-06-akis.svg" width="840" alt="100 sipariş, 80 sevk, 65 fatura, 5 iade. İkinci sevkte 15 adet fatura, siparişte 20 adet sevk bekliyor. İlk faturada kısmi tahsilat var.">
 
-Tekliften iadeye kadar aynı belge düzenleyicisini kullanırsınız. **Faturala** dediğinizde ilgili satırların yalnızca faturalanabilir miktarı gelir. Stok çıkışı irsaliyeyle yapılmışsa fatura ikinci kez çıkış oluşturmaz. Doğrudan satışta irsaliye yoksa çıkışı fatura kaydeder.
+Tekliften iadeye kadar aynı belge düzenleyicisini kullanırsınız. **Faturala** dediğinizde ikinci irsaliyeden kalan 15 adet gelir. Stok çıkışı irsaliyeyle yapılmışsa fatura ikinci kez çıkış oluşturmaz. Doğrudan satışta irsaliye yoksa çıkışı fatura kaydeder.
+
+**Tahsilata kadar izleyin.** İade ikinci faturadan düşülür. Bayi ilk faturanın bir bölümünü ödediğinde doğrulanmış tahsilatı o faturaya dağıtır, kalan alacağı aynı siparişten açarsınız. Tahsilat, sevk ve fatura bekleyen miktarları değiştirmez.
 
 ## 07 · Sipariş ettiğim, teslim aldığım ve faturalanan miktarlar aynı mı?
 
 Satın alma talebinden tedarikçi tekliflerine geçer, fiyat ve teslim koşullarını karşılaştırarak siparişi oluşturursunuz. M2 için beklenen 50 sandalyenin 48’i geldi, tedarikçi 50’sini faturaladı. **Eşleşme masası**, tanımlı toleransı aşan iki adetlik farkı sipariş, mal kabulü ve alış faturasıyla birlikte gösterir. Eksik teslimatı takip eder veya tedarikçiden düzeltme istersiniz.
 
-<img src="gorseller/erp-07-eslesme.svg" width="840" alt="50 adet sipariş edildi. 48 adet kabul edildi. 50 adetlik faturadaki 2 adet fark incelemeye gider.">
+<img src="gorseller/erp-07-eslesme.svg" width="840" alt="50 sipariş ve 50 fatura karşısında 48 kabul. İkinci kabulde 2 adet daha gelir. Eşleşmeden sonra ödeme açık borca bağlanır.">
+
+**Ödemeye kadar izleyin.** Kalan iki sandalyeyi teslim aldığınızda ikinci mal kabulünü aynı siparişe bağlarsınız. Eşleşmeyi yenileyip farkın kapandığını görür, onaylanan alış faturasından tedarikçinin açık kalemine geçersiniz. Bankada doğrulanan ödemeyi bu kaleme bağlayarak borcu kapatırsınız.
 
 ## 08 · Bayi ödeme yaptığını söylüyor. Para geldi mi?
 
-Bayi, vadesi geçen F–201 için 30.000 TL’lik dekont gönderiyor. Ödeme sözünü, dekontu ve doğrulanmış banka hareketini ayrı görürsünüz. Hareket doğrulandığında tahsilatı ilgili açık kaleme dağıtır, F–201’in kapandığını görürsünüz. Hatalı eşleşmeyi geri alıp doğru faturaya bağlayabilirsiniz. Nakit görünümünde beklenen girişlerle gerçekleşen hareketleri, kasa ve banka hesaplarını, çek ve senetleri birlikte izlersiniz.
+Bayi, vadesi geçen F–201 için 30.000 TL’lik dekont gönderiyor. Ödeme sözünü, dekontu ve doğrulanmış banka hareketini ayrı görürsünüz. Varsayılan olarak ajan, banka kanıtı bekleyen bir tahsilatla açık kalemi kapatamaz. Hareket doğrulandığında tahsilatı ilgili açık kaleme dağıtır, F–201’in kapandığını görürsünüz. M–318 numaralı muhasebe fişinden aynı banka hareketine geri dönebilirsiniz. Hatalı eşleşmeyi geri alıp doğru faturaya bağlayabilirsiniz. Nakit görünümünde beklenen girişlerle gerçekleşen hareketleri, kasa ve banka hesaplarını, çek ve senetleri birlikte izlersiniz.
 
 <img src="gorseller/erp-08-finans.svg" width="840" alt="Bayi 30.000 TL gönderdiğini bildirir. Banka hareketi doğrulanınca ödeme F–201 ile eşleştirilir ve muhasebe izi açılır.">
 
-## 09 · Muhasebe fişi hangi işlemden oluştu?
+## 09 · Fiş dengedeyken brüt kâr nasıl yanlış görünebilir?
 
-M–318 numaralı fişten 30.000 TL’lik tahsilata, banka hareketine ve kapatılan faturaya dönersiniz. Borç ve alacak eşit olsa bile yanlış cari hesaba işlenen ödeme inceleme gerektirir. Ticari işlem hatasını kaynak kayıtta, hesap sınıflandırma hatasını muhasebede düzeltirsiniz. Şirketin defterini Rebirth’te tutabilir veya kayıtları mali müşavirinize aktarabilirsiniz.
+Kasımda 12 adet M2’yi birim başına 8.000 TL’den sattınız. Net satış 96.000 TL, birim maliyet 6.000 TL. K–14 kuralı 72.000 TL’yi satış maliyeti yerine makine ve ekipman hesabına kaydetti. Fişte borç ve alacak eşit olsa da bu satışın brüt kârı **24.000 TL yerine 96.000 TL** görünüyor.
 
-<img src="gorseller/erp-09-muhasebe.svg" width="840" alt="30.000 TL tahsilat için banka hesabına borç, alıcı hesabına alacak kaydı düşülür. İki satır da kaynak işleme bağlanır.">
+<img src="gorseller/erp-09-muhasebe.svg" width="840" alt="96.000 TL satışın 72.000 TL maliyeti yanlış sınıflanmış. Düzeltme sonrası brüt kâr 24.000 TL. Satış değişmez.">
+
+Fişten K–14’e geçip 15 Kasım’dan beri aynı kuralla işlenen kayıtları inceleyin. Kuralı düzeltin, geçmiş fişler için düzeltme etkisini ayrı ayrı önizleyin. Yetkili onayından sonra dönem kurallarına uygun düzeltme kayıtları oluşur. **Satış belgesi değişmez.** Ticari işlemin kendisi hatalıysa düzeltmeyi kaynağında yaparsınız.
+
+Defterinizi Rebirth’te tutabilir veya kayıtları mali müşavirinize aktarabilirsiniz.
 
 [AI Drive’daki](ai-drive.md#bağ) zorunlu dayanağın kullanılan sürümü şirket adına korunup sabitlenmeden fiş kesinleşmez. Sonraki dosya değişiklikleri kesinleşmiş fişin dayanağını değiştirmez.
 
@@ -84,9 +98,11 @@ e-Dönüşüm alanında gelen ve giden belgeleri, yanıt bekleyenleri ve gönder
 
 ## 11 · Aynı miktarı sattığım hâlde brüt kârım neden düştü?
 
-Ekim ve kasım aylarında 60’ar M2 sattınız. Her iki ayın net satışı 480.000 TL iken kasımda satılan ürünlerin maliyeti 30.000 TL arttı. Yetkiniz kapsamında maliyet farkını açar, stok hareketinden mal kabulüne ve alış faturası satırına ulaşırsınız. Aynı görünümü kaydedip başka bir tarih itibarıyla tekrar inceleyebilirsiniz.
+Düzeltilmiş raporda ekim ve kasım satışları 60’ar M2. Her iki ayın net satışı 480.000 TL iken kasımda satılan ürünlerin maliyeti 30.000 TL arttı. Yetkiniz kapsamında maliyet farkını açar, stok hareketinden mal kabulüne ve alış faturası satırına ulaşırsınız. Aynı görünümü kaydedip başka bir tarih itibarıyla tekrar inceleyebilirsiniz.
 
-<img src="gorseller/erp-11-analiz.svg" width="840" alt="Aynı 60 adet için her iki ay satış 480 bin TL. Maliyet 330 binden 360 bine çıktığı için brüt kâr 30 bin TL düştü.">
+<img src="gorseller/erp-11-analiz.svg" width="840" alt="M2 brüt kârı yüzde 20 düştü. Maliyet farkından alış faturasına, tedarikçi tekliflerine ve satın alma talebi taslağına geçilir.">
+
+**Brüt kâr %20 düştü. Şimdi ne yapabilirim?** 150.000 TL’den 120.000 TL’ye inen kârdan, birim maliyetin 5.500 TL’den 6.000 TL’ye çıktığı satırlara inin. Alış fiyatındaki değişimi kaynak faturalarla doğruladıktan sonra tedarikçi tekliflerini fiyat ve teslim tarihiyle karşılaştırın. İlgili ürün için **Satın alma talebi hazırla** ile taslak açın. Taslak tedarikçiye sipariş göndermez.
 
 **Açıklama, görme yetkiniz kadar ayrıntı gösterir.** Bir satış miktarını görebilmek, o ürünün maliyetini veya kârını görüntüleme yetkisi vermez.
 
@@ -94,19 +110,29 @@ Ekim ve kasım aylarında 60’ar M2 sattınız. Her iki ayın net satışı 480
 
 ## 12 · Yapay zekâya hangi işi devredebilirim?
 
-[Rebirth AI Asistan’a](../platform/ai-asistan.md) “S–100 siparişinde sevk edilmiş ama faturalanmamış satırları bul. Yalnızca taslak hazırla.” dediğinizde 15 adedin dayanağını gösterir. Varsayılan olarak kayıtları inceler, analiz eder ve öneri hazırlar. İnsan ve ajan aynı ticari kurallarla çalışır. Ajan kendisine devredilen yetkiyi aşamaz ve kendi önerisini onaylayamaz. Satış belgesini kesinleştirmek veya iptal etmek için işleme özel açık talimat gerekir, risk uyarısını yalnızca insan teyit eder.
+**ERP hesaplar, [AI Asistan](../platform/ai-asistan.md) açıklar.** “S–100’de sevk edilmiş ama faturalanmamış satırları bul. Yalnızca taslak hazırla.” dediğinizde asistan ikinci irsaliyedeki 30 adetten faturalanan 15’i gösterir. Kalan 15 adet için fatura taslağı hazırlar ve orada durur. Daha geniş yetkisi olsa da bu talimatı aşamaz.
 
-<img src="gorseller/erp-12-ajan.svg" width="840" alt="Asistan 15 adetlik fatura taslağı hazırlar. Risk uyarısını insan değerlendirir. Kesinleştirme için açık talimat gerekir.">
+| Sorunuz | Yanıtta gördüğünüz |
+| --- | --- |
+| Bu stok ne zamandır bekliyor? | ERP’nin hesapladığı stok yaşı ve dayanak hareketler |
+| Cuma günü kasada ne kadar olabilir? | **Tahmin** · Mevcut bakiye, beklenen tahsilatlar ve ödemeler ayrı gösterilir. |
+| Kalan 20 sandalyeyi ne zaman gönderebiliriz? | **Tahmin** · Beklenen mal kabulüne bağlı tarih ve gecikirse etkilenecek siparişler |
+
+<img src="gorseller/erp-12-ajan.svg" width="840" alt="S–100 için kullanıcı yalnız taslak ister. Ayrı bir akşam görevinde uygun sevkler verilen yetkiyle faturalanır, istisnalar incelemeye gider.">
+
+**Akşam faturalaması.** Yetkili yönetici, şirket adına çalışan ajana teslimi doğrulanmış ve miktarıyla fiyatı uyuşan sevkleri akşam faturalama yetkisi verir. Çalışma anında koşullar hâlâ geçerliyse ve ek onay gerekmiyorsa ajan faturayı kesinleştirir. Fiyat farkı olan satırlar [İşlerim’de](../platform/islerim.md) ilgili kişinin incelemesini bekler.
+
+Sevk, faturalama, tahsilat ve iptal için izinler ayrı tanımlanır. Ajanın yetkisi, yetkiyi veren kişinin devredebileceği işlemlerle sınırlıdır. Ajan kendi önerisini onaylayamaz. Şirket politikası veya mevzuat insan onayı gerektiriyorsa [bu kararı başka bir ajan da veremez](../platform/karar-ve-onay.md#teyit). [Denetim kaydında](../platform/denetim.md) işlemi yapan ajanı ve adına çalıştığı kişiyi veya şirketi ayrı görürsünüz.
 
 ## 13 · Şirket ya da mali yıl değişince açık işlerime ne olur?
 
 Şirketleri salt okunur grup raporunda karşılaştırırsınız. Her işlem tek şirket adına yürür. Üst çubukta [çalışma şirketinizi](../platform/sirket-yapisi-ve-calisma-baglami.md), şubeyi ve dönemi, açık belgede ise kaydın şirketini görürsünüz.
 
-<img src="gorseller/erp-13-baglam.svg" width="840" alt="Çalışma şirketi Mobilya A.Ş. İnşaat A.Ş. siparişini faturalamak için ayrı onay gerekir. Aralık faturası ocakta tahsil edilir.">
+<img src="gorseller/erp-13-baglam.svg" width="840" alt="Çalışma şirketi Mobilya A.Ş. İnşaat A.Ş. siparişini faturalamak için kullanıcı teyidi gerekir. Aralık faturası ocakta tahsil edilir.">
 
 ### Siparişten fatura oluşturma
 
-Çalışma şirketiniz Mobilya A.Ş. iken **Yeni fatura** bu şirkette açılır. İnşaat A.Ş.’nin 1824 numaralı siparişinden fatura oluşturursanız [şirket farkını görüp işlemi ayrıca onaylarsınız](gorseller/erp-sirket-onayi.svg). Bu onay çalışma şirketinizi değiştirmez ve eksik yetkiyi tamamlamaz.
+Çalışma şirketiniz Mobilya A.Ş. iken **Yeni fatura** bu şirkette açılır. İnşaat A.Ş.’nin 1824 numaralı siparişinden fatura oluşturursanız [şirket farkını görüp işlemi ayrıca teyit edersiniz](gorseller/erp-sirket-onayi.svg). Bu teyit çalışma şirketinizi değiştirmez, eksik yetkiyi tamamlamaz ve gerekiyorsa bağımsız onayın yerini tutmaz.
 
 ### Aralıkta kesilen fatura, ocakta gelen ödeme
 

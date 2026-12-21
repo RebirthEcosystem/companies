@@ -2,7 +2,7 @@
 
 **Çok şirketli görüntüleme, tek şirketli işlem.**
 
-20 Aralık 2026 · [Rebirth Business](../README.md) · [Katman 1 · Sistem çekirdeği](cekirdek.md)
+21 Aralık 2026 · [Rebirth Business](../README.md) · [Katman 1 · Sistem çekirdeği](cekirdek.md)
 
 Rebirth, tek şubeli bir işletmeden çok şirketli bir holdinge kadar aynı kurallarla çalışır. Ortak bir ekranda yetkili olduğunuz şirketlerin işlerini birlikte izleyebilirsiniz. Bir teklif hazırlarken hangi şirket adına işlem yaptığınızı, hangi şubede olduğunuzu ve hangi döneme kayıt girdiğinizi görürsünüz. Tek geçerli seçenek varsa Rebirth sizi doğrudan işinize götürür.
 
@@ -64,7 +64,7 @@ Mobilya A.Ş. adına satış yapan kişi kendi deposunda 80 sandalye görür. Di
 | Çalışma şirketi | Bir kayda bağlı olmadan başlattığınız yeni işlemlerde formun hangi şirket adına açılacağını belirler. |
 | Kayıt bağlamı | Mevcut kaydın sahibini ve o kayıt üzerinde hangi şirketin yetkilerinin uygulanacağını belirler. |
 
-**Kaydın içinden başlatılan işlemlerde kaynak belge önemlidir.** İnşaat A.Ş.’nin siparişinden fatura oluşturursanız Rebirth faturanın İnşaat A.Ş. adına düzenleneceğini gösterir. İşlem şirketi çalışma şirketinizden farklıysa yeni belge oluşturmadan veya mali sonuç doğuran bir işlemi gerçekleştirmeden önce açık onay ister. [ERP’de onay örneğini görün.](../urunler/erp.md#siparişten-fatura-oluşturma)
+**Kaydın içinden başlatılan işlemlerde kaynak belge önemlidir.** İnşaat A.Ş.’nin siparişinden fatura oluşturursanız Rebirth faturanın İnşaat A.Ş. adına düzenleneceğini gösterir. İşlem şirketi çalışma şirketinizden farklıysa yeni belge oluşturmadan veya mali sonuç doğuran bir işlemi gerçekleştirmeden önce şirketi teyit etmenizi ister. Bu teyit [bağımsız onayın](karar-ve-onay.md#teyit) yerini tutmaz. [ERP’de örneği görün.](../urunler/erp.md#siparişten-fatura-oluşturma)
 
 Bir kaydı görüntülerken veya rutin destek yanıtı verirken sırf şirket farklı diye ek onay gerekmez. Kaydın şirketi görünür ve her işlemde yetkiniz kontrol edilir. Onay, eksik bir yetkinin yerine geçmez.
 
@@ -78,7 +78,7 @@ Bir kaydı görüntülerken veya rutin destek yanıtı verirken sırf şirket fa
 
 ## Gece çalışan iş hangi şirket adına yürür?
 
-**Oturumda sizin adınıza çalışan ajan** sizinle aynı şirket ve işlem sınırlarına uyar. Başka bir şirkette yeni belge üretecek veya mali sonuç doğuracak bir adım için açık onayınızı ister. Özerklik düzeyi, vermediğiniz bir yetkiyi ajana kazandırmaz.
+**Oturumda sizin adınıza çalışan ajan** sizinle aynı şirket ve işlem sınırlarına uyar. Başka bir şirkette yeni belge üretecek veya mali sonuç doğuracak bir adım için şirketi teyit etmenizi ister. Özerklik düzeyi, vermediğiniz bir yetkiyi ajana kazandırmaz.
 
 **[Otomasyon](../urunler/otomasyon.md)** ise işin şirketini ve yetkisini kendi tanımından alır. Mobilya A.Ş. için pazartesi 09.00’a kurduğunuz kontrol, siz başka bir şirkette çalışırken veya oturumunuz kapalıyken de Mobilya A.Ş. adına yürür. Onay gereksinimini akışın kuralları ve şirket politikası belirler. Üst çubuktaki seçiminiz bu kararı etkilemez.
 

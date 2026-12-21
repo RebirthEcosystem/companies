@@ -2,13 +2,15 @@
 
 **Faturayı kapatmadan cari hesabı açın, stokla karşılaştırın ve kaldığınız satırdan devam edin.**
 
-20 Aralık 2026 · [Ortak çalışma deneyimi](deneyim.md)
+21 Aralık 2026 · [Ortak çalışma deneyimi](deneyim.md)
 
 Rebirth Tezgâh, birden fazla işi aynı anda yürütebildiğiniz kişisel çalışma alanınızdır. Pencereleri serbestçe taşır, boyutlandırır veya yan yana hizalarsınız. Alt şeritte hangi kayıtların açık olduğunu ve hangi belgelerde kaydedilmemiş değişiklik bulunduğunu görürsünüz.
 
 <img src="gorseller/tezgah-pencereler.svg" width="720" alt="Deniz Otelcilik teklifi ve M2 stok kartı yan yana. Teklifte kaydedilmemiş değişiklik var. Cari kartı alt şeritten açılabiliyor.">
 
 ## Müşteri telefondayken
+
+[ERP’de dört pencereyi yan yana görün](../urunler/erp.md#tezgah). Teklif satırını kaybetmeden ürün rehberinden varyant seçebilir, stokla cari hesabı aynı anda inceleyebilirsiniz.
 
 Deniz Otelcilik 12 sandalye ve üç masa için fiyat istiyor. Teklifteki M2 satırından stok kartını açıp teklifin yanına yerleştiriyorsunuz. Ana depoda 18 sandalye var. Satış gerçekleşirse altı adet kalacak.
 

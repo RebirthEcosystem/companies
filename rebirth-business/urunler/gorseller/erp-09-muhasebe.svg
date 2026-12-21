@@ -1,30 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="356" viewBox="0 0 840 356" font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="ttl dsc"><title id="ttl">M–318  /  Tahsilattan muhasebe fişine</title><desc id="dsc">30.000 TL tahsilat için banka hesabına borç, alıcı hesabına alacak kaydı düşülür. İki satır da kaynak işleme bağlanır.</desc>
-<rect x="0" y="0" width="840" height="356" rx="19" fill="#101925"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="424" viewBox="0 0 840 424" font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="ttl dsc"><title id="ttl">K–14  /  Dengeli fiş, yanlış hesap</title><desc id="dsc">96.000 TL satışın 72.000 TL maliyeti yanlış sınıflanmış. Düzeltme sonrası brüt kâr 24.000 TL. Satış değişmez.</desc>
+<rect x="0" y="0" width="840" height="424" rx="18" fill="#101925"/>
 <rect x="24" y="21" width="44" height="35" rx="10" fill="#194339"/>
 <text x="46" y="45" fill="#63e4c2" font-size="17" font-weight="700" text-anchor="middle">09</text>
-<text x="83" y="46" fill="#f3f6fc" font-size="22" font-weight="700" text-anchor="start">M–318  /  Tahsilattan muhasebe fişine</text>
+<text x="83" y="46" fill="#f3f6fc" font-size="22" font-weight="700" text-anchor="start">K–14  /  Dengeli fiş, yanlış hesap</text>
 <text x="812" y="44" fill="#b1bfd1" font-size="13" font-weight="700" text-anchor="end">REBIRTH ERP   /   ÖRNEK</text>
-<rect x="26" y="80" width="254" height="102" rx="10" fill="#1b2b3e"/>
-<text x="42" y="106" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">Tahsilat  /  F–201</text>
-<text x="42" y="166" fill="#63e4c2" font-size="21" font-weight="700" text-anchor="start">30.000 TL</text>
-<rect x="26" y="201" width="254" height="32" rx="16" fill="#194339"/>
-<text x="153.0" y="223" fill="#63e4c2" font-size="15" font-weight="700" text-anchor="middle">Banka hareketini aç</text>
-<path d="M281 132 H308 m-7 -6 7 6 -7 6" stroke="#63e4c2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="318" y="80" width="496" height="196" rx="10" fill="#1b2b3e"/>
-<text x="340" y="115" fill="#b1bfd1" font-size="15" font-weight="700" text-anchor="start">Hesap</text>
-<text x="516" y="115" fill="#b1bfd1" font-size="15" font-weight="700" text-anchor="start">Borç (TL)</text>
-<text x="677" y="115" fill="#b1bfd1" font-size="15" font-weight="700" text-anchor="start">Alacak (TL)</text>
-<text x="340" y="159" fill="#f3f6fc" font-size="17" font-weight="700" text-anchor="start">Banka</text>
-<text x="516" y="159" fill="#f3f6fc" font-size="17" font-weight="700" text-anchor="start">30.000</text>
-<text x="677" y="159" fill="#f3f6fc" font-size="17" font-weight="700" text-anchor="start">—</text>
-<text x="340" y="205" fill="#f3f6fc" font-size="17" font-weight="700" text-anchor="start">Alıcılar</text>
-<text x="516" y="205" fill="#f3f6fc" font-size="17" font-weight="700" text-anchor="start">—</text>
-<text x="677" y="205" fill="#f3f6fc" font-size="17" font-weight="700" text-anchor="start">30.000</text>
-<text x="340" y="251" fill="#63e4c2" font-size="17" font-weight="700" text-anchor="start">Toplam</text>
-<text x="516" y="251" fill="#63e4c2" font-size="17" font-weight="700" text-anchor="start">30.000</text>
-<text x="677" y="251" fill="#63e4c2" font-size="17" font-weight="700" text-anchor="start">30.000</text>
-<rect x="340" y="222" width="452" height="1" rx="0.5" fill="#35475e"/>
-<rect x="26" y="301" width="788" height="1" rx="0.5" fill="#35475e"/>
-<rect x="28" y="323" width="8" height="8" rx="4.0" fill="#63e4c2"/>
-<text x="48" y="333" fill="#63e4c2" font-size="16" font-weight="700" text-anchor="start">Borç ve alacak eşit. Doğru cari hesaba işlendiğini kaynaktan kontrol edin.</text>
+<text x="28" y="94" fill="#f3f6fc" font-size="19" font-weight="700" text-anchor="start">12 adet M2    ×    8.000 TL    =    96.000 TL net satış</text>
+<rect x="26" y="116" width="388" height="164" rx="10" fill="#1b2b3e"/>
+<text x="43" y="145" fill="#ff9c9c" font-size="16" font-weight="700" text-anchor="start">ÖNCE  /  Makine ve ekipman</text>
+<text x="43" y="186" fill="#f3f6fc" font-size="27" font-weight="700" text-anchor="start">96.000 TL</text>
+<text x="239" y="185" fill="#b1bfd1" font-size="16" font-weight="400" text-anchor="start">brüt kâr</text>
+<rect x="43" y="205" width="350" height="13" rx="5" fill="#35475e"/>
+<rect x="43" y="205" width="350" height="13" rx="5" fill="#ff9c9c"/>
+<text x="43" y="253" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">Satış maliyetine yansıyan tutar  0 TL</text>
+<rect x="426" y="116" width="388" height="164" rx="10" fill="#1b2b3e"/>
+<text x="443" y="145" fill="#63e4c2" font-size="16" font-weight="700" text-anchor="start">SONRA  /  Satış maliyeti</text>
+<text x="443" y="186" fill="#f3f6fc" font-size="27" font-weight="700" text-anchor="start">24.000 TL</text>
+<text x="639" y="185" fill="#b1bfd1" font-size="16" font-weight="400" text-anchor="start">brüt kâr</text>
+<rect x="443" y="205" width="350" height="13" rx="5" fill="#35475e"/>
+<rect x="443" y="205" width="87.5" height="13" rx="5" fill="#63e4c2"/>
+<text x="443" y="253" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">Satış maliyetine yansıyan tutar  72.000 TL</text>
+<text x="28" y="320" fill="#87bcff" font-size="17" font-weight="700" text-anchor="start">K–14’ü düzelt    →    Etkilenen fişleri incele    →    Düzeltmeleri onaya sun</text>
+<rect x="26" y="371" width="788" height="1" rx="0.5" fill="#35475e"/>
+<text x="28" y="403" fill="#63e4c2" font-size="16" font-weight="700" text-anchor="start">Satış belgesi korunur. Düzeltme kaydından ilk fişe dönebilirsiniz.</text>
 </svg>

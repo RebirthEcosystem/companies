@@ -1,98 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="356" viewBox="0 0 840 356" font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="ttl dsc"><title id="ttl">Mal kabulü  /  Hangi satır farklı?</title><desc id="dsc">50 adet sipariş edildi. 48 adet kabul edildi. 50 adetlik faturadaki 2 adet fark incelemeye gider.</desc>
-<rect x="0" y="0" width="840" height="356" rx="19" fill="#101925"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="410" viewBox="0 0 840 410" font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="ttl dsc"><title id="ttl">Eşleşme masası  /  M2 sandalye</title><desc id="dsc">50 sipariş ve 50 fatura karşısında 48 kabul. İkinci kabulde 2 adet daha gelir. Eşleşmeden sonra ödeme açık borca bağlanır.</desc>
+<rect x="0" y="0" width="840" height="410" rx="18" fill="#101925"/>
 <rect x="24" y="21" width="44" height="35" rx="10" fill="#194339"/>
 <text x="46" y="45" fill="#63e4c2" font-size="17" font-weight="700" text-anchor="middle">07</text>
-<text x="83" y="46" fill="#f3f6fc" font-size="22" font-weight="700" text-anchor="start">Mal kabulü  /  Hangi satır farklı?</text>
+<text x="83" y="46" fill="#f3f6fc" font-size="22" font-weight="700" text-anchor="start">Eşleşme masası  /  M2 sandalye</text>
 <text x="812" y="44" fill="#b1bfd1" font-size="13" font-weight="700" text-anchor="end">REBIRTH ERP   /   ÖRNEK</text>
-<rect x="26" y="79" width="256" height="87" rx="10" fill="#1b2b3e"/>
-<text x="42" y="105" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">Satın alma siparişi</text>
-<text x="42" y="150" fill="#87bcff" font-size="21" font-weight="700" text-anchor="start">50 adet</text>
-<rect x="29" y="175" width="7" height="19" rx="5" fill="#87bcff"/>
-<rect x="39" y="175" width="7" height="19" rx="5" fill="#87bcff"/>
-<rect x="49" y="175" width="7" height="19" rx="5" fill="#87bcff"/>
-<rect x="59" y="175" width="7" height="19" rx="5" fill="#87bcff"/>
-<rect x="69" y="175" width="7" height="19" rx="5" fill="#87bcff"/>
-<rect x="79" y="175" width="7" height="19" rx="5" fill="#87bcff"/>
-<rect x="89" y="175" width="7" height="19" rx="5" fill="#87bcff"/>
-<rect x="99" y="175" width="7" height="19" rx="5" fill="#87bcff"/>
-<rect x="109" y="175" width="7" height="19" rx="5" fill="#87bcff"/>
-<rect x="119" y="175" width="7" height="19" rx="5" fill="#87bcff"/>
-<rect x="129" y="175" width="7" height="19" rx="5" fill="#87bcff"/>
-<rect x="139" y="175" width="7" height="19" rx="5" fill="#87bcff"/>
-<rect x="149" y="175" width="7" height="19" rx="5" fill="#87bcff"/>
-<rect x="159" y="175" width="7" height="19" rx="5" fill="#87bcff"/>
-<rect x="169" y="175" width="7" height="19" rx="5" fill="#87bcff"/>
-<rect x="179" y="175" width="7" height="19" rx="5" fill="#87bcff"/>
-<rect x="189" y="175" width="7" height="19" rx="5" fill="#87bcff"/>
-<rect x="199" y="175" width="7" height="19" rx="5" fill="#87bcff"/>
-<rect x="209" y="175" width="7" height="19" rx="5" fill="#87bcff"/>
-<rect x="219" y="175" width="7" height="19" rx="5" fill="#87bcff"/>
-<rect x="229" y="175" width="7" height="19" rx="5" fill="#87bcff"/>
-<rect x="239" y="175" width="7" height="19" rx="5" fill="#87bcff"/>
-<rect x="249" y="175" width="7" height="19" rx="5" fill="#87bcff"/>
-<rect x="259" y="175" width="7" height="19" rx="5" fill="#87bcff"/>
-<rect x="269" y="175" width="7" height="19" rx="5" fill="#87bcff"/>
-<rect x="292" y="79" width="256" height="87" rx="10" fill="#1b2b3e"/>
-<text x="308" y="105" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">Mal kabulü</text>
-<text x="308" y="150" fill="#63e4c2" font-size="21" font-weight="700" text-anchor="start">48 adet</text>
-<rect x="295" y="175" width="7" height="19" rx="5" fill="#63e4c2"/>
-<rect x="305" y="175" width="7" height="19" rx="5" fill="#63e4c2"/>
-<rect x="315" y="175" width="7" height="19" rx="5" fill="#63e4c2"/>
-<rect x="325" y="175" width="7" height="19" rx="5" fill="#63e4c2"/>
-<rect x="335" y="175" width="7" height="19" rx="5" fill="#63e4c2"/>
-<rect x="345" y="175" width="7" height="19" rx="5" fill="#63e4c2"/>
-<rect x="355" y="175" width="7" height="19" rx="5" fill="#63e4c2"/>
-<rect x="365" y="175" width="7" height="19" rx="5" fill="#63e4c2"/>
-<rect x="375" y="175" width="7" height="19" rx="5" fill="#63e4c2"/>
-<rect x="385" y="175" width="7" height="19" rx="5" fill="#63e4c2"/>
-<rect x="395" y="175" width="7" height="19" rx="5" fill="#63e4c2"/>
-<rect x="405" y="175" width="7" height="19" rx="5" fill="#63e4c2"/>
-<rect x="415" y="175" width="7" height="19" rx="5" fill="#63e4c2"/>
-<rect x="425" y="175" width="7" height="19" rx="5" fill="#63e4c2"/>
-<rect x="435" y="175" width="7" height="19" rx="5" fill="#63e4c2"/>
-<rect x="445" y="175" width="7" height="19" rx="5" fill="#63e4c2"/>
-<rect x="455" y="175" width="7" height="19" rx="5" fill="#63e4c2"/>
-<rect x="465" y="175" width="7" height="19" rx="5" fill="#63e4c2"/>
-<rect x="475" y="175" width="7" height="19" rx="5" fill="#63e4c2"/>
-<rect x="485" y="175" width="7" height="19" rx="5" fill="#63e4c2"/>
-<rect x="495" y="175" width="7" height="19" rx="5" fill="#63e4c2"/>
-<rect x="505" y="175" width="7" height="19" rx="5" fill="#63e4c2"/>
-<rect x="515" y="175" width="7" height="19" rx="5" fill="#63e4c2"/>
-<rect x="525" y="175" width="7" height="19" rx="5" fill="#63e4c2"/>
-<rect x="535" y="175" width="7" height="19" rx="5" fill="#35475e"/>
-<rect x="558" y="79" width="256" height="87" rx="10" fill="#1b2b3e"/>
-<text x="574" y="105" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">Alış faturası</text>
-<text x="574" y="150" fill="#ffcd82" font-size="21" font-weight="700" text-anchor="start">50 adet</text>
-<rect x="561" y="175" width="7" height="19" rx="5" fill="#ffcd82"/>
-<rect x="571" y="175" width="7" height="19" rx="5" fill="#ffcd82"/>
-<rect x="581" y="175" width="7" height="19" rx="5" fill="#ffcd82"/>
-<rect x="591" y="175" width="7" height="19" rx="5" fill="#ffcd82"/>
-<rect x="601" y="175" width="7" height="19" rx="5" fill="#ffcd82"/>
-<rect x="611" y="175" width="7" height="19" rx="5" fill="#ffcd82"/>
-<rect x="621" y="175" width="7" height="19" rx="5" fill="#ffcd82"/>
-<rect x="631" y="175" width="7" height="19" rx="5" fill="#ffcd82"/>
-<rect x="641" y="175" width="7" height="19" rx="5" fill="#ffcd82"/>
-<rect x="651" y="175" width="7" height="19" rx="5" fill="#ffcd82"/>
-<rect x="661" y="175" width="7" height="19" rx="5" fill="#ffcd82"/>
-<rect x="671" y="175" width="7" height="19" rx="5" fill="#ffcd82"/>
-<rect x="681" y="175" width="7" height="19" rx="5" fill="#ffcd82"/>
-<rect x="691" y="175" width="7" height="19" rx="5" fill="#ffcd82"/>
-<rect x="701" y="175" width="7" height="19" rx="5" fill="#ffcd82"/>
-<rect x="711" y="175" width="7" height="19" rx="5" fill="#ffcd82"/>
-<rect x="721" y="175" width="7" height="19" rx="5" fill="#ffcd82"/>
-<rect x="731" y="175" width="7" height="19" rx="5" fill="#ffcd82"/>
-<rect x="741" y="175" width="7" height="19" rx="5" fill="#ffcd82"/>
-<rect x="751" y="175" width="7" height="19" rx="5" fill="#ffcd82"/>
-<rect x="761" y="175" width="7" height="19" rx="5" fill="#ffcd82"/>
-<rect x="771" y="175" width="7" height="19" rx="5" fill="#ffcd82"/>
-<rect x="781" y="175" width="7" height="19" rx="5" fill="#ffcd82"/>
-<rect x="791" y="175" width="7" height="19" rx="5" fill="#ffcd82"/>
-<rect x="801" y="175" width="7" height="19" rx="5" fill="#ffcd82"/>
-<rect x="26" y="218" width="788" height="62" rx="10" fill="#413426"/>
-<text x="45" y="256" fill="#ffcd82" font-size="19" font-weight="700" text-anchor="start">Fatura − kabul     50 − 48 = 2 adet</text>
-<rect x="582" y="233" width="211" height="32" rx="16" fill="#493828"/>
-<text x="687.5" y="255" fill="#ffcd82" font-size="15" font-weight="700" text-anchor="middle">Eşleşme masası</text>
-<rect x="26" y="301" width="788" height="1" rx="0.5" fill="#35475e"/>
-<rect x="28" y="323" width="8" height="8" rx="4.0" fill="#63e4c2"/>
-<text x="48" y="333" fill="#63e4c2" font-size="16" font-weight="700" text-anchor="start">Faturayı onaylamadan önce farkın hangi teslimata ait olduğunu inceleyin.</text>
+<text x="28" y="94" fill="#87bcff" font-size="17" font-weight="700" text-anchor="start">Talep    →    Teklifleri karşılaştır    →    Satın alma siparişi</text>
+<text x="29" y="148" fill="#f3f6fc" font-size="16" font-weight="400" text-anchor="start">Sipariş</text>
+<rect x="175" y="133" width="450" height="17" rx="5" fill="#35475e"/>
+<rect x="175" y="133" width="450" height="17" rx="5" fill="#63e4c2"/>
+<text x="674" y="148" fill="#f3f6fc" font-size="17" font-weight="700" text-anchor="end">50</text>
+<text x="29" y="196" fill="#f3f6fc" font-size="16" font-weight="400" text-anchor="start">Mal kabulü</text>
+<rect x="175" y="181" width="450" height="17" rx="5" fill="#35475e"/>
+<rect x="175" y="181" width="432" height="17" rx="5" fill="#ffcd82"/>
+<rect x="609" y="181" width="16" height="17" rx="3" fill="#ff9c9c"/>
+<text x="674" y="196" fill="#f3f6fc" font-size="17" font-weight="700" text-anchor="end">48</text>
+<text x="29" y="244" fill="#f3f6fc" font-size="16" font-weight="400" text-anchor="start">Alış faturası</text>
+<rect x="175" y="229" width="450" height="17" rx="5" fill="#35475e"/>
+<rect x="175" y="229" width="450" height="17" rx="5" fill="#63e4c2"/>
+<text x="674" y="244" fill="#f3f6fc" font-size="17" font-weight="700" text-anchor="end">50</text>
+<text x="804" y="196" fill="#ff9c9c" font-size="17" font-weight="700" text-anchor="end">2 eksik</text>
+<rect x="26" y="270" width="788" height="63" rx="10" fill="#1b2b3e"/>
+<text x="43" y="309" fill="#b1bfd1" font-size="17" font-weight="400" text-anchor="start">İkinci kabul</text>
+<text x="194" y="309" fill="#63e4c2" font-size="19" font-weight="700" text-anchor="start">48 + 2 = 50</text>
+<text x="371" y="309" fill="#f3f6fc" font-size="17" font-weight="700" text-anchor="start">→    Fark kapandı    →    Açık borç</text>
+<rect x="26" y="357" width="788" height="1" rx="0.5" fill="#35475e"/>
+<text x="28" y="389" fill="#63e4c2" font-size="16" font-weight="700" text-anchor="start">Banka hareketi doğrulanır. Ödemeyi ilgili alış faturasına bağlayın.</text>
 </svg>

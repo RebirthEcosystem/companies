@@ -2,7 +2,7 @@
 
 **Bugün hangi işler benim kararımı bekliyor, hangileri için ben başkasını bekliyorum?** İşlerim, kullandığınız uygulamalardaki görevleri, incelemeleri ve onayları tek listede toplar. Bir işi buradan tamamladığınızda sonucu işi başlatan uygulama da görür.
 
-20 Aralık 2026 · [Ortak deneyim](deneyim.md) · [Rebirth Business](../README.md)
+21 Aralık 2026 · [Ortak deneyim](deneyim.md) · [Rebirth Business](../README.md)
 
 ## Sabah ilk iş
 
@@ -14,7 +14,7 @@ Ece, satış ekibinin Deniz Otelcilik için istediği %8 iskontoyu [Home](../uru
 
 ## Başkasından beklediklerim
 
-Satın alma ekibinden fiyat araştırması istediniz. İşi kimin üstlendiğini, teslim tarihini ve son durumunu yetkiniz ölçüsünde izlersiniz. Bir incelemeyi ajana devrettiğinizde de nerede kaldığını görebilirsiniz. Talebi başlatmış olmanız onaycının özel gerekçelerini veya akışın bütün adımlarını açmaz.
+Satın alma ekibinden fiyat araştırması istediniz. İşi kimin üstlendiğini, teslim tarihini ve son durumunu yetkiniz ölçüsünde izlersiniz. Bir incelemeyi ajana devrettiğinizde de nerede kaldığını görebilirsiniz. Ajanın sizin adınıza açtığı talep de burada görünür. [Bağımsız onay](karar-ve-onay.md#teyit) gerekiyorsa bu talep kendi onay listenize düşmez. Talebi başlatmış olmanız onaycının özel gerekçelerini veya akışın bütün adımlarını açmaz.
 
 ## Aynı görev, farklı giriş noktaları
 

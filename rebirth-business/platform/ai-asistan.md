@@ -2,7 +2,7 @@
 
 **Çalıştığınız kaydı açın, sorunuzu sorun, yanıtın dayandığı belgeyi görün.** Rebirth AI Asistan bir satırdaki farkı açıklamaktan yüzlerce kaydı karşılaştırmaya kadar işinize eşlik eder. Neyi inceleyeceğinizi, neyi devredeceğinizi ve nerede durulacağını siz seçersiniz.
 
-20 Aralık 2026 · [Ortak deneyim](deneyim.md) · [Rebirth Business](../README.md)
+21 Aralık 2026 · [Ortak deneyim](deneyim.md) · [Rebirth Business](../README.md)
 
 ## “Bu müşterinin bakiyesi neden hâlâ açık?”
 
@@ -25,6 +25,8 @@ Deniz Otelcilik’in hesap kartında **İadeyi de hesaba kat** ipucunu açarsın
 3. **Yetkilendirme.** Kendi yetkiniz, ajana devrettiğiniz izin, özerklik düzeyi, risk ve gerekli insan onayı ayrı ayrı kontrol edilir.
 4. **İşlem.** Yalnızca izin verdiğiniz adımlar yürür. “Gönderme” talimatıyla iş taslakta kalır. Ajan kendi önerisini onaylayamaz.
 5. **Doğrulama.** Hangi taslakların oluştuğunu ve hangi kayıtların inceleme beklediğini görürsünüz. Sonucu belirsiz adım tamamlandı sayılmaz.
+
+Asistan sizin adınıza talep açtığında talep sahibi sizsiniz. [Bağımsız onay](karar-ve-onay.md#teyit) gerekiyorsa karar başka bir yetkiliye gider. Kendi işleminizi teyit etmek bu koşulu karşılamaz.
 
 Uzun süren bir incelemede paneli kapatıp başka işe geçebilirsiniz. İşlem geçmişinde insanın, ajanın ve kuralın yaptığı adımlar ayrı görünür. Çalışmayı duraklatabilir veya **Esc** ile vazgeçebilirsiniz. Vazgeçtiğinizde gerçekleşmiş adımlar listelenir. Geri alınabilenler için ayrıca geri alma sunulur. Kararınız gerekiyorsa [İşlerim](islerim.md) üzerinden dönersiniz.
 

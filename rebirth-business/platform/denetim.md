@@ -2,7 +2,7 @@
 
 **Bir işlemden geriye doğru gidin. Kimin ne önerdiğini, kimin onayladığını ve neyin değiştiğini görün.**
 
-20 Aralık 2026 · [Ortak hizmetler](hizmetler.md) · [Rebirth Business](../README.md)
+21 Aralık 2026 · [Ortak hizmetler](hizmetler.md) · [Rebirth Business](../README.md)
 
 Deniz Otelcilik’in vadeli satış limiti 100.000 TL’den 150.000 TL’ye çıktı. Finans müdürü kaydı açtığında yalnızca son değeri görmekle kalmaz. İncelemeyi kimin istediğini, ajanın hangi gerekçeyi sunduğunu ve değişikliği hangi hizmetin uyguladığını izler.
 
@@ -10,7 +10,9 @@ Deniz Otelcilik’in vadeli satış limiti 100.000 TL’den 150.000 TL’ye çı
 
 ## İşlem Zinciri
 
-Her adımda zaman, şirket, işlemi yapan kişi veya hizmet, kimin adına çalışıldığı, dayanak yetki ve sonuç ayrı gösterilir. Öneri vermek onay hakkı sağlamaz. [Otomasyon](../urunler/otomasyon.md) onayı izler, limiti ERP uygular. Tutar veya dayanak değişirse önceki onay yeni işleme taşınmaz.
+Her adımda zaman, şirket, işlemi yapan kişi veya hizmet, kimin adına çalışıldığı, dayanak yetki ve sonuç ayrı gösterilir. Öneri vermek onay hakkı sağlamaz. [Otomasyon hizmeti](hizmetler.md) onayı izler, limiti ERP uygular. Tutar veya dayanak değişirse önceki onay yeni işleme taşınmaz.
+
+[Akşam faturalarında](../urunler/erp.md#ajan) şirket adına çalışan ajanı, dayandığı kuralı ve sonucu görürsünüz. Önceden verilen yetkiyle tamamlanan işlemlerle kullanıcının teyit ettiği veya [bağımsız bir yetkilinin onayladığı](karar-ve-onay.md#teyit) işlemleri ayırt edebilirsiniz.
 
 Zincir kayıtları kaynağında ilişkilendirir. Denetçi kendi kapsamındaki olayları görür. İlgili faturayı veya dosyayı açmak için ayrıca içerik yetkisi gerekir.
 

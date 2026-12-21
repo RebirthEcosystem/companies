@@ -2,7 +2,19 @@
 
 **Neyi, neden ve hangi kanıta dayanarak onaylıyorsunuz?** Teklifte, Destek Masası’nda, [İşlerim’de](islerim.md) veya [AI Asistan’da](ai-asistan.md) karar kartı işlemin etkisini ve geri alma seçeneklerini aynı düzenle gösterir.
 
-20 Aralık 2026 · [Ortak deneyim](deneyim.md) · [Rebirth Business](../README.md)
+21 Aralık 2026 · [Ortak deneyim](deneyim.md) · [Rebirth Business](../README.md)
+
+<a id="teyit"></a>
+
+## Kendi işlemimi mi teyit ediyorum, başka birinin talebini mi onaylıyorum?
+
+Bir teklifin alıcısını ve tutarını son kez kontrol edip **Gönder** dediğinizde kendi işleminizi teyit edersiniz. Şirketiniz iskonto sınırını aşan teklifler için bağımsız onay istiyorsa bu teyit tek başına yetmez.
+
+<img src="gorseller/karar-teyit.svg" width="840" alt="Ayşe’nin doğrudan veya ajanla ilettiği talep aynı kişiye aittir. Bağımsız onayı başka bir yetkili verir.">
+
+- **Talep sahibi korunur.** Ajan Ayşe adına talep açtığında talep sahibi Ayşe’dir. Bağımsız onay gerekiyorsa Ayşe bu kararı kendisi veya başka bir ajan üzerinden veremez.
+- **İnsan onayını yetkili kişi verir.** Ajan kendi önerisini onaylayamaz. Başka bir ajan kanıtları denetleyebilir ama zorunlu insan onayını veremez. Birden çok bağımsız onay gerekiyorsa her adım için ayrı yetkili gerekir.
+- **Önceden verilen yetki sınırlarıyla geçerlidir.** [Akşam faturalaması](../urunler/erp.md#ajan) gibi işlerde kapsam, yetki ve koşullar yürütme anında doğrulanır. Başka onay gerekmiyorsa işlem doğrudan tamamlanır. Kayıtta hangi kuralın uygulandığını görürsünüz.
 
 ## Tek bir teklifte beş soru
 

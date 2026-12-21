@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="338" viewBox="0 0 840 338" font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="ttl dsc"><title id="ttl">Kim teyit eder, kim onaylar?</title><desc id="dsc">Ayşe’nin talebi ajan aracılığıyla da açılsa Ayşe’ye aittir. Bağımsız onay için yetkili bir başka kişi gerekir.</desc>
+<rect x="0" y="0" width="840" height="338" rx="18" fill="#101925"/>
+<rect x="24" y="21" width="44" height="35" rx="10" fill="#194339"/>
+<text x="46" y="45" fill="#63e4c2" font-size="17" font-weight="700" text-anchor="middle">✓</text>
+<text x="83" y="46" fill="#f3f6fc" font-size="22" font-weight="700" text-anchor="start">Kim teyit eder, kim onaylar?</text>
+<text x="812" y="44" fill="#b1bfd1" font-size="13" font-weight="700" text-anchor="end">ORTAK DENEYİM</text>
+<rect x="26" y="81" width="788" height="54" rx="10" fill="#1b2b3e"/>
+<text x="40" y="114" fill="#b1bfd1" font-size="15" font-weight="700" text-anchor="start">Son kontrol</text>
+<text x="213" y="114" fill="#f3f6fc" font-size="15" font-weight="700" text-anchor="start">Ayşe</text>
+<text x="379" y="114" fill="#f3f6fc" font-size="15" font-weight="400" text-anchor="start">Alıcı ve tutarı kontrol eder</text>
+<text x="795" y="114" fill="#87bcff" font-size="15" font-weight="700" text-anchor="end">Teyit</text>
+<rect x="26" y="146" width="788" height="54" rx="10" fill="#1b2b3e"/>
+<text x="40" y="179" fill="#b1bfd1" font-size="15" font-weight="700" text-anchor="start">İstisna talebi</text>
+<text x="213" y="179" fill="#f3f6fc" font-size="15" font-weight="700" text-anchor="start">Ayşe adına ajan</text>
+<text x="379" y="179" fill="#f3f6fc" font-size="15" font-weight="400" text-anchor="start">Sınır üstü iskonto ister</text>
+<text x="795" y="179" fill="#ffcd82" font-size="15" font-weight="700" text-anchor="end">Ayşe’nin talebi</text>
+<rect x="26" y="211" width="788" height="54" rx="10" fill="#1b2b3e"/>
+<text x="40" y="244" fill="#b1bfd1" font-size="15" font-weight="700" text-anchor="start">Bağımsız onay</text>
+<text x="213" y="244" fill="#f3f6fc" font-size="15" font-weight="700" text-anchor="start">Diğer yetkili</text>
+<text x="379" y="244" fill="#f3f6fc" font-size="15" font-weight="400" text-anchor="start">Dayanakları inceler</text>
+<text x="795" y="244" fill="#63e4c2" font-size="15" font-weight="700" text-anchor="end">Karar</text>
+<rect x="26" y="285" width="788" height="1" rx="0.5" fill="#35475e"/>
+<text x="28" y="317" fill="#63e4c2" font-size="16" font-weight="700" text-anchor="start">Başka bir ajan, zorunlu insan onayını veremez.</text>
+</svg>

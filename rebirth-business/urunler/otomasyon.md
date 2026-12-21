@@ -2,7 +2,7 @@
 
 **İş akışlarınızı kod yazmadan kurun.**
 
-20 Aralık 2026 · [Ürün tanıtımı PDF](otomasyon.pdf)
+21 Aralık 2026 · [Ürün tanıtımı PDF](otomasyon.pdf)
 
 **Rebirth Otomasyon, kaynak ile hedef arasındaki işleyişi yönetir.** Akışı başlatan olayı veya zamanı seçer, hangi koşulda hangi uygulamanın ne yapacağını belirlersiniz. Görsel tasarımcıda uygulama işlemlerini, yapay zekâ ajanlarını ve insan onaylarını birbirine bağlar, her adımın sonucunu izlersiniz.
 
@@ -117,6 +117,8 @@ Aynı ekranı satın alma önerileri, stok tamamlama, destek taleplerini sınıf
 ## Onay gereken adımları belirleyin
 
 Rutin kontrolleri otomatik çalıştırın. Şirketinizin onay istediği bir adıma gelindiğinde akış durur. Yetkili kişi işlem önizlemesinde hangi kaydın etkileneceğini, kime ulaşılacağını ve onay verdiğinde ne olacağını görür.
+
+[ERP’nin akşam faturalaması](erp.md#ajan) gibi önceden yetkilendirilmiş adımlarda sistem önce koşulları doğrular. Ek onay gerekmiyorsa işlem doğrudan tamamlanır. Bir ajan sizin adınıza istisna talep ederse [bağımsız onayı](../platform/karar-ve-onay.md#teyit) başka bir yetkili verir. İnsan kararı gereken adımı ikinci bir ajan tamamlayamaz.
 
 <img src="gorseller/otomasyon-onay.svg" width="720" alt="F-2048 için hazırlanan ödeme hatırlatması, alıcı adresi ve son bakiye kontrolüyle finans sorumlusunun onayını bekliyor.">
 
