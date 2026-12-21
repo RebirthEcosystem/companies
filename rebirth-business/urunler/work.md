@@ -114,7 +114,7 @@ Yeni şantiyeyi proje şablonundan, çizim kontrolünü görev şablonundan baş
 
 <img src="gorseller/work-dis.svg" width="800" alt="Şantiye şefi ekip işlerini ve iç yorumları görüyor. Mimarın ekranında yalnız çizim teslimi görevi ve paylaşılan kat planı var.">
 
-Mimar [kendi Rebirth Hesabı](hesap.md) ile kuruluşu adına girer. [B2B’deki dış taraf erişimi](b2b.md#erisim) burada da geçerlidir. Davet yalnız ilgili kuruluş ve görevlerle sınırlıdır. Dış katılımcı kendisine açılan alanlara ve eklere ulaşır. Diğer görevler, üye listesi ve iç yorumlar kapalı kalır. Dış görünüm Rebirth’ün yayın ortamında çalışır. Düğüme dışarıdan bağlantı açılmaz.
+Mimar [kendi Rebirth Hesabı](hesap.md) ile kuruluşu adına girer. [Yönetim Merkezi’nin dış taraf erişimi](yonetim.md#dis-taraf) burada da geçerlidir. Davet yalnız ilgili kuruluş ve görevlerle sınırlıdır. Dış katılımcı kendisine açılan alanlara ve eklere ulaşır. Diğer görevler, üye listesi ve iç yorumlar kapalı kalır. Dış görünüm Rebirth’ün yayın ortamında çalışır. Düğüme dışarıdan bağlantı açılmaz.
 
 <a id="efor"></a>
 

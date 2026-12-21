@@ -119,7 +119,7 @@ Akademinizi şirketinize ait bir [Satış ve Yayın Noktası](../platform/satis-
 
 <img src="gorseller/lms-kurulus.svg" width="800" alt="Selin’in Ekin Bayi dönemindeki kayıtları korunur. Atlas Yapı önceki sonuçları kendiliğinden göremez.">
 
-Dış katılımcı [Rebirth Hesabı](hesap.md) ile kuruluşu adına girer. Belge verilmeyen kısa içeriklerde süreli davet bağlantısı da kullanılabilir. Selin Ekin Bayi’den ayrıldığında eski kuruluş onun bundan sonraki eğitimlerine erişemez. Atlas Yapı önceki sonuçları yalnız Selin izin verirse ve üreticinin politikası uygunsa görebilir.
+Dış katılımcı [Rebirth Hesabı](hesap.md) ile kuruluşu adına, [dış taraf erişimiyle](yonetim.md#dis-taraf) girer. Belge verilmeyen kısa içeriklerde süreli davet bağlantısı da kullanılabilir. Selin Ekin Bayi’den ayrıldığında eski kuruluş onun bundan sonraki eğitimlerine erişemez. Atlas Yapı önceki sonuçları yalnız Selin izin verirse ve üreticinin politikası uygunsa görebilir.
 
 <a id="baglanti"></a>
 

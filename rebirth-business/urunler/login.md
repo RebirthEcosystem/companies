@@ -16,7 +16,7 @@ Oturumun süresi dolmuşsa Ece önce kimliğini doğrular ve kaldığı yerden t
 
 ## Yalnızca gerekli seçimleri yapın
 
-Bir uygulamayı doğrudan açtığınızda Login o uygulamada çalışmak için gereken bilgileri kullanır. Tek geçerli seçenek varsa sizi seçim ekranında bekletmez. Varsayılan şirketiniz erişim hakkı vermez. Merkezde onayı bekleyen veya reddedilen şirketler seçilemez. Geçici kullanım izni olan şirketlerde yapısal işlemler kapalıdır. Birden fazla seçenek varsa yalnızca karar vermeniz gerekenleri gösterir.
+Bir uygulamayı doğrudan açtığınızda Login o uygulamada çalışmak için gereken bilgileri kullanır. Tek geçerli seçenek varsa sizi seçim ekranında bekletmez. Varsayılan şirketiniz erişim hakkı vermez. [Lisans Merkezi](../platform/lisans-sistemi.md)’nde onayı bekleyen veya reddedilen şirketler seçilemez. Geçici kullanım izni olan şirketlerde [kapsamı genişleten işlemler](../platform/lisans-denetimi.md#islem-siniflari) kapalıdır. Birden fazla seçenek varsa yalnızca karar vermeniz gerekenleri gösterir.
 
 <img src="gorseller/login-baglam.svg" width="720" alt="ERP’de şube ve dönem, POS’ta terminal ve vardiya, CMS’te site ve ortam seçilir. Kişisel AI Mail doğrudan gelen kutusunu açar.">
 
@@ -52,6 +52,8 @@ Login şüpheli bir giriş algıladığında [olay altyapısı](../platform/olay
 | Oturumum geçerli mi? | **Rebirth Login** gerektiğinde kimliğinizi doğrular ve sizi açmak istediğiniz uygulamaya veya kayda götürür. |
 | Bu şirkette ne yapabilirim? | Yetkili yöneticiler [Yönetim Merkezi](yonetim.md) üzerinden rollerinizi ve erişim kapsamınızı belirler. Şirketin düğümü bu kuralları uygular. |
 | Başka bir uygulamaya nasıl geçerim? | **[Hub](hub.md)** çalıştığınız ekrandan erişebildiğiniz uygulamaları açar. |
+
+**İki ayrı kurumsal müşteride üyeyseniz** müşteriyi Login’de seçersiniz. Home, İşlerim, Bildirim, arama ve yapay zekâ bağlamı müşteriler arasında birleşmez. Login, diğer müşteride bekleyen işinizin sayısını da göstermez.
 
 Buluta bağlı kullanımda Rebirth Bulutu kimliğinizi doğrular. Şirketin erişim kurallarını kendi düğümü veya Rebirth’ün o şirket için barındırdığı düğüm uygular. Kısıtlı ağda kurumun bağlantı politikası geçerlidir. Kapalı ağda yerel hesapla, buluta bağlanmadan oturum açarsınız.
 

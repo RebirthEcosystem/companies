@@ -126,6 +126,6 @@ Pazaryeri tekil paketine gerekli Ticari Çekirdek yetenekleri dahildir. Ayrı bi
 | Yalnız alışveriş yapan üye | Kullanıcı kapasitesi tüketmez. |
 | Moderatör, finans ve uyum görevlisi | Adlandırılmış kullanıcıdır. Her görev için ayrıca yetki gerekir. |
 
-Bireysel üyelik pazarda kalır. Operatörün ticari muhatabı olan üye [Kişi ve Kuruluş Hizmeti’ne](../platform/kisi-ve-kurulus.md) bağlanır. Kurumsal satıcının çalışanları [B2B](b2b.md) dış taraf erişimiyle kuruluşları adına işlem yapar.
+Bireysel üyelik pazarda kalır. Operatörün ticari muhatabı olan üye [Kişi ve Kuruluş Hizmeti’ne](../platform/kisi-ve-kurulus.md) bağlanır. Kurumsal satıcının çalışanları [dış taraf erişimiyle](yonetim.md#dis-taraf) kuruluşları adına işlem yapar.
 
 Rebirth işlem hacminden pay almaz. Dönemsel satıcı ve tahsilat bildiriminde her tutarın dayandığı işlemi görebilirsiniz. Aynı kayıtlarla aynı dönemi yeniden hazırladığınızda sonuç değişmez. Pazar kesintiye esas verileri sağlar, kesintiyi ödemeyi yapan taraf uygular.

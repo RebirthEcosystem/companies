@@ -73,7 +73,7 @@ Bir iş uygulaması bağlamadan da iletiye takip açabilirsiniz. Kaynak yazışm
 
 ### Banka bilgisi değiştiğinde
 
-Tanıdığınız tedarikçiden “Yeni IBAN’a ödeme yapın” iletisi gelse bile AI Mail banka kaydını değiştirmez ve ödeme talimatı başlatmaz. **Güvenlik Merkezi** iletiyi işaretler. [Bildirim Merkezi](bildirim.md) yetkili kişiye inceleme isteğini ulaştırır. Sorumlu kişi bilgiyi önceden doğrulanmış ayrı bir kanaldan kontrol eder. Gerekli işlem varsa ilgili uygulamanın kendi yetki ve onay adımlarını izler.
+Tanıdığınız tedarikçiden “Yeni IBAN’a ödeme yapın” iletisi gelse bile AI Mail banka kaydını değiştirmez ve ödeme talimatı başlatmaz. **Güvenlik Merkezi** iletiyi işaretler. [Bildirim Merkezi](bildirim.md) yetkili kişiye inceleme isteğini ulaştırır. Sorumlu kişi bilgiyi önceden doğrulanmış ayrı bir kanaldan kontrol eder. Gerekli işlem varsa ilgili uygulamanın kendi yetki ve onay adımlarını izler. Banka hesabı [ERP cari kartında korumalı alandır](erp.md#08--bayi-ödeme-yaptığını-söylüyor-para-geldi-mi); değişiklik orada bağımsız onay ve ayrı kanaldan teyit ister.
 
 <img src="gorseller/mail-banka.svg" width="800" alt="Banka değişikliği iletisi Güvenlik Merkezi’nde incelemeye ayrılıyor. IBAN kaydı aynı kaldı ve ödeme başlatılmadı.">
 
@@ -169,7 +169,7 @@ Gönderen hesap, yetki, alıcı, içerik, ek ve dayanak işlem anında yeniden k
 
 Satış temsilciniz ekipten ayrılıyor. [Yönetim Merkezi’nde](yonetim.md) yetkili kişi kurumsal devir kapsamını belirler. Yeni temsilciye açık teklifler, verilen sözler, beklenen yanıtlar ve yaklaşan tarihler kaynaklarıyla sunulur. Yöneticinin devir yetkisi, ayrılan kişinin iletilerini okuma hakkı vermez. Yönetici yalnızca kapsamı ve özetin kime gideceğini belirler.
 
-Kişisel kutular devir dışında kalır. Kurumsal kutudaki her yazışma da kendiliğinden aktarılmaz. Yalnızca devrine izin verilen iş içerikleri özete girer. Kişisel nitelikte olabilecek ve aktarım izni netleşmemiş yazışmalar inceleme sonuçlanana kadar kapsam dışında tutulur. Yeni sorumlu yalnızca kendi yetkileriyle açabildiği içerikleri görür.
+Kişisel kutular devir dışında kalır. Kurumsal kutudaki her yazışma da kendiliğinden aktarılmaz. Yalnızca devrine izin verilen iş içerikleri özete girer. Kişisel nitelikte olabilecek ve aktarım izni netleşmemiş yazışmalar inceleme sonuçlanana kadar kapsam dışında tutulur. İnceleme için önce ayrılan çalışana sorulur. Ulaşılamazsa şirketin belirlediği iki yetkili, içeriği okumadan yalnız aktarım kararını verir. Yeni sorumlu yalnızca kendi yetkileriyle açabildiği içerikleri görür.
 
 <img src="gorseller/mail-devir.svg" width="800" alt="Kurumsal devirde açık teklifler, teyit bekleyen sözler ve teslim tarihleri inceleniyor. Kişisel posta ile eski kullanıcı izinleri aktarılmıyor.">
 

@@ -134,7 +134,7 @@ Deniz’in çıkış tarihini kesinleştirdiğinizde her ekip kendi kaydını ta
 | Otomasyon | Çalışanın sorumlu olduğu akışların devri |
 | HR | Çıkış bildirimi, kullanılmayan izin verisi ve çalışma belgesi |
 
-HR çıkışı tek başına erişimi kapatmaz veya teklifleri devretmez. Tersi de geçerlidir. Örneğin uzun ücretsiz izinde hesabın erişimini kapatmak işten çıkış oluşturmaz.
+Acil durumda erişim, çıkış kesinleşmeden [Yönetim Merkezi’nde tek işlemle durdurulur](yonetim.md#ayrılış-ve-iş-devri). HR çıkışı tek başına erişimi kapatmaz veya teklifleri devretmez. Tersi de geçerlidir. Örneğin uzun ücretsiz izinde hesabın erişimini kapatmak işten çıkış oluşturmaz.
 
 <a id="telefon"></a>
 
@@ -142,7 +142,7 @@ HR çıkışı tek başına erişimi kapatmaz veya teklifleri devretmez. Tersi d
 
 <img src="gorseller/hr-telefon.svg" width="800" alt="Bağlı profilde izin bakiyesi ve talep durumu şirketin seçimiyle telefona açılır. Sağlık ve hukuki kayıtlar düğümde kalır. Ücret pusulası varsayılan olarak kapalıdır.">
 
-Kendi ekranınızdan izin, avans, masraf ve çalışma belgesi isteyebilir, belgelerinizi inceleyebilir ve kişisel veri talebi başlatabilirsiniz. Avans ve masraf onayını Otomasyon hizmeti yürütür. Ödeme ve mali kayıt ERP Finans’tadır. “Bordromda hata var” talebiniz [Destek Masası’nda](destek-masasi.md#ik) İK’ya ayrılmış gizli kategoride açılır.
+Kendi ekranınızdan izin, avans, masraf ve çalışma belgesi isteyebilir, belgelerinizi inceleyebilir ve [kişisel veri talebi](../platform/kisi-ve-kurulus.md#veri-talebi) başlatabilirsiniz. Avans ve masraf onayını Otomasyon hizmeti yürütür. Ödeme ve mali kayıt ERP Finans’tadır. “Bordromda hata var” talebiniz [Destek Masası’nda](destek-masasi.md#ik) İK’ya ayrılmış gizli kategoride açılır.
 
 İstihdam, izin, puantaj ve özlük kayıtları her profilde şirketinizin düğümünde kalır. Bağlı profilde şirket dışından erişim için yalnız seçilen alanlar Rebirth’ün yayın ortamına çıkar. Sağlık ve hukuki bölmeler hiç yayımlanmaz. Ücret pusulasını şirket ayrıca açabilir.
 

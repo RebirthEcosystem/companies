@@ -41,7 +41,7 @@ Akdeniz Grubu iki şirketi için M2 sandalyenin ürün kodunu ve ölçülerini o
 
 Mobilya A.Ş. adına satış yapan kişi kendi deposunda 80 sandalye görür. Diğer şirkete ait 20 sandalye bu satışta kullanılabilir stoğa eklenmez.
 
-Şirketler varsayılan olarak ayrı çalışır. Yetkili yönetici hangi şirketlerin hangi tanımları paylaşacağını açıkça belirler. Bir müşterinin kimlik bilgileri ortak kullanılabilir. O müşteriye kesilen faturalar, cari hareketler ve tahsilatlar ise ilgili şirkete ait kalır.
+Şirketler varsayılan olarak ayrı çalışır. Yetkili yönetici hangi şirketlerin hangi tanımları paylaşacağını açıkça belirler. Bir müşterinin kimlik bilgileri ortak kullanılabilir. Paylaşımı grup yöneticisi önerir, iki şirketin yetkilisi ayrı ayrı onaylar ve karar [Denetim](denetim.md)’e yazılır. O müşteriye kesilen faturalar, cari hareketler ve tahsilatlar ise ilgili şirkete ait kalır.
 
 ## Birden fazla şirketi görün, tek şirket adına işlem yapın
 
@@ -74,7 +74,16 @@ Bir kaydı görüntülerken veya rutin destek yanıtı verirken şirket farkı t
 
 <img src="gorseller/baglam-etkin.svg" width="720" alt="Ece’nin çalışma şirketi Mobilya A.Ş. Ece, Tasarım A.Ş.’yi seçebilir veya iki şirketin salt okunur grup raporunu inceleyebilir.">
 
-**Varsayılan şirket yalnızca başlangıç seçiminizdir.** Merkezde onayı bekleyen veya reddedilen şirketler seçilemez. Geçici kullanım izni verilen şirket seçilebilir, ancak yeni şirket, kapasite artırma gibi [genişleme işlemleri](lisans-denetimi.md#islem-siniflari) kapalıdır. Rebirth üyeliği, uygulama hakkını, lisansı ve işlem yetkisini kontrol eder. Erişiminiz kaldırıldığında önceki seçiminizle çalışmaya devam edemezsiniz. Lisans yalnızca okumaya izin veriyorsa kayıtları değiştiremezsiniz.
+**Varsayılan şirket yalnızca başlangıç seçiminizdir.** [Lisans Merkezi](lisans-sistemi.md)’nde onayı bekleyen veya reddedilen şirketler seçilemez. Geçici kullanım izni, onay beklenirken tanınan sınırlı izindir. Bu izinle şirket seçilebilir, ancak yeni şirket, kapasite artırma gibi [genişleme işlemleri](lisans-denetimi.md#islem-siniflari) kapalıdır. Rebirth üyeliği, uygulama hakkını, lisansı ve işlem yetkisini kontrol eder. Erişiminiz kaldırıldığında önceki seçiminizle çalışmaya devam edemezsiniz. Lisans yalnızca okumaya izin veriyorsa kayıtları değiştiremezsiniz.
+
+<a id="kurulus"></a>
+
+## Şirketinizi kurarken
+
+1. **Müşteri alanı ve düğüm.** Kurum kendi müşteri alanını ve şirketlerin çalışacağı düğümü seçer.
+2. **İlk yetkililer.** İlk sistem sahibi ve ilk şirket yöneticisi davetle atanır. İkisi aynı kişi olmak zorunda değildir.
+3. **Şirket onayı.** Yeni şirket lisans kapasitesi içindeyse kural kendiliğinden onaylar. Kapasiteyi aşıyorsa ticari onay gerekir; bu sürede geçici kullanım izniyle çalışılır. Kapalı ağda onay canlı bağlantı beklemez, düğüme yüklenen çevrimdışı tahsis belgesiyle yürür.
+4. **Kişisel kayıtlar.** Kişisel AI Contacts, AI Drive ve AI Mail kayıtlarından hangilerinin kuruma aktarılacağını kişi tek tek seçer. Seçilmeyenler kişisel alanında kalır.
 
 ## Gece çalışan iş hangi şirket adına yürür?
 

@@ -52,7 +52,7 @@ Hakkın kaynağı Lisans Merkezi’dir. [Yönetim Merkezi](../urunler/yonetim.md
 
 <img src="gorseller/lisans-akis.svg" width="880" alt="Sözleşmeden doğan hak deftere kaydedilir, düğümlere tahsis edilir ve her düğüme kendi imzalı belgesi gönderilir.">
 
-Sözleşmenize ek kapasite aldığınızda hak defterine kaynağı belli bir hareket eklenir. Önceki satırlar değiştirilemez veya silinemez. Düzeltme ayrı bir hareketle izlenir. Her düğüm kendisine ayrılan hakları kendi imzalı belgesinde alır. Düğümler arasında tahsisi değiştirmek kurumun toplam hakkını artırmaz.
+Sözleşmenize ek kapasite aldığınızda hak defterine kaynağı belli bir hareket eklenir. Önceki satırlar değiştirilemez veya silinemez. Düzeltme ayrı bir hareketle izlenir. Her düğüm kendisine ayrılan hakları kendi imzalı belgesinde alır. Düğümler arasında tahsisi değiştirmek kurumun toplam hakkını artırmaz. Yeni şirket açılması da Lisans Merkezi’nde değerlendirilir: kapasite içindeyse kural onaylar, aşıyorsa ticari onay gerekir. [Şirket kuruluşu](sirket-yapisi-ve-calisma-baglami.md#kurulus)
 
 ## Hangi hak ne zaman kontrol edilir?
 

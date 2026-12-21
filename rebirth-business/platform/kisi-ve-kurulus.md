@@ -52,6 +52,34 @@ Her müşterinin veri alanı ayrıdır. Şirket kayıtları kendi sınırlarınd
 
 [Birden çok şirketi görüntüleyebilirsiniz](sirket-yapisi-ve-calisma-baglami.md). Yeni kurumsal kayıt çalışma şirketinizde başlar. Var olan bir kaydı açtığınızda işlem o kaydın şirketinde doğrulanır. Çalışma şirketiniz değişmez. [Arama](arama-ve-referans.md) ve [yapay zekâ özetleri](rebirth-ai.md) aynı izin sınırlarını uygular.
 
+<a id="veri-talebi"></a>
+
+## Kişi kendi verisini isterse
+
+Bir kişi verisinin dökümünü, düzeltilmesini veya silinmesini istediğinde talep kaydı Kişi ve Kuruluş Hizmeti’nde açılır. Tek talep, ilgili her şirkette ayrı görev olarak [İşlerim](islerim.md)’e düşer ve Otomasyon hizmetiyle yürür. Görevi yönetimde atanan **veri talebi yetkilisi** üstlenir. Kanıt [Denetim](denetim.md)’de, dosya tarafı Drive Hizmeti’nde, kişisel alan [Rebirth Hesabı](../urunler/hesap.md)’nda tutulur.
+
+Akış müşteriler arasında arama yapmaz. Kişi Rebirth Hesabı’ndan başvurursa yalnız bağlı üyelikleri, bir şirket üzerinden başvurursa yalnız o şirketi ve açıkça paylaşılmış alanları kapsar. Başvuruda kimlik doğrulanır.
+
+Sonuçta kişi üç grubu ayrı görür:
+
+| Grup | Ne olur? |
+|---|---|
+| Silinen veya anonimleştirilen | Türetilmiş özetler, önizlemeler ve arama dizini de silinir. Yedekler kendi döngüsü sonunda temizlenir. |
+| İşlenmesi kısıtlanan | Kayıt durur; pazarlama, analiz, yapay zekâ ve aramadan çıkar. Her erişim Denetim’e yazılır. |
+| Saklanması zorunlu olan | Kayıt türü, sorumlu şirket, bitiş tarihi, erişebilenler ve itiraz yolu gösterilir. Dayanak ülke paketindedir. |
+
+Talep sessizce reddedilmez. Sürenin dolması ret ya da silme sayılmaz. Dışa aktarmada üçüncü kişilerin verisi ve ticari sırlar ayıklanır. İmha insan onayıyla yapılır.
+
+**Tüketici kimlikleri** de bu akışa bağlıdır:
+
+| Kimlik | Nerede doğar? | Kişi ve Kuruluş’a bağı |
+|---|---|---|
+| Mağaza üyesi | [E-Ticaret](../urunler/e-ticaret.md) | Sipariş verdiğinde kişi kaydına eşlenir |
+| Pazar üyesi | [C2C Pazaryeri](../urunler/c2c.md) | Pazarda kalır; ticari muhatap olursa bağlanır |
+| Sadakat üyesi | [Pazarlama ve Sadakat](../urunler/pazarlama-sadakat.md) | Kişi kaydına bağlıdır, izinleri ayrıdır |
+| Akademi davetlisi | [LMS](../urunler/lms.md) | Kuruluşuyla birlikte bağlanır |
+| Dosya Talep Odası bağlantısı | [AI Drive](../urunler/ai-drive.md) | Bağlanmaz; süreli bağlantıdır |
+
 ## Tek karttaki bilgiler nereden gelir?
 
 Kurumsal kişi kayıtları müşterinin kendi düğümünde, ait oldukları şirketin veri alanında tutulur. [AI Contacts](../urunler/ai-contacts.md) kartını açtığınızda her kaynak uygulama oturumunuzu ve ilgili şirketteki güncel yetkinizi denetler. Uygulama, gösterebileceği özeti kendi ortamında hazırlar. Cihazınız bu sonuçları aynı kişiye ait ayrı ilişkiler halinde gösterir.

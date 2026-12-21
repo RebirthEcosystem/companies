@@ -126,7 +126,7 @@ Ece Döşemealtı şantiyesine gittiğinde iş emri hizmeti alan İnşaat A.Ş.�
 
 <img src="gorseller/servis-erisim.svg" width="800" alt="Örnek paylaşımda üretici iç maliyeti görür. Yetkili servis atanan müdahaleyi görür. Bayi randevuya ve kendisine açılan rapora erişir.">
 
-Üretici veya ithalatçı, yetkili servisleri ve alt servisleri dış kuruluş olarak tanımlar. Teknisyen [Rebirth Hesabı](hesap.md) ile kuruluşu adına girer. [B2B](b2b.md#erisim) ve [WORK](work.md#saha) ile aynı dış taraf erişimi kullanılır. Her katılımcı yalnız görevi için paylaşılan alanlara ulaşır. Rol atayan yöneticiye iş emrinin içeriği, müşteri adresi veya fotoğraflar kendiliğinden açılmaz.
+Üretici veya ithalatçı, yetkili servisleri ve alt servisleri dış kuruluş olarak tanımlar. Teknisyen [Rebirth Hesabı](hesap.md) ile kuruluşu adına girer. [B2B](b2b.md#erisim) ve [WORK](work.md#saha) ile aynı [dış taraf erişimi](yonetim.md#dis-taraf) kullanılır. Her katılımcı yalnız görevi için paylaşılan alanlara ulaşır. Rol atayan yöneticiye iş emrinin içeriği, müşteri adresi veya fotoğraflar kendiliğinden açılmaz.
 
 Garanti talebini, işçilik geri ödemesini ve parça iadesini aynı iş emrinden izlersiniz. Servis listesinin güncelliğini ve belge yenileme tarihlerini görürsünüz. Resmî kayıt işlemlerini üretici yapar, Servis Yönetimi hatırlatır.
 

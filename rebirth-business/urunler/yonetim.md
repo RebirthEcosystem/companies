@@ -35,6 +35,8 @@ Bir çalışanı organizasyona kaydetmek, ona uygulama erişimi vermekten ayrı 
 3. **Kapsamı belirleyin.** Grup ve rollerle hangi şubede, hangi kayıtlar üzerinde, hangi işlemlerin yapılabileceğini ve erişimin süresini belirleyin.
 4. **Sonucu kontrol edin.** Kişinin tüm atamaları birlikte değerlendirildiğinde hangi yetkileri kazanacağını inceleyin.
 
+**Veri talebi yetkilisi** ayrı bir roldür. Kişilerin kendi verilerine ilişkin taleplerini [Kişi ve Kuruluş Hizmeti](../platform/kisi-ve-kurulus.md#veri-talebi) üzerinden yürütür. Kullanıcı yönetme yetkisi bu işi açmaz.
+
 ### Proje kapsamlı roller
 
 [WORK’te](work.md#ekip) üyeliği ve rolünü ilgili şirket ve projeyle sınırlarsınız. Uygulama yöneticiliği gizli projeleri açmaz. Üye olmayan kişi projenin varlığını, adını veya görev sayısını göremez. [Dış katılımcı](work.md#saha) yalnız kuruluşu adına kendisine açılan görev, alan ve eklere ulaşır.
@@ -77,6 +79,10 @@ Deniz şirketten ayrıldığında Mobilya A.Ş. erişimini kapatıp devredilecek
 
 <img src="gorseller/yonetim-devir.svg" width="720" alt="Ece Kaya’ya devredilen üç teklif ERP tarafından doğrulandı. Bir müşteri talebi için Destek Masası teyidi bekleniyor.">
 
+**Erişimi hemen durdurun.** Çıkış kesinleşmeden de acil durumda tek işlemle kişinin bu şirketteki bütün oturumlarını kapatır; şirket erişimini, rollerini ve kurumsal bağlantı belirteçlerini askıya alırsınız. Kişinin yetkisiyle çalışan takip ve otomasyonlar durur. Şirketin hizmet kimliğiyle çalışan otomasyonlar durmaz, yeni sorumlu bekler. Sorumlusuz kalan teklif, talep, WORK görevi, kurumsal akış ve dosyalar [İşlerim](../platform/islerim.md)’de devir kuyruğuna düşer. Bağlantısız bir cihazda anında kesinti beklenmez: cihazdaki yerel yetki kendi geçerlilik süresi dolunca kapanır, cihaz bağlandığında iptal hemen uygulanır.
+
+HR çıkış bildirimi, izin ve kıdem, fiziki zimmet, avans ve personel cari mahsubu, devralanın seçimi ve [AI Mail’de kişisel yazışma incelemesi](ai-mail.md#bir-müşteri-ilişkisini-devralırken) ayrı yürür ve insan kararı ister. Ayrılış ekranı CRM, AI Mail, AI Contacts, AI Identity, LMS ve POS dahil bütün uygulamalardaki sonuçları tek görünümde gösterir. Son adımda boşalan kullanıcı hakkını serbest bırakırsınız.
+
 Kişisel hesap ve diğer şirketlerdeki üyelikler korunur. Şirketin doğrulanmış alan adında oluşturduğu yönetilen hesap ise şirketin denetiminde kalır.
 
 Deniz’in [WORK](work.md#ekip) kayıtlarında 12 açık görevi ve üç proje yöneticiliğini ayrı ayrı devredersiniz. Tamamladığı 40 görevde “Tamamlayan” alanında Deniz’in adı kalır.
@@ -89,7 +95,7 @@ Ayrılış ekranında kişinin oluşturduğu akışları, sorumlu olduğu işler
 
 Sorumlusuz kalan kurumsal akış için sağlık uyarısı açılır. Devir listesinde yeni sorumluyu atar, [kişisel bağlantıya bağımlı adımları](baglantilarim.md) incelersiniz. Sorumluyu değiştirmek eski çalışanın izinlerini devretmez. Kullanılamayan bağlantıya bağlı adım, geçerli ve yetkili bir bağlantı sağlanana kadar bekler.
 
-Hizmet kimliğini, izinleri ve iş devrini Yönetim Merkezi’nde yönetirsiniz. Ticari akışın saatini [Rebirth Otomasyon](otomasyon.md) üzerinden değiştirirsiniz. Düğüm yöneticisi [teknik işleri ve hata kuyruğunu](../platform/olay-ve-isleme-altyapisi.md) [Rebirth Sistem Yönetim Paneli (Node Admin)](../platform/node-admin.md) üzerinden izler. [Sistem müdahaleleri](../platform/sistem-sagligi.md#kim-müdahale-eder) ayrı yetki gerektirir. Şirket yöneticisi olmak düğüme müdahale yetkisi vermez. Teknik yönetim yetkisi de şirket belgelerini açmaz.
+Hizmet kimliğini, izinleri ve iş devrini Yönetim Merkezi’nde yönetirsiniz. Her hizmet kimliğinin bir sorumlusu ve yazılı amacı vardır. Durdurulan kimlik çalışmaz, bağlı akışlar bekler ve [etkin hizmet kimliği](../platform/lisans-sistemi.md#hizmet-kimligi) kapasitesinden düşer. Sorumlu ayrılınca kimlik durmaz, devir listesine düşer. Ticari akışın saatini [Rebirth Otomasyon](otomasyon.md) üzerinden değiştirirsiniz. Düğüm yöneticisi [teknik işleri ve hata kuyruğunu](../platform/olay-ve-isleme-altyapisi.md) [Rebirth Sistem Yönetim Paneli (Node Admin)](../platform/node-admin.md) üzerinden izler. [Sistem müdahaleleri](../platform/sistem-sagligi.md#kim-müdahale-eder) ayrı yetki gerektirir. Şirket yöneticisi olmak düğüme müdahale yetkisi vermez. Teknik yönetim yetkisi de şirket belgelerini açmaz.
 
 Şirket bağlantısını yönetme yetkisi, kaydedilmiş [teknik anahtarı](../platform/gizli-anahtarlar.md) okuma hakkı vermez. Yetkili yönetici bağlantıyı sınar, anahtarı yeniler veya erişimi iptal eder. Çalışanın [kişisel kasası](ai-identity.md) bu işlemlerin dışında kalır.
 
@@ -99,7 +105,11 @@ Bir ajanın hangi şirket adına, hangi uygulamada ve hangi sınırlar içinde �
 
 Sizin adınıza çalışan bir ajanın yetki kaydında kendi işlem hakkınızı, kurum politikasını ve ajana devrettiğiniz izinleri birlikte görürsünüz. Şirket, şube, hesap ve kayıt kapsamını, geçerlilik süresini, tutar ve işlem limitlerini kontrol edebilirsiniz. Özerklik seviyesi, ayrıca gereken onay ve yetkiyi geri aldığınızda ne olacağı ayrı ayrı gösterilir. En dar sınır geçerlidir. Ajan sizin yetkinizi aşamaz.
 
-### Bayi çalışanına portal erişimi verin
+<a id="dis-taraf"></a>
+
+### Dış taraf erişimi verin
+
+Başka bir kuruluşun çalışanı kendi [Rebirth Hesabı](hesap.md) ile, kuruluşu adına tarihli görevle ve sınırlı erişimle çalışır. Bu, Yönetim Merkezi’nin yeteneğidir. [B2B](b2b.md#erisim) bayi çalışanları, [WORK](work.md) dış katılımcıları, [Servis Yönetimi](servis-yonetimi.md) yetkili servisleri, [C2C Pazaryeri](c2c.md) kurumsal satıcıları ve [LMS](lms.md) dış öğrenenleri aynı kuralı kullanır. Görev bitince ilgili erişim kapanır.
 
 [B2B portalında](b2b.md#erisim) dış taraf erişimini satıcı şirket, portal ve bayi kuruluşuyla sınırlarsınız. Çalışan kendi [Rebirth Hesabı](hesap.md) ile girer ve geçerli görevi olan kuruluşu seçer. Bayinin portal yöneticisi bu sınırlar içinde sipariş, onay ve ekstre rollerini ayrı ayrı verir. Görev bitince ilgili erişim kapanır. Satıcının portal ayarlarını yönetme yetkisi bayi bakiyelerini veya siparişlerini okuma hakkı vermez.
 
