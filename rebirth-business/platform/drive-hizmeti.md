@@ -27,8 +27,10 @@ Uygulama, kaydın hangi dayanağı istediğini ve ne zaman kesinleşeceğini bel
 
 **Kalıcı imha** ayrı yetki ve insan onayı ister. Saklama süresi, yasal bekletme ve tarihsel kullanımlar denetlenir. Sağlayıcı sonucu doğrulayamıyorsa imha tamamlanmış görünmez.
 
+<a id="imza"></a>
+
 ## İmza ve kayıtlı elektronik posta
 
-İmza, doğrulama ve zaman damgası Drive Hizmeti’nin belge kesinleştirme yeteneğidir. İmza talebini ve sırasını kaynak uygulama ile Karar ve Onay yönetir. [Sahiplik tablosu](hizmetler.md#imza)
+İmza, doğrulama ve zaman damgası Drive Hizmeti’nin belge kesinleştirme yeteneğidir. İmza talebini ve sırasını kaynak uygulama ile Karar ve Onay yönetir. Kayıtlı elektronik posta gönderimi [İletişim Merkezi](../urunler/iletisim.md#kayıtlı-elektronik-posta)’nin kanalıdır. [Sahiplik tablosu](hizmetler.md#imza)
 
 [Ortak hizmetler](hizmetler.md) · [Denetim](denetim.md) · [Rebirth AI Drive](../urunler/ai-drive.md)

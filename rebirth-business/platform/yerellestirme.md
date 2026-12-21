@@ -28,6 +28,22 @@ Aynı müşteri alanındaki iki şirket farklı ülke paketleri seçebilir. Pake
 
 **Türkiye ülke paketi** şu elektronik belge ve defter türlerini kapsar: e-Fatura, e-Arşiv, e-İrsaliye ve e-Defter. Mali müşavire aktarım bu belge ve defterlerin dışa aktarımıyla yapılır. Mevzuat yorumu, şartnameler, eşikler, süreler ve kurum bağlantıları ülke paketinin kendi bilgi kaynaklarındadır; katalogda yazılmaz.
 
+<a id="ulkeler"></a>
+
+### Ülke paketleri bir bakışta
+
+| | Türkiye | Birleşik Arap Emirlikleri | Suudi Arabistan |
+|---|---|---|---|
+| Belge dili | Türkçe, İngilizce | Arapça, İngilizce | Arapça, İngilizce |
+| Yazım yönü | Soldan sağa | Arapça belgede sağdan sola | Arapça belgede sağdan sola |
+| Para birimi | Türk lirası | BAE dirhemi | Suudi riyali |
+| Elektronik belge türleri | e-Fatura, e-Arşiv, e-İrsaliye, e-Defter | İşletmeler ve kamu arasında yapılandırılmış elektronik fatura ve alacak dekontu | Vergi faturası (işletmeye), basitleştirilmiş vergi faturası (tüketiciye), alacak ve borç dekontları |
+| Ülke paketinde yerleşik | Belge türleri, alanlar, doğrulama, numaralama, vergi hesabı, hesap planı şablonu, iş günü takvimi | Belge türleri, alanlar, doğrulama, vergi hesabı, iş günü takvimi | Belge türleri, alanlar, doğrulama, belge zinciri ve karekod, vergi hesabı, iş günü takvimi |
+| Entegrasyonla çözülen | Belgenin iletimi, yetkili elektronik belge sağlayıcısı üzerinden | Belgenin iletimi ve vergi idaresine raporlanması, yetkili hizmet sağlayıcısı üzerinden | Belgenin onaya ve bildirime gönderilmesi, vergi idaresinin sistemiyle |
+| Beyan | Beyana esas raporlar ve defterler ülke paketinde; beyanın gönderimi mali müşavirde | Beyana esas raporlar ülke paketinde | Beyana esas raporlar ülke paketinde |
+
+Sağlayıcı bağlantıları [Entegrasyon Merkezi](../urunler/entegrasyon.md)’nden kurulur; sonucu belirsiz belge kendiliğinden yeniden gönderilmez. Tüketiciye satışta belge yükümlülüğü ülkeden ülkeye değişir; [POS](../urunler/pos.md) ve [E-Ticaret](../urunler/e-ticaret.md) hangi belgenin gerektiğini ülke paketinden öğrenir. Başka ülkelerin paketleri eklendikçe bu tabloya satır olarak girer.
+
 Yeni bir paket sürümü geçmişte kesinleşmiş belgeleri değiştirmez. Bir arayüz dilinin bulunması o ülkedeki bütün mevzuat işlemlerinin desteklendiği anlamına gelmez.
 
 [Çalışma bağlamı](sirket-yapisi-ve-calisma-baglami.md) · [Ürün haritası](../README.md)

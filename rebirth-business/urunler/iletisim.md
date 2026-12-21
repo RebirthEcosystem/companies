@@ -28,6 +28,10 @@ Rebirth’ün yönettiği iletişim paketlerini kullanın veya kendi sağlayıc�
 
 SMS sağlayıcısının API anahtarını [Gizli Anahtarlar](../platform/gizli-anahtarlar.md) korur. Yenilemeden önce bağlantıyı kullanan akışları, bekleyen mesajları ve kritik bildirimleri inceleyin. Gönderimler için çalışanların kişisel kasalarına erişim gerekmez.
 
+### Kayıtlı elektronik posta
+
+Hukuki sonuç doğuran yazışmalar için kayıtlı elektronik posta İletişim Merkezi’nin bir kanalıdır. Sağlayıcısını [Entegrasyon Merkezi](entegrasyon.md)’nden bağlarsınız, erişim bilgileri [Gizli Anahtarlar](../platform/gizli-anahtarlar.md)’da kalır. Gönderilen belgenin imzası, doğrulaması ve zaman damgası [Drive Hizmeti](../platform/drive-hizmeti.md#imza)’ndedir, kanıt [Denetim](../platform/denetim.md)’e yazılır. [Sahiplik tablosu](../platform/hizmetler.md#imza)
+
 ### AI Mail üzerinden kurumsal gönderim
 
 E-posta sağlayıcısı olarak [Rebirth AI Mail’i](ai-mail.md#kurumsal-gönderimde-hangi-hesap-kullanılır) seçebilirsiniz. Şirket, ilgili gönderim için hangi kurumsal adresin kullanılacağını açıkça belirler. Bir çalışanın kişisel kutusunu bağlaması bu adresi şirketin gönderici listesine eklemez. Yetkili hesap kullanılamıyorsa kişisel adrese geçilmez.

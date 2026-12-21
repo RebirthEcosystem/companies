@@ -6,7 +6,7 @@
 
 Rebirth Yönetim Merkezi, şirketinizin organizasyonunu, uygulamalarını ve erişim kurallarını tek panelde yönetmenizi sağlar. Şirket sahibi, BT yöneticisi ve görev verdiğiniz yöneticiler aynı paneli kendi yetkileriyle kullanır. Örneğin bir şube yöneticisi ekibine kullanıcı ekleyebilirken şirketin güvenlik politikalarını yalnızca bu konuda yetkili yönetici değiştirebilir.
 
-Merkezi doğrudan kendi adresinden veya [Hub](hub.md) üzerinden açabilirsiniz. Ayrıca bir ERP edisyonu veya Yönetim Merkezi lisansı satın almanız gerekmez. Birden fazla şirket yönetiyorsanız üst çubuktaki şirket adı üzerinden veya hesap menüsünden **Kapsam değiştir** komutuyla işlem yapacağınız şirketi seçersiniz. Bir şirkette yönetici olmanız diğer şirketlerin ayarlarını değiştirme hakkı vermez.
+Merkezi doğrudan kendi adresinden veya [Hub](hub.md) üzerinden açabilirsiniz. Ayrıca bir ERP edisyonu veya Yönetim Merkezi lisansı satın almanız gerekmez. Birden fazla şirket yönetiyorsanız üst çubuktaki şirket adı üzerinden veya hesap menüsünden **Çalışma şirketini değiştir** komutuyla işlem yapacağınız şirketi seçersiniz. Bir şirkette yönetici olmanız diğer şirketlerin ayarlarını değiştirme hakkı vermez.
 
 <img src="gorseller/yonetim-genel.svg" width="720" alt="Mobilya A.Ş. genel bakışında ERP için boş kullanıcı hakkı var. İki davet, süresi dolacak bir vekâlet ve T-826 için erişim incelemesi görünüyor.">
 
