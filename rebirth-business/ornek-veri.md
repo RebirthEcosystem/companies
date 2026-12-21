@@ -1,0 +1,83 @@
+# Örnek veri kartı
+
+21 Aralık 2026 · [Rebirth Business](README.md) · [Sözlük](sozluk.md) · [Katalog çalışma rehberi](readme_for_agents.md)
+
+**Katalog örnekleri aynı şirketler, kişiler, ürünler ve kayıtlar üzerinden anlatılır.** Bu kart onların tek tanımıdır. Bir sayfada yeni örnek gerekiyorsa önce buraya bakın; aynı kayıt numarası her sayfada aynı kaydı göstermeli.
+
+*Şirketler, kişiler, tutarlar ve tarihler örnektir. Ticari taahhüt değildir.*
+
+**Tutarlılık, bütün fiyatların eşit olmasıyla değil, fiyat farkının açıklanabilmesiyle sağlanır.** Aynı ürün mağazada, sitede, bayide ve ikinci el pazarında farklı fiyatla görünebilir; her örnek hangi fiyat türünü kullandığını söyler.
+
+## Şirketler
+
+| Ad | Kim | Nerede görünür |
+|---|---|---|
+| Akdeniz Grubu | Aynı kurumsal müşteri (tenant) altındaki şirketler | Şirket Yapısı, grup raporları |
+| Mobilya A.Ş. | Grubun üretici ve satıcı şirketi; Antalya tesisi, Antalya mağazası, dağıtım merkezi | Hemen her sayfa |
+| Tasarım A.Ş. | Aynı depoda stoku olan grup şirketi | MRP, POS, Pazarlama |
+| İnşaat A.Ş. | Mobilya A.Ş.'den grup içi alım yapan şirket | B2B, POS, CRM |
+| Yazılım A.Ş. | Cihaz iadeleri ve destek hattı olan grup şirketi | Lojistik, Destek Masası |
+| Kuzey Yazılım | Ayrı bir kurumsal müşteri (ayrı veritabanı) | Hesap, Login, Şirket Yapısı |
+| Ekin Bayi | Mobilya A.Ş.'nin bayisi | B2B, Lojistik, Destek, Servis, MRP |
+| Atlas Yapı | Mobilya A.Ş.'nin kurumsal müşterisi, kendi onay eşiği var | B2B, Kişi ve Kuruluş |
+| Deniz Otelcilik | Otel müşterisi; restoran, lobi ve teras projeleri | CRM, Karar ve Onay, Tezgâh, WORK |
+| Murat İnşaat | Ödeme sözü veren müşteri | AI Mail, ERP, Otomasyon |
+
+## Ana kadro
+
+Ana kadro bütün sayfalarda aynı rolde kalır. Başka sayfalarda geçen kişiler (kasiyer, usta, bayi çalışanı) o sayfaya özgüdür ve ana kadroyla aynı adı taşımaz.
+
+| Kişi | Rol |
+|---|---|
+| Ece Kaya | Mobilya A.Ş. satış müdürü; iskonto ve risk onaylarını verir |
+| Deniz | Mobilya A.Ş. Antalya satış temsilcisi; teklifleri hazırlar, iskonto talep eder |
+| Selin Akın | Deniz Otelcilik satın alma sorumlusu; görevi 15 Aralık'ta biter, 18 Aralık'ta Atlas Yapı'da başlar |
+
+## Ürünler ve fiyat türleri
+
+### M2 sandalye
+
+Varyantlar: ceviz, yeşil, kum.
+
+| Fiyat türü | Tutar | Nerede |
+|---|---|---|
+| Liste fiyatı (mağaza) | 10.000 TL / adet | ERP fiyat listesi, Rebirth POS, Orbit |
+| İnternet fiyatı | 9.500 TL / adet | E-Ticaret noktası |
+| Kampanyalı fiyat (KMP-01, %10) | 9.000 TL / adet | Pazarlama ve Sadakat, ERP fiyat kuralı |
+| Bayi net fiyatı (bayi listesi, %20) | 8.000 TL / adet, 31 Aralık'a kadar | B2B, ERP |
+| Proje fiyatı (T-880) | 7.500 TL / adet (300 adet); sonraki sürümde 7.400 TL (320 adet) | CRM, WORK |
+| İkinci el fiyatı | Dört kullanılmış sandalye için 12.000 TL | C2C Pazaryeri |
+| Birim maliyet | 6.000 TL (önceki dönem 5.500 TL) | ERP analiz ve muhasebe, MRP |
+
+### Diğer ürünler
+
+| Ürün | Liste fiyatı | Not |
+|---|---|---|
+| T4 masa | 15.000 TL; yeni listede 15.500 TL | B2B fiyat farkı örneği |
+| Ayak profili | — | MRP malzeme örneği |
+
+## Kayıtlar
+
+| Kayıt | Tanım | Sayfa |
+|---|---|---|
+| T-826 | Deniz Otelcilik için 10 adet M2, liste 100.000 TL. Deniz %8 iskonto talep eder, Ece Kaya onaylar; teklif 92.000 TL olur. | Karar ve Onay, İşlerim, Deneyim, Home, Tezgâh, Login, Yönetim, Hub, AI Drive |
+| T-880 | Deniz Otelcilik restoran projesi. Sürüm 2: 300 adet × 7.500 TL = 2.250.000 TL. Sürüm 3: 320 adet × 7.400 TL = 2.368.000 TL. | CRM, WORK |
+| FR-204 | T-880'in bağlı olduğu CRM fırsatı. | CRM, AI Mail, Otomasyon, İletişim |
+| S-508 | FR-204 kazanıldığında oluşan satış siparişi. | CRM |
+| S-100 | Ekin Bayi'nin 100 adet M2 siparişi, bayi net 8.000 TL; 80 adet hazır, 20 adet mal kabulüne bağlı. | B2B, Lojistik |
+| S-184 | Antalya mağazasında satılan T4 masa siparişi, 2.000 TL kaporayla. | POS |
+| Satış 184 | Kasa 02'de dört M2 ceviz: 40.000 TL, %8 indirimle 36.800 TL. Masa kaporasıyla müşteri bugün 38.800 TL öder. | POS |
+| S-240 | Sitede dört M2 ceviz: 4 × 9.500 = 38.000 TL. | E-Ticaret |
+| S-104 | Mağazada 10.000 TL'lik satış; 100 puan kazandırır. | Pazarlama ve Sadakat |
+| F-201 | Ekin Bayi'nin açık faturası. | B2B, ERP |
+| F-1048 | 28 Aralık'ta kesilip 15 Ocak'ta tahsil edilen fatura. | ERP |
+| F-2048 | Murat İnşaat'ın ödeme sözüne bağlı fatura. | AI Mail, Otomasyon |
+| #2184 | Ekin Bayi'nin menteşe arızası destek talebi. #2185 aynı mesajdaki fatura kopyası isteği. | Destek Masası, Servis |
+| SE-36 | #2184'ten açılan servis iş emri. | Servis, Destek |
+| İE-41, İE-42 | Ekin Bayi siparişine bağlı kesim ve montaj üretim iş emirleri. | MRP |
+
+## Önekler
+
+Kayıt öneklerinin tam listesi [sözlükte](sozluk.md#kayıt-önekleri).
+
+[Dizine dön](README.md)
