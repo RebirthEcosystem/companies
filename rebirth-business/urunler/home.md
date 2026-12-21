@@ -34,7 +34,7 @@ Bir karttaki AI özeti ve toplamlar [güncel kaynak yetkilerinize](../platform/r
 
 ## Pazartesi sabahı 37 öneri, tek inceleme
 
-**Bekleyen işlerim**, [İşlerim](../platform/islerim.md) listesindeki görev ve onaylarınızı özetler. [Tahsilat hatırlatmaları](otomasyon.md#toplu-karar-ekranı) kartını açın. [Toplu karar ekranında](../platform/karar-ve-onay.md#toplu-karar-ekranı) ajan önerilerini, ödeme sözlerini ve itirazları inceleyin. Kartı açmak hiçbir iletiyi göndermez. Hangi gönderimleri onaylayacağınızı önizlemede siz seçersiniz.
+**Bekleyen işlerim**, [İşlerim](../platform/islerim.md) listesindeki görev ve onaylarınızı tek kartta özetler. Home karar vermez; karta dokunduğunuzda karar kartı açılır. **Tahsilat hatırlatmaları** kartı ortak Otomasyon hizmetinin hazır taramasıdır, ayrı ürün gerektirmez. Kartı açın. [Toplu karar ekranında](../platform/karar-ve-onay.md#toplu-karar-ekranı) ajan önerilerini, ödeme sözlerini ve itirazları inceleyin. Kartı açmak hiçbir iletiyi göndermez. Hangi gönderimleri onaylayacağınızı önizlemede siz seçersiniz.
 
 ## Açılış ekranını siz seçin
 

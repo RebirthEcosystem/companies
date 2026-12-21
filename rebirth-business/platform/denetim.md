@@ -20,14 +20,16 @@ Zincir kayıtları kaynağında ilişkilendirir. Denetçi kendi kapsamındaki ol
 
 ## Hangi sorunun yanıtı nerede?
 
-| Soru | Kaynak |
-|---|---|
-| Limiti kim değiştirdi? | İş denetimi |
-| Geri yüklemeyi kim onayladı? | [Node Admin](node-admin.md) sistem denetimi |
-| Düğüm hangi bakım talebini uyguladı? | Düğüm ajanı günlüğü |
-| Hizmet neden yanıt vermedi? | Teknik işletim günlüğü |
-| Onay hangi aşamada bekledi? | Uygulama veya süreç geçmişi |
-| Belgenin o günkü hali nasıldı? | [Drive](../urunler/ai-drive.md) ve uygulamanın sürüm geçmişi |
+| Soru | Kaynak | Uygulamadaki görünüm |
+|---|---|---|
+| Limiti kim değiştirdi? | İş denetimi | İşlem Zinciri |
+| Geri yüklemeyi kim onayladı? | [Node Admin](node-admin.md) sistem denetimi | Node Admin · Sistem denetimi |
+| Düğüm hangi bakım talebini uyguladı? | Düğüm ajanı günlüğü | Node Admin · Ajan günlüğü |
+| Hizmet neden yanıt vermedi? | Teknik işletim günlüğü | Sistem Sağlığı |
+| Onay hangi aşamada bekledi? | Uygulama veya süreç geçmişi | İşlem Zinciri · Çalıştırma geçmişi |
+| Belgenin o günkü hali nasıldı? | [Drive](../urunler/ai-drive.md) ve uygulamanın sürüm geçmişi | AI Drive · Zaman Çizgisi |
+
+Uygulamalardaki geçmiş ekranları (Teslimat geçmişi, Çıktı geçmişi, Çalıştırma geçmişi, Gönderim takibi) İşlem Zinciri’ne bağlı görünümlerdir; üst ad İşlem Zinciri’dir.
 
 ## Kayıt bütünlüğü
 

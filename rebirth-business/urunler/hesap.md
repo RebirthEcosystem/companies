@@ -12,7 +12,7 @@ Avatar menüsünden **Rebirth Hesabı**’nı açtığınızda Rebirth Bulutu’
 
 <img src="gorseller/yonetim-hesap.svg" width="720" alt="Derya Mobilya A.Ş.’de satış temsilcisi. Yönetim Merkezi bağlantısı yalnızca kullanıcı yöneticisi olduğu Kuzey Yazılım’da görünüyor.">
 
-Derya, hesap menüsünde **Kapsam değiştir** komutuyla Mobilya A.Ş.’nin satış ekranına geçebilir. Kuzey Yazılım’da kullanıcı yöneticisi olduğu için **Şirketlerim** bölümünde o şirketin [Yönetim Merkezi](yonetim.md) bağlantısını da görür. Ekibine bir kullanıcı eklemek veya bir rolü değiştirmek için bu bağlantıyla şirket panelini açar.
+Derya, hesap menüsünde **Çalışma şirketini değiştir** komutuyla Mobilya A.Ş.’nin satış ekranına geçebilir. Kuzey Yazılım’da kullanıcı yöneticisi olduğu için **Şirketlerim** bölümünde o şirketin [Yönetim Merkezi](yonetim.md) bağlantısını da görür. Ekibine bir kullanıcı eklemek veya bir rolü değiştirmek için bu bağlantıyla şirket panelini açar.
 
 ## Hesap ve üyelik nasıl çalışır?
 
@@ -28,7 +28,7 @@ Deniz, Mobilya A.Ş.’de satış temsilcisi, Kuzey Yazılım’da destek uzman�
 
 <img src="gorseller/hesap-sirket.svg" width="720" alt="Deniz, Mobilya A.Ş. satış ekranından Kuzey Yazılım’ın Destek Masası’na geçebiliyor. Her işlem seçili şirketin yetkileriyle yapılıyor.">
 
-Üst çubuktaki şirket adından veya hesap menüsündeki **Kapsam değiştir** komutundan başka bir şirkete geçtiğinizde yeni şirketin izinleri geçerli olur. Deniz, Kuzey Yazılım’a geçtiğinde Mobilya A.Ş. için hazırladığı teklif kendi şirketinde kalır. Başka şirkete ait bir kaydı açmak çalışma şirketinizi değiştirmez. Sıfırdan başlatacağınız işlemler için seçiminiz korunur.
+Üst çubuktaki şirket adından veya hesap menüsündeki **Çalışma şirketini değiştir** komutundan başka bir şirkete geçtiğinizde yeni şirketin izinleri geçerli olur. Deniz, Kuzey Yazılım’a geçtiğinde Mobilya A.Ş. için hazırladığı teklif kendi şirketinde kalır. Başka şirkete ait bir kaydı açmak çalışma şirketinizi değiştirmez. Sıfırdan başlatacağınız işlemler için seçiminiz korunur.
 
 ## Hesabınızı ve oturumlarınızı yönetin
 

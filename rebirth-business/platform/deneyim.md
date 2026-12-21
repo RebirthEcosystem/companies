@@ -4,9 +4,9 @@
 
 21 Aralık 2026 · [Rebirth Business](../README.md)
 
-<img src="gorseller/ortak-deneyim.svg" width="760" alt="Hub uygulamaları açar. Üst çubuk çalışma şirketini gösterir. Hesap menüsünden profile ve kapsam seçimine ulaşılır.">
+<img src="gorseller/ortak-deneyim.svg" width="760" alt="Hub uygulamaları açar. Üst çubuk çalışma şirketini gösterir. Hesap menüsünden profile ve çalışma şirketi değişimine ulaşılır.">
 
-[Hub](../urunler/hub.md) ile uygulama açarsınız. Bir bildirimi açmak veya uygulama değiştirmek çalışma şirketinizi değiştirmez. Yeni işlemler için başka bir şirket seçmek üzere üst çubuktaki şirket adına dokunur veya hesap menüsünden **Kapsam değiştir** komutunu seçersiniz. [Ortak görünümlerde](sirket-yapisi-ve-calisma-baglami.md) birden fazla şirketi izleyebilir, bir kaydı açtığınızda yalnızca ilgili şirket adına işlem yapabilirsiniz.
+[Hub](../urunler/hub.md) ile uygulama açarsınız. Bir bildirimi açmak veya uygulama değiştirmek çalışma şirketinizi değiştirmez. Yeni işlemler için başka bir şirket seçmek üzere üst çubuktaki şirket adına dokunur veya hesap menüsünden **Çalışma şirketini değiştir** komutunu seçersiniz. “Kapsam” yalnız görüntüleme kapsamı için kullanılır. [Ortak görünümlerde](sirket-yapisi-ve-calisma-baglami.md) birden fazla şirketi izleyebilir, bir kaydı açtığınızda yalnızca ilgili şirket adına işlem yapabilirsiniz.
 
 ## Deniz Otelcilik için bir teklif
 
@@ -35,6 +35,19 @@ Doğrudan ERP’deki teklifi açabilirsiniz. Home’a uğramak gerekmez. Hangi y
 | Ne oldu? | [Bildirim Merkezi](../urunler/bildirim.md) isteğin geldiğini haber verir. Bildirimi okuduğunuzda onay hâlâ bekler. |
 
 [Otomasyon hizmeti](hizmetler.md) onay, inceleme ve devir görevlerini izler. [WORK](../urunler/work.md) ekip ve proje görevlerini yönetir. İşlerim iki kaynaktaki atamaları birlikte gösterir. Home’daki özetten, Tezgâh’tan veya İşlerim’den aynı göreve dönersiniz. Proje görevinin [dayanağı değiştiğinde](../urunler/work.md#dayanak) WORK sizi uyarır. Bağlı kaydın ayrıntılarını yalnız yetkiniz varsa görürsünüz. Teklifin gönderim saati geldiğinde [teknik iş kuyruğu](olay-ve-isleme-altyapisi.md) arka plan işlemini yürütür.
+
+<a id="giris"></a>
+
+## Hangi yoldan gelirseniz gelin
+
+| Kural | Ne demek? |
+|---|---|
+| Karar kartı tektir | İşlerim’de ve kaynak kayıtta aynı kart görünür; ikisinden de karar verilir. Home ve Bildirim sizi karta götürür, karar vermez. |
+| Açık kayıt öne gelir | Aynı kayıt zaten açıksa yeni pencere açılmaz, açık olan öne gelir. |
+| Onay kaydedilmiş sürüme bağlanır | Kaydedilmemiş değişiklik onayın konusu olmaz. |
+| Başka cihazda devam | Yalnız sunucuya güvenle kaydedilmiş taslak başka cihazda “yarım iş” olarak devam ettirilebilir. Cihazda kalan değişiklik için vaat yoktur. |
+
+**Telefonda** Home, İşlerim, Bildirim ve çalışma şirketi değişimi vardır; Tezgâh yoktur. Teknisyen ve öğrenen listeleri İşlerim’in alan görünümüdür.
 
 ## Toplu karar ekranı
 

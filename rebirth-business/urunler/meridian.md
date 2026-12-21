@@ -74,7 +74,7 @@ Son sözü siz söylersiniz. Meridian, seçtiğiniz yolu, dayanaklarını ve aç
 
 ### Şimdi sormak ve düzenli çalıştırmak
 
-“Ödeme sözü veren müşterileri göster” dediğinizde ajan sizin yetkileriniz içinde çalışır ve önerisinin dayandığı yazışmayı gösterir. “Her pazartesi bu incelemeyi tekrarla” dediğinizde [Otomasyon](otomasyon.md) üzerinden şirketi, çalıştıran kimliği ve onay koşullarını tanımlarsınız. Akış siz çevrimdışıyken de çalışabilir. Ajanın seçtiği alıcılara dış ileti gönderilmesi insan onayı bekler.
+“Ödeme sözü veren müşterileri göster” dediğinizde ajan sizin yetkileriniz içinde çalışır ve önerisinin dayandığı yazışmayı gösterir. “Her pazartesi bu incelemeyi tekrarla” dediğinizde Meridian’ın kendi zamanlanmış işi olarak şirketi, çalıştıran kimliği ve onay koşullarını tanımlarsınız; ayrı ürün gerekmez. Akış siz çevrimdışıyken de çalışabilir. Ajanın seçtiği alıcılara dış ileti gönderilmesi insan onayı bekler.
 
 ## Kararı işe, sonucu hafızaya aktarın
 

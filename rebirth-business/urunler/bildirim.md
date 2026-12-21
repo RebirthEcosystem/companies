@@ -28,7 +28,7 @@ Bir sipariş onay beklediğinde ilgili yönetici, bir destek talebi atandığın
 
 ### Beklediğiniz e-posta gelmediğinde
 
-[AI Mail](ai-mail.md#beklediğiniz-ileti-gelmediğinde) tanımladığınız tarihte ilgili kutunun tarama durumunu kontrol eder. Tarama tamamsa ve beklenen belge bulunamadıysa Bildirim Merkezi uyarıyı seçtiğiniz kanala iletir. Tarama eksikse belgenin gelmediği sonucuna varılmaz. Banka bilgisi değişikliği uyarısı ise yetkili kişiyi [Güvenlik Merkezi’ndeki incelemeye](ai-mail.md#banka-bilgisi-değiştiğinde) götürür.
+[AI Mail](ai-mail.md#beklediğiniz-ileti-gelmediğinde) tanımladığınız tarihte ilgili kutunun tarama durumunu kontrol eder. Tarama tamamsa ve beklenen belge bulunamadıysa Bildirim Merkezi uyarıyı seçtiğiniz kanala iletir. Tarama eksikse belgenin gelmediği sonucuna varılmaz. Banka bilgisi değişikliği uyarısı ise yetkili kişiyi [Posta güvenliğindeki incelemeye](ai-mail.md#banka-bilgisi-değiştiğinde) götürür.
 
 ## Bildirimden doğrudan işleme
 

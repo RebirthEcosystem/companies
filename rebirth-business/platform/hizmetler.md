@@ -52,6 +52,20 @@ Müdüre giden onay bildirimi ile müşteriye gönderilen teklif iki ayrı ileti
 
 [Görsel tasarımcı](../urunler/gorseller/cikti-tasarim.svg) · [Operatör ekranı](../urunler/gorseller/cikti-operator.svg) · [Çıktı geçmişi](../urunler/gorseller/cikti-gecmis.svg)
 
+<a id="imza"></a>
+
+### İmza ve kayıtlı elektronik posta
+
+| İş | Nerede? |
+|---|---|
+| Kayıtlı elektronik posta kanalı | [İletişim Merkezi](../urunler/iletisim.md) |
+| İmza, kayıtlı posta ve zaman damgası sağlayıcısının bağlantısı | [Entegrasyon Merkezi](../urunler/entegrasyon.md) |
+| Sağlayıcı anahtarları ve sırları | [Gizli Anahtarlar](gizli-anahtarlar.md) |
+| Belge, sürüm ve imzalı belgenin korunması | Drive Hizmeti |
+| İmza talebi ve imza sırası | Kaynak uygulama ile [Karar ve Onay](karar-ve-onay.md) |
+| İmza, doğrulama ve zaman damgası | Drive Hizmeti’ndeki ortak belge kesinleştirme yeteneği |
+| Kanıt | [Denetim](denetim.md) |
+
 ## Kayıt ve bağlantılar nasıl paylaşılır?
 
 **[Kişi ve Kuruluş Hizmeti](kisi-ve-kurulus.md)** — Teklifin alıcısını, satış fırsatındaki muhatabı ve destek talebini açan kişiyi kuruluş ve görev geçmişiyle bağlar. Uygulamalar temel kişi kaydını bağımsız kullanır. [AI Contacts](../urunler/ai-contacts.md) her ilişkinin geçmişini kendi izinleriyle cihazınızda bir araya getirir. Kurumsal kayıtlar şirketin veri alanında kalır.
@@ -67,6 +81,16 @@ Müdüre giden onay bildirimi ile müşteriye gönderilen teklif iki ayrı ileti
 **[Arama ve Referans](arama-ve-referans.md)** — Yetkili kayıtları, belgeleri ve komutları bulur. İlişkiler Gezgini ile kayıttan kayda geçersiniz.
 
 **[Rebirth AI · Ortak Yapay Zekâ Hizmetleri](rebirth-ai.md)** — Model seçimini, izinli kaynakları, ajanları ve kullanım bütçelerini uygulamalara sunar. Rebirth AI Asistan ekran içinde çalışır. [Rebirth Meridian](../urunler/meridian.md) Rebirth içinde bir bilgi ve çalışma alanıdır.
+
+<a id="zamanlanmis"></a>
+
+## Zamanlanmış işler hangi ürünle çalışır?
+
+| İş | Ne gerekir? |
+|---|---|
+| Uygulamanın kendi zamanlanmış işi: Meridian’da tekrarlanan inceleme, Pazarlama’nın hazır akışları, ayrılışta akış devri, hazır tahsilat taraması | Ortak Otomasyon hizmeti; ayrı ürün gerekmez |
+| Standart onay, yönlendirme ve hatırlatma | Ortak Otomasyon hizmeti |
+| Şirkete özel, birden çok uygulamayı bağlayan akış | [Rebirth Otomasyon](../urunler/otomasyon.md) |
 
 ## Sistemin bakımını kim yürütür?
 

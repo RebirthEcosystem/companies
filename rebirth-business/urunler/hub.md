@@ -19,9 +19,9 @@ Deniz Otelcilik için teklif hazırlarken müşteri M2 sandalyenin ölçülerini
 | Amaç | Kullanacağınız yer |
 |---|---|
 | Drive’a veya [Home](home.md) sayfasına geçmek | **Hub** üzerinden uygulamayı seçin. |
-| Şirketi değiştirmek | Üst çubuktaki şirket adına dokunun veya hesap menüsünden **Kapsam değiştir** komutunu seçin. |
+| Şirketi değiştirmek | Üst çubuktaki şirket adına dokunun veya hesap menüsünden **Çalışma şirketini değiştir** komutunu seçin. |
 | Bir müşteriyi bulmak | [Ortak aramadan](../platform/arama-ve-referans.md) yetkili olduğunuz kaydı açın. |
-| Onay bekleyen belgeyi açmak | [Bildirimler](bildirim.md) üzerinden belgeye gidin. |
+| Onay bekleyen belgeyi açmak | [İşlerim](../platform/islerim.md)’de veya [Bildirimler](bildirim.md)’den karar kartına gidin. |
 | Cihazları ve oturumları incelemek | Avatar menüsünden [Rebirth Hesabı](hesap.md) panelini açın. |
 | Şirketin kullanıcılarını yönetmek | Yönetim yetkiniz varsa Hub’dan [Yönetim Merkezi](yonetim.md) uygulamasını açın. |
 

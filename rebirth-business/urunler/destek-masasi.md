@@ -12,7 +12,7 @@ Rebirth Destek Masası, müşterilerinize, bayilerinize ve çalışanlarınıza 
 
 Kurumsal mesajlaşma, sosyal medya, e-posta, telefon, canlı sohbet, müşteri ve bayi portalları, mobil uygulamalar ve ERP üzerinden gelen talepleri aynı ekranda karşılayın. Kendi müşteri panelinizi de API üzerinden bağlayın. [B2B portalından](b2b.md) gelen bayi talebini veya arıza bildirimini ilgili satıcı şirketin kutusunda karşılayın. Siparişi ERP’de, görüşmeyi Destek Masası’nda izleyin.
 
-**Bana atananlar** ile kendi işlerinize, **Yanıt bekleyenler** ile geri dönüş bekleyen müşterilere odaklanın. Bir talebi açtığınızda müşterinin hangi kanaldan yazdığını, önceki görüşmelerini ve ekibinizin son adımını görürsünüz.
+**Bana atanan talepler** ile kendi işlerinize, **Yanıt bekleyenler** ile geri dönüş bekleyen müşterilere odaklanın. Bir talebi açtığınızda müşterinin hangi kanaldan yazdığını, önceki görüşmelerini ve ekibinizin son adımını görürsünüz.
 
 ### Ortak kutudan doğru şirket adına yanıt verin
 
@@ -28,7 +28,7 @@ Her şirket için ayrı destek ekipleri kurabilir, aynı şirket içinde birden 
 
 ### Müşterinin yazdığı adres yol gösterir
 
-Kanalı bağlarken şirketi seçin. Döşemealtı projesinin web formundan gelen mesaj İnşaat A.Ş.’ye, bayi mesajlaşma hattından gelen mesaj Mobilya A.Ş.’ye ulaşır. Müşteriye yeniden şirket sormadan [Otomasyon](otomasyon.md) kurallarıyla talebi konusuna göre yönlendirin.
+Kanalı bağlarken şirketi seçin. Döşemealtı projesinin web formundan gelen mesaj İnşaat A.Ş.’ye, bayi mesajlaşma hattından gelen mesaj Mobilya A.Ş.’ye ulaşır. Müşteriye yeniden şirket sormadan talebi konusuna göre ekibe yönlendirin. Standart yönlendirme Destek Masası’nın ortak [Otomasyon hizmetiyle](../platform/hizmetler.md) gelir; ücretli ürün gerektirmez. [Rebirth Otomasyon](otomasyon.md) yalnız şirkete özel, çok uygulamalı akışlar içindir.
 
 [Rebirth CMS’te](cms.md#formlar) yalnızca destek için yönlendirdiğiniz başvurular bu akışa girer. Genel iletişim formuna yazılan bir soru CMS’te yanıtlanabilir.
 

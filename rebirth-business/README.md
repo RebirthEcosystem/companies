@@ -60,7 +60,7 @@ Mevcut ERP’nizi kullanmaya devam edebilirsiniz. [Entegrasyon Merkezi](urunler/
 
 **[Çok şirketli görüntüleme, tek şirketli işlem](platform/sirket-yapisi-ve-calisma-baglami.md).** Görüntüleme kapsamınız, birlikte görebildiğiniz şirketleri belirler. Çalışma şirketiniz, sıfırdan açtığınız yeni faturanın şirketidir. Kayıt bağlamı ise açık belgenin hangi şirkete ait olduğunu gösterir. Mobilya A.Ş.’de çalışırken İnşaat A.Ş.’nin destek talebini açmanız çalışma şirketinizi değiştirmez. İnşaat A.Ş.’nin siparişinden [fatura oluştururken](urunler/erp.md#siparişten-fatura-oluşturma) şirket farkını görür ve işlemi açıkça onaylarsınız. Grup raporları salt okunur.
 
-**[Tek onay, üç görünüm](platform/islerim.md).** Teklifteki iskonto isteğini Home’da görür, Tezgâh’ta önceki satışlarla karşılaştırır ve İşlerim’de karara bağlarsınız. Üç görünüm de aynı sonucu gösterir. Bildirimi okumak onay vermek anlamına gelmez.
+**[Tek onay, üç görünüm](platform/islerim.md).** Teklifteki iskonto isteğini Home’da görür, Tezgâh’ta önceki satışlarla karşılaştırır ve İşlerim’de ya da teklifin kendisinde aynı karar kartıyla karara bağlarsınız. Home ve Bildirim karar vermez, karta götürür. Üç görünüm de aynı sonucu gösterir. Bildirimi okumak onay vermek anlamına gelmez.
 
 **[Teyit ve bağımsız onay](platform/karar-ve-onay.md#teyit).** Kendi işleminizi teyit edebilirsiniz. Ajanın sizin adınıza açtığı bir talepte bağımsız onay gerekiyorsa karar başka bir yetkiliye gider.
 
@@ -158,7 +158,7 @@ Müşterinin [Sistem Yönetim Paneli (Node Admin)](platform/node-admin.md) kendi
 | Bileşen | Ne işe yarar? |
 |---|---|
 | **[Home](urunler/home.md)** | Uygulamalarınızı, bildirimlerinizi ve bekleyen işlerinizi görebildiğiniz isteğe bağlı başlangıç sayfasıdır. Karttan ilgili uygulamaya aynı filtrelerle geçersiniz. |
-| **[Hub](urunler/hub.md)** | Belgenizi kapatmadan yetkili olduğunuz uygulamalar arasında geçiş yapabileceğiniz menüdür. Çalışma şirketini üst çubuktan veya hesap menüsündeki **Kapsam değiştir** komutundan seçersiniz. |
+| **[Hub](urunler/hub.md)** | Belgenizi kapatmadan yetkili olduğunuz uygulamalar arasında geçiş yapabileceğiniz menüdür. Çalışma şirketini üst çubuktan veya hesap menüsündeki **Çalışma şirketini değiştir** komutundan seçersiniz. |
 | **[İşlerim](platform/islerim.md)** | Size atanan sistem görevlerini, onayları ve WORK görevlerini birlikte gösterir. Home’daki **Bekleyen işlerim** özet sunar. Tezgâh’taki **Bekleyenler** ilgili çalışma alanına odaklanır. |
 | **[Karar ve Onay Deneyimi](platform/karar-ve-onay.md)** | Tek bir işlemde sonucu ve dayanakları görürsünüz. Toplu kararda tek şirketin kayıtlarını satır satır inceler, yalnızca önizlediğiniz seçimi onaylarsınız. Yetki veya dayanak değişirse eski onay kullanılamaz. ERP’de bu ekran için ayrıca Otomasyon, Meridian veya WORK gerekmez. |
 | **[Store](urunler/store.md)** | İşletme burada uygulama keşfeder ve satın alır, bağlantı kurar, eklentileri etkinleştirir, kullanıcı haklarını artırır ve lisansını yeniler. Satın alınan hakkı kullanıcıya Yönetim Merkezi’nde atarsınız. |

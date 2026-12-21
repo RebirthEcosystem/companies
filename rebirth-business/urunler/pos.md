@@ -108,7 +108,7 @@ Ece bir sepeti bekletmiş. Deniz kendi hesabıyla giriş yaptığında sepet hâ
 
 <img src="gorseller/pos-devir.svg" width="800" alt="Bekleyen 205 numaralı sepet açıkça devralınana kadar Ece’ye ait. Deniz kendi işlem ve indirim yetkileriyle çalışıyor.">
 
-Kasiyerin rolü gün içinde [Yönetim Merkezi’nden](yonetim.md) kaldırılırsa açık sepeti kesinleştiremez. Sepet müdüre devredilir. Satışsız çekmece açma, fiş iptali, fiyat değişikliği, fişsiz iade ve indirim onayı [İşlem Zinciri’ne](../platform/denetim.md) ayrı olaylar olarak kaydedilir.
+Kasiyerin rolü gün içinde [Yönetim Merkezi’nden](yonetim.md) kaldırılırsa açık sepeti kesinleştiremez. Sepet müdüre devredilir. **Kasada müdür onayı.** İndirim veya fişsiz iade onayı gerektiğinde istek müdürün telefonuna bildirim olarak gider ve İşlerim’ine düşer. Müdür aynı kasada kendi hesabıyla da onaylayabilir. Müşteri beklediği için süre kısadır; süre dolarsa onay sayılmaz. Satışsız çekmece açma, fiş iptali, fiyat değişikliği, fişsiz iade ve indirim onayı [İşlem Zinciri’ne](../platform/denetim.md) ayrı olaylar olarak kaydedilir.
 
 <a id="gun-sonu"></a>
 

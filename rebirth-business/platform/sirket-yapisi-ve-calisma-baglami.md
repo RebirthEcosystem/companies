@@ -70,7 +70,7 @@ Bir kaydı görüntülerken veya rutin destek yanıtı verirken şirket farkı t
 
 ## Çalışma şirketini değiştirme
 
-Üst çubuktaki şirket adına dokunun veya hesap menüsünden **Kapsam değiştir** komutunu seçin. [Hub](../urunler/hub.md) üzerinden uygulama değiştirmek ya da [Tezgâh](tezgah.md) üzerinde önceki bir teklife dönmek bu seçimi değiştirmez. Teklif kendi şirketinde kalır.
+Üst çubuktaki şirket adına dokunun veya hesap menüsünden **Çalışma şirketini değiştir** komutunu seçin. [Hub](../urunler/hub.md) üzerinden uygulama değiştirmek ya da [Tezgâh](tezgah.md) üzerinde önceki bir teklife dönmek bu seçimi değiştirmez. Teklif kendi şirketinde kalır.
 
 <img src="gorseller/baglam-etkin.svg" width="720" alt="Ece’nin çalışma şirketi Mobilya A.Ş. Ece, Tasarım A.Ş.’yi seçebilir veya iki şirketin salt okunur grup raporunu inceleyebilir.">
 

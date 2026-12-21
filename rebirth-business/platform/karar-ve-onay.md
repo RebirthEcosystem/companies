@@ -15,6 +15,7 @@ Bir teklifin alıcısını ve tutarını son kez kontrol edip **Gönder** dediğ
 - **Talep sahibi korunur.** Ajan Ayşe adına talep açtığında talep sahibi Ayşe’dir. Bağımsız onay gerekiyorsa Ayşe bu kararı kendisi veya başka bir ajan üzerinden veremez.
 - **İnsan onayını yetkili kişi verir.** Ajan kendi önerisini onaylayamaz. Başka bir ajan kanıtları denetleyebilir ama zorunlu insan onayını veremez. Birden çok bağımsız onay gerekiyorsa her adım için ayrı yetkili gerekir.
 - **Önceden verilen yetki sınırlarıyla geçerlidir.** [Akşam faturalaması](../urunler/erp.md#ajan) gibi işlerde kapsam, yetki ve koşullar yürütme anında doğrulanır. Başka onay gerekmiyorsa işlem doğrudan tamamlanır. Kayıtta hangi kuralın uygulandığını görürsünüz.
+- **Kâhya önerir, yetkili ajan uygulayabilir.** [Kâhyanın önerisini](rebirth-ai.md#roller) yetkilendirilmiş bir ajan uygulayabilir. Bu, yukarıdaki sınırları gevşetmez: ajan kendi önerisini onaylayamaz; kâhya önerisini uygulayan ajan da önceden tanımlı yetki ve onay sınırı içinde kalır; zorunlu insan onayını hiçbir ajan veremez; talep sahibi kendi talebine bağımsız onay veremez.
 
 ## Tek bir teklifte beş soru
 
@@ -41,6 +42,8 @@ Prova sırasında stok ayrılmaz, belge numarası tüketilmez ve dışarıya ile
 Onay anında toplamlar yeniden hesaplanır. İşlemden hemen önce yetki, kapsam ve kanıt tekrar kontrol edilir. Fiyat, alıcı, hesap, ek veya kaynak kayıt değiştiyse **Kanıtı yenile** ile farkı inceler, etkilenen seçimi yeniden onaylarsınız. Kapsam değiştiğinde eski toplamla işlem yapılmaz.
 
 ## Hız ile kontrolü birlikte koruyun
+
+**Karar kartı tektir.** Aynı karar kartı [İşlerim](islerim.md)’de ve kaynak kayıtta görünür; ikisinden de karar verilir. Bildirim ve Home karar vermez, sizi karar kartına götürür.
 
 Düşük riskli, geri alınabilir ve ek onay gerektirmeyen işlemlerde doğrudan **Geri al** sunulur. Dış gönderimde veya geri dönüşsüz bir işlemde **Ctrl + Enter** son kontrolü açar. İşlem geri alınamıyorsa olası telafi yolu önceden görünür. Süre dolması onay sayılmaz.
 

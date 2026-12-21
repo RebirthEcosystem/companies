@@ -10,11 +10,11 @@ Ece, satış ekibinin Deniz Otelcilik için istediği %8 iskontoyu [Home](../uru
 
 <img src="gorseller/islerim-gun.svg" width="800" alt="Ece’nin gününde iskonto kararı, proje görevi ve beklediği fiyat araştırması ayrı gruplarda.">
 
-**Bugün** yaklaşan teslimleri, **Gecikenler** süresi geçenleri gösterir. Karar bekleyen işleri **Onaylar** bölümünde bulursunuz. **İnceleme** bölümünde eksik bilgileri veya sonucu belirsiz işlemleri ele alırsınız. Vekâleten üstlendiğiniz işlerde kimin adına hareket ettiğinizi görürsünüz. Sonuçlanan işler tamamlananlar arasına geçer.
+İşlerim üç sekmeden oluşur: **Onayımda**, **Bana atanan** ve **Beklediklerim**. Her sekme **Bugün** ve **Gecikenler** sırasıyla listelenir. Eksik bilgiler ve sonucu belirsiz işlemler **Bana atanan** sekmesinde inceleme görevi olarak görünür. Karar kartı İşlerim’de ve kaynak kayıtta aynıdır; ikisinden de karar verirsiniz. Vekâleten üstlendiğiniz işlerde kimin adına hareket ettiğinizi görürsünüz. Sonuçlanan işler tamamlananlar arasına geçer.
 
 [LMS](../urunler/lms.md#saha) üzerinden atanan zorunlu ve süreli eğitimler burada sistem görevi olarak görünür. İsteğe bağlı dersleri öğrenme alanında bulursunuz. Zorunlu eğitimin süresi dolduğunda yöneticiye ayrıca inceleme görevi açılır.
 
-## Başkasından beklediklerim
+## Beklediklerim
 
 Satın alma ekibinden fiyat araştırması istediniz. İşi kimin üstlendiğini, teslim tarihini ve son durumunu yetkiniz ölçüsünde izlersiniz. Bir incelemeyi ajana devrettiğinizde de nerede kaldığını görebilirsiniz. Ajanın sizin adınıza açtığı talep de burada görünür. [Bağımsız onay](karar-ve-onay.md#teyit) gerekiyorsa bu talep kendi onay listenize düşmez. Talebi başlatmış olmanız onaycının özel gerekçelerini veya akışın bütün adımlarını açmaz.
 
@@ -32,6 +32,24 @@ Kritik bir uyarı ancak sizden işlem isteniyorsa görevle ilişkilendirilir. Ha
 [Dosya Talep Odası’na](../urunler/ai-drive.md#dosya-talep-odası) gelen çizimin güvenlik taraması tamamlandığında size atanan incelemeyi buradan açarsınız. Yükleme bildirimi okunsa bile belge kabul edilmiş sayılmaz. Aynı belge için Drive ve İşlerim tek inceleme kaydını gösterir.
 
 ## Görev nerede saklanır?
+
+| Görev | Üreten | Kaynak kayıt | Ne zaman kapanır? |
+|---|---|---|---|
+| Onay | Otomasyon hizmeti | Teklif, sipariş, talep | Karar verilince |
+| İnceleme (belirsiz ödeme, belirsiz e-belge, eksik bilgi) | Otomasyon hizmeti | Ödeme, belge, kayıt | Sonuç doğrulanınca |
+| Devir | Yönetim Merkezi | Ayrılan kişinin işleri | Devralan atanınca |
+| Ekip ve proje görevi | [WORK](../urunler/work.md) | WORK görevi | İnsan tamamlayınca |
+| Zorunlu eğitim | [LMS](../urunler/lms.md#saha) | Eğitim ataması | Eğitim tamamlanınca |
+| Destek talebi ataması | [Destek Masası](../urunler/destek-masasi.md) | Destek talebi | Talep çözülünce |
+| Servis ziyareti | [Servis Yönetimi](../urunler/servis-yonetimi.md) | Servis iş emri | Ziyaret kapanınca |
+| Lojistik istisnası | [Lojistik](../urunler/lojistik.md) | Gönderi | İstisna çözülünce |
+| Veri talebi | [Kişi ve Kuruluş](kisi-ve-kurulus.md#veri-talebi) | Talep kaydı | Şirketteki adım bitince |
+
+Kaynak kayıt kapanınca ondan türeyen sistem görevi kendiliğinden **Kaynakta tamamlandı** olarak kapanır. Kaynak yeniden açılırsa görev yeniden açılır ve önceki sorumluya döner. WORK görevlerinde tamamlanma aday olarak işaretlenir, görevi insan kapatır.
+
+AI Mail’deki kişisel takipler ve Söz Defteri İşlerim’de görünmez; yalnız bir WORK görevine bağlanırsa görünür. Destek Masası’nın **Bana atanan talepler** listesi İşlerim’in alan görünümüdür; teknisyen ve öğrenen listeleri de öyledir.
+
+Dış katılımcılar (bayi onaycısı, dış öğrenen, mimar, yetkili servis teknisyeni) atamalarını ve kararlarını kendi portalında görür. Aynı karar kartı kuralları geçerlidir. İşlerim kurum içidir.
 
 [Otomasyon hizmeti](hizmetler.md) sistemin oluşturduğu onay, inceleme ve devir görevlerini, [WORK](../urunler/work.md) ekip ve proje görevlerini yönetir. İşlerim kaynak kaydın kimliğini kullanır, ikinci bir görev oluşturmaz. Örneğin Ece, [menteşe testi](../urunler/work.md#islerim) ile ERP iskonto talebini yan yana görür. Testi buradan tamamladığında WORK’teki görev güncellenir. Bildirimi okumak işi tamamlamaz. Bir karar verdiğinizde kaynak hizmet güncel yetkiyi ve işin hâlâ size atanmış olduğunu kontrol eder. Başka bir yetkili işlemi bitirdiyse mevcut sonucu görürsünüz.
 

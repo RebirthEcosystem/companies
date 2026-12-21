@@ -8,7 +8,7 @@ Rebirth AI Mail, kişisel ve kurumsal posta kutularınızı bir araya getirir. S
 
 ## Sabah ilk bakış
 
-**Komuta Merkezi** son 24 saati özetler. Gece 347 ileti gelmiş. Bir tedarikçi teslim tarihini değiştirmiş, önemli bir müşteri teklif bekliyor ve bir hesabınızda yeni bir giriş bildirimi var. Önce kararınızı bekleyen sekiz konuyu açarsınız. Her satırdan o kararın dayandığı yazışmaya dönersiniz.
+**Posta özeti** son 24 saati özetler. Gece 347 ileti gelmiş. Bir tedarikçi teslim tarihini değiştirmiş, önemli bir müşteri teklif bekliyor ve bir hesabınızda yeni bir giriş bildirimi var. Önce kararınızı bekleyen sekiz konuyu açarsınız. Her satırdan o kararın dayandığı yazışmaya dönersiniz.
 
 <img src="gorseller/mail-sabah.svg" width="800" alt="Temsili sabah brifinginde 347 yeni ileti, 128 devredilen işlem ve sekiz insan kararı. Öncelikli üç konu ve tarama kapsamı.">
 
@@ -38,7 +38,7 @@ Murat İnşaat “25 Aralık’ta 125.000 TL ödeyeceğiz” yazdı. **Karar Mas
 
 <img src="gorseller/mail-takip.svg" width="800" alt="Ödeme sözü içeren ileti arşive taşınıyor. Kaynağına bağlı takip açık kalıyor ve ödeme ayrıca doğrulanıyor.">
 
-**Taahhüt Defteri** iki yönü de izler. Karşı taraf size ne söz verdi? Siz kime ne yapmayı taahhüt ettiniz?
+**Söz Defteri** iki yönü de izler. Karşı taraf size ne söz verdi? Siz kime ne yapmayı taahhüt ettiniz?
 
 | Söz | Dayanak | Sonraki adım |
 |---|---|---|
@@ -73,9 +73,9 @@ Bir iş uygulaması bağlamadan da iletiye takip açabilirsiniz. Kaynak yazışm
 
 ### Banka bilgisi değiştiğinde
 
-Tanıdığınız tedarikçiden “Yeni IBAN’a ödeme yapın” iletisi gelse bile AI Mail banka kaydını değiştirmez ve ödeme talimatı başlatmaz. **Güvenlik Merkezi** iletiyi işaretler. [Bildirim Merkezi](bildirim.md) yetkili kişiye inceleme isteğini ulaştırır. Sorumlu kişi bilgiyi önceden doğrulanmış ayrı bir kanaldan kontrol eder. Gerekli işlem varsa ilgili uygulamanın kendi yetki ve onay adımlarını izler. Banka hesabı [ERP cari kartında korumalı alandır](erp.md#08--bayi-ödeme-yaptığını-söylüyor-para-geldi-mi); değişiklik orada bağımsız onay ve ayrı kanaldan teyit ister.
+Tanıdığınız tedarikçiden “Yeni IBAN’a ödeme yapın” iletisi gelse bile AI Mail banka kaydını değiştirmez ve ödeme talimatı başlatmaz. **Posta güvenliği** iletiyi işaretler. [Bildirim Merkezi](bildirim.md) yetkili kişiye inceleme isteğini ulaştırır. Sorumlu kişi bilgiyi önceden doğrulanmış ayrı bir kanaldan kontrol eder. Gerekli işlem varsa ilgili uygulamanın kendi yetki ve onay adımlarını izler. Banka hesabı [ERP cari kartında korumalı alandır](erp.md#08--bayi-ödeme-yaptığını-söylüyor-para-geldi-mi); değişiklik orada bağımsız onay ve ayrı kanaldan teyit ister.
 
-<img src="gorseller/mail-banka.svg" width="800" alt="Banka değişikliği iletisi Güvenlik Merkezi’nde incelemeye ayrılıyor. IBAN kaydı aynı kaldı ve ödeme başlatılmadı.">
+<img src="gorseller/mail-banka.svg" width="800" alt="Banka değişikliği iletisi Posta güvenliğinde incelemeye ayrılıyor. IBAN kaydı aynı kaldı ve ödeme başlatılmadı.">
 
 ## Kimden yanıt bekliyorum, kim benden bekliyor?
 
@@ -109,7 +109,7 @@ Yıllar önce aldığınız bir yazılımın yenileme bildirimi geldiğinde **Di
 
 Bir e-posta adresini kapatmadan önce ona bağlı olabilecek üyelikleri kontrol edin. **Bültenden çıkmak ücretli hizmeti iptal etmez.** Doğrulanabilen bülten çıkışlarını önizler ve açıkça onaylarsınız. Ücretli üyeliğin yenilenmesini ayrıca izlersiniz.
 
-**Güvenlik Merkezi** yeni giriş, parola sıfırlama ve şüpheli etkinlik iletilerini incelemeye sunar. Bir uyarı tek başına hesabın ele geçirildiğini kanıtlamaz. Parolalarınızı [AI Identity](ai-identity.md) kasasında tutabilirsiniz. Posta bağlantısının erişim belirtecini [Gizli Anahtarlar](../platform/gizli-anahtarlar.md) korur. Kutuyu bağlamak kasanızı açmaz.
+**Posta güvenliği** yeni giriş, parola sıfırlama ve şüpheli etkinlik iletilerini incelemeye sunar. Bir uyarı tek başına hesabın ele geçirildiğini kanıtlamaz. Parolalarınızı [AI Identity](ai-identity.md) kasasında tutabilirsiniz. Posta bağlantısının erişim belirtecini [Gizli Anahtarlar](../platform/gizli-anahtarlar.md) korur. Kutuyu bağlamak kasanızı açmaz.
 
 ## Bana Sor ve akıllı temizlik
 
@@ -153,7 +153,7 @@ Murat İnşaat’a gönderilecek 125.000 TL’lik hatırlatmayı onayladınız. 
 
 <img src="gorseller/mail-onay-degisikligi.svg" width="720" alt="Kısmi ödeme sonrası bakiye 125.000 TL’den 100.000 TL’ye indi. Güncel ileti yeniden onay bekliyor.">
 
-Gönderen hesap, yetki, alıcı, içerik, ek ve dayanak işlem anında yeniden kontrol edilir. Operasyon Merkezi’nde onayı, gönderim girişimini, sağlayıcı kabulünü ve varsa teslim kanıtını ayrı görürsünüz. Sonuç belirsizse önce mevcut gönderim araştırılır. [Tekrar politikası](../platform/olay-ve-isleme-altyapisi.md) ileti türüne göre uygulanır. Gönderilmiş bir e-postanın geri çağrılması garanti edilmez.
+Gönderen hesap, yetki, alıcı, içerik, ek ve dayanak işlem anında yeniden kontrol edilir. Gönderim takibinde onayı, gönderim girişimini, sağlayıcı kabulünü ve varsa teslim kanıtını ayrı görürsünüz. Sonuç belirsizse önce mevcut gönderim araştırılır. [Tekrar politikası](../platform/olay-ve-isleme-altyapisi.md) ileti türüne göre uygulanır. Gönderilmiş bir e-postanın geri çağrılması garanti edilmez.
 
 ### Kurumsal gönderimde hangi hesap kullanılır?
 

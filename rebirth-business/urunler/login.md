@@ -8,7 +8,7 @@ Rebirth Login, web’de, masaüstünde ve mobilde Rebirth uygulamalarına ortak 
 
 ## Bir bildirime dokunun, ilgili teklif açılsın
 
-Deniz, Antalya şubesinde hazırladığı T-826 numaralı teklif için iskonto istiyor. Ece, [Bildirim Merkezi](bildirim.md) üzerinden gelen isteğe dokunuyor. Bağlantı hangi şirketteki hangi teklife gidileceğini belirtiyor. Ece’nin oturumu geçerli ve Mobilya A.Ş.’nin Antalya şubesinde iskonto onaylama yetkisi var. [ERP](erp.md) doğrudan teklifi açıyor.
+Deniz, Antalya şubesinde hazırladığı T-826 numaralı teklif için iskonto istiyor. Ece, [Bildirim Merkezi](bildirim.md) üzerinden gelen isteğe dokunuyor. Bağlantı hangi şirketteki hangi teklife gidileceğini belirtiyor. Ece’nin oturumu geçerli ve Mobilya A.Ş.’nin Antalya şubesinde iskonto onaylama yetkisi var. [ERP](erp.md) doğrudan teklifi ve üzerindeki karar kartını açıyor.
 
 <img src="gorseller/login-teklif.svg" width="720" alt="Ece’nin oturumu, Antalya şubesi ve iskonto onay yetkisi kontrol edildikten sonra T-826 teklifi incelemeye açılıyor.">
 

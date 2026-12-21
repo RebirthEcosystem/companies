@@ -18,6 +18,45 @@
 
 ERP’de yapay zekâdan yararlanmak için Meridian satın almanız gerekmez. Meridian’da kendi sayfalarınızla çalışırken ticari kayıtlara erişiminizi şirketinizin hakları ve kişisel yetkileriniz belirler. Bir uygulamaya erişmek, başka bir uygulamanın içeriğini kendiliğinden açmaz.
 
+<a id="roller"></a>
+
+## Yapay zekâ rolleri
+
+| Rol | Ne yapar? | Örnekler |
+|---|---|---|
+| [AI Asistan](ai-asistan.md) | Etkileşim, açıklama ve yönlendirme. Sorunuzu yanıtlar, kanıta götürür, işlem önizlemesini açar. | Açık faturada “Bu hesap neden açık?” |
+| Kâhyalar | Alan uzmanlığı, analiz ve öneri. | [Dosya Kâhyası](../urunler/ai-drive.md#yardım), [Rehber Kâhyası](../urunler/ai-contacts.md), [Ticaret Kâhyası](../urunler/orbit.md#ticaret-kâhyası), [Geçiş Asistanı](../urunler/veri-entegrasyon-studyosu.md#rebirth-geçiş-asistanı) |
+| Yapay zekâ ajanları | Yetkilendirilmiş hedef ve işlemleri yürütür. | [ERP akşam faturalaması](../urunler/erp.md#ajan), tahsilat ajanı |
+| [Otomasyon](hizmetler.md) | Tanımlı kuralları uygular. | Onay yönlendirme, hatırlatma |
+| [Meridian](../urunler/meridian.md) | Bağlam, değerlendirme, karar ve sonuç takibi. | Karar sayfası, toplantıdan göreve |
+
+Kaydın tek sahibi olan uygulama ve yetkili kişi karar verir. İki kâhya aynı kayda farklı öneri getirirse ikisi de öneri olarak kalır. Kâhyanın önerisini yetkilendirilmiş bir ajan uygulayabilir. **Bu, mevcut sınırları gevşetmez:** ajan kendi önerisini onaylayamaz; kâhya önerisini uygulayan ajan da önceden tanımlı yetki ve onay sınırı içinde kalır; zorunlu insan onayını hiçbir ajan veremez; talep sahibi kendi talebine bağımsız onay veremez.
+
+<a id="ozerklik"></a>
+
+### Özerklik nasıl değerlendirilir?
+
+Bir ajanın neyi kendi başına yapabileceği üç ayrı ölçüye bağlıdır: **yetki** (verilen izinler), **kazanılmış güven** (o görev türündeki geçmiş başarısı) ve **sürüm yeterliliği** (çalışan model ve ajan sürümünün doğrulanmış olması). Özerklik görev türü, şirket, yetki kapsamı ve çalışan sürüm birlikte değerlendirilerek uygulanır.
+
+Model veya ajan sürümü değişince geçmiş güven korunur. Yeni sürüm ilgili görev türü için doğrulamadan geçene kadar o görev türündeki özerk çalışma sınırlanır; diğer görev türleri etkilenmez. Doğrulama başarısız olursa önceki doğrulanmış sürüme dönülebilir.
+
+Her ajan işleminde dayandığı kayıtlar, uygulanan kural ve model sürümü [İşlem Zinciri](denetim.md)’ne yazılır. İşlemin neden yapıldığı sonradan açıklanabilir.
+
+<a id="profil"></a>
+
+### Bağlantı profili ve iş türü
+
+Bağlı profilde kurumun izin verdiği modeller kullanılır. Kısıtlı ve kapalı ağda yalnız yerel model kullanılır; dış modele istek gitmez. Yerel model yoksa asistan görünmez.
+
+| İş türü | Model gerekir mi? | Kredi tüketir mi? | Model veya kredi yoksa |
+|---|---|---|---|
+| Kural (akşam faturalaması, onay yönlendirme) | Hayır | Hayır | Sürer |
+| Tahmin (CRM kazanma olasılığı) | Evet | Evet | Tahmin gösterilmez, kayıt sürer |
+| Taslak (hatırlatma metni, ürün açıklaması) | Evet | Evet | Taslak elle yazılır |
+| Ajan görevi (tahsilat önerisi, Ticaret Kâhyası taraması) | Evet | Evet | Yeni görev başlamaz; yarım kalan iş incelemeye düşer |
+
+Müşterinin kendi yerel modelinin nasıl ölçüleceği [sözleşmede](lisans-sistemi.md#hizmet-kimligi) belirlenir.
+
 ## Okumak, önermek ve uygulamak
 
 [Ajan yetkileri](../urunler/yonetim.md) hangi şirket ve kaynaklarda neler yapılabileceğini belirler. Ajanın özerklik düzeyi izinlerini genişletmez. Bir çalışanın adına yürüyen iş ile kurumsal hizmet kimliği adına çalışan iş [İşlem Zinciri’nde](denetim.md) ayırt edilir.
