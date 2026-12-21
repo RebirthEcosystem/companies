@@ -6,6 +6,8 @@
 
 Rebirth ERP, işletmenizin satıştan tahsilata ve satın almadan ödemeye uzanan işlerini aynı ticari kayıtlar üzerinden yürütmenizi sağlar. Bir bayi siparişinin ne kadarını teslim ettiğinizi, hangi satırları faturaladığınızı ve hangi alacakların açık kaldığını aynı işlemden izlersiniz. Ürün, fiyat, cari hesap, stok ve finans bilgilerine ihtiyaç duyduğunuz yerde ulaşır, genel muhasebe ve elektronik belge süreçlerini bu kayıtlarla birlikte yönetirsiniz.
 
+**Ortak ticari çekirdek ve edisyonlar.** Her kurumsal Rebirth kurulumunda [sistem çekirdeği](../platform/cekirdek.md) kimliği, şirket bağlamını ve işlem yetkisini doğrular. ERP’nin ticari çekirdeği cari hesap, ürün, stok ve fiyatı yönetir. CMS’te açtığınız ürün kartını satış ekibi yeniden oluşturmaz. [ERP edisyonunuz](../platform/lisans-sistemi.md) hangi işlemleri hangi kapasiteyle kullanabileceğinizi belirler. İşiniz büyüdükçe mevcut kayıtlarınızla devam eder, yeni yetenekleri aynı kurulumda açarsınız.
+
 *Mobilya A.Ş. ve M2 sandalye üzerinden anlatılan işlemler, tarihler ve tutarlar örnektir.*
 
 ## 01 · İşletmemin tamamını nasıl izlerim?

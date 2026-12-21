@@ -1,8 +1,10 @@
 # CRM
 
-20 Aralık 2026 · Bağımlılık kararı açık
+21 Aralık 2026 · Rebirth iş uygulaması
 
-Satış ekibinin müşteri adaylarıyla ve müşterilerle birebir ilişkisini (aday, fırsat, görüşme, teklif, satış hunisi) yönetir.
+CRM, Rebirth ortamında teklif sürecini izler. Teklif belgesi ve cari hesap [ERP’nin](erp.md) ticari çekirdeğinde yönetilir.
+
+Satış ekibinin müşteri adaylarıyla ve müşterilerle birebir ilişkisini (aday, fırsat, görüşme, teklif süreci, satış hunisi) yönetir.
 
 ## Kullanım fikri
 

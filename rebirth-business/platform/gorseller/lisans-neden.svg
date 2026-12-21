@@ -1,31 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="418" viewBox="0 0 760 418" font-family="Arial,sans-serif" role="img"><title>Neden işlem yapamıyorum? · Lisans Denetimi  /  Örnek</title>
-<rect x="0" y="0" width="760" height="418" rx="20" fill="#1b1c22"/>
-<rect x="24" y="22" width="34" height="30" rx="9" fill="#233f3d"/>
-<text x="41" y="43" font-size="15" fill="#74e2c0" font-weight="700" text-anchor="middle">01</text>
-<text x="72" y="44" font-size="22" fill="#f7f8fc" font-weight="700" text-anchor="start">Neden işlem yapamıyorum?</text>
-<text x="734" y="42" font-size="15" fill="#babfce" font-weight="400" text-anchor="end">Lisans Denetimi  /  Örnek</text>
-<rect x="24" y="77" width="712" height="88" rx="13" fill="#282a32"/>
-<text x="44" y="111" font-size="17" fill="#f7f8fc" font-weight="700" text-anchor="start">ERP kullanıcı kapasitesi</text>
-<text x="714" y="111" font-size="20" fill="#ffd087" font-weight="700" text-anchor="end">10 / 10</text>
-<rect x="44" y="127" width="62" height="14" rx="4" fill="#ffd087"/>
-<rect x="111" y="127" width="62" height="14" rx="4" fill="#ffd087"/>
-<rect x="178" y="127" width="62" height="14" rx="4" fill="#ffd087"/>
-<rect x="245" y="127" width="62" height="14" rx="4" fill="#ffd087"/>
-<rect x="312" y="127" width="62" height="14" rx="4" fill="#ffd087"/>
-<rect x="379" y="127" width="62" height="14" rx="4" fill="#ffd087"/>
-<rect x="446" y="127" width="62" height="14" rx="4" fill="#ffd087"/>
-<rect x="513" y="127" width="62" height="14" rx="4" fill="#ffd087"/>
-<rect x="580" y="127" width="62" height="14" rx="4" fill="#ffd087"/>
-<rect x="647" y="127" width="62" height="14" rx="4" fill="#ffd087"/>
-<rect x="24" y="181" width="712" height="48" rx="13" fill="#282a32"/>
-<text x="43" y="211" font-size="17" fill="#f7f8fc" font-weight="700" text-anchor="start">Kapasite dolu</text>
-<text x="710" y="211" font-size="16" fill="#95c1ff" font-weight="700" text-anchor="end">Atamaları incele veya ek hak edin</text>
-<rect x="24" y="237" width="712" height="48" rx="13" fill="#282a32"/>
-<text x="43" y="267" font-size="17" fill="#f7f8fc" font-weight="700" text-anchor="start">Uygulama atanmamış</text>
-<text x="710" y="267" font-size="16" fill="#95c1ff" font-weight="700" text-anchor="end">Yönetim Merkezi’nde atamayı incele</text>
-<rect x="24" y="293" width="712" height="48" rx="13" fill="#282a32"/>
-<text x="43" y="323" font-size="17" fill="#f7f8fc" font-weight="700" text-anchor="start">İşlem izni eksik</text>
-<text x="710" y="323" font-size="16" fill="#95c1ff" font-weight="700" text-anchor="end">Erişim Gezgini’nde nedeni gör</text>
-<path d="M25 360 L735 360" fill="none" stroke="#353944" stroke-width="2" stroke-linecap="round"/>
-<circle cx="36" cy="389" r="5" fill="#74e2c0"/>
-<text x="51" y="395" font-size="16" fill="#74e2c0" font-weight="700" text-anchor="start">Fatura kesinleştirme izni, ek kullanıcı hakkı alarak kazanılmaz.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="365" viewBox="0 0 880 365" font-family="Arial, sans-serif" role="img"><title>Faturayı neden kesinleştiremiyorum?</title>
+<rect x="0" y="0" width="880" height="365" rx="18" fill="#edf3f8"/>
+<rect x="0" y="0" width="880" height="66" rx="16" fill="#12314c"/>
+<text x="24" y="42" fill="white" font-size="23" font-weight="700" text-anchor="start">Faturayı neden kesinleştiremiyorum?</text>
+<text x="852" y="40" fill="#70e1ce" font-size="18" font-weight="700" text-anchor="end">Rebirth</text>
+<rect x="18" y="82" width="844" height="66" rx="12" fill="white"/>
+<text x="36" y="121" fill="#05665f" font-size="18" font-weight="700" text-anchor="start">Yetenek eksik</text>
+<text x="288" y="108" fill="#173550" font-size="17" font-weight="700" text-anchor="start">Lisans Merkezi</text>
+<text x="288" y="132" fill="#193651" font-size="16" font-weight="400" text-anchor="start">Kurumun paket kapsamını inceleyin.</text>
+<rect x="18" y="156" width="844" height="66" rx="12" fill="white"/>
+<text x="36" y="195" fill="#05665f" font-size="18" font-weight="700" text-anchor="start">Atama eksik</text>
+<text x="288" y="182" fill="#173550" font-size="17" font-weight="700" text-anchor="start">Yönetim Merkezi</text>
+<text x="288" y="206" fill="#193651" font-size="16" font-weight="400" text-anchor="start">Kullanıcıya uygulamayı atayın.</text>
+<rect x="18" y="230" width="844" height="66" rx="12" fill="white"/>
+<text x="36" y="269" fill="#05665f" font-size="18" font-weight="700" text-anchor="start">İzin eksik</text>
+<text x="288" y="256" fill="#173550" font-size="17" font-weight="700" text-anchor="start">Şirket yöneticisi</text>
+<text x="288" y="280" fill="#193651" font-size="16" font-weight="400" text-anchor="start">Rolü ve şirket kapsamını kontrol edin.</text>
+<text x="24" y="341" fill="#193651" font-size="16" font-weight="400" text-anchor="start">Görebildiğiniz tüm eksikler birlikte gösterilir. Ek kullanıcı hakkı işlem izni vermez.</text>
+</svg>

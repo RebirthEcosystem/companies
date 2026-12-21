@@ -9,7 +9,7 @@ Rebirth, bireylerin ve işletmelerin dijital yaşamlarını, iletişimlerini ve 
 
 [Haritayı büyüt](platform/ekosistem.svg) · [Ürün haritası](#ürün-haritası) · [Çalışma modeli](#rebirth-nasıl-çalışır) · [Güncel durum](#aralık-2026-görünümü)
 
-**Harita ürün vizyonunu gösterir.** Üstte kullanıcıların seçtiği uygulamalar, altta bunların paylaştığı hizmetler ve haklar var. [Rebirth Meridian](urunler/meridian.md) [Rebirth AI](platform/rebirth-ai.md) hizmetlerini kullanan bağımsız bir çalışma alanıdır. Kişisel ve kurumsal hafızanı oluşturur, sayfalarını iş kayıtlarına bağlar ve ajanlarla birlikte karar alırsın.
+**Harita ürün vizyonunu gösterir.** Üstte kullanıcıların seçtiği uygulamalar, altta bunların paylaştığı hizmetler ve haklar var. [Rebirth Meridian](urunler/meridian.md) [Rebirth AI](platform/rebirth-ai.md) hizmetlerini kullanan Rebirth içindeki çalışma alanıdır. Kişisel ve kurumsal hafızanızı oluşturur, sayfalarınızı iş kayıtlarına bağlar ve ajanlarla birlikte karar alırsınız.
 
 Bir kişi [AI Mail](urunler/ai-mail.md) ve [AI Contacts](urunler/ai-contacts.md) ile başlayabilir. İş kurduğunda web sitesini [Rebirth CMS](urunler/cms.md) ile açar, satışlarını ERP’ye taşır ve bayi ağı büyüdüğünde B2B’yi ekler. Bir işletme doğrudan Destek Masası ile de başlayabilir. KontrolSoft Yazılım A.Ş. bu farklı giriş noktalarını aynı çalışma ortamında buluşturuyor.
 
@@ -17,12 +17,12 @@ Bir kişi [AI Mail](urunler/ai-mail.md) ve [AI Contacts](urunler/ai-contacts.md)
 
 | Katman | Kullanıcının sorusu | Aç |
 |---|---|---|
-| [Çatı](platform/cati.md) | Hizmetleri kim yönetir? | [Merkez Paneli](platform/merkez-paneli.md) · KontrolSoft Lisans Sistemi · [Rebirth Status](platform/status.md) |
+| [Çatı](platform/cati.md) | Hizmetleri kim yönetir? | [Merkez Paneli](platform/merkez-paneli.md) · [KontrolSoft Lisans Sistemi](platform/lisans-sistemi.md) · [Rebirth Status](platform/status.md) |
 | [1 · Çekirdek](platform/cekirdek.md) | Kim, hangi kapsamda işlem yapabilir? | [Rebirth Hesabı](urunler/hesap.md) · [Login](urunler/login.md) · [Üyelik ve yetki](urunler/yonetim.md) · [Şirket Yapısı ve Çalışma Bağlamı](platform/sirket-yapisi-ve-calisma-baglami.md) · [Olay ve İşleme Altyapısı](platform/olay-ve-isleme-altyapisi.md) · [Gizli Anahtarlar](platform/gizli-anahtarlar.md) · [Sistem Sağlığı](platform/sistem-sagligi.md) |
 | [2 · Hizmetler](platform/hizmetler.md) | Uygulamalar neyi paylaşır? | [Kişi ve Kuruluş](platform/kisi-ve-kurulus.md) · [Bildirim](urunler/bildirim.md) · [İletişim](urunler/iletisim.md) · [Otomasyon](urunler/otomasyon.md) · [Rebirth Drive Hizmeti](platform/hizmetler.md#belge-nasıl-hazırlanır-ve-saklanır) · [Çıktı Merkezi](urunler/cikti.md) · [Entegrasyon](urunler/entegrasyon.md) · [Veri Entegrasyon Stüdyosu](urunler/veri-entegrasyon-studyosu.md) |
 | [3 · Deneyim](platform/deneyim.md) | Nereye giderim, ne ekleyebilirim? | [Home](urunler/home.md) · [Hub](urunler/hub.md) · [Store](urunler/store.md) · [Tezgâh](platform/tezgah.md) · [Yönetim Merkezi](urunler/yonetim.md) · [Bağlantılarım](urunler/baglantilarim.md) · [İşlerim](platform/islerim.md) · [Karar ve onay](platform/karar-ve-onay.md) · [AI Asistan](platform/ai-asistan.md) · [Tasarım sistemi](platform/tasarim-sistemi.md) · [Uygulama yaşam döngüsü](platform/uygulama-yasam-dongusu.md) |
 | [SDK / API](platform/platform-sdk-api.md) | Uygulamalar nasıl bağlanır? | Katmanlar arası geliştirici altyapısı |
-| 4a · Temel uygulamalar | Kendi başıma nasıl başlarım? | [Rebirth AI Identity](urunler/ai-identity.md) · [Rebirth AI Mail](urunler/ai-mail.md) · [Rebirth AI Contacts](urunler/ai-contacts.md) · [Rebirth AI Drive](urunler/ai-drive.md) |
+| 4a · Temel uygulamalar | Günlük işlerimi nerede yürütürüm? | [Rebirth AI Identity](urunler/ai-identity.md) · [Rebirth AI Mail](urunler/ai-mail.md) · [Rebirth AI Contacts](urunler/ai-contacts.md) · [Rebirth AI Drive](urunler/ai-drive.md) |
 | 4b · İş uygulamaları | İşimi nerede yönetirim? | [ERP](urunler/erp.md) · [Destek Masası](urunler/destek-masasi.md) · [CMS](urunler/cms.md) · [Rebirth Orbit](urunler/orbit.md) · [Meridian](urunler/meridian.md) |
 
 **Hesap, kimlik ve lisans farklı soruları yanıtlar.** Rebirth Hesabı kişiyi tanımlar. Rebirth Login kimliği doğrular ve oturumu açar. AI Identity ile parolalarınızı ve dijital kimliklerinizi yönetirsiniz. Oturum açmak veya hesabınızı kurtarmak kişisel kasanızın kilidini açmaz. Çatı kurumun edindiği hakları, şirket içindeki roller ise kişinin hangi işlemleri yapabileceğini belirler.
@@ -44,12 +44,16 @@ Bayi “Ödemeyi teslimattan sonra yapacağım” yazdı. [AI Mail](urunler/ai-m
 
 ## Uygulamaların birbirine bağı
 
-- ERP lisansı gerektirmeyen uygulamalar — [Destek Masası](urunler/destek-masasi.md) · [CMS](urunler/cms.md) · [Rebirth Orbit](urunler/orbit.md) · [Meridian](urunler/meridian.md)
-- ERP’nin ticari temeli üzerinde — [MRP / Üretim](urunler/mrp.md) · [POS](urunler/pos.md) · [B2B](urunler/b2b.md) · [B2C / E-Ticaret](urunler/e-ticaret.md) · [Lojistik](urunler/lojistik.md) · [Pazarlama ve Sadakat](urunler/pazarlama-sadakat.md)
-- ERP bağımlılığı henüz kararlaştırılmadı — [WORK](urunler/work.md) · [CRM](urunler/crm.md) · [HR](urunler/hr.md) · [LMS](urunler/lms.md)
-- Ertelenmiş veya uzun vadeli — [Servis Yönetimi](urunler/servis-yonetimi.md) · [C2C Pazaryeri](urunler/c2c.md)
+**Kurumsal Rebirth ortamı olmadan** [AI Identity](urunler/ai-identity.md), [AI Mail](urunler/ai-mail.md) ve [AI Contacts](urunler/ai-contacts.md) ile başlayabilirsiniz. [AI Drive](urunler/ai-drive.md) ekosistemin dosya uygulamasıdır. Diğer uygulamalar ortak Rebirth ortamında çalışır.
 
-Kendi arayüzü olması, ayrı lisanslanması ve başka uygulama olmadan çalışması üç farklı karardır. Bulutta ve müşteri düğümünde sunulacak yetenekler de farklılaşabilir.
+**Her kurumsal kurulumda** sistem çekirdeği kimliği, şirketi ve yetkiyi doğrular. ERP’nin ticari çekirdeği cari hesap, ürün, stok ve fiyat için ortak kayıtları ve iş kurallarını sağlar. Edisyonlar ve ürün paketleri kullanabileceğiniz işlemleri belirler. Bir paketi ayrı edinebilir, ilgili uygulamayı kendi ekranından açabilirsiniz.
+
+- [Destek Masası](urunler/destek-masasi.md) ve [CMS](urunler/cms.md) ihtiyaç duydukları çekirdek yetenekleriyle tekil paket olarak edinilebilir. Ayrıca ERP edisyonu satın almak gerekmez.
+- [Orbit](urunler/orbit.md), [Meridian](urunler/meridian.md), [WORK](urunler/work.md), [CRM](urunler/crm.md), [HR](urunler/hr.md) ve [LMS](urunler/lms.md) kendi işlerine odaklanır ve yetkileri ölçüsünde ortak kayıtları kullanır.
+- [MRP / Üretim](urunler/mrp.md), [POS](urunler/pos.md), [B2B](urunler/b2b.md), [B2C / E-Ticaret](urunler/e-ticaret.md), [Lojistik](urunler/lojistik.md) ve [Pazarlama ve Sadakat](urunler/pazarlama-sadakat.md) aynı ticari temel üzerinde çalışır.
+- [Servis Yönetimi](urunler/servis-yonetimi.md) ve [C2C Pazaryeri](urunler/c2c.md) uzun vadeli kapsamda ayrıca ele alınır.
+
+Mevcut ERP’nizi kullanmaya devam edebilirsiniz. [Entegrasyon Merkezi](urunler/entegrasyon.md) üzerinden gelen ticari veriler Rebirth modeline eşlenir. Örneğin fiyatın kaynağı harici ERP ise Orbit bu fiyatı Rebirth’ün ticari çekirdeğinden alır. Kaynaklar çelişirse yetkili kişi farkı inceler.
 
 ## Rebirth nasıl çalışır?
 
@@ -83,8 +87,9 @@ Müşterinin [Sistem Yönetim Paneli (Node Admin)](platform/node-admin.md) kendi
 | **Müşteri** | Rebirth'ü kullanan kurumun ticari kaydıdır. |
 | **Bayi** | Rebirth'ü satan ve müşteriye hizmet veren iş ortağının kaydıdır. |
 | **Sözleşme** | Müşteriyle yapılan ticari anlaşmanın süresini ve koşullarını tutar. |
-| **Paket** | Müşterinin satın aldığı uygulama, kullanıcı hakkı ve kapasite bileşimidir. |
-| **Lisans** | Müşterinin hangi uygulamayı ne kadar kullanabileceğini belirleyen, hakkın asıl kaynağıdır. |
+| **Paket** | Sürümü belirli ürün, yetenek, kapasite ve tüketim haklarını bir araya getirir. Özel destek seviyesi sözleşmede ayrı tutulur. |
+| **[Lisans Merkezi](platform/lisans-sistemi.md)** | Lisansın dayandığı hak hareketlerini ve kaynaklarını izler. |
+| **Tahsis** | Kurumun haklarını düğümlere dağıtır. Her düğüm kendi payını imzalı belgeyle alır. |
 | **Sürüm kanalı** | Müşteri düğümünün hangi sürüm akışından (ör. kararlı, erken) güncelleme alacağını belirler. |
 
 </details>
@@ -126,7 +131,7 @@ Müşterinin [Sistem Yönetim Paneli (Node Admin)](platform/node-admin.md) kendi
 | **[Satış ve Yayın Noktaları](platform/satis-ve-yayin-noktalari.md)** | Mağaza, site, portal ve pazaryeri mağazalarını şirket bazında tanımlar. ERP, CMS ve [Rebirth Orbit](urunler/orbit.md) aynı kaydı kullanır. |
 | **[Arama ve Referans](platform/arama-ve-referans.md)** | Yetkili kayıtları, belgeleri ve komutları bulur. İlişkiler Gezgini ile kayıttan kayda geçersiniz. |
 | **[Yerelleştirme](platform/yerellestirme.md)** | Ekran dili ve bölge tercihlerini, şirketin ülke paketini ve alıcının belge dilini ayrı yönetir. |
-| **[Rebirth AI · Ortak Yapay Zekâ Hizmetleri](platform/rebirth-ai.md)** | Model seçimini, izinli kaynakları, ajanları ve kullanım bütçelerini uygulamalara sunar. Rebirth AI Asistan ekran içinde çalışır. [Rebirth Meridian](urunler/meridian.md) bağımsız bir bilgi ve çalışma alanıdır. |
+| **[Rebirth AI · Ortak Yapay Zekâ Hizmetleri](platform/rebirth-ai.md)** | Model seçimini, izinli kaynakları, ajanları ve kullanım bütçelerini uygulamalara sunar. Rebirth AI Asistan ekran içinde çalışır. [Rebirth Meridian](urunler/meridian.md) Rebirth içinde bir bilgi ve çalışma alanıdır. |
 | **[Denetim](platform/denetim.md)** | İşlem Zinciri ile öneriyi, onayı, işlemi ve sonucu izlersiniz. Geçmişe yeni kayıt eklenir. Bütünlük kontrolü geçmişteki değişiklikleri tespit eder. |
 | **[Sistem Yönetimi Hizmeti](platform/hizmetler.md)** | Yedekleme, güncelleme ve bakımı yürütür. Yetkili ekip [müdahaleleri](platform/sistem-sagligi.md#kim-müdahale-eder) [Rebirth Sistem Yönetim Paneli (Node Admin)](platform/node-admin.md) üzerinden yönetir. |
 | **[Lisans Denetimi](platform/lisans-denetimi.md)** | İşlem anında ticari hakkı değerlendirir. Kullanıcı yetkisi ile lisans kapasitesini ayrı açıklar. |
@@ -186,10 +191,10 @@ Müşterinin [Sistem Yönetim Paneli (Node Admin)](platform/node-admin.md) kendi
 | Bileşen | Ne işe yarar? |
 |---|---|
 | **[Rebirth Destek Masası](urunler/destek-masasi.md)** | Müşteri, bayi ve çalışan taleplerini tek kutuda toplar. Her şirketin erişim sınırlarını koruyarak görüşmeleri, ekip atamalarını, hizmet sürelerini ve çözümü takip eder. Ortak ekip her talebi kendi şirketi adına yanıtlar. Hizmet süresinin dolması tek başına yeni talep açmaz. |
-| **[Rebirth CMS](urunler/cms.md)** | Markalarınızın çok dilli sitelerini, ürün vitrinlerini ve formlarını ERP olmadan yönetirsiniz. [Tasarım paketini](urunler/cms.md#tasarim) dilediğiniz tasarımcıya veya yapay zekâya verin. [Tasarımı yenilerken](urunler/cms.md#tasima) içeriklerinizi ve adreslerinizi koruyun. |
+| **[Rebirth CMS](urunler/cms.md)** | Markalarınızın çok dilli sitelerini, ürün vitrinlerini ve formlarını tekil CMS paketiyle yönetirsiniz. [Tasarım paketini](urunler/cms.md#tasarim) dilediğiniz tasarımcıya veya yapay zekâya verin. [Tasarımı yenilerken](urunler/cms.md#tasima) içeriklerinizi ve adreslerinizi koruyun. |
 | **[Rebirth ERP](urunler/erp.md)** | Satıştan tahsilata, satın almadan ödemeye kadar ürün, stok, cari hesap, finans, muhasebe ve e-belgeleri birlikte yönetirsiniz. [Tekliften tahsilata](urunler/erp.md#belge-akisi) her satırı izler, [kâr düşüşünden alış faturasına](urunler/erp.md#analiz) iner ve satın alma talebi hazırlarsınız. [Mali yıl değiştiğinde](urunler/erp.md#aralıkta-kesilen-fatura-ocakta-gelen-ödeme) ticari geçmiş korunur. |
 | **[Meridian](urunler/meridian.md)** | İlişkili sayfalarda belgeleri, yazışmaları ve kararları bir araya getirir. Uzman ajanlarla seçenekleri değerlendirirsiniz. |
-| **[Rebirth Orbit](urunler/orbit.md)** | Mağaza, site, bayi portalı ve pazaryerlerinde ürün sunumunu, yayını, stok ve fiyat eşitlemesini, siparişleri, iadeleri ve mutabakatı tek merkezden yönetir. Rebirth ERP, harici ERP veya onaylı dosyayla çalışır. |
+| **[Rebirth Orbit](urunler/orbit.md)** | Mağaza, site, bayi portalı ve pazaryerlerinde ürün sunumunu, yayını, stok ve fiyat eşitlemesini, siparişleri, iadeleri ve mutabakatı tek merkezden yönetir. Harici ERP ve dosya verileri de ortak ticari çekirdekten geçer. |
 | **[MRP / Üretim](urunler/mrp.md)** | Ürün ağacı, üretim planı ve iş emirleriyle üretimi yönetir. |
 | **[POS](urunler/pos.md)** | Mağaza ve perakende satış noktası uygulamasıdır. |
 | **[B2B](urunler/b2b.md)** | Bayi ve kurumsal müşterilerin sipariş verdiği portaldır (bayi satış). |
@@ -197,7 +202,7 @@ Müşterinin [Sistem Yönetim Paneli (Node Admin)](platform/node-admin.md) kendi
 | **[Lojistik](urunler/lojistik.md)** | Sevkiyat, kargo ve teslimat süreçlerini yönetir. |
 | **[Pazarlama ve Sadakat](urunler/pazarlama-sadakat.md)** | Pazarlama ekibinin kitlelere toplu ulaşmasını (segment, kampanya, dönüş ölçümü) ve satış hareketlerinden doğan sadakat puanını yönetir. |
 | **[WORK](urunler/work.md)** | Ekiplerin iş, görev ve proje yönetimidir. |
-| **[CRM](urunler/crm.md)** | Satış ekibinin müşteri adaylarıyla ve müşterilerle birebir ilişkisini (aday, fırsat, görüşme, teklif, satış hunisi) yönetir. |
+| **[CRM](urunler/crm.md)** | Satış ekibinin müşteri adaylarıyla ve müşterilerle birebir ilişkisini (aday, fırsat, görüşme, teklif süreci, satış hunisi) yönetir. |
 | **[HR](urunler/hr.md)** | Personel, izin, bordro hazırlığı ve özlük süreçlerini yönetir. |
 | **[LMS](urunler/lms.md)** | Çalışan ve müşteri eğitimlerinin hazırlanıp takip edildiği öğrenme yönetimidir. |
 | **[Servis Yönetimi](urunler/servis-yonetimi.md)** | Satış sonrası teknik servis ve saha işleri. Destek Masası'ndan ayrı lisanslanan, tanımlı bir arayüzle ona bağlanan ürün olarak düşünüldü. Süresiz ertelendi. |
@@ -214,7 +219,7 @@ Müşterinin [Sistem Yönetim Paneli (Node Admin)](platform/node-admin.md) kendi
 - **AI Mail** — Gerçek posta hesaplarıyla denendi. AI Identity ve AI Contacts kendi geliştirme aşamalarında.
 - **Gelecek fikirleri** — Servis Yönetimi ertelendi. C2C Pazaryeri uzun vadeli fikir olarak tutuluyor.
 
-[Meridian PDF](urunler/meridian.pdf) · [Store PDF](urunler/store.pdf) · [Bildirim PDF](urunler/bildirim.pdf) · [İletişim PDF](urunler/iletisim.pdf) · [Otomasyon PDF](urunler/otomasyon.pdf) · [Destek Masası PDF](urunler/destek-masasi.pdf)
+[Meridian PDF · önceki sürüm](urunler/meridian.pdf) · [Bildirim PDF](urunler/bildirim.pdf) · [İletişim PDF](urunler/iletisim.pdf) · [Otomasyon PDF](urunler/otomasyon.pdf) · [Destek Masası PDF · önceki sürüm](urunler/destek-masasi.pdf)
 
 <details>
 <summary>Kaynaklar ve GitHub depoları</summary>

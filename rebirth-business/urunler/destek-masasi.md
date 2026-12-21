@@ -1,8 +1,8 @@
 # Rebirth Destek Masası
 
-**Tüm yazılımlardan bağımsız, tüm yazılımlara bağlı.**
+**Talebi, görüşme geçmişini ve ilgili ticari kayıtları aynı ekranda görün.**
 
-21 Aralık 2026 · [Ürün tanıtımı PDF](destek-masasi.pdf)
+21 Aralık 2026 · [Önceki tanıtım PDF](destek-masasi.pdf)
 
 Rebirth Destek Masası, müşterilerinize, bayilerinize ve çalışanlarınıza verdiğiniz desteği tek merkezden yönetmenizi sağlar. Farklı kanallardan gelen mesajları bir arada görür, her talebi doğru ekibe atar ve ilk temastan çözümün doğrulanmasına kadar takip edersiniz.
 
@@ -50,7 +50,9 @@ Bayi fotoğrafı e-postayla gönderdiğinde ilgili görüşmeyi ve açık arıza
 
 ## Temsilcinin çalışma alanı
 
-Destek Masası kendi müşteri kayıtlarıyla çalışır. Başlamak için ERP lisansı gerekmez. [Rebirth ERP](erp.md) veya başka bir ticari yazılım bağladığınızda temsilci, yetkisi kapsamındaki siparişleri, faturaları, ödemeleri ve servis geçmişini talebin yanında inceler.
+Destek Masası’nı [tekil paketle](../platform/lisans-sistemi.md) edinebilirsiniz. Rebirth ortamında gereken ticari işlemler pakete dahildir. Ayrıca Oxygen almanız gerekmez.
+
+Talebi açan kişinin kim olduğu [Kişi ve Kuruluş Hizmeti’nde](../platform/kisi-ve-kurulus.md) izlenir. Talep açmak cari hesap oluşturmaz. Ticari ilişki doğduğunda muhatap [ERP’nin](erp.md) ortak cari hesabına bağlanır. Temsilci yetkisi dahilindeki siparişleri, faturaları ve ödemeleri talebin yanında görür. Harici ERP kayıtları da entegrasyon üzerinden aynı ticari çekirdeğe gelir.
 
 <img src="gorseller/destek-temsilci.svg" width="720" alt="M2 sandalye talebinde sipariş ve ödeme bilgileri, bilgi bankası makalesi ve temsilcinin incelemesini bekleyen yapay zekâ taslağı.">
 

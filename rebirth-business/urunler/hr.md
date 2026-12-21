@@ -1,6 +1,8 @@
 # HR
 
-20 Aralık 2026 · Bağımlılık kararı açık
+21 Aralık 2026 · Rebirth iş uygulaması
+
+HR, Rebirth’te seçtiğiniz şirketin ortak organizasyon yapısını kullanır. Personel kaydı açmak kullanıcıya işlem yetkisi vermez.
 
 Personel, izin, bordro hazırlığı ve özlük süreçlerini yönetir.
 

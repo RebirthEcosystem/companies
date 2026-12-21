@@ -1,13 +1,13 @@
 # Çatı · KontrolSoft merkezi hizmetleri
 
-20 Aralık 2026 · [Rebirth Business](../README.md)
+21 Aralık 2026 · [Rebirth Business](../README.md)
 
 **Çatı**, KontrolSoft’un üretici ve hizmet sağlayıcı olarak müşteri ilişkilerini, ticari hakları, düğüm kayıtlarını, sürüm dağıtımını ve destek süreçlerini yönettiği altyapıdır.
 
 | Bileşen | Görevi |
 |---|---|
 | [Rebirth Merkez Paneli](merkez-paneli.md) | KontrolSoft personeli ve yetkili iş ortakları müşteri portföyünü yönetir, sürüm sunar ve destek taleplerini izler. |
-| KontrolSoft Lisans Sistemi | Sözleşme ve paketlerden doğan hakları kaydeder, lisansı ve aktivasyonu yönetir. |
+| [KontrolSoft Lisans Sistemi](lisans-sistemi.md) | Lisans Merkezi’nde müşteri ve bayi taleplerini, sözleşmeleri, hak hareketlerini ve düğüm tahsislerini izlersiniz. |
 | [Rebirth Status](status.md) | Merkezi hizmetlerin durumunu, olay geçmişini ve planlı bakımları yayımlar. |
 
 Rebirth Hesabı, AI Mail ve AI Drive kendi ürün alanlarında kalır. Bir hizmetin durumunun Status’te yayımlanması o hizmeti Çatı’ya taşımaz.
@@ -22,15 +22,13 @@ Rebirth Hesabı, AI Mail ve AI Drive kendi ürün alanlarında kalır. Bir hizme
 
 ## Ticari haklar ve dağıtım
 
-**Müşteri** — Rebirth'ü kullanan kurumun ticari kaydıdır.
+Müşteri, Rebirth’ü kullanan kurumdur. Bayi, yetkili olduğu kurum adına talep açabilir. Talep onaylandığında ticari hak doğar. Müşterinin kendi uygulamalarındaki verileri görme yetkisi bayiye geçmez.
 
-**Bayi** — Rebirth'ü satan ve müşteriye hizmet veren iş ortağının kaydıdır.
+[Store](../urunler/store.md) üzerinden bir ürün veya paket seçersiniz. Sözleşme kullanım koşullarını belirler. Lisans Merkezi hakkı kaynağıyla birlikte deftere işler. Yetkili kişi hakkı düğümlere tahsis eder. Her düğüm kendi payını imzalı belgeyle alır.
 
-**Sözleşme** — Müşteriyle yapılan ticari anlaşmanın süresini ve koşullarını tutar.
+<img src="gorseller/lisans-akis.svg" width="880" alt="Sözleşme, hak defteri, tahsis ve düğüme özel imzalı belge.">
 
-**Paket** — Müşterinin satın aldığı uygulama, kullanıcı hakkı ve kapasite bileşimidir.
-
-**Lisans** — Müşterinin hangi uygulamayı ne kadar kullanabileceğini belirleyen, hakkın asıl kaynağıdır.
+[Standart ERP serisini, tekil paketleri ve özel destek seviyelerini inceleyin](lisans-sistemi.md). Kurumunuz için özel bir paket tanımlanabilir. Destek hizmetinizin seviyesi sözleşmede kalır ve düğümdeki uygulama haklarınızı değiştirmez.
 
 **Sürüm kanalı** — Müşteri düğümünün hangi sürüm akışından (ör. kararlı, erken) güncelleme alacağını belirler.
 

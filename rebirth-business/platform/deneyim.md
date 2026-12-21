@@ -2,7 +2,7 @@
 
 **Home’a gidersiniz. Hub ise gittiğiniz her yerde sizinle gelir.**
 
-20 Aralık 2026 · [Rebirth Business](../README.md)
+21 Aralık 2026 · [Rebirth Business](../README.md)
 
 <img src="gorseller/ortak-deneyim.svg" width="760" alt="Hub uygulamaları açar. Üst çubuk çalışma şirketini gösterir. Hesap menüsünden profile ve kapsam seçimine ulaşılır.">
 
@@ -52,7 +52,7 @@ ERP’de bu ekranı **Rebirth Otomasyon, Meridian veya WORK satın almadan** kul
 
 **[Bağlantılarım](../urunler/baglantilarim.md)** — Kişisel ve kurumsal bağlantıların izinlerini, sağlığını, tüketimini ve kaldırma etkisini gösterir. Kişisel bağlantılar Rebirth Hesabı’ndan, şirket bağlantıları Yönetim Merkezi’nden yönetilir.
 
-**[Rebirth AI Asistan](ai-asistan.md)** — [Ortak yapay zekâ hizmetlerini](rebirth-ai.md) çalıştığınız ekrana taşır. Asistanı kullanmak için [Meridian](../urunler/meridian.md) gerekmez. Meridian, kaynaklarınızı birlikte düzenlediğiniz bağımsız çalışma alanıdır.
+**[Rebirth AI Asistan](ai-asistan.md)** — [Ortak yapay zekâ hizmetlerini](rebirth-ai.md) çalıştığınız ekrana taşır. Asistanı kullanmak için [Meridian](../urunler/meridian.md) gerekmez. Meridian, kaynaklarınızı birlikte düzenlediğiniz Rebirth çalışma alanıdır.
 
 **[Ortak arama](arama-ve-referans.md)** — Üst çubukta yetkili kayıtları ve komutları bulur, İlişkiler Gezgini ile kaynaklarına geçersiniz.
 

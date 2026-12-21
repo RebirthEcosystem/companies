@@ -8,7 +8,7 @@ Mobilya A.Ş. satış ekibi bir otel için İngilizce teklif hazırlıyor. İste
 
 <img src="gorseller/hizmetler-haritasi.svg" width="760" alt="ERP iskonto kararını uygular. Otomasyon hizmeti onayı izler ve Bildirim Merkezi müdüre haber verir. Çıktı Merkezi ve Yerelleştirme teklifi hazırlar. Drive dosyayı saklar, İletişim Merkezi yetkili gönderimi yapar. Denetim bu adımları ilişkilendirir.">
 
-Ortak hizmetler [çekirdeğin](cekirdek.md) doğruladığı yetkileri uygular. İskonto sınırını ERP belirler. Destek Masası aynı onay altyapısını kendi kurallarıyla kullanabilir. Bunun için ERP satın alması gerekmez.
+Ortak hizmetler [çekirdeğin](cekirdek.md) doğruladığı yetkileri uygular. İskonto sınırını ERP belirler. Destek Masası aynı onay altyapısını kendi kurallarıyla kullanabilir. Tekil Destek Masası paketi gereken ticari çekirdek yeteneklerini içerir.
 
 ## Kim, hangi koşullarda işlem yapabilir?
 
@@ -46,7 +46,7 @@ Müdüre giden onay bildirimi ile müşteriye gönderilen teklif iki ayrı ileti
 
 **Rebirth Drive Hizmeti** — Uygulamalar dosyayı kopyalamadan kayda bağlar. Hizmet dosya kimliğini, sürümleri, erişimi ve kullanım defterini yönetir. Uygulama, kaydın hangi dayanağı istediğini ve ne zaman kesinleşeceğini belirler. Gerekli sürüm korunamıyorsa kesinleşme durur.
 
-[Rebirth AI Drive](../urunler/ai-drive.md) kişisel ve kurumsal kitaplıkları açtığınız bağımsız uygulamadır. Dosya Kâhyası, Dosya Soy Ağacı ve Dosya Talep Odası bu uygulamada yer alır. Örneğin Destek Masası’na ek yüklemek için ayrıca AI Drive satın almanız gerekmez.
+[Rebirth AI Drive](../urunler/ai-drive.md) kişisel ve kurumsal kitaplıkları açtığınız Rebirth uygulamasıdır. Dosya Kâhyası, Dosya Soy Ağacı ve Dosya Talep Odası bu uygulamada yer alır. Örneğin Destek Masası’na ek yüklemek için ayrıca AI Drive satın almanız gerekmez.
 
 [Çıktı Merkezi’nde](../urunler/cikti.md) tasarımcı işletmeye özel teslim formunu hazırlar. Operatör ERP kaydından çıktıyı alır. Drive kesinleşmiş dosyayı saklar, İletişim Merkezi alıcısına ulaştırır.
 
@@ -66,7 +66,7 @@ Müdüre giden onay bildirimi ile müşteriye gönderilen teklif iki ayrı ileti
 
 **[Arama ve Referans](arama-ve-referans.md)** — Yetkili kayıtları, belgeleri ve komutları bulur. İlişkiler Gezgini ile kayıttan kayda geçersiniz.
 
-**[Rebirth AI · Ortak Yapay Zekâ Hizmetleri](rebirth-ai.md)** — Model seçimini, izinli kaynakları, ajanları ve kullanım bütçelerini uygulamalara sunar. Rebirth AI Asistan ekran içinde çalışır. [Rebirth Meridian](../urunler/meridian.md) bağımsız bir bilgi ve çalışma alanıdır.
+**[Rebirth AI · Ortak Yapay Zekâ Hizmetleri](rebirth-ai.md)** — Model seçimini, izinli kaynakları, ajanları ve kullanım bütçelerini uygulamalara sunar. Rebirth AI Asistan ekran içinde çalışır. [Rebirth Meridian](../urunler/meridian.md) Rebirth içinde bir bilgi ve çalışma alanıdır.
 
 ## Sistemin bakımını kim yürütür?
 

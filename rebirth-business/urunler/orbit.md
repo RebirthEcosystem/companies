@@ -23,7 +23,7 @@ Satırlarda ürünler, sütunlarda tek tek satış ve yayın noktaları yer alı
 
 [Satış ve Yayın Noktaları](../platform/satis-ve-yayin-noktalari.md) ürünle nokta arasındaki atamayı bir kez tutar. ERP Ürün Kartı’ndaki [Yayına Hazırlık](erp.md#noktalar) ve Orbit’teki **Yayın Matrisi** aynı kaydı düzenler. Bir ekranda seçtiğiniz ürünü diğerinde yeniden seçmezsiniz.
 
-Harici ERP’den veya onaylı bir dosyadan Orbit’e aldığınız ürünlerin yayına hazırlığını Orbit hesaplar. Ürünü Rebirth ERP’de yönetmeye başladığınızda hazırlık hesabını ERP devralır. Orbit bu sonucu gösterir. Her ürün ve nokta için tek bir hazırlık sonucu vardır.
+Ürün hangi kaynaktan gelirse gelsin, ERP’nin ticari çekirdeği ürün ve nokta için tek bir hazırlık sonucu hesaplar. Orbit bu sonucu gösterir.
 
 ## Aynı ürünün her noktadaki sunumu
 
@@ -67,9 +67,9 @@ Farkın kaynağı doğrulanıncaya kadar inceleme açık kalır. Orbit farkı ke
 
 Perakende fiyatı yetkiniz kapsamında görebildiğiniz bayi fiyatının altına düşüyorsa Kâhya sizi uyarır. Toplu değişikliğin hangi ürün ve noktaları etkileyeceğini [Karar ve Onay](../platform/karar-ve-onay.md) ekranında yayımlamadan önce incelersiniz.
 
-## Rebirth ERP olmadan kullanım
+## Mevcut ERP’nizle çalışma
 
-Orbit’i bağımsız edinebilir, ürün, fiyat ve stok için esas alınacak kaynakları seçebilirsiniz.
+Orbit, Rebirth ortamında ürün, fiyat ve stok bilgilerini ERP’nin ticari çekirdeğinden alır. [Entegrasyon Merkezi](entegrasyon.md) ve Veri Entegrasyon Stüdyosu dış verileri Rebirth modeline eşler. Hangi kaynağın hangi alanda esas alınacağını belirlersiniz. Örneğin fiyatı harici ERP belirliyorsa Orbit o fiyatı ezmez. Çelişen değerler incelemeye ayrılır.
 
 | Kaynak | Orbit’te çalışma |
 |---|---|

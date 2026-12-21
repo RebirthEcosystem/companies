@@ -2,11 +2,11 @@
 
 **Yapay zekâyla işine hâkim ol.**
 
-20 Aralık 2026 · [Ürün tanıtımı PDF](meridian.pdf)
+21 Aralık 2026 · [Önceki tanıtım PDF](meridian.pdf)
 
 Rebirth Meridian, kişisel ve kurumsal hafızanızı oluşturduğunuz, bilgilerinizi ilişkilendirdiğiniz ve yapay zekâ ajanlarıyla birlikte çalıştığınız akıllı çalışma alanıdır. Kendi notlarınızı Rebirth’teki güncel iş kayıtlarıyla buluşturur, farklı görüşleri aynı masada tartışır ve aldığınız kararların sonuçlarını takip edersiniz.
 
-Meridian’ı ERP olmadan kullanabilirsiniz. [Rebirth AI](../platform/rebirth-ai.md) model ve ajan hizmetlerini, [Arama ve Referans](../platform/arama-ve-referans.md) izinli kayıt bağlantılarını sağlar. Uygulamaların içindeki Rebirth AI Asistan için Meridian satın almanız gerekmez.
+Meridian, Rebirth ortamında kendi sayfalarınızı ve izinli kaynaklarınızı bir araya getirdiğiniz çalışma alanıdır. [Rebirth AI](../platform/rebirth-ai.md) model ve ajan hizmetlerini, [Arama ve Referans](../platform/arama-ve-referans.md) izinli kayıt bağlantılarını sağlar. Uygulamaların içindeki Rebirth AI Asistan için Meridian satın almanız gerekmez.
 
 ## Bir sayfayla başlayın
 

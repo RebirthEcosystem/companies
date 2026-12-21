@@ -1,6 +1,8 @@
 # LMS
 
-20 Aralık 2026 · Bağımlılık kararı açık
+21 Aralık 2026 · Rebirth iş uygulaması
+
+Rebirth ortamında bir eğitime katılmak, ilgili şirketin ticari kayıtlarına erişim sağlamaz.
 
 Çalışan ve müşteri eğitimlerinin hazırlanıp takip edildiği öğrenme yönetimidir.
 

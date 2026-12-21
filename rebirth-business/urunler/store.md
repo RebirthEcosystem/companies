@@ -2,7 +2,7 @@
 
 **Rebirth ekosisteminin ticari ve teknolojik dağıtım merkezi**
 
-20 Aralık 2026 · [Ürün tanıtımı PDF](store.pdf)
+21 Aralık 2026 · [Lisans Merkezi](../platform/lisans-sistemi.md)
 
 Rebirth Store’da işletmeniz için yazılım satın alır, kullandığınız uygulamalara yeni özellikler ekler ve lisanslarınızı yönetirsiniz. İlk ERP lisansınızı aldığınız yerden yeni şubeniz için kullanıcı hakkı ekleyebilir, kargo hesabınızı bağlayabilir veya satış ekibinize yeni teklif şablonları sunabilirsiniz.
 
@@ -26,12 +26,12 @@ Rebirth Store’da işletmeniz için yazılım satın alır, kullandığınız u
 | Modül | Üretim yönetimi | Üretim planlama işlevleri ERP’ye eklenir. |
 | Eklenti | Gelişmiş barkod | Stok işlemlerinde yeni barkod seçenekleri açılır. |
 | Entegrasyon | Kargo bağlantısı | Kendi taşıyıcı hesabınızla sevkiyat hazırlarsınız. |
-| Kullanıcı hakkı | 5 ek ERP kullanıcısı | Beş kişiye daha erişim atayabilirsiniz. |
-| Kapasite | 100 GB Drive alanı | Dosya saklama sınırınız 100 GB artar. |
-| Tüketim paketi | 10.000 SMS | Gönderim yaptıkça azalan bir bakiye edinirsiniz. |
-| Abonelik | Yıllık ERP lisansı | Lisansınız yeni kullanım dönemini kapsar. |
+| Kullanıcı hakkı | Ek ERP kullanıcısı | Yeni bir kullanıcıya erişim atayabilirsiniz. |
+| Kapasite | Ek Drive alanı | Dosya saklama sınırınız artar. |
+| Tüketim paketi | Yapay zekâ kredisi | Kredi kullanan işlemlerde kalan bakiyeyi izlersiniz. |
+| Abonelik | ERP yenilemesi | Kullanım hakkınız yeni döneme uzanır. |
 | İçerik paketi | Teklif şablonları | Yeni düzenler teklifin çıktı seçeneklerinde görünür. |
-| Hizmet | Eğitim veya premium destek | Ekibiniz satın aldığınız hizmetten yararlanır. |
+| Hizmet | Özel destek | Sözleşmedeki hizmet düzeyi değişir. Uygulama hakkı eklenmez. |
 
 ### Aynı ihtiyacı iki farklı yoldan karşılayın
 
@@ -41,11 +41,11 @@ Gönderimleri Rebirth üzerinden yapıyorsanız bir SMS paketi seçin. Paket, g�
 
 ## Lisansınızı ekibinize göre düzenleyin
 
-Store’da ücretsiz ürünler ve deneme lisanslarının yanında tek seferlik satın alma, aylık veya yıllık abonelik, kullanıcı başına ücret ve kullandıkça ödeme seçenekleri bulunur. Ürünleri paket hâlinde de edinebilirsiniz.
+[KontrolSoft Lisans Sistemi’ndeki paketleri](../platform/lisans-sistemi.md) karşılaştırırken hangi ürünlerin dahil olduğunu, hangi işlemlerin açıldığını ve kapasitenin nasıl değiştiğini inceleyin. Fiyatı ve yenileme koşullarını Store’da değerlendirirsiniz. Çatı, hakları ve tahsisleri izler.
 
-<img src="gorseller/store-paket.svg" width="560" alt="Örnek ERP lisans hesabında 39 ek kullanıcı seçili, SMS ve depolama seçili değil, toplam 58.800 TL">
+<img src="gorseller/store-paket.svg" width="880" alt="Ürün, yetenek, kapasite ve tüketim haklarını ihtiyaca göre karşılaştırın.">
 
-**Örnek hesap.** Yıllık 12.000 TL tutarındaki temel aboneliğe, kişi başı 1.200 TL’den 39 ek kullanıcı eklediğinizde toplam 58.800 TL olur. SMS ve ek depolama seçilmediği için toplama girmez. Tutarlar yalnızca hesaplama örneğidir.
+Yalnızca web sitenizi yönetmek istiyorsanız CMS paketini seçebilirsiniz. Ürün vitrini ortak ürün kartını kullanır. Satış faturası düzenlemek istediğinizde ilgili yeteneği içeren edisyonu seçersiniz. Ürünleri yeniden girmeniz gerekmez.
 
 ### Satın alınan hak kime verilir?
 
@@ -53,9 +53,9 @@ Store’da ücretsiz ürünler ve deneme lisanslarının yanında tek seferlik s
 
 Store’da yaptığınız satın alma, kuruluşunuzun [Çatı](../platform/cati.md) üzerindeki lisansına yansır. Yönetici **Kişiler ve Erişim** bölümünde uygulamayı kullanacak kişileri seçer. Her çalışanın uygulamada hangi işlemleri yapabileceğini kendi yetkileri belirler.
 
-<img src="gorseller/store-haklar.svg" width="560" alt="On ERP hakkının yedisi atanmış, üçü kullanılabilir. Satın alma, lisans ve kişiye atama adımları">
+<img src="gorseller/store-haklar.svg" width="880" alt="Ticari hak, düğüm tahsisi, kişiye atama ve işlem yetkisi ayrı değerlendirilir.">
 
-10 kişilik ERP lisansınızın 7 hakkı atanmışsa 3 boş hakkınız vardır. İki yeni çalışanı hemen ekleyebilirsiniz. Bir hakkınız boş kalır. Yeni çalışanlardan yalnızca biri fatura kesecekse bu yetkiyi o kişiye verirsiniz.
+Boş kullanıcı hakkınız varsa yeni çalışanı doğrudan [Yönetim Merkezi’nde](yonetim.md) atayabilirsiniz. Kapasite doluysa önce mevcut atamaları gözden geçirin. Yalnızca fatura düzenleme izni eksikse çalışanın rolünü kontrol edin.
 
 ## Eklediğiniz özellik işinize nasıl katılır?
 

@@ -1,6 +1,6 @@
 # Rebirth Business kataloğunda çalışan ajanlar için rehber
 
-20 Aralık 2026 · [Katalog dizini](README.md) · [Ürün tanıtımından brief’e](rehber.md)
+21 Aralık 2026 · [Katalog dizini](README.md) · [Ürün tanıtımından brief’e](rehber.md)
 
 **Companies, Rebirth’ün ne olduğunu ve ürünlerini nasıl tasarladığımızı hatırlamak ve anlatmak için var. Atlas’ın yerini almaz.** Burada önceliğimiz her gün en son geliştirmeyi yansıtmak değil, Rebirth’ü doğru tarif etmektir.
 
@@ -37,7 +37,10 @@ Bu turda Atlas’ı karşılaştırma için oku. **Companies için verilen düze
 
 ## Karşılaştırırken hangi sınırları koruyoruz?
 
-- **Bağımsızlık.** Bir ürünün başka bir iş uygulaması olmadan kullanılabilmesi, ayrı lisanslanması ve kendi deneyimine sahip olması üç ayrı konudur. Birinden diğerini çıkarma. Örneğin Destek Masası’nın ERP ile çalışabilmesi ERP satın almayı zorunlu kılmaz.
+- **Ürün ve altyapı.** Kurumsal Rebirth ortamı olmadan kullanılabilen uygulamalar AI Identity, AI Mail ve AI Contacts’tır. AI Drive ekosistemin dosya uygulamasıdır. Ayrı ekran, ayrı satın alma ve bağımsız çalışma farklı kararlardır. Her kurumsal kurulumda sistem çekirdeği ve ERP ticari çekirdeği bulunur. Destek Masası ve CMS tekil paketleri gereken yetenekleri içerir. Ayrıca Oxygen şartı koyma.
+- **Ortak kayıt.** Kişi ve Kuruluş Hizmeti muhatabı, ERP ticari çekirdeği cari hesabı, ürünü, stoku ve fiyatı yönetir. Talep açana otomatik cari oluşturma. Uygulamaya özel kopya kart üretme. Dış ticari veriyi entegrasyon üzerinden ortak modele eşle. Alanın yetkili kaynağını koru, çakışmaları incelemeye bırak.
+- **[Lisans Merkezi](platform/lisans-sistemi.md).** Ürün, paket, sözleşme, lisans, hak defteri, düğüm tahsisi ve kişiye atamayı ayır. Edisyon, yetenek ve kapasite bileşimini sürümler. Ürün, yetenek, kapasite ve tüketim haklarını ayır. Standart seri özel paketlere ve yeni serilere engel olmaz. Özel destek seviyesi sözleşmede kalır. Belgeye veya düğüme taşıma. Çatı anlatımında fiyat, kapasite ve süre değeri verme. Eski işletme sınırlarını veya eklenti basamaklarını doğrulanmış karar olmadan taşıma.
+- **[Lisans denetimi](platform/lisans-denetimi.md).** İşlem hakkını sunucuda ekran, API, ajan ve arka plan işleri için aynı kuralla denetle. Kapasiteyi ilgili kaynak artırıldığında, tüketimi kullanım sırasında değerlendir. Görülebilir engelleri birlikte açıkla. Paket daralınca yetkili kişilerin mevcut kayıtları okuma ve dışa aktarma hakkını koru. Bayi talebi onaylanınca hak doğar. Hak değişikliğinde ajan yalnız taslak hazırlar. Bağımsız onay gereken işlemde hazırlayan onaylayamaz.
 - **Katmanlar.** Çekirdeğin uyguladığı kuralı, ortak hizmeti, kullanıcının o hizmete ulaştığı ekranı ve iş uygulamasını ayır. Örneğin Hub uygulamaları açar. Çalışma şirketi üst çubuktan veya hesap menüsünden seçilir. Kullanıcı ve rol düzenlemeleri Yönetim Merkezi’nde yürütülür.
 - **Şirket ve yetki sınırları.** Çok şirketli görüntüleme, tek şirketli işlem. Ortak kutuda birkaç şirketin talepleri görülebilir. Bir talebe yalnızca ilgili şirketin yetkili hesabından yanıt verilir. Görmek, işlem yapma yetkisi vermez. Aynı ilke ajanlar ve arka plan işleri için de geçerlidir.
 - **[Çalışma şirketi ve kayıt bağlamı](platform/sirket-yapisi-ve-calisma-baglami.md).** Çalışma şirketi yalnızca kullanıcının bilinçli seçimiyle değişir. Kullanıcının veya oturumda onun adına çalışan ajanın sıfırdan başlattığı işlem çalışma şirketinde başlar. Mevcut kayıt kendi şirketinde kalır. Çalışma şirketinden farklı bir şirket adına yeni belge üretmeden veya mali sonuç doğuran bir işlem yapmadan önce kullanıcı işlem şirketini teyit eder. Görüntüleme ve rutin yanıt için şirket farkı tek başına teyit gerektirmez.

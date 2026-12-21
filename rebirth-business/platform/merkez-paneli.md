@@ -2,21 +2,23 @@
 
 **Bir sürümü binlerce müşteriye sunarken her düğümün kurulum tercihini koruyun.**
 
-20 Aralık 2026 · [Çatı](cati.md) · [Rebirth Business](../README.md)
+21 Aralık 2026 · [Çatı](cati.md) · [Rebirth Business](../README.md)
 
-KontrolSoft ekibi bir müşterinin sözleşmesini, lisans kapasitesini, kayıtlı düğümlerini, sürüm kanalını ve destek taleplerini aynı kurum kartından izler. Rebirth personeli ve yetkilendirilmiş bayiler kendi kurumsal kimlikleriyle, geçiş anahtarı veya çok adımlı doğrulamayla giriş yapar. Her kişi yalnızca görevi kapsamındaki müşterileri ve işlemleri görür.
+KontrolSoft ekibi sözleşmeleri, kayıtlı düğümleri, sürüm kanallarını ve destek taleplerini kurum kartında izler. Ticari haklarla ilgili işlemler için [KontrolSoft Lisans Sistemi’ni](lisans-sistemi.md) açar.
+
+**Lisans Merkezi’nde** KontrolSoft personeli, bayi ve müşteri yetkilileri davetle ve zorunlu iki adımlı doğrulamayla giriş yapar. Genel Bakış ve İşlerim ekranları seçilen role göre açılır. Bayi yalnız yetkili olduğu müşteriler için talep oluşturur. Müşteri yetkilisi kendi kurumunun haklarını ve düğümlerini görür. Bu erişim, Merkez Paneli’nin tüm yönetim alanlarını açmaz.
 
 <img src="gorseller/merkez-portfoy.svg" width="760" alt="Örnek portföyde lisans ve izleme ayrı sütunlardadır. Lisansı geçerli bir düğüm için dış izleme kapalı olabilir.">
 
 ## Müşterinin ilk gününden yenilemeye
 
-Satış ekibi sözleşmeyi, paketi, kullanıcı kapasitesini ve faturalamayı takip eder. [KontrolSoft Lisans Sistemi](cati.md) ticari hakları tanımlar. Kurulum sırasında müşteri düğümü etkinleşir. [Store](../urunler/store.md) üzerinden edinilen ek haklar aynı lisansa yansır. Kimin uygulamaya gireceğine ve hangi işlemleri yapacağına müşteri karar verir.
+Satış ekibi kurum kartından sözleşmeyi ve paket sürümünü takip eder. [Store](../urunler/store.md) ve muhasebe fiyatlandırmayı yürütür. Lisans Merkezi’nde bir artışın dayanağını, hak defteri hareketini ve düğümlere dağılımını incelersiniz. Özel destek seviyesini sözleşmede görürsünüz. Müşterinin çalışanlarına uygulama ve rol atamasını kendi yöneticisi yapar.
 
 Panel müşteri kuruluşunun KontrolSoft ile ticari ilişkisini gösterir. Müşterinin kendi satış faturaları, belgeleri, çalışanlarının içerikleri ve şirket içi işlem geçmişi burada yer almaz. Bir kuruma hizmet vermek o kurumun diğer şirketlerine erişim sağlamaz.
 
 ## Düğüm ne zaman yanıt verdi?
 
-[Son lisans doğrulaması, son güncelleme kontrolü, kurulu sürüm, son sağlık sinyali ve güncel erişilebilirlik](sistem-sagligi.md#beş-ayrı-durum-bilgisi) ayrı gösterilir. Dış izleme kapalıysa bir dakika önce lisansını yenileyen düğüm bile **İzlenmiyor** görünür. Müşteri bu alanları ve gönderim geçmişini kendi [Node Admin](node-admin.md) panelinde inceleyebilir.
+[Son lisans doğrulaması, son güncelleme kontrolü, kurulu sürüm, son sağlık sinyali ve güncel erişilebilirlik](sistem-sagligi.md#beş-ayrı-durum-bilgisi) ayrı gösterilir. Dış izleme kapalıysa az önce lisansını yenileyen düğüm bile **İzlenmiyor** görünür. Müşteri bu alanları ve gönderim geçmişini kendi [Node Admin](node-admin.md) panelinde inceleyebilir.
 
 ## Sürümü kademeli dağıtın
 
@@ -30,7 +32,7 @@ Karar, iç kontroller ve paylaşım izni veren müşterilerden gelen bulgulara d
 
 | İlişki | Bayinin kapsamı |
 |---|---|
-| Satış bayisi | Yetkili olduğu müşterilerin teklif, sözleşme ve lisans işlemleri |
+| Satış bayisi | Yetkili olduğu müşterilerin lisans taleplerini açar ve sonucunu izler. |
 | Destek iş ortağı | Kendisine atanmış talepler ve müşterinin paylaşmayı onayladığı bilgiler |
 | Yönetilen hizmet sağlayıcısı | Müşterinin kendi düğümünde izin verdiği teknik işlemler |
 

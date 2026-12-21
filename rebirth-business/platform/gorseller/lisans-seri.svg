@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="298" viewBox="0 0 880 298" font-family="Arial, sans-serif" role="img"><title>ERP edisyonları</title>
+<rect x="0" y="0" width="880" height="298" rx="18" fill="#edf3f8"/>
+<rect x="0" y="0" width="880" height="66" rx="16" fill="#12314c"/>
+<text x="24" y="42" fill="white" font-size="23" font-weight="700" text-anchor="start">ERP edisyonları</text>
+<text x="852" y="40" fill="#70e1ce" font-size="18" font-weight="700" text-anchor="end">Rebirth</text>
+<rect x="20" y="152" width="134" height="50" rx="12" fill="#275289"/>
+<text x="87" y="183" fill="white" font-size="18" font-weight="700" text-anchor="middle">Oxygen</text>
+<rect x="161" y="139" width="134" height="63" rx="12" fill="#205b8b"/>
+<text x="228" y="170" fill="white" font-size="18" font-weight="700" text-anchor="middle">Ruthenium</text>
+<rect x="302" y="126" width="134" height="76" rx="12" fill="#196487"/>
+<text x="369" y="157" fill="white" font-size="18" font-weight="700" text-anchor="middle">Palladium</text>
+<rect x="443" y="113" width="134" height="89" rx="12" fill="#136d80"/>
+<text x="510" y="144" fill="white" font-size="18" font-weight="700" text-anchor="middle">Rhodium</text>
+<rect x="584" y="100" width="134" height="102" rx="12" fill="#0b7377"/>
+<text x="651" y="131" fill="white" font-size="18" font-weight="700" text-anchor="middle">Platinum</text>
+<rect x="725" y="87" width="134" height="115" rx="12" fill="#066960"/>
+<text x="792" y="118" fill="white" font-size="18" font-weight="700" text-anchor="middle">Tritium</text>
+<text x="24" y="231" fill="#193651" font-size="17" font-weight="400" text-anchor="start">Seri ilerledikçe kapasite artar. Destek Masası ve CMS de kapsama katılır.</text>
+<text x="24" y="270" fill="#006b61" font-size="17" font-weight="700" text-anchor="start">Tekil paketler</text>
+<text x="168" y="270" fill="#193651" font-size="16" font-weight="400" text-anchor="start">Destek Masası veya CMS için ayrıca Oxygen almanız gerekmez.</text>
+</svg>

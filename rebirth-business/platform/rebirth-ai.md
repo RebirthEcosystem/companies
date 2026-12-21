@@ -14,9 +14,9 @@
 |---|---|
 | Rebirth AI · Katman 2 | İzinli kaynakları, model seçimini, ajan araçlarını, kullanım bütçesini ve yetki kontrollerini uygulamalara sunar. |
 | [Rebirth AI Asistan](ai-asistan.md) · Katman 3 | Çalıştığınız ekranın bağlamıyla soru sormanızı, kanıtlara dönmenizi ve işlem önizlemesini açmanızı sağlar. |
-| [Rebirth Meridian](../urunler/meridian.md) · Bağımsız ürün | Sayfalar oluşturur, kaynakları ilişkilendirir, uzman ajanlarla görüşleri karşılaştırır ve kararlarınızı saklarsınız. |
+| [Rebirth Meridian](../urunler/meridian.md) · Rebirth çalışma alanı | Sayfalar oluşturur, kaynakları ilişkilendirir, uzman ajanlarla görüşleri karşılaştırır ve kararlarınızı saklarsınız. |
 
-ERP’de yapay zekâdan yararlanmak için Meridian satın almanız gerekmez. Meridian’da kendi sayfalarınızla çalışmak için de ERP gerekmez. Bir uygulamaya erişmek, başka bir uygulamanın içeriğini kendiliğinden açmaz.
+ERP’de yapay zekâdan yararlanmak için Meridian satın almanız gerekmez. Meridian’da kendi sayfalarınızla çalışırken ticari kayıtlara erişiminizi şirketinizin hakları ve kişisel yetkileriniz belirler. Bir uygulamaya erişmek, başka bir uygulamanın içeriğini kendiliğinden açmaz.
 
 ## Okumak, önermek ve uygulamak
 

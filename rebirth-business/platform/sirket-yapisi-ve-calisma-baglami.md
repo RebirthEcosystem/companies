@@ -102,7 +102,7 @@ Bir kaydı görüntülerken veya rutin destek yanıtı verirken şirket farkı t
 | [CMS](../urunler/cms.md) | Yönetilen site ve çalışma ortamı |
 | [AI Mail](../urunler/ai-mail.md) | Kişisel posta kutusu için şirket üyeliği gerekmez. Kurumsal kutuda ilgili şirketin izinleri geçerlidir. |
 
-Bu ortak yetenek sistem çekirdeğinde yer alır ve ayrı lisans gerektirmez. CMS kullanmak için ERP satın almanız veya mali yıl seçmeniz gerekmez. [Store](../urunler/store.md) üzerinden uygulama hakkı edinmek de tek başına şirket verilerine erişim sağlamaz.
+Bu ortak yetenek sistem çekirdeğinde yer alır ve ayrı lisans gerektirmez. CMS kullanmak için ayrıca ERP edisyonu satın almanız veya mali yıl seçmeniz gerekmez. [Store](../urunler/store.md) üzerinden uygulama hakkı edinmek de tek başına şirket verilerine erişim sağlamaz.
 
 ## Mali yıl değiştiğinde
 

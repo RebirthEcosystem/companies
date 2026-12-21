@@ -2,11 +2,11 @@
 
 **Bir uygulamayı ilk kez açmadan önce kimin kullanacağını, kapatmadan önce de hangi işlerin etkileneceğini görürsünüz.** Rebirth, satın alma, kurulum, erişim ve veri yönetimini ayrı adımlarda ele alır.
 
-20 Aralık 2026 · [Ortak deneyim](deneyim.md) · [Rebirth Business](../README.md)
+21 Aralık 2026 · [Ortak deneyim](deneyim.md) · [Rebirth Business](../README.md)
 
 ## İlk destek talebine kadar
 
-Mobilya A.Ş. destek ekibini kuruyor. [Destek Masası](../urunler/destek-masasi.md) için ERP satın alması gerekmiyor. Ekip lideri önce aramada uygulamayı buluyor.
+Mobilya A.Ş. destek ekibini kuruyor. [Destek Masası](../urunler/destek-masasi.md) için ayrıca ERP edisyonu satın alması gerekmiyor. Ekip lideri önce aramada uygulamayı buluyor.
 
 - **Şirkette hak varsa** erişim isteği yetkili şirket yöneticisine gider.
 - **Yeni uygulama veya ek kapasite gerekiyorsa** satın alma talebi [Çatı](cati.md) üzerindeki ticari yetkiliye gider. Yetkili [Store](../urunler/store.md) üzerinden edinimi tamamlar.
@@ -32,7 +32,7 @@ Etki haritasında sayılar da erişim sınırına tabidir. Teknik yönetici olma
 |---|---|
 | Aboneliği iptal et | Ticari kullanım hakkı ilgili koşullara göre sona erer. Açık taslaklar korunur. |
 | Devre dışı bırak | Uygulamanın kullanımını durdurursunuz. Bağlı işlerin durumunu ayrıca incelersiniz. |
-| Kaldır | Uygulamayı ortamdan çıkarırsınız. Bağımsız ürünlerin hakları korunur. |
+| Kaldır | Uygulamayı ortamdan çıkarırsınız. Diğer ürünlerin hakları korunur. |
 | Verileri sil | Kapsamı, saklama kuralları ve yetkisi ayrıca kontrol edilen bir işlem başlatırsınız. |
 
-Lisansın sona ermesi kendi verilerinize erişiminizi tek başına engellemez. Okuma, dışa aktarma ve yedekleme sırasında kullanıcı yetkileri ve güvenlik politikaları geçerlidir. ERP’yi kaldırırsanız bağımsız edindiğiniz Destek Masası çalışmayı sürdürür. ERP stok bilgisi kullanan bir destek adımı ise kaynağını kaybettiğini bildirir.
+Paket daraldığında veya lisans sona erdiğinde kurumunuzun mevcut kayıtlarını yetkiniz kapsamında okuyabilir, dışa aktarabilir ve yedekleyebilirsiniz. Bir ERP edisyonundan vazgeçmeniz, diğer paketlerinizin kullandığı ortak ticari çekirdeği kaldırmaz.

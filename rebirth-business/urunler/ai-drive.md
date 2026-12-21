@@ -2,7 +2,7 @@
 
 **Dosyanızı içeriğinden bulun. Değiştirmeden önce nerelerde kullanıldığını görün.**
 
-Rebirth AI Drive, kişisel dosyalarınızı ve ekibinizin belgelerini yönettiğiniz bağımsız uygulamadır. Bir ürün fotoğrafını yenilerken hangi mağazaların değişeceğini, geçen ay müşteriye hangi sürümün gittiğini ve o fotoğraftan hangi baskı dosyalarının üretildiğini görürsünüz. **Dosya Kâhyası** belgeleri okur, aralarındaki farkları gösterir ve düzenleme işlerini sizin belirlediğiniz sınırlar içinde yürütür.
+Rebirth AI Drive, kişisel dosyalarınızı ve ekibinizin belgelerini yönettiğiniz Rebirth dosya uygulamasıdır. Bir ürün fotoğrafını yenilerken hangi mağazaların değişeceğini, geçen ay müşteriye hangi sürümün gittiğini ve o fotoğraftan hangi baskı dosyalarının üretildiğini görürsünüz. **Dosya Kâhyası** belgeleri okur, aralarındaki farkları gösterir ve düzenleme işlerini sizin belirlediğiniz sınırlar içinde yürütür.
 
 21 Aralık 2026 · [Rebirth Business](../README.md) · Katman 4a · Temel uygulamalar
 
@@ -12,7 +12,7 @@ Rebirth AI Drive, kişisel dosyalarınızı ve ekibinizin belgelerini yönettiğ
 
 ### Klasörlerinizi çalışma biçiminize göre düzenleyin
 
-[Rebirth Hesabınızla](hesap.md) kişisel alanınızda başlayabilirsiniz. Şirket üyeliği veya ERP gerekmez. Ekibinizle çalışırken proje, departman veya arşiv için ayrı kitaplıklar kurarsınız. Dosyanın bir iş kaydına bağlı olması gerekmez.
+[Rebirth Hesabınızla](hesap.md) kişisel alanınızda başlayabilirsiniz. Kişisel kitaplığınız Rebirth ortamındaki ekip kitaplıklarından ayrı tutulur. Ekibinizle çalışırken proje, departman veya arşiv için ayrı kitaplıklar kurarsınız. Dosyanın bir iş kaydına bağlı olması gerekmez.
 
 <img src="gorseller/drive-gezgin.svg" width="760" alt="M2 sandalye klasöründe iki ürün fotoğrafı ve ölçü belgesi bulunuyor. Yeşil modelin fotoğrafı üç yerde kullanılıyor.">
 
@@ -118,7 +118,7 @@ Klasörü bir ekiple, dosyayı seçtiğiniz kişilerle paylaşabilirsiniz. Taş�
 
 ### Dosyanın nerede tutulacağını siz seçin
 
-**Rebirth AI Drive** kullanıcıların açtığı bağımsız uygulamadır. **[Rebirth Drive Hizmeti](../platform/hizmetler.md)** Katman 2’de dosya kimliğini, sürümleri, izinleri, işlemleri ve kullanım bağlarını yönetir. Diğer uygulamalar temel dosya seçimini AI Drive’ı ayrıca satın almadan kullanabilir.
+**Rebirth AI Drive** ekosistemin dosya uygulamasıdır. **[Rebirth Drive Hizmeti](../platform/hizmetler.md)** Katman 2’de dosya kimliğini, sürümleri, izinleri, işlemleri ve kullanım bağlarını yönetir. Diğer uygulamalar temel dosya seçimini AI Drive’ı ayrıca satın almadan kullanabilir.
 
 <img src="gorseller/drive-depolama.svg" width="760" alt="AI Drive, ERP, CMS ve Destek Masası aynı Rebirth Drive Hizmetini kullanır. İçeriğin saklanacağı yer seçilebilir.">
 

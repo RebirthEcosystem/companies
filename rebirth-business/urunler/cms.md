@@ -4,7 +4,7 @@
 
 21 Aralık 2026 · [Rebirth Business](../README.md) · [Tasarım paketi](#tasarim) · [Ürün vitrini](#vitrin) · [Formlar](#formlar) · [Yayın](#yayin) · [Site taşıma](#tasima)
 
-Rebirth CMS ile şirketinizin markalarına ait web sitelerini tek yerden yönetirsiniz. Sade başlangıç temasıyla hemen içerik girebilir, markanıza özel tasarımı bir tasarımcıya veya dilediğiniz yapay zekâya hazırlatabilirsiniz. Tasarımı yıllar sonra yenilediğinizde ürünlerinizi, yazılarınızı ve çevirilerinizi yeniden girmeniz gerekmez. Sitenizi açmak için ERP, Orbit, AI Drive veya yapay zekâ kullanma zorunluluğunuz yoktur.
+Rebirth CMS ile şirketinizin markalarına ait web sitelerini tek yerden yönetirsiniz. Sade başlangıç temasıyla hemen içerik girebilir, markanıza özel tasarımı bir tasarımcıya veya dilediğiniz yapay zekâya hazırlatabilirsiniz. Tasarımı yıllar sonra yenilediğinizde ürünlerinizi, yazılarınızı ve çevirilerinizi yeniden girmeniz gerekmez. Ürün sergilemeyen bir site de Rebirth ortamında çalışır. [Tekil CMS paketi](../platform/lisans-sistemi.md) ile ayrıca ERP edisyonu, Orbit veya AI Drive almadan sitenizi açabilirsiniz.
 
 *Örneklerdeki Kuzey Güç markası, ürünler, adresler ve kontrol sonuçları temsilidir.*
 
@@ -48,8 +48,8 @@ Bir ürün detay şablonu hazırlayın. Yayına aldığınız 180 modelin her bi
 
 | Çalışma biçiminiz | Ürün ve site ilişkisini nereden yönetirsiniz? |
 | --- | --- |
-| Yalnız CMS | Kendi kataloğunuzda ad, açıklama, fotoğraf ve isteğe bağlı fiyat girer, ürünün yer alacağı siteyi seçersiniz. |
-| [Rebirth ERP](erp.md#noktalar) bağlı | Yayına Hazırlık’ta seçtiğiniz ürünlerin ortak bilgileri ERP’den gelir. Siteye özel tanıtımınızı korursunuz. |
+| Tekil CMS paketi | CMS içinden ortak ürün kartına ad, açıklama, fotoğraf ve isteğe bağlı fiyat girer, siteyi seçersiniz. Ürün tanımlama hakkı fatura kesme hakkı vermez. |
+| [Rebirth ERP](erp.md#noktalar) ekranından | Yayına Hazırlık’ta seçtiğiniz ürünlerin ortak bilgileri ERP’den gelir. Siteye özel tanıtımınızı korursunuz. |
 | [Rebirth Orbit](orbit.md) bağlı | Yayın Matrisi aynı ürün–nokta kaydını kullanır. Orbit’in kategori sırasını gösterebilir veya ana sayfa için ayrı bir seçki yapabilirsiniz. |
 
 <img src="gorseller/cms-vitrin.svg" width="920" alt="Üç modelin siteye atanma, Türkçe içerik hazırlığı ve yayın durumları ayrı. Yalnızca yayındaki model ana sayfada ziyaretçiye gösteriliyor.">

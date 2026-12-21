@@ -1,29 +1,43 @@
 # Rebirth Lisans Denetimi
 
-**Bir işlemin neden durduğunu ve devam etmek için kimin ne yapabileceğini görün.**
+21 Aralık 2026 · [Lisans Merkezi](lisans-sistemi.md) · [Store](../urunler/store.md) · [Yönetim Merkezi](../urunler/yonetim.md)
 
-20 Aralık 2026 · [Ortak hizmetler](hizmetler.md) · [Rebirth Business](../README.md)
-
-Mobilya A.Ş.’nin on ERP kullanım hakkının tamamı atanmış. Ekip yöneticisi on birinci kişiyi eklemek istediğinde kapasitenin dolduğunu görür. Mevcut atamaları inceleyebilir veya satın alma yetkisi varsa [Store](../urunler/store.md) üzerinden ek hak alabilir.
-
-<img src="gorseller/lisans-neden.svg" width="760" alt="Dolu kapasite, uygulama ataması eksikliği ve fatura kesinleştirme yetkisi eksikliği için üç farklı çözüm.">
+**Bir işlem durduğunda eksik olan hakkı, atamayı veya yetkiyi ve kimin ne yapabileceğini görün.** Kurumun bir uygulamayı satın alması, çalışanların o uygulamadaki her işlemi yapabileceği anlamına gelmez.
 
 ## Satın almadan işleme
 
-[Çatı](cati.md) ticari hakkın kaynağıdır. [Yönetim Merkezi](../urunler/yonetim.md) bu hakkın kimlere atanacağını yönetir. Lisans Denetimi işlem anında şirketin, uygulamanın ve yapılacak işin lisans kapsamını kontrol eder. Kişinin üyeliğini ve işlem yetkisini [çekirdek](cekirdek.md) doğrular.
+Mobilya A.Ş.’de bir satış temsilcisi teklifi açabiliyor, ancak faturayı kesinleştiremiyor. Temsilcinin görebildiği eksikler birlikte açıklanır. Kurumun fatura yeteneği açıksa ve temsilcinin yalnızca işlem izni eksikse yönetici [Erişim Gezgini](../urunler/yonetim.md) üzerinden rolü inceler. Yeni paket almak bu sorunu çözmez.
 
-ERP’ye erişimi olan bir kullanıcı faturayı kesinleştiremiyorsa önce nedeni görür. Eksik olan işlem yetkisiyse yeni lisans almasına gerek kalmaz. [Erişim Gezgini](../urunler/yonetim.md) üzerinden hangi iznin gerektiğini inceleyebilir.
+<img src="gorseller/lisans-neden.svg" width="880" alt="Ürün ve yetenek için Lisans Merkezi, kullanıcı ataması için Yönetim Merkezi, işlem izni için şirketin yetkili yöneticisi ilgili adımı gösterir.">
+
+[Çatı](cati.md) ticari hakkı kaydeder. Düğümde Lisans Denetimi imzalı belgedeki tahsisi ve işlem için gereken yeteneği denetler. Yönetim Merkezi’nde kullanıcıya uygulama atanır. [Sistem çekirdeği](cekirdek.md) üyeliği, şirketi ve işlem yetkisini doğrular. İşin kendi onay kuralları da geçerlidir.
 
 ## İşlemler nasıl ayrılır?
 
-<img src="gorseller/lisans-sinif.svg" width="760" alt="C0 erişim ve koruma, C1 kritik ticari işlemler, C2 günlük işlemler, C3 kapasite ve kapsam genişletme örnekleri.">
+Sunucu, ekrandan, API’den, bir ajandan veya arka plan işinden gelen isteğe aynı kuralları uygular. Bir komutun menüde görünmesi izin sağlamaz. Taslak açıldıktan sonra haklar değişirse taslak korunur, kesinleştirme anında güncel haklar kontrol edilir.
 
-Bağlantı kesintisi ticari iptal sayılmaz. Düğüm bağlantı durumunu, ticari hakları ve güvenlik kısıtlarını ayrı değerlendirir. Lisans kapsamı değiştiğinde açık taslak korunur. Gönderirken veya kesinleştirirken işlem yeniden değerlendirilir.
+- **Atama yaparken** boş kullanıcı veya temsilci hakkı aranır. Atanmış bir kullanıcı her belge kaydında yeniden yer tüketmez.
+- **Kapasite artırırken** eklenen kaynağın sınırı kontrol edilir. Örneğin depolama sınırı yeni yüklemeyi etkileyebilir. Yetkiniz olan mevcut dosyaları açabilirsiniz.
+- **Kredi tüketirken** ilgili işlem için kullanılabilir bakiye kontrol edilir. Yetenek hakkı işlemi kapsar, tüketim hakkı kullanılabilecek miktarı belirler.
 
-C0 kapsamındaki okuma, rapor, dışa aktarma ve yedekleme olanakları kullanıcıya yeni yetki vermez. Bir şirketin raporunu görme izni diğer şirketlere geçmez. [Yedek indirme](node-admin.md) ayrıca izin ve onay gerektirir.
+## Paket daralırsa geçmiş kayıtlar ne olur?
+
+Bir edisyonu küçülttüğünüzde veya ürün hakkını kaldırdığınızda kurumunuzun geçmiş kayıtları korunur. Yetkili kullanıcılar eski faturaları okuyabilir ve dışa aktarabilir. Kapsamdan çıkan yetenekle yeni fatura kesemezler. Okuma, raporlama, dışa aktarma ve [yedekleme](node-admin.md) sırasında şirket sınırları, kullanıcı yetkileri ve gerekli onaylar korunur.
+
+## Bağlantı kesilirse veya ödeme gecikirse
+
+| Profil | Belge düğüme nasıl ulaşır? |
+|---|---|
+| Bağlı | Düğüm lisans hizmetiyle çevrimiçi belge alışverişi yapar. |
+| Kısıtlı | Lisans ve güncelleme bağlantısı kullanılabilir. Müşterinin ayrıca açtığı kanal yayını izni sipariş veya stok çekme yetkisi vermez. |
+| Kapalı ağ | Yetkili kişi düğümün istek dosyasını taşır ve düğüme özel imzalı yanıtı yükler. Elle belge yükleme yalnızca bu profilde açıktır. |
+
+Bağlantı koptuğunda çevrimdışı tolerans devreye girer. Bağlantı geri gelmeden tolerans biterse yeni kayıt ve değişiklikler durur. Kapalı ağda acil uzatma kodu ilgili düğüme ve belge sürümüne bağlıdır, tek kullanımlıktır ve süreyle sınırlıdır.
+
+Ödeme geciktiğinde önce uyarı alır, çalışmayı sürdürürsünüz. Gecikme devam ederse kullanım okuma ve dışa aktarmayla sınırlanır. **Ödeme gecikmesinin hiçbir aşamasında dışa aktarma kapanmaz.**
+
+Düğüm, Çatı’ya kullanım için yalnızca dönemlik, kişi verisi içermeyen bir özet iletir. Kimin hangi dosyayı açtığı ve hangi işlemi yaptığı gibi ayrıntılar müşteride kalır.
 
 ## Edinilebilir uygulamalar
 
-[Ortak aramada](arama-ve-referans.md) önce çalışabildiğiniz kayıt ve uygulamalar gelir. Store’da edinilebilen uygulamalar altta ayrı bir bölümde görünür. Kuruluş politikası izin verdiğinde [iki ayrı talep yolu](uygulama-yasam-dongusu.md) kullanırsınız. Mevcut hak için erişim isteğiniz yetkili şirket yöneticisine, yeni uygulama veya kapasite için satın alma isteğiniz Çatı’daki ticari yetkiliye gider.
-
-[Şirket ve çalışma bağlamı](sirket-yapisi-ve-calisma-baglami.md) · [Ürün haritası](../README.md)
+[Ortak arama](arama-ve-referans.md) kullanabildiğiniz kayıtlarla edinilebilir uygulamaları ayrı gösterir. Mevcut hakkın atanmasını [şirket yöneticinizden](../urunler/yonetim.md), ek hak veya kapasiteyi [satın alma yetkilisinden](uygulama-yasam-dongusu.md) isteyebilirsiniz.

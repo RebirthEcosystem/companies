@@ -2,13 +2,13 @@
 
 **Hangi şirkette, kim, nerede, hangi işlemi yapabilir?**
 
-20 Aralık 2026 · [Rebirth Business](../README.md) · [Ortak çalışma deneyimi](../platform/deneyim.md)
+21 Aralık 2026 · [Rebirth Business](../README.md) · [Ortak çalışma deneyimi](../platform/deneyim.md)
 
 Rebirth Yönetim Merkezi, şirketinizin organizasyonunu, uygulamalarını ve erişim kurallarını tek panelde yönetmenizi sağlar. Şirket sahibi, BT yöneticisi ve görev verdiğiniz yöneticiler aynı paneli kendi yetkileriyle kullanır. Örneğin bir şube yöneticisi ekibine kullanıcı ekleyebilirken şirketin güvenlik politikalarını yalnızca bu konuda yetkili yönetici değiştirebilir.
 
-Merkezi doğrudan kendi adresinden veya [Hub](hub.md) üzerinden açabilirsiniz. ERP kullanmanız ya da ayrıca Yönetim Merkezi lisansı satın almanız gerekmez. Birden fazla şirket yönetiyorsanız üst çubuktaki şirket adı üzerinden veya hesap menüsünden **Kapsam değiştir** komutuyla işlem yapacağınız şirketi seçersiniz. Bir şirkette yönetici olmanız diğer şirketlerin ayarlarını değiştirme hakkı vermez.
+Merkezi doğrudan kendi adresinden veya [Hub](hub.md) üzerinden açabilirsiniz. Ayrıca bir ERP edisyonu veya Yönetim Merkezi lisansı satın almanız gerekmez. Birden fazla şirket yönetiyorsanız üst çubuktaki şirket adı üzerinden veya hesap menüsünden **Kapsam değiştir** komutuyla işlem yapacağınız şirketi seçersiniz. Bir şirkette yönetici olmanız diğer şirketlerin ayarlarını değiştirme hakkı vermez.
 
-<img src="gorseller/yonetim-genel.svg" width="720" alt="Mobilya A.Ş. genel bakışında 20 ERP hakkından 17’si atanmış. İki davet, süresi dolacak bir vekâlet ve T-826 için erişim incelemesi görünüyor.">
+<img src="gorseller/yonetim-genel.svg" width="720" alt="Mobilya A.Ş. genel bakışında ERP için boş kullanıcı hakkı var. İki davet, süresi dolacak bir vekâlet ve T-826 için erişim incelemesi görünüyor.">
 
 **Genel bakış** bekleyen davetleri, süresi dolan vekâletleri, boş kullanıcı haklarını ve inceleme gerektiren erişimleri bir araya getirir. Yönetici, uyarıyı açarak doğrudan ilgili kişiye veya kurala ulaşır.
 
@@ -95,7 +95,7 @@ Kendi profilinizi, cihazlarınızı ve kişisel izinlerinizi **Rebirth Hesabı**
 
 [AI Mail’de kurumsal devir](ai-mail.md#bir-müşteri-ilişkisini-devralırken) için kapsamı ve özeti alacak kişiyi belirlersiniz. Bu yetkiyle ayrılan çalışanın iletilerini okuyamazsınız. Yeni sorumlu kendi izinleriyle çalışır. Kişisel kutular ve aktarımına izin verilmemiş yazışmalar devrin dışında kalır.
 
-Yedekleme, güncelleme ve teknik kurtarma işlemleri düğüm yönetiminde yürütülür. KontrolSoft’un sözleşme ve lisansları yönettiği Master Lisans Paneli de ayrı çalışır. Ticari yönetim yetkisi müşterinin şirket verilerine erişim sağlamaz.
+Yedekleme, güncelleme ve teknik kurtarma işlemleri düğüm yönetiminde yürütülür. KontrolSoft’un sözleşme ve lisansları yönettiği [Lisans Merkezi](../platform/lisans-sistemi.md) de ayrı çalışır. Ticari yönetim yetkisi müşterinin şirket verilerine erişim sağlamaz.
 
 [AI Drive’da](ai-drive.md#güven) kitaplık yönetimi, içerik okuma ve kalıcı imha ayrı izinlerdir. Çalışanın ayrılışında şirkete devredilmiş dosyalar ve kurumsal kopyalar şirkette kalır. Taslaklardaki kişisel bağlantıları inceleyebilirsiniz. Bu inceleme kişisel alanı açmaz.
 
