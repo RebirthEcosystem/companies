@@ -56,7 +56,7 @@ Kerem ilanı açarken eline geçecek tutarı, alıcı ödemeden önce kargo dahi
 
 <img src="gorseller/c2c-hesap.svg" width="800" alt="12.000 TL satışta alıcı 240 TL koruma bedeli ve 300 TL kargoyla 12.540 TL öder. Kerem 960 TL komisyon sonrası 11.040 TL alır.">
 
-**Mobilya A.Ş. bu işlemde ne kazanır?** Komisyon ve koruma bedeli toplamı 1.200 TL’dir. Dört sandalyenin satışı Kerem’e aittir. Operatörün ERP’sinde yalnız kendi hizmet ücretleri, komisyon faturası ve bunların muhasebe kayıtları oluşur. Finans ekibi ödeme kuruluşunun hesap özetini pazardaki işlemle eşleştirir ve ERP’de mutabakatı izler.
+**Mobilya A.Ş. bu işlemde ne kazanır?** Komisyon ve koruma bedeli toplamı 1.200 TL’dir. Dört sandalyenin satışı Kerem’e aittir. Operatörün kayıtlarında yalnız kendi hizmet ücretleri, ortak faturalama yeteneğiyle kesilen komisyon faturası ve bunların muhasebe kayıtları oluşur. Finans ekibi ödeme kuruluşunun hesap özetini pazardaki işlemle eşleştirir ve ERP’de mutabakatı izler.
 
 Marka sandalyeleri kendisi satın alırsa ERP’de alış belgesi açar. Daha sonra kendi stoğundan [POS](pos.md) veya E-Ticaret ile satış yapabilir.
 

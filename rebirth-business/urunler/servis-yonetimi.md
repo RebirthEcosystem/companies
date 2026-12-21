@@ -86,7 +86,7 @@ Asistan parça önerebilir ve önceki onarımlardan kaynaklarıyla birlikte adı
 
 <img src="gorseller/servis-kapanis.svg" width="800" alt="SE-36 teknik olarak tamamlandı. Bayi son raporu kabul etti. ERP’de garanti kapsamında sıfır tutarlı fatura var, tahsilat yok. Destek talebi çözüm doğrulaması bekliyor.">
 
-SE-36’da teknik işlem bitti ve bayi ek satırı da kabul etti. Bu örnekte ERP garanti kapsamında sıfır tutarlı fatura düzenledi. Tahsil edilecek tutar yok. Ücretli bir işte Servis Yönetimi faturaya aday satırları ERP’ye iletir. Kesin faturayı, e-belgeyi, cari hesabı ve tahsilatı ERP yönetir.
+SE-36’da teknik işlem bitti ve bayi ek satırı da kabul etti. Bu örnekte ERP garanti kapsamında sıfır tutarlı fatura düzenledi. Tahsil edilecek tutar yok. Ücretli bir işte Servis Yönetimi faturaya aday satırları iletir. ERP edisyonunuz varsa kesin faturayı, e-belgeyi ve tahsilatı ERP yönetir. Tekil Servis Yönetimi paketinde servis işinin faturası ortak faturalama yeteneğiyle düzenlenir. Cari hesap her iki durumda Ticari Çekirdek’tedir.
 
 **#2184 hâlâ açık.** Bayi raporu imzalayarak yapılan müdahaleyi kabul eder. Destek temsilcisi ayrıca sandalyenin artık sorunsuz kapandığını bayiden doğrular ve talebi kapatır. Müşteriye hangi aşamada “Tamamlandı” deneceğini şirket ve sözleşme koşulları belirler. İşletmeye özgü alt durumları ortak durumlara bağlayabilirsiniz.
 
@@ -112,7 +112,7 @@ Kuzey Güç’ün jeneratör bakım sözleşmesinde hangi ziyaretlerin ve parça
 
 <img src="gorseller/servis-bakim.svg" width="800" alt="Kuzey Güç dört ziyaret hakkından üçünü kullandı. Filtre değişimi dahil. Ek akü değişimi ayrı bir fatura adayı olarak ERP’ye gidiyor.">
 
-Dönemsel faturayı ERP düzenler. Kapsama dahil bakım için ikinci bir bedel oluşmaz. Gerekiyorsa sıfır tutarlı satır gösterilir. Müşterinin istediği ek akü değişimi ayrı bir satırda değerlendirilir.
+Dönemsel faturayı ERP, tekil pakette ortak faturalama yeteneği düzenler. Kapsama dahil bakım için ikinci bir bedel oluşmaz. Gerekiyorsa sıfır tutarlı satır gösterilir. Müşterinin istediği ek akü değişimi ayrı bir satırda değerlendirilir.
 
 <a id="ag"></a>
 
