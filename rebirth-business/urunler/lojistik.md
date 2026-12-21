@@ -20,6 +20,8 @@ Rebirth Lojistik’te sipariş satırından kolinin içine, taşıyıcının son
 
 [ERP’de siparişi](erp.md#belge-akisi) açtığınızda henüz sevk edilmeyen 50 sandalyeyi görürsünüz. Bayinin sorduğu 20 sandalye ise **ilk sevkiyatın** içinde. İki miktarı ayrı izlediğiniz için depoya kalan siparişi sorarken taşıyıcıya doğrudan K2’nin takip numarasını verebilirsiniz.
 
+Sipariş için üretim gerekiyorsa [MRP’deki tarih önerisini](mrp.md#plan) satış ekibi değerlendirir. Lojistik’te ERP sevkiyatına bağlı kolileri ve taşıyıcının teslim tahminini izlersiniz.
+
 Depo çalışanı ERP’nin Stok ve Depo alanında ürünleri toplar, paketlerken K1 ve K2’yi okutur. Lojistik her kolinin içeriğini ilgili sevkiyat satırıyla eşleştirir.
 
 <img src="gorseller/lojistik-sevk.svg" width="800" alt="İlk sevkiyat SV-01 ve irsaliye İR-01 aynı 50 adetle bağlantılı. K1’de 30, K2’de 20 adet var. Stoktan yalnızca 50 adet düşüyor.">

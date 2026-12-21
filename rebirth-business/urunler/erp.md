@@ -54,6 +54,8 @@ M2 ailesinden ceviz varyantını seçtiğinizde o varyantın stok kodunu, birime
 
 <img src="gorseller/erp-05-stok.svg" width="840" alt="120 elde, 35 siparişe rezerve, 5 taslak transferde. Kullanılabilir 80 ve beklenen 50 ile tahmini miktar 130.">
 
+Ürün kartında **Kullanıldığı yerler** ile parçanın bağlı olduğu [üretim reçetelerini](mrp.md#recete) görür, beklenen giriş ve çıkışlardan iş emrine, Tedarik masasındaki **Üretim ihtiyacı** satırından da ihtiyacı doğuran işe geçersiniz.
+
 <a id="belge-akisi"></a>
 
 ## 06 · 100 adetlik siparişin ne kadarı tamamlandı?

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="366" viewBox="0 0 880 366" role="img" font-family="DejaVu Sans, sans-serif"><title>Hesaba güvenmeden önce</title>
+<rect x="0" y="0" width="880" height="366" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">PLAN ÖNCESİ    /    KURULUM DOĞRULAYICI</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Antalya tesisi</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Hesaba güvenmeden önce</text>
+<path d="M26 108H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="37" cy="135" r="5" fill="#ffd183" stroke="none" stroke-width="1"/>
+<text x="56" y="141" font-size="16" font-weight="700" fill="#ffd183" text-anchor="start">3 ürün</text>
+<text x="196" y="141" font-size="17" font-weight="400" fill="#fafbfd" text-anchor="start">Tedarik süresi tanımsız</text>
+<text x="842" y="141" font-size="15" font-weight="700" fill="#90c5ff" text-anchor="end">Ürünleri aç  →</text>
+<path d="M26 169H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="37" cy="196" r="5" fill="#ffd183" stroke="none" stroke-width="1"/>
+<text x="56" y="202" font-size="16" font-weight="700" fill="#ffd183" text-anchor="start">1 ürün</text>
+<text x="196" y="202" font-size="17" font-weight="400" fill="#fafbfd" text-anchor="start">Üretilir seçili, reçete yok</text>
+<text x="842" y="202" font-size="15" font-weight="700" fill="#90c5ff" text-anchor="end">Reçeteyi incele  →</text>
+<path d="M26 230H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="37" cy="257" r="5" fill="#ffd183" stroke="none" stroke-width="1"/>
+<text x="56" y="263" font-size="16" font-weight="700" fill="#ffd183" text-anchor="start">1 depo</text>
+<text x="196" y="263" font-size="17" font-weight="400" fill="#fafbfd" text-anchor="start">Planlama kapsamı dışında</text>
+<text x="842" y="263" font-size="15" font-weight="700" fill="#90c5ff" text-anchor="end">Depoyu incele  →</text>
+<text x="26" y="337" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Eksik bilgiler ilgili siparişin tarih önerisinin yanında da görünür.</text>
+</svg>

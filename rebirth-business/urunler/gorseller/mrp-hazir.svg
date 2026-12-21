@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="425" viewBox="0 0 880 425" role="img" font-family="DejaVu Sans, sans-serif"><title>Kesime başlayabilir miyiz?</title>
+<rect x="0" y="0" width="880" height="425" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">İŞ EMRİ    /    İE-41</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Mobilya A.Ş.   ·   Profil kesim</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Kesime başlayabilir miyiz?</text>
+<rect x="26" y="110" width="165" height="30" fill="#382e24" rx="15" stroke="none"/>
+<text x="39" y="130" font-size="14" font-weight="700" fill="#ffd183" text-anchor="start">Malzeme bekliyor</text>
+<text x="231" y="131" font-size="17" font-weight="400" fill="#fafbfd" text-anchor="start">İki bileşen eksik. Profil üç gün geç gelecek.</text>
+<text x="30" y="194" font-size="15" font-weight="700" fill="#b8bfcc" text-anchor="start">Reçete satırı</text>
+<text x="303" y="194" font-size="15" font-weight="700" fill="#b8bfcc" text-anchor="start">Kullanılabilir / gereken</text>
+<text x="686" y="194" font-size="15" font-weight="700" fill="#b8bfcc" text-anchor="start">Eksik</text>
+<path d="M26 210H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="30" y="239" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Ayak profili</text>
+<rect x="304" y="226" width="167" height="12" fill="#323641" rx="5" stroke="none"/>
+<rect x="304" y="226" width="125.25" height="12" fill="#ffd183" rx="5" stroke="none"/>
+<text x="500" y="238" font-size="15" font-weight="400" fill="#fafbfd" text-anchor="start">180 / 240 m</text>
+<text x="687" y="239" font-size="16" font-weight="700" fill="#ffd183" text-anchor="start">60 m</text>
+<path d="M26 257H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="30" y="286" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Kesim diski</text>
+<rect x="304" y="273" width="167" height="12" fill="#323641" rx="5" stroke="none"/>
+<rect x="304" y="273" width="125.25" height="12" fill="#ffd183" rx="5" stroke="none"/>
+<text x="500" y="285" font-size="15" font-weight="400" fill="#fafbfd" text-anchor="start">6 / 8 adet</text>
+<text x="687" y="286" font-size="16" font-weight="700" fill="#ffd183" text-anchor="start">2 adet</text>
+<path d="M26 304H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="30" y="333" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Bağlantı parçası</text>
+<rect x="304" y="320" width="167" height="12" fill="#323641" rx="5" stroke="none"/>
+<rect x="304" y="320" width="167.0" height="12" fill="#7fe3c3" rx="5" stroke="none"/>
+<text x="500" y="332" font-size="15" font-weight="400" fill="#fafbfd" text-anchor="start">480 / 480 adet</text>
+<text x="687" y="333" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="start">Tamam</text>
+<rect x="26" y="363" width="279" height="40" fill="#7fe3c3" rx="8" stroke="none"/>
+<text x="43" y="389" font-size="16" font-weight="700" fill="#191b21" text-anchor="start">Satın alma talebi hazırla  →</text>
+<text x="420" y="389" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="start">İkameyi incele</text>
+<text x="691" y="389" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="start">İşi böl</text>
+</svg>

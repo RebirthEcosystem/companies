@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="490" viewBox="0 0 880 490" role="img" font-family="DejaVu Sans, sans-serif"><title>İE-42    /    M2 sandalye</title>
+<rect x="0" y="0" width="880" height="490" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">İSTASYON 04   /   MONTAJ 2</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Kartla giriş   ·   Usta 07</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">İE-42    /    M2 sandalye</text>
+<rect x="25" y="111" width="830" height="264" fill="#252830" rx="10" stroke="none"/>
+<rect x="45" y="134" width="182" height="209" fill="#c2d5cc" rx="14" stroke="none"/>
+<g transform="translate(57 149) scale(1.8)">
+<path d="M12 16L18 53L8 90" fill="none" stroke="#283642" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M67 16L71 55L82 86" fill="none" stroke="#283642" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M35 67L31 97" fill="none" stroke="#283642" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M72 55L73 95" fill="none" stroke="#283642" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M5 4L61 0Q69 0 70 9L73 31L9 36Z" fill="#56a691" stroke="#263744" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M12 51L60 44L84 55L34 68Z" fill="#56a691" stroke="#283642" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M35 71L81 59" fill="none" stroke="#283642" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+</g>
+<text x="270" y="165" font-size="15" font-weight="700" fill="#b8bfcc" text-anchor="start">TAMAMLANAN</text>
+<text x="265" y="254" font-size="83" font-weight="700" fill="#fafbfd" text-anchor="start">84</text>
+<text x="393" y="252" font-size="38" font-weight="700" fill="#b8bfcc" text-anchor="start">/ 120</text>
+<rect x="270" y="283" width="294" height="15" fill="#3b404b" rx="7" stroke="none"/>
+<rect x="270" y="283" width="206" height="15" fill="#7fe3c3" rx="7" stroke="none"/>
+<text x="270" y="338" font-size="17" font-weight="700" fill="#7fe3c3" text-anchor="start">Çalışıyor   ·   01:42:18</text>
+<rect x="609" y="133" width="221" height="62" fill="#7fe3c3" rx="11" stroke="none"/>
+<text x="720" y="172" font-size="20" font-weight="700" fill="#191b21" text-anchor="middle">+ Adet bildir</text>
+<rect x="609" y="210" width="221" height="62" fill="#ffd183" rx="11" stroke="none"/>
+<text x="720" y="249" font-size="20" font-weight="700" fill="#191b21" text-anchor="middle">Fire bildir</text>
+<rect x="609" y="287" width="221" height="62" fill="#90c5ff" rx="11" stroke="none"/>
+<text x="720" y="326" font-size="20" font-weight="700" fill="#191b21" text-anchor="middle">Duraklat</text>
+<circle cx="36" cy="414" r="6" fill="#ffd183" stroke="none" stroke-width="1"/>
+<text x="54" y="420" font-size="17" font-weight="700" fill="#ffd183" text-anchor="start">Bağlantı kesildi   ·   3 kayıt cihazda bekliyor</text>
+<text x="27" y="459" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Son kayıtlar</text>
+<text x="201" y="459" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">08.42   +4 adet</text>
+<text x="414" y="459" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">08.49   +5 adet</text>
+<text x="627" y="459" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">08.55   +3 adet</text>
+</svg>

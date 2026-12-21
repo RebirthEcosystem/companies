@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="411" viewBox="0 0 880 411" role="img" font-family="DejaVu Sans, sans-serif"><title>100 gövde çıktı, 98 gövde döndü</title>
+<rect x="0" y="0" width="880" height="411" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">İŞ EMRİ    /    BOYA OPERASYONU</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Parti B-17   ·   Fason</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">100 gövde çıktı, 98 gövde döndü</text>
+<g transform="translate(83 176) scale(1)">
+<path d="M0 54V22L26 8V22L51 8V22L78 8V54Z" fill="#253449" stroke="#90c5ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M67 12V-5H77V12" fill="none" stroke="#90c5ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="9" y="32" width="10" height="12" fill="#90c5ff" rx="1" stroke="none"/>
+<rect x="34" y="32" width="10" height="12" fill="#90c5ff" rx="1" stroke="none"/>
+<rect x="59" y="32" width="10" height="12" fill="#90c5ff" rx="1" stroke="none"/>
+</g>
+<g transform="translate(715 176) scale(1)">
+<path d="M0 54V22L26 8V22L51 8V22L78 8V54Z" fill="#253449" stroke="#7fe3c3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M67 12V-5H77V12" fill="none" stroke="#7fe3c3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="9" y="32" width="10" height="12" fill="#7fe3c3" rx="1" stroke="none"/>
+<rect x="34" y="32" width="10" height="12" fill="#7fe3c3" rx="1" stroke="none"/>
+<rect x="59" y="32" width="10" height="12" fill="#7fe3c3" rx="1" stroke="none"/>
+</g>
+<text x="123" y="267" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="middle">Antalya tesisi</text>
+<text x="755" y="267" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="middle">Fasoncu</text>
+<path d="M234 172H657l-7 -6m7 6l-7 6" fill="none" stroke="#90c5ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M657 234H234l7 -6m-7 6l7 6" fill="none" stroke="#7fe3c3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="445" y="148" font-size="17" font-weight="700" fill="#90c5ff" text-anchor="middle">Gidiş irsaliyesi   ·   100 adet</text>
+<text x="445" y="270" font-size="17" font-weight="700" fill="#7fe3c3" text-anchor="middle">Dönüş irsaliyesi   ·   98 adet</text>
+<rect x="26" y="313" width="827" height="71" fill="#382e24" rx="10" stroke="none"/>
+<text x="43" y="344" font-size="18" font-weight="700" fill="#ffd183" text-anchor="start">2 adet incelemede</text>
+<text x="43" y="369" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Fark henüz fireye yazılmadı.</text>
+<text x="826" y="356" font-size="16" font-weight="700" fill="#ffd183" text-anchor="end">İşlerim’de aç  →</text>
+</svg>

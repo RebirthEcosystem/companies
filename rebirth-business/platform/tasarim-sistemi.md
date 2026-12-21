@@ -2,7 +2,7 @@
 
 **Bir uygulamada öğrendiğiniz hareketi diğerinde de kullanırsınız.** Teklif hazırlarken öğrendiğiniz arama, seçim ve onay davranışları Destek Masası’na geçtiğinizde de tanıdıktır. Kasada ürünleri dokunarak seçer, üretimde işleri zaman çizelgesine yerleştirirsiniz.
 
-20 Aralık 2026 · [Ortak deneyim](deneyim.md) · [Rebirth Business](../README.md)
+21 Aralık 2026 · [Ortak deneyim](deneyim.md) · [Rebirth Business](../README.md)
 
 ## Aynı komut, farklı çalışma biçimleri
 
@@ -14,7 +14,8 @@ Masada klavyeyle yüzlerce satır arasında ilerlerken yoğun görünümü seçe
 |---|---|
 | ERP’de teklif hazırlamak | Klavyeyle satır geçişi, sütun düzeni, sağ tık menüsü ve yoğun tablo |
 | POS’ta satış yapmak | Büyük ürün hedefleri, sayısal giriş ve görünür sepet toplamı |
-| MRP’de üretim planlamak | Aynı zaman ekseninde kaynak, kapasite ve çakışmalar |
+| [MRP’de plan yapmak](../urunler/mrp.md#plan) | İş merkezlerini günlere göre izlediğiniz geniş çizelge, yayımlanan plan ve taslak karşılaştırması |
+| [Atölyede adet bildirmek](../urunler/mrp.md#atolye) | Tek iş emri, büyük sayaç, dokunmatik işlem düğmeleri ve bağlantı bekleyen kayıtlar |
 | AI Identity’de hesap açmak | Hassas değerleri örten, doğrulanmış hedefi öne çıkaran sade görünüm |
 
 ## Yerini bildiğiniz araçlar

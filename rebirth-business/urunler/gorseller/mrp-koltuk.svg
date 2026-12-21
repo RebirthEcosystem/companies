@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="473" viewBox="0 0 880 473" role="img" font-family="DejaVu Sans, sans-serif"><title>Bu koltuğun reçetesini hangi seçimler belirledi?</title>
+<rect x="0" y="0" width="880" height="473" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#d0afff" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#d0afff" text-anchor="start">SİPARİŞE ÖZEL ÜRETİM    /    K-12</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">ERP satırı    ›    MRP reçetesi</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Bu koltuğun reçetesini hangi seçimler belirledi?</text>
+<rect x="25" y="114" width="330" height="317" fill="#252830" rx="10" stroke="none"/>
+<text x="43" y="150" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">Sipariş S-141    /    Satır 2</text>
+<g transform="translate(58 170) scale(1)">
+<rect x="20" y="12" width="224" height="94" fill="#5f9d93" rx="20" stroke="none"/>
+<rect x="25" y="20" width="104" height="69" fill="#7ab4a6" rx="14" stroke="none"/>
+<rect x="135" y="20" width="104" height="69" fill="#7ab4a6" rx="14" stroke="none"/>
+<rect x="18" y="133" width="21" height="16" fill="#bf9568" rx="3" stroke="none"/>
+<rect x="221" y="133" width="21" height="16" fill="#bf9568" rx="3" stroke="none"/>
+<rect x="5" y="87" width="254" height="49" fill="#386e66" rx="10" stroke="none"/>
+<rect x="0" y="65" width="31" height="64" fill="#579286" rx="9" stroke="none"/>
+<rect x="233" y="65" width="31" height="64" fill="#579286" rx="9" stroke="none"/>
+<rect x="33" y="78" width="98" height="31" fill="#99d2c4" rx="8" stroke="none"/>
+<rect x="133" y="78" width="98" height="31" fill="#99d2c4" rx="8" stroke="none"/>
+<path d="M2 161V175M2 168H262M262 161V175" fill="none" stroke="#b8bfcc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="92" y="155" width="84" height="26" fill="#252830" rx="0" stroke="none"/>
+<text x="134" y="173" font-size="15" font-weight="700" fill="#fafbfd" text-anchor="middle">210 cm</text>
+</g>
+<rect x="47" y="379" width="88" height="30" fill="#213932" rx="15" stroke="none"/>
+<text x="60" y="399" font-size="14" font-weight="700" fill="#7fe3c3" text-anchor="start">Adaçayı</text>
+<rect x="179" y="379" width="72" height="30" fill="#392e4c" rx="15" stroke="none"/>
+<text x="192" y="399" font-size="14" font-weight="700" fill="#d0afff" text-anchor="start">Keten</text>
+<path d="M355 275H392V161H433" fill="none" stroke="#3b404b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="428" cy="161" r="5" fill="#90c5ff" stroke="none" stroke-width="1"/>
+<rect x="441" y="115" width="411" height="91" fill="#252830" rx="10" stroke="none"/>
+<text x="457" y="146" font-size="15" font-weight="700" fill="#90c5ff" text-anchor="start">Ölçü   /   210 cm</text>
+<text x="457" y="180" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">İskelet ve kesim ölçüleri</text>
+<path d="M355 275H392V267H433" fill="none" stroke="#3b404b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="428" cy="267" r="5" fill="#d0afff" stroke="none" stroke-width="1"/>
+<rect x="441" y="221" width="411" height="91" fill="#252830" rx="10" stroke="none"/>
+<text x="457" y="252" font-size="15" font-weight="700" fill="#d0afff" text-anchor="start">Kumaş   /   Keten</text>
+<text x="457" y="286" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">Döşemelik kumaş</text>
+<path d="M355 275H392V373H433" fill="none" stroke="#3b404b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="428" cy="373" r="5" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<rect x="441" y="327" width="411" height="91" fill="#252830" rx="10" stroke="none"/>
+<text x="457" y="358" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">Renk   /   Adaçayı</text>
+<text x="457" y="392" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">Kumaşın renk varyantı</text>
+<text x="445" y="449" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Yalnızca bu sipariş satırına bağlı reçete</text>
+</svg>

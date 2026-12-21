@@ -195,7 +195,7 @@ Müşterinin [Sistem Yönetim Paneli (Node Admin)](platform/node-admin.md) kendi
 | **[Rebirth ERP](urunler/erp.md)** | Satıştan tahsilata, satın almadan ödemeye kadar ürün, stok, cari hesap, finans, muhasebe ve e-belgeleri birlikte yönetirsiniz. [Tekliften tahsilata](urunler/erp.md#belge-akisi) her satırı izler, [kâr düşüşünden alış faturasına](urunler/erp.md#analiz) iner ve satın alma talebi hazırlarsınız. [Mali yıl değiştiğinde](urunler/erp.md#aralıkta-kesilen-fatura-ocakta-gelen-ödeme) ticari geçmiş korunur. |
 | **[Meridian](urunler/meridian.md)** | İlişkili sayfalarda belgeleri, yazışmaları ve kararları bir araya getirir. Uzman ajanlarla seçenekleri değerlendirirsiniz. |
 | **[Rebirth Orbit](urunler/orbit.md)** | Mağaza, site, bayi portalı ve pazaryerlerinde ürün sunumunu, yayını, stok ve fiyat eşitlemesini, siparişleri, iadeleri ve mutabakatı tek merkezden yönetir. Harici ERP ve dosya verileri de ortak ticari çekirdekten geçer. |
-| **[MRP / Üretim](urunler/mrp.md)** | Ürün ağacı, üretim planı ve iş emirleriyle üretimi yönetir. |
+| **[MRP / Üretim](urunler/mrp.md)** | Malzeme, kapasite ve fason sürelerinden teslim tarihi önerir. Planlamacı gecikmenin siparişlere etkisini, usta istasyonda kendi işini görür. Gerçekleşen maliyeti planla karşılaştırırsınız. |
 | **[POS](urunler/pos.md)** | Mağaza ve perakende satış noktası uygulamasıdır. |
 | **[B2B](urunler/b2b.md)** | Bayi ve kurumsal müşterilerin sipariş verdiği portaldır (bayi satış). |
 | **[B2C / E-Ticaret](urunler/e-ticaret.md)** | Son tüketiciye çevrimiçi satış yapılan sitedir. |

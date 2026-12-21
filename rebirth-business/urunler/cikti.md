@@ -2,7 +2,7 @@
 
 **Bir kez tasarlayın, binlerce kez kullanın.**
 
-20 Aralık 2026 · [Rebirth Business](../README.md) · [Ortak hizmetler](../platform/hizmetler.md)
+21 Aralık 2026 · [Rebirth Business](../README.md) · [Ortak hizmetler](../platform/hizmetler.md)
 
 Rebirth Çıktı Merkezi, tüm Rebirth uygulamalarında belge, rapor, etiket ve fiş hazırlamak için kullandığınız ortak tasarım ve çıktı hizmetidir. Tasarımcı şirketin şablonlarını hazırlar. Operatör çalıştığı kayıtta **Çıktı Al**’ı seçer, doldurulmuş belgeyi kontrol eder ve yazdırır ya da PDF olarak indirir.
 
@@ -48,6 +48,10 @@ Deniz Otelcilik için **İmzalı teslim** şablonu müşteri kartından, **Ofis 
 
 Raf etiketinde ürün adı, fiyat ve barkodu etiket ölçüsüne göre yerleştirin. İsterseniz ürün bağlantısını karekod olarak ekleyin. Kasada, fiş satırlarını termal yazıcının rulo genişliğine göre düzenleyin. Baskıdan önce seçilen yazıcıyla kâğıt veya etiket ölçüsünün uyumunu kontrol edin.
 
+### Atölyede iş emri föyü ve etiket
+
+[MRP’deki iş emrinden](mrp.md#atolye) operasyon föyünü açar, mamul ve yarı mamul etiketlerini yazdırırsınız. Üretim girişinde ERP’nin atadığı lot ve seri bilgileri etikete gelir.
+
 ## e-Fatura, e-Arşiv ve e-İrsaliye görünümü
 
 <img src="gorseller/cikti-ebelge.svg" width="720" alt="e-Fatura görünümünde logo, satırlar ve alt bilgi düzenlenirken belge numarası ve tarih korunan alanda kalıyor.">
@@ -56,7 +60,7 @@ Elektronik belgelerin görünümünü aynı merkezde düzenleyin. Mevcut XSLT ş
 
 ## Belge üretildikten sonra
 
-<img src="gorseller/cikti-akis.svg" width="720" alt="ERP teslimat verisini sağlar. Otomasyon onaydan sonra üretimi başlatır. Çıktı Merkezi formu üretir, Drive saklar, İletişim Merkezi müşteriye gönderir ve Bildirim Merkezi ekibe haber verir.">
+<img src="gorseller/cikti-akis.svg" width="720" alt="ERP teslimat verisini sağlar. Otomasyon onaydan sonra formun hazırlanmasını başlatır. Çıktı Merkezi formu üretir, Drive saklar, İletişim Merkezi müşteriye gönderir ve Bildirim Merkezi ekibe haber verir.">
 
 Teslimat onaylandığında [Otomasyon](otomasyon.md) formun üretilmesini başlatabilir. **Çıktı Merkezi belgeyi üretir, kalıcı dosyayı [Drive](ai-drive.md) saklar.** Çıktı geçmişi ilgili kayıt, şablon sürümü ve Drive’daki dosya referansını bir arada tutar. [İletişim Merkezi](iletisim.md) belgeyi yetkili kanaldan müşteriye gönderir. [Bildirim Merkezi](bildirim.md) ilgili çalışana haber verir.
 

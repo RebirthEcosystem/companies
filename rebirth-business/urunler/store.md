@@ -23,7 +23,7 @@ Rebirth Store’da işletmeniz için yazılım satın alır, kullandığınız u
 | Ürün türü | Örnek | İşletmenizde ne değişir? |
 |---|---|---|
 | Uygulama | Rebirth ERP | Kuruluşunuz ERP kullanım hakkı kazanır. |
-| Modül | Üretim yönetimi | Üretim planlama işlevleri ERP’ye eklenir. |
+| Uygulama | [Rebirth MRP / Üretim](mrp.md) | ERP’nin ticari çekirdeği üzerinde çalışan MRP’de planlama çizelgesini ve atölye ekranını kullanırsınız. |
 | Eklenti | Gelişmiş barkod | Stok işlemlerinde yeni barkod seçenekleri açılır. |
 | Entegrasyon | Kargo bağlantısı | Kendi taşıyıcı hesabınızı bağlarsınız. Koli takibi ve taşıyıcı karşılaştırması [Lojistik](lojistik.md) kapsamındadır. |
 | Kullanıcı hakkı | Ek ERP kullanıcısı | Yeni bir kullanıcıya erişim atayabilirsiniz. |
