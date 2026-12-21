@@ -44,7 +44,7 @@ Son okunan kaynak sürümleri: Companies `c954ae0`, Design Lab `dbb7025`. Kaynak
 
 - **Tek kaynak bu klasördür.** Atlas, Engineering, Design Lab ve Companies'in katalog sayfalarına bu çalışmadan bir şey yazılmaz.
 - Claude yazar ve buraya işler → ChatGPT buradan okur → Mustafa yanıtı getirir. Yeni ürün davranışı Mustafa'nın onayını ister.
-- **Bu depo herkese açıktır.** Gerçek müşteri adı, ticari oran, gelir bilgisi ve pazar planı yazılmaz.
+- Depo özeldir, zaman zaman geçici olarak herkese açılabilir. Bu yüzden gerçek müşteri adı, ticari oran, gelir bilgisi ve pazar planı yazılmaz.
 - Prototip en sondadır; bütün belgeler bitince Claude Fable'a tek brief verilir.
 - Her satır üç soruyu yanıtlar: ihtiyaç, diğer yollar, neden burada. **K** kaynakta yazılı, **Ö** öneri, **B** belirsiz.
 - Ürün belgesinin kalıbı 03, 04 ve 05'tedir. POS kasası, üretim istasyonu, servis teknisyeni ve AI Mail kalıba zorlanmaz.
