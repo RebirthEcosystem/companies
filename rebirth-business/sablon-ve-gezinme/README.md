@@ -19,7 +19,7 @@ Ekranı olan her Rebirth ürününün gezinmesini yazılı hâle getiriyoruz: ü
 | 3 | [08 · Ticari aile](08-ticari-aile.md): Orbit · POS · B2B · E-Ticaret · Lojistik · Pazarlama ve Sadakat | Taslak 2; değerlendirme işlendi, kararlar onaylı |
 | 4 | [09 · Operasyon ailesi](09-operasyon.md): Destek Masası · Servis Yönetimi · MRP · C2C | Taslak 2; değerlendirme işlendi, karar onaylı |
 | 5 | [10 · Çalışan ve bilgi ailesi](10-calisan-ve-bilgi.md): HR · WORK · LMS · Meridian | Taslak 2; değerlendirme işlendi, kararlar onaylı |
-| 6 | [11 · AI uygulamaları](11-ai-uygulamalari.md): AI Mail · AI Contacts · AI Drive · AI Identity. **Yalnız ekleme istekleri** (P11); AI Drive için tasarım notları | **Taslak 3; değerlendirme bekleniyor** |
+| 6 | [11 · AI uygulamaları](11-ai-uygulamalari.md): AI Mail · AI Contacts · AI Drive · AI Identity. **Yalnız ekleme istekleri** (P11); AI Drive için tasarım notları | **Taslak 4; değerlendirme bekleniyor** |
 | 7 | Otomasyon · Entegrasyon Merkezi · Veri Entegrasyon Stüdyosu · Çıktı Merkezi · İletişim Merkezi · Satış ve Yayın Noktaları · Sistem Sağlığı · Node Admin · Merkez Paneli · Login · Rebirth Status | Sırada |
 | 8 | Çapraz denetim ve prototip brief'i | Her şey yazıldıktan sonra |
 
@@ -31,9 +31,9 @@ Sıra Mustafa tarafından onaylandı (21 Aralık).
 
 > **Önce bunu bil (Mustafa'nın yönü, 21–22 Aralık):** AI Mail, AI Contacts ve AI Identity öteki yazılımlardan çok farklı bir şablona sahip. **Hiçbiri bitmedi, bitmek üzereler.** Baştan şablon değiştirmeleri istenmeyecek; yalnız **eklenmesini istediklerimiz** iletilecek. AI Mail'in yeni tasarımı hazır ama çalışan sürüme geçmedi; eklemeler o tasarıma gider ki iş iki kez yapılmasın. AI Drive'ın Tezgâh dışındaki tasarımı henüz yok; ona tasarım notu yazıldı.
 
-> **Okumadan önce (Mustafa'nın isteği, 22 Aralık):** Bu dört ürün hakkında dün konuştuklarımızı kendi belleğinden iyice tara. Sonra 11 §1.4 ile karşılaştır; eksik ya da yanlış yazdığım kararı söyle.
+> **Bu okumada (22 Aralık):** Geçmiş kayıt incelemen işlendi. Önce 11 §3.1'e bak (AI Mail işlev karşılaştırması), sonra §1.4, §4 başındaki not, §5 ve §6'nın sahiplik tablolarına. AI Contacts V1 tasarımın Claude'a ulaşmadıysa §4'ün değerlendirmesini beklet.
 
-1. [11 · AI uygulamaları](11-ai-uygulamalari.md) (Taslak 3; gerçek ekranlara ve 16–21 Aralık konuşmalarına göre): tamamı; **bölüm 10** (yedi soru). Eklenmesini istediğin başka bir şey varsa yaz; şablon değişikliği önerme.
+1. [11 · AI uygulamaları](11-ai-uygulamalari.md) (Taslak 4; gerçek ekranlara ve 16–21 Aralık konuşmalarına göre): tamamı; **bölüm 10** (yedi soru). Eklenmesini istediğin başka bir şey varsa yaz; şablon değişikliği önerme.
 2. [01 · Kurallar](01-ortak-gezinme-kurallari.md): yalnız **(1.4)** işaretli yerler (P9 tablosu, P10, P11).
 3. [10 · Çalışan ve bilgi ailesi](10-calisan-ve-bilgi.md): yalnız **§3.3** (tamamlama politikası), **§5.1–5.2** (sayfanın sahibi, WORK'e aktarım) ve **§9**.
 
