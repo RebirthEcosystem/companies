@@ -67,6 +67,8 @@ Varyantlar: ceviz, yeşil, kum.
 |---|---|---|
 | T4 masa | 15.000 TL; yeni listede 15.500 TL | B2B fiyat farkı örneği |
 | Ayak profili | — | MRP malzeme örneği |
+| H-20 menteşe seti | 50 USD | İthal ürün; dövizli satış örneği |
+| K-7 döşeme kumaşı | 30 EUR / metre | Dövizli satış örneği |
 
 ## Kayıtlar
 
@@ -82,6 +84,7 @@ Varyantlar: ceviz, yeşil, kum.
 | S-240 | Sitede dört M2 ceviz: 4 × 9.500 = 38.000 TL. | E-Ticaret |
 | S-104 | Mağazada 10.000 TL'lik satış; 100 puan kazandırır. | Pazarlama ve Sadakat |
 | F-201 | Ekin Bayi'nin açık faturası. | B2B, ERP |
+| F-3050 | Atlas Yapı’ya Türk lirası fatura: 4 M2 (40.000 TL) + 20 H-20 (1.000 USD) + 10 m K-7 (300 EUR); örnek kurlar 40 ve 45; toplam 93.500 TL = 2.337,50 USD. Cari dolar takipli; ödeme kuru 42 → 4.675 TL kur farkı. | ERP |
 | F-1048 | 28 Aralık'ta kesilip 15 Ocak'ta tahsil edilen fatura. | ERP |
 | F-2048 | Murat İnşaat'ın ödeme sözüne bağlı fatura. | AI Mail, Otomasyon |
 | #2184 | Ekin Bayi'nin menteşe arızası destek talebi. #2185 aynı mesajdaki fatura kopyası isteği. | Destek Masası, Servis |

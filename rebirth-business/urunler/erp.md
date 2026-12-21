@@ -2,7 +2,7 @@
 
 **Her rakamın nasıl oluştuğunu görün. İşlemin izini sürün, aynı yerden harekete geçin.**
 
-21 Aralık 2026 · [Rebirth Business](../README.md) · [Tezgâh](../platform/tezgah.md) · [Satıştan tahsilata](#belge-akisi) · [Raporlama](#analiz)
+21 Aralık 2026 · [Rebirth Business](../README.md) · [Tezgâh](../platform/tezgah.md) · [Satıştan tahsilata](#belge-akisi) · [Dövizli işlemler](#doviz) · [Raporlama](#analiz)
 
 Rebirth ERP, işletmenizin satıştan tahsilata ve satın almadan ödemeye uzanan işlerini aynı ticari kayıtlar üzerinden yürütmenizi sağlar. Bir bayi siparişinin ne kadarını teslim ettiğinizi, hangi satırları faturaladığınızı ve hangi alacakların açık kaldığını aynı işlemden izlersiniz. Ürün, fiyat, cari hesap, stok ve finans bilgilerine ihtiyaç duyduğunuz yerde ulaşır, genel muhasebe ve elektronik belge süreçlerini bu kayıtlarla birlikte yönetirsiniz.
 
@@ -63,6 +63,8 @@ ERP Ürünler fiyat geçmişini satış kanalı bazında tutar. [E-Ticaret](e-ti
 <img src="gorseller/erp-05-stok.svg" width="840" alt="120 elde, 35 siparişe rezerve, 5 taslak transferde. Kullanılabilir 80 ve beklenen 50 ile tahmini miktar 130.">
 
 **Gelen mal hangi siparişe ayrılır?** Mal kabulünde tahsis önizlemesi, gelen miktarın bekleyen siparişlere nasıl dağılacağını gösterir. Varsayılan sıra sipariş tarihidir; şirket önceliği değiştirebilir. Bayi bekleyen kalanı iptal edebilir. MRP’de üretilen mamul, üretimi doğuran siparişe ayrılır.
+
+**Lot ve son kullanma tarihi.** Lotla izlenen üründe mal kabulünde ve üretim girişinde lot numarası, gerekiyorsa son kullanma tarihiyle kaydedilir. Ayırma ve sevkte varsayılan sıra önce bitecek lottur; şirket ürün bazında değiştirebilir. Tarihi geçen lot kullanılabilir stoktan düşer. Her sevk ve fatura satırı hangi lotun gittiğini taşır; bir üretici partisiyle ilgili soru geldiğinde lot kartından o lotun hangi müşterilere, hangi belgelerle gittiğini ve depoda ne kadar kaldığını görürsünüz. Satılan lotu geri çağırırken müşteri listesi buradan gelir.
 
 **Karantina** ayrı bir stok durumudur. Kalite kontrolünde reddedilen veya incelemedeki ürün kullanılabilir stoktan düşer; karar sonrası kullanılabilir stoğa döner ya da hurdaya ayrılır ve maliyeti ilgili iş emrine yansır.
 
@@ -152,11 +154,11 @@ Satış hedefiyle gerçekleşeni karşılaştırırken ekip ve temsilci hedefler
 
 **Açıklama, görme yetkiniz kadar ayrıntı gösterir.** Bir satış miktarını görebilmek, o ürünün maliyetini veya kârını görüntüleme yetkisi vermez.
 
-<a id="ajan"></a>
-
 <a id="proje"></a>
 
 **Proje boyutu.** Gelir, maliyet ve bütçeyi finansal proje boyutuyla izlersiniz. [WORK](work.md) operasyonel projenin sahibidir; birden fazla WORK projesi aynı finansal projeye bağlanabilir, finansal karşılığı olmayan WORK projesi de açılabilir. WORK’ten gelen faturalanabilir efor bu boyuta yazılır.
+
+<a id="ajan"></a>
 
 ## 12 · Yapay zekâya hangi işi devredebilirim?
 
@@ -203,5 +205,29 @@ Siteye atama tek başına yayın başlatmaz. [CMS editörü](cms.md#vitrin) site
 **E-postadan siparişe.** [AI Mail’den gelen 40 adetlik ayrı talebi](gorseller/mail-siparis.svg) taslak olarak açar, müşteri, fiyat ve teslim koşullarını doğrularsınız. Talep edilen tarih otomatik teslim sözüne dönüşmez. Banka hesabı değişikliği veya ödeme isteği [ayrı incelemeye](ai-mail.md#banka-bilgisi-değiştiğinde) gider.
 
 **Teklifin muhatabı ve eki.** [Kişi ve Kuruluş Hizmeti](../platform/kisi-ve-kurulus.md) ile güncel satın alma sorumlusunu seçer, [AI Contacts](ai-contacts.md) ile son görüşmedeki sözü incelersiniz. Muhatap değişse de eski teklif ve bakiye aynı caride kalır. Ürün kartı güncel fotoğrafı izlerken gönderilen teklif müşterinin gördüğü sürümü korur.
+
+<a id="doviz"></a>
+
+## 15 · Fiyatı dolar olan ürünü lira faturayla nasıl satarım?
+
+Her ürünün fiyatı kendi para biriminde tutulur. M2 sandalye Türk lirası, ithal H-20 menteşe seti dolar, K-7 döşeme kumaşı euro fiyatlıdır. Fiyat listeleri ve [B2B koşul künyesi](b2b.md) de para birimini ve kuru taşır.
+
+**Bir belgede üç para birimi.** Atlas Yapı’ya Türk lirası fatura kesiyorsunuz: 4 M2 sandalye (40.000 TL), 20 H-20 menteşe seti (20 × 50 USD) ve 10 metre K-7 kumaş (10 × 30 EUR). Belgenin bir **belge para birimi** vardır, burada Türk lirası. Satırdaki her yabancı para birimi için belgede bir **belge kuru** bulunur. Örnek kurlarla 1 USD = 40 TL ve 1 EUR = 45 TL ise menteşe satırı 40.000 TL, kumaş satırı 13.500 TL olur; belge toplamı vergiler hariç 93.500 TL’dir.
+
+**Kur nereden gelir?** Belgeye yeni bir para birimi girdiğinde kur şirketin seçtiği yolla gelir:
+
+| Kur politikası | Ne olur? |
+|---|---|
+| Güncel kuru al | Kur, ülke paketinde tanımlı kur kaynağından veya şirketin seçtiği bankanın kurundan o anki değeriyle gelir. |
+| Her seferinde sor | “Güncel kuru mu alalım, kendiniz mi gireceksiniz?” sorusu çıkar; sözleşmede anlaşılan kuru yazabilirsiniz. |
+| Boş başla | Kur boş gelir. Kesinleştirmeye çalıştığınızda eksik kur gösterilir; kur girilmeden belge kesinleşmez. |
+
+Politika şirket, belge türü veya cari bazında belirlenebilir. Elle girilen kur güncel kurdan şirketin belirlediği oranın üzerinde saparsa uyarı görünür. Kesinleşen belge her kuru, kaynağını ve alındığı zamanı saklar; kaynak kur sonradan değişse de belge değişmez. Belge Türk lirası kesilse de kurlar belgeyle birlikte kaydedilir. Yabancı para birimiyle kesilen belgede Türk lirası karşılığının ve kurun nasıl gösterileceğini, vergi matrahının hangi para biriminde hesaplanacağını [ülke paketi](../platform/yerellestirme.md#ulkeler) belirler.
+
+**Dolarla takip edilen cari.** Atlas Yapı ile dolar üzerinden anlaştınız. Cari kartın **takip para birimi** dolardır. Aynı fatura Türk lirası kesilir ama açık kalem hem 93.500 TL hem 2.337,50 USD olarak tutulur; satırlardaki euro ve Türk lirası tutarları belge kuruyla dolara çevrilir. Belge para birimini dolar seçerseniz fatura dolar kesilir, Türk lirası ve euro satırlar aynı yolla dolara çevrilir.
+
+**Ödeme geldi, kur değişti.** Atlas Yapı 2.337,50 USD’yi kurun 42 TL olduğu gün öder. Dolar tarafı kapanır, Türk lirası tarafında 4.675 TL fark kalır. ERP bu farkı gösterir ve **kur farkı faturası** önerir: Türk lirası kesilir, dolar tutarı sıfırdır ve açık kalemi kapatır. Fark sizin lehinizeyse faturayı siz kesersiniz; aleyhinizeyse karşı taraftan gelecek faturayı beklersiniz. Vergi oranı ve belge kuralları ülke paketinden gelir. Ay sonunda birden çok cari için kur farklarını [toplu karar ekranında](../platform/karar-ve-onay.md#toplu-karar-ekranı) önizler, yalnız seçtiklerinizi kesersiniz. Kısmi tahsilatta fark yalnız ödenen kısım için hesaplanır.
+
+Dönem sonunda açık dövizli kalemlerin değerlemesi muhasebede ayrı yapılır; kur farkı faturası yerine geçmez.
 
 [Ürün haritası](../README.md) · [Tezgâh](../platform/tezgah.md) · [Yönetim Merkezi](yonetim.md) · [Orbit](orbit.md)

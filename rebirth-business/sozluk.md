@@ -61,6 +61,10 @@
 
 | Kavram | Tek cümlede | Nerede | Karıştırılan komşusu |
 |---|---|---|---|
+| Belge para birimi | Belgenin kesildiği para birimi. Satırlar başka para birimlerinde olabilir. | [ERP](urunler/erp.md#doviz) | Takip para birimi |
+| Belge kuru | Belgedeki her yabancı para birimi için kaydedilen kur; kaynağı ve zamanıyla saklanır, kesinleşince değişmez. | [ERP](urunler/erp.md#doviz) | Güncel kur |
+| Takip para birimi | Cari hesabın açık kalemlerinin izlendiği para birimi; döviz üzerinden anlaşılan caride belge Türk lirası kesilse de açık kalem dövizle izlenir. | [ERP](urunler/erp.md#doviz) | Belge para birimi |
+| Kur farkı faturası | Döviz tarafı kapanan açık kalemde kalan Türk lirası farkını kapatan, Türk lirası kesilen fatura. | [ERP](urunler/erp.md#doviz) | Kur değerlemesi |
 | Rebirth POS | Mağaza satış uygulaması; her zaman tam adla anılır. | [POS](urunler/pos.md) | Sanal POS, kart cihazı |
 | Kasa (terminal) | Mağazadaki POS satış noktası, örneğin Kasa 02. | [POS](urunler/pos.md) | Nakit kasası, AI Identity kasası |
 | Nakit kasası | ERP Finans'ta para hareketlerini tutan hesap. | [ERP](urunler/erp.md) | Kasa (terminal) |

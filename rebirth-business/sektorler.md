@@ -48,7 +48,7 @@ Liman Dış Ticaret Uzak Doğu’dan küçük ev aletleri ithal eder, kendi mark
 
 **Harici ERP ile.** [Entegrasyon Merkezi](urunler/entegrasyon.md)’nde bağlantıyı kurarken varsayılan sahipliği kabul eder: sipariş ve satış noktası kaydı Rebirth’te, fatura, e-belge ve stok düşümü kendi ERP’sinde. Ürün kodları ve fiyatlar eşlenir; iki sistem çelişirse yetkili kişi farkı inceler. Rebirth uygulamaları harici ERP’nin veri yapısını bilmez.
 
-**Tedarikçi takibi.** Tedarikçi proforma faturayı ve yükleme tarihini e-postayla gönderir. [AI Mail](urunler/ai-mail.md)’de yükleme belgesi için bir beklenti tanımlanır; belge tarihinde gelmezse hatırlatma düşer. Döviz cinsinden fiyat listesi eki [Veri Entegrasyon Stüdyosu](urunler/veri-entegrasyon-studyosu.md)’nda para birimiyle birlikte eşlenir.
+**Tedarikçi takibi.** Tedarikçi proforma faturayı ve yükleme tarihini e-postayla gönderir. [AI Mail](urunler/ai-mail.md)’de yükleme belgesi için bir beklenti tanımlanır; belge tarihinde gelmezse hatırlatma düşer. Döviz cinsinden fiyat listesi eki [Veri Entegrasyon Stüdyosu](urunler/veri-entegrasyon-studyosu.md)’nda para birimiyle birlikte eşlenir. Ürünlerin dolar fiyatı korunur; Türk lirası satışta belge kuru ve kur politikası [ERP](urunler/erp.md#doviz)’de anlatıldığı gibi uygulanır.
 
 **Kanallar ve kota.** 600 adetlik blender stoğunun 200’ü kendi sitesine, 300’ü iki pazaryeri mağazasına, 100’ü yedeğe ayrılır. Sitedeki satış kotası yayın ortamında durur: sepetteki rezervasyon kotadan anında düşer, düğüm siparişi çektikçe Ticari Çekirdek’teki rezervasyona dönüşür. Vitrin [CMS](urunler/cms.md)’te Türkçe ve İngilizce hazırlanır; ürünün temel çevirisi Ticari Çekirdek’teki ürün kartındadır, CMS yalnız sitedeki metni ekler.
 
