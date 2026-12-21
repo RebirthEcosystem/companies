@@ -144,9 +144,11 @@ Mobilya A.Ş.’nin 28 Aralık’ta Deniz Otelcilik’e kestiği [100.000 TL’l
 
 ERP Ürün Kartı’ndaki **Yayına Hazırlık** ile mağaza, site, portal ve pazaryeri mağazalarını seçersiniz. [Rebirth Orbit](orbit.md) kullanıyorsanız Yayın Matrisi aynı [ürün–nokta kaydını](../platform/satis-ve-yayin-noktalari.md) düzenler. ERP hazırlığı hesaplar, Orbit noktaya özgü sunumu ve yayını yönetir. **Satış Noktası Performansı** satışları belgedeki noktaya göre karşılaştırır. Sevkiyat deposu satışın nereden geldiğini tek başına göstermez.
 
+Siteye atama tek başına yayın başlatmaz. [CMS editörü](cms.md#vitrin) siteye atanmış modellerden bir ana sayfa seçkisi hazırlar. Bu seçim ERP’deki atamayı değiştirmez.
+
 <img src="gorseller/erp-14-ekosistem.svg" width="840" alt="ERP ve Orbit tek ürün–nokta atamasını kullanır. Kurumsal sitede fiyat gizlenir, bayi portalı fiyat gösterir, pazaryeri kategori bekler.">
 
-[CMS](cms.md) ile M2’yi sergiler, [B2B](b2b.md) ile bayi siparişlerini, [E-Ticaret](e-ticaret.md) ile çevrimiçi mağazayı, [POS](pos.md) ile mağaza satışını, [MRP](mrp.md) ile üretimi yönetirsiniz.
+[Rebirth CMS](cms.md#vitrin) ile M2’yi ürün şablonunda sergiler, [B2B](b2b.md) ile bayi siparişlerini, [E-Ticaret](e-ticaret.md) ile çevrimiçi mağazayı, [POS](pos.md) ile mağaza satışını, [MRP](mrp.md) ile üretimi yönetirsiniz.
 
 **E-postadan siparişe.** [AI Mail’den gelen 40 adetlik ayrı talebi](gorseller/mail-siparis.svg) taslak olarak açar, müşteri, fiyat ve teslim koşullarını doğrularsınız. Talep edilen tarih otomatik teslim sözüne dönüşmez. Banka hesabı değişikliği veya ödeme isteği [ayrı incelemeye](ai-mail.md#banka-bilgisi-değiştiğinde) gider.
 

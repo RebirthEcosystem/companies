@@ -2,7 +2,7 @@
 
 **Tüm yazılımlardan bağımsız, tüm yazılımlara bağlı.**
 
-20 Aralık 2026 · [Ürün tanıtımı PDF](destek-masasi.pdf)
+21 Aralık 2026 · [Ürün tanıtımı PDF](destek-masasi.pdf)
 
 Rebirth Destek Masası, müşterilerinize, bayilerinize ve çalışanlarınıza verdiğiniz desteği tek merkezden yönetmenizi sağlar. Farklı kanallardan gelen mesajları bir arada görür, her talebi doğru ekibe atar ve ilk temastan çözümün doğrulanmasına kadar takip edersiniz.
 
@@ -29,6 +29,8 @@ Her şirket için ayrı destek ekipleri kurabilir, aynı şirket içinde birden 
 ### Müşterinin yazdığı adres yol gösterir
 
 Kanalı bağlarken şirketi seçin. Döşemealtı projesinin web formundan gelen mesaj İnşaat A.Ş.’ye, bayi WhatsApp hattından gelen mesaj Mobilya A.Ş.’ye ulaşır. Müşteriye yeniden şirket sormadan [Otomasyon](otomasyon.md) kurallarıyla talebi konusuna göre yönlendirin.
+
+[Rebirth CMS’te](cms.md#formlar) yalnızca destek için yönlendirdiğiniz başvurular bu akışa girer. Genel iletişim formuna yazılan bir soru CMS’te yanıtlanabilir.
 
 Ortak hatta şirket belirsizse mesaj, yetkili temsilci şirketi doğrulayana kadar ön kabulde bekler. Ajanın yönlendirme önerisi müşteri geçmişini açmaz. Aynı temsilci iki şirkete hizmet verse bile her talepte yalnızca ilgili şirketin izin verdiği kayıtları görür. Temsilci değiştiğinde talebin sahibi olan şirket değişmez.
 

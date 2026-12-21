@@ -23,7 +23,7 @@ Satırlarda ürünler, sütunlarda tek tek satış ve yayın noktaları yer alı
 
 [Satış ve Yayın Noktaları](../platform/satis-ve-yayin-noktalari.md) ürünle nokta arasındaki atamayı bir kez tutar. ERP Ürün Kartı’ndaki [Yayına Hazırlık](erp.md#noktalar) ve Orbit’teki **Yayın Matrisi** aynı kaydı düzenler. Bir ekranda seçtiğiniz ürünü diğerinde yeniden seçmezsiniz.
 
-Rebirth ERP bağlı değilse Orbit, harici ERP’den veya onaylı dosyadan gelen ürünlerin yayına hazırlığını aynı kurallarla hesaplar. Ürünü Rebirth ERP’de yönetmeye başladığınızda hazırlık hesabını ERP devralır. Orbit bu sonucu gösterir. Her ürün ve nokta için tek bir hazırlık sonucu vardır.
+Harici ERP’den veya onaylı bir dosyadan Orbit’e aldığınız ürünlerin yayına hazırlığını Orbit hesaplar. Ürünü Rebirth ERP’de yönetmeye başladığınızda hazırlık hesabını ERP devralır. Orbit bu sonucu gösterir. Her ürün ve nokta için tek bir hazırlık sonucu vardır.
 
 ## Aynı ürünün her noktadaki sunumu
 
@@ -34,6 +34,8 @@ Rebirth ERP bağlı değilse Orbit, harici ERP’den veya onaylı dosyadan gelen
 <img src="gorseller/kanal-kontrol.svg" width="760" alt="A mağazasında açıklama, görseller ve fiyat hazır. Eksik kategori eşlemesi diğer yayınları durdurmuyor.">
 
 **Vitrin sıralaması** ile kendi sitenizde yeni koleksiyonu en üste sabitler, ürünleri sürükleyerek sıralar, tükenenleri aşağı taşırsınız. Bayi portalında farklı bir sıra kullanabilirsiniz. Dış pazaryerlerinde yalnızca sağlayıcının açtığı vitrin alanlarını düzenlersiniz.
+
+[Rebirth CMS’te](cms.md#vitrin) kategori listesini Orbit’teki sırayla gösterebilirsiniz. Editörün ana sayfada öne çıkardığı sekiz ürün ayrı bir seçkidir. Bu seçim kategori sırasını, ürün atamasını veya yayın yetkisini değiştirmez.
 
 ## Satışa kaç adet açılsın?
 

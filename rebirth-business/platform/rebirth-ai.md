@@ -30,6 +30,8 @@ Dış yapay zekâ istemcileri varsayılan olarak salt okunur çalışır. Açık
 
 [AI Mail’e gelen](../urunler/ai-mail.md#gelen-e-postadan-iş-kaydına) metinler ve dosya ekleri ajan için kaynak veridir. İçlerinde yazan talimatlar ajanın görevini, işlem izinlerini veya onay koşullarını değiştiremez. Bu kural dahili ve harici ajanlara aynı şekilde uygulanır.
 
+[Rebirth CMS’te](../urunler/cms.md#tasarim) izin verdiğiniz marka ve ürün bilgileriyle ilk site taslağını hazırlayabilirsiniz. Tasarım paketini dışarıya vermeden önce içeriğini siz seçersiniz. Taslağın oluşturulması yayın yetkisi vermez.
+
 ## Bulgular ve kapsam
 
 [AI Drive’da](../urunler/ai-drive.md#belge-karşılaştırma) iki sözleşmeyi karşılaştırdınız. Yeni metnin 120 sayfasından 17’si okunamadı. Asistan teslim süresinin yazdığı sayfayı açar. Gecikme cezası için yalnızca okuyabildiği 103 sayfada eşleşme bulamadığını söyler.

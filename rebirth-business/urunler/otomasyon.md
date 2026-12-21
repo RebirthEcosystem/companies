@@ -55,7 +55,7 @@ Bir holdingin şirketlerine ayrı ekipler kurabilir veya hepsine tek bir [Destek
 
 ### Şirketi bağlantıdan, ekibi konudan belirleyin
 
-Döşemealtı projesi için web formundan gelen fiyat sorusu İnşaat A.Ş.’nin satış ekibine, özel müşteri panelinden gelen hata bildirimi Yazılım A.Ş.’nin teknik ekibine gider. Müşteriye şirket sorulmaz. Temsilci yalnızca yetkili olduğu talepleri şirket rozetleriyle görür. Başka bir talebe geçtiğinde her kayıt kendi şirketinin erişim kurallarıyla açılır.
+Döşemealtı projesi için [web formundan](cms.md#formlar) gelen fiyat sorusu İnşaat A.Ş.’nin satış ekibine, özel müşteri panelinden gelen hata bildirimi Yazılım A.Ş.’nin teknik ekibine gider. Müşteriye şirket sorulmaz. Temsilci yalnızca yetkili olduğu talepleri şirket rozetleriyle görür. Başka bir talebe geçtiğinde her kayıt kendi şirketinin erişim kurallarıyla açılır.
 
 Fintech A.Ş.’ye bağlı WhatsApp hattında şirketi bağlantı belirler. “Havale itirazı” ifadesi yalnızca İşlem İtirazı ekibinin seçiminde kullanılır.
 

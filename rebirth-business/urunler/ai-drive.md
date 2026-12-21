@@ -4,7 +4,7 @@
 
 Rebirth AI Drive, kişisel dosyalarınızı ve ekibinizin belgelerini yönettiğiniz bağımsız uygulamadır. Bir ürün fotoğrafını yenilerken hangi mağazaların değişeceğini, geçen ay müşteriye hangi sürümün gittiğini ve o fotoğraftan hangi baskı dosyalarının üretildiğini görürsünüz. **Dosya Kâhyası** belgeleri okur, aralarındaki farkları gösterir ve düzenleme işlerini sizin belirlediğiniz sınırlar içinde yürütür.
 
-20 Aralık 2026 · [Rebirth Business](../README.md) · Katman 4a · Temel uygulamalar
+21 Aralık 2026 · [Rebirth Business](../README.md) · Katman 4a · Temel uygulamalar
 
 [Düzen](#düzen) · [Bağ](#bağ) · [Güven](#güven) · [Yardım](#yardım)
 
@@ -60,15 +60,17 @@ Görselin hangi varyantlara aktarılacağını [ERP’deki ürün kuralları](er
 
 **Kullanım defterinde** bir fotoğrafı seçtiğinizde hangi uygulamanın, hangi kayıtta, hangi amaçla ve hangi sürümü kullandığını görürsünüz. **Etki önizlemesi** yeni sürümü yayımlamadan önce değişecek ve korunacak kullanımları ayırır.
 
-<img src="gorseller/drive-surum.svg" width="760" alt="Dördüncü sürüm yayımlanınca ürün kartı ve CMS güncellenir. T-826 teklifi üçüncü sürümde kalır.">
+<img src="gorseller/drive-surum.svg" width="760" alt="Ürün kartı ve CMS taslağı sürüm 4’ü izler. Canlı site ve gönderilmiş T-826 teklifi sürüm 3’ü korur.">
 
 Bağlama biçimini genellikle işin kuralı belirler. Her dosya seçiminde yeniden karar vermeniz gerekmez.
 
 | Bağlama biçimi | Örnek | Sürüm değiştiğinde |
 |---|---|---|
-| Güncel sürümü izle | Ürün kartı ve [CMS](cms.md) vitrini | Yayımlanan dördüncü sürümü gösterir. |
-| Belirli sürüme sabitle | Deniz Otelcilik’e giden T-826 | Gönderilen üçüncü sürümü açar. |
+| Güncel sürümü izle | Ürün kartı ve [CMS](cms.md#yayin) sayfa taslağı | Yayımlanan dördüncü sürümü gösterir. |
+| Belirli sürüme sabitle | Canlı CMS sayfası ve gönderilen T-826 | Canlı sayfa yeni yayına kadar üçüncü sürümü gösterir. Gönderilen teklif aynı sürümü korur. |
 | Kesinleşince sabitle | Muhasebe fişinin dayanağı | Taslak günceli izler. Kesinleştiği anda kullanılan sürüm korunur. |
+
+[Rebirth CMS’te yayına aldığınız sayfa](cms.md#yayin) o yayında kullanılan görsel sürümüne bağlı kalır. Yeni dosyayı önce taslakta incelersiniz. CMS’in ortak Drive Hizmeti’ni kullanması için ayrıca AI Drive edinmeniz gerekmez.
 
 <img src="gorseller/drive-sabitle.svg" width="800" alt="Taslak fiş ikinci sürümden üçüncüye geçer. Kesinleşince üçüncü sürüme sabitlenir ve sonraki yüklemeden etkilenmez.">
 

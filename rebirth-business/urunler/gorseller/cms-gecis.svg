@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="436" viewBox="0 0 920 436" font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="title desc"><title id="title">Yeni tasarımı dene   /   Geçiş provası</title><desc id="desc">Tasarım değişikliği provasında ürünler ve yazılar eşleşiyor. Güç hesaplayıcısı uyarlama bekliyor. Eski ürün adresi yeni adrese yönlendiriliyor.</desc>
+<rect x="0" y="0" width="920" height="436" rx="18" fill="#101b28"/>
+<rect x="25" y="25" width="5" height="13" rx="2" fill="#83e7cc"/>
+<rect x="33" y="21" width="5" height="17" rx="2" fill="#87bcff"/>
+<rect x="41" y="17" width="5" height="21" rx="2" fill="#d9f56c"/>
+<text x="65" y="39" fill="#f3f6fc" font-size="21" font-weight="700" text-anchor="start">Yeni tasarımı dene   /   Geçiş provası</text>
+<text x="895" y="37" fill="#bfceda" font-size="14" font-weight="700" text-anchor="end">REBIRTH CMS   /   TEMSİLİ</text>
+<text x="40" y="86" fill="#bfceda" font-size="14" font-weight="700" text-anchor="start">İÇERİK</text>
+<text x="306" y="86" fill="#bfceda" font-size="14" font-weight="700" text-anchor="start">MEVCUT</text>
+<text x="462" y="86" fill="#bfceda" font-size="14" font-weight="700" text-anchor="start">YENİ TASARIM</text>
+<text x="670" y="86" fill="#bfceda" font-size="14" font-weight="700" text-anchor="start">KONTROL</text>
+<rect x="23" y="102" width="874" height="41" rx="6" fill="#1b2c3d"/>
+<text x="40" y="128.5" fill="#f3f6fc" font-size="16" font-weight="700" text-anchor="start">Ürün sayfaları</text>
+<text x="306" y="128.5" fill="#bfceda" font-size="16" font-weight="400" text-anchor="start">180</text>
+<text x="462" y="128.5" fill="#bfceda" font-size="16" font-weight="400" text-anchor="start">180 eşleşme</text>
+<text x="670" y="128.5" fill="#83e7cc" font-size="16" font-weight="700" text-anchor="start">Hazır</text>
+<rect x="23" y="147" width="874" height="41" rx="6" fill="#152538"/>
+<text x="40" y="173.5" fill="#f3f6fc" font-size="16" font-weight="700" text-anchor="start">Blog yazıları</text>
+<text x="306" y="173.5" fill="#bfceda" font-size="16" font-weight="400" text-anchor="start">42</text>
+<text x="462" y="173.5" fill="#bfceda" font-size="16" font-weight="400" text-anchor="start">42 eşleşme</text>
+<text x="670" y="173.5" fill="#83e7cc" font-size="16" font-weight="700" text-anchor="start">Hazır</text>
+<rect x="23" y="192" width="874" height="41" rx="6" fill="#1b2c3d"/>
+<text x="40" y="218.5" fill="#f3f6fc" font-size="16" font-weight="700" text-anchor="start">Güç hesaplayıcısı</text>
+<text x="306" y="218.5" fill="#bfceda" font-size="16" font-weight="400" text-anchor="start">1</text>
+<text x="462" y="218.5" fill="#bfceda" font-size="16" font-weight="400" text-anchor="start">Yer ayrılmamış</text>
+<text x="670" y="218.5" fill="#ffcd82" font-size="16" font-weight="700" text-anchor="start">Uyarlama gerekli</text>
+<rect x="23" y="257" width="874" height="99" rx="10" fill="#f8f7ef"/>
+<text x="42" y="287" fill="#485e6f" font-size="16" font-weight="700" text-anchor="start">301    /    Kalıcı yönlendirme</text>
+<text x="42" y="328" fill="#142635" font-size="18" font-weight="700" text-anchor="start">/urun/100</text>
+<path d="M189 322H398m-10 -7l10 7 -10 7" stroke="#485e6f" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="427" y="327" fill="#142635" font-size="18" font-weight="700" text-anchor="start">/tr/jeneratorler/kg-100</text>
+<rect x="24" y="382" width="872" height="1" rx="0.5" fill="#35475e"/>
+<text x="26" y="415" fill="#83e7cc" font-size="16" font-weight="700" text-anchor="start">Yeni tasarımı önizlerken mevcut site yayında kalır. Eksikleri giderip tekrar deneyin.</text>
+</svg>

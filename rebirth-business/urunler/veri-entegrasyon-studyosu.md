@@ -2,7 +2,7 @@
 
 **Tedarikçinizin dosyasını kendi düzeninde alın. Rebirth’te hangi bilginin nereye gideceğini bir kez gösterin.**
 
-20 Aralık 2026 · [Rebirth Business](../README.md) · [Entegrasyon Merkezi](entegrasyon.md)
+21 Aralık 2026 · [Rebirth Business](../README.md) · [Entegrasyon Merkezi](entegrasyon.md)
 
 Veri Entegrasyon Stüdyosu, hazır aktarım şablonu bulunmayan Excel, XML ve JSON dosyalarını stok, cari, fatura ve diğer iş kayıtlarına dönüştürmenizi sağlar. Stüdyo’yu **Tümü** menüsündeki ortak araçlardan veya çalıştığınız kayıt ekranından açabilirsiniz. Stok ekranından başladığınızda hedef kayıt türü hazır gelir.
 
@@ -31,6 +31,10 @@ Sayı ve tarih biçimlerini, birim dönüşümlerini ve alan eşlemelerini kontr
 Bir satış faturasındaki müşteri kodu mevcut cari karta, ürün kodları da stok kartlarına bağlanır. İş kuralları ve kaynak verileri yeterliyse Stüdyo, fatura satırlarını ve gerekli kayıt ilişkilerini ayrıca eşlemenize gerek kalmadan oluşturur.
 
 Aynı müşteri kodu birden fazla adayla eşleşiyorsa seçimi siz yaparsınız. Yeni bir cari kartı gerekiyorsa zorunlu bilgiler ve kart açma yetkisi kontrol edilir. **Ana kayıt ve ilişkili kayıtlar aynı şirketin sınırları içinde, ilgili uygulamanın kurallarıyla oluşturulur.**
+
+## Web sitesini taşırken
+
+[Rebirth CMS’e geçerken](cms.md#tasima) eski sitenizden aldığınız dosyadaki sayfa başlığını, dili, içeriği ve eski adresi eşleyin. Prova sırasında iki eski sayfanın aynı yeni adresi kullandığını görebilirsiniz. Çakışmayı giderip yönlendirmeleri kontrol ettikten sonra aktarımı başlatın. Aktarım siteyi kendiliğinden yayımlamaz.
 
 ## Rebirth Geçiş Asistanı
 

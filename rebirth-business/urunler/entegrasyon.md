@@ -2,7 +2,7 @@
 
 **Bir şirket için bağlantıyı bir kez kurun. Hangi uygulamanın ne yapabileceğini ayrı ayrı belirleyin.**
 
-20 Aralık 2026 · [Rebirth Business](../README.md) · [Ortak hizmetler](../platform/hizmetler.md)
+21 Aralık 2026 · [Rebirth Business](../README.md) · [Ortak hizmetler](../platform/hizmetler.md)
 
 Rebirth Entegrasyon Merkezi, banka hesapları, kargo hizmetleri, ödeme sistemleri, pazaryerleri ve iletişim sağlayıcılarıyla kurduğunuz bağlantıları Rebirth uygulamalarının ortak kullanımına sunar. Aynı şirketin Destek Masası ve CRM ekipleri tek bir WhatsApp hattıyla çalışabilir. Her ekip, kendi işinin gerektirdiği işlemlere erişir.
 
@@ -17,6 +17,14 @@ Müşteri “Rapor modülü hata veriyor” yazdığında Entegrasyon Merkezi, m
 Holdingin genel hattında şirket doğrulanamıyorsa mesaj ön kabulde bekler. Konu bir yönlendirme önerisine yardımcı olur. Şirket kayıtlarına erişim için hedef şirketin doğrulanması ve kullanıcının yetkisi gerekir.
 
 [AI Mail’deki](ai-mail.md#gelen-e-postadan-iş-kaydına) bir sipariş isteğini ERP’ye taşırken bağlayıcı yetkili posta hesabını şirketle eşleştirir. Gönderenin metinde başka bir şirket adı yazması bağlantının kapsamını değiştirmez. Taslağın kesinleşmesini ERP’nin işlem yetkileri belirler.
+
+<a id="web-formlari"></a>
+
+## Web formunun şirketi nasıl belirlenir?
+
+[Rebirth CMS formu](cms.md#formlar) şirketi sitenin kaydından alır. Kendi siteniz için ayrıca webhook kurmanız gerekmez. Harici bir web formunda ise [Bağlantılarım](baglantilarim.md) üzerinden şirketi ve izin verilen hedefi tanımlarsınız. Ziyaretçinin forma yazdığı şirket adı bu bağlantının kapsamını değiştirmez.
+
+Bağlantı profilinin dışarıya yayın izni, dışarıdan form yanıtı alma izni vermez.
 
 ## Aynı sağlayıcı hesabı, ayrı şirket bağlantıları
 

@@ -11,7 +11,7 @@ Rebirth, bireylerin ve işletmelerin dijital yaşamlarını, iletişimlerini ve 
 
 **Harita ürün vizyonunu gösterir.** Üstte kullanıcıların seçtiği uygulamalar, altta bunların paylaştığı hizmetler ve haklar var. [Rebirth Meridian](urunler/meridian.md) [Rebirth AI](platform/rebirth-ai.md) hizmetlerini kullanan bağımsız bir çalışma alanıdır. Kişisel ve kurumsal hafızanı oluşturur, sayfalarını iş kayıtlarına bağlar ve ajanlarla birlikte karar alırsın.
 
-Bir kişi [AI Mail](urunler/ai-mail.md) ve [AI Contacts](urunler/ai-contacts.md) ile başlayabilir. İş kurduğunda web sitesini CMS ile açar, satışlarını ERP’ye taşır ve bayi ağı büyüdüğünde B2B’yi ekler. Bir işletme doğrudan Destek Masası ile de başlayabilir. KontrolSoft Yazılım A.Ş. bu farklı giriş noktalarını aynı çalışma ortamında buluşturuyor.
+Bir kişi [AI Mail](urunler/ai-mail.md) ve [AI Contacts](urunler/ai-contacts.md) ile başlayabilir. İş kurduğunda web sitesini [Rebirth CMS](urunler/cms.md) ile açar, satışlarını ERP’ye taşır ve bayi ağı büyüdüğünde B2B’yi ekler. Bir işletme doğrudan Destek Masası ile de başlayabilir. KontrolSoft Yazılım A.Ş. bu farklı giriş noktalarını aynı çalışma ortamında buluşturuyor.
 
 ## Ürün haritası
 
@@ -186,7 +186,7 @@ Müşterinin [Sistem Yönetim Paneli (Node Admin)](platform/node-admin.md) kendi
 | Bileşen | Ne işe yarar? |
 |---|---|
 | **[Rebirth Destek Masası](urunler/destek-masasi.md)** | Müşteri, bayi ve çalışan taleplerini tek kutuda toplar. Her şirketin erişim sınırlarını koruyarak görüşmeleri, ekip atamalarını, hizmet sürelerini ve çözümü takip eder. Ortak ekip her talebi kendi şirketi adına yanıtlar. Hizmet süresinin dolması tek başına yeni talep açmaz. |
-| **[CMS](urunler/cms.md)** | Kurumsal web sitelerinin sayfa, blog, form ve SEO yönetimidir. Ürünleri kendi kataloğundan ya da ERP'den sergiler. |
+| **[Rebirth CMS](urunler/cms.md)** | Markalarınızın çok dilli sitelerini, ürün vitrinlerini ve formlarını ERP olmadan yönetirsiniz. [Tasarım paketini](urunler/cms.md#tasarim) dilediğiniz tasarımcıya veya yapay zekâya verin. [Tasarımı yenilerken](urunler/cms.md#tasima) içeriklerinizi ve adreslerinizi koruyun. |
 | **[Rebirth ERP](urunler/erp.md)** | Satıştan tahsilata, satın almadan ödemeye kadar ürün, stok, cari hesap, finans, muhasebe ve e-belgeleri birlikte yönetirsiniz. [Tekliften tahsilata](urunler/erp.md#belge-akisi) her satırı izler, [kâr düşüşünden alış faturasına](urunler/erp.md#analiz) iner ve satın alma talebi hazırlarsınız. [Mali yıl değiştiğinde](urunler/erp.md#aralıkta-kesilen-fatura-ocakta-gelen-ödeme) ticari geçmiş korunur. |
 | **[Meridian](urunler/meridian.md)** | İlişkili sayfalarda belgeleri, yazışmaları ve kararları bir araya getirir. Uzman ajanlarla seçenekleri değerlendirirsiniz. |
 | **[Rebirth Orbit](urunler/orbit.md)** | Mağaza, site, bayi portalı ve pazaryerlerinde ürün sunumunu, yayını, stok ve fiyat eşitlemesini, siparişleri, iadeleri ve mutabakatı tek merkezden yönetir. Rebirth ERP, harici ERP veya onaylı dosyayla çalışır. |
