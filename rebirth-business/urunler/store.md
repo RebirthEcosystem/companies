@@ -25,7 +25,7 @@ Rebirth Store’da işletmeniz için yazılım satın alır, kullandığınız u
 | Uygulama | Rebirth ERP | Kuruluşunuz ERP kullanım hakkı kazanır. |
 | Modül | Üretim yönetimi | Üretim planlama işlevleri ERP’ye eklenir. |
 | Eklenti | Gelişmiş barkod | Stok işlemlerinde yeni barkod seçenekleri açılır. |
-| Entegrasyon | Kargo bağlantısı | Kendi taşıyıcı hesabınızla sevkiyat hazırlarsınız. |
+| Entegrasyon | Kargo bağlantısı | Kendi taşıyıcı hesabınızı bağlarsınız. Koli takibi ve taşıyıcı karşılaştırması [Lojistik](lojistik.md) kapsamındadır. |
 | Kullanıcı hakkı | Ek ERP kullanıcısı | Yeni bir kullanıcıya erişim atayabilirsiniz. |
 | Kapasite | Ek Drive alanı | Dosya saklama sınırınız artar. |
 | Tüketim paketi | Yapay zekâ kredisi | Kredi kullanan işlemlerde kalan bakiyeyi izlersiniz. |

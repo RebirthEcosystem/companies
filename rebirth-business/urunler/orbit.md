@@ -47,6 +47,8 @@ M2 için kategori eşlemesi tamamlandıktan sonra bu dağılımı uygularsınız
 
 ## Sipariş ve iadeler
 
+Pazaryerinin anlaşmalı kargo etiketini Orbit’in pazaryeri bağlantısından alırsınız. [Rebirth Lojistik](lojistik.md) aynı gönderide kullanılan anlaşmayı, koli hareketlerini ve teslim kanıtlarını gösterir. Pazaryerine sipariş bildirimini Orbit üzerinden iletirsiniz.
+
 Mağazadan gelen sipariş önce Rebirth ERP’nin ticari çekirdeğinde ilgili şirket adına kaydedilir. Harici ERP kullanıyorsanız [Entegrasyon Merkezi](entegrasyon.md) siparişi yetkilendirdiğiniz bağlantı üzerinden o sisteme aktarır. Siparişin geldiği mağazayı, aktarım durumunu ve kargoya verilen satırları tek ekranda izlersiniz. Aynı mağazadan aynı sipariş tekrar geldiğinde Orbit mevcut kaydı bulur. Sonucu belirsiz bir aktarımı tekrarlamadan önce hedefteki durumu kontrol eder.
 
 Örneğin dört sandalyeden üçünü teslim ettiniz. Müşteri birini iade etti, henüz göndermediğiniz dördüncüyü iptal etti. Orbit iki işlemi ilgili sipariş satırlarıyla ilişkilendirir. Geri gelen ürünün stok kabulünü ve para iadesini kendi kaynaklarından ayrı ayrı izlersiniz.

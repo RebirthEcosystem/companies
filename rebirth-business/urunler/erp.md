@@ -62,6 +62,8 @@ M2 ailesinden ceviz varyantını seçtiğinizde o varyantın stok kodunu, birime
 
 Tekliften iadeye kadar aynı belge düzenleyicisini kullanırsınız. **Faturala** dediğinizde ikinci irsaliyeden kalan 15 adet gelir. Stok çıkışı irsaliyeyle yapılmışsa fatura ikinci kez çıkış oluşturmaz. Doğrudan satışta irsaliye yoksa çıkışı fatura kaydeder.
 
+**Koliyi takip edin.** ERP’de tek taşıyıcıdan etiket ve takip numarası alabilirsiniz. [Rebirth Lojistik](lojistik.md) ile aynı sevkiyatın kolilerini ayrı izler, taşıyıcıları karşılaştırır, seferleri ve iade taşımasını yönetir, maliyet ve tahsilat farklarını incelersiniz. Sevkiyat ve irsaliye ERP’de ayrı ama bağlantılı kayıtlardır. Kolilerin teslimi yeni bir stok çıkışı oluşturmaz.
+
 **Tahsilata kadar izleyin.** İade ikinci faturadan düşülür. Bayi ilk faturanın bir bölümünü ödediğinde doğrulanmış tahsilatı o faturaya dağıtır, kalan alacağı aynı siparişten açarsınız. Tahsilat, sevk ve fatura bekleyen miktarları değiştirmez.
 
 ## 07 · Sipariş ettiğim, teslim aldığım ve faturalanan miktarlar aynı mı?

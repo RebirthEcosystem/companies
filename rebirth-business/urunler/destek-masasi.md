@@ -56,6 +56,8 @@ Talebi açan kişinin kim olduğu [Kişi ve Kuruluş Hizmeti’nde](../platform/
 
 <img src="gorseller/destek-temsilci.svg" width="720" alt="M2 sandalye talebinde sipariş ve ödeme bilgileri, bilgi bankası makalesi ve temsilcinin incelemesini bekleyen yapay zekâ taslağı.">
 
+Bayi “Tek koli geldi” diye yazdığında, yetkiniz kapsamında [Rebirth Lojistik’ten](lojistik.md) her kolinin içeriğini, son taşıyıcı bildirimini ve güncelleme saatini talebin içinde görürsünüz.
+
 ### Bilgi bankası ve yapay zekâ desteği
 
 [Rebirth AI Asistan](../platform/rebirth-ai.md) görüşmeyi özetler, ilgili bilgi bankası makalelerini bulur ve çözüm önerileri sunar. Örnekte temsilci, gelen fotoğrafı M2 menteşe kontrolü makalesiyle birlikte değerlendirir. Ajan, yerinde inceleme için bayiden uygun gün isteyen bir yanıt hazırlar. Bu incelemeyi [Meridian](meridian.md) içinde ilgili ürün sayfasıyla birlikte sürdürebilirsiniz.
