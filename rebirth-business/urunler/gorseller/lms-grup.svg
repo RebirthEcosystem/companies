@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="443" viewBox="0 0 880 443" role="img" font-family="DejaVu Sans, sans-serif"><title>Aynı ders, iki ayrı tamamlama kaydı</title>
+<rect x="0" y="0" width="880" height="443" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#d0afff" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#d0afff" text-anchor="start">AKDENİZ GRUBU    /    İÇERİK PAYLAŞIMI</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Yetkili grup görünümü</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Aynı ders, iki ayrı tamamlama kaydı</text>
+<rect x="195" y="112" width="490" height="56" fill="#392e47" rx="10" stroke="none"/>
+<text x="440" y="147" font-size="18" font-weight="700" fill="#d0afff" text-anchor="middle">KVKK farkındalık   ·   Paylaşılan ders</text>
+<path d="M440 168V193H209V219M440 193H671V219" fill="none" stroke="#d0afff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="26" y="219" width="366" height="104" fill="#252830" rx="10" stroke="none"/>
+<text x="45" y="256" font-size="19" font-weight="700" fill="#7fe3c3" text-anchor="start">Mobilya A.Ş.</text>
+<text x="45" y="294" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Mobilya ekibinin sonuçları</text>
+<path d="M209 324v61h135" fill="none" stroke="#3b404b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="488" y="219" width="366" height="104" fill="#252830" rx="10" stroke="none"/>
+<text x="507" y="256" font-size="19" font-weight="700" fill="#90c5ff" text-anchor="start">Tasarım A.Ş.</text>
+<text x="507" y="294" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Tasarım ekibinin sonuçları</text>
+<path d="M671 324v61h-135" fill="none" stroke="#3b404b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M432 264v-7a8 8 0 0 1 16 0v7" fill="none" stroke="#ffd183" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="427" y="264" width="26" height="19" fill="#ffd183" rx="4" stroke="none"/>
+<circle cx="440" cy="272" r="3" fill="#191b21" stroke="none" stroke-width="1"/>
+<rect x="261" y="358" width="358" height="54" fill="#323641" rx="10" stroke="none"/>
+<text x="440" y="392" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="middle">Grup raporu   /   Salt okunur</text>
+</svg>

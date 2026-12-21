@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="483" viewBox="0 0 880 483" role="img" font-family="DejaVu Sans, sans-serif"><title>Tamamlama belgesinin arkasında ne var?</title>
+<rect x="0" y="0" width="880" height="483" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">OTURUM DOSYASI    /    DÖŞEMEALTI</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Yüz yüze   ·   Kayıt ayrıntısı</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Tamamlama belgesinin arkasında ne var?</text>
+<path d="M51 145V416" fill="none" stroke="#3b404b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="51" cy="145" r="7" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<text x="78" y="151" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="start">İçerik</text>
+<text x="208" y="151" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Ekipman uygulaması   ·   v2</text>
+<circle cx="51" cy="212" r="7" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<text x="78" y="218" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="start">Yöntem</text>
+<text x="208" y="218" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Yüz yüze   /   Şantiye</text>
+<circle cx="51" cy="279" r="7" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<text x="78" y="285" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="start">Katılım</text>
+<text x="208" y="285" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Giriş ve çıkış kaydı</text>
+<circle cx="51" cy="346" r="7" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<text x="78" y="352" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="start">Ölçme</text>
+<text x="208" y="352" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Değerlendirici teyidi</text>
+<circle cx="51" cy="413" r="7" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<text x="78" y="419" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="start">Tutanak</text>
+<text x="208" y="419" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">İmzalı nüsha bağlı</text>
+<rect x="526" y="126" width="317" height="307" fill="#fff3d3" rx="5" stroke="none"/>
+<rect x="539" y="139" width="291" height="281" fill="none" rx="2" stroke="#b49762"/>
+<text x="685" y="185" font-size="17" font-weight="700" fill="#3c3021" text-anchor="middle">TAMAMLAMA BELGESİ</text>
+<rect x="584.5" y="214" width="201" height="5" fill="#d5c5a2" rx="2" stroke="none"/>
+<rect x="568.0" y="231" width="234" height="5" fill="#d5c5a2" rx="2" stroke="none"/>
+<rect x="591.5" y="248" width="187" height="5" fill="#d5c5a2" rx="2" stroke="none"/>
+<text x="685" y="293" font-size="16" font-weight="700" fill="#3c3021" text-anchor="middle">Ekipman uygulaması</text>
+<path d="M566 372q25 -60 10 2t25 -17q-15 35 44 4" fill="none" stroke="#3c3021" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M733 367l-7 29 19 -9 16 9 -6 -32" fill="#213932" stroke="#213932" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="744" cy="351" r="25" fill="#7fe3c3" stroke="#213932" stroke-width="3"/>
+<text x="744" y="358" font-size="20" font-weight="700" fill="#213932" text-anchor="middle">✓</text>
+</svg>

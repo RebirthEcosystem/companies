@@ -12,6 +12,8 @@ Ece, satış ekibinin Deniz Otelcilik için istediği %8 iskontoyu [Home](../uru
 
 **Bugün** yaklaşan teslimleri, **Gecikenler** süresi geçenleri gösterir. Karar bekleyen işleri **Onaylar** bölümünde bulursunuz. **İnceleme** bölümünde eksik bilgileri veya sonucu belirsiz işlemleri ele alırsınız. Vekâleten üstlendiğiniz işlerde kimin adına hareket ettiğinizi görürsünüz. Sonuçlanan işler tamamlananlar arasına geçer.
 
+[LMS](../urunler/lms.md#saha) üzerinden atanan zorunlu ve süreli eğitimler burada sistem görevi olarak görünür. İsteğe bağlı dersleri öğrenme alanında bulursunuz. Zorunlu eğitimin süresi dolduğunda yöneticiye ayrıca inceleme görevi açılır.
+
 ## Başkasından beklediklerim
 
 Satın alma ekibinden fiyat araştırması istediniz. İşi kimin üstlendiğini, teslim tarihini ve son durumunu yetkiniz ölçüsünde izlersiniz. Bir incelemeyi ajana devrettiğinizde de nerede kaldığını görebilirsiniz. Ajanın sizin adınıza açtığı talep de burada görünür. [Bağımsız onay](karar-ve-onay.md#teyit) gerekiyorsa bu talep kendi onay listenize düşmez. Talebi başlatmış olmanız onaycının özel gerekçelerini veya akışın bütün adımlarını açmaz.

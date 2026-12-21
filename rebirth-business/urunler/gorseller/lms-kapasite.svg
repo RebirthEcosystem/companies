@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="404" viewBox="0 0 880 404" role="img" font-family="DejaVu Sans, sans-serif"><title>Bir kapasite dolduğunda diğer grup etkilenir mi?</title>
+<rect x="0" y="0" width="880" height="404" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">LİSANS DENETİMİ    /    ATAMA</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Örnek kullanım</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Bir kapasite dolduğunda diğer grup etkilenir mi?</text>
+<text x="28" y="150" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">Çalışan öğrenen</text>
+<rect x="247" y="125" width="28" height="34" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="280" y="125" width="28" height="34" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="313" y="125" width="28" height="34" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="346" y="125" width="28" height="34" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="379" y="125" width="28" height="34" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="412" y="125" width="28" height="34" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="445" y="125" width="28" height="34" fill="#323641" rx="4" stroke="none"/>
+<rect x="478" y="125" width="28" height="34" fill="#323641" rx="4" stroke="none"/>
+<rect x="511" y="125" width="28" height="34" fill="#323641" rx="4" stroke="none"/>
+<rect x="544" y="125" width="28" height="34" fill="#323641" rx="4" stroke="none"/>
+<text x="850" y="149" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="end">Yeni atama yapılabilir</text>
+<text x="28" y="241" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">Dış öğrenen</text>
+<rect x="247" y="216" width="28" height="34" fill="#ffd183" rx="4" stroke="none"/>
+<rect x="280" y="216" width="28" height="34" fill="#ffd183" rx="4" stroke="none"/>
+<rect x="313" y="216" width="28" height="34" fill="#ffd183" rx="4" stroke="none"/>
+<rect x="346" y="216" width="28" height="34" fill="#ffd183" rx="4" stroke="none"/>
+<rect x="379" y="216" width="28" height="34" fill="#ffd183" rx="4" stroke="none"/>
+<rect x="412" y="216" width="28" height="34" fill="#ffd183" rx="4" stroke="none"/>
+<rect x="445" y="216" width="28" height="34" fill="#ffd183" rx="4" stroke="none"/>
+<rect x="478" y="216" width="28" height="34" fill="#ffd183" rx="4" stroke="none"/>
+<rect x="511" y="216" width="28" height="34" fill="#ffd183" rx="4" stroke="none"/>
+<rect x="544" y="216" width="28" height="34" fill="#ffd183" rx="4" stroke="none"/>
+<text x="850" y="240" font-size="16" font-weight="700" fill="#ffd183" text-anchor="end">Yeni atama yapılamaz</text>
+<path d="M26 287H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="30" y="327" font-size="17" font-weight="700" fill="#7fe3c3" text-anchor="start">Başlamış eğitimler iki grupta da sürer.</text>
+<text x="30" y="366" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Koordinatör, içerik sahibi ve eğitici adlandırılmış kullanıcı olarak atanır.</text>
+</svg>

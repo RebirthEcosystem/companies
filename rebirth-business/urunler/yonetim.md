@@ -43,6 +43,10 @@ Bir çalışanı organizasyona kaydetmek, ona uygulama erişimi vermekten ayrı 
 
 İK uzmanı, bordro hazırlayıcı, yönetici ve hassas veri yetkilisi rollerini şirket kapsamında tanımlarsınız. [Genel, Ücret, Sağlık ve Hukuki](hr.md#ozluk) bölmelerinin okuma izinleri ayrıdır. Kullanıcı yönetmek maaş veya özlük belgesi okuma hakkı vermez.
 
+### Akademi ve katılımcılar
+
+[LMS](lms.md#yetki) çalışanları ortak organizasyondan seçer. Henüz hesap açmamış çalışan yüz yüze oturuma katılabilir. Dış katılımcı kendi Rebirth Hesabı ve kuruluşundaki tarihli göreviyle, kendisine açılan eğitimlere erişir. LMS ayarlarını yönetme izni cevap anahtarını veya kişisel sınav sonuçlarını açmaz. Zorunlu eğitim süresi dolduğunda yöneticiye inceleme görevi gider. Roller kendiliğinden değişmez.
+
 ### Erişim Gezgini
 
 Deniz, Antalya şubesinde T-826 teklifini hazırlıyor. İskonto talep edebiliyor ama onaylayamıyor. **Bu bir yetki eksikliği mi, yoksa şirketin istediği görev ayrımı mı?**

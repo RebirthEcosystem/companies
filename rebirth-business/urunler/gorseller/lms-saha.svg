@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="462" viewBox="0 0 880 462" role="img" font-family="DejaVu Sans, sans-serif"><title>Ustayı işe başlatmadan önce neye bakmalıyım?</title>
+<rect x="0" y="0" width="880" height="462" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#ffd183" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#ffd183" text-anchor="start">DÖŞEMEALTI    /    YÜKÜMLÜLÜK TAKVİMİ</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">İnşaat A.Ş.</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Ustayı işe başlatmadan önce neye bakmalıyım?</text>
+<rect x="26" y="114" width="267" height="310" fill="#252830" rx="10" stroke="none"/>
+<path d="M105 225a55 55 0 0 1 110 0Z" fill="#de9a42" stroke="#ffd183" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="147" y="163" width="25" height="65" fill="#ffd183" rx="6" stroke="none"/>
+<rect x="94" y="221" width="133" height="12" fill="#ffd183" rx="6" stroke="none"/>
+<text x="160" y="280" font-size="20" font-weight="700" fill="#fafbfd" text-anchor="middle">Kalıp ustası</text>
+<text x="160" y="320" font-size="16" font-weight="700" fill="#b8bfcc" text-anchor="middle">İşe giriş kaydı</text>
+<rect x="85" y="347" width="121" height="30" fill="#253449" rx="15" stroke="none"/>
+<text x="98" y="367" font-size="14" font-weight="700" fill="#90c5ff" text-anchor="start">Kaynak · HR</text>
+<text x="322" y="152" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Tamamlanan</text>
+<text x="839" y="152" font-size="17" font-weight="700" fill="#7fe3c3" text-anchor="end">Genel bilgilendirme</text>
+<path d="M322 169H844" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="322" y="211" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Bekleyen</text>
+<text x="839" y="211" font-size="17" font-weight="700" fill="#ffd183" text-anchor="end">Ekipman uygulaması</text>
+<path d="M322 228H844" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="322" y="270" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Gerekli yöntem</text>
+<text x="839" y="270" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="end">Yüz yüze</text>
+<path d="M322 287H844" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="322" y="329" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Son tarih</text>
+<text x="839" y="329" font-size="17" font-weight="700" fill="#ffd183" text-anchor="end">Bugün</text>
+<path d="M322 346H844" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="315" y="359" width="531" height="66" fill="#382e24" rx="10" stroke="none"/>
+<text x="331" y="386" font-size="16" font-weight="700" fill="#ffd183" text-anchor="start">Süre dolduğunda yöneticinin İşlerim listesine</text>
+<text x="331" y="410" font-size="16" font-weight="700" fill="#ffd183" text-anchor="start">inceleme görevi gider.</text>
+</svg>

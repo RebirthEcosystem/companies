@@ -16,6 +16,8 @@ Her kayıt tek şirkete bağlıdır. CMS, ERP, B2B ve e-ticaret uygulamaları ay
 
 [B2B portalına](../urunler/b2b.md#yayin) M2 sandalyeyi bu noktadan atarsınız. Sipariş gönderilirken atama yeniden kontrol edilir. Portal CMS veya Orbit gerektirmez. Orbit varsa ürün sunumunu zenginleştirir. Sipariş doğrudan ERP’de oluşur.
 
+[LMS ile açılan markalı akademi](../urunler/lms.md#akademi) de tek şirkete ait bir yayın noktasıdır. Bağlı profilde düğüm seçilen ders sürümlerini Rebirth yayın ortamına gönderir ve katılım olaylarını kendisi çeker. Kısıtlı ve kapalı ağ profillerinde akademi dış katılımcılara açılmaz.
+
 ## Hangi nokta, hangi bağlantı?
 
 Bir pazaryerinde “Mobilya Mağazası” ürünün sergilendiği yerdir. Bu mağazaya ulaşmak için kullanılan sağlayıcı hesabı [Entegrasyon Merkezi](../urunler/entegrasyon.md) tarafından yönetilir. [Bağlantılarım](../urunler/baglantilarim.md) üzerinden izni inceler, değişiklikten etkilenecek uygulamaları görürsünüz. Erişim anahtarı [Gizli Anahtarlar](gizli-anahtarlar.md) hizmetinde kalır.

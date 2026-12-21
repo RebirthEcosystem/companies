@@ -98,6 +98,10 @@ M2 sandalye için açılan **SE-36** numaralı iş emrinde teknisyen menteşeyi 
 
 İş emrinin tamamlanması ve müşterinin sorununun çözülmesi ayrı ayrı izlenir. Saha çalışması gerektirmeyen fatura kopyası gibi talepleri doğrudan Destek Masası’nda sonuçlandırırsınız.
 
+### Aynı soru sık geliyorsa
+
+Şirket izin verdiğinde [LMS](lms.md) koordinatörüne yalnız konu ve talep sayısı iletilir. Örneğin M2 menteşesi için gelen 14 talebin dokuzu bayilerden gelmiştir. Kimlikler ve yazışmalar paylaşılmaz. Koordinatör ihtiyacı değerlendirir. Ders yayımlanınca temsilci erişimi olan müşteriye dersi önerebilir.
+
 ## Hizmet kalitesini ölçün
 
 Şirket, ekip ve kanal bazında talep hacmini, ilk yanıt ve çözüm sürelerini, SLA hedeflerine uyumu ve müşteri memnuniyetini karşılaştırın. Gecikmenin nerede yaşandığını görmek için özetten ilgili kayıtlara geçin.

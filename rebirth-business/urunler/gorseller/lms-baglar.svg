@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="442" viewBox="0 0 880 442" role="img" font-family="DejaVu Sans, sans-serif"><title>Eğitime başlamak için ne gerekir?</title>
+<rect x="0" y="0" width="880" height="442" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">LMS   /   UYGULAMA BAĞLARI</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Ortak Rebirth altyapısı</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Eğitime başlamak için ne gerekir?</text>
+<rect x="29" y="119" width="398" height="171" fill="#213932" rx="10" stroke="none"/>
+<text x="49" y="161" font-size="24" font-weight="700" fill="#7fe3c3" text-anchor="start">Rebirth LMS</text>
+<text x="49" y="209" font-size="17" font-weight="400" fill="#fafbfd" text-anchor="start">Ders, atama, oturum ve sınav</text>
+<text x="49" y="247" font-size="17" font-weight="400" fill="#fafbfd" text-anchor="start">Tamamlama kanıtı ve belge</text>
+<rect x="29" y="301" width="398" height="111" fill="#253449" rx="10" stroke="none"/>
+<text x="49" y="338" font-size="17" font-weight="700" fill="#90c5ff" text-anchor="start">Ortak hizmetler</text>
+<text x="49" y="369" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Organizasyon, kişi, dosya, çıktı</text>
+<text x="49" y="395" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">ve erişim yönetimi</text>
+<text x="499" y="139" font-size="16" font-weight="700" fill="#b8bfcc" text-anchor="start">İsteğe bağlı bağlantılar</text>
+<path d="M427 206H462V186H494" fill="none" stroke="#3b404b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 6"/>
+<circle cx="494" cy="186" r="5" fill="#90c5ff" stroke="none" stroke-width="1"/>
+<text x="510" y="192" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="start">HR</text>
+<text x="614" y="192" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Çalışan olayları</text>
+<path d="M427 206H462V252H494" fill="none" stroke="#3b404b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 6"/>
+<circle cx="494" cy="252" r="5" fill="#90c5ff" stroke="none" stroke-width="1"/>
+<text x="510" y="258" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="start">ERP</text>
+<text x="614" y="258" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Ürün ve sipariş</text>
+<path d="M427 206H462V318H494" fill="none" stroke="#3b404b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 6"/>
+<circle cx="494" cy="318" r="5" fill="#90c5ff" stroke="none" stroke-width="1"/>
+<text x="510" y="324" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="start">CMS</text>
+<text x="614" y="324" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Tanıtım sayfası</text>
+<path d="M427 206H462V384H494" fill="none" stroke="#3b404b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 6"/>
+<circle cx="494" cy="384" r="5" fill="#90c5ff" stroke="none" stroke-width="1"/>
+<text x="510" y="390" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="start">Destek</text>
+<text x="614" y="390" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Konu önerileri</text>
+</svg>

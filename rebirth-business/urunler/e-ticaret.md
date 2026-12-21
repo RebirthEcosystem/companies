@@ -120,6 +120,10 @@ Dış yapay zekâ istemcileri varsayılan olarak yalnız okur. Yazma izni verili
 
 Her site tek şirkete bağlıdır. Mobilya A.Ş.’nin sitesinde Tasarım A.Ş.’nin 20 sandalyesi satışa açılmaz. Tüketici hesapları ve siparişler de kendiliğinden paylaşılmaz. İki şirkete yetkili çalışan her iki siteyi tek listede izleyebilir. Tasarım A.Ş. siparişini açtığında işlem o şirkette yürür. Geri ödeme öncesinde şirket değişikliği açıkça gösterilir.
 
+## Eğitim satın alan müşteri derse nasıl ulaşır?
+
+ERP’de hizmet ürünü olarak tanımladığınız eğitimi dijital teslimle satabilirsiniz. Sipariş kesinleşince [LMS](lms.md#akademi) kursa erişimi açar. Mağaza hesabı akademi erişiminden ayrıdır. İade durumunda erişim şirket politikasına göre kapanabilir. Tamamlama kaydı ve belge korunur.
+
 <a id="yayin"></a>
 
 ## Kart bilgileri ve tüketici verisi nerede durur?

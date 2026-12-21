@@ -108,6 +108,10 @@ Teklif hazırlarken kendi çektiğiniz bir fotoğrafı kullanmak istiyorsunuz. �
 
 **Şirkete devret** sahipliği değiştirir ve yükleyen bilgisini korur. **Kurumsal kopya oluştur** kişisel aslı sizde bırakır. **Geçici referans** yalnızca izinli taslak çalışmasında kullanılabilir. Kesinleşecek kaydın dayanağı için devir veya kurumsal kopya gerekir. Böylece çalışan ayrılsa da şirket kullandığı sürümü açabilir.
 
+### Montaj çizimini değiştirirsem eski ders de değişir mi?
+
+[LMS](lms.md#surum) yayın sırasında derste kullanılan çizim, video ve belge sürümünü sabitler. Sabitlenemeyen kaynakla ders yayımlanmaz. Kullanımdaki dosya silinemez. Yeni bir çizim yüklediğinizde yayımlanan ders eski sürümü göstermeyi sürdürür. İçerik sahibi değişikliğin hangi dersleri etkilediğini inceleyebilir.
+
 ### Kim hangi sürümü görebilir?
 
 Klasörü bir ekiple, dosyayı seçtiğiniz kişilerle paylaşabilirsiniz. Taşımadan önce üst klasörden gelen izinleri, erişim kazanacak ve kaybedecek kişileri görürsünüz. Kopyalama ve düzenleme sırasında da hassas içerik koruması sürer. Yeni erişim açık yetki ve onay gerektirir.

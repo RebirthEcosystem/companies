@@ -96,7 +96,9 @@ Her belge türünün saklama dayanağı ülke paketinden ve şirket politikasın
 
 <img src="gorseller/hr-sure.svg" width="800" alt="İşe giriş bildirimi alındı belgesiyle kapandı. Rapor bildirimi okundu, kanıt bekliyor. Çalışma izni yenilemesi açık.">
 
-İşe giriş ve ayrılış bildirimleri, raporlar, yabancı çalışan izinleri, iş sağlığı ve güvenliği eğitimleri ve periyodik muayeneler için olay tarihi HR’dan, süre kuralı [ülke paketinden](../platform/yerellestirme.md) gelir. Otomasyon hizmeti sorumluya görev açar. Görevi okumak yetmez. Örneğin bildirim alındısını Drive’dan bağladığınızda görev kanıtıyla kapanır.
+İşe giriş ve ayrılış bildirimleri, raporlar, yabancı çalışan izinleri ve periyodik muayeneler için olay tarihi HR’dan, süre kuralı [ülke paketinden](../platform/yerellestirme.md) gelir. Otomasyon hizmeti sorumluya görev açar. Görevi okumak yetmez. Örneğin bildirim alındısını Drive’dan bağladığınızda görev kanıtıyla kapanır.
+
+**Zorunlu eğitimlerde** işe giriş, iş değişikliği ve uzun izinden dönüş gibi olayları HR bildirir. [LMS](lms.md#saha) kişiye özel eğitim yükümlülük takvimini, yenileme tarihini ve tamamlama kanıtını yönetir. HR belgenin özlük dosyasındaki yerini ve eksik olup olmadığını izler.
 
 ### Ülke paketindeki kural değişirse ne olur?
 

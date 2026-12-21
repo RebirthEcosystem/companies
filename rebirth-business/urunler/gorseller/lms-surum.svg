@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="427" viewBox="0 0 880 427" role="img" font-family="DejaVu Sans, sans-serif"><title>Yeni menteşeyi kim öğrendi?</title>
+<rect x="0" y="0" width="880" height="427" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">EKİN BAYİ    /    SATIŞ EKİBİ</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">M2 kurulumu   ·   Sürüm geçmişi</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Yeni menteşeyi kim öğrendi?</text>
+<text x="322" y="137" font-size="15" font-weight="700" fill="#b8bfcc" text-anchor="middle">Sürüm 3</text>
+<path d="M322 155V364" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 6"/>
+<text x="514" y="137" font-size="15" font-weight="700" fill="#b8bfcc" text-anchor="middle">Sürüm 4</text>
+<path d="M514 155V364" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 6"/>
+<circle cx="50" cy="188" r="18" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<text x="50" y="193" font-size="14" font-weight="700" fill="#191b21" text-anchor="middle">S</text>
+<text x="85" y="194" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Selin</text>
+<path d="M210 188H546" fill="none" stroke="#323641" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="514" cy="188" r="13" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<text x="514" y="193" font-size="14" font-weight="700" fill="#191b21" text-anchor="middle">✓</text>
+<rect x="590" y="173" width="111" height="30" fill="#213932" rx="15" stroke="none"/>
+<text x="603" y="193" font-size="14" font-weight="700" fill="#7fe3c3" text-anchor="start">Tamamladı</text>
+<circle cx="50" cy="265" r="18" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<text x="50" y="270" font-size="14" font-weight="700" fill="#191b21" text-anchor="middle">M</text>
+<text x="85" y="271" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Mert</text>
+<path d="M210 265H546" fill="none" stroke="#323641" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="514" cy="265" r="13" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<text x="514" y="270" font-size="14" font-weight="700" fill="#191b21" text-anchor="middle">✓</text>
+<rect x="590" y="250" width="111" height="30" fill="#213932" rx="15" stroke="none"/>
+<text x="603" y="270" font-size="14" font-weight="700" fill="#7fe3c3" text-anchor="start">Tamamladı</text>
+<circle cx="50" cy="342" r="18" fill="#ffd183" stroke="none" stroke-width="1"/>
+<text x="50" y="347" font-size="14" font-weight="700" fill="#191b21" text-anchor="middle">D</text>
+<text x="85" y="348" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Deniz</text>
+<path d="M210 342H546" fill="none" stroke="#323641" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M322 342H514" fill="none" stroke="#ffd183" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<circle cx="514" cy="342" r="10" fill="#191b21" stroke="#ffd183" stroke-width="2"/>
+<circle cx="322" cy="342" r="13" fill="#ffd183" stroke="none" stroke-width="1"/>
+<text x="322" y="347" font-size="14" font-weight="700" fill="#191b21" text-anchor="middle">✓</text>
+<rect x="590" y="327" width="193" height="30" fill="#382e24" rx="15" stroke="none"/>
+<text x="603" y="347" font-size="14" font-weight="700" fill="#ffd183" text-anchor="start">Fark modülü bekliyor</text>
+<path d="M26 380H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="28" y="408" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Deniz’in belgesi, tamamladığı üçüncü sürümü doğrular.</text>
+</svg>

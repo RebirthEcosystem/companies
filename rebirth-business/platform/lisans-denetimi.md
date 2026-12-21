@@ -18,6 +18,7 @@ Sunucu, ekrandan, API’den, bir ajandan veya arka plan işinden gelen isteğe a
 
 - **Atama yaparken** boş kullanıcı veya temsilci hakkı aranır. Atanmış bir kullanıcı her belge kaydında yeniden yer tüketmez.
 - **Kapasite artırırken** eklenen kaynağın sınırı kontrol edilir. Örneğin depolama sınırı yeni yüklemeyi etkileyebilir. Yetkiniz olan mevcut dosyaları açabilirsiniz. [HR’da aktif istihdam sayısı](lisans-sistemi.md#istihdam) artarken ilgili kapasite kontrol edilir. Çalışanın kendi izin talebini açması ek kullanıcı koltuğu tüketmez.
+- **Eğitim atarken** [çalışan ve dış öğrenen](lisans-sistemi.md#ogrenen) kapasiteleri ayrı denetlenir. Bir gruptaki sınır yalnız o gruba yeni atamayı durdurur. Başlamış eğitimler sürer.
 - **Kredi tüketirken** ilgili işlem için kullanılabilir bakiye kontrol edilir. Yetenek hakkı işlemi kapsar, tüketim hakkı kullanılabilecek miktarı belirler.
 
 ## Paket daralırsa geçmiş kayıtlar ne olur?

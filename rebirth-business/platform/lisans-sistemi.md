@@ -53,6 +53,14 @@ Sözleşmenize ek kapasite aldığınızda hak defterine kaynağı belli bir har
 
 [Rebirth HR](../urunler/hr.md#lisans) aktif istihdam kayıtlarını sayar. Uygulama hesabı olmayan çalışan da bu kapasiteye dahildir. Yalnız kendi iznini, pusulasını ve belgelerini yöneten çalışan için ek kullanıcı koltuğu gerekmez. İK uzmanı, bordro hazırlayıcı ve yönetici adlandırılmış kullanıcı olarak atanır. Özlük belgelerine erişim ayrıca yetkilendirilir. Kapalı ağda kapasite, düğümün imzalı lisans belgesinden çevrimdışı doğrulanır.
 
+<a id="ogrenen"></a>
+
+### LMS’te çalışan ve dış öğrenen kapasiteleri
+
+[Rebirth LMS](../urunler/lms.md#lisans) için **çalışan öğrenen kapasitesi** ve **dış öğrenen kapasitesi** ayrı haklardır. Eğitim atanırken ilgili grubun kapasitesi denetlenir. Dış öğrenen kapasitesi dolduğunda yeni dış atama yapılamaz. Çalışan kapasitesinde yer varsa çalışanlara atama sürebilir. Başlamış eğitimler iki grupta da devam eder.
+
+Koordinatör, içerik sahibi ve eğitici adlandırılmış kullanıcıdır. HR’daki aktif istihdam sayısı LMS’e eğitim atanan çalışan sayısından ayrı izlenir.
+
 ## Davetle giriş ve onay
 
 KontrolSoft personeli, bayi çalışanları ve müşteri yetkilileri davetle katılır. İki adımlı doğrulama zorunludur. Birden çok göreviniz varsa hangi kurum ve rolle çalışacağınızı seçersiniz. Farklı görevlerin izinleri birleşmez.

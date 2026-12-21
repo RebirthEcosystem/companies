@@ -32,6 +32,7 @@ Rebirth Store’da işletmeniz için yazılım satın alır, kullandığınız u
 | Abonelik | ERP yenilemesi | Kullanım hakkınız yeni döneme uzanır. |
 | İçerik paketi | Teklif şablonları | Yeni düzenler teklifin çıktı seçeneklerinde görünür. |
 | Hizmet | Özel destek | Sözleşmedeki hizmet düzeyi değişir. Uygulama hakkı eklenmez. |
+| Hizmet | Eğitim | KontrolSoft’tan eğitim hizmeti alırsınız. Bu hizmet [Rebirth LMS](lms.md) lisansı vermez. |
 
 ### Aynı ihtiyacı iki farklı yoldan karşılayın
 
