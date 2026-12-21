@@ -17,7 +17,7 @@ Mobilya A.Ş.’de bir satış temsilcisi teklifi açabiliyor, ancak faturayı k
 Sunucu, ekrandan, API’den, bir ajandan veya arka plan işinden gelen isteğe aynı kuralları uygular. Bir komutun menüde görünmesi izin sağlamaz. Taslak açıldıktan sonra haklar değişirse taslak korunur, kesinleştirme anında güncel haklar kontrol edilir.
 
 - **Atama yaparken** boş kullanıcı veya temsilci hakkı aranır. Atanmış bir kullanıcı her belge kaydında yeniden yer tüketmez.
-- **Kapasite artırırken** eklenen kaynağın sınırı kontrol edilir. Örneğin depolama sınırı yeni yüklemeyi etkileyebilir. Yetkiniz olan mevcut dosyaları açabilirsiniz.
+- **Kapasite artırırken** eklenen kaynağın sınırı kontrol edilir. Örneğin depolama sınırı yeni yüklemeyi etkileyebilir. Yetkiniz olan mevcut dosyaları açabilirsiniz. [HR’da aktif istihdam sayısı](lisans-sistemi.md#istihdam) artarken ilgili kapasite kontrol edilir. Çalışanın kendi izin talebini açması ek kullanıcı koltuğu tüketmez.
 - **Kredi tüketirken** ilgili işlem için kullanılabilir bakiye kontrol edilir. Yetenek hakkı işlemi kapsar, tüketim hakkı kullanılabilecek miktarı belirler.
 
 ## Paket daralırsa geçmiş kayıtlar ne olur?

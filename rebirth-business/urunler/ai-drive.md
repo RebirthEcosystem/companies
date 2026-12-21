@@ -112,7 +112,7 @@ Teklif hazırlarken kendi çektiğiniz bir fotoğrafı kullanmak istiyorsunuz. �
 
 Klasörü bir ekiple, dosyayı seçtiğiniz kişilerle paylaşabilirsiniz. Taşımadan önce üst klasörden gelen izinleri, erişim kazanacak ve kaybedecek kişileri görürsünüz. Kopyalama ve düzenleme sırasında da hassas içerik koruması sürer. Yeni erişim açık yetki ve onay gerektirir.
 
-- Kitaplık yöneticiliği kısıtlı İK belgelerini açmaz. Yükleme, okuma, izin yönetimi ve imha ayrı yetkilerdir. Kurumsal alanda yükleyenin haklarını kitaplık politikası belirler. Sahipsiz bir dosya için yetkili kurtarma süreci gerekir.
+- Kitaplık yöneticiliği kısıtlı İK belgelerini açmaz. [HR’daki özlük bölmeleri](hr.md#ozluk) için ayrı okuma yetkisi gerekir. Yetkisi olmayan kişi bölmenin adını, belge sayısını ve önizlemeleri göremez. Saklama süresi sonunda imha için insan onayı gerekir. Yasal bekletme varsa belge korunur. Yükleme, okuma, izin yönetimi ve imha ayrı yetkilerdir. Kurumsal alanda yükleyenin haklarını kitaplık politikası belirler. Sahipsiz bir dosya için yetkili kurtarma süreci gerekir.
 - Kayıt üzerinden erişime izin verilmişse faturadan yalnızca o faturada kullanılan sürümü açarsınız. Diğer sürümler ve komşu dosyalar kapalı kalır. Hassas belgeler ayrıca doğrudan erişim izni ister.
 - Arama, küçük önizleme, yapay zekâ özeti ve kullanım defteri aynı sınırları korur. Erişim kaybedildiğinde ilgili özetler gizlenir veya izinli bilgilerle yeniden hazırlanır.
 

@@ -48,6 +48,12 @@ Bayi fotoğrafı e-postayla gönderdiğinde ilgili görüşmeyi ve açık arıza
 
 **Satış kutusuna gelen arıza bildirimi.** [AI Mail](ai-mail.md#gelen-e-postadan-iş-kaydına) mevcut bir talebe bağlamayı önerebilir. Yeni konuysa öneriyi talep taslağı olarak inceler, yetkinizle kesinleştirirsiniz. Tanımlı destek adresine doğrudan gelen başvurularda ise kanalın kabul kuralı geçerlidir. Aynı ileti için ikinci bir talep açılmaz.
 
+<a id="ik"></a>
+
+### Çalışanın bordro sorusunu kim görür?
+
+Çalışan [HR ekranından](hr.md#telefon) “Bordromda hata var” dediğinde talep ilgili şirketin gizli İK kategorisinde açılır. Çalışan kendi talebini izler. Ekip tarafında yalnız bu kategoriye yetkili kişiler görüşmeyi açabilir. Ortak gelen kutusuna erişmek bu izni vermez. Talebi yanıtlamak da çalışanın ücret bölmesini kendiliğinden açmaz.
+
 ## Temsilcinin çalışma alanı
 
 Destek Masası’nı [tekil paketle](../platform/lisans-sistemi.md) edinebilirsiniz. Rebirth ortamında gereken ticari işlemler pakete dahildir. Ayrıca Oxygen almanız gerekmez.

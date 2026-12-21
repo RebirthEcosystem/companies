@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="442" viewBox="0 0 880 442" role="img" font-family="DejaVu Sans, sans-serif"><title>Hasan’ın kullanıcı hesabı yok. İstihdamı kayıtlı.</title>
+<rect x="0" y="0" width="880" height="442" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">ÇALIŞAN KARTI   /   ÜRETİM</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Mobilya A.Ş.</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Hasan’ın kullanıcı hesabı yok. İstihdamı kayıtlı.</text>
+<rect x="26" y="117" width="248" height="294" fill="#253449" rx="10" stroke="none"/>
+<circle cx="150" cy="200" r="54" fill="#90c5ff" stroke="none" stroke-width="1"/>
+<g transform="translate(150 205) scale(2.5)">
+<circle cx="0" cy="-9" r="7" fill="#253449" stroke="none" stroke-width="1"/>
+<path d="M-12 12q0 -15 12 -15t12 15z" fill="#253449" stroke="#253449" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+</g>
+<text x="150" y="300" font-size="25" font-weight="700" fill="#fafbfd" text-anchor="middle">Hasan</text>
+<text x="150" y="338" font-size="17" font-weight="700" fill="#90c5ff" text-anchor="middle">Kişi ve Kuruluş</text>
+<text x="150" y="375" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="middle">Tek kişi kaydı</text>
+<path d="M274 264H310V183H345M310 264V344H345" fill="none" stroke="#90c5ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="310" cy="264" r="6" fill="#90c5ff" stroke="none" stroke-width="1"/>
+<rect x="347" y="117" width="507" height="134" fill="#252830" rx="10" stroke="none"/>
+<circle cx="347" cy="184" r="6" fill="#90c5ff" stroke="none" stroke-width="1"/>
+<text x="373" y="151" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="start">Yönetim Merkezi</text>
+<text x="373" y="189" font-size="20" font-weight="700" fill="#fafbfd" text-anchor="start">Üretim hattı   ·   Antalya</text>
+<text x="373" y="224" font-size="17" font-weight="400" fill="#b8bfcc" text-anchor="start">Uygulama erişimi yok</text>
+<rect x="347" y="277" width="507" height="134" fill="#252830" rx="10" stroke="none"/>
+<circle cx="347" cy="344" r="6" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<text x="373" y="311" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="start">HR   /   Aktif istihdam</text>
+<text x="373" y="349" font-size="20" font-weight="700" fill="#fafbfd" text-anchor="start">Mobilya A.Ş.   ·   İşe giriş  6 Mayıs</text>
+<text x="373" y="384" font-size="17" font-weight="400" fill="#b8bfcc" text-anchor="start">Tam zamanlı   ·   Gündüz vardiyası</text>
+</svg>

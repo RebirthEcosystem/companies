@@ -100,6 +100,7 @@ Bir kaydı görüntülerken veya rutin destek yanıtı verirken şirket farkı t
 | [ERP](../urunler/erp.md) | Şirket, gerektiğinde işletme, şube ve mali dönem |
 | [POS](../urunler/pos.md) | Tek şirkete bağlı mağaza kasası (terminal) ve vardiya. Başka bir şirketi alıcı olarak seçmek satıcı şirketi değiştirmez. |
 | [CMS](../urunler/cms.md) | Yönetilen site ve çalışma ortamı |
+| [HR](../urunler/hr.md#gecis) | Her istihdam tek şirkete bağlıdır. Grup listesinde açılan işlem kaydın şirketinde yürür. Yeni işe giriş çalışma şirketinde başlar. |
 | [WORK](../urunler/work.md#ekip) | Projenin sahibi olan şirket ve proje rolü. Ortak listeden başka bir şirketin görevini tamamlamak çalışma şirketinizi değiştirmez. Yeni proje çalışma şirketinizde başlar. |
 | [AI Mail](../urunler/ai-mail.md) | Kişisel posta kutusu için şirket üyeliği gerekmez. Kurumsal kutuda ilgili şirketin izinleri geçerlidir. |
 

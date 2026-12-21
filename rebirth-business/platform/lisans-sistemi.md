@@ -44,8 +44,14 @@ Sözleşmenize ek kapasite aldığınızda hak defterine kaynağı belli bir har
 |---|---|
 | Ürün | Destek Masası’nı kullanabilmek için kurumun bu ürüne hakkı bulunur. |
 | Yetenek | Bir temsilci teklif bilgisine bakabilir. Fatura düzenlemek istediğinde ilgili yetenek ayrıca kontrol edilir. |
-| Kapasite | Adlandırılmış kullanıcı ve destek temsilcisi atanırken, şirket, şube, web sitesi, kasa veya portal hesabı eklenirken ilgili sınır değerlendirilir. Satış kanalı veya e-posta hesabı bağlamak ve depolamayı artırmak da kendi kapasitesini kullanır. |
+| Kapasite | Adlandırılmış kullanıcı ve destek temsilcisi atanırken, şirket, şube, web sitesi, kasa veya portal hesabı eklenirken ilgili sınır değerlendirilir. Satış kanalı veya e-posta hesabı bağlamak ve depolamayı artırmak da kendi kapasitesini kullanır. [Aktif istihdam](#istihdam) HR’a özgü ayrı bir kapasite ölçüsüdür. |
 | Tüketim | Kredi kullanan bir yapay zekâ işlemi sırasında aylık yapay zekâ kredisi bakiyesi değerlendirilir. |
+
+<a id="istihdam"></a>
+
+### HR’da aktif istihdam kapasitesi
+
+[Rebirth HR](../urunler/hr.md#lisans) aktif istihdam kayıtlarını sayar. Uygulama hesabı olmayan çalışan da bu kapasiteye dahildir. Yalnız kendi iznini, pusulasını ve belgelerini yöneten çalışan için ek kullanıcı koltuğu gerekmez. İK uzmanı, bordro hazırlayıcı ve yönetici adlandırılmış kullanıcı olarak atanır. Özlük belgelerine erişim ayrıca yetkilendirilir. Kapalı ağda kapasite, düğümün imzalı lisans belgesinden çevrimdışı doğrulanır.
 
 ## Davetle giriş ve onay
 

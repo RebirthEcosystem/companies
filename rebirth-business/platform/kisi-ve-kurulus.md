@@ -28,6 +28,8 @@ Bir kişinin görevi bittiğinde [CRM’de rol aldığı açık fırsatları](..
 
 Temel kişi işlemleri için ayrı hizmet lisansı veya [AI Contacts](../urunler/ai-contacts.md) satın almanız gerekmez. AI Contacts kişisel rehber, ilişki hafızası, Rehber Kâhyası ve iletişim görevleri sunar. Bir şirketin Selin’i müşteri temsilcisi olarak kaydetmesi kişisel rehberinizdeki Selin’e ait notları açmaz.
 
+Çalışanlar da burada kişi olarak kayıtlıdır. İşe girişte mevcut kişiyi eşleştirmeyi yetkili kişi teyit eder. Aynı ad ve telefon bilgisi tek başına birleştirme için yeterli değildir. Çalışanın kimlik numarası [HR’ın hassas alanında](../urunler/hr.md#ozluk), birimi ve yöneticisi [Yönetim Merkezi’nde](../urunler/yonetim.md) tutulur. Grup şirketi değiştiğinde aynı kişiye yeni şirkette ayrı istihdam kaydı bağlanır.
+
 ## Hangi kanaldan ileti gönderilebilir?
 
 [E-Ticaret mağazasında](../urunler/e-ticaret.md#vitrin) müşteri misafir olarak veya mağaza hesabıyla alışveriş yapar. Rebirth Hesabı gerekmez. Mağaza hesabı yalnız gerektiğinde kişi kaydına bağlanır. Üyelik kendiliğinden pazarlama izni vermez ve başka şirketlerin sitelerine taşınmaz.

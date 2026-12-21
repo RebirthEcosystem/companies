@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="418" viewBox="0 0 880 418" role="img" font-family="DejaVu Sans, sans-serif"><title>İzin hakkım neden değişti?</title>
+<rect x="0" y="0" width="880" height="418" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#90c5ff" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#90c5ff" text-anchor="start">ÇALIŞAN EKRANI    /    SELİN</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Yıllık izin   ·   Hesabın dayanağı</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">İzin hakkım neden değişti?</text>
+<path d="M61 250H394V156H803" fill="none" stroke="#7fe3c3" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M394 119V277" fill="none" stroke="#ffd183" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 5"/>
+<circle cx="61" cy="250" r="9" fill="#191b21" stroke="#7fe3c3" stroke-width="4"/>
+<text x="61" y="225" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">İşe giriş</text>
+<circle cx="394" cy="156" r="9" fill="#191b21" stroke="#7fe3c3" stroke-width="4"/>
+<text x="394" y="131" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="middle">Kıdem eşiği</text>
+<circle cx="803" cy="156" r="9" fill="#191b21" stroke="#7fe3c3" stroke-width="4"/>
+<text x="803" y="131" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="middle">Bugün</text>
+<text x="199" y="228" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">İlk hak</text>
+<text x="555" y="198" font-size="17" font-weight="700" fill="#7fe3c3" text-anchor="start">Yeni hak geçerli</text>
+<text x="394" y="294" font-size="15" font-weight="700" fill="#ffd183" text-anchor="middle">Kuralın uygulandığı gün</text>
+<rect x="26" y="320" width="828" height="70" fill="#252830" rx="10" stroke="none"/>
+<text x="46" y="362" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">Kazanılan hak  −  Kullanılan izin  =  Bakiye</text>
+<rect x="598" y="340" width="207" height="30" fill="#253449" rx="15" stroke="none"/>
+<text x="611" y="360" font-size="14" font-weight="700" fill="#90c5ff" text-anchor="start">Ülke paketi  ·  Sürüm B</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="426" viewBox="0 0 880 426" role="img" font-family="DejaVu Sans, sans-serif"><title>Her çalışan için kullanıcı koltuğu gerekir mi?</title>
+<rect x="0" y="0" width="880" height="426" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">LİSANS    /    AKTİF İSTİHDAM</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Mobilya A.Ş.   ·   Örnek</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Her çalışan için kullanıcı koltuğu gerekir mi?</text>
+<text x="39" y="135" font-size="16" font-weight="700" fill="#b8bfcc" text-anchor="start">Çalışan</text>
+<text x="354" y="135" font-size="16" font-weight="700" fill="#b8bfcc" text-anchor="start">Aktif istihdam</text>
+<text x="629" y="135" font-size="16" font-weight="700" fill="#b8bfcc" text-anchor="start">Adlandırılmış kullanıcı</text>
+<path d="M26 155H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="55" cy="187" r="18" fill="#90c5ff" stroke="none" stroke-width="1"/>
+<text x="55" y="192" font-size="14" font-weight="700" fill="#191b21" text-anchor="middle">H</text>
+<text x="88" y="183" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Hasan</text>
+<text x="88" y="208" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Uygulama hesabı yok</text>
+<rect x="366" y="173" width="76" height="30" fill="#213932" rx="15" stroke="none"/>
+<text x="379" y="193" font-size="14" font-weight="700" fill="#7fe3c3" text-anchor="start">Sayılır</text>
+<rect x="655" y="173" width="105" height="30" fill="#252830" rx="15" stroke="none"/>
+<text x="668" y="193" font-size="14" font-weight="700" fill="#b8bfcc" text-anchor="start">Gerekmez</text>
+<path d="M26 231H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="55" cy="263" r="18" fill="#90c5ff" stroke="none" stroke-width="1"/>
+<text x="55" y="268" font-size="14" font-weight="700" fill="#191b21" text-anchor="middle">S</text>
+<text x="88" y="259" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Selin</text>
+<text x="88" y="284" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Yalnız kendi işlemleri</text>
+<rect x="366" y="249" width="76" height="30" fill="#213932" rx="15" stroke="none"/>
+<text x="379" y="269" font-size="14" font-weight="700" fill="#7fe3c3" text-anchor="start">Sayılır</text>
+<rect x="655" y="249" width="105" height="30" fill="#252830" rx="15" stroke="none"/>
+<text x="668" y="269" font-size="14" font-weight="700" fill="#b8bfcc" text-anchor="start">Gerekmez</text>
+<path d="M26 307H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="55" cy="339" r="18" fill="#90c5ff" stroke="none" stroke-width="1"/>
+<text x="55" y="344" font-size="14" font-weight="700" fill="#191b21" text-anchor="middle">M</text>
+<text x="88" y="335" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Mert</text>
+<text x="88" y="360" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Bordro hazırlayıcı</text>
+<rect x="366" y="325" width="76" height="30" fill="#213932" rx="15" stroke="none"/>
+<text x="379" y="345" font-size="14" font-weight="700" fill="#7fe3c3" text-anchor="start">Sayılır</text>
+<rect x="655" y="325" width="76" height="30" fill="#253449" rx="15" stroke="none"/>
+<text x="668" y="345" font-size="14" font-weight="700" fill="#90c5ff" text-anchor="start">Sayılır</text>
+<text x="34" y="400" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Koltuk ataması, özlük belgelerini okuma yetkisi vermez.</text>
+</svg>

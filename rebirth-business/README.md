@@ -203,7 +203,7 @@ Müşterinin [Sistem Yönetim Paneli (Node Admin)](platform/node-admin.md) kendi
 | **[Pazarlama ve Sadakat](urunler/pazarlama-sadakat.md)** | Kanal bazında ulaşılabilir kitleyi gösterir, iletişim kampanyasının getirdiği ek satışı ölçer ve şirkete ait sadakat puanlarını satıştan iadeye kadar izler. |
 | **[Rebirth WORK](urunler/work.md)** | Toplantı, karar ve yazışmalardaki sözleri sorumlusu, tarihi ve tamamlanma koşulu olan görevlere dönüştürür. Dayanak değiştiğinde ekibi uyarır. Ortak Rebirth altyapısında çalışır. ERP’nin satış, satın alma veya üretim modüllerini gerektirmez. |
 | **[CRM](urunler/crm.md)** | İlk temastan kesinleşen siparişe kadar fırsatları ve her aşamanın kanıtını gösterir. Sistem tahminini, temsilcinin taahhüdünü ve müdürün düzeltmesini ayrı izler. |
-| **[HR](urunler/hr.md)** | Personel, izin, bordro hazırlığı ve özlük süreçlerini yönetir. |
+| **[Rebirth HR](urunler/hr.md)** | İşe girişten ayrılışa kadar istihdamı, izni, puantajı ve özlük belgelerini izler. Bordro girdisini doğrular ve mühürler. ERP’nin ticari modüllerini gerektirmez. |
 | **[LMS](urunler/lms.md)** | Çalışan ve müşteri eğitimlerinin hazırlanıp takip edildiği öğrenme yönetimidir. |
 | **[Servis Yönetimi](urunler/servis-yonetimi.md)** | Satış sonrası teknik servis ve saha işleri. Destek Masası'ndan ayrı lisanslanan, tanımlı bir arayüzle ona bağlanan ürün olarak düşünüldü. Süresiz ertelendi. |
 | **[C2C Pazaryeri](urunler/c2c.md)** | Rebirth'ün kendi pazaryeri altyapısıdır (Orbit’teki dış pazaryeri entegrasyonundan farklı). İlk vizyonda vardı, güncel önceliklerde yok. |

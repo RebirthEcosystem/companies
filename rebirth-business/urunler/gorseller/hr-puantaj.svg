@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="425" viewBox="0 0 880 425" role="img" font-family="DejaVu Sans, sans-serif"><title>Dört farklı süre, tek puantaj kaynağı</title>
+<rect x="0" y="0" width="880" height="425" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">GÜNÜN KAYITLARI    /    MESAİ</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Ayrı işlemler   ·   Ayrı kaynaklar</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Dört farklı süre, tek puantaj kaynağı</text>
+<text x="31" y="143" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="start">HR</text>
+<rect x="136" y="120" width="501" height="33" fill="#252830" rx="5" stroke="none"/>
+<rect x="136" y="120" width="485" height="33" fill="#7fe3c3" rx="5" stroke="none"/>
+<text x="149" y="143" font-size="15" font-weight="700" fill="#191b21" text-anchor="start">Onaylı devam kaydı</text>
+<text x="661" y="142" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="start">Puantaja girer</text>
+<text x="31" y="206" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="start">WORK</text>
+<rect x="136" y="183" width="501" height="33" fill="#252830" rx="5" stroke="none"/>
+<rect x="136" y="183" width="254" height="33" fill="#90c5ff" rx="5" stroke="none"/>
+<text x="149" y="206" font-size="15" font-weight="700" fill="#191b21" text-anchor="start">Projeye ayrılan efor</text>
+<text x="661" y="205" font-size="16" font-weight="400" fill="#90c5ff" text-anchor="start">Ayrı izlenir</text>
+<text x="31" y="269" font-size="16" font-weight="700" fill="#d0afff" text-anchor="start">MRP</text>
+<rect x="136" y="246" width="501" height="33" fill="#252830" rx="5" stroke="none"/>
+<rect x="136" y="246" width="156" height="33" fill="#d0afff" rx="5" stroke="none"/>
+<text x="149" y="269" font-size="15" font-weight="700" fill="#191b21" text-anchor="start">İş emri işçiliği</text>
+<text x="661" y="268" font-size="16" font-weight="400" fill="#d0afff" text-anchor="start">Ayrı izlenir</text>
+<text x="31" y="332" font-size="16" font-weight="700" fill="#ffd183" text-anchor="start">POS</text>
+<rect x="136" y="309" width="501" height="33" fill="#252830" rx="5" stroke="none"/>
+<rect x="136" y="309" width="337" height="33" fill="#ffd183" rx="5" stroke="none"/>
+<text x="149" y="332" font-size="15" font-weight="700" fill="#191b21" text-anchor="start">Kasa oturumu</text>
+<text x="661" y="331" font-size="16" font-weight="400" fill="#ffd183" text-anchor="start">Ayrı izlenir</text>
+<path d="M26 367H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="30" y="399" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Süreler farklı işlere aittir. Birbirine eklenmez.</text>
+</svg>

@@ -44,7 +44,7 @@ Salı sabahı Montaj 1 arızalandı. Planlamacı, İE-42’yi Montaj 2’ye taş
 
 <img src="gorseller/mrp-plan.svg" width="840" alt="İş merkezi ve gün bazında iki çizelge. 22 Aralık’ta Montaj 1 arızalı. İE-42 alternatif planda Montaj 2’ye ve ek mesaiye taşınıyor.">
 
-MRP her iş merkezinde vardiya takvimine göre gerçekten kullanılabilir süreyi dikkate alır. Arızalı veya güvenlik nedeniyle durdurulmuş makineyi kapasiteden çıkarır ve nedenini gösterir. Taslakta hangi siparişin kaydığını, hangi satın almanın öne çekilmesi gerektiğini ve kimin mesaiye kalacağını incelersiniz.
+MRP her iş merkezinde vardiya takvimine göre gerçekten kullanılabilir süreyi dikkate alır. İş emrindeki işçilik süresi üretim ve maliyet hesabında kullanılır. Çalışanın [puantajı ve fazla çalışma onayı](hr.md#puantaj) HR’da ayrı tutulur. Arızalı veya güvenlik nedeniyle durdurulmuş makineyi kapasiteden çıkarır ve nedenini gösterir. Taslakta hangi siparişin kaydığını, hangi satın almanın öne çekilmesi gerektiğini ve hangi işler için ek süre gerektiğini incelersiniz.
 
 Planı ve ek mesai talebini vardiya amirine iletirsiniz. Mesai kararını insan verir. **Yetkili kişi yeni planı yayımlayana kadar atölyede son yayımlanan plan görünür.** Durdurulmuş makine bu sırada kapasiteye geri dönmez. Plan, mesai, sapma ve fire kararları ortak [Karar ve Onay](../platform/karar-ve-onay.md) ekranında izlenir.
 

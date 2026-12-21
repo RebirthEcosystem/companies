@@ -24,6 +24,8 @@ Mobilya A.Ş. perakende ve toptan satış yapıyor. Antalya şubesi iki işletme
 
 Birim ağacı müşterinin ekip yapısını gösterir. Örneğin aynı müşteri hizmetleri birimi iki şirkete hizmet verebilir. Çalışanların hangi talepleri görebileceğini ve hangi şirket adına yanıt verebileceğini her şirkette ayrı ayrı belirlersiniz.
 
+Birim ve yönetici ilişkilerini geçerlilik tarihleriyle burada tutarsınız. [HR’da](hr.md#istihdam) ileri tarihli nakli önizlerken bekleyen taleplerin mevcut yöneticide kalmasını veya yeni yöneticiye devrini seçersiniz. Değişiklik aynı organizasyon kaydına işlenir. Yeni erişimler öneri olarak gelir ve yetkili kişi karar verir.
+
 ## Kullanıcılar ve Yetkiler
 
 Bir çalışanı organizasyona kaydetmek, ona uygulama erişimi vermekten ayrı bir işlemdir. Örneğin Rebirth Hesabı olmayan bir usta, organizasyon kaydına bağlı kartı veya PIN’iyle [MRP atölye istasyonunda](mrp.md#atolye) yetkisi kapsamındaki işi bildirebilir. Kişi ve cihaz ayrı kaydedilir. İstasyonun tanınması tek başına işlem yetkisi vermez. Dışarıdan hizmet veren bir mali müşavir ise çalışan kadrosuna eklenmeden belirli bir dönem için yetkilendirilebilir.
@@ -36,6 +38,10 @@ Bir çalışanı organizasyona kaydetmek, ona uygulama erişimi vermekten ayrı 
 ### Proje kapsamlı roller
 
 [WORK’te](work.md#ekip) üyeliği ve rolünü ilgili şirket ve projeyle sınırlarsınız. Uygulama yöneticiliği gizli projeleri açmaz. Üye olmayan kişi projenin varlığını, adını veya görev sayısını göremez. [Dış katılımcı](work.md#saha) yalnız kuruluşu adına kendisine açılan görev, alan ve eklere ulaşır.
+
+### HR rolleri ve içerik erişimi
+
+İK uzmanı, bordro hazırlayıcı, yönetici ve hassas veri yetkilisi rollerini şirket kapsamında tanımlarsınız. [Genel, Ücret, Sağlık ve Hukuki](hr.md#ozluk) bölmelerinin okuma izinleri ayrıdır. Kullanıcı yönetmek maaş veya özlük belgesi okuma hakkı vermez.
 
 ### Erişim Gezgini
 
@@ -56,6 +62,8 @@ Muhasebe birimini Finans altına taşıdığınızda Selin Aras, Finans’a bağ
 Rol, grup veya birim değişikliğinde kazanılan ve kaybedilen izinleri karşılaştırırsınız. Geçici vekâletlerde kapsamı ve bitiş tarihini seçer, aynı kişide birleşmemesi gereken görevleri kontrol edersiniz.
 
 ### Ayrılış ve iş devri
+
+[HR’da çıkış tarihi kesinleşince](hr.md#ayrilis) erişim ve iş devri için görev açılır. HR erişimi kendiliğinden kapatmaz. Yönetim Merkezi’nde erişimi kapatmak da işten çıkış oluşturmaz.
 
 Deniz şirketten ayrıldığında Mobilya A.Ş. erişimini kapatıp devredilecek kayıtlarını inceleyebilirsiniz. Üç satış teklifini ve bir müşteri talebini devralacak kişinin yetkilerini kontrol edersiniz. ERP doğruladığında üç teklifin devri tamamlanır. Müşteri talebinin devri ise Destek Masası’ndan teyit bekler.
 

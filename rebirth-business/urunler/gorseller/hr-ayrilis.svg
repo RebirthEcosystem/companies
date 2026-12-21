@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="461" viewBox="0 0 880 461" role="img" font-family="DejaVu Sans, sans-serif"><title>Çıkış kesinleşti. Hangi işler hâlâ açık?</title>
+<rect x="0" y="0" width="880" height="461" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">AYRILIŞ DURUMU    /    DENİZ</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Mobilya A.Ş.</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Çıkış kesinleşti. Hangi işler hâlâ açık?</text>
+<rect x="25" y="118" width="213" height="312" fill="#253449" rx="10" stroke="none"/>
+<rect x="47" y="151" width="169" height="153" fill="#191b21" rx="10" stroke="none"/>
+<rect x="47" y="151" width="169" height="38" fill="#90c5ff" rx="6" stroke="none"/>
+<text x="132" y="177" font-size="16" font-weight="700" fill="#191b21" text-anchor="middle">ARALIK</text>
+<text x="132" y="262" font-size="54" font-weight="700" fill="#fafbfd" text-anchor="middle">31</text>
+<text x="131" y="348" font-size="18" font-weight="700" fill="#90c5ff" text-anchor="middle">HR çıkış tarihi</text>
+<text x="131" y="383" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="middle">Kesinleşti</text>
+<text x="269" y="150" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Yönetim</text>
+<text x="427" y="150" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Erişim ve iş devri</text>
+<rect x="660" y="129" width="91" height="30" fill="#382e24" rx="15" stroke="none"/>
+<text x="673" y="149" font-size="14" font-weight="700" fill="#ffd183" text-anchor="start">Bekliyor</text>
+<path d="M269 174H850" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="269" y="212" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">ERP</text>
+<text x="427" y="212" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Zimmet ve avans</text>
+<rect x="660" y="191" width="121" height="30" fill="#213932" rx="15" stroke="none"/>
+<text x="673" y="211" font-size="14" font-weight="700" fill="#7fe3c3" text-anchor="start">Tamamlandı</text>
+<path d="M269 236H850" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="269" y="274" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Drive</text>
+<text x="427" y="274" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Dosya devri</text>
+<rect x="660" y="253" width="121" height="30" fill="#213932" rx="15" stroke="none"/>
+<text x="673" y="273" font-size="14" font-weight="700" fill="#7fe3c3" text-anchor="start">Tamamlandı</text>
+<path d="M269 298H850" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="269" y="336" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Otomasyon</text>
+<text x="427" y="336" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Akışların devri</text>
+<rect x="660" y="315" width="91" height="30" fill="#382e24" rx="15" stroke="none"/>
+<text x="673" y="335" font-size="14" font-weight="700" fill="#ffd183" text-anchor="start">Bekliyor</text>
+<path d="M269 360H850" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="269" y="398" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">HR</text>
+<text x="427" y="398" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Çalışma belgesi</text>
+<rect x="660" y="377" width="91" height="30" fill="#382e24" rx="15" stroke="none"/>
+<text x="673" y="397" font-size="14" font-weight="700" fill="#ffd183" text-anchor="start">Bekliyor</text>
+<path d="M269 422H850" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+</svg>

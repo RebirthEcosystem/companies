@@ -90,7 +90,7 @@ Haftalık özette gecikmeler görev tarihlerinden ve bağımlılıklardan hesapl
 
 <img src="gorseller/work-musait.svg" width="800" alt="Haftalık ekip yükü toplu gösteriliyor. Atama sırasında Selin’in perşembe günü müsait olmadığı görülüyor. İzin gerekçesi görünmüyor.">
 
-Selin’e perşembe günü görev vermek istediğinizde yalnızca o tarihte müsait olmadığını görürsünüz. Bilgi [HR](hr.md) izin takviminden, HR kullanılmıyorsa Selin’in kendi beyanından gelir. İzin türü ve gerekçesi paylaşılmaz. Ekip yükü toplu gösterilir. Kişinin iş yükü ayrıntılarını yalnız kendisi ve yetkili yöneticisi görebilir.
+Selin’e perşembe günü görev vermek istediğinizde yalnızca o tarihte müsait olmadığını görürsünüz. [HR izin takvimi](hr.md#izin) WORK’e yalnız müsaitlik bilgisini iletir. İzin türü ve gerekçesi paylaşılmaz. HR kullanılmıyorsa Selin’in kendi beyanı esas alınır. Ekip yükü toplu gösterilir. Kişinin iş yükü ayrıntılarını yalnız kendisi ve yetkili yöneticisi görebilir.
 
 **Deniz ekipten ayrıldığında** [Yönetim Merkezi](yonetim.md) devredilecek 12 açık görevi ve üç proje yöneticiliğini ayrı gösterir. Tamamladığı 40 görevde işi kimin bitirdiği bilgisi korunur.
 
@@ -124,7 +124,7 @@ Mimar [kendi Rebirth Hesabı](hesap.md) ile kuruluşu adına girer. [B2B’deki 
 
 Göreve süre girmek isteğe bağlıdır. Faturalanabilir işlerde WORK, onaylanmış eforu ERP satış siparişindeki hizmet satırına **teslim edilen hizmet** olarak önerir. Faturayı ERP düzenler. Bütçe, maliyet ve hakediş ERP’de proje bazında izlenir.
 
-Görev eforu mesai belgesi sayılmaz. Puantaj, fazla çalışma onayı ve özlük kayıtları HR’da kalır. WORK biyometrik giriş istemez, ekran veya klavye hareketi izlemez, kişilere verimlilik puanı vermez.
+Görev eforu mesai belgesi sayılmaz. [Puantaj, mesai, fazla çalışma onayı ve özlük kayıtları](hr.md#puantaj) HR’da kalır. Görev eforu puantaja aktarılmaz. WORK biyometrik giriş istemez, ekran veya klavye hareketi izlemez, kişilere verimlilik puanı vermez.
 
 <a id="baglanti"></a>
 

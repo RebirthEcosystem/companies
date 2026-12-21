@@ -16,7 +16,7 @@ Rebirth POS, [ERP’nin ticari çekirdeği](erp.md) üzerinde çalışan mağaza
 
 ## Sabah · Kasa 02 açılıyor
 
-Ece [kendi hesabıyla](login.md) giriş yapıyor. Antalya mağazasını, terminali ve vardiyayı kontrol edip açılış nakdini onaylıyor. Aynı terminali gün içinde başka kasiyerler de kullanabilir. Her biri kendi hesabıyla çalışır. Ortak kasa şifresi kullanılmaz.
+Ece [kendi hesabıyla](login.md) giriş yapıyor. Antalya mağazasını, terminali ve vardiyayı kontrol edip açılış nakdini onaylıyor. Aynı terminali gün içinde başka kasiyerler de kullanabilir. Her biri kendi hesabıyla çalışır. Ortak kasa şifresi kullanılmaz. Vardiya kasanın kimde olduğunu gösterir. Kasayı devreden çalışan sayıma devam edebilir. Kasa kapanışı [HR puantajına](hr.md#puantaj) mesai bitiş saati olarak yazılmaz.
 
 ### Barkodu okuttum. Neden renk sormadı?
 

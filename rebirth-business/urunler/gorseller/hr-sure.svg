@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="403" viewBox="0 0 880 403" role="img" font-family="DejaVu Sans, sans-serif"><title>Hangi işin kanıtı eksik?</title>
+<rect x="0" y="0" width="880" height="403" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">İŞLERİM    /    İK</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Bu hafta   ·   Yükümlülükler</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Hangi işin kanıtı eksik?</text>
+<path d="M54 146v80" fill="none" stroke="#3b404b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="54" cy="146" r="13" fill="#191b21" stroke="#7fe3c3" stroke-width="3"/>
+<circle cx="54" cy="146" r="5" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<text x="91" y="152" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">İşe giriş bildirimi</text>
+<text x="388" y="152" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Alındı belgesi eklendi</text>
+<rect x="670" y="131" width="121" height="30" fill="#252830" rx="15" stroke="none"/>
+<text x="683" y="151" font-size="14" font-weight="700" fill="#7fe3c3" text-anchor="start">Tamamlandı</text>
+<path d="M54 226v80" fill="none" stroke="#3b404b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="54" cy="226" r="13" fill="#191b21" stroke="#ffd183" stroke-width="3"/>
+<circle cx="54" cy="226" r="5" fill="#ffd183" stroke="none" stroke-width="1"/>
+<text x="91" y="232" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">Rapor bildirimi</text>
+<text x="388" y="232" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Bildirim okundu</text>
+<rect x="670" y="211" width="137" height="30" fill="#252830" rx="15" stroke="none"/>
+<text x="683" y="231" font-size="14" font-weight="700" fill="#ffd183" text-anchor="start">Kanıt bekliyor</text>
+<circle cx="54" cy="306" r="13" fill="#191b21" stroke="#90c5ff" stroke-width="3"/>
+<circle cx="54" cy="306" r="5" fill="#90c5ff" stroke="none" stroke-width="1"/>
+<text x="91" y="312" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">Çalışma izni yenilemesi</text>
+<text x="388" y="312" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Belge hazırlanıyor</text>
+<rect x="670" y="291" width="59" height="30" fill="#252830" rx="15" stroke="none"/>
+<text x="683" y="311" font-size="14" font-weight="700" fill="#90c5ff" text-anchor="start">Açık</text>
+<path d="M26 351H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="32" y="384" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Görevi açmak veya bildirimi okumak, teslim kanıtının yerini tutmaz.</text>
+</svg>
