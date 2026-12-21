@@ -4,7 +4,7 @@
 
 Kişi ve Kuruluş Hizmeti, Rebirth uygulamalarının aynı kişi ve kuruluşla ilgili işleri birbirine bağlamasını sağlar. Atlas Yapı için teklif hazırlarken satın alma sorumlusu Selin Akın’ı seçersiniz. Selin yarın teslimat adresi için destek talebi açtığında ekip, izinli kuruluş kaydından onun görevini görebilir. Teklif fiyatını görebilmesi için ayrıca yetkisi gerekir.
 
-20 Aralık 2026 · [Katman 2 · Ortak hizmetler](hizmetler.md) · [Rebirth Business](../README.md)
+21 Aralık 2026 · [Katman 2 · Ortak hizmetler](hizmetler.md) · [Rebirth Business](../README.md)
 
 <img src="gorseller/contacts-ortak-kisi.svg" width="800" alt="Selin Akın ortak kişi bağlantısıyla ERP’de teklif alıcısı, CRM’de karar veren ve Destek Masası’nda talep sahibi.">
 
@@ -25,6 +25,12 @@ Selin başka bir kuruluşta da görev yapabilir. Yeni bir görev eklerken kurulu
 [ERP](../urunler/erp.md) cari hesabı ve ticari belgeleri, [CRM](../urunler/crm.md) fırsatı, [Destek Masası](../urunler/destek-masasi.md) talebi, [AI Mail](../urunler/ai-mail.md) yazışmayı yönetir. Her biri yetkiniz dahilinde ilgili kişiyi bulur, yeni bir muhatap tanımlar veya mevcut kayda bağlar. Uygulamalar aynı kişi referansını kullanabilir. İlgili belge ve konuşmalar kaynaklarında kalır.
 
 Temel kişi işlemleri için ayrı hizmet lisansı veya [AI Contacts](../urunler/ai-contacts.md) satın almanız gerekmez. AI Contacts kişisel rehber, ilişki hafızası, Rehber Kâhyası ve iletişim görevleri sunar. Bir şirketin Selin’i müşteri temsilcisi olarak kaydetmesi kişisel rehberinizdeki Selin’e ait notları açmaz.
+
+## Hangi kanaldan ileti gönderilebilir?
+
+CMS formunda, kasada veya e-ticaret sitesinde verdiğiniz ticari ileti onayı ve retleriniz ilgili şirket ve kanal için kaydedilir. Kaynağı, zamanı ve metin sürümünü görebilirsiniz. Kişisel veriler için açık rıza ayrı tutulur. Bu kayıtlardan biri diğerinin yerine geçmez.
+
+[Pazarlama ve Sadakat](../urunler/pazarlama-sadakat.md#izin) kitleyi hazırlarken bu kayıtları okur. [İletişim Merkezi](../urunler/iletisim.md) gönderim anında şablonun niteliğine göre güncel durumu uygular. Ret verdiğiniz kanalda ticari mesajlar durur. Tanıtım içermeyen teslimat bilgisi gönderilebilir.
 
 ## Hangi şirket hangi bilgiyi görür?
 

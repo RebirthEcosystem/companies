@@ -200,7 +200,7 @@ Müşterinin [Sistem Yönetim Paneli (Node Admin)](platform/node-admin.md) kendi
 | **[B2B](urunler/b2b.md)** | Bayi ve kurumsal müşterilerin sipariş verdiği portaldır (bayi satış). |
 | **[B2C / E-Ticaret](urunler/e-ticaret.md)** | Son tüketiciye çevrimiçi satış yapılan sitedir. |
 | **[Lojistik](urunler/lojistik.md)** | ERP sevkiyatından teslimata ve iadeye kadar kolileri izler. Taşıyıcı tekliflerini karşılaştırır, seferleri yönetir ve taşıma maliyetiyle kapıda ödeme farklarını gösterir. |
-| **[Pazarlama ve Sadakat](urunler/pazarlama-sadakat.md)** | Pazarlama ekibinin kitlelere toplu ulaşmasını (segment, kampanya, dönüş ölçümü) ve satış hareketlerinden doğan sadakat puanını yönetir. |
+| **[Pazarlama ve Sadakat](urunler/pazarlama-sadakat.md)** | Kanal bazında ulaşılabilir kitleyi gösterir, iletişim kampanyasının getirdiği ek satışı ölçer ve şirkete ait sadakat puanlarını satıştan iadeye kadar izler. |
 | **[WORK](urunler/work.md)** | Ekiplerin iş, görev ve proje yönetimidir. |
 | **[CRM](urunler/crm.md)** | Satış ekibinin müşteri adaylarıyla ve müşterilerle birebir ilişkisini (aday, fırsat, görüşme, teklif süreci, satış hunisi) yönetir. |
 | **[HR](urunler/hr.md)** | Personel, izin, bordro hazırlığı ve özlük süreçlerini yönetir. |

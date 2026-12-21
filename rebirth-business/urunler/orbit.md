@@ -95,7 +95,7 @@ Orbit müşterinin düğümünde veya müşterinin seçtiği yerleşimde çalı�
 | [B2B](b2b.md) | Bayi ve kurumsal müşterilerin sipariş deneyimini sunar. |
 | [POS](pos.md) | Fiziksel mağazada satış işlemlerini yürütür. |
 | [CRM](crm.md) | Müşteri ilişkilerini ve satış fırsatlarını yönetir. |
-| [Pazarlama ve Sadakat](pazarlama-sadakat.md) | Kampanyaları, müşteri gruplarını ve sadakat programlarını yönetir. |
+| [Pazarlama ve Sadakat](pazarlama-sadakat.md) | İletişim kampanyalarını, kitleleri ve sadakat programlarını yönetir. |
 | [Entegrasyon Merkezi](entegrasyon.md) | Sağlayıcı bağlantılarını ve veri iletişimini yönetir. |
 | [Veri Entegrasyon Stüdyosu](veri-entegrasyon-studyosu.md) | Kaynak alanlarını eşler, dönüştürür ve doğrular. |
 | [AI Drive](ai-drive.md) | Ürün görsellerini, belgelerini ve sürümlerini yönetir. |

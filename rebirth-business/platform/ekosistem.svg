@@ -40,7 +40,7 @@
 <rect x="560.3333333333333" y="329" width="273.3333333333333" height="44" rx="7" fill="#252e39"/>
 <text x="696.9999999999999" y="358" font-size="19" fill="#fff" font-weight="700" text-anchor="middle" font-family="IBM Plex Sans,Arial,sans-serif">Lojistik · Koli ve teslimat</text>
 <rect x="841.6666666666666" y="329" width="273.3333333333333" height="44" rx="7" fill="#252e39"/>
-<text x="978.3333333333333" y="358" font-size="19" fill="#fff" font-weight="700" text-anchor="middle" font-family="IBM Plex Sans,Arial,sans-serif">Pazarlama ve Sadakat</text>
+<text x="978.3333333333333" y="358" font-size="19" fill="#fff" font-weight="700" text-anchor="middle" font-family="IBM Plex Sans,Arial,sans-serif"><tspan x="978.33" y="347" font-size="17">Pazarlama ve Sadakat</tspan><tspan x="978.33" y="365" font-size="15" fill="#aee9dd">Kitle · İletişim · Puan</tspan></text>
 <rect x="26" y="410" width="761" height="105" rx="12" fill="#1b2129"/>
 <text x="44" y="444" font-size="22" fill="#f1b956" font-weight="700" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">3   Ortak deneyim</text>
 <text x="44" y="473" font-size="18" font-weight="400" fill="#fafbfc" text-anchor="start">Home · Hub · Tezgâh · İşlerim · Yönetim Merkezi · Store · Bağlantılarım</text>

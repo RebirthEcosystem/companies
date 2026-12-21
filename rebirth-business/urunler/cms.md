@@ -80,7 +80,7 @@ Türkçe açıklamayı yenilediğinizde İngilizce açıklama **Kaynak değişti
 - **Servis talebi** için [Destek Masası](destek-masasi.md) bağlıysa mevcut taleple eşleştirme veya yeni talep açma kuralını kullanın.
 - **Genel iletişim** için yanıtı CMS’te tutup [Bildirim Merkezi](bildirim.md) üzerinden sorumluya haber verin. Birine işlem atandığında [İşlerim](../platform/islerim.md) aynı işe bağlantı verir.
 
-E-bülten formunda abonelik tercihlerini toplayabilirsiniz. Abonelik kaydı tek başına kampanya gönderimi başlatmaz.
+E-bülten formunda kanal bazlı ticari ileti tercihlerini toplarsınız. [Kişi ve Kuruluş Hizmeti](../platform/kisi-ve-kurulus.md) bu tercihleri kaydeder. [Pazarlama ve Sadakat](pazarlama-sadakat.md#izin) ulaşılabilir kitleyi gösterir. Abonelik kaydı tek başına kampanya gönderimi başlatmaz.
 
 Form bazında toplanacak alanları, bilgilendirme metnini, gerekli izinleri, saklama süresini ve yanıtları kimlerin görebileceğini belirleyin. [Harici sitelerin formları](entegrasyon.md#web-formlari) için şirket ve hedef uygulama bağlantı üzerinden tanımlanır.
 

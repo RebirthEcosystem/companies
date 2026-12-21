@@ -1,8 +1,10 @@
 # POS
 
-20 Aralık 2026 · Ürün yönü
+21 Aralık 2026 · Ürün yönü
 
 Mağaza ve perakende satış noktası uygulamasıdır.
+
+Kasada müşterinin kanal bazlı ticari ileti tercihini [Kişi ve Kuruluş Hizmeti’ne](../platform/kisi-ve-kurulus.md) kaydedebilirsiniz. [Pazarlama ve Sadakat](pazarlama-sadakat.md#puan) harcanabilir puanı doğrular ve kullanılan puanı düşer. [ERP](erp.md#fiyat) indirimi uygular ve puan kullanımını satış belgesinde gösterir.
 
 ## Kullanım fikri
 

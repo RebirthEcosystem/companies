@@ -2,7 +2,7 @@
 
 **E-posta, SMS ve mobil bildirimlerinizi gönderimden teslimata kadar izleyin.**
 
-20 Aralık 2026 · [Ürün tanıtımı PDF](iletisim.pdf)
+21 Aralık 2026 · [Ürün tanıtımı PDF](iletisim.pdf)
 
 Rebirth İletişim Merkezi, tüm Rebirth uygulamalarının e-posta, SMS ve mobil bildirimlerini seçtiğiniz sağlayıcılar üzerinden gönderir. Şirketinizin gönderen kimliklerini, şablonlarını ve kullanım kotalarını tek yerden yönetirsiniz. Hangi iletinin teslim edildiğini, hangisinin beklediğini ve nerede müdahale gerektiğini görürsünüz.
 
@@ -46,11 +46,17 @@ E-postada açıklama ve dosya eki kullanabilir, SMS’te kısa bir servis bilgis
 
 İletişim Merkezi, F-2048’in hangi adresten gönderildiğini ve teslim sonucunu faturayla ilişkilendirir. Müşteri bu e-postaya yanıt verdiğinde yazışmayı bağlı posta kutunuzda [AI Mail](ai-mail.md) ile sürdürebilirsiniz.
 
+## Ret geldiğinde hangi iletiler durur?
+
+Her şablon için **ticari** veya **bilgilendirme** seçersiniz. Bilgilendirme şablonunda tanıtım bulunamaz. AI Asistan olası tanıtım ifadelerini gösterir. İletinin niteliğine insan karar verir.
+
+İletişim Merkezi gönderim anında ilgili şirket ve kanal için [Kişi ve Kuruluş Hizmeti’ndeki](../platform/kisi-ve-kurulus.md) güncel izin ve ret kayıtlarını kontrol eder. SMS reddi o kanaldaki tüm ticari iletileri durdurur. Tanıtımsız teslimat bildirimi sürebilir. Kişisel veri açık rızası ticari ileti onayı yerine geçmez. [Pazarlama ve Sadakat](pazarlama-sadakat.md#izin) gönderim dışında kalan her kişi için gerekçeyi gösterir.
+
 ## Şablon hangi durumda otomatik gönderilir?
 
 Kargo kaydı oluştuğunda sipariş sahibine takip numarasını ileten kuralı düşünün. Alıcı, gönderici hesap, zaman ve onaylı şablon önceden belirlenmişse yetkili kural gönderimi otomatik başlatabilir.
 
-Aynı şablonun kime gönderileceğine ajan yazışmaları yorumlayarak karar veriyorsa alıcılar önce [toplu karar ekranında](../platform/karar-ve-onay.md#toplu-karar-ekranı) incelenir. Ajan dış iletiyi yazdığında da insan onayı gerekir. İletişim Merkezi, yalnızca onay kapsamındaki iletileri yetkili hesaptan gönderir. Alıcı, içerik, ek, hesap, kapsam, dayanak veya yetki değiştiğinde eski onay kullanılamaz.
+Aynı şablonun kime gönderileceğine ajan yazışmaları yorumlayarak karar veriyorsa alıcılar önce [toplu karar ekranında](../platform/karar-ve-onay.md#toplu-karar-ekranı) incelenir. Ajan dış iletiyi yazdığında da insan onayı gerekir. İletişim Merkezi, yalnızca onay kapsamındaki iletileri yetkili hesaptan gönderir. Alıcı değiştirildiğinde veya eklendiğinde, içerik, ek, hesap, dayanak ya da yetki değiştiğinde eski onay kullanılamaz. Toplu kampanyada yalnızca alıcı çıkarıldığında kalan kişiler için onay geçerlidir.
 
 ## Teslimat geçmişi
 

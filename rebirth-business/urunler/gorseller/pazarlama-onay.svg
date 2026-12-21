@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="294" viewBox="0 0 880 294" font-family="Arial, sans-serif" role="img"><title>Karar ve Onay   /   SMS alıcıları</title>
+<rect x="0" y="0" width="880" height="294" rx="18" fill="#edf3f8"/>
+<rect x="0" y="0" width="880" height="66" rx="16" fill="#12314c"/>
+<text x="24" y="42" fill="white" font-size="23" font-weight="700" text-anchor="start">Karar ve Onay   /   SMS alıcıları</text>
+<text x="852" y="40" fill="#70e1ce" font-size="18" font-weight="700" text-anchor="end">Rebirth</text>
+<rect x="20" y="86" width="272" height="146" rx="12" fill="white"/>
+<rect x="34" y="101" width="5" height="24" rx="2" fill="#2f568c"/>
+<text x="50" y="119" fill="#2f568c" font-size="17" font-weight="700" text-anchor="start">Önizleme</text>
+<text x="36" y="165" fill="#14334e" font-size="23" font-weight="700" text-anchor="start">665 alıcı</text>
+<text x="36" y="206" fill="#193651" font-size="16" font-weight="400" text-anchor="start">Bağımsız onay alındı</text>
+<rect x="304" y="86" width="272" height="146" rx="12" fill="white"/>
+<rect x="318" y="101" width="5" height="24" rx="2" fill="#00685e"/>
+<text x="334" y="119" fill="#00685e" font-size="17" font-weight="700" text-anchor="start">3 kişi ret verdi</text>
+<text x="320" y="165" fill="#14334e" font-size="23" font-weight="700" text-anchor="start">662 alıcı</text>
+<text x="320" y="206" fill="#193651" font-size="16" font-weight="400" text-anchor="start">Onay geçerli</text>
+<rect x="588" y="86" width="272" height="146" rx="12" fill="white"/>
+<rect x="602" y="101" width="5" height="24" rx="2" fill="#964b0d"/>
+<text x="618" y="119" fill="#964b0d" font-size="17" font-weight="700" text-anchor="start">40 kişi eklenirse</text>
+<text x="604" y="165" fill="#14334e" font-size="23" font-weight="700" text-anchor="start">702 alıcı</text>
+<text x="604" y="206" fill="#193651" font-size="16" font-weight="400" text-anchor="start">Yeniden onay gerekir</text>
+<text x="25" y="268" fill="#193651" font-size="17" font-weight="600" text-anchor="start">Kontrol grubundaki 35 kişi gönderim dışında kalır.</text>
+</svg>

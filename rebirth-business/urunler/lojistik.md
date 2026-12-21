@@ -58,7 +58,7 @@ Ay sonunda taşıyıcının fatura satırlarını gönderi ve koli başına bekl
 
 İtiraz taslağını ilgili koli kayıtlarıyla inceleyebilirsiniz. Taslak kendiliğinden gönderilmez. Alış faturası, taşıyıcı cari hesabı ve ödeme ERP’de izlenir.
 
-**Alıcıya gösterilen kargo bedelini** satış tarafı belirler. Lojistik taşıma maliyetini ve teslim seçeneklerini hesaplar. ERP fiyat kuralları ve [Pazarlama ve Sadakat](pazarlama-sadakat.md) kampanyaları müşterinin ödeyeceği tutarı belirler. Müşteriye ücretsiz sunulan teslimatın şirkete maliyeti görünür kalır.
+**Alıcıya gösterilen kargo bedelini** satış tarafı belirler. Lojistik taşıma maliyetini ve teslim seçeneklerini hesaplar. Müşterinin ödeyeceği tutarı ERP fiyat kuralları belirler. [Pazarlama ve Sadakat](pazarlama-sadakat.md) ücretsiz kargo avantajını ilgili kurala bağlayarak duyurur. Müşteriye ücretsiz sunulan teslimatın şirkete maliyeti görünür kalır.
 
 ## 06 · Kapıda tahsil edilen paralar hesabıma geçti mi?
 
@@ -98,7 +98,7 @@ Koli ve sefer kayıtlarınızı yerel ağda yönetebilir, teslim kanıtlarını 
 
 | İşlem | Bağlı | Kısıtlı | Kapalı ağ |
 |---|---|---|---|
-| Etiket ve takip | İzinli taşıyıcı bağlantısıyla canlı | Taşıyıcının ayrı aracından veya dosyadan aktarım | Dışarıda hazırlanan dosyanın yerel aktarımı |
+| Etiket ve takip | İzinli taşıyıcı bağlantısıyla canlı | Taşıyıcının kendi panelinden veya dosyadan aktarım | Dışarıda hazırlanan dosyanın yerel aktarımı |
 | Teklif karşılaştırma | Canlı teklif | Yerel tarife | Yerel tarife |
 | Koli, sefer, teslim kanıtı ve mutabakat | Kullanılabilir | Kullanılabilir | Yerel ağda kullanılabilir |
 | Takip mesajı | İletişim Merkezi | Profilin ve kurumun izin verdiği kanal varsa | Yalnızca yerel ağ |

@@ -44,6 +44,8 @@ M2 ailesinden ceviz varyantını seçtiğinizde o varyantın stok kodunu, birime
 
 <img src="gorseller/erp-04-fiyat.svg" width="840" alt="Ceviz varyantının adet fiyatı 10.000 TL. Bayi listesi üzerinden uygulanan yüzde 20 indirimle net birim fiyat 8.000 TL.">
 
+**Kampanya etkisi** analizinde fiyat kuralının dönem satışına etkisini, aynı kurala bağlı [Pazarlama ve Sadakat kampanyasında](pazarlama-sadakat.md#olcum) ise duyurunun kontrol grubuna kıyasla getirdiği ek satışı görürsünüz.
+
 <a id="stok"></a>
 
 ## 05 · Depoda 120 sandalye varken neden 80’i kullanılabilir?
