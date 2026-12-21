@@ -1,6 +1,6 @@
 # Rebirth Business
 
-**Kısa tanıtım · 21 Aralık 2026**  
+**[Kısa tanıtım](kisa-tanitim.md) · 21 Aralık 2026**  
 [Kurumsal kimlik](kurumsal-kimlik/README.md) · [Pazarlama](pazarlama/README.md) · [Fikirden brief’e](rehber.md) · [Şirketler](../README.md) · [Katalog çalışma rehberi](readme_for_agents.md) · [Sözlük](sozluk.md) · [Örnek veri](ornek-veri.md)
 
 Rebirth, bireylerin ve işletmelerin dijital yaşamlarını, iletişimlerini ve ticari faaliyetlerini ortak bir platformda buluşturan, yapay zekâyla birlikte çalışmak üzere tasarlanmış modüler bir yazılım ekosistemidir. Görmek işlem yetkisi vermez; ajan kendi önerisini onaylayamaz; her işlem tek bir şirket adına ve onu yapanın güncel yetkisiyle yürür.
@@ -231,7 +231,7 @@ Müşterinin [Sistem Yönetim Paneli (Node Admin)](platform/node-admin.md) kendi
 
 [Arşiv](arsiv/README.md): kavram aşamasından kalan PDF ve görseller; güncel kaynak değildir.
 
-[Kısa tanıtım](https://github.com/RebirthEcosystem/rebirth-engineering/blob/main/knowledge/rebirth-kisa-tanitim.md) · [Ekosistem iskeleti](https://github.com/RebirthEcosystem/rebirth-engineering/blob/main/knowledge/architectural-decisions/rebirth-ekosistem-iskeleti-2026-12-16.md)
+[Kısa tanıtım · iç sürüm](https://github.com/RebirthEcosystem/rebirth-engineering/blob/main/knowledge/rebirth-kisa-tanitim.md) · [Ekosistem iskeleti](https://github.com/RebirthEcosystem/rebirth-engineering/blob/main/knowledge/architectural-decisions/rebirth-ekosistem-iskeleti-2026-12-16.md)
 
 [Meridian](https://github.com/RebirthEcosystem/rebirth-engineering/blob/main/knowledge/decisions/DEC-EKOSISTEM-AI-003.json) · [Öncelikler](https://github.com/RebirthEcosystem/rebirth-engineering/blob/main/knowledge/decisions/DEC-EKOSISTEM-ODAK-004.json) · [Dağıtım](https://github.com/RebirthEcosystem/rebirth-engineering/blob/main/knowledge/decisions/DEC-EKOSISTEM-DAGITIM-001.json) · [Kanal yayını](https://github.com/RebirthEcosystem/rebirth-engineering/blob/main/knowledge/decisions/DEC-EKOSISTEM-KANAL-001.json)
 
