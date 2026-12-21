@@ -1,26 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="294" viewBox="0 0 880 294" font-family="Arial, sans-serif" role="img"><title>Ay sonu   /   Taşıyıcı faturası</title>
-<rect x="0" y="0" width="880" height="294" rx="18" fill="#edf3f8"/>
-<rect x="0" y="0" width="880" height="66" rx="16" fill="#12314c"/>
-<text x="24" y="42" fill="white" font-size="23" font-weight="700" text-anchor="start">Ay sonu   /   Taşıyıcı faturası</text>
-<text x="852" y="40" fill="#70e1ce" font-size="18" font-weight="700" text-anchor="end">Rebirth</text>
-<text x="36" y="95" fill="#38566b" font-size="16" font-weight="600" text-anchor="start">Koli</text>
-<text x="252" y="95" fill="#38566b" font-size="16" font-weight="600" text-anchor="start">Beyan</text>
-<text x="467" y="95" fill="#38566b" font-size="16" font-weight="600" text-anchor="start">Faturalanan</text>
-<text x="674" y="95" fill="#38566b" font-size="16" font-weight="600" text-anchor="start">Maliyet farkı</text>
-<rect x="19" y="106" width="842" height="39" rx="6" fill="white"/>
-<text x="36" y="132" fill="#173653" font-size="17" font-weight="600" text-anchor="start">K-041</text>
-<text x="252" y="132" fill="#173653" font-size="17" font-weight="400" text-anchor="start">12 desi</text>
-<text x="467" y="132" fill="#173653" font-size="17" font-weight="400" text-anchor="start">14 desi</text>
-<text x="674" y="132" fill="#00685e" font-size="17" font-weight="600" text-anchor="start">+40 TL</text>
-<rect x="19" y="150" width="842" height="39" rx="6" fill="white"/>
-<text x="36" y="176" fill="#173653" font-size="17" font-weight="600" text-anchor="start">K-053</text>
-<text x="252" y="176" fill="#173653" font-size="17" font-weight="400" text-anchor="start">18 desi</text>
-<text x="467" y="176" fill="#173653" font-size="17" font-weight="400" text-anchor="start">21 desi</text>
-<text x="674" y="176" fill="#00685e" font-size="17" font-weight="600" text-anchor="start">+60 TL</text>
-<rect x="19" y="194" width="842" height="39" rx="6" fill="white"/>
-<text x="36" y="220" fill="#173653" font-size="17" font-weight="600" text-anchor="start">K-078</text>
-<text x="252" y="220" fill="#173653" font-size="17" font-weight="400" text-anchor="start">10 desi</text>
-<text x="467" y="220" fill="#173653" font-size="17" font-weight="400" text-anchor="start">12,5 desi</text>
-<text x="674" y="220" fill="#00685e" font-size="17" font-weight="600" text-anchor="start">+50 TL</text>
-<text x="25" y="268" fill="#193651" font-size="17" font-weight="600" text-anchor="start">Toplam fark   +150 TL      /      İtiraz taslağı hazır, henüz gönderilmedi.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="440" viewBox="0 0 880 440" role="img" font-family="DejaVu Sans, sans-serif"><title>Faturadaki 150 TL fark nereden geliyor?</title>
+<rect x="0" y="0" width="880" height="440" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">FATURA İNCELEMESİ    /    ARALIK</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Taşıyıcı B   ·   F-428</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Faturadaki 150 TL fark nereden geliyor?</text>
+<text x="40" y="133" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Koli</text>
+<text x="185" y="133" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Desi   /   Beyan ve fatura</text>
+<text x="581" y="133" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Fazla desi</text>
+<text x="758" y="133" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Fark</text>
+<path d="M26 150H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="40" y="183" font-size="17" font-weight="700" fill="#90c5ff" text-anchor="start">K-041</text>
+<rect x="185" y="170" width="144" height="15" fill="#90c5ff" rx="3" stroke="none"/>
+<rect x="329" y="170" width="24" height="15" fill="#ffd183" rx="3" stroke="none"/>
+<text x="460" y="183" font-size="15" font-weight="400" fill="#fafbfd" text-anchor="start">12 → 14</text>
+<text x="604" y="183" font-size="17" font-weight="700" fill="#ffd183" text-anchor="start">+2</text>
+<text x="822" y="183" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="end">+40 TL</text>
+<path d="M26 212H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="40" y="245" font-size="17" font-weight="700" fill="#90c5ff" text-anchor="start">K-053</text>
+<rect x="185" y="232" width="216" height="15" fill="#90c5ff" rx="3" stroke="none"/>
+<rect x="401" y="232" width="36" height="15" fill="#ffd183" rx="3" stroke="none"/>
+<text x="460" y="245" font-size="15" font-weight="400" fill="#fafbfd" text-anchor="start">18 → 21</text>
+<text x="604" y="245" font-size="17" font-weight="700" fill="#ffd183" text-anchor="start">+3</text>
+<text x="822" y="245" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="end">+60 TL</text>
+<path d="M26 274H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="40" y="307" font-size="17" font-weight="700" fill="#90c5ff" text-anchor="start">K-078</text>
+<rect x="185" y="294" width="120" height="15" fill="#90c5ff" rx="3" stroke="none"/>
+<rect x="305" y="294" width="30.0" height="15" fill="#ffd183" rx="3" stroke="none"/>
+<text x="460" y="307" font-size="15" font-weight="400" fill="#fafbfd" text-anchor="start">10 → 12,5</text>
+<text x="604" y="307" font-size="17" font-weight="700" fill="#ffd183" text-anchor="start">+2,5</text>
+<text x="822" y="307" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="end">+50 TL</text>
+<rect x="25" y="348" width="830" height="65" fill="#382e24" rx="10" stroke="none"/>
+<text x="44" y="388" font-size="17" font-weight="700" fill="#ffd183" text-anchor="start">İtiraz taslağı   ·   3 koli eklendi</text>
+<text x="830" y="388" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="end">Gönderilmedi    /    İncele  →</text>
 </svg>

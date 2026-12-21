@@ -1,17 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="294" viewBox="0 0 880 294" font-family="Arial, sans-serif" role="img"><title>Hasar kaydı   /   K2   ·   20 sandalye</title>
-<rect x="0" y="0" width="880" height="294" rx="18" fill="#edf3f8"/>
-<rect x="0" y="0" width="880" height="66" rx="16" fill="#12314c"/>
-<text x="24" y="42" fill="white" font-size="23" font-weight="700" text-anchor="start">Hasar kaydı   /   K2   ·   20 sandalye</text>
-<text x="852" y="40" fill="#70e1ce" font-size="18" font-weight="700" text-anchor="end">Rebirth</text>
-<rect x="20" y="86" width="382" height="146" rx="12" fill="white"/>
-<rect x="34" y="101" width="5" height="24" rx="2" fill="#964b0d"/>
-<text x="50" y="119" fill="#964b0d" font-size="17" font-weight="700" text-anchor="start">Lojistik   ·   Teslim tutanağı</text>
-<text x="36" y="165" fill="#14334e" font-size="23" font-weight="700" text-anchor="start">10 kabul   /   10 ret</text>
-<text x="36" y="206" fill="#193651" font-size="16" font-weight="400" text-anchor="start">Hasar fotoğrafı eklendi</text>
-<rect x="428" y="86" width="432" height="146" rx="12" fill="white"/>
-<rect x="442" y="101" width="5" height="24" rx="2" fill="#2f568c"/>
-<text x="458" y="119" fill="#2f568c" font-size="17" font-weight="700" text-anchor="start">ERP   ·   10 adet karar bekliyor</text>
-<text x="444" y="165" fill="#14334e" font-size="23" font-weight="700" text-anchor="start">Yetkili kişinin seçenekleri</text>
-<text x="444" y="206" fill="#193651" font-size="16" font-weight="400" text-anchor="start">Yeniden sevk   /   İade   /   Kalanı kapat</text>
-<text x="25" y="268" fill="#193651" font-size="17" font-weight="600" text-anchor="start">K1 ve K2’de toplam 40 adet kabul edildi. Ret kaydı siparişi ve stoku değiştirmedi.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="444" viewBox="0 0 880 444" role="img" font-family="DejaVu Sans, sans-serif"><title>20 sandalyenin 10’u geri çevrildi</title>
+<rect x="0" y="0" width="880" height="444" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#ffd183" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#ffd183" text-anchor="start">TESLİM TUTANAĞI    /    K2</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">23 Aralık   ·   16.25</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">20 sandalyenin 10’u geri çevrildi</text>
+<rect x="26" y="110" width="236" height="226" fill="#252830" rx="10" stroke="none"/>
+<rect x="39" y="123" width="210" height="158" fill="#c1cfcb" rx="10" stroke="none"/>
+<path d="M39 224L249 205V281H39Z" fill="#9daea9" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<g transform="translate(67 142) scale(1.48)">
+<path d="M0 19L39 0L80 18L41 38Z" fill="#edc18b" stroke="#f4d3a1" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M0 19L41 38V84L0 64Z" fill="#c78e56" stroke="#c78e56" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M41 38L80 18V64L41 84Z" fill="#a77045" stroke="#9f683e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M15 12L56 31V46L65 41V26L24 8Z" fill="#ffe4ad" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M5 31L29 42V60L5 49Z" fill="#fffaea" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M8 34.6v10" fill="none" stroke="#191b21" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M11 35.95v10" fill="none" stroke="#191b21" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M15 37.75v10" fill="none" stroke="#191b21" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M17 38.65v10" fill="none" stroke="#191b21" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M21 40.45v10" fill="none" stroke="#191b21" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M24 41.8v10" fill="none" stroke="#191b21" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+</g>
+<path d="M159 162l-13 24 13 9-20 24 10 13-14 13" fill="none" stroke="#553729" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="146" cy="204" r="39" fill="none" stroke="#fff4bd" stroke-width="3"/>
+<text x="45" y="315" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Fotoğraf   ·   K2-01</text>
+<text x="300" y="135" font-size="18" font-weight="700" fill="#7fe3c3" text-anchor="start">Kabul   10</text>
+<text x="846" y="135" font-size="18" font-weight="700" fill="#ff9993" text-anchor="end">Ret   10</text>
+<rect x="300.0" y="155" width="23" height="37" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="327.5" y="155" width="23" height="37" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="355.0" y="155" width="23" height="37" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="382.5" y="155" width="23" height="37" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="410.0" y="155" width="23" height="37" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="437.5" y="155" width="23" height="37" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="465.0" y="155" width="23" height="37" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="492.5" y="155" width="23" height="37" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="520.0" y="155" width="23" height="37" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="547.5" y="155" width="23" height="37" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="575.0" y="155" width="23" height="37" fill="#ff9993" rx="4" stroke="none"/>
+<rect x="602.5" y="155" width="23" height="37" fill="#ff9993" rx="4" stroke="none"/>
+<rect x="630.0" y="155" width="23" height="37" fill="#ff9993" rx="4" stroke="none"/>
+<rect x="657.5" y="155" width="23" height="37" fill="#ff9993" rx="4" stroke="none"/>
+<rect x="685.0" y="155" width="23" height="37" fill="#ff9993" rx="4" stroke="none"/>
+<rect x="712.5" y="155" width="23" height="37" fill="#ff9993" rx="4" stroke="none"/>
+<rect x="740.0" y="155" width="23" height="37" fill="#ff9993" rx="4" stroke="none"/>
+<rect x="767.5" y="155" width="23" height="37" fill="#ff9993" rx="4" stroke="none"/>
+<rect x="795.0" y="155" width="23" height="37" fill="#ff9993" rx="4" stroke="none"/>
+<rect x="822.5" y="155" width="23" height="37" fill="#ff9993" rx="4" stroke="none"/>
+<text x="300" y="228" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Ret nedeni</text>
+<text x="474" y="228" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Taşıma sırasında hasar</text>
+<text x="300" y="266" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">ERP durumu</text>
+<rect x="474" y="245" width="202" height="30" fill="#382e24" rx="15" stroke="none"/>
+<text x="487" y="265" font-size="14" font-weight="700" fill="#ffd183" text-anchor="start">10 adet karar bekliyor</text>
+<text x="300" y="306" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">İlk sevkte kabul</text>
+<text x="474" y="306" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">30 + 10 = 40 adet</text>
+<path d="M26 357H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="26" y="402" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">ERP’de karar ver</text>
+<rect x="240" y="381" width="145" height="30" fill="#253449" rx="15" stroke="none"/>
+<text x="253" y="401" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="start">Yeniden sevk</text>
+<rect x="477" y="381" width="65" height="30" fill="#253449" rx="15" stroke="none"/>
+<text x="490" y="401" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="start">İade</text>
+<rect x="640" y="381" width="139" height="30" fill="#253449" rx="15" stroke="none"/>
+<text x="653" y="401" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="start">Kalanı kapat</text>
 </svg>

@@ -1,22 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="294" viewBox="0 0 880 294" font-family="Arial, sans-serif" role="img"><title>30 gün   /   M2 satışları</title>
-<rect x="0" y="0" width="880" height="294" rx="18" fill="#edf3f8"/>
-<rect x="0" y="0" width="880" height="66" rx="16" fill="#12314c"/>
-<text x="24" y="42" fill="white" font-size="23" font-weight="700" text-anchor="start">30 gün   /   M2 satışları</text>
-<text x="852" y="40" fill="#70e1ce" font-size="18" font-weight="700" text-anchor="end">Rebirth</text>
-<rect x="20" y="86" width="272" height="146" rx="12" fill="white"/>
-<rect x="34" y="101" width="5" height="24" rx="2" fill="#2f568c"/>
-<text x="50" y="119" fill="#2f568c" font-size="17" font-weight="700" text-anchor="start">Kampanya grubu</text>
-<text x="36" y="165" fill="#14334e" font-size="23" font-weight="700" text-anchor="start">665 kişi</text>
-<text x="36" y="206" fill="#193651" font-size="16" font-weight="400" text-anchor="start">662 gönderim · 3 ret</text>
-<rect x="304" y="86" width="272" height="146" rx="12" fill="white"/>
-<rect x="318" y="101" width="5" height="24" rx="2" fill="#2f568c"/>
-<text x="334" y="119" fill="#2f568c" font-size="17" font-weight="700" text-anchor="start">Kontrol grubu</text>
-<text x="320" y="165" fill="#14334e" font-size="23" font-weight="700" text-anchor="start">35 kişi</text>
-<text x="320" y="206" fill="#193651" font-size="16" font-weight="400" text-anchor="start">Aynı fiyat · Mesaj yok</text>
-<rect x="588" y="86" width="272" height="146" rx="12" fill="white"/>
-<rect x="602" y="101" width="5" height="24" rx="2" fill="#00685e"/>
-<text x="618" y="119" fill="#00685e" font-size="17" font-weight="700" text-anchor="start">Tahmini ek satış</text>
-<text x="604" y="165" fill="#14334e" font-size="23" font-weight="700" text-anchor="start">+20 sandalye</text>
-<text x="604" y="206" fill="#193651" font-size="16" font-weight="400" text-anchor="start">Grup büyüklüğü hesaba katıldı</text>
-<text x="25" y="268" fill="#193651" font-size="17" font-weight="600" text-anchor="start">İade, puan ve maliyet sonrası katkı yalnızca finans yetkisiyle görünür.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="430" viewBox="0 0 880 430" role="img" font-family="DejaVu Sans, sans-serif"><title>Mesajın tahmini katkısı 20 sandalye</title>
+<rect x="0" y="0" width="880" height="430" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#d0afff" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#d0afff" text-anchor="start">KAMPANYA SONUCU    /    ÖNCEKİ DÖNEM</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">M2   ·   Aynı fiyat avantajı</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Mesajın tahmini katkısı 20 sandalye</text>
+<text x="26" y="122" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">30 günde kaç M2 satıldı?   ·   İki grupta da aynı fiyat geçerli.</text>
+<text x="28" y="166" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Kontrol grubu   ·   1.000 kişi</text>
+<rect x="28" y="181" width="220" height="30" fill="#90c5ff" rx="4" stroke="none"/>
+<text x="262" y="203" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">10 adet</text>
+<text x="28" y="264" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Kampanya grubu   ·   1.000 kişi</text>
+<rect x="28" y="279" width="220" height="30" fill="#90c5ff" rx="4" stroke="none"/>
+<rect x="248" y="279" width="440" height="30" fill="#7fe3c3" rx="4" stroke="none"/>
+<text x="468" y="301" font-size="18" font-weight="700" fill="#191b21" text-anchor="middle">+20</text>
+<text x="702" y="301" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">30 adet</text>
+<path d="M248 216V318" fill="none" stroke="#b8bfcc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 5"/>
+<path d="M26 342H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="28" y="378" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Yalnızca kampanya grubuna SMS gitti. Fark   30 − 10 = 20 adet.</text>
+<text x="28" y="407" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="start">Finans   /   İadeler, puan ve maliyet sonrası katkıyı incele  →</text>
 </svg>

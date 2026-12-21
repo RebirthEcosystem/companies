@@ -1,108 +1,122 @@
 # Rebirth Pazarlama ve Sadakat
 
-**Kime ulaşabileceğinizi bilin, doğru zamanda ulaşın ve iletinin kaç ek satış getirdiğini ölçün.**
+**“Mesajı göndermeseydik kaç sandalye satardık?”**
 
-21 Aralık 2026 · [Rebirth Business](../README.md) · [ERP](erp.md#fiyat) · [İletişim Merkezi](iletisim.md) · [Kişi ve Kuruluş Hizmeti](../platform/kisi-ve-kurulus.md)
+Mobilya A.Ş. geçen ay M2 sandalyede indirim yaptı. Aynı indirimden yararlanabilen iki gruptan yalnızca birine SMS gitti. Mesaj gönderilen grupta 30, diğerinde 10 sandalye satıldı. **Mesajın tahmini katkısı 20 sandalye.**
 
-Rebirth Pazarlama ve Sadakat ile alışveriş geçmişinden müşteri kitleleri oluşturur, iletişim kampanyalarını planlar ve şirketinizin sadakat programını yönetirsiniz. Mesajı alanlarla aynı koşullarda alışveriş yapabilen ama mesajı almayan müşterileri karşılaştırır, kampanyanın getirdiği ek satışı ve iadelerden sonra kalan katkıyı görürsünüz.
+<img src="gorseller/pazarlama-olcum.svg" width="800" alt="Önceki kampanyada 1.000’er kişilik iki grubun 30 günlük M2 satışları. Kontrol grubunda 10, kampanya grubunda 30 adet satıldı.">
 
-*Mobilya A.Ş., M2 sandalye kampanyası, tutarlar, puanlar ve sonuçlar örnektir.*
+Rebirth Pazarlama ve Sadakat ile mağazanıza dönmesini istediğiniz müşterileri bulur, hangi kanaldan kimlere ulaşabileceğinizi görür ve kampanyanın getirdiği ek satışı ölçersiniz. Müşteri kasaya döndüğünde hangi alışverişten kaç puan kazandığını, bugün ne kadarını kullanabileceğini ve iadenin bakiyesini nasıl değiştirdiğini gösterebilirsiniz.
 
-## 01 · Bir yıldır gelmeyen müşterilerimden kimlere yazabilirim?
+21 Aralık 2026 · [Rebirth Business](../README.md) · [Kampanya](#kampanya) · [Gönderim](#izin) · [Sadakat](#puan) · [Sonuçlar](#olcum)
 
-Antalya mağazasıyla e-ticaret sitenizi seçin. Daha önce M2 sandalye almış ve son 12 ayda alışveriş yapmamış 1.200 müşteri var. SMS’i seçtiğinizde ilk gördüğünüz sayı **700 ulaşılabilir kişi**. Geri kalanların neden dışarıda kaldığını ilgili kayıttan inceleyebilirsiniz.
+*Mobilya A.Ş., kampanyalar, satış sonuçları ve puan hareketleri örnektir.*
 
-<img src="gorseller/pazarlama-kitle.svg" width="880" alt="1.200 kişiden 700’üne SMS gönderilebilir. 50 kişi ret vermiş, 400 kişinin onayı, 50 kişinin telefon numarası yok.">
+<a id="kampanya"></a>
 
-Kitleyi tarihli bir sorgu olarak saklarsınız. Satış, iade, kanal, ürün grubu ve kişi kayıtlarına göre koşulları değiştirip sonucu yeniden hesaplayabilirsiniz. Aynı kişileri başka bir listeye kopyalamanız gerekmez. Kanalı değiştirdiğinizde erişebileceğiniz kişi sayısı da değişebilir.
+## Bu ay kimlere yazalım?
 
-[POS](pos.md), [E-Ticaret](e-ticaret.md) ve [Orbit](orbit.md) üzerinden gelen işlemler ERP’nin ticari çekirdeğinde buluşur. Kendi ERP’nizi kullanıyorsanız [Entegrasyon Merkezi](entegrasyon.md) verileri aynı ticari kayıtlara eşler.
+### M2 almış ama bir yıldır dönmemiş müşteriler
 
-<a id="olcum"></a>
+Antalya mağazasını ve e-ticaret sitenizi seçin. Daha önce M2 sandalye alanlar arasından son 12 ayda alışveriş yapmayanları bulun. Karşınızda 1.200 kişi var. Kanal olarak SMS’i seçtiğinizde **700 kişiye ulaşabileceğinizi** görürsünüz.
 
-## 02 · Kampanya satış getirdi mi, yoksa müşteriler zaten alacak mıydı?
+<img src="gorseller/pazarlama-kitle.svg" width="800" alt="1.200 kişiden 400’ünün SMS onayı, 50’sinin telefonu yok. 50 kişi ret vermiş. 700 kişi ulaşılabilir.">
 
-Her kampanyada varsayılan olarak bir kontrol grubu ayrılır. Örnekte ulaşılabilir 700 kişinin %5’i, yani 35 kişi, aynı fiyat avantajından yararlanabilir ama mesajı almaz. Kalan 665 kişi kampanya grubundadır. Gönderimden önce ret veren 3 kişiyi çıkardığınızda 662 kişiye gönderim yapılır.
+Dışarıda kalan 500 kişiden birini açtığınızda nedenini kaynağıyla görürsünüz. Örneğin telefon numarası kayıtlı bir müşteri SMS’i reddetmiş olabilir. E-postayı seçtiğinizde kitle o kanaldaki tercihlere göre yeniden hesaplanır.
 
-<img src="gorseller/pazarlama-olcum.svg" width="880" alt="30 günlük karşılaştırmada kampanya ve kontrol gruplarının büyüklükleri hesaba katıldığında tahmini ek satış 20 sandalye.">
+Kitleyi tarihli bir sorgu olarak saklarsınız. Ürün grubu, kanal, satış, iade ve kişi koşullarını değiştirip sorguyu tekrar çalıştırabilirsiniz. [POS](pos.md), [E-Ticaret](e-ticaret.md) ve [Orbit](orbit.md) işlemleri ERP’nin ortak ticari kayıtlarında buluşur. Harici ERP’den gelen veriler de [Entegrasyon Merkezi](entegrasyon.md) üzerinden bu kayıtlara bağlanır.
 
-30 gün sonra iki grubun kişi başına satışını karşılaştırırsınız. Kontrol grubunun alışveriş düzeyini kampanya grubunun büyüklüğüne uyarladığınızda, mesaj olmadan beklenen satışla gerçekleşen satış arasındaki fark **tahmini 20 ek sandalye**. Kitle küçükse veya fark anlamlı değilse sonuçta **Yeterli veri yok** görürsünüz.
+### Asistanın önerdiği bir müşteriyi açın
 
-Finans yetkiniz varsa iadeler, verilen puanların karşılığı ve maliyetler düşüldükten sonra kalan katkıyı da incelersiniz. Maliyeti eksik ürünler ayrıca işaretlenir ve maliyetleri sıfır kabul edilmez. İndirimin dönem satışına etkisini ayrıca [ERP’deki Kampanya etkisi](erp.md#fiyat) analizinden açarsınız.
+[AI Asistan](../platform/ai-asistan.md) müşterinin ne aldığını ve ne zamandır alışveriş yapmadığını kaynak satırlarla gösterir. “Önümüzdeki ay tekrar alışveriş yapabilir” önerisinin yanında **Tahmin** yazar.
 
-## 03 · İndirimi nerede tanımlarım, mesajı nerede hazırlarım?
+<img src="gorseller/pazarlama-asistan.svg" width="800" alt="Asistan önerisini M2 satışı ve son 12 ayın kayıtlarıyla açıklıyor. Yeniden alışveriş zamanı tahmin, alıcılar ve mesaj insan incelemesinde.">
 
-Fiyat sorumlusu ERP’de **KMP-01 · M2’de %10 indirim** kuralını tanımlar. Siz iletişim kampanyasında bu kuralı seçersiniz. İndirim oranı fiyat kuralından, önceki fiyat ERP’nin fiyat geçmişinden gelir. Mesaja elle rakam girmeniz gerekmez.
+Yeterli veri yoksa yeniden alışveriş zamanı veya müşteri kaybı riski gösterilmez. Asistan yalnızca erişebildiğiniz kişileri önerir. Alışverişlerden sağlık, inanç veya yaşam durumu çıkarımı yapmaz. Ajan alıcıları yorumlayarak seçtiğinde veya müşteriye gidecek metni yazdığında insan onayı gerekir. Ajan kendi önerdiği gönderimi onaylayamaz.
 
-<img src="gorseller/pazarlama-kural.svg" width="880" alt="ERP fiyat avantajını belirler. Pazarlama ve Sadakat kitleyi, mesajı ve zamanı seçer. İletişim Merkezi gönderir.">
+### Mesajdaki %10 nereden geliyor?
 
-İletişim Merkezi’ndeki şablonu seçer, mesajı hazırlayıp kanalı, gönderim zamanını, sıklık sınırını ve sessiz saatleri belirlersiniz. Tek seferlik duyuruların yanında hoş geldin, yeniden kazanım ve puan süresi hatırlatmalarını da kurabilirsiniz. Şirketinize özel çok adımlı akışları [Rebirth Otomasyon](otomasyon.md) ile yönetirsiniz.
+Fiyat sorumlusu ERP’de **KMP-01 · M2’de %10 indirim** kuralını tanımlar. Siz kampanyaya bu kuralı bağladığınızda önceki fiyat ve indirim oranı SMS önizlemesine gelir. Müşterinin telefonunda nasıl görüneceğini gönderimden önce okuyabilirsiniz.
 
-**Kuponlar.** Kişiye özel veya tek kullanımlık kodlar üretir, dağıtır ve hangi satışta kullanıldığını izlersiniz. Kasada veya sitede indirimi ERP uygular. Satış satırından uygulanan fiyat kuralına ve kampanyaya dönebilirsiniz.
+<img src="gorseller/pazarlama-kural.svg" width="800" alt="ERP’deki 10.000 TL önceki fiyat ve yüzde 10 indirim SMS’e yansıyor. Yeni fiyat 9.000 TL. Mesaj henüz gönderilmedi.">
 
-**Bayiler.** Yeni koleksiyonu duyurur, katalog paylaşabilirsiniz. Ön onay koşulunu ülke paketi belirler. Retleri her gönderimde kontrol eder, her iletide ret yolu sunarsınız. Bayi kitlesini bayinin kendi satış fiyatına göre kuramazsınız. Bayi primi, puanı ve teşviki bu programa dahil değildir. Birebir fırsat ve teklif sürecini [CRM’de](crm.md) izlersiniz.
+**Kasada hangi fiyatın uygulanacağını** [ERP’nin fiyat kuralları](erp.md#fiyat) belirler. Önceki fiyat ERP’nin fiyat geçmişinden gelir. **Duyuruyu kimin, ne zaman alacağını** Pazarlama ve Sadakat’te belirlersiniz. [İletişim Merkezi’ndeki](iletisim.md) şablonu seçer, metni hazırlayıp kanal, sıklık sınırı ve sessiz saatleri ayarlarsınız.
 
-<a id="puan"></a>
-
-## 04 · Müşteri puanını sorduğunda kasada ne görürüm?
-
-Müşterinin bugün harcayabileceği puanı, henüz bekleyen kazanımlarını ve yakında süresi dolacak tutarı ayrı görürsünüz. Süresi yaklaşan puan, kullanılabilir bakiyenin içindedir. Bir hareketi açtığınızda kaynak satış satırını, iadeyi, süre sonunu veya elle yapılan düzeltmeyi bulursunuz.
-
-<img src="gorseller/pazarlama-puan.svg" width="880" alt="Puan defterinde 100 puan bekliyor. Harcanabilir 240 puanın 60’ının süresi yaklaşıyor. Her tutarın kaynağı görülebilir.">
-
-Satışta kazanılan puan şirketin belirlediği iade süresi dolunca harcanabilir olur. Kasada veya sitede puan kullandığınızda Pazarlama ve Sadakat bakiyeyi doğrular ve kullanılan puanı düşer. **Kademe puanı** ayrı izlenir. Kademe düşmeden önce müşteriye bilgi verilir.
-
-ERP, kullanılan puanı satış belgesinde gösterir ve muhasebeleştirir. Dağıtılan, harcanan ve süresi dolan puanların tutarları ERP muhasebesine kaynak olur.
-
-## 05 · Müşteri ürünü iade ederse puanına ne olur?
-
-10.000 TL’lik satışta 100 puan kazanıldı. Müşteri aynı satış satırının 4.000 TL’lik bölümünü iade ettiğinde o satırdan kazanılan puanın %40’ı geri alınır. İlk kaydı ve iadeye bağlı yeni hareketi birlikte görürsünüz.
-
-<img src="gorseller/pazarlama-iade.svg" width="880" alt="Satış artı 100 puan, kısmi iade eksi 40 puan. Bu satıştan kalan kazanım 60 puan.">
-
-Puan defterinden hareket silinmez. Düzeltme yeni bir hareketle yapılır. Müşteri puanı önceden harcadıysa şirketin seçtiği politika uygulanır. Bakiye eksiye düşebilir veya karşılığı iade tutarından düşülebilir. Politika seçilmemişse sistem kendiliğinden seçim yapmaz.
+Kişiye özel veya tek kullanımlık bir kupon dağıtırsanız kodun hangi satışta kullanıldığını izlersiniz. İndirimi ERP uygular. Satış satırından hem fiyat kuralına hem iletişim kampanyasına dönebilirsiniz.
 
 <a id="izin"></a>
 
-## 06 · Müşteri “Bana artık mesaj atmayın” derse ne olur?
+## Gönder tuşuna basmadan önce
 
-Müşteri SMS kanalında ret verdiği anda şirketinizin o kanaldaki bütün ticari iletileri durur. Önceden onaylanmış kampanyalar da buna dahildir. Tanıtım içermeyen teslimat bildirimi devam edebilir.
+### 700 kişilik kitleden neden 662 mesaj çıktı?
 
-<img src="gorseller/pazarlama-ret.svg" width="880" alt="SMS reddi sonrası indirim duyurusu durur. Tanıtımsız teslimat bildirimi gönderilebilir.">
+Her kampanyada varsayılan olarak bir kontrol grubu ayrılır. Bu ayki örnekte 700 kişinin %5’i olan 35 kişi indirimi mağazada görebilir ama kampanya mesajını almaz. Kalan 665 kişi için mesajı, gönderen hesabı ve alıcıları [Karar ve Onay](../platform/karar-ve-onay.md#teyit) ekranında başka bir yetkili inceler.
 
-[CMS](cms.md), E-Ticaret ve POS üzerinden topladığınız kanal bazlı ticari ileti onayları ve retler [Kişi ve Kuruluş Hizmeti’nde](../platform/kisi-ve-kurulus.md) kaynak, metin sürümü ve zamanıyla tutulur. Kişisel veriler için verilen açık rıza ayrı kaydedilir. Birini vermek diğerini sağlamaz. Ülkeye özgü izin sistemi ve süreleri ülke paketinden gelir.
+<img src="gorseller/pazarlama-onay.svg" width="800" alt="665 alıcı onaylandıktan sonra üç kişi ret verdi. 662 kişiye gönderim yapılabilir. 40 yeni kişi eklenirse 702 alıcı için yeniden onay gerekir.">
 
-Şablonu **ticari** veya **bilgilendirme** olarak işaretlersiniz. Teslimat, puan bakiyesi veya abonelik yenileme bildirimine tanıtım eklenemez. AI Asistan tanıtım ifadesini işaretler, ileti niteliğine insan karar verir. [İletişim Merkezi](iletisim.md) gönderim anında izin ve ret durumunu yeniden kontrol eder.
+Onaydan sonra üç müşteri SMS’i reddediyor. İletişim Merkezi gönderim anında güncel izin ve retleri kontrol edip bu kişileri çıkarıyor. Kalan **662 kişi** için onay geçerli. Sonradan tek bir yeni kişi eklense bile yeni kapsam yeniden onaya gider. Toplam alıcı sayısının düşmüş olması bunu değiştirmez.
 
-**Arkadaşını getir** daveti, davet edilen kişiye pazarlama iletisi gönderme izni vermez. Önce o kişinin kendi aydınlatma ve onay adımları tamamlanır.
+### “İndirim mesajı istemiyorum. Kargomun durumunu yine de öğrenebilir miyim?”
 
-## 07 · Toplu gönderimi kim onaylar, liste değişirse ne olur?
+Evet. Müşteri SMS’i reddettiği anda şirketinizin bu kanaldaki tüm ticari iletileri durur. Önceden onaylanan duyurular da buna dahildir. Tanıtım içermeyen teslimat bildirimi devam edebilir.
 
-[Karar ve Onay](../platform/karar-ve-onay.md#teyit) ekranında başka bir yetkili mesajı, gönderen hesabı ve alıcı kapsamını inceler. Kontrol grubu gönderim dışında kalır. Onaylanan kapsam sonradan daralabilir.
+<img src="gorseller/pazarlama-ret.svg" width="800" alt="Saat 14.06’da SMS reddi kaydedildi. 14.10’daki indirim mesajı durdu. 14.12’de tanıtım içermeyen kargo bildirimi gönderildi.">
 
-<img src="gorseller/pazarlama-onay.svg" width="880" alt="665 alıcı onaylandı. Üç ret sonrası 662 alıcı için onay geçerli. Listeye 40 yeni kişi eklemek yeniden onay gerektirir.">
+Her şablonu **ticari** veya **bilgilendirme** olarak işaretlersiniz. “Koliniz yola çıktı” mesajına “İkinci alışverişte %10 indirim” eklerseniz AI Asistan tanıtım ifadesini gösterir. İleti niteliğine insan karar verir. Teslimat, puan bakiyesi ve abonelik yenileme bildirimleri tanıtım içeremez.
 
-Yalnızca kişi çıkarsa kalan alıcılar için onay geçerlidir. Yeni bir alıcı eklendiğinde, toplam sayı azalmış olsa bile, genişleyen kapsam yeniden onaya gider. Ajan kendi önerdiği gönderimi onaylayamaz.
+[CMS](cms.md) formunda, kasada veya sitede toplanan ticari ileti onay ve retleri [Kişi ve Kuruluş Hizmeti’nde](../platform/kisi-ve-kurulus.md) ilgili kanal, kaynak, metin sürümü ve zamanıyla kayıtlıdır. Kişisel veriler için açık rıza ayrı tutulur. Birini vermek diğerini sağlamaz. Ülkeye özgü izin sistemi ve süreleri ülke paketinden gelir.
 
-## 08 · İki şirketimin müşterilerini birlikte görebilir miyim?
+### İlk alışverişten sonraki mesajlar
 
-Grup yöneticisi olarak şirketlerin kampanya sonuçlarını salt okunur biçimde karşılaştırırsınız. Bu görünüm kişi listelerini açmaz. Her kitle, kampanya, üyelik ve puan hareketi tek bir şirkete aittir.
+Hoş geldin mesajını, uzun süre dönmeyen müşterilere duyuruyu ve puan süresi hatırlatmasını bir kez kurabilirsiniz. Şirketinize özel çok adımlı akışları [Rebirth Otomasyon](otomasyon.md) ile yönetirsiniz. **Arkadaşını getir** davetinde, davet edilen kişi kendi aydınlatma ve onay adımlarını tamamlamadan pazarlama iletisi almaz.
 
-<img src="gorseller/pazarlama-sirket.svg" width="880" alt="Grup ekranı iki şirketin sonuçlarını karşılaştırır. Müşteri listesi açılmaz ve puanlar şirketler arasında taşınmaz.">
+**Bayilere** yeni koleksiyonu duyurabilir, katalog gönderebilirsiniz. Ön onay koşulunu ülke paketi belirler. Her iletide ret yolu sunulur ve retler kontrol edilir. Bayinin kendi satış fiyatını kitle koşulu olarak kullanamazsınız. Bayi primi, puanı ve teşviki bu programın dışındadır. Birebir fırsat ve teklif süreçleri [CRM’de](crm.md) yürür.
 
-Aynı telefon numarasıyla iki şirkete üye olan müşteri için ayrı üyelikler tutulur. Puanı veren şirket yükümlülüğü üstlenir. Mobilya A.Ş.’de kazanılan puan Tasarım A.Ş. mağazasında harcanamaz.
+<a id="puan"></a>
 
-## 09 · Yapay zekâ hangi müşterilere ulaşmamı öneriyor ve neden?
+## Müşteri kasaya döndüğünde
 
-[AI Asistan](../platform/ai-asistan.md) M2 alan ve bir yıldır dönmeyen müşterileri önerdiğinde dayandığı satış ve iade kayıtlarını açabilirsiniz. Önerilen mesajı ve gerekçesini birlikte incelersiniz. Yalnızca görmeye yetkili olduğunuz kişiler öneriye girer.
+### “Geçen sefer 100 puan kazanmıştım. Neden kullanamıyorum?”
 
-<img src="gorseller/pazarlama-asistan.svg" width="880" alt="Öneri M2 satış geçmişine dayanıyor. Yeniden alım zamanı tahmin olarak işaretli. Alıcıların ve mesajın incelenmesi insanda.">
+Kasiyer üyeliği açıyor. Müşterinin bugün kullanabileceği 240 puanı var. Bunun 60’ının süresi yaklaşıyor. Son alışverişteki 100 puan ise henüz beklemede. S-104 satırını açınca nedeni görülüyor. Şirketin belirlediği iade süresi henüz dolmamış.
 
-Kayıp riski ve beklenen yeniden alışveriş zamanı **Tahmin** etiketi taşır. Veri yetersizse gösterilmez. Alışverişlerden sağlık, inanç veya yaşam durumu çıkarımı yapılmaz. Ajan kayıtları yorumlayarak alıcı seçtiğinde veya dışarıya gidecek metni yazdığında gönderim insan onayı bekler.
+<img src="gorseller/pazarlama-puan.svg" width="800" alt="Puan defterinde S-081 ve S-093 satışlarından toplam 240 puan kullanılabilir. S-104’ün 100 puanı bekliyor.">
 
-## 10 · İnternet bağlantısı olmayan mağazamda sadakat programı kurabilir miyim?
+İade süresi dolduğunda bekleyen kazanım kullanılabilir bakiyeye geçer. Müşteri kasada veya sitede puan harcadığında Pazarlama ve Sadakat bakiyeyi doğrular ve kullanılan puanı düşer. **Kademe puanı** ayrı izlenir. Kademe düşmeden önce müşteriye haber verilir.
 
-Evet. Kapalı ağda mağaza içi kampanya bilgisini kasada açar, puan kazandırır, kullandırır ve bakiyeyi fişte gösterirsiniz. Dışarıya ileti gitmez. Gönderim engellendiğinde nedenini görürsünüz. İleti sessizce kuyrukta beklemez.
+### Aynı alışverişin bir kısmı iade edilirse
+
+S-104’teki 10.000 TL’lik satışın 4.000 TL’lik bölümü geri geldi. Müşteri puan defterinde ilk 100 puanı hâlâ görür. Hemen altında İ-012 numaralı iadenin geri aldığı 40 puan yer alır.
+
+<img src="gorseller/pazarlama-iade.svg" width="800" alt="10.000 TL’lik satıştan kazanılan 100 puanın 40’ı kısmi iadeyle geri alındı. Bekleyen kazanım 60 puana düştü.">
+
+Defterde satış satırını, iadeyi, puan süresinin dolmasını veya elle yapılan düzeltmeyi kaynağına kadar izleyebilirsiniz. Hiçbir hareket silinmez. Düzeltme yeni bir hareket olarak eklenir.
+
+Puan önceden harcanmışsa şirket politikanıza göre bakiye eksiye düşebilir veya karşılığı iade tutarından düşülebilir. Politika seçilmemişse sistem kendiliğinden seçim yapmaz. Satış belgesinde puan kullanımını ERP gösterir. Dağıtılan, harcanan ve süresi dolan puanların tutarları ERP muhasebesine aktarılır.
+
+<a id="olcum"></a>
+
+## Ay sonunda hangi sonuçlara bakarsınız?
+
+### İndirim mi etkili oldu, mesaj mı?
+
+[ERP’de Kampanya etkisi](erp.md#fiyat) analizini açtığınızda fiyat kuralının dönem satışına etkisini incelersiniz. Burada ise aynı fiyat geçerliyken mesajı alanlarla kontrol grubunun kişi başına satışını karşılaştırırsınız.
+
+Sayfanın başındaki önceki dönem örneğinde iki grup da 1.000 kişiydi. 30 günde gerçekleşen 30 satışın 10’u, kontrol grubunun alışveriş düzeyine göre mesaj olmadan da bekleniyordu. Aradaki 20 adet, mesajın tahmini katkısıdır. Bu ayın 35 kişilik kontrol grubuyla yapılan karşılaştırmada fark anlamlı değilse **Yeterli veri yok** görürsünüz.
+
+Finans yetkiniz varsa iadeler, verilen puanların karşılığı ve maliyetler düşüldükten sonra kalan katkıyı da açabilirsiniz. Maliyeti eksik ürünler ayrıca işaretlenir. Hesaplamada maliyetleri sıfır kabul edilmez.
+
+### İki şirketi yan yana getirince
+
+<img src="gorseller/pazarlama-sirket.svg" width="800" alt="Grup yöneticisi Mobilya A.Ş. ve Tasarım A.Ş. sonuçlarını salt okunur görür. Bu ekrandan üyelere veya puan defterlerine geçilemez.">
+
+Grup yöneticisi kampanya sonuçlarını karşılaştırabilir. Kişi listeleri şirket içinde kalır. Aynı telefon numarasıyla iki şirkete üye olan müşterinin iki ayrı üyeliği vardır. Her kitle, kampanya ve puan hareketi tek şirkete aittir. Puanı veren şirket yükümlülüğü üstlenir. Mobilya A.Ş. puanı Tasarım A.Ş. mağazasında kullanılamaz.
+
+### İnternete kapalı mağazada sadakat
+
+Kasada mağaza içi kampanya bilgisini açar, puan kazandırır, kullandırır ve bakiyeyi fişte gösterirsiniz. Dışarıya ileti gitmez. Gönderim engellendiğinde nedenini görürsünüz. İleti sessizce kuyrukta beklemez.
+
+
 
 | İşlem | Bağlı | Kısıtlı | Kapalı ağ |
 |---|---|---|---|

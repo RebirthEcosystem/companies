@@ -1,22 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="294" viewBox="0 0 880 294" font-family="Arial, sans-serif" role="img"><title>AI Asistan   /   Yeniden kazanım önerisi</title>
-<rect x="0" y="0" width="880" height="294" rx="18" fill="#edf3f8"/>
-<rect x="0" y="0" width="880" height="66" rx="16" fill="#12314c"/>
-<text x="24" y="42" fill="white" font-size="23" font-weight="700" text-anchor="start">AI Asistan   /   Yeniden kazanım önerisi</text>
-<text x="852" y="40" fill="#70e1ce" font-size="18" font-weight="700" text-anchor="end">Rebirth</text>
-<rect x="20" y="86" width="272" height="146" rx="12" fill="white"/>
-<rect x="34" y="101" width="5" height="24" rx="2" fill="#2f568c"/>
-<text x="50" y="119" fill="#2f568c" font-size="17" font-weight="700" text-anchor="start">Gerekçe</text>
-<text x="36" y="165" fill="#14334e" font-size="23" font-weight="700" text-anchor="start">12 aydır satış yok</text>
-<text x="36" y="206" fill="#193651" font-size="16" font-weight="400" text-anchor="start">Önceki alışveriş   ·   M2</text>
-<rect x="304" y="86" width="272" height="146" rx="12" fill="white"/>
-<rect x="318" y="101" width="5" height="24" rx="2" fill="#964b0d"/>
-<text x="334" y="119" fill="#964b0d" font-size="17" font-weight="700" text-anchor="start">Tahmin</text>
-<text x="320" y="165" fill="#14334e" font-size="23" font-weight="700" text-anchor="start">Yeniden alım</text>
-<text x="320" y="206" fill="#193651" font-size="16" font-weight="400" text-anchor="start">Önümüzdeki ay</text>
-<rect x="588" y="86" width="272" height="146" rx="12" fill="white"/>
-<rect x="602" y="101" width="5" height="24" rx="2" fill="#00685e"/>
-<text x="618" y="119" fill="#00685e" font-size="17" font-weight="700" text-anchor="start">İnsan incelemesi</text>
-<text x="604" y="165" fill="#14334e" font-size="23" font-weight="700" text-anchor="start">Alıcılar ve metin</text>
-<text x="604" y="206" fill="#193651" font-size="16" font-weight="400" text-anchor="start">Gönderim onay bekliyor</text>
-<text x="25" y="268" fill="#193651" font-size="17" font-weight="600" text-anchor="start">Kaynaklar   /   Yetkiniz kapsamındaki satış satırları ve iade kayıtları</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="404" viewBox="0 0 880 404" role="img" font-family="DejaVu Sans, sans-serif"><title>“Bu müşteriyi neden seçtin?”</title>
+<rect x="0" y="0" width="880" height="404" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#d0afff" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#d0afff" text-anchor="start">AI ASİSTAN    /    KİTLE ÖNERİSİ</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Sadece erişebildiğiniz kayıtlar</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">“Bu müşteriyi neden seçtin?”</text>
+<rect x="26" y="115" width="377" height="213" fill="#252830" rx="10" stroke="none"/>
+<text x="47" y="151" font-size="17" font-weight="700" fill="#d0afff" text-anchor="start">Dayanaklar</text>
+<circle cx="53" cy="186" r="4" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<text x="72" y="191" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">M2 sandalye satın aldı.</text>
+<circle cx="53" cy="234" r="4" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<text x="72" y="239" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Son 12 ayda yeni satış yok.</text>
+<text x="46" y="299" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="start">Satış ve iade satırlarını aç  →</text>
+<path d="M405 217H459l-8-8M459 217l-8 8" fill="none" stroke="#d0afff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="484" y="120" width="83" height="30" fill="#382e24" rx="15" stroke="none"/>
+<text x="497" y="140" font-size="14" font-weight="700" fill="#ffd183" text-anchor="start">Tahmin</text>
+<text x="484" y="181" font-size="17" font-weight="400" fill="#b8bfcc" text-anchor="start">Yeniden alışveriş zamanı</text>
+<text x="484" y="216" font-size="24" font-weight="700" fill="#fafbfd" text-anchor="start">Önümüzdeki ay</text>
+<text x="484" y="259" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Mesaj önerisi</text>
+<text x="484" y="290" font-size="17" font-weight="400" fill="#fafbfd" text-anchor="start">“M2 sandalyede %10 indirim.”</text>
+<path d="M26 338H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="26" y="377" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Alıcılar ve metin insan onayı bekliyor.</text>
+<rect x="618" y="350" width="183" height="40" fill="#d0afff" rx="8" stroke="none"/>
+<text x="635" y="376" font-size="16" font-weight="700" fill="#191b21" text-anchor="start">Öneriyi incele  →</text>
 </svg>

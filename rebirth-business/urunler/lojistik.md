@@ -1,100 +1,116 @@
 # Rebirth Lojistik
 
-**Her kolinin nerede olduğunu, kime teslim edildiğini ve kaça mal olduğunu tek yerden bilin.**
+**“Tek koli geldi. Diğeri nerede?”**
 
-21 Aralık 2026 · [Rebirth Business](../README.md) · [ERP](erp.md#belge-akisi) · [Orbit](orbit.md) · [Destek Masası](destek-masasi.md)
+Bayi telefonda. Depo 50 sandalye göndermiş, bayi 30 tane saymış. [Destek Masası’ndaki](destek-masasi.md) talebi açtığınızda ilk koliyi Ece Kaya’nın saat 10.15’te teslim aldığını görürsünüz. Kalan 20 sandalye ikinci kolide. Taşıyıcının son kaydı saat 08.40’ta aktarma merkezinden gelmiş.
 
-Rebirth Lojistik ile depodan çıkan ürünlerin alıcıya teslimini ve geri dönenlerin iade yolculuğunu izlersiniz. Hangi sipariş satırının hangi kolide olduğunu, taşıyıcının son bildirimini ve teslim kanıtını aynı gönderide görürsünüz.
+<img src="gorseller/lojistik-koli.svg" width="800" alt="İlk koliyi Ece Kaya teslim aldı. İkinci koliye ait son bildirim aktarma merkezinden. Güncel konumu henüz bilinmiyor.">
 
-**Müşteriye verdiğimiz teslimat sözünün ne kadarını, ne zaman ve hangi maliyetle tuttuk?** Satış noktası, bayi ve taşıyıcı bazında zamanında teslim oranını, ortalama teslim süresini ve taşıma maliyetinin satışa oranını karşılaştırırsınız. Geciken gönderileri açıp son hareketi inceleyebilirsiniz. **Tahmin** etiketli tarihleri doğrulanmış teslimlerden ayrı görürsünüz.
+Rebirth Lojistik’te sipariş satırından kolinin içine, taşıyıcının son bildiriminden teslim alan kişinin imzasına kadar ilerleyebilirsiniz. Kendi aracınızla çıktığınız seferleri de aynı yerden izler, ay sonunda taşıyıcının faturasını ve size aktardığı tahsilatları gönderi gönderi kontrol edersiniz.
 
-*Mobilya A.Ş., M2 sandalye siparişi, tarihler ve tutarlar örnektir.*
+21 Aralık 2026 · [Rebirth Business](../README.md) · [Depo](#depo) · [Teslimat](#teslimat) · [Hesap kontrolü](#hesap) · [Şirket ve bağlantı](#ortam)
 
-## 01 · Müşterim tek koli geldi diyor. Diğeri nerede?
+*Mobilya A.Ş. siparişleri, taşıyıcı teklifleri ve tutarlar örnektir.*
 
-Bayi 100 adet M2 sandalye sipariş etti. Ana depo ilk 50 sandalyeyi iki kolide gönderdi. Bayi “Tek koli geldi” diye yazdığında temsilci [Destek Masası’ndaki](destek-masasi.md) talebin içinden K1’i kimin teslim aldığını ve K2’nin son hareketini görür. Siparişin kalan 50 adedi henüz depodan çıkmadı.
+<a id="depo"></a>
 
-<img src="gorseller/lojistik-koli.svg" width="880" alt="İlk sevkte K1’deki 30 sandalye teslim edildi. K2’deki 20 sandalye için son bildirim aktarma merkezinden geldi.">
+## Depodan çıkan 50 sandalye
 
-Her olayın kaynağını ve son güncelleme saatini görürsünüz. K2 için yeni bilgi yoksa kolinin şu an nerede olduğu bilinmiyor olarak gösterilir. Aynı bildirim tekrar geldiğinde ikinci bir hareket oluşmaz. Geç gelen eski bir kayıt teslim edilmiş koliyi yeniden yolda göstermez.
+### Sipariş 100 adetti. Diğer 50 nerede?
 
-**İstisna masası** hareketsiz, hasarlı, adresi hatalı veya teslim edilemeyen gönderileri sorumlu kişinin [İşlerim](../platform/islerim.md) listesine taşır. [AI Asistan](../platform/ai-asistan.md) “72 saattir hareket görmeyen 12 gönderinin 9’u aynı aktarma merkezinde” dediğinde ilgili olayları açabilirsiniz. Müşteriye gönderilecek yorum içeren açıklamayı bir insan onaylar.
+[ERP’de siparişi](erp.md#belge-akisi) açtığınızda henüz sevk edilmeyen 50 sandalyeyi görürsünüz. Bayinin sorduğu 20 sandalye ise **ilk sevkiyatın** içinde. İki miktarı ayrı izlediğiniz için depoya kalan siparişi sorarken taşıyıcıya doğrudan K2’nin takip numarasını verebilirsiniz.
 
-## 02 · Bu gönderiyi hangi taşıyıcıyla göndermeliyim?
+Depo çalışanı ERP’nin Stok ve Depo alanında ürünleri toplar, paketlerken K1 ve K2’yi okutur. Lojistik her kolinin içeriğini ilgili sevkiyat satırıyla eşleştirir.
 
-Teklifleri maliyet, tahmini teslim tarihi ve bölgedeki gerçekleşen teslim süreleriyle karşılaştırırsınız. Şirketinizin kuralı teslim hızına öncelik veriyorsa önerilen taşıyıcının daha pahalı olmasının gerekçesini görürsünüz.
+<img src="gorseller/lojistik-sevk.svg" width="800" alt="İlk sevkiyat SV-01 ve irsaliye İR-01 aynı 50 adetle bağlantılı. K1’de 30, K2’de 20 adet var. Stoktan yalnızca 50 adet düşüyor.">
 
-<img src="gorseller/lojistik-teklif.svg" width="880" alt="Üç tekliften B, bölgedeki teslim süresi nedeniyle öneriliyor. Etiket bedeli bağımsız onay bekliyor.">
+ERP’de **Sevk et** dediğinizde sevkiyat ve irsaliye ayrı kayıtlar olarak birbirine bağlanır. Stoktan 50 adet düşer. Etiket alırken veya kolileri araca yüklerken ikinci bir çıkış oluşmaz. Lokasyon, lot, seri, rezervasyon ve e-İrsaliye işlemleri ERP’de kalır.
 
-Kendi sözleşmenizle ve pazaryeri anlaşmasıyla çıkan gönderiler aynı listede görünür. Her gönderide kullanılan anlaşma belirtilir. Pazaryerinin anlaşmalı etiketi [Orbit’in](orbit.md) pazaryeri bağlantısından gelir.
+### Daha ucuz teklif varken neden B?
 
-Etiket almak maliyet doğurur. Şirket sınırı içinde yetkili sevkiyat sorumlusu etiketi alır. Sınır aşıldığında başka bir yetkilinin [bağımsız onayı](../platform/karar-ve-onay.md#teyit) gerekir. Teklif değişirse önceki onay geçersiz olur. Aldığınız etiketi [Çıktı Merkezi](cikti.md) ile yazdırır, gerektiğinde Lojistik’ten iptal edersiniz.
+A’nın teklifi 60 TL daha düşük. B ise son 30 günde bu bölgede ortalama 0,9 gün daha hızlı teslim etmiş. Şirketinizin kuralı teslim hızına öncelik verdiği için Lojistik B’yi öneriyor. Karşılaştırmada geçmiş teslim sürelerini ve bu gönderi için **tahmin** edilen tarihi yan yana görürsünüz.
 
-## 03 · Depodan çıkan mal ile kargoya verilen mal aynı mı?
+<img src="gorseller/lojistik-teklif.svg" width="800" alt="A 1.180 TL, B 1.240 TL, C 1.360 TL teklif verdi. B’nin bölge ortalaması 1,5 gün. Etiket için bağımsız onay gerekiyor.">
 
-[ERP’nin Stok ve Depo alanında](erp.md) depo çalışanı ürünleri lokasyon, lot ve seri bilgileriyle toplar, paketlerken kolileri okutur. Lojistik’te her kolinin içeriğini sevkiyat satırlarıyla karşılaştırırsınız. İlk sevkiyatın 50 sandalyesi de kolilere dağıtılmıştır.
+Etiket bedeli şirketin belirlediği sınır içindeyse sevkiyat sorumlusu işlemi tamamlar. Bu örnekte sınır aşıldığı için başka bir yetkiliden [bağımsız onay](../platform/karar-ve-onay.md#teyit) istenir. Teklif değişirse eski onayla etiket alınamaz. Etiketi [Çıktı Merkezi’nde](cikti.md) yazdırabilir, gerektiğinde Lojistik’ten iptal edebilirsiniz.
 
-<img src="gorseller/lojistik-sevk.svg" width="880" alt="ERP’de sevkiyat ve irsaliye ayrı, bağlantılı kayıtlardır. Tek stok çıkışı 50 adettir. Lojistik’te iki koli aynı sevkiyata bağlıdır.">
+Kendi taşıyıcı anlaşmanızla çıkan kolilerle pazaryeri anlaşmasını kullananları aynı listede görürsünüz. Gönderiyi açtığınızda hangi anlaşmanın kullanıldığı bellidir. Pazaryerinin anlaşmalı etiketi [Orbit’in](orbit.md) pazaryeri bağlantısından gelir.
 
-ERP’de **Sevk et** dediğinizde sevkiyat ile irsaliye birbirine bağlanır ve stoktan tek seferde 50 adet düşer. Lojistik, ERP’nin satır bağlantılarını kullanır. Kargo etiketi almak veya koliyi taşıyıcıya teslim etmek ikinci bir stok çıkışı yaratmaz. Taşıyıcı kolileri aldığında önceden yetkilendirdiğiniz takip mesajı [İletişim Merkezi](iletisim.md) üzerinden bayiye gider.
+<a id="teslimat"></a>
 
-Alıcı adresi çıkış anında kaynak belgeden gönderiye alınır. Cari karttaki adres daha sonra değişse bile çıkan kolinin adresi korunur. Lojistik yeni cari veya adres kartı açmaz.
+## K2’den haber geldi
 
-## 04 · Bayi hasarlı koliyi geri çevirdi. Şimdi ne olacak?
+### Son bildirimle şu anki konumu ayırın
 
-K2 ulaştığında bayi 20 sandalyenin 10’unu kabul eder, hasarlı 10’unu geri çevirir. Teslim alan kişiyi, kabul ve ret miktarlarını, açıklamayı ve fotoğrafı aynı kolide görürsünüz. İlk sevkiyatta toplam 40 sandalye kabul edilmiştir.
+Taşıyıcı kolileri teslim aldığında [İletişim Merkezi](iletisim.md) önceden yetkilendirdiğiniz şablonla takip bilgisini bayiye gönderir. K2 için 08.40’tan sonra bildirim gelmediyse temsilci “Hâlâ aktarma merkezinde” demek yerine **“Son okutma 08.40’ta, sonrasını henüz doğrulayamadık”** diyebilir.
 
-<img src="gorseller/lojistik-ret.svg" width="880" alt="K2’de 10 kabul, 10 ret var. Reddedilen miktar ERP’de yeniden sevk, iade veya kalanı kapatma kararı bekliyor.">
+Her olayın kaynağı ve güncelleme zamanı görünür. Yinelenen bildirim yeni hareket oluşturmaz. Gecikmiş bir aktarma kaydı, teslim edilen koliyi yeniden yolda göstermez.
 
-Ret kaydı siparişi veya stoku kendiliğinden değiştirmez. ERP’de reddedilen miktar **Karar bekliyor** olarak görünür. Yetkili kişi yeniden sevk, iade veya kalanı kapatma seçeneklerinden birini seçer.
+**İstisna masası** hareketsiz, adresi hatalı, hasarlı veya teslim edilemeyen gönderileri sorumlu kişinin [İşlerim](../platform/islerim.md) listesine taşır. [AI Asistan](../platform/ai-asistan.md) “72 saattir hareket görmeyen 12 gönderinin 9’u aynı aktarma merkezinde” dediğinde bu dokuz kaydı açabilirsiniz. Müşteriye gidecek yorum içeren açıklamayı insan onaylar.
 
-Teslim fotoğrafı ERP’ye kanıt olarak önerilir. Yetkili kişi veya bu işlem için yetkilendirilmiş ajan kanıtı kabul eder. Teslim olayını ERP kaydeder ve faturalama süresini ilgili ülke paketinin kurallarına göre hesaplar.
+### Koli ulaştı, içindeki on sandalye geri döndü
 
-## 05 · Kargo faturasındaki tutar doğru mu?
+Saat 16.25’te bayi K2’yi açıyor. On sandalyeyi kabul ediyor, hasarlı onunu geri çeviriyor. Artık ilk sevkiyatta **40 adet kabul edilmiş, 10 adet karar bekliyor**. Depoda sevk bekleyen diğer 50 adet hâlâ ayrı.
 
-Ay sonunda taşıyıcının fatura satırlarını gönderi ve koli başına beklediğiniz tutarlarla karşılaştırırsınız. Üç kolide taşıyıcının hesapladığı desi beyanınızdan yüksek. Farkı açtığınızda hangi kolinin toplamı ne kadar değiştirdiğini görürsünüz.
+<img src="gorseller/lojistik-ret.svg" width="800" alt="K2’nin hasar fotoğrafı ve kabul edilen 10 adetle reddedilen 10 adet aynı tutanakta. ERP’de yeniden sevk, iade ve kalanı kapatma seçenekleri var.">
 
-<img src="gorseller/lojistik-fatura.svg" width="880" alt="Ay içindeki üç farklı kolinin beyan edilen ve faturalanan desileri karşılaştırılıyor. Toplam fark 150 TL. İtiraz taslağı gönderilmedi.">
+Ret kaydı siparişi veya stoku değiştirmez. Yetkili kişi ERP’de yeniden sevk, iade veya kalanı kapatma kararı verir. Lojistik teslim fotoğrafını ERP’ye kanıt olarak sunar. Yetkili kişi veya bu işlem için yetkilendirilmiş ajan kanıtı kabul edince ERP teslim olayını kaydeder. Faturalama süresini ilgili ülke paketine göre hesaplar.
 
-İtiraz taslağını ilgili koli kayıtlarıyla inceleyebilirsiniz. Taslak kendiliğinden gönderilmez. Alış faturası, taşıyıcı cari hesabı ve ödeme ERP’de izlenir.
+### Şoförün telefonunda bugünkü duraklar
 
-**Alıcıya gösterilen kargo bedelini** satış tarafı belirler. Lojistik taşıma maliyetini ve teslim seçeneklerini hesaplar. Müşterinin ödeyeceği tutarı ERP fiyat kuralları belirler. [Pazarlama ve Sadakat](pazarlama-sadakat.md) ücretsiz kargo avantajını ilgili kurala bağlayarak duyurur. Müşteriye ücretsiz sunulan teslimatın şirkete maliyeti görünür kalır.
+Kendi aracınızla dağıtım yapıyorsanız aracı, şoförü ve bayileri aynı seferde toplarsınız. Şoför önerilen sırayı değiştirebilir. Merkez Bayi’de imzayı alıp kurulumu işaretler. Kuzey Bayi’de kısmi teslimi fotoğrafla kaydeder. Batı Bayi’ye geçerken hangi durakta ne kaldığını telefonunda görür.
 
-## 06 · Kapıda tahsil edilen paralar hesabıma geçti mi?
+<img src="gorseller/lojistik-sefer.svg" width="800" alt="Şematik güzergâh ve şoförün telefonunda üç durak. İlkinde kurulum tamamlandı, ikincisinde kısmi teslim var, üçüncüsü sırada.">
 
-Kapıda ödeme beklediğiniz her gönderiyi taşıyıcının aktardığı tutarla eşleştirirsiniz. 20 gönderide beklenen 40.000 TL’nin 39.200 TL’si aktarılmış. Kalan 800 TL’yi oluşturan gönderileri açabilirsiniz.
+Her durakta kabul ve ret miktarları ayrı kaydedilir. Seferin plaka ve şoför bilgileri ERP’deki irsaliyeye önerilir. İlgili ülke paketinin gerektirdiği taşıma bildirimleri sefer bilgilerinden hazırlanır.
 
-<img src="gorseller/lojistik-tahsilat.svg" width="880" alt="Beklenen 40.000 TL ile aktarılan 39.200 TL arasındaki 800 TL incelemede. Banka kanıtıyla tahsilatı ERP kapatır.">
+### İade kolisi depoda. Ürün satışa hazır mı?
 
-Fark açıklanana kadar incelemede kalır. Kendiliğinden gider yazılmaz. Tahsilat ve ilgili açık kalem ERP’de banka kanıtıyla kapatılır.
+Müşteri iade istediğinde satış noktasında beyan edilen taşıyıcıyı ve ilgili ülke paketine göre masrafı kimin üstleneceğini görürsünüz. İade kodunu üretir, kolinin alınmasından depoya ulaşmasına kadar aynı kodla izlersiniz.
 
-## 07 · Kendi aracımla bugün hangi bayilere gideceğim?
+<img src="gorseller/lojistik-iade.svg" width="800" alt="Taşıyıcı B koliyi 14.10’da depoya teslim etti. ERP’de mal kabulü bekleniyor, ürün henüz satışa açılmadı.">
 
-Seferde aracı, şoförü ve sıralı durakları görürsünüz. Şoför önerilen sırayı değiştirebilir. Her durakta telefonundan imza veya fotoğraf alır, teslim edilen ve geri çevrilen miktarları ayrı kaydeder. Ürün yerinde kurulduysa **Kurulum yapıldı** bilgisini ekler.
+Dönüş gönderisini ERP’deki mal kabulüne bağlarsınız. Taşıyıcının teslim kaydıyla depo kontrolü ayrı izlenir. İade belgesini, mal kabulünü ve gerekiyorsa karantinayı ERP’de yönetirsiniz.
 
-<img src="gorseller/lojistik-sefer.svg" width="880" alt="Şoförün sırasını değiştirebildiği üç durak ve her durağın teslim kanıtı. Plaka ile şoför bilgisi ERP’ye önerilir.">
+<a id="hesap"></a>
 
-Seferdeki plaka ve şoför bilgileri ERP’deki irsaliyeye önerilir. İlgili ülke paketinin gerektirdiği taşıma bildirimleri sefer bilgilerinden hazırlanır. İrsaliye ve e-İrsaliye ERP’de düzenlenir.
+## Ay sonu hesabı
 
-## 08 · İki şirketimiz aynı kargo sözleşmesini kullanıyor. Gönderiler karışır mı?
+### Faturadaki 150 TL farkı üç koliye kadar izleyin
 
-[Entegrasyon Merkezi’nde](entegrasyon.md) Mobilya A.Ş. sevkiyatları için K-01, Yazılım A.Ş. cihaz iadeleri için K-02 bağlantısını kullanır. İki şirkette de yetkiliyseniz gönderileri aynı listede görebilirsiniz. Etiket alma, iptal ve toplu işlemleri her seferinde tek şirket adına yaparsınız.
+Beyan ettiğiniz desiyi taşıyıcının fatura satırıyla karşılaştırın. K-053’te 18 yerine 21 desi üzerinden ücret alınmış. Bu kolinin farkı 60 TL. Diğer iki satırı seçtiğinizde itiraz için gereken üç koli de taslağa eklenir.
 
-<img src="gorseller/lojistik-sirket.svg" width="880" alt="Ortak listede Mobilya A.Ş. seçili. K-01 için yapılan etiket işlemi Yazılım A.Ş. K-02 gönderilerini kapsamıyor.">
+<img src="gorseller/lojistik-fatura.svg" width="800" alt="K-041, K-053 ve K-078 için beklenen maliyetin üzerindeki 40, 60 ve 50 TL’lik farklar. İtiraz henüz gönderilmedi.">
 
-Yalnızca Mobilya A.Ş. yetkiniz varsa Yazılım A.Ş.’nin gönderilerini, takip numaralarını veya gönderi sayısını göremezsiniz. Yapay zekâ özetleri de aynı [şirket sınırına](../platform/sirket-yapisi-ve-calisma-baglami.md) uyar.
+Taslağı inceleyip göndermeye siz karar verirsiniz. Lojistik gönderi ve koli başına beklenen taşıma maliyetini hesaplar. Alış faturası, taşıyıcı cari hesabı ve ödeme ERP’de izlenir.
 
-## 09 · Müşteri iade etmek istiyor. Hangi taşıyıcıyla, kim öder?
+**Müşteriye ücretsiz kargo sunduğunuzda da** taşımanın şirketinize ne kadara mal olduğunu görürsünüz. Müşterinin ödeyeceği tutarı ERP fiyat kuralları belirler. [Pazarlama ve Sadakat](pazarlama-sadakat.md) avantajı bu kurala bağlayarak duyurur.
 
-Satış noktasında beyan edilen iade taşıyıcısını ve ilgili ülke paketindeki kurala göre taşıma bedelini kimin üstleneceğini görürsünüz. İade kodunu oluşturur, kolinin müşteriden alınmasından depoya ulaşmasına kadar hareketlerini izlersiniz.
+### Kapıda tahsil edilen paranın tamamı geldi mi?
 
-<img src="gorseller/lojistik-iade.svg" width="880" alt="Satış noktasının iade taşıyıcısı ve masraf kuralından iade koduna, dönüş takibine ve ERP mal kabulüne geçiş.">
+<img src="gorseller/lojistik-tahsilat.svg" width="800" alt="20 gönderide beklenen 40.000 TL’nin 39.200 TL’si aktarıldı. 800 TL incelemede.">
 
-Dönüş gönderisini ERP’deki mal kabulüne bağlarsınız. Taşıyıcının “Teslim edildi” bildirimi ürünü satışa açmaz. Kabul, karantina ve iade belgesini ERP’de yönetirsiniz.
+**Farkı oluşturan gönderileri aç** dediğinizde taşıyıcının dökümündeki her tutarı beklenen tahsilatla eşleştirirsiniz. Açıklanamayan 800 TL incelemede kalır. Sistem bu tutarı gider yazmaz. Tahsilatı ve ilgili açık kalemi ERP’de banka kanıtıyla kapatırsınız.
 
-## 10 · İnternet bağlantısı olmayan depomda ne yapabilirim?
+### Müşteriye verdiğimiz sözü ne kadar tuttuk?
 
-Koli ve sefer kayıtlarınızı yerel ağda yönetebilir, teslim kanıtlarını işleyebilir ve taşıma faturalarını karşılaştırabilirsiniz. Canlı taşıyıcı bağlantısı olmadan teklifleri yerel tarifeden hesaplarsınız. Dosyadan gelen son hareketin zamanı görünür kalır.
+Bir taşıyıcıyı seçip aynı bölgedeki bayilere zamanında ulaşan gönderilerin oranını, ortalama teslim süresini ve taşıma maliyetinin satışa oranını karşılaştırırsınız. Satış noktası veya bayi bazında geciken teslimlere inebilir, **Tahmin** etiketli tarihle doğrulanmış teslim zamanını yan yana görebilirsiniz.
+
+<a id="ortam"></a>
+
+## Aynı sözleşmeyle çalışan iki şirket
+
+[Entegrasyon Merkezi’nde](entegrasyon.md) Mobilya A.Ş. sevkiyatları K-01, Yazılım A.Ş. cihaz iadeleri K-02 bağlantısını kullanır. Her ikisinde yetkiniz varsa iki şirketi aynı listede görürsünüz. Etiket alma, iptal ve toplu işlem için tek şirket seçersiniz.
+
+<img src="gorseller/lojistik-sirket.svg" width="800" alt="K-01 seçildiğinde etiket yalnız Mobilya A.Ş. adına alınır. Yazılım A.Ş. kapsam dışındadır.">
+
+Yalnızca Mobilya A.Ş. yetkiniz varsa diğer şirketin gönderilerini, sayılarını veya takip numaralarını göremezsiniz. Yapay zekâ özetleri de aynı [şirket sınırına](../platform/sirket-yapisi-ve-calisma-baglami.md) uyar.
+
+### İnternete kapalı depoda
+
+Koli ve sefer kayıtlarını yerel ağda yönetebilir, saha kayıtlarını içeri aldığınızda ilgili sefere bağlayabilirsiniz. Dosyadan gelen son hareketin zamanı görünür kalır.
+
+
 
 | İşlem | Bağlı | Kısıtlı | Kapalı ağ |
 |---|---|---|---|
@@ -104,20 +120,11 @@ Koli ve sefer kayıtlarınızı yerel ağda yönetebilir, teslim kanıtlarını 
 | Takip mesajı | İletişim Merkezi | Profilin ve kurumun izin verdiği kanal varsa | Yalnızca yerel ağ |
 | Yapay zekâ | İzinli model | Yerel model varsa | Yerel model varsa |
 
-Kapalı ağdaki düğüm dış sağlayıcıya bağlanmaz. Saha kayıtlarını yerel ağa aldığınızda ilgili sefere bağlarsınız.
 
-## ERP ile Lojistik nasıl birlikte çalışır?
+### ERP’deki kargo işlemleriyle ilişki
 
-ERP’nin temel kargo işlevi tek taşıyıcıdan etiket ve takip numarası almanızı sağlar. [Store](store.md) üzerinden edindiğiniz kargo bağlantısını [Entegrasyon Merkezi’nde](entegrasyon.md) ilgili şirket için yetkilendirirsiniz. Birden çok taşıyıcıyı karşılaştırmak, kolileri izlemek, seferleri ve iadelerin taşımasını yönetmek, maliyetleri karşılaştırmak ve mutabakat yapmak için Lojistik’i kullanırsınız.
+ERP’de tek taşıyıcıdan etiket ve takip numarası alabilirsiniz. [Store](store.md) üzerinden edindiğiniz bağlantıyı ilgili şirket için yetkilendirirsiniz. Taşıyıcı karşılaştırmasını, koli takibini, seferleri, iade taşımasını, maliyeti ve mutabakatı Lojistik’te yönetirsiniz.
 
-[Orbit](orbit.md), [E-Ticaret](e-ticaret.md) ve [B2B](b2b.md) siparişleri önce Rebirth ERP’nin ticari çekirdeğine kaydedilir. Mevcut ERP’nizle çalışıyorsanız Entegrasyon Merkezi dış veriyi Rebirth modeline eşler. Lojistik aynı şirketin ortak ticari kayıtlarını kullanır.
-
-| İş | ERP | Lojistik |
-|---|---|---|
-| Sipariş ve depo | Siparişi, stokları, rezervasyonları, toplama ve paketlemeyi yönetir. | Koli içeriğini sevkiyat satırlarına bağlar. |
-| Sevk | Sevkiyatı, irsaliyeyi ve stok çıkışını kaydeder. | Gönderiyi, taşıyıcıyı, etiketi ve seferi yönetir. |
-| Teslim ve ret | Teslim olayını, faturalama süresini ve ret sonrası kararı yönetir. | Koli hareketlerini, istisnaları ve teslim kanıtını kaydeder. |
-| İade | Mal kabulünü, karantinayı ve iade belgesini yönetir. | İade kodunu ve dönüş gönderisini izler. |
-| Finans | Faturayı, cari hesabı, ödemeyi ve tahsilatı kaydeder. | Taşıma maliyetini hesaplar, fatura ve kapıda ödeme farklarını gösterir. |
+[Orbit](orbit.md), [E-Ticaret](e-ticaret.md) ve [B2B](b2b.md) siparişleri önce Rebirth ERP’nin ticari çekirdeğine kaydedilir. Harici ERP’nizden gelen bilgiler de Entegrasyon Merkezi üzerinden bu kayıtlara bağlanır. Lojistik yeni cari veya adres kartı açmaz. Çıkış anında kaynak belgeden aldığı adresi korur. Bayi taşınsa bile önceki gönderinin adresi değişmez.
 
 [Ürün haritası](../README.md) · [Rebirth ERP](erp.md) · [Rebirth Orbit](orbit.md) · [Rebirth Destek Masası](destek-masasi.md)

@@ -1,22 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="294" viewBox="0 0 880 294" font-family="Arial, sans-serif" role="img"><title>Taşıyıcı seçimi   /   Teslim tarihi tahmini</title>
-<rect x="0" y="0" width="880" height="294" rx="18" fill="#edf3f8"/>
-<rect x="0" y="0" width="880" height="66" rx="16" fill="#12314c"/>
-<text x="24" y="42" fill="white" font-size="23" font-weight="700" text-anchor="start">Taşıyıcı seçimi   /   Teslim tarihi tahmini</text>
-<text x="852" y="40" fill="#70e1ce" font-size="18" font-weight="700" text-anchor="end">Rebirth</text>
-<rect x="20" y="86" width="272" height="146" rx="12" fill="white"/>
-<rect x="34" y="101" width="5" height="24" rx="2" fill="#2f568c"/>
-<text x="50" y="119" fill="#2f568c" font-size="17" font-weight="700" text-anchor="start">Taşıyıcı A</text>
-<text x="36" y="165" fill="#14334e" font-size="23" font-weight="700" text-anchor="start">1.180 TL</text>
-<text x="36" y="206" fill="#193651" font-size="16" font-weight="400" text-anchor="start">Tahmin   ·   24 Aralık</text>
-<rect x="304" y="86" width="272" height="146" rx="12" fill="white"/>
-<rect x="318" y="101" width="5" height="24" rx="2" fill="#00685e"/>
-<text x="334" y="119" fill="#00685e" font-size="17" font-weight="700" text-anchor="start">Taşıyıcı B   ·   Önerilen</text>
-<text x="320" y="165" fill="#14334e" font-size="23" font-weight="700" text-anchor="start">1.240 TL</text>
-<text x="320" y="206" fill="#193651" font-size="16" font-weight="400" text-anchor="start">Tahmin   ·   23 Aralık</text>
-<rect x="588" y="86" width="272" height="146" rx="12" fill="white"/>
-<rect x="602" y="101" width="5" height="24" rx="2" fill="#2f568c"/>
-<text x="618" y="119" fill="#2f568c" font-size="17" font-weight="700" text-anchor="start">Taşıyıcı C</text>
-<text x="604" y="165" fill="#14334e" font-size="23" font-weight="700" text-anchor="start">1.360 TL</text>
-<text x="604" y="206" fill="#193651" font-size="16" font-weight="400" text-anchor="start">Tahmin   ·   24 Aralık</text>
-<text x="25" y="268" fill="#193651" font-size="17" font-weight="600" text-anchor="start">Taşıyıcı B bu bölgede son 30 günde daha hızlı teslim etti. Etiket alımı bağımsız onay bekliyor.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="451" viewBox="0 0 880 451" role="img" font-family="DejaVu Sans, sans-serif"><title>B neden önerildi?</title>
+<rect x="0" y="0" width="880" height="451" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">LOJİSTİK    /    TAŞIYICI SEÇİMİ</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Antalya    ·    2 koli</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">B neden önerildi?</text>
+<text x="44" y="127" font-size="14" font-weight="700" fill="#b8bfcc" text-anchor="start">Taşıyıcı</text>
+<text x="264" y="127" font-size="14" font-weight="700" fill="#b8bfcc" text-anchor="start">Son 30 gün · Bölge</text>
+<text x="549" y="127" font-size="14" font-weight="700" fill="#b8bfcc" text-anchor="start">Teslim tahmini</text>
+<text x="771" y="127" font-size="14" font-weight="700" fill="#b8bfcc" text-anchor="start">Teklif</text>
+<rect x="25" y="143" width="830" height="53" fill="#252830" rx="8" stroke="none"/>
+<circle cx="52" cy="169" r="9" fill="#191b21" stroke="#b8bfcc" stroke-width="2"/>
+<text x="76" y="176" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">Taşıyıcı A</text>
+<rect x="264" y="164" width="128" height="11" fill="#90c5ff" rx="5" stroke="none"/>
+<text x="410" y="175" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">2,4 gün</text>
+<text x="549" y="175" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">24 Aralık</text>
+<text x="831" y="176" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="end">1.180 TL</text>
+<rect x="25" y="203" width="830" height="53" fill="#213932" rx="8" stroke="#7fe3c3"/>
+<circle cx="52" cy="229" r="9" fill="#191b21" stroke="#7fe3c3" stroke-width="2"/>
+<circle cx="52" cy="229" r="5" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<text x="76" y="236" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">Taşıyıcı B</text>
+<rect x="264" y="224" width="80" height="11" fill="#7fe3c3" rx="5" stroke="none"/>
+<text x="410" y="235" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">1,5 gün</text>
+<text x="549" y="235" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">23 Aralık</text>
+<text x="831" y="236" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="end">1.240 TL</text>
+<rect x="25" y="263" width="830" height="53" fill="#252830" rx="8" stroke="none"/>
+<circle cx="52" cy="289" r="9" fill="#191b21" stroke="#b8bfcc" stroke-width="2"/>
+<text x="76" y="296" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">Taşıyıcı C</text>
+<rect x="264" y="284" width="112" height="11" fill="#90c5ff" rx="5" stroke="none"/>
+<text x="410" y="295" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">2,1 gün</text>
+<text x="549" y="295" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">24 Aralık</text>
+<text x="831" y="296" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="end">1.360 TL</text>
+<text x="27" y="357" font-size="17" font-weight="700" fill="#7fe3c3" text-anchor="start">Taşıyıcı B bu bölgede A’dan ortalama 0,9 gün daha hızlı. Fiyat farkı 60 TL.</text>
+<path d="M26 380H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="29" y="423" font-size="16" font-weight="400" fill="#ffd183" text-anchor="start">Etiket bedeli şirket sınırını aşıyor.</text>
+<rect x="633" y="397" width="185" height="40" fill="#ffd183" rx="8" stroke="none"/>
+<text x="650" y="423" font-size="16" font-weight="700" fill="#191b21" text-anchor="start">Onaya gönder  →</text>
 </svg>

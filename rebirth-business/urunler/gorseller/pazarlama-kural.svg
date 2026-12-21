@@ -1,22 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="294" viewBox="0 0 880 294" font-family="Arial, sans-serif" role="img"><title>KMP-01   /   M2 sandalye</title>
-<rect x="0" y="0" width="880" height="294" rx="18" fill="#edf3f8"/>
-<rect x="0" y="0" width="880" height="66" rx="16" fill="#12314c"/>
-<text x="24" y="42" fill="white" font-size="23" font-weight="700" text-anchor="start">KMP-01   /   M2 sandalye</text>
-<text x="852" y="40" fill="#70e1ce" font-size="18" font-weight="700" text-anchor="end">Rebirth</text>
-<rect x="20" y="86" width="272" height="146" rx="12" fill="white"/>
-<rect x="34" y="101" width="5" height="24" rx="2" fill="#2f568c"/>
-<text x="50" y="119" fill="#2f568c" font-size="17" font-weight="700" text-anchor="start">ERP</text>
-<text x="36" y="165" fill="#14334e" font-size="23" font-weight="700" text-anchor="start">%10 indirim</text>
-<text x="36" y="206" fill="#193651" font-size="16" font-weight="400" text-anchor="start">Önceki fiyat ve kural</text>
-<rect x="304" y="86" width="272" height="146" rx="12" fill="white"/>
-<rect x="318" y="101" width="5" height="24" rx="2" fill="#00685e"/>
-<text x="334" y="119" fill="#00685e" font-size="17" font-weight="700" text-anchor="start">Pazarlama ve Sadakat</text>
-<text x="320" y="165" fill="#14334e" font-size="23" font-weight="700" text-anchor="start">SMS kampanyası</text>
-<text x="320" y="206" fill="#193651" font-size="16" font-weight="400" text-anchor="start">Kitle, metin ve zaman</text>
-<rect x="588" y="86" width="272" height="146" rx="12" fill="white"/>
-<rect x="602" y="101" width="5" height="24" rx="2" fill="#2f568c"/>
-<text x="618" y="119" fill="#2f568c" font-size="17" font-weight="700" text-anchor="start">İletişim Merkezi</text>
-<text x="604" y="165" fill="#14334e" font-size="23" font-weight="700" text-anchor="start">Gönderim</text>
-<text x="604" y="206" fill="#193651" font-size="16" font-weight="400" text-anchor="start">Son izin ve ret kontrolü</text>
-<text x="25" y="268" fill="#193651" font-size="17" font-weight="600" text-anchor="start">Kasada ve sitede aynı fiyat kuralı uygulanır. Mesajdaki oran ERP’den gelir.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="445" viewBox="0 0 880 445" role="img" font-family="DejaVu Sans, sans-serif"><title>İndirim değişirse mesaj nereden güncellenir?</title>
+<rect x="0" y="0" width="880" height="445" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#d0afff" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#d0afff" text-anchor="start">KAMPANYA DÜZENLEYİCİ    /    M2</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">SMS önizlemesi</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">İndirim değişirse mesaj nereden güncellenir?</text>
+<rect x="26" y="114" width="420" height="162" fill="#252830" rx="10" stroke="none"/>
+<rect x="45" y="134" width="90" height="115" fill="#ccdcd2" rx="10" stroke="none"/>
+<g transform="translate(51 142) scale(0.94)">
+<path d="M12 16L18 53L8 90" fill="none" stroke="#283642" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M67 16L71 55L82 86" fill="none" stroke="#283642" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M35 67L31 97" fill="none" stroke="#283642" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M72 55L73 95" fill="none" stroke="#283642" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M5 4L61 0Q69 0 70 9L73 31L9 36Z" fill="#56a691" stroke="#263744" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M12 51L60 44L84 55L34 68Z" fill="#56a691" stroke="#283642" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M35 71L81 59" fill="none" stroke="#283642" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+</g>
+<text x="155" y="152" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">KMP-01   /   M2 sandalye</text>
+<text x="155" y="187" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Önceki fiyat</text>
+<text x="419" y="187" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="end">10.000 TL</text>
+<text x="155" y="223" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">ERP indirimi</text>
+<rect x="338" y="201" width="64" height="30" fill="#213932" rx="15" stroke="none"/>
+<text x="351" y="221" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="start">%10</text>
+<text x="47" y="313" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="start">Kaynak   /   ERP fiyat geçmişi</text>
+<text x="47" y="363" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Kitle</text>
+<text x="153" y="363" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">M2’ye geri dönüş</text>
+<text x="47" y="402" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Şablon</text>
+<text x="153" y="402" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Ticari   ·   İletişim Merkezi</text>
+<rect x="527" y="108" width="322" height="311" fill="#101216" rx="25" stroke="#3b404b"/>
+<rect x="651" y="120" width="72" height="5" fill="#323641" rx="3" stroke="none"/>
+<text x="688" y="158" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="middle">Mobilya A.Ş.</text>
+<rect x="548" y="179" width="276" height="162" fill="#253449" rx="15" stroke="none"/>
+<text x="564" y="210" font-size="16" font-weight="400" fill="#7fe3c3" text-anchor="start">M2 sandalyede %10 indirim.</text>
+<text x="564" y="237" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Önceki fiyat 10.000 TL.</text>
+<text x="564" y="264" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Şimdi 9.000 TL.</text>
+<text x="564" y="291" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start"></text>
+<text x="564" y="318" font-size="16" font-weight="400" fill="#7fe3c3" text-anchor="start">SMS tercihlerim  →</text>
+<path d="M446 218H503V205H549" fill="none" stroke="#7fe3c3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 5"/>
+<circle cx="446" cy="218" r="5" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<circle cx="548" cy="205" r="5" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<text x="688" y="383" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="middle">Önizleme   ·   Gönderilmedi</text>
 </svg>

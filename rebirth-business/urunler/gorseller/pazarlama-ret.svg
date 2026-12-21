@@ -1,19 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="294" viewBox="0 0 880 294" font-family="Arial, sans-serif" role="img"><title>SMS   /   Müşteri ticari iletileri reddetti</title>
-<rect x="0" y="0" width="880" height="294" rx="18" fill="#edf3f8"/>
-<rect x="0" y="0" width="880" height="66" rx="16" fill="#12314c"/>
-<text x="24" y="42" fill="white" font-size="23" font-weight="700" text-anchor="start">SMS   /   Müşteri ticari iletileri reddetti</text>
-<text x="852" y="40" fill="#70e1ce" font-size="18" font-weight="700" text-anchor="end">Rebirth</text>
-<text x="32" y="103" fill="#38566b" font-size="17" font-weight="700" text-anchor="start">İleti türü</text>
-<text x="310" y="103" fill="#38566b" font-size="17" font-weight="700" text-anchor="start">Ret öncesi</text>
-<text x="581" y="103" fill="#38566b" font-size="17" font-weight="700" text-anchor="start">Ret sonrası</text>
-<rect x="19" y="121" width="842" height="50" rx="12" fill="white"/>
-<text x="32" y="152" fill="#173653" font-size="18" font-weight="700" text-anchor="start">Ticari</text>
-<text x="310" y="152" fill="#193651" font-size="18" font-weight="400" text-anchor="start">İndirim duyurusu</text>
-<text x="581" y="152" fill="#a23f25" font-size="18" font-weight="700" text-anchor="start">Gönderim durdu</text>
-<rect x="19" y="180" width="842" height="50" rx="12" fill="white"/>
-<text x="32" y="211" fill="#173653" font-size="18" font-weight="700" text-anchor="start">Bilgilendirme</text>
-<text x="310" y="211" fill="#193651" font-size="18" font-weight="400" text-anchor="start">Teslimat takibi</text>
-<text x="581" y="211" fill="#00685e" font-size="18" font-weight="700" text-anchor="start">Tanıtımsız devam eder</text>
-<rect x="540" y="85" width="3" height="149" rx="1" fill="#a23f25"/>
-<text x="25" y="268" fill="#193651" font-size="17" font-weight="600" text-anchor="start">İletişim Merkezi, önceden onaylanmış gönderilerde de güncel kanal tercihini kontrol eder.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="377" viewBox="0 0 880 377" role="img" font-family="DejaVu Sans, sans-serif"><title>Retten sonra hangi mesaj gitti?</title>
+<rect x="0" y="0" width="880" height="377" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#d0afff" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#d0afff" text-anchor="start">İLETİŞİM GEÇMİŞİ    /    SMS</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Müşteri tercihi   ·   Mobilya A.Ş.</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Retten sonra hangi mesaj gitti?</text>
+<path d="M386 116V331" fill="none" stroke="#ff9993" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<rect x="318" y="106" width="122" height="30" fill="#432b32" rx="15" stroke="none"/>
+<text x="331" y="126" font-size="14" font-weight="700" fill="#ff9993" text-anchor="start">14.06  ·  Ret</text>
+<text x="26" y="194" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="start">Ticari</text>
+<path d="M206 186H432" fill="none" stroke="#ff9993" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="386" cy="186" r="7" fill="#ff9993" stroke="none" stroke-width="1"/>
+<rect x="439" y="157" width="413" height="74" fill="#252830" rx="10" stroke="none"/>
+<text x="457" y="185" font-size="17" font-weight="700" fill="#ff9993" text-anchor="start">Gönderilmedi</text>
+<text x="457" y="212" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">14.10    M2 indirim duyurusu</text>
+<text x="26" y="286" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="start">Bilgilendirme</text>
+<path d="M206 278H432" fill="none" stroke="#7fe3c3" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="386" cy="278" r="7" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<rect x="439" y="249" width="413" height="74" fill="#252830" rx="10" stroke="none"/>
+<text x="457" y="277" font-size="17" font-weight="700" fill="#7fe3c3" text-anchor="start">Gönderildi</text>
+<text x="457" y="304" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">14.12    Koliniz yola çıktı.</text>
+<text x="26" y="353" font-size="16" font-weight="400" fill="#90c5ff" text-anchor="start">Kanal tercihinin kaynağı    /    Kişi ve Kuruluş Hizmeti  →</text>
 </svg>

@@ -1,22 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="294" viewBox="0 0 880 294" font-family="Arial, sans-serif" role="img"><title>Puan defteri   /   Aynı satış satırına bağlı hareketler</title>
-<rect x="0" y="0" width="880" height="294" rx="18" fill="#edf3f8"/>
-<rect x="0" y="0" width="880" height="66" rx="16" fill="#12314c"/>
-<text x="24" y="42" fill="white" font-size="23" font-weight="700" text-anchor="start">Puan defteri   /   Aynı satış satırına bağlı hareketler</text>
-<text x="852" y="40" fill="#70e1ce" font-size="18" font-weight="700" text-anchor="end">Rebirth</text>
-<rect x="20" y="86" width="272" height="146" rx="12" fill="white"/>
-<rect x="34" y="101" width="5" height="24" rx="2" fill="#2f568c"/>
-<text x="50" y="119" fill="#2f568c" font-size="17" font-weight="700" text-anchor="start">S-104   ·   Satış</text>
-<text x="36" y="165" fill="#14334e" font-size="23" font-weight="700" text-anchor="start">+100 puan</text>
-<text x="36" y="206" fill="#193651" font-size="16" font-weight="400" text-anchor="start">10.000 TL</text>
-<rect x="304" y="86" width="272" height="146" rx="12" fill="white"/>
-<rect x="318" y="101" width="5" height="24" rx="2" fill="#964b0d"/>
-<text x="334" y="119" fill="#964b0d" font-size="17" font-weight="700" text-anchor="start">İ-012   ·   Kısmi iade</text>
-<text x="320" y="165" fill="#14334e" font-size="23" font-weight="700" text-anchor="start">−40 puan</text>
-<text x="320" y="206" fill="#193651" font-size="16" font-weight="400" text-anchor="start">4.000 TL   ·   %40</text>
-<rect x="588" y="86" width="272" height="146" rx="12" fill="white"/>
-<rect x="602" y="101" width="5" height="24" rx="2" fill="#00685e"/>
-<text x="618" y="119" fill="#00685e" font-size="17" font-weight="700" text-anchor="start">Kalan kazanım</text>
-<text x="604" y="165" fill="#14334e" font-size="23" font-weight="700" text-anchor="start">60 puan</text>
-<text x="604" y="206" fill="#193651" font-size="16" font-weight="400" text-anchor="start">İade süresi bitene kadar bekler</text>
-<text x="25" y="268" fill="#193651" font-size="17" font-weight="600" text-anchor="start">İade yeni bir hareket oluşturur. İlk kazanım kaydı korunur.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="382" viewBox="0 0 880 382" role="img" font-family="DejaVu Sans, sans-serif"><title>Kısmi iade hangi puanları geri aldı?</title>
+<rect x="0" y="0" width="880" height="382" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#d0afff" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#d0afff" text-anchor="start">PUAN DEFTERİ    /    S-104</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">İade İ-012   ·   Aynı satış satırı</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Kısmi iade hangi puanları geri aldı?</text>
+<text x="27" y="147" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">Satış   ·   10.000 TL</text>
+<rect x="282" y="124" width="30" height="29" fill="#90c5ff" rx="5" stroke="none"/>
+<rect x="318" y="124" width="30" height="29" fill="#90c5ff" rx="5" stroke="none"/>
+<rect x="354" y="124" width="30" height="29" fill="#90c5ff" rx="5" stroke="none"/>
+<rect x="390" y="124" width="30" height="29" fill="#90c5ff" rx="5" stroke="none"/>
+<rect x="426" y="124" width="30" height="29" fill="#90c5ff" rx="5" stroke="none"/>
+<rect x="462" y="124" width="30" height="29" fill="#90c5ff" rx="5" stroke="none"/>
+<rect x="498" y="124" width="30" height="29" fill="#90c5ff" rx="5" stroke="none"/>
+<rect x="534" y="124" width="30" height="29" fill="#90c5ff" rx="5" stroke="none"/>
+<rect x="570" y="124" width="30" height="29" fill="#90c5ff" rx="5" stroke="none"/>
+<rect x="606" y="124" width="30" height="29" fill="#90c5ff" rx="5" stroke="none"/>
+<text x="846" y="147" font-size="19" font-weight="700" fill="#90c5ff" text-anchor="end">+100 puan</text>
+<text x="27" y="223" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">İade   ·   4.000 TL</text>
+<rect x="282" y="200" width="30" height="29" fill="#ff9993" rx="5" stroke="none"/>
+<rect x="318" y="200" width="30" height="29" fill="#ff9993" rx="5" stroke="none"/>
+<rect x="354" y="200" width="30" height="29" fill="#ff9993" rx="5" stroke="none"/>
+<rect x="390" y="200" width="30" height="29" fill="#ff9993" rx="5" stroke="none"/>
+<rect x="426" y="200" width="30" height="29" fill="#323641" rx="5" stroke="none"/>
+<rect x="462" y="200" width="30" height="29" fill="#323641" rx="5" stroke="none"/>
+<rect x="498" y="200" width="30" height="29" fill="#323641" rx="5" stroke="none"/>
+<rect x="534" y="200" width="30" height="29" fill="#323641" rx="5" stroke="none"/>
+<rect x="570" y="200" width="30" height="29" fill="#323641" rx="5" stroke="none"/>
+<rect x="606" y="200" width="30" height="29" fill="#323641" rx="5" stroke="none"/>
+<text x="846" y="223" font-size="19" font-weight="700" fill="#ff9993" text-anchor="end">−40 puan</text>
+<text x="27" y="299" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">Bekleyen kazanım</text>
+<rect x="282" y="276" width="30" height="29" fill="#7fe3c3" rx="5" stroke="none"/>
+<rect x="318" y="276" width="30" height="29" fill="#7fe3c3" rx="5" stroke="none"/>
+<rect x="354" y="276" width="30" height="29" fill="#7fe3c3" rx="5" stroke="none"/>
+<rect x="390" y="276" width="30" height="29" fill="#7fe3c3" rx="5" stroke="none"/>
+<rect x="426" y="276" width="30" height="29" fill="#7fe3c3" rx="5" stroke="none"/>
+<rect x="462" y="276" width="30" height="29" fill="#7fe3c3" rx="5" stroke="none"/>
+<rect x="498" y="276" width="30" height="29" fill="#323641" rx="5" stroke="none"/>
+<rect x="534" y="276" width="30" height="29" fill="#323641" rx="5" stroke="none"/>
+<rect x="570" y="276" width="30" height="29" fill="#323641" rx="5" stroke="none"/>
+<rect x="606" y="276" width="30" height="29" fill="#323641" rx="5" stroke="none"/>
+<text x="846" y="299" font-size="19" font-weight="700" fill="#7fe3c3" text-anchor="end">60 puan</text>
+<path d="M26 321H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="27" y="357" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Her blok 10 puan. İlk hareket korunur, iade kendi belge numarasıyla izlenir.</text>
 </svg>

@@ -1,22 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="294" viewBox="0 0 880 294" font-family="Arial, sans-serif" role="img"><title>Kasada puan özeti   /   Mobilya A.Ş.</title>
-<rect x="0" y="0" width="880" height="294" rx="18" fill="#edf3f8"/>
-<rect x="0" y="0" width="880" height="66" rx="16" fill="#12314c"/>
-<text x="24" y="42" fill="white" font-size="23" font-weight="700" text-anchor="start">Kasada puan özeti   /   Mobilya A.Ş.</text>
-<text x="852" y="40" fill="#70e1ce" font-size="18" font-weight="700" text-anchor="end">Rebirth</text>
-<rect x="20" y="86" width="272" height="146" rx="12" fill="white"/>
-<rect x="34" y="101" width="5" height="24" rx="2" fill="#964b0d"/>
-<text x="50" y="119" fill="#964b0d" font-size="17" font-weight="700" text-anchor="start">Beklemede</text>
-<text x="36" y="165" fill="#14334e" font-size="23" font-weight="700" text-anchor="start">100 puan</text>
-<text x="36" y="206" fill="#193651" font-size="16" font-weight="400" text-anchor="start">Satış S-104 · İade süresi</text>
-<rect x="304" y="86" width="272" height="146" rx="12" fill="white"/>
-<rect x="318" y="101" width="5" height="24" rx="2" fill="#00685e"/>
-<text x="334" y="119" fill="#00685e" font-size="17" font-weight="700" text-anchor="start">Harcanabilir</text>
-<text x="320" y="165" fill="#14334e" font-size="23" font-weight="700" text-anchor="start">240 puan</text>
-<text x="320" y="206" fill="#193651" font-size="16" font-weight="400" text-anchor="start">S-081 ve S-093 satışları</text>
-<rect x="588" y="86" width="272" height="146" rx="12" fill="white"/>
-<rect x="602" y="101" width="5" height="24" rx="2" fill="#2f568c"/>
-<text x="618" y="119" fill="#2f568c" font-size="17" font-weight="700" text-anchor="start">Süresi yaklaşan</text>
-<text x="604" y="165" fill="#14334e" font-size="23" font-weight="700" text-anchor="start">60 puan</text>
-<text x="604" y="206" fill="#193651" font-size="16" font-weight="400" text-anchor="start">S-081 · Bakiyeye dahil</text>
-<text x="25" y="268" fill="#193651" font-size="17" font-weight="600" text-anchor="start">Puan defterinde her hareketin kaynağını açabilirsiniz. Kademe puanı ayrıca izlenir.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="433" viewBox="0 0 880 433" role="img" font-family="DejaVu Sans, sans-serif"><title>“Bugün kaç puan kullanabilirim?”</title>
+<rect x="0" y="0" width="880" height="433" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#d0afff" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#d0afff" text-anchor="start">KASA    /    ÜYELİK 047</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Mobilya A.Ş.   ·   Antalya</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">“Bugün kaç puan kullanabilirim?”</text>
+<rect x="27" y="111" width="308" height="288" fill="#30304a" rx="18" stroke="none"/>
+<text x="48" y="151" font-size="15" font-weight="700" fill="#d0afff" text-anchor="start">HARCANABİLİR</text>
+<text x="47" y="218" font-size="58" font-weight="700" fill="#fafbfd" text-anchor="start">240</text>
+<text x="185" y="217" font-size="21" font-weight="400" fill="#b8bfcc" text-anchor="start">puan</text>
+<rect x="49" y="244" width="260" height="12" fill="#d0afff" rx="5" stroke="none"/>
+<rect x="49" y="244" width="65" height="12" fill="#ffd183" rx="5" stroke="none"/>
+<text x="48" y="290" font-size="16" font-weight="400" fill="#ffd183" text-anchor="start">60 puanın süresi yaklaşıyor</text>
+<rect x="49" y="331" width="165" height="40" fill="#d0afff" rx="8" stroke="none"/>
+<text x="66" y="357" font-size="16" font-weight="700" fill="#191b21" text-anchor="start">Puan kullan  →</text>
+<text x="372" y="142" font-size="20" font-weight="700" fill="#fafbfd" text-anchor="start">Puan defteri</text>
+<text x="843" y="141" font-size="14" font-weight="400" fill="#b8bfcc" text-anchor="end">Kaynak belge</text>
+<path d="M370 165H849" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="373" y="193" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">İade süresi bekleniyor</text>
+<text x="373" y="220" font-size="14" font-weight="400" fill="#90c5ff" text-anchor="start">S-104   /   Satış satırını aç  →</text>
+<text x="839" y="206" font-size="20" font-weight="700" fill="#ffd183" text-anchor="end">+100</text>
+<path d="M370 238H849" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="373" y="266" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Kullanılabilir</text>
+<text x="373" y="293" font-size="14" font-weight="400" fill="#90c5ff" text-anchor="start">S-093   /   Satış satırını aç  →</text>
+<text x="839" y="279" font-size="20" font-weight="700" fill="#7fe3c3" text-anchor="end">+180</text>
+<path d="M370 311H849" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="373" y="339" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Yakında sona eriyor</text>
+<text x="373" y="366" font-size="14" font-weight="400" fill="#90c5ff" text-anchor="start">S-081   /   Satış satırını aç  →</text>
+<text x="839" y="352" font-size="20" font-weight="700" fill="#d0afff" text-anchor="end">+60</text>
+<text x="372" y="405" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Kademe geçmişi  →</text>
 </svg>
