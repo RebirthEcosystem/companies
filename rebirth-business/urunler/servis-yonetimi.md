@@ -158,7 +158,7 @@ Kapalı ağda yerel model yoksa asistan görünmez. Servis işlemleri devam eder
 
 ## Kendi ekibimle dış servisleri nasıl lisanslarım?
 
-Servis Yönetimi ERP’nin ticari çekirdeği üzerinde çalışır. Tekil paketle ihtiyaç duyduğunuz çekirdek yetenekleri birlikte alırsınız. Başka bir ERP kullanıyorsanız [Entegrasyon Merkezi](entegrasyon.md) üzerinden bağlar, her alan için hangi kaynağın esas alınacağını belirlersiniz.
+Servis Yönetimi Rebirth Ticari Çekirdek üzerinde çalışır. Tekil paketle ihtiyaç duyduğunuz çekirdek yetenekleri birlikte alırsınız. Başka bir ERP kullanıyorsanız [Entegrasyon Merkezi](entegrasyon.md) üzerinden bağlar, her alan için hangi kaynağın esas alınacağını belirlersiniz.
 
 <img src="gorseller/servis-lisans.svg" width="800" alt="Şirket teknisyenleri ve dış servis teknisyenleri iki ayrı kapasitede izleniyor. Planlamacı, servis müdürü ve depo sorumlusu adlandırılmış kullanıcılar.">
 

@@ -12,7 +12,7 @@ Rebirth AI Drive, kişisel dosyalarınızı ve ekibinizin belgelerini yönettiğ
 
 ### Klasörlerinizi çalışma biçiminize göre düzenleyin
 
-[Rebirth Hesabınızla](hesap.md) kişisel alanınızda başlayabilirsiniz. Kişisel kitaplığınız Rebirth ortamındaki ekip kitaplıklarından ayrı tutulur. Ekibinizle çalışırken proje, departman veya arşiv için ayrı kitaplıklar kurarsınız. Dosyanın bir iş kaydına bağlı olması gerekmez.
+Kurumsal kurulum olmadan [Rebirth Hesabınızla](hesap.md) kişisel alanınızda başlayabilirsiniz. Kişisel alan bulut kotasıyla sınırlıdır. Kişisel kitaplığınız Rebirth ortamındaki ekip kitaplıklarından ayrı tutulur. Ekibinizle çalışırken proje, departman veya arşiv için ayrı kitaplıklar kurarsınız. Dosyanın bir iş kaydına bağlı olması gerekmez.
 
 <img src="gorseller/drive-gezgin.svg" width="760" alt="M2 sandalye klasöründe iki ürün fotoğrafı ve ölçü belgesi bulunuyor. Yeşil modelin fotoğrafı üç yerde kullanılıyor.">
 

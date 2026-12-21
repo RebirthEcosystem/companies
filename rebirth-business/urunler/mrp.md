@@ -138,6 +138,6 @@ Tasarım A.Ş.’nin 20 ayağı diğer şirket adına rezerve edilemez veya tük
 | Bayiye veya fasoncuya dış ileti | İletişim Merkezi, insan onayıyla | Yok | Yok |
 | Yapay zekâ | İzinli model | Yerel model varsa | Yerel model varsa |
 
-Mevcut ERP’nizle çalışıyorsanız [Entegrasyon Merkezi](entegrasyon.md) dış verileri Rebirth modeline eşler. MRP planlama ve atölye işlemlerinde Rebirth ERP’nin ticari çekirdeğini kullanır.
+Mevcut ERP’nizle çalışıyorsanız [Entegrasyon Merkezi](entegrasyon.md) dış verileri Rebirth modeline eşler. MRP planlama ve atölye işlemlerinde Rebirth Ticari Çekirdek’i kullanır.
 
 [Ürün haritası](../README.md) · [ERP](erp.md) · [Lojistik](lojistik.md) · [Store](store.md)

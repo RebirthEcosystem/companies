@@ -74,7 +74,7 @@ Bir kaydı görüntülerken veya rutin destek yanıtı verirken şirket farkı t
 
 <img src="gorseller/baglam-etkin.svg" width="720" alt="Ece’nin çalışma şirketi Mobilya A.Ş. Ece, Tasarım A.Ş.’yi seçebilir veya iki şirketin salt okunur grup raporunu inceleyebilir.">
 
-**Varsayılan şirket yalnızca başlangıç seçiminizdir.** Merkezde onayı bekleyen veya reddedilen şirketler seçilemez. Geçici kullanım izni verilen şirket seçilebilir, ancak yapısal işlemler (C3) kapalıdır. Rebirth üyeliği, uygulama hakkını, lisansı ve işlem yetkisini kontrol eder. Erişiminiz kaldırıldığında önceki seçiminizle çalışmaya devam edemezsiniz. Lisans yalnızca okumaya izin veriyorsa kayıtları değiştiremezsiniz.
+**Varsayılan şirket yalnızca başlangıç seçiminizdir.** Merkezde onayı bekleyen veya reddedilen şirketler seçilemez. Geçici kullanım izni verilen şirket seçilebilir, ancak yeni şirket, kapasite artırma gibi [genişleme işlemleri](lisans-denetimi.md#islem-siniflari) kapalıdır. Rebirth üyeliği, uygulama hakkını, lisansı ve işlem yetkisini kontrol eder. Erişiminiz kaldırıldığında önceki seçiminizle çalışmaya devam edemezsiniz. Lisans yalnızca okumaya izin veriyorsa kayıtları değiştiremezsiniz.
 
 ## Gece çalışan iş hangi şirket adına yürür?
 

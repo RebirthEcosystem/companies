@@ -30,9 +30,11 @@ Müşteri mağazanızda hesap açabilir veya misafir olarak alışveriş yapabil
 
 <img src="gorseller/eticaret-stok.svg" width="800" alt="Depodaki 100 sandalyeden 15’i siteye ayrıldı. Ödeme adımında tutulan üçü çıkarıldığında 12 adet satılabilir. Bağlantı kesilince son bilinen miktar tarih ve saatiyle gösteriliyor.">
 
-[Orbit](orbit.md) kullanıyorsanız siteye ayrılan miktarı ve o siteye özgü sunumu orada belirlersiniz. Orbit yoksa [ERP’nin kullanılabilir stoğu](erp.md#stok) esas alınır. “Son iki ürün” ifadesi de bu hesaptan gelir. Bağlantı kesilirse son bilinen miktar, güncellendiği zamanla birlikte görünür.
+Siteye ayrılan miktar [Ticari Çekirdek’teki](erp.md#stok) stok tahsisinden gelir. Orbit kullanıyorsanız tahsisi ve o siteye özgü sunumu Orbit’ten yönetirsiniz; Orbit olmadan da siteye temel tahsis yapabilirsiniz. Tahsis yapılmamışsa kullanılabilir stok esas alınır. “Son iki ürün” ifadesi de bu hesaptan gelir. Bağlantı kesilirse son bilinen miktar, güncellendiği zamanla birlikte görünür.
 
-**Son ceviz sandalyeyi iki kişi sepete eklerse** ödeme adımına önce geçen müşteri için E-Ticaret, ERP’den kısa süreli rezervasyon ister. Diğer müşteri ödeme başlamadan stok durumunu öğrenir. Süreyi şirket belirler. Ödeme kesinleşince ERP rezervasyonu siparişe bağlar, kullanılmayan rezervasyonu süresi dolunca serbest bırakır.
+**Son ceviz sandalyeyi iki kişi sepete eklerse** ödeme adımına önce geçen müşteri için kısa süreli rezervasyon yapılır. Rezervasyon, yayın ortamında siteye ayrılmış **satış kotasından** anında düşer; düğüm isteği çektikçe Ticari Çekirdek’teki rezervasyona dönüşür. İlk başarılı rezervasyon kazanır. Diğer müşteri ödeme başlamadan stok durumunu öğrenir. Süreyi şirket belirler. Ödeme kesinleşince rezervasyon siparişe bağlanır, kullanılmayan rezervasyon süresi dolunca serbest kalır.
+
+Düğüm şirketin belirlediği süreden uzun sessiz kalırsa kota sıfırlanır ve yeni ödeme başlamaz. O anda ödeme adımındaki müşteri ödemesini tamamlarsa sipariş korunur ve incelemeye düşer.
 
 Renk, beden, kumaş ve ölçü seçenekleri ERP’deki ürün kartından gelir. Siparişten rezervasyona, irsaliyeden kargo kolisine kadar aynı varyant kimliği izlenir. E-Ticaret ayrı stok tutmaz veya stok düşmez.
 
@@ -142,7 +144,7 @@ Müşteri ödeme kuruluşunun güvenli sayfasına geçer. **Kart bilgisi Rebirth
 | Kısıtlı | Vitrin ve izin verilen iletişim ya da teklif yönlendirmesi | Canlı satış kapalıdır. Ödeme alınmaz. |
 | Kapalı ağ | Dosyayla taşınabilen statik vitrin | Canlı satış kapalıdır. Ödeme alınmaz. |
 
-Ürün, satış belgesi, fatura ve e-Arşiv kayıtları [ERP’de](erp.md) kalır. Siteyi satışa açarken bağlantı profili uygun değilse nedenini görürsünüz. Harici ERP kullanıyorsanız [Entegrasyon Merkezi](entegrasyon.md) üzerinden ticari çekirdeğe bağlarsınız. Her alanın kaynağını ayrı belirlersiniz. Aktarım yapılsa da müşterinin sipariş numarası değişmez.
+Ürün, satış belgesi, fatura ve e-Arşiv kayıtları [ERP’de](erp.md) kalır. Siteyi satışa açarken bağlantı profili uygun değilse nedenini görürsünüz. Harici ERP kullanıyorsanız [Entegrasyon Merkezi](entegrasyon.md) üzerinden Ticari Çekirdek’e bağlarsınız. Her alanın kaynağını ayrı belirlersiniz. Fatura, e-Arşiv ve stok düşümü varsayılan olarak harici ERP’de yapılır; bağlantıyı kurarken belge türü bazında başka bir seçim yapabilirsiniz. Aktarım yapılsa da müşterinin sipariş numarası değişmez.
 
 **Hesap silindiğinde** profil, adres defteri ve izinler kaldırılır. Saklanması gereken siparişler ve faturalar ilgili süre boyunca yalnız yetkili kişilere görünür.
 

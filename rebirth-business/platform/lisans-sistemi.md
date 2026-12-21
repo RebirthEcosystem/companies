@@ -12,9 +12,25 @@ Mobilya A.Ş. önce müşterilerinden gelen talepleri yönetmek istiyor. Destek 
 
 <img src="gorseller/lisans-seri.svg" width="880" alt="ERP serisi Oxygen’den Tritium’a genişler. Destek Masası, CMS, Servis Yönetimi ve C2C Pazaryeri için tekil paketler de vardır.">
 
-**Tekil paketler.** Destek Masası, CMS, [Servis Yönetimi](../urunler/servis-yonetimi.md) ve [C2C Pazaryeri](../urunler/c2c.md) ayrı ayrı edinilebilir. Her biri Rebirth ortamında, ihtiyaç duyduğu ticari çekirdek yetenekleriyle çalışır. Ayrıca Oxygen almanız gerekmez. Bu paketlerle ERP’nin tüm işlemleri açılmaz.
+**Tekil paketler.** Destek Masası, CMS, [Servis Yönetimi](../urunler/servis-yonetimi.md) ve [C2C Pazaryeri](../urunler/c2c.md) ayrı ayrı edinilebilir. Her biri Rebirth ortamında, ihtiyaç duyduğu Ticari Çekirdek yetenekleriyle çalışır. Ayrıca Oxygen almanız gerekmez. Her paket yalnız kendi işinin faturasını keser: Destek Masası hizmet faturasını, Servis Yönetimi servis işinin faturasını, C2C Pazaryeri komisyon faturasını. Bu faturalar ortak faturalama yeteneğiyle düzenlenir; her ürün ayrı faturalama yapmaz. Genel satış faturası, muhasebe ve e-belge ERP edisyonundadır.
 
 **Özel paketler.** KontrolSoft, kurumunuza özel bir bileşim hazırlayabilir ve farklı ürün aileleri için yeni paket serileri tanımlayabilir. Bir edisyon, açtığı yetenekler ve kapasitelerle birlikte sürümlenir. Yeni bir katalog sürümü yayımlanması mevcut sözleşmeden doğan hakları kendiliğinden değiştirmez.
+
+<a id="edinim"></a>
+
+## Uygulamalar nasıl edinilir?
+
+**Rebirth Ticari Çekirdek** her kurumsal kurulumda bulunur ve ayrıca satın alınmaz. Cari hesap, ürün, stok, fiyat, stok tahsisi, teklif ve sipariş kaydını sağlar. Uygulamalar bu çekirdeğin üzerinde çalışır.
+
+| Uygulama | Nasıl edinilir? | Fatura, muhasebe ve e-belge | Harici ERP ile |
+|---|---|---|---|
+| ERP | Standart seri veya özel paket | ERP edisyonunda | Harici ERP yerine ya da yanında kullanılır |
+| Destek Masası, CMS, Servis Yönetimi, C2C Pazaryeri | Tekil paket veya ERP serisinin içinde | Yalnız kendi işinin faturası, ortak faturalama yeteneğiyle | Kayıtlar Entegrasyon Merkezi üzerinden ortak modele bağlanır |
+| Orbit, B2B, E-Ticaret, POS, CRM, MRP, Lojistik, Pazarlama ve Sadakat | Ayrı ürün hakkı; gereken çekirdek yetenekleriyle gelir | Tam ERP değildir: ERP edisyonu ya da harici ERP bağlantısı gerekir | Sipariş, irsaliye ve stok, fatura ve e-belge, tahsilat için sahip sistem belge türü bazında seçilir |
+| WORK, HR, LMS, Meridian, Rebirth Otomasyon | Ayrı ürün hakkı | Ücretli eğitim ve faturalanabilir efor ERP’ye gider | Gerekirse ortak kayıtları entegrasyonla okur |
+| AI Identity, AI Mail, AI Contacts, AI Drive | Kurumsal kurulum olmadan bireysel olarak; kurumsal kullanım ayrıca | — | — |
+
+Hakkın kaynağı Lisans Merkezi’dir. [Yönetim Merkezi](../urunler/yonetim.md) düğümdeki tahsisi ve kişiye atamayı, [Store](../urunler/store.md) edinme ve talepleri gösterir.
 
 ## Destek hizmetini ayrıca seçin
 
@@ -44,8 +60,29 @@ Sözleşmenize ek kapasite aldığınızda hak defterine kaynağı belli bir har
 |---|---|
 | Ürün | Destek Masası’nı kullanabilmek için kurumun bu ürüne hakkı bulunur. |
 | Yetenek | Bir temsilci teklif bilgisine bakabilir. Fatura düzenlemek istediğinde ilgili yetenek ayrıca kontrol edilir. |
-| Kapasite | Adlandırılmış kullanıcı ve destek temsilcisi atanırken, şirket, şube, web sitesi, kasa veya portal hesabı eklenirken ilgili sınır değerlendirilir. Satış kanalı veya e-posta hesabı bağlamak ve depolamayı artırmak da kendi kapasitesini kullanır. [Aktif istihdam](#istihdam) HR’a özgü ayrı bir kapasite ölçüsüdür. |
-| Tüketim | Kredi kullanan bir yapay zekâ işlemi sırasında aylık yapay zekâ kredisi bakiyesi değerlendirilir. |
+| Kapasite | Kaynak atanırken veya eklenirken ilgili sınır değerlendirilir. Türleri [aşağıdaki tabloda](#kapasite). |
+| Tüketim | Kredi kullanan bir yapay zekâ işlemi sırasında aylık yapay zekâ kredisi bakiyesi değerlendirilir. Kural tabanlı işlemler ve model gerektirmeyen otomasyonlar kredi tüketmez. |
+
+<a id="kapasite"></a>
+
+### Kapasite türleri
+
+| Uygulama | Kapasite |
+|---|---|
+| Bütün uygulamalar | Adlandırılmış kullanıcı, şirket, şube, depolama |
+| Destek Masası | Destek temsilcisi |
+| CMS, E-Ticaret | Web sitesi |
+| POS | Kasa |
+| B2B | Portal hesabı |
+| Orbit | Satış ve yayın noktası |
+| AI Mail, İletişim Merkezi | E-posta hesabı |
+| HR | [Aktif istihdam](#istihdam) |
+| LMS | [Çalışan öğrenen, dış öğrenen](#ogrenen) |
+| C2C Pazaryeri | [Aktif satıcı](#aktif-satici) |
+| Servis Yönetimi | [Teknisyen, dış teknisyen](#teknisyen) |
+| Otomasyon ve yapay zekâ | [Etkin hizmet kimliği](#hizmet-kimligi), yapay zekâ kredisi |
+
+Tabloda sayı yoktur; sınırlar sözleşmede ve paket sürümünde belirlenir.
 
 <a id="istihdam"></a>
 
@@ -73,13 +110,21 @@ Koordinatör, içerik sahibi ve eğitici adlandırılmış kullanıcıdır. HR�
 
 [Servis Yönetimi](../urunler/servis-yonetimi.md#lisans) şirketin kendi ekibini **teknisyen kapasitesi**, yetkili servis ve alt servis ekiplerini **dış teknisyen kapasitesi** içinde sayar. İki kapasite ayrı izlenir. Planlamacı, servis müdürü ve depo sorumlusu adlandırılmış kullanıcıdır.
 
+<a id="hizmet-kimligi"></a>
+
+### Ajanlar ve hizmet kimlikleri
+
+Bir kişinin adına, onun oturumunda çalışan ajan ek kullanıcı koltuğu tüketmez; kişinin hakkı zaten vardır. Şirket adına zamanlanmış veya olayla çalışan [hizmet kimliği](../urunler/otomasyon.md) **etkin hizmet kimliği** kapasitesinden sayılır. Aynı kimliğin paralel çalışan kopyaları tek kimlik sayılır. Durdurulmuş kimlik ve gölge modunda deneyim biriktiren kimlik kapasite tüketmez; gölge modunda da model kullanımı kredi tüketir. Sayım şirket başınadır.
+
+Yapay zekâ kredisi model kullanımını ölçer. Bir kişinin aynı anda çok sayıda ajan çalıştırmasını kredi ve hız sınırı dengeler. Dış asistanların aboneliği müşteridedir. Müşterinin kendi yerel modelini kullandığı işlemlerin nasıl ölçüleceği sözleşmede belirlenir. Ajan başına koltuk, özerklik seviyesine göre ücret veya işlem hacminden pay yoktur.
+
 ## Davetle giriş ve onay
 
-KontrolSoft personeli, bayi çalışanları ve müşteri yetkilileri davetle katılır. İki adımlı doğrulama zorunludur. Birden çok göreviniz varsa hangi kurum ve rolle çalışacağınızı seçersiniz. Farklı görevlerin izinleri birleşmez.
+KontrolSoft personeli, Rebirth iş ortağı (bayi) çalışanları ve müşteri yetkilileri davetle katılır. İki adımlı doğrulama zorunludur. Birden çok göreviniz varsa hangi kurum ve rolle çalışacağınızı seçersiniz. Farklı görevlerin izinleri birleşmez.
 
-- **Bayi** yetkilendirildiği müşteri için talep açar. Tanımlı sınırlar içindeki talepleri kural onaylar. Sınırın dışındakileri KontrolSoft değerlendirir. Hak, talep onaylandığında doğar.
+- **Rebirth iş ortağı (bayi)** yetkilendirildiği müşteri için talep açar. Tanımlı sınırlar içindeki talepleri kural onaylar. Sınırın dışındakileri KontrolSoft değerlendirir. Hak, talep onaylandığında doğar.
 - **KontrolSoft lisans sorumlusu** değişikliğin mevcut kullanıma ve düğümlere etkisini yayımdan önce inceler. Büyük elle artışlar ve elle azaltmalar için başka bir yetkili [bağımsız onay](karar-ve-onay.md#teyit) verir. Hazırlayanın kendi işlemini teyit etmesi bu onayı karşılamaz. Dayanak değişirse önizleme ve gerekli onay yenilenir.
-- **Müşteri yetkilisi** kendi kurumunun sözleşmesini, haklarını ve düğüm tahsislerini rolü kapsamında izler. Ek hak için Store’a veya bayisine başvurur.
+- **Müşteri yetkilisi** kendi kurumunun sözleşmesini, haklarını ve düğüm tahsislerini rolü kapsamında izler. Ek hak için Store’a veya iş ortağına başvurur.
 - **Yapay zekâ ajanı** hak değişikliği taslağı hazırlayabilir. Onay veremez, hak hareketi oluşturamaz ve hak yayımlayamaz.
 
 [Kurum kartına dönün](merkez-paneli.md) · [Düğümde hakların nasıl uygulandığını inceleyin](lisans-denetimi.md)

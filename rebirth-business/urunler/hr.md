@@ -66,7 +66,7 @@ Kasiyer vardiyayı devrettikten sonra sayıma katılabilir. [POS](pos.md#vardiya
 
 ## Bu ay bordroya ne gidiyor, geçen aydan farkı ne?
 
-Bordro hazırlayan Mert, çalışan bazında çalışılan ve eksik günleri, eksik gün nedenini ve belgesini, fazla çalışmayı, ek ödemeleri ve kesintileri önceki dönemle karşılaştırır. Satış primini hesaplayan ERP veya CRM kaydını açabilir. Prim tutarını HR’da değiştiremez.
+Bordro hazırlayan Mert, çalışan bazında çalışılan ve eksik günleri, eksik gün nedenini ve belgesini, fazla çalışmayı, ek ödemeleri ve kesintileri önceki dönemle karşılaştırır. Satış primi Rebirth’te hesaplanmaz; tutar bordroya dış girdi olarak gelir ve kaynağıyla görünür. Prim tutarını HR’da değiştiremez.
 
 <img src="gorseller/hr-bordro.svg" width="800" alt="Aralık girdileri karşılaştırılıp mühürlendi. Hesap ülke paketinde veya dış bordro sisteminde yapılıyor. Sonradan gelen rapor ocak döneminde fark satırına dönüşüyor.">
 

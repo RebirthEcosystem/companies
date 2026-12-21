@@ -6,7 +6,7 @@ Antalya mağazasında müşteri dört ceviz sandalye seçiyor. Masanın istediğ
 
 <img src="gorseller/pos-kasa.svg" width="800" alt="Antalya mağazasında Kasa 02. M2 ceviz satırında dört sandalye için 10.000 TL ara toplam görünüyor. Dokunmatik ürünler ve barkod alanı aynı ekranda.">
 
-Rebirth POS, [ERP’nin ticari çekirdeği](erp.md) üzerinde çalışan mağaza uygulamasıdır. Kasiyer tek ekranda barkod okutur, sepeti düzenler, ödemeyi alır ve iadeyi özgün satışa bağlar. Mağaza müdürü vardiyaları, onay bekleyen işlemleri ve gün sonu farklarını aynı uygulamada izler.
+Rebirth POS, [Rebirth Ticari Çekirdek](erp.md) üzerinde çalışan mağaza uygulamasıdır. Kasiyer tek ekranda barkod okutur, sepeti düzenler, ödemeyi alır ve iadeyi özgün satışa bağlar. Mağaza müdürü vardiyaları, onay bekleyen işlemleri ve gün sonu farklarını aynı uygulamada izler.
 
 21 Aralık 2026 · [Rebirth Business](../README.md) · [Satış](#satis) · [Ödeme ve belge](#odeme) · [İade](#iade) · [Vardiya](#vardiya) · [Gün sonu](#gun-sonu) · [Bağlantı](#baglanti)
 
@@ -154,7 +154,7 @@ Evet. Kapalı ağdaki kasa kendi düğümüne erişiyorsa yerel kayıtlarla iade
 |---|---|---|---|
 | Satış, iade, vardiya ve gün sonu | Var | Var | Var |
 | Mali cihaz ve kart cihazı | Cihazın kendi kanalı | Cihazın kendi kanalı | Cihazın kendi kanalı |
-| Kanal siparişini mağazada iade | Sipariş ticari çekirdekteyse | Sipariş ticari çekirdekteyse | İçe alınmış siparişlerde |
+| Kanal siparişini mağazada iade | Sipariş Ticari Çekirdek’teyse | Sipariş Ticari Çekirdek’teyse | İçe alınmış siparişlerde |
 | Müşteriye e-belge e-postası | İletişim Merkezi | Yok | Yok |
 | Müdür için gün sonu özeti | İzinli model | Yerel model varsa | Yerel model varsa |
 

@@ -8,7 +8,7 @@ Mobilya A.Ş. satış ekibi bir otel için İngilizce teklif hazırlıyor. İste
 
 <img src="gorseller/hizmetler-haritasi.svg" width="760" alt="ERP iskonto kararını uygular. Otomasyon hizmeti onayı izler ve Bildirim Merkezi müdüre haber verir. Çıktı Merkezi ve Yerelleştirme teklifi hazırlar. Drive dosyayı saklar, İletişim Merkezi yetkili gönderimi yapar. Denetim bu adımları ilişkilendirir.">
 
-Ortak hizmetler [çekirdeğin](cekirdek.md) doğruladığı yetkileri uygular. İskonto sınırını ERP belirler. Destek Masası aynı onay altyapısını kendi kurallarıyla kullanabilir. Tekil Destek Masası paketi gereken ticari çekirdek yeteneklerini içerir.
+Ortak hizmetler [çekirdeğin](cekirdek.md) doğruladığı yetkileri uygular. İskonto sınırını ERP belirler. Destek Masası aynı onay altyapısını kendi kurallarıyla kullanabilir. Tekil Destek Masası paketi gereken Ticari Çekirdek yeteneklerini ve kendi hizmet faturasını içerir.
 
 ## Kim, hangi koşullarda işlem yapabilir?
 

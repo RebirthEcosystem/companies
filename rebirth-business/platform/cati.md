@@ -7,10 +7,10 @@
 | Bileşen | Görevi |
 |---|---|
 | [Rebirth Merkez Paneli](merkez-paneli.md) | KontrolSoft personeli ve yetkili iş ortakları müşteri portföyünü yönetir, sürüm sunar ve destek taleplerini izler. |
-| [KontrolSoft Lisans Sistemi](lisans-sistemi.md) | Lisans Merkezi’nde müşteri ve bayi taleplerini, sözleşmeleri, hak hareketlerini ve düğüm tahsislerini izlersiniz. |
+| [KontrolSoft Lisans Sistemi](lisans-sistemi.md) | Lisans Merkezi’nde müşteri ve Rebirth iş ortağı (bayi) taleplerini, sözleşmeleri, hak hareketlerini ve düğüm tahsislerini izlersiniz. |
 | [Rebirth Status](status.md) | Merkezi hizmetlerin durumunu, olay geçmişini ve planlı bakımları yayımlar. |
 
-Rebirth Hesabı, AI Mail ve AI Drive kendi ürün alanlarında kalır. Bir hizmetin durumunun Status’te yayımlanması o hizmeti Çatı’ya taşımaz.
+Rebirth Hesabı ile bireysel uygulamalar AI Identity, AI Mail, AI Contacts ve AI Drive Çatı’nın parçası değildir; kendi ürün alanlarında kalır. Bir hizmetin durumunun Status’te yayımlanması o hizmeti Çatı’ya taşımaz.
 
 ## Müşterinin düğümünde kim karar verir?
 
@@ -22,7 +22,7 @@ Rebirth Hesabı, AI Mail ve AI Drive kendi ürün alanlarında kalır. Bir hizme
 
 ## Ticari haklar ve dağıtım
 
-Müşteri, Rebirth’ü kullanan kurumdur. Bayi, yetkili olduğu kurum adına talep açabilir. Talep onaylandığında ticari hak doğar. Müşterinin kendi uygulamalarındaki verileri görme yetkisi bayiye geçmez.
+Müşteri, Rebirth’ü kullanan kurumdur. Rebirth iş ortağı (bayi), yetkili olduğu kurum adına talep açabilir. Talep onaylandığında ticari hak doğar. Müşterinin kendi uygulamalarındaki verileri görme yetkisi iş ortağına geçmez. İş uygulamalarındaki “bayi” müşterinin kendi bayisidir; [sözlükte](../sozluk.md) iki ayrı kavramdır.
 
 [Store](../urunler/store.md) üzerinden bir ürün veya paket seçersiniz. Sözleşme kullanım koşullarını belirler. Lisans Merkezi hakkı kaynağıyla birlikte deftere işler. Yetkili kişi hakkı düğümlere tahsis eder. Her düğüm kendi payını imzalı belgeyle alır.
 

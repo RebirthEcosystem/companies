@@ -35,4 +35,4 @@ Etki haritasında sayılar da erişim sınırına tabidir. Teknik yönetici olma
 | Kaldır | Uygulamayı ortamdan çıkarırsınız. Diğer ürünlerin hakları korunur. |
 | Verileri sil | Kapsamı, saklama kuralları ve yetkisi ayrıca kontrol edilen bir işlem başlatırsınız. |
 
-Paket daraldığında veya lisans sona erdiğinde kurumunuzun mevcut kayıtlarını yetkiniz kapsamında okuyabilir, dışa aktarabilir ve yedekleyebilirsiniz. Bir ERP edisyonundan vazgeçmeniz, diğer paketlerinizin kullandığı ortak ticari çekirdeği kaldırmaz.
+Paket daraldığında veya lisans sona erdiğinde kurumunuzun mevcut kayıtlarını yetkiniz kapsamında okuyabilir, dışa aktarabilir ve yedekleyebilirsiniz. Bir ERP edisyonundan vazgeçmeniz, diğer paketlerinizin kullandığı Ticari Çekirdek’i kaldırmaz.

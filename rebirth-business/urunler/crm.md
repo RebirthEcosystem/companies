@@ -28,7 +28,7 @@ Adayları ekip, bölge ve şirket kurallarına göre dağıtırsınız. Akdeniz 
 
 Fırsattan **ERP’de teklif hazırla** komutunu seçersiniz. Ticari ilişki başladığında cari hesap gerekiyorsa ERP, aday kuruluş üzerinden hesap açmayı önerir. Fiyatı ve riski ERP hesaplar. Yetkiniz kapsamındaki sonucu ve bağlı teklifi CRM’de görürsünüz.
 
-Rebirth CRM’in kendi fırsat panosu, hesap planı ve tahmin defteri vardır. Hangi paketle edinirseniz edinin, teklif hazırlama işlemi [ERP’nin ticari çekirdeğinde](erp.md#belge-akisi) yapılır. Bu hak fatura düzenleme yetkisi vermez. ERP’de cari karttan da fırsatlara ve görüşmelere dönebilirsiniz.
+Rebirth CRM’in kendi fırsat panosu, hesap planı ve tahmin defteri vardır. Hangi paketle edinirseniz edinin, teklif hazırlama işlemi [Ticari Çekirdek’te](erp.md#belge-akisi) yapılır. Bu hak fatura düzenleme yetkisi vermez. ERP’de cari karttan da fırsatlara ve görüşmelere dönebilirsiniz.
 
 <img src="gorseller/crm-kanit.svg" width="800" alt="F-204’te ilk temasın e-postası ve görüşme notu var. T-826’nın teslim kaydı eksik olduğu için Teklif verildi aşaması gerekçesiyle kanıtsız görünüyor.">
 

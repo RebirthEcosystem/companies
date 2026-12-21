@@ -123,7 +123,7 @@ Düğüm bekleyen istekleri kendisi çeker, gönderim koşullarını güncel kay
 
 ### Portalın diğer uygulamalarla ilişkisi
 
-Portal [Satış ve Yayın Noktaları](../platform/satis-ve-yayin-noktalari.md) içinde tek bir noktadır. B2B, ERP’nin ticari çekirdeği üzerinde çalışır. CMS veya [Orbit](orbit.md) gerektirmez. Orbit varsa ürün sunumunu zenginleştirir. Portal siparişi Orbit’e uğramadan doğrudan ERP’de oluşur.
+Portal [Satış ve Yayın Noktaları](../platform/satis-ve-yayin-noktalari.md) içinde tek bir noktadır. B2B, Rebirth Ticari Çekirdek üzerinde çalışır. CMS veya [Orbit](orbit.md) gerektirmez. Orbit varsa ürün sunumunu zenginleştirir. Portal siparişi Orbit’e uğramadan doğrudan ERP’de oluşur.
 
 - **Proje tescili.** Bayi bulduğu projeyi portaldan iletir. [CRM](crm.md) tescil kaydını ve çakışma kararını tutar. Bayi diğer başvuru sahibinin adını veya teklif tutarını göremez.
 - **Destek ve eğitim.** Talep ve arızalar [Destek Masası](destek-masasi.md) üzerinden izlenir. Bayi kendisine açılan eğitime [LMS](lms.md) bağlantısıyla geçer. Eğitimi dijital teslimli bir hizmet olarak portalda satabilirsiniz. ERP siparişi kesinleşince [LMS](lms.md#akademi) erişimi açar. İadede erişim politikaya göre kapanabilir. Verilmiş belgenin iptali ayrı karardır.

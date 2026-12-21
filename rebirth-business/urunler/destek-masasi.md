@@ -58,7 +58,7 @@ Bayi fotoğrafı e-postayla gönderdiğinde ilgili görüşmeyi ve açık arıza
 
 Destek Masası’nı [tekil paketle](../platform/lisans-sistemi.md) edinebilirsiniz. Rebirth ortamında gereken ticari işlemler pakete dahildir. Ayrıca Oxygen almanız gerekmez.
 
-Talebi açan kişinin kim olduğu [Kişi ve Kuruluş Hizmeti’nde](../platform/kisi-ve-kurulus.md) izlenir. Talep açmak cari hesap oluşturmaz. Ticari ilişki doğduğunda muhatap [ERP’nin](erp.md) ortak cari hesabına bağlanır. Temsilci yetkisi dahilindeki siparişleri, faturaları ve ödemeleri talebin yanında görür. Harici ERP kayıtları da entegrasyon üzerinden aynı ticari çekirdeğe gelir.
+Talebi açan kişinin kim olduğu [Kişi ve Kuruluş Hizmeti’nde](../platform/kisi-ve-kurulus.md) izlenir. Talep açmak cari hesap oluşturmaz. Ticari ilişki doğduğunda muhatap [ERP’nin](erp.md) ortak cari hesabına bağlanır. Temsilci yetkisi dahilindeki siparişleri, faturaları ve ödemeleri talebin yanında görür. Harici ERP kayıtları da entegrasyon üzerinden aynı Ticari Çekirdek’e gelir. Müşterinin yazdığı ödeme sözünü [cari karta](erp.md#08--bayi-ödeme-yaptığını-söylüyor-para-geldi-mi) aday olarak önerirsiniz.
 
 <img src="gorseller/destek-temsilci.svg" width="720" alt="M2 sandalye talebinde sipariş ve ödeme bilgileri, bilgi bankası makalesi ve temsilcinin incelemesini bekleyen yapay zekâ taslağı.">
 

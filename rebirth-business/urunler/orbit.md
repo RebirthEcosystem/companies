@@ -25,7 +25,7 @@ Satırlarda ürünler, sütunlarda tek tek satış ve yayın noktaları yer alı
 
 [Satış ve Yayın Noktaları](../platform/satis-ve-yayin-noktalari.md) ürünle nokta arasındaki atamayı bir kez tutar. ERP Ürün Kartı’ndaki [Yayına Hazırlık](erp.md#noktalar) ve Orbit’teki **Yayın Matrisi** aynı kaydı düzenler. Bir ekranda seçtiğiniz ürünü diğerinde yeniden seçmezsiniz.
 
-Ürün hangi kaynaktan gelirse gelsin, ERP’nin ticari çekirdeği ürün ve nokta için tek bir hazırlık sonucu hesaplar. Orbit bu sonucu gösterir.
+Ürün hangi kaynaktan gelirse gelsin, Ticari Çekirdek ürün ve nokta için tek bir hazırlık sonucu hesaplar. Orbit bu sonucu gösterir.
 
 ## Aynı ürünün her noktadaki sunumu
 
@@ -41,7 +41,7 @@ Satırlarda ürünler, sütunlarda tek tek satış ve yayın noktaları yer alı
 
 ## Satışa kaç adet açılsın?
 
-Orbit fiziksel stok, rezervasyon ve stok hareketlerini Rebirth ERP’nin ticari çekirdeğinden alır. Orbit, kullanılabilir miktarın ne kadarını hangi noktada satışa sunacağınızı belirler. Sabit adet veya oran kullanabilir, güncel rezervasyon bilgisi sağlayan bir kaynakla ortak havuzdan çalışabilirsiniz.
+Orbit fiziksel stok, rezervasyon ve stok hareketlerini Rebirth Ticari Çekirdek’ten alır. Stok tahsisi ve rezervasyon Ticari Çekirdek’in yeteneğidir; Orbit bu tahsisin çok noktalı yönetim ekranıdır. Kullanılabilir miktarın ne kadarının hangi noktada satışa sunulacağını Orbit’ten belirler, eşitlemeyi buradan izlersiniz. Orbit olmadan da noktalara temel tahsis yapılır. Sabit adet veya oran kullanabilir, güncel rezervasyon bilgisi sağlayan bir kaynakla ortak havuzdan çalışabilirsiniz.
 
 <img src="gorseller/orbit-stok.svg" width="800" alt="100 sandalyenin 20’si mağazaya, 50’si pazaryeri A’ya, 15’i siteye ve 10’u bayilere ayrıldı. 5 adet yayın dışında.">
 
@@ -51,7 +51,7 @@ M2 için kategori eşlemesi tamamlandıktan sonra bu dağılımı uygularsınız
 
 Pazaryerinin anlaşmalı kargo etiketini Orbit’in pazaryeri bağlantısından alırsınız. [Rebirth Lojistik](lojistik.md) aynı gönderide kullanılan anlaşmayı, koli hareketlerini ve teslim kanıtlarını gösterir. Pazaryerine sipariş bildirimini Orbit üzerinden iletirsiniz.
 
-Pazaryeri mağazasından gelen sipariş önce Rebirth ERP’nin ticari çekirdeğinde ilgili şirket adına kaydedilir. Harici ERP kullanıyorsanız [Entegrasyon Merkezi](entegrasyon.md) siparişi yetkilendirdiğiniz bağlantı üzerinden o sisteme aktarır. Siparişin geldiği mağazayı, aktarım durumunu ve kargoya verilen satırları tek ekranda izlersiniz. Aynı mağazadan aynı sipariş tekrar geldiğinde Orbit mevcut kaydı bulur. Sonucu belirsiz bir aktarımı tekrarlamadan önce hedefteki durumu kontrol eder.
+Pazaryeri mağazasından gelen sipariş önce Rebirth Ticari Çekirdek’te ilgili şirket adına kaydedilir. Harici ERP kullanıyorsanız [Entegrasyon Merkezi](entegrasyon.md) siparişi yetkilendirdiğiniz bağlantı üzerinden o sisteme aktarır. Siparişin geldiği mağazayı, aktarım durumunu ve kargoya verilen satırları tek ekranda izlersiniz. Aynı mağazadan aynı sipariş tekrar geldiğinde Orbit mevcut kaydı bulur. Sonucu belirsiz bir aktarımı tekrarlamadan önce hedefteki durumu kontrol eder.
 
 Örneğin dört sandalyeden üçünü teslim ettiniz. Müşteri birini iade etti, henüz göndermediğiniz dördüncüyü iptal etti. Orbit iki işlemi ilgili sipariş satırlarıyla ilişkilendirir. Geri gelen ürünün stok kabulünü ve para iadesini kendi kaynaklarından ayrı ayrı izlersiniz.
 
@@ -73,9 +73,9 @@ Perakende fiyatı yetkiniz kapsamında görebildiğiniz bayi fiyatının altına
 
 ## Mevcut ERP’nizle çalışma
 
-Orbit, Rebirth ortamında ürün, fiyat ve stok bilgilerini ERP’nin ticari çekirdeğinden alır. [Entegrasyon Merkezi](entegrasyon.md) ve Veri Entegrasyon Stüdyosu dış verileri Rebirth modeline eşler. Hangi kaynağın hangi alanda esas alınacağını belirlersiniz. Örneğin fiyatı harici ERP belirliyorsa Orbit o fiyatı ezmez. Çelişen değerler incelemeye ayrılır.
+Orbit, Rebirth ortamında ürün, fiyat ve stok bilgilerini Ticari Çekirdek’ten alır. [Entegrasyon Merkezi](entegrasyon.md) ve Veri Entegrasyon Stüdyosu dış verileri Rebirth modeline eşler. Hangi kaynağın hangi alanda esas alınacağını belirlersiniz. Örneğin fiyatı harici ERP belirliyorsa Orbit o fiyatı ezmez. Çelişen değerler incelemeye ayrılır.
 
-| Veri kaynağı | Bilgi Rebirth ERP’nin ticari çekirdeğine nasıl gelir? |
+| Veri kaynağı | Bilgi Rebirth Ticari Çekirdek’e nasıl gelir? |
 |---|---|
 | Rebirth ERP | Ürün kartını ve satış noktası atamalarını ortak kayıtlarda yönetirsiniz. Orbit aynı kayıtları kullanır. |
 | Harici ERP | Entegrasyon Merkezi, yetkili bağlantı üzerinden belirlediğiniz alanları eşitler. Canlı stok ve rezervasyon kapsamı bağlantının sunduğu verilere bağlıdır. |

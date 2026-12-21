@@ -44,15 +44,15 @@ Bayi “Ödemeyi teslimattan sonra yapacağım” yazdı. [AI Mail](urunler/ai-m
 
 ## Uygulamaların birbirine bağı
 
-**Kurumsal Rebirth ortamı olmadan** [AI Identity](urunler/ai-identity.md), [AI Mail](urunler/ai-mail.md) ve [AI Contacts](urunler/ai-contacts.md) ile başlayabilirsiniz. [AI Drive](urunler/ai-drive.md) ekosistemin dosya uygulamasıdır. Diğer uygulamalar ortak Rebirth ortamında çalışır.
+**Kurumsal Rebirth ortamı olmadan** [AI Identity](urunler/ai-identity.md), [AI Mail](urunler/ai-mail.md), [AI Contacts](urunler/ai-contacts.md) ve [AI Drive](urunler/ai-drive.md) ile başlayabilirsiniz. AI Drive’daki kişisel alanınız bulut kotasıyla sınırlıdır, ekip kitaplıkları kurumsal ortamda açılır. Diğer uygulamalar ortak Rebirth ortamında çalışır.
 
-**Her kurumsal kurulumda** sistem çekirdeği kimliği, şirketi ve yetkiyi doğrular. ERP’nin ticari çekirdeği cari hesap, ürün, stok ve fiyat için ortak kayıtları ve iş kurallarını sağlar. Edisyonlar ve ürün paketleri kullanabileceğiniz işlemleri belirler. Bir paketi ayrı edinebilir, ilgili uygulamayı kendi ekranından açabilirsiniz.
+**Her kurumsal kurulumda** sistem çekirdeği kimliği, şirketi ve yetkiyi doğrular. **Rebirth Ticari Çekirdek** cari hesap, ürün, stok, fiyat, stok tahsisi, teklif ve sipariş için ortak kayıtları ve iş kurallarını sağlar. Ticari Çekirdek ayrı satın alınan bir ürün değildir; ERP edisyonları ve iş uygulamaları onun üzerinde çalışır. Edisyonlar ve ürün paketleri kullanabileceğiniz işlemleri belirler. Bir paketi ayrı edinebilir, ilgili uygulamayı kendi ekranından açabilirsiniz.
 
-- [Destek Masası](urunler/destek-masasi.md), [CMS](urunler/cms.md), [Servis Yönetimi](urunler/servis-yonetimi.md) ve [C2C Pazaryeri](urunler/c2c.md) ihtiyaç duydukları çekirdek yetenekleriyle tekil paket olarak edinilebilir. Ayrıca ERP edisyonu satın almak gerekmez.
+- [Destek Masası](urunler/destek-masasi.md), [CMS](urunler/cms.md), [Servis Yönetimi](urunler/servis-yonetimi.md) ve [C2C Pazaryeri](urunler/c2c.md) ihtiyaç duydukları çekirdek yetenekleriyle tekil paket olarak edinilebilir. Her biri yalnız kendi işinin faturasını ortak faturalama yeteneğiyle keser. Ayrıca ERP edisyonu satın almak gerekmez.
 - [Orbit](urunler/orbit.md), [Meridian](urunler/meridian.md), [WORK](urunler/work.md), [CRM](urunler/crm.md), [HR](urunler/hr.md) ve [LMS](urunler/lms.md) kendi işlerine odaklanır ve yetkileri ölçüsünde ortak kayıtları kullanır.
-- [MRP / Üretim](urunler/mrp.md), [POS](urunler/pos.md), [B2B](urunler/b2b.md), [B2C / E-Ticaret](urunler/e-ticaret.md), [C2C Pazaryeri](urunler/c2c.md), [Lojistik](urunler/lojistik.md), [Servis Yönetimi](urunler/servis-yonetimi.md) ve [Pazarlama ve Sadakat](urunler/pazarlama-sadakat.md) aynı ticari temel üzerinde çalışır.
+- [MRP / Üretim](urunler/mrp.md), [POS](urunler/pos.md), [B2B](urunler/b2b.md), [B2C / E-Ticaret](urunler/e-ticaret.md), [Lojistik](urunler/lojistik.md) ve [Pazarlama ve Sadakat](urunler/pazarlama-sadakat.md) Ticari Çekirdek üzerinde çalışır ve gereken çekirdek yetenekleriyle edinilir. Tam ERP değildir: genel satış faturası, muhasebe ve e-belge için ERP edisyonu ya da harici ERP bağlantısı gerekir. [Edinim yolları tablosu](platform/lisans-sistemi.md#edinim)
 
-Mevcut ERP’nizi kullanmaya devam edebilirsiniz. [Entegrasyon Merkezi](urunler/entegrasyon.md) üzerinden gelen ticari veriler Rebirth modeline eşlenir. Örneğin fiyatın kaynağı harici ERP ise Orbit bu fiyatı Rebirth’ün ticari çekirdeğinden alır. Kaynaklar çelişirse yetkili kişi farkı inceler.
+Mevcut ERP’nizi kullanmaya devam edebilirsiniz. [Entegrasyon Merkezi](urunler/entegrasyon.md) üzerinden gelen ticari veriler Rebirth modeline eşlenir. Örneğin fiyatın kaynağı harici ERP ise Orbit bu fiyatı Rebirth Ticari Çekirdek’ten alır. Kaynaklar çelişirse yetkili kişi farkı inceler. Varsayılan olarak sipariş ve satış noktası kaydı Rebirth’te, fatura, e-belge ve stok düşümü harici ERP’de tutulur. Bağlantıyı kurarken sipariş, irsaliye ve stok, fatura ve e-belge, tahsilat için sahip sistemi belge türü bazında seçebilirsiniz. Seçim yapılmadan nokta satışa açılmaz. Sonradan yapılan değişiklik devam eden kayıtları geriye dönük etkilemez.
 
 ## Rebirth nasıl çalışır?
 

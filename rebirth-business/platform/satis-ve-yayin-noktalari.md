@@ -30,7 +30,7 @@ SMS veya e-posta [iletişim kanalıdır](../urunler/iletisim.md). Mağazaya gele
 
 ## Bir atama, iki ekran
 
-M2 sandalyeyi pazaryerindeki A mağazasına atar, B mağazasını kapsam dışında bırakırsınız. [ERP](../urunler/erp.md) Ürün Kartı’nda **Yayına Hazırlık** ile yaptığınız seçim [Rebirth Orbit](../urunler/orbit.md) **Yayın Matrisi**’nde de görünür. İki ekran aynı ürün–nokta kaydını düzenler. Dışarıdan alınan ürünler dahil, hazırlığı ERP’nin ticari çekirdeği hesaplar. Her ürün–nokta eşleşmesinin tek bir hazırlık sonucu vardır. Atama tek başına ürünü yayımlamaz.
+M2 sandalyeyi pazaryerindeki A mağazasına atar, B mağazasını kapsam dışında bırakırsınız. [ERP](../urunler/erp.md) Ürün Kartı’nda **Yayına Hazırlık** ile yaptığınız seçim [Rebirth Orbit](../urunler/orbit.md) **Yayın Matrisi**’nde de görünür. İki ekran aynı ürün–nokta kaydını düzenler. Dışarıdan alınan ürünler dahil, hazırlığı Ticari Çekirdek hesaplar. Her ürün–nokta eşleşmesinin tek bir hazırlık sonucu vardır. Atama tek başına ürünü yayımlamaz.
 
 [Rebirth CMS’te ortak ürün kartından](../urunler/cms.md#vitrin) siteyi seçtiğinizde CMS aynı ortak kayda atamayı yazar ve site için gerekli alanları kontrol eder. Ürünü ana sayfadaki bir seçkiye eklemek ikinci bir atama oluşturmaz.
 

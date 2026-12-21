@@ -118,7 +118,7 @@ Yazışmada banka hesabı, dış ödeme bağlantısı veya kapıda ödeme teklif
 
 ## Kimler lisans kapasitesinden sayılır?
 
-Pazaryeri tekil paketine gerekli ticari çekirdek yetenekleri dahildir. Ayrı bir ERP edisyonu satın almanız gerekmez.
+Pazaryeri tekil paketine gerekli Ticari Çekirdek yetenekleri dahildir. Ayrı bir ERP edisyonu satın almanız gerekmez.
 
 | Kim? | Nasıl sayılır? |
 |---|---|
