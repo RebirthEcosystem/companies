@@ -54,6 +54,7 @@ Bu turda Atlas’ı karşılaştırma için oku. **Companies için verilen düze
 - **[Drive Hizmeti](platform/drive-hizmeti.md) ve AI Drive.** Kayda bağlama, sürüm, saklama, imha, tarama ve belge kesinleştirme ayrıca ürün lisansı gerektirmeyen Drive Hizmeti’ndedir. Kâhya, soy ağacı, zaman çizgisi ve Talep Odası AI Drive’ındır. Yalın “Drive” yazma.
 - **Kısıtlı profil ve veri yeri.** Kısıtlı profilin tek listesi ve “Hangi veri nerede durur?” tablosu [README](README.md#veri-yeri)’dedir. Ürün tablolarını ona bağla; “profil ve kurum izin veriyorsa” gibi açık uçlu kalıp kullanma.
 - **[Kısa tanıtım](kisa-tanitim.md).** Depolara erişimi olmayan okuyucu ve yapay zekâ için tek sayfalık dış sürümdür. Bağlantı içermez, tek başına okunur, geliştirme durumu yazmaz. Bir ürün kararı değiştiğinde bu sayfa da aynı gün güncellenir.
+- **[Farklı sektörlerde Rebirth](sektorler.md).** Mobilya A.Ş. dışındaki sektör örnekleri yalnız bu sayfadadır; şirketleri önce örnek veri kartına girer. Ürün sayfalarına başka sektör şirketi taşıma.
 - **Arşiv.** [`arsiv/`](arsiv/README.md) güncel kaynak değildir. Oradaki PDF ve görsellere yeni sayfadan bağlantı verme.
 - **Ürünün özü.** Bir uygulamanın en iyi örneği bile bütün kapsamını tarif etmeyebilir. Örneğin destek talebini yönlendirmek Otomasyon’un kullanım alanlarından biridir. Talebin hizmet süresini ve çözümünü Destek Masası yönetir.
 

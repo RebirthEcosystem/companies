@@ -1,7 +1,7 @@
 # Rebirth Business
 
 **[Kısa tanıtım](kisa-tanitim.md) · 21 Aralık 2026**  
-[Kurumsal kimlik](kurumsal-kimlik/README.md) · [Pazarlama](pazarlama/README.md) · [Fikirden brief’e](rehber.md) · [Şirketler](../README.md) · [Katalog çalışma rehberi](readme_for_agents.md) · [Sözlük](sozluk.md) · [Örnek veri](ornek-veri.md)
+[Kurumsal kimlik](kurumsal-kimlik/README.md) · [Pazarlama](pazarlama/README.md) · [Fikirden brief’e](rehber.md) · [Şirketler](../README.md) · [Katalog çalışma rehberi](readme_for_agents.md) · [Sözlük](sozluk.md) · [Örnek veri](ornek-veri.md) · [Farklı sektörlerde Rebirth](sektorler.md)
 
 Rebirth, bireylerin ve işletmelerin dijital yaşamlarını, iletişimlerini ve ticari faaliyetlerini ortak bir platformda buluşturan, yapay zekâyla birlikte çalışmak üzere tasarlanmış modüler bir yazılım ekosistemidir. Görmek işlem yetkisi vermez; ajan kendi önerisini onaylayamaz; her işlem tek bir şirket adına ve onu yapanın güncel yetkisiyle yürür.
 

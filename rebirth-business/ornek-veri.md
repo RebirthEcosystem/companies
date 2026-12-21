@@ -23,6 +23,18 @@
 | Deniz Otelcilik | Otel müşterisi; restoran, lobi ve teras projeleri | CRM, Karar ve Onay, Tezgâh, WORK |
 | Murat İnşaat | Ödeme sözü veren müşteri | AI Mail, ERP, Otomasyon |
 
+## Farklı sektörler
+
+[Farklı sektörlerde Rebirth](sektorler.md) sayfasındaki şirketler. Ürün sayfalarında kullanılmaz; ürün sayfalarının örneği Mobilya A.Ş.’dir.
+
+| Ad | Sektör | Kayıtlar |
+|---|---|---|
+| Kuzey Güç Enerji A.Ş. | Jeneratör ve elektrikli araç şarj ünitesi üreticisi (CMS sayfasındaki Kuzey Güç markası) | ŞU-22 şarj ünitesi, #5120 arıza talebi, SE-512 servis iş emri |
+| Volt Kurulum | Kuzey Güç’ün kurulumcu bayisi ve yetkili servisi | 12 ünitelik B2B siparişi |
+| Bereket Gıda Dağıtım A.Ş. | Gıda toptan ve 14 mağazalı perakende; İzmir ve Bursa depoları | 400 kolilik restoran zinciri siparişi (250 + 150) |
+| Liman Dış Ticaret A.Ş. | İthalat ve çok kanallı e-ticaret, harici ERP kullanıyor | 600 blender: 200 site, 300 pazaryeri, 100 yedek |
+| Doruk Mühendislik ve Taahhüt A.Ş. | Mekanik ve elektrik taahhüt | Üç WORK projesi, bir finansal proje; ST-3104 ve SA-3104 (18 klima santrali) |
+
 ## Ana kadro
 
 Ana kadro bütün sayfalarda aynı rolde kalır. Başka sayfalarda geçen kişiler (kasiyer, usta, bayi çalışanı) o sayfaya özgüdür ve ana kadroyla aynı adı taşımaz.
