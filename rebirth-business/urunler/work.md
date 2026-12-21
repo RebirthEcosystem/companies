@@ -40,7 +40,7 @@ WORK kaynak kaydın kimliğine, gerektiğinde belirli bir sürümüne bağlanır
 
 Mobilya A.Ş. 500 sandalye ithal etmeyi değerlendiriyor. Önceki modelde menteşe kırıldığı için ekip önce numuneyi test etmeye, olumlu sonuç alırsa 50 adetle denemeye karar veriyor.
 
-<img src="gorseller/work-plan.svg" width="800" alt="Meridian kararına bağlı WORK planı numune testiyle başlıyor. Test olumluysa ERP’de 50 adetlik deneme siparişi açılıyor. 90 gün sonra satışlar ve iadeler değerlendiriliyor.">
+<img src="gorseller/work-plan.svg" width="800" alt="Meridian kararına bağlı WORK planı numune testiyle başlıyor. Test olumluysa 50 adetlik deneme siparişi açılıyor. 90 gün sonra satışlar ve iadeler değerlendiriliyor.">
 
 **WORK planına aktar** dediğinizde adımlara sorumlu, tarih ve tamamlanma koşulu verirsiniz. Deneme siparişini [ERP’de](erp.md) yetkili kişi açar. WORK ilgili siparişin durumunu izler. Meridian kararı revize edilirse planın hangi sürüme dayandığını ve hangi adımları yeniden değerlendirmeniz gerektiğini görürsünüz.
 

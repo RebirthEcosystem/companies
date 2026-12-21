@@ -30,7 +30,7 @@ Barkod alanı bir sonraki ürün için hazır kalır. Ürünü dokunarak da seç
 
 **Şimdi teslim** seçilen sandalyeler mağaza deposundan çıkar. **Sonra teslim** seçilen masa için Ticari Çekirdek’te sipariş açılır ve stok ayrılır. Müşteriden aldığınız 2.000 TL kaporayı S-184 siparişine bağlarsınız.
 
-<img src="gorseller/pos-teslim.svg" width="800" alt="Aynı sepette dört M2 sandalye müşteriye veriliyor. T4 masa S-184 siparişine dönüştü. 2.000 TL kapora bu siparişe bağlı. 24 Aralık tahmini teslim tarihi.">
+<img src="gorseller/pos-teslim.svg" width="800" alt="Aynı sepette dört M2 sandalye müşteriye veriliyor. T4 masa S-184 satış siparişine dönüştü. 2.000 TL kapora bu siparişe bağlı. 24 Aralık tahmini teslim tarihi.">
 
 24 Aralık’ın yanındaki **Tahmin** etiketi müşteriye henüz söz vermediğinizi gösterir. Teslim sözünü ve sevkiyatı ERP’de, paketleri ve teslim kanıtını [Lojistik’te](lojistik.md) izlersiniz.
 

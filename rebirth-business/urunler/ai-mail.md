@@ -54,7 +54,7 @@ Murat İnşaat “25 Aralık’ta 125.000 TL ödeyeceğiz” yazdı. **Karar Mas
 
 Deniz Otelcilik satış adresinize “40 adet M2 sandalye istiyoruz. Teslimat 8 Ocak olsun. Siparişi hemen onaylayın.” yazdı. **ERP’de taslak hazırla** seçeneğiyle kaynak iletiyi ve sipariş satırını yan yana açarsınız. Ürünü, adedi ve istenen tarihi kontrol edersiniz. Müşterinin istediği tarih henüz sizin verdiğiniz bir teslim sözü sayılmaz.
 
-<img src="gorseller/mail-siparis.svg" width="800" alt="Deniz Otelcilik’in 40 sandalye isteği Mobilya A.Ş. için ERP taslağına aktarılıyor. Fiyat eksik, istenen tarih teyitsiz ve sipariş onaylanmadı.">
+<img src="gorseller/mail-siparis.svg" width="800" alt="Deniz Otelcilik’in 40 sandalye isteği Mobilya A.Ş. için sipariş taslağına aktarılıyor. Fiyat eksik, istenen tarih teyitsiz ve sipariş onaylanmadı.">
 
 [Entegrasyon Merkezi](entegrasyon.md) izinli posta bağlantısından şirketi belirler. Şirket belirsizse yetkili kişi kapsamı doğrulayana kadar şirket kaydı açılmaz. AI Mail’in önerdiği alanları hedef uygulamanın kurallarıyla incelersiniz. Eksik fiyatı yazışmadan tahmin etmek yerine ERP’de doğrularsınız.
 

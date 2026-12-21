@@ -40,7 +40,7 @@ Kendi taşıyıcı anlaşmanızla çıkan kolilerle pazaryeri anlaşmasını kul
 
 ### Mağazada satılıp depodan çıkan ürünler
 
-[POS sepetinde](pos.md#satis) sandalyeleri mağazada teslim edip masa için **Sonra teslim** seçtiğinizde masa ERP’de sipariş olur. Depo bu siparişi sevk ettiğinde masanın taşıma ve teslim kayıtlarını Lojistik’te izlersiniz.
+[POS sepetinde](pos.md#satis) sandalyeleri mağazada teslim edip masa için **Sonra teslim** seçtiğinizde masa Ticari Çekirdek’te sipariş olur. Depo bu siparişi sevk ettiğinde masanın taşıma ve teslim kayıtlarını Lojistik’te izlersiniz.
 
 <a id="teslimat"></a>
 
@@ -139,7 +139,7 @@ Koli ve sefer kayıtlarını yerel ağda yönetebilir, saha kayıtlarını içer
 
 ERP’de tek taşıyıcıdan etiket ve takip numarası alabilirsiniz. [Store](store.md) üzerinden edindiğiniz bağlantıyı ilgili şirket için yetkilendirirsiniz. Taşıyıcı karşılaştırmasını, koli takibini, seferleri, iade taşımasını, maliyeti ve mutabakatı Lojistik’te yönetirsiniz.
 
-[Orbit](orbit.md) üzerinden gelen pazaryeri siparişleri ve [E-Ticaret](e-ticaret.md) siparişleri önce Rebirth Ticari Çekirdek’e kaydedilir. [B2B portalında](b2b.md#sevk) sipariş doğrudan ERP’de oluşur. Bayi, parçalı sevklerde her gönderinin koli hareketlerini portalda ayrı ayrı izler. Harici ERP’nizden gelen bilgiler de Entegrasyon Merkezi üzerinden bu kayıtlara bağlanır. Lojistik yeni cari veya adres kartı açmaz. Çıkış anında kaynak belgeden aldığı adresi korur. Bayi taşınsa bile önceki gönderinin adresi değişmez.
+[Orbit](orbit.md) üzerinden gelen pazaryeri siparişleri ve [E-Ticaret](e-ticaret.md) siparişleri önce Rebirth Ticari Çekirdek’e kaydedilir. [B2B portalında](b2b.md#sevk) sipariş doğrudan Ticari Çekirdek’te oluşur. Bayi, parçalı sevklerde her gönderinin koli hareketlerini portalda ayrı ayrı izler. Harici ERP’nizden gelen bilgiler de Entegrasyon Merkezi üzerinden bu kayıtlara bağlanır. Lojistik yeni cari veya adres kartı açmaz. Çıkış anında kaynak belgeden aldığı adresi korur. Bayi taşınsa bile önceki gönderinin adresi değişmez.
 
 
 <a id="edinim"></a>

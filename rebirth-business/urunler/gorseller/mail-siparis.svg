@@ -26,5 +26,5 @@
 <text x="418" y="289" font-size="16" font-weight="400" fill="#bbc5d0" text-anchor="start">Birim fiyat</text>
 <text x="755" y="289" font-size="17" font-weight="700" fill="#ffcd82" text-anchor="end">Kontrol gerekli</text>
 <path d="M25 336 L774 336" stroke="#39434f" stroke-width="2"/>
-<text x="26" y="372" font-size="16" font-weight="400" fill="#bbc5d0" text-anchor="start">Teslim tarihi teyit edilmedi. Siparişi yalnızca ERP’de yetkili kişi kesinleştirebilir.</text>
+<text x="26" y="372" font-size="16" font-weight="400" fill="#bbc5d0" text-anchor="start">Teslim tarihi teyit edilmedi. Siparişi yalnızca yetkili kişi kesinleştirebilir.</text>
 </svg>
