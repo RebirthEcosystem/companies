@@ -118,9 +118,9 @@ Dönemsel faturayı ERP düzenler. Kapsama dahil bakım için ikinci bir bedel o
 
 ## İnşaat A.Ş.’nin işine Mobilya ekibinden kim gitti?
 
-<img src="gorseller/servis-sirket.svg" width="800" alt="Mobilya A.Ş. teknisyeni Ece, İnşaat A.Ş.’nin şantiyesine atanıyor. İş emri İnşaat A.Ş.’de kalıyor. İç hizmet bedeli adayı ERP’ye gidiyor.">
+<img src="gorseller/servis-sirket.svg" width="800" alt="Mobilya A.Ş. teknisyeni Emre, İnşaat A.Ş.’nin şantiyesine atanıyor. İş emri İnşaat A.Ş.’de kalıyor. İç hizmet bedeli adayı ERP’ye gidiyor.">
 
-Ece Döşemealtı şantiyesine gittiğinde iş emri hizmeti alan İnşaat A.Ş.’de kalır. Telefonda yalnız işin adresi, arıza ve izinli cihaz geçmişi açılır. Aynı araçta iki şirketin parçaları olsa da yalnız İnşaat A.Ş.’ye ait parçalar kullanılabilir görünür. İç hizmet bedeli adayı ERP’de şirketler arası eşleşmeye gider. Grup raporunda iç hizmet ve dış gelir ayrı gösterilir.
+Emre Döşemealtı şantiyesine gittiğinde iş emri hizmeti alan İnşaat A.Ş.’de kalır. Telefonda yalnız işin adresi, arıza ve izinli cihaz geçmişi açılır. Aynı araçta iki şirketin parçaları olsa da yalnız İnşaat A.Ş.’ye ait parçalar kullanılabilir görünür. İç hizmet bedeli adayı ERP’de şirketler arası eşleşmeye gider. Grup raporunda iç hizmet ve dış gelir ayrı gösterilir.
 
 ### Yetkili servislerim ve bayim neyi görür?
 

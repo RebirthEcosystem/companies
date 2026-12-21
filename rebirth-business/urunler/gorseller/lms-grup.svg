@@ -5,7 +5,7 @@
 <text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Yetkili grup görünümü</text>
 <text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Aynı ders, iki ayrı tamamlama kaydı</text>
 <rect x="195" y="112" width="490" height="56" fill="#392e47" rx="10" stroke="none"/>
-<text x="440" y="147" font-size="18" font-weight="700" fill="#d0afff" text-anchor="middle">KVKK farkındalık   ·   Paylaşılan ders</text>
+<text x="440" y="147" font-size="18" font-weight="700" fill="#d0afff" text-anchor="middle">Kişisel veri farkındalığı   ·   Paylaşılan ders</text>
 <path d="M440 168V193H209V219M440 193H671V219" fill="none" stroke="#d0afff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
 <rect x="26" y="219" width="366" height="104" fill="#252830" rx="10" stroke="none"/>
 <text x="45" y="256" font-size="19" font-weight="700" fill="#7fe3c3" text-anchor="start">Mobilya A.Ş.</text>

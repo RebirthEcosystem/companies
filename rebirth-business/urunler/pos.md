@@ -16,7 +16,7 @@ Rebirth POS, [Rebirth Ticari Çekirdek](erp.md) üzerinde çalışan mağaza uyg
 
 ## Sabah · Kasa 02 açılıyor
 
-Ece [kendi hesabıyla](login.md) giriş yapıyor. Antalya mağazasını, terminali ve vardiyayı kontrol edip açılış nakdini onaylıyor. Aynı terminali gün içinde başka kasiyerler de kullanabilir. Her biri kendi hesabıyla çalışır. Ortak kasa şifresi kullanılmaz. Vardiya kasanın kimde olduğunu gösterir. Kasayı devreden çalışan sayıma devam edebilir. Kasa kapanışı [HR puantajına](hr.md#puantaj) mesai bitiş saati olarak yazılmaz.
+Zeynep [kendi hesabıyla](login.md) giriş yapıyor. Antalya mağazasını, terminali ve vardiyayı kontrol edip açılış nakdini onaylıyor. Aynı terminali gün içinde başka kasiyerler de kullanabilir. Her biri kendi hesabıyla çalışır. Ortak kasa şifresi kullanılmaz. Vardiya kasanın kimde olduğunu gösterir. Kasayı devreden çalışan sayıma devam edebilir. Kasa kapanışı [HR puantajına](hr.md#puantaj) mesai bitiş saati olarak yazılmaz.
 
 ### Barkodu okuttum. Neden renk sormadı?
 
@@ -36,9 +36,9 @@ Barkod alanı bir sonraki ürün için hazır kalır. Ürünü dokunarak da seç
 
 ### Müdür %8 indirimi neye verdi?
 
-Ece’nin indirim sınırı %5. Müşteri dört sandalye için %8 istiyor. Müdür [Karar ve Onay](../platform/karar-ve-onay.md#teyit) ekranında satırı, adedi ve indirimin toplamı nasıl değiştireceğini görür.
+Zeynep’in indirim sınırı %5. Müşteri dört sandalye için %8 istiyor. Müdür [Karar ve Onay](../platform/karar-ve-onay.md#teyit) ekranında satırı, adedi ve indirimin toplamı nasıl değiştireceğini görür.
 
-<img src="gorseller/pos-onay.svg" width="800" alt="Kasiyer sınırı yüzde 5, talep yüzde 8. Müdür dört M2 ceviz için 800 TL indirimi onaylarsa sandalye toplamı 9.200 TL olur.">
+<img src="gorseller/pos-onay.svg" width="800" alt="Kasiyer sınırı yüzde 5, talep yüzde 8. Müdür dört M2 ceviz için 3.200 TL indirimi onaylarsa sandalye toplamı 36.800 TL olur.">
 
 Onay yalnızca gösterilen dört sandalye ve o oran için geçerlidir. Masaya uygulanmaz. Müşteri bir sandalye daha isterse değişen satır yeniden onaya gider. Kasiyer kendi indirimini onaylayamaz.
 
@@ -46,7 +46,7 @@ Onay yalnızca gösterilen dört sandalye ve o oran için geçerlidir. Masaya uy
 
 ### “Rafta daha düşük bir fiyat yazıyordu”
 
-Başka bir satışta müşteri kum rengi M2’nin etiketini gösteriyor. Etikette 2.350 TL, ekranda 2.500 TL yazıyor. Kasiyer düşük etiket fiyatını bu satışa uygulayabilir. Aradaki 150 TL merkezin fiyat farkı raporuna girer.
+Başka bir satışta müşteri kum rengi M2’nin etiketini gösteriyor. Etikette 9.400 TL, ekranda liste fiyatı 10.000 TL yazıyor. Kasiyer düşük etiket fiyatını bu satışa uygulayabilir. Aradaki 600 TL merkezin fiyat farkı raporuna girer.
 
 <img src="gorseller/pos-etiket.svg" width="800" alt="Satış 196’da kum rengi sandalyenin raf etiketi ve ERP fiyatı yan yana. Kasiyer etiket fiyatını uygulayabilir.">
 
@@ -56,11 +56,11 @@ Mağaza müdürü yeni fiyatlar yürürlüğe girmeden önce [Çıktı Merkezi�
 
 ## 11.42 · Kart cihazından yanıt gelmedi
 
-Dört sandalyenin indirimli tutarı 9.200 TL. Masanın 2.000 TL kaporasıyla birlikte müşteri bugün **11.200 TL** ödüyor. Kartını okuttu, ancak cihazdan yanıt gelmedi. Müşteri “Bir daha okutayım mı?” diye soruyor.
+Dört sandalyenin liste tutarı 40.000 TL, indirimli tutarı 36.800 TL. Masanın 2.000 TL kaporasıyla birlikte müşteri bugün **38.800 TL** ödüyor. Kartını okuttu, ancak cihazdan yanıt gelmedi. Müşteri “Bir daha okutayım mı?” diye soruyor.
 
-<img src="gorseller/pos-belirsiz.svg" width="800" alt="Satış 184’te 11.200 TL ödeme belirsiz. POS ilk isteğin durumunu sorguluyor. İkinci çekim başlamadı.">
+<img src="gorseller/pos-belirsiz.svg" width="800" alt="Satış 184’te 38.800 TL ödeme belirsiz. POS ilk isteğin durumunu sorguluyor. İkinci çekim başlamadı.">
 
-**POS ikinci çekimi başlatmaz.** Ece ödeme düğmesine iki kez dokunsa da tek istek gider. Ekranda **Ödeme belirsiz** yazar ve POS ilk işlemin sonucunu cihazdan sorgular. Bu satışta sorgu onayı doğruluyor. Ece aynı ödemeyle devam ediyor.
+**POS ikinci çekimi başlatmaz.** Zeynep ödeme düğmesine iki kez dokunsa da tek istek gider. Ekranda **Ödeme belirsiz** yazar ve POS ilk işlemin sonucunu cihazdan sorgular. Bu satışta sorgu onayı doğruluyor. Zeynep aynı ödemeyle devam ediyor.
 
 Sonuç alınamazsa kayıt müdürün ve Finans’ın [İşlerim](../platform/islerim.md) listesine düşer. Şirket politikasına göre müdür kanıtı inceleyerek karar verir veya müşteri başka yöntemle ödeme yapar. İlk işlemin belirsizliği korunur ve ertesi gün banka mutabakatında çözülür.
 
@@ -88,9 +88,9 @@ Müşteri [E-Ticaret’te](e-ticaret.md#iade) mağazadan teslimi seçti. Mağaza
 
 ## Öğleden sonra · İnternetten alınan sandalye mağazaya geldi
 
-Müşteri web sitesinden aldığı dört yeşil sandalyenin birini iade ediyor. Ece [E-Ticaret](e-ticaret.md) siparişinin ikinci satırını açıyor. ERP’nin satır defterinde daha önce kaç adet iade edildiğini ve bugün kaç adet kabul edilebileceğini görüyor.
+Müşteri web sitesinden aldığı dört yeşil sandalyenin birini iade ediyor. Zeynep [E-Ticaret](e-ticaret.md) siparişinin ikinci satırını açıyor. ERP’nin satır defterinde daha önce kaç adet iade edildiğini ve bugün kaç adet kabul edilebileceğini görüyor.
 
-<img src="gorseller/pos-iade.svg" width="800" alt="E-763 siparişinden bir yeşil sandalye iade edildi. 2.500 TL özgün karta döndü, bir sandalye Antalya mağazası deposuna girdi. Üç adet daha iade edilebilir.">
+<img src="gorseller/pos-iade.svg" width="800" alt="S-763 siparişinden bir yeşil sandalye iade edildi. 9.500 TL özgün karta döndü, bir sandalye Antalya mağazası deposuna girdi. Üç adet daha iade edilebilir.">
 
 İade aynı satış satırına bağlanır. Ürün mağaza deposuna kabul edilir. Para özgün ödeme yöntemine, o yöntemle ödenen tutarı aşmadan döner. Satışta indirim veya kupon kullanıldıysa iade tutarı satırlara orantılı dağıtılmış indirimle hesaplanır. Taksitli ödemenin iadesi ödeme sağlayıcısında yürür.
 
@@ -104,21 +104,21 @@ Fiş numarası yoksa müşterinin izniyle adı, kartı veya telefonu üzerinden 
 
 ## Vardiya değişiyor. Açık sepet ne olacak?
 
-Ece bir sepeti bekletmiş. Deniz kendi hesabıyla giriş yaptığında sepet hâlâ Ece’ye ait. Deniz **Sepeti devral** dediğinde kendi yetkileriyle kaldığı yerden devam eder.
+Zeynep bir sepeti bekletmiş. Burak kendi hesabıyla giriş yaptığında sepet hâlâ Zeynep’e ait. Burak **Sepeti devral** dediğinde kendi yetkileriyle kaldığı yerden devam eder.
 
-<img src="gorseller/pos-devir.svg" width="800" alt="Bekleyen 205 numaralı sepet açıkça devralınana kadar Ece’ye ait. Deniz kendi işlem ve indirim yetkileriyle çalışıyor.">
+<img src="gorseller/pos-devir.svg" width="800" alt="Bekleyen 205 numaralı sepet açıkça devralınana kadar Zeynep’e ait. Burak kendi işlem ve indirim yetkileriyle çalışıyor.">
 
 Kasiyerin rolü gün içinde [Yönetim Merkezi’nden](yonetim.md) kaldırılırsa açık sepeti kesinleştiremez. Sepet müdüre devredilir. **Kasada müdür onayı.** İndirim veya fişsiz iade onayı gerektiğinde istek müdürün telefonuna bildirim olarak gider ve İşlerim’ine düşer. Müdür aynı kasada kendi hesabıyla da onaylayabilir. Müşteri beklediği için süre kısadır; süre dolarsa onay sayılmaz. Satışsız çekmece açma, fiş iptali, fiyat değişikliği, fişsiz iade ve indirim onayı [İşlem Zinciri’ne](../platform/denetim.md) ayrı olaylar olarak kaydedilir.
 
 <a id="gun-sonu"></a>
 
-## Akşam · Kartlar eşleşti, nakit 150 TL eksik
+## Akşam · Kartlar eşleşti, nakit 600 TL eksik
 
-Şirketiniz kör sayım kullanıyorsa önce çekmecedeki parayı sayar, beklenen tutarı sonradan görürsünüz. Açılış nakdi düşüldüğünde 11.850 TL kalmış. POS ve mali cihaz nakit satış için 12.000 TL gösteriyor. Bankanın kart cihazındaki 28.400 TL ise iki kayıtla da eşleşiyor.
+Şirketiniz kör sayım kullanıyorsa önce çekmecedeki parayı sayar, beklenen tutarı sonradan görürsünüz. Açılış nakdi düşüldüğünde 11.400 TL kalmış. POS ve mali cihaz nakit satış için 12.000 TL gösteriyor. Bankanın kart cihazındaki 52.400 TL ise iki kayıtla da eşleşiyor.
 
-<img src="gorseller/pos-sayim.svg" width="800" alt="POS, mali cihaz, banka cihazı gün sonu ve fiziksel sayım karşılaştırması. Nakit 150 TL eksik, kart farkı yok.">
+<img src="gorseller/pos-sayim.svg" width="800" alt="POS, mali cihaz, banka cihazı gün sonu ve fiziksel sayım karşılaştırması. Nakit 600 TL eksik, kart farkı yok.">
 
-Sabah kum rengi sandalyede uygulanan etiket farkı da 150 TL’ydi. Aynı tutar, aynı neden anlamına gelmez. Etiket indirimi zaten satış fiyatına yansımıştır. Nakit farkının kaynağını ayrıca araştırırsınız.
+Sabah kum rengi sandalyede uygulanan etiket farkı da 600 TL’ydi. Aynı tutar, aynı neden anlamına gelmez. Etiket indirimi zaten satış fiyatına yansımıştır. Nakit farkının kaynağını ayrıca araştırırsınız.
 
 **Nedeni incele** ile vardiya kayıtlarına, mali cihaz raporuna, banka cihazı gün sonuna ve iade belgelerine dönersiniz. Belirsiz ödemeleri, çevrimdışı satışları, iptal edilmiş fişleri ve fişsiz iadeleri tek tek kontrol edebilirsiniz. Farkı açıklamasıyla kaydedersiniz. Vardiyayı kapatmak farkı gider yazmaz. Farkı kapatma kararını ERP Finans verir.
 

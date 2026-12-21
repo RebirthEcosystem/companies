@@ -16,7 +16,7 @@
 <path d="M417 167V218H282V246" fill="none" stroke="#ffd183" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
 <rect x="26" y="241" width="514" height="156" fill="#252830" rx="10" stroke="none"/>
 <circle cx="48" cy="271" r="4" fill="#ffd183" stroke="none" stroke-width="1"/>
-<text x="65" y="275" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">F-204    Restoran sandalyeleri</text>
+<text x="65" y="275" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">FR-204    Restoran sandalyeleri</text>
 <text x="521" y="275" font-size="14" font-weight="700" fill="#ffd183" text-anchor="end">Rolü incele</text>
 <circle cx="48" cy="316" r="4" fill="#ffd183" stroke="none" stroke-width="1"/>
 <text x="65" y="320" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">F-211    Lobi yenileme</text>

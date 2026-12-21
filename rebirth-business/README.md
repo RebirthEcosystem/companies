@@ -197,7 +197,7 @@ Müşterinin [Sistem Yönetim Paneli (Node Admin)](platform/node-admin.md) kendi
 | **[Rebirth AI Identity](urunler/ai-identity.md)** | Rebirth Hesabı ile şirket üyeliği veya ticari lisans olmadan kullanılır. Parolaları, geçiş anahtarlarını ve doğrulama kodlarını yönetir. Identity Graph ile erişim kaybını prova eder, desteklenen sistemlerde ajanlara sırları vermeden işlem yetkisi tanırsınız. |
 | **[Rebirth AI Mail](urunler/ai-mail.md)** | Kişisel ve kurumsal kutulardan bekleyen yanıtları, taahhütleri ve yenilemeleri çıkarır. Güvenilirliğini sınadığınız ajanlara hesap bazında rutin işleri devredersiniz. Yazışma arşivlense de takip açık kalır. [Gelen e-postadan](urunler/ai-mail.md#gelen-e-postadan-iş-kaydına) sipariş, fırsat veya destek talebi taslağı hazırlayabilirsiniz. |
 | **[Rebirth AI Contacts](urunler/ai-contacts.md)** | Adını unuttuğunuz kişiyi birlikte yaptığınız işten bulursunuz. Aynı kartta arkadaşlık, müşteri ve tedarikçi geçmişini ayrı izinlerle görürsünüz. Rehber Kâhyası ile kayıtları düzenler, izin verdiğiniz iletişim işlerini asistana devredersiniz. |
-| **[Rebirth AI Drive](urunler/ai-drive.md)** | Dosya Kâhyası ile içeriğinden arayın, [Dosya Soy Ağacı](urunler/ai-drive.md#dosya-soy-ağacı) ile kullanımları izleyin. [Dosya Talep Odası](urunler/ai-drive.md#dosya-talep-odası) eksik belgeleri toplar. Bulut, hibrit, yerel ve Google Drive seçeneklerinde yönetim Rebirth’te kalır. |
+| **[Rebirth AI Drive](urunler/ai-drive.md)** | Dosya Kâhyası ile içeriğinden arayın, [Dosya Soy Ağacı](urunler/ai-drive.md#dosya-soy-ağacı) ile kullanımları izleyin. [Dosya Talep Odası](urunler/ai-drive.md#dosya-talep-odası) eksik belgeleri toplar. Bulut, hibrit, yerel ve harici bulut depolama seçeneklerinde yönetim Rebirth’te kalır. |
 
 </details>
 

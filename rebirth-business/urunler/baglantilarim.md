@@ -12,7 +12,7 @@ Kişisel bağlantılarınızı [Rebirth Hesabı](hesap.md) üzerinden açarsın�
 
 ## Kişisel hesap ve şirket hesabı
 
-Kendi Google Drive hesabınızı **Kişisel bağlantılarım** bölümünden yönetirsiniz. Yazılım A.Ş.’nin destek hattı ve kargo hesabı **Şirket bağlantıları** bölümünde görünür. Bir şirkette çalışmanız, kişisel dosyalarınızı şirket uygulamalarına açmaz.
+Kendi bulut depolama hesabınızı **Kişisel bağlantılarım** bölümünden yönetirsiniz. Yazılım A.Ş.’nin destek hattı ve kargo hesabı **Şirket bağlantıları** bölümünde görünür. Bir şirkette çalışmanız, kişisel dosyalarınızı şirket uygulamalarına açmaz.
 
 [Store](store.md) üzerinden bir bağlayıcı kurduktan sonra **Bağlantı ekle** ile hesabı seçer, hangi kapsamda kullanılacağını belirler ve bağlantıyı sınarsınız. Aynı sağlayıcı hesabını ikinci bir şirket için kullanırken o şirket adına ayrı bir bağlantı kurarsınız.
 
@@ -20,7 +20,7 @@ Kendi Google Drive hesabınızı **Kişisel bağlantılarım** bölümünden yö
 
 Kişisel bağlantıda erişim izni size, şirket bağlantısında ilgili şirkete bağlıdır. [Gizli Anahtarlar](../platform/gizli-anahtarlar.md) her bağlantının teknik erişim bilgisini kendi kapsamında korur. Yönetim ekranında kayıtlı değer gösterilmez. Yetkiniz varsa bağlantıyı sınayabilir, yenilemenin etkisini inceleyebilir veya kullanımı durdurabilirsiniz. [AI Identity](ai-identity.md) kasanıza kaydettiğiniz parola bağlantıya otomatik aktarılmaz.
 
-### Google Drive hesabını depolama hedefi seçerken
+### Bulut depolama hesabını depolama hedefi seçerken
 
 [Rebirth AI Drive](ai-drive.md#dosyanın-nerede-tutulacağını-siz-seçin) için hesabı ve sahiplik alanını seçersiniz. Sürüm koruması, dış paylaşım, saklama, kurtarma ve imha koşullarını inceleyin. Bağlantıyı kesmeden önce etkilenecek kullanımları kontrol edin. Zorunlu korumayı sağlayamayan bir hedef, kesinleşecek dayanak için kullanılamaz. Kısıtlı ve kapalı ağdaki düğümlerde dış depolama bağlantısı açılmaz.
 

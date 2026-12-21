@@ -2,10 +2,10 @@
 <rect x="0" y="0" width="880" height="441" fill="#191b21" rx="19" stroke="none"/>
 <rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
 <text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">MAĞAZADA İADE    /    ANTALYA</text>
-<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">E-Ticaret   ·   Sipariş E-763</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">E-Ticaret   ·   Sipariş S-763</text>
 <text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Siteden alınan dört sandalyeden biri geri geldi</text>
 <rect x="25" y="111" width="830" height="144" fill="#252830" rx="10" stroke="none"/>
-<text x="44" y="149" font-size="17" font-weight="700" fill="#90c5ff" text-anchor="start">E-763   /   Satır 2</text>
+<text x="44" y="149" font-size="17" font-weight="700" fill="#90c5ff" text-anchor="start">S-763   /   Satır 2</text>
 <text x="44" y="187" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="start">M2 sandalye   ·   Yeşil</text>
 <text x="44" y="223" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">4 satıldı   ·   1 iade   ·   3 kaldı</text>
 <rect x="413" y="128" width="94" height="109" fill="#fce0ae" rx="10" stroke="none"/>
@@ -61,7 +61,7 @@
 <path d="M21 51H62M34 37V66M49 37V66" fill="none" stroke="#957f5b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
 <text x="21" y="112" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="start">••••   ••••   ••••   4821</text>
 </g>
-<text x="149" y="345" font-size="21" font-weight="700" fill="#fafbfd" text-anchor="start">2.500 TL</text>
+<text x="149" y="345" font-size="21" font-weight="700" fill="#fafbfd" text-anchor="start">9.500 TL</text>
 <text x="149" y="380" font-size="16" font-weight="400" fill="#90c5ff" text-anchor="start">Özgün karta  ·  •• 4821</text>
 <rect x="455" y="303" width="399" height="111" fill="#213932" rx="10" stroke="none"/>
 <g transform="translate(471 323) scale(0.82)">

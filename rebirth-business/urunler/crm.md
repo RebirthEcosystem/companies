@@ -30,7 +30,7 @@ Fırsattan **ERP’de teklif hazırla** komutunu seçersiniz. Ticari ilişki ba�
 
 Rebirth CRM’in kendi fırsat panosu, hesap planı ve tahmin defteri vardır. Hangi paketle edinirseniz edinin, teklif hazırlama işlemi [Ticari Çekirdek’te](erp.md#belge-akisi) yapılır. Bu hak fatura düzenleme yetkisi vermez. ERP’de cari karttan da fırsatlara ve görüşmelere dönebilirsiniz.
 
-<img src="gorseller/crm-kanit.svg" width="800" alt="F-204’te ilk temasın e-postası ve görüşme notu var. T-826’nın teslim kaydı eksik olduğu için Teklif verildi aşaması gerekçesiyle kanıtsız görünüyor.">
+<img src="gorseller/crm-kanit.svg" width="800" alt="FR-204’te ilk temasın e-postası ve görüşme notu var. T-880’in teslim kaydı eksik olduğu için Teklif verildi aşaması gerekçesiyle kanıtsız görünüyor.">
 
 Mobilya A.Ş. **Teklif verildi** aşaması için teslim kaydı arıyor. Temsilci teklifi toplantıda sunmuş, ancak e-posta teslim kaydı henüz gelmemiş. Gerekçesini yazarak aşamayı değiştirebilir. Fırsat **Kanıtsız** işareti taşır ve tahminde ayrı görünür. Teslim kaydı geldiğinde fırsattan açabilirsiniz.
 
@@ -38,7 +38,7 @@ Her aşamada aranan kanıtı şirketiniz belirler. Karar vericiyle görüşme i�
 
 ### Teklif hangi hesaptan gitti?
 
-T-826’yı CRM fırsatından gönderdiğinizde [İletişim Merkezi](iletisim.md) Mobilya A.Ş.’nin yetkilendirdiği hesabı kullanır. Gönderimden önce kişinin ilgili kanaldaki izin ve ret durumu kontrol edilir. Metni ajan yazdıysa insan onayı gerekir.
+T-880’i CRM fırsatından gönderdiğinizde [İletişim Merkezi](iletisim.md) Mobilya A.Ş.’nin yetkilendirdiği hesabı kullanır. Gönderimden önce kişinin ilgili kanaldaki izin ve ret durumu kontrol edilir. Metni ajan yazdıysa insan onayı gerekir.
 
 [Bağlantılarım’da](baglantilarim.md) ortak mesajlaşma hattını kapatmadan CRM’in gönderme iznini kaldırabilirsiniz. Bu hattan gönderme izni, destek görüşmelerini okuma hakkı vermez. Yeni koleksiyonu bir kitleye duyurmak istediğinizde [Pazarlama ve Sadakat’i](pazarlama-sadakat.md) kullanırsınız.
 
@@ -62,7 +62,7 @@ Yeni karar vereni belirlerken önceki görüşmelerin kimle yapıldığını kay
 
 ### Lobiden çıkarken telefona bir not
 
-“İki numune istediler. Kararı ocak toplantısında verecekler.” Telefonda F-204’ü açıp bu kısa notu girdiğinizde [AI Asistan](../platform/ai-asistan.md) iki değişiklik önerir. Kapanışı ocak ayına taşıyın ve numune gönderimini sıradaki adım olarak kaydedin.
+“İki numune istediler. Kararı ocak toplantısında verecekler.” Telefonda FR-204’ü açıp bu kısa notu girdiğinizde [AI Asistan](../platform/ai-asistan.md) iki değişiklik önerir. Kapanışı ocak ayına taşıyın ve numune gönderimini sıradaki adım olarak kaydedin.
 
 <img src="gorseller/crm-saha.svg" width="800" alt="Mobil görüşme notundan ocak ayına geçiş ve iki numune önerisi çıktı. 40 benzer fırsata dayanan yüzde 60 kazanma olasılığı tahmin olarak işaretli.">
 
@@ -98,7 +98,7 @@ Tescili kanal yöneticisi onaylar. Koruma süresini şirket politikası belirler
 
 Ocak ayında Deniz Otelcilik siparişi telefonla bildiriyor. Temsilci kazanımı elle işaretlediğinde fırsat **Belge bekleniyor** olarak görünür. ERP’de bağlı sipariş kesinleştiği anda durum **Kazanıldı** olur.
 
-<img src="gorseller/crm-sonuc.svg" width="800" alt="F-204, SP-508 kesinleşince kazanıldı. 300 sandalye teslim edildi, 12’si iade edildi, tahsilat kısmi. Maliyet yetkisi olmayan kullanıcı brüt kârı göremiyor.">
+<img src="gorseller/crm-sonuc.svg" width="800" alt="FR-204, S-508 kesinleşince kazanıldı. 300 sandalye teslim edildi, 12’si iade edildi, tahsilat kısmi. Maliyet yetkisi olmayan kullanıcı brüt kârı göremiyor.">
 
 Siparişin ardından 300 sandalyenin teslim edildiğini, 12’sinin geri geldiğini ve tahsilatın henüz tamamlanmadığını ERP kayıtlarından görürsünüz. Maliyet görme yetkiniz varsa brüt kârı da inceleyebilirsiniz. Sipariş iptal edilirse fırsatın nasıl devam edeceğini şirket politikası belirler. Geçmişi korunur.
 
@@ -126,7 +126,7 @@ Fırsata bağlanmış ödeme sözü ve takipler kurumsal kayıt olarak fırsatla
 
 <img src="gorseller/crm-grup.svg" width="800" alt="Deniz Otelcilik için Mobilya A.Ş.’nin restoran ve İnşaat A.Ş.’nin lobi fırsatları salt okunur grup görünümünde.">
 
-Yöneticinin açıkça verdiği yetkiyle iki şirketin aynı müşteriye açtığı fırsatları yan yana inceleyebilirsiniz. Grup görünümü salt okunurdur. F-204’te işlem yapmak için Mobilya A.Ş.’ye, lobi tadilatını güncellemek için İnşaat A.Ş.’ye geçersiniz.
+Yöneticinin açıkça verdiği yetkiyle iki şirketin aynı müşteriye açtığı fırsatları yan yana inceleyebilirsiniz. Grup görünümü salt okunurdur. FR-204’te işlem yapmak için Mobilya A.Ş.’ye, lobi tadilatını güncellemek için İnşaat A.Ş.’ye geçersiniz.
 
 ## Bağlantı profiline göre neler değişir?
 

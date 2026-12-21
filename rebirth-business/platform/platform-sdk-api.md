@@ -27,7 +27,7 @@ Uygulamanın yetenek bildirimi hangi koşullarda çalıştığını ve ortak ara
 
 ## İnsan ve ajan aynı işlemi kullandığında
 
-**“T-9042’yi teknik desteğe ata.”** Temsilci menüden seçtiğinde de yetkilendirilmiş ajan ekran açmadan çağırdığında da ortak eylem kataloğundaki aynı benzersiz işlem kodu kullanılır. Uygulama, kullanıcıya sunduğu her işlemi yetkili ajanın da çağırabileceği şekilde tanımlar.
+**“#9042’yi teknik desteğe ata.”** Temsilci menüden seçtiğinde de yetkilendirilmiş ajan ekran açmadan çağırdığında da ortak eylem kataloğundaki aynı benzersiz işlem kodu kullanılır. Uygulama, kullanıcıya sunduğu her işlemi yetkili ajanın da çağırabileceği şekilde tanımlar.
 
 [Çekirdek](cekirdek.md) şirketi ve yetkiyi doğrular. Uygulama hedef ekibin uygunluğunu kontrol eder. Ajanın devraldığı yetki ayrıca sınanır. İnsan kararı gerekiyorsa [ortak onay](karar-ve-onay.md) beklenir. [Denetim kaydı](denetim.md) işlemi kimin, kimin adına yaptığını gösterir. Ajanın bir komutu çağırabilmesi zorunlu insan kararını ortadan kaldırmaz.
 

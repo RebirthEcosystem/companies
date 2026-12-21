@@ -12,7 +12,7 @@ Rebirth Tezgâh, birden fazla işi aynı anda yürütebildiğiniz kişisel çal�
 
 [ERP’de dört pencereyi yan yana görün](../urunler/erp.md#tezgah). Teklif satırını kaybetmeden ürün rehberinden varyant seçebilir, stokla cari hesabı aynı anda inceleyebilirsiniz.
 
-Deniz Otelcilik 12 sandalye ve üç masa için fiyat istiyor. Teklifteki M2 satırından stok kartını açıp teklifin yanına yerleştiriyorsunuz. Ana depoda 18 sandalye var. Satış gerçekleşirse altı adet kalacak.
+Deniz Otelcilik 10 sandalye için fiyat istiyor. Teklifteki M2 satırından stok kartını açıp teklifin yanına yerleştiriyorsunuz. Ana depoda 18 sandalye var. Satış gerçekleşirse sekiz adet kalacak.
 
 Müşteri geçen sefer ödediği fiyatı soruyor. İlgili cari hesabı ve önceki satışları açıp fiyatı kontrol ediyorsunuz. Teklife döndüğünüzde girdiğiniz miktarlar yerinde. Yeni bir teklif açarsanız ayrı pencerede çalışırsınız. Aynı cari kartını tekrar çağırırsanız Tezgâh açık olan kartı öne getirir.
 

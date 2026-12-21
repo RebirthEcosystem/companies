@@ -7,17 +7,17 @@
 <path d="M134 137 H380 V210" stroke="#74e2c0" stroke-width="2" fill="none"/>
 <rect x="25" y="85" width="219" height="104" rx="13" fill="#282a32"/>
 <circle cx="46" cy="114" r="5" fill="#74e2c0"/>
-<text x="62" y="120" font-size="16" fill="#74e2c0" font-weight="700" text-anchor="start">K-01   Vitrin</text>
+<text x="62" y="120" font-size="16" fill="#74e2c0" font-weight="700" text-anchor="start">N-01   Vitrin</text>
 <text x="41" y="161" font-size="16" fill="#f7f8fc" font-weight="400" text-anchor="start">CMS  ·  Ürün sitesi</text>
 <path d="M626 137 H380 V210" stroke="#95c1ff" stroke-width="2" fill="none"/>
 <rect x="517" y="85" width="219" height="104" rx="13" fill="#282a32"/>
 <circle cx="538" cy="114" r="5" fill="#95c1ff"/>
-<text x="554" y="120" font-size="16" fill="#95c1ff" font-weight="700" text-anchor="start">K-02   Mağaza</text>
+<text x="554" y="120" font-size="16" fill="#95c1ff" font-weight="700" text-anchor="start">N-02   Mağaza</text>
 <text x="533" y="161" font-size="16" fill="#f7f8fc" font-weight="400" text-anchor="start">POS  ·  Antalya</text>
 <path d="M134 283 H380 V210" stroke="#95c1ff" stroke-width="2" fill="none"/>
 <rect x="25" y="231" width="219" height="104" rx="13" fill="#282a32"/>
 <circle cx="46" cy="260" r="5" fill="#95c1ff"/>
-<text x="62" y="266" font-size="16" fill="#95c1ff" font-weight="700" text-anchor="start">K-03   Bayi portalı</text>
+<text x="62" y="266" font-size="16" fill="#95c1ff" font-weight="700" text-anchor="start">N-03   Bayi portalı</text>
 <text x="41" y="307" font-size="16" fill="#f7f8fc" font-weight="400" text-anchor="start">B2B  ·  Toptan</text>
 <path d="M626 283 H380 V210" stroke="#74e2c0" stroke-width="2" fill="none"/>
 <rect x="517" y="231" width="219" height="104" rx="13" fill="#282a32"/>

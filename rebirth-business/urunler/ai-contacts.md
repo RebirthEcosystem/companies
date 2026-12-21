@@ -30,7 +30,7 @@ Tek arama alanında **Kişiler** ile isme veya numaraya, **Bağlam** ile hatırl
 
 ### Önce rehberinizin röntgenini çekin
 
-Telefonunuzu ve Google hesabınızı ayrı ayrı seçebilir, CSV veya vCard dosyasını önizleyebilirsiniz. İlk tarama yalnızca okumaya açıktır. Erişime açtığınız 85 kişiyi incelerseniz raporun kapsamı o 85 kişidir. Eksik alanları, olası tekrarları ve çelişkileri görür, hangi önerilerden başlayacağınıza karar verirsiniz.
+Telefonunuzu ve bulut rehber hesabınızı ayrı ayrı seçebilir, CSV veya vCard dosyasını önizleyebilirsiniz. İlk tarama yalnızca okumaya açıktır. Erişime açtığınız 85 kişiyi incelerseniz raporun kapsamı o 85 kişidir. Eksik alanları, olası tekrarları ve çelişkileri görür, hangi önerilerden başlayacağınıza karar verirsiniz.
 
 <img src="gorseller/contacts-rontgen.svg" width="800" alt="85 kişilik seçimin 68 kaydında sorun görünmüyor, 10 eksik, 5 olası tekrar ve 2 çelişki var.">
 
@@ -48,9 +48,9 @@ Rehber Kâhyası eksik bilgileri bulur, benzer kartları karşılaştırır, gö
 
 ### Aynı bilgi kaç kez doğrulandı?
 
-Google’dan telefona eşitlenen numara iki yerde görünür. Kâhya ikisinin aynı kaynaktan geldiğini izler ve tek kanıt sayar. Ortak santral, aile telefonu, ekip e-postası veya yeni birine tahsis edilen numara tek başına kişileri birleştirmez.
+Bulut rehberden telefona eşitlenen numara iki yerde görünür. Kâhya ikisinin aynı kaynaktan geldiğini izler ve tek kanıt sayar. Ortak santral, aile telefonu, ekip e-postası veya yeni birine tahsis edilen numara tek başına kişileri birleştirmez.
 
-<img src="gorseller/contacts-kanit.svg" width="800" alt="Google ve telefon aynı bilgiye dayanıyor. Kartvizitteki santral kişiyi tek başına doğrulamıyor.">
+<img src="gorseller/contacts-kanit.svg" width="800" alt="Bulut rehber ve telefon aynı bilgiye dayanıyor. Kartvizitteki santral kişiyi tek başına doğrulamıyor.">
 
 Kayıtlar birlikte gösterilmeden önce hangi alanların uyuştuğunu, hangilerinin çeliştiğini ve hangilerinin eksik olduğunu incelersiniz. A ile B’nin telefonu, B ile C’nin e-postası aynıysa üç kart kendiliğinden birleşmez. Öneriyi kabul edebilir, reddedebilir veya erteleyebilirsiniz. Kaynak kartlar ve değişiklik geçmişi korunur. Hatalı eşlemeyi geri alıp kartları yeniden ayırabilirsiniz.
 

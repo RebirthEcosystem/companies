@@ -18,7 +18,7 @@ Müşteriniz faturanın ulaşıp ulaşmadığını soruyor. Belge numarasıyla g
 
 Rebirth’ün yönettiği iletişim paketlerini kullanın veya kendi sağlayıcı hesabınızı [Store](store.md) üzerinden bağlayın. Bu iki yolu aynı şirkette birlikte kullanabilirsiniz. Örneğin servis mesajlarını Rebirth SMS paketiyle gönderirken faturalarınızı kendi kurumsal e-posta adresinizden iletin.
 
-<img src="gorseller/iletisim-saglayici.svg" width="720" alt="10.000 SMS paketinin 2.400’ü kullanıldı, 7.600 kaldı. Kurumsal e-posta için Microsoft 365 bağlı.">
+<img src="gorseller/iletisim-saglayici.svg" width="720" alt="10.000 SMS paketinin 2.400’ü kullanıldı, 7.600 kaldı. Kurumsal e-posta sağlayıcısı bağlı.">
 
 ### Bakiyeyi ve bağlantıyı birlikte takip edin
 

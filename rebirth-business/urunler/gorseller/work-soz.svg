@@ -43,7 +43,7 @@
 <text x="482" y="201" font-size="22" font-weight="700" fill="#fafbfd" text-anchor="start">M2 menteşe testi</text>
 <circle cx="501" cy="242" r="18" fill="#7fe3c3" stroke="none" stroke-width="1"/>
 <text x="501" y="247" font-size="14" font-weight="700" fill="#191b21" text-anchor="middle">E</text>
-<text x="532" y="248" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Ece   /   Kalite</text>
+<text x="532" y="248" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Ece Kaya   /   Satış</text>
 <rect x="735" y="226" width="70" height="30" fill="#382e24" rx="15" stroke="none"/>
 <text x="748" y="246" font-size="14" font-weight="700" fill="#ffd183" text-anchor="start">Cuma</text>
 <path d="M482 277H831" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>

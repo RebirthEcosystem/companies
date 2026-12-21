@@ -19,7 +19,7 @@
 <text x="713" y="251" font-size="17" fill="#f7f8fc" font-weight="700" text-anchor="end">Mobilya A.Ş.</text>
 <rect x="25" y="282" width="710" height="57" rx="13" fill="#282a32"/>
 <text x="44" y="317" font-size="17" fill="#95c1ff" font-weight="700" text-anchor="start">Destek talebi</text>
-<text x="266" y="317" font-size="17" fill="#f7f8fc" font-weight="400" text-anchor="start">T-408</text>
+<text x="266" y="317" font-size="17" fill="#f7f8fc" font-weight="400" text-anchor="start">#408</text>
 <text x="713" y="317" font-size="17" fill="#f7f8fc" font-weight="700" text-anchor="end">Servis A.Ş.</text>
 <path d="M25 360 L735 360" fill="none" stroke="#353944" stroke-width="2" stroke-linecap="round"/>
 <circle cx="36" cy="389" r="5" fill="#74e2c0"/>

@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="428" viewBox="0 0 880 428" role="img" font-family="DejaVu Sans, sans-serif"><title>Sipariş kesinleşti. Sonra ne oldu?</title>
 <rect x="0" y="0" width="880" height="428" fill="#191b21" rx="19" stroke="none"/>
 <rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
-<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">KAZANILAN FIRSAT    /    F-204</text>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">KAZANILAN FIRSAT    /    FR-204</text>
 <text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Ocak   ·   Deniz Otelcilik</text>
 <text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Sipariş kesinleşti. Sonra ne oldu?</text>
 <rect x="26" y="108" width="98" height="30" fill="#213932" rx="15" stroke="none"/>
 <text x="39" y="128" font-size="14" font-weight="700" fill="#7fe3c3" text-anchor="start">Kazanıldı</text>
-<text x="190" y="130" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">ERP    /    SP-508    ·    300 adet M2</text>
+<text x="190" y="130" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">ERP    /    S-508    ·    300 adet M2</text>
 <path d="M74 186H806" fill="none" stroke="#3b404b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
 <circle cx="74" cy="186" r="10" fill="#191b21" stroke="#d0afff" stroke-width="4"/>
 <text x="74" y="227" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="middle">Fırsat</text>
-<text x="74" y="256" font-size="17" font-weight="700" fill="#d0afff" text-anchor="middle">F-204</text>
+<text x="74" y="256" font-size="17" font-weight="700" fill="#d0afff" text-anchor="middle">FR-204</text>
 <circle cx="257" cy="186" r="10" fill="#191b21" stroke="#7fe3c3" stroke-width="4"/>
 <text x="257" y="227" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="middle">Sipariş</text>
 <text x="257" y="256" font-size="17" font-weight="700" fill="#7fe3c3" text-anchor="middle">300 adet</text>

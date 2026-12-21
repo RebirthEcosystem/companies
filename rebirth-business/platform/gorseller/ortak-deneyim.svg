@@ -11,11 +11,11 @@
 <rect x="265" y="83" width="230" height="80" rx="10" fill="#28282d" stroke="none"/>
 <g transform="translate(279 111) scale(0.9583333333333334)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M10 12h4"/><path d="M10 8h4"/><path d="M14 21v-3a2 2 0 0 0-4 0v3"/><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"/><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/></g>
 <text x="315" y="116" font-size="17" font-weight="700" fill="#8be0be" text-anchor="start">Çalışma şirketi</text>
-<text x="315" y="140" font-size="15" font-weight="400" fill="#fafafa" text-anchor="start">Şirketi değiştir</text>
+<text x="315" y="140" font-size="14" font-weight="400" fill="#fafafa" text-anchor="start">Çalışma şirketini değiştir</text>
 <rect x="506" y="83" width="230" height="80" rx="10" fill="#28282d" stroke="none"/>
 <g transform="translate(520 111) scale(0.9583333333333334)" fill="none" stroke="#cfb1ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></g>
 <text x="556" y="116" font-size="17" font-weight="700" fill="#cfb1ff" text-anchor="start">Hesap menüsü</text>
-<text x="556" y="140" font-size="15" font-weight="400" fill="#fafafa" text-anchor="start">Profil ve kapsam</text>
+<text x="556" y="140" font-size="14" font-weight="400" fill="#fafafa" text-anchor="start">Profil ve çalışma şirketi</text>
 <text x="26" y="201" font-size="17" font-weight="700" fill="#bbbdc6" text-anchor="start">Çalışma alanları</text>
 <rect x="24" y="220" width="172" height="138" rx="10" fill="#28282d" stroke="none"/>
 <g transform="translate(97 234) scale(1.0833333333333333)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></g>

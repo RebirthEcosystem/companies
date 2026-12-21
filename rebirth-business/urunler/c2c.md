@@ -1,10 +1,10 @@
 # Rebirth C2C Pazaryeri
 
-**“Deniz bizden aldığı dört sandalyeyi satmak istiyor. Satışı doğrulayabilir miyiz? Peki alıcının ödediği para kimin hesabına geçecek?”**
+**“Kerem bizden aldığı dört sandalyeyi satmak istiyor. Satışı doğrulayabilir miyiz? Peki alıcının ödediği para kimin hesabına geçecek?”**
 
-Mobilya A.Ş. kendi markasıyla bir ikinci el pazarı açıyor. Deniz’in ilanında markanın doğrulama işareti var. Alıcı, sandalyelerin nereden alındığını görebiliyor. Deniz’in faturasını ise göremiyor.
+Mobilya A.Ş. kendi markasıyla bir ikinci el pazarı açıyor. Kerem’in ilanında markanın doğrulama işareti var. Alıcı, sandalyelerin nereden alındığını görebiliyor. Kerem’in faturasını ise göremiyor.
 
-<img src="gorseller/c2c-ilan.svg" width="800" alt="Deniz’in dört M2 sandalyesi için ölçü ve malzeme ürün kartından, kullanım bilgisi satıcıdan gelir. Alıcı yalnız doğrulama sonucunu görür.">
+<img src="gorseller/c2c-ilan.svg" width="800" alt="Kerem’in dört M2 sandalyesi için ölçü ve malzeme ürün kartından, kullanım bilgisi satıcıdan gelir. Alıcı yalnız doğrulama sonucunu görür.">
 
 Rebirth C2C Pazaryeri ile bireylerin ve işletmelerin satış yapabildiği bir pazar kurarsınız. **Pazarı siz işletirsiniz.** KontrolSoft yazılımı ve yayın ortamını sağlar. Bir bisiklet topluluğu ikinci el pazarı açabilir, bir konut projesi sakinleri için yüz yüze teslimli bir ilan panosu kurabilir.
 
@@ -30,13 +30,13 @@ Pazarınız şirketinize ait bir [Satış ve Yayın Noktasıdır](../platform/sa
 
 ## Markadan aldığım sandalyeyi nasıl satarım?
 
-Deniz, eski alışverişinden M2’yi seçer. Ölçü ve malzeme [ERP](erp.md) ürün kartından gelir. Deniz güncel fotoğrafları ekler, kullanım izlerini anlatır. Marka, satış kaydıyla eşleşmeyi doğrular. Alıcı alım dönemini ve garanti durumunu görür. Marka bir iade nedeniyle doğrulamayı geri çekerse işaret kalkar. Deniz ve açık işlemin alıcısı haberdar edilir.
+Kerem, eski alışverişinden M2’yi seçer. Ölçü ve malzeme [ERP](erp.md) ürün kartından gelir. Kerem güncel fotoğrafları ekler, kullanım izlerini anlatır. Marka, satış kaydıyla eşleşmeyi doğrular. Alıcı alım dönemini ve garanti durumunu görür. Marka bir iade nedeniyle doğrulamayı geri çekerse işaret kalkar. Kerem ve açık işlemin alıcısı haberdar edilir.
 
 Kurumsal satıcı başka bir Rebirth kurulumundan Orbit ile yayın yaptığında da ikinci bir ürün kartı açılmaz. Satış anındaki ilan ayrıca korunur.
 
 ## Satıcının gerçekten o kişi olduğunu nereden bilirim?
 
-Deniz pazarın kendi hesabıyla giriş yapar. Rebirth Hesabı gerekmez. Kimlik doğrulaması beklerken ilan yalnız taslaklarında görünür. Gerekli kontroller ve satıcı teyidi tamamlandığında bir kez yayımlanır. Pazar kimlik belgesini saklamaz, doğrulamanın sonucunu ve tarihini kaydeder.
+Kerem pazarın kendi hesabıyla giriş yapar. Rebirth Hesabı gerekmez. Kimlik doğrulaması beklerken ilan yalnız taslaklarında görünür. Gerekli kontroller ve satıcı teyidi tamamlandığında bir kez yayımlanır. Pazar kimlik belgesini saklamaz, doğrulamanın sonucunu ve tarihini kaydeder.
 
 <img src="gorseller/c2c-dogrula.svg" width="800" alt="Kimlik kontrolü satıcıyı, kategori kontrolü ilan koşullarını, marka kaydı önceki satışı doğrular. Bugünkü durum için fotoğrafları inceleyin.">
 
@@ -44,7 +44,7 @@ Deniz pazarın kendi hesabıyla giriş yapar. Rebirth Hesabı gerekmez. Kimlik d
 
 ## Yapay zekâ ilanımı yazarsa sorumlusu kim?
 
-İlanı yayımlayan satıcı sorumludur. AI Asistan fotoğraftan kategori, başlık ve açıklama önerir. Deniz fiyatın yanındaki **Tahmin** etiketinden benzer ilanları açar. Fotoğrafta seçilemeyen bir çiziği açıklamaya kendisi ekler. Alanları teyit edene kadar yayımlama düğmesi kapalıdır.
+İlanı yayımlayan satıcı sorumludur. AI Asistan fotoğraftan kategori, başlık ve açıklama önerir. Kerem fiyatın yanındaki **Tahmin** etiketinden benzer ilanları açar. Fotoğrafta seçilemeyen bir çiziği açıklamaya kendisi ekler. Alanları teyit edene kadar yayımlama düğmesi kapalıdır.
 
 <img src="gorseller/c2c-taslak.svg" width="800" alt="Fotoğraftan hazırlanan taslakta fiyat tahmininin dayanakları ve satıcının teyit etmesi gereken alanlar bulunur.">
 
@@ -52,11 +52,11 @@ Deniz pazarın kendi hesabıyla giriş yapar. Rebirth Hesabı gerekmez. Kimlik d
 
 ## Alıcı toplam ne öder, satıcının eline ne geçer?
 
-Deniz ilanı açarken eline geçecek tutarı, alıcı ödemeden önce kargo dahil toplamı görür. İkisi de aynı ücret politikası sürümüne bakar. Yarın komisyonu değiştirseniz bile bu satışın hesabı değişmez.
+Kerem ilanı açarken eline geçecek tutarı, alıcı ödemeden önce kargo dahil toplamı görür. İkisi de aynı ücret politikası sürümüne bakar. Yarın komisyonu değiştirseniz bile bu satışın hesabı değişmez.
 
-<img src="gorseller/c2c-hesap.svg" width="800" alt="12.000 TL satışta alıcı 240 TL koruma bedeli ve 300 TL kargoyla 12.540 TL öder. Deniz 960 TL komisyon sonrası 11.040 TL alır.">
+<img src="gorseller/c2c-hesap.svg" width="800" alt="12.000 TL satışta alıcı 240 TL koruma bedeli ve 300 TL kargoyla 12.540 TL öder. Kerem 960 TL komisyon sonrası 11.040 TL alır.">
 
-**Mobilya A.Ş. bu işlemde ne kazanır?** Komisyon ve koruma bedeli toplamı 1.200 TL’dir. Dört sandalyenin satışı Deniz’e aittir. Operatörün ERP’sinde yalnız kendi hizmet ücretleri, komisyon faturası ve bunların muhasebe kayıtları oluşur. Finans ekibi ödeme kuruluşunun hesap özetini pazardaki işlemle eşleştirir ve ERP’de mutabakatı izler.
+**Mobilya A.Ş. bu işlemde ne kazanır?** Komisyon ve koruma bedeli toplamı 1.200 TL’dir. Dört sandalyenin satışı Kerem’e aittir. Operatörün ERP’sinde yalnız kendi hizmet ücretleri, komisyon faturası ve bunların muhasebe kayıtları oluşur. Finans ekibi ödeme kuruluşunun hesap özetini pazardaki işlemle eşleştirir ve ERP’de mutabakatı izler.
 
 Marka sandalyeleri kendisi satın alırsa ERP’de alış belgesi açar. Daha sonra kendi stoğundan [POS](pos.md) veya E-Ticaret ile satış yapabilir.
 
@@ -66,7 +66,7 @@ Marka sandalyeleri kendisi satın alırsa ERP’de alış belgesi açar. Daha so
 
 Ödeme, işletmenizin sözleşme yaptığı lisanslı ödeme kuruluşunda bekler. Rebirth ve işletmeniz parayı tutmaz. Pazar işlem referansını, durumu ve talimatları kaydeder. Ödeme ve kargo bağlantılarını Entegrasyon Merkezi’nde yönetirsiniz. Erişim bilgileri [Gizli Anahtarlar’da](../platform/gizli-anahtarlar.md) saklanır.
 
-Sonuç belirsizse yeniden tahsilat yapılmaz. Pazar önce kuruluşun işlem kaydını sorgular. Belirsizlik sürerse finans sorumlusuna inceleme görevi açılır. Ödeme doğrulandığında Deniz kargo kodunu alır. İki taraf da teslimi izler.
+Sonuç belirsizse yeniden tahsilat yapılmaz. Pazar önce kuruluşun işlem kaydını sorgular. Belirsizlik sürerse finans sorumlusuna inceleme görevi açılır. Ödeme doğrulandığında Kerem kargo kodunu alır. İki taraf da teslimi izler.
 
 <img src="gorseller/c2c-teslim.svg" width="800" alt="Teslimden sonra alıcı teyidi ve önceden yetkilendirilmiş kural ayrı kaydedilir. Açık itiraz veya risk varsa otomatik aktarım durur.">
 
@@ -78,7 +78,7 @@ Satıcı ödeme hesabını değiştirdiğinde yeniden doğrulama istenir, kayıt
 
 ## Ürün açıklamaya uymuyorsa ne olur?
 
-Alıcı, bir sandalyenin sırtlığında çatlak olduğunu bildirir. Açık itiraz otomatik aktarımı durdurur. Deniz ilanı sonradan değiştirse bile moderatör satış anındaki metni ve fotoğrafları görür. Dosyada ilgili yazışmalar, kargo hareketleri ve iki tarafın sunduğu kanıtlar yan yanadır. Dosyaların ilgili sürümleri Drive Hizmeti’nde korunur.
+Alıcı, bir sandalyenin sırtlığında çatlak olduğunu bildirir. Açık itiraz otomatik aktarımı durdurur. Kerem ilanı sonradan değiştirse bile moderatör satış anındaki metni ve fotoğrafları görür. Dosyada ilgili yazışmalar, kargo hareketleri ve iki tarafın sunduğu kanıtlar yan yanadır. Dosyaların ilgili sürümleri Drive Hizmeti’nde korunur.
 
 <img src="gorseller/c2c-itiraz.svg" width="800" alt="Satış anındaki fotoğrafla alıcının yakın çekimi karşılaştırılır. Moderatör, çatlağın ne zaman oluştuğu belirlenemediği için ambalaj görüntüsü ister.">
 

@@ -15,7 +15,7 @@
 <text x="841" y="238" font-size="16" font-weight="700" fill="#d0afff" text-anchor="end">Taslak oluşturdu</text>
 <circle cx="56" cy="315" r="10" fill="#191b21" stroke="#ffd183" stroke-width="3"/>
 <text x="87" y="321" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Teyit edecek kişi</text>
-<text x="295" y="321" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">Ece   ·   Bayi yetkilisi</text>
+<text x="295" y="321" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">Aylin   ·   Bayi yetkilisi</text>
 <text x="841" y="321" font-size="16" font-weight="700" fill="#ffd183" text-anchor="end">Teyit bekleniyor</text>
 <path d="M26 348H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
 <text x="28" y="385" font-size="17" font-weight="700" fill="#ffd183" text-anchor="start">Teyit, satıcının risk onayının yerine geçmez.</text>

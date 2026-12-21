@@ -12,13 +12,13 @@
 <rect x="24" y="199" width="342" height="138" rx="10" fill="#28282d" stroke="#8be0be"/>
 <g transform="translate(44 219) scale(0.875)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M10 12h4"/><path d="M10 8h4"/><path d="M14 21v-3a2 2 0 0 0-4 0v3"/><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"/><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/></g>
 <text x="78" y="236" font-size="19" font-weight="700" fill="#8be0be" text-anchor="start">Mobilya A.Ş.</text>
-<text x="45" y="276" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Kargo   /   K-01</text>
+<text x="45" y="276" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Kargo   /   BG-01</text>
 <text x="45" y="311" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">ERP   ·   Sevkiyat</text>
 <path d="M565 178v14m-5 -6l5 6 5 -6" fill="none" stroke="#9295a0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="394" y="199" width="342" height="138" rx="10" fill="#28282d" stroke="#a5caff"/>
 <g transform="translate(414 219) scale(0.875)" fill="none" stroke="#a5caff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M10 12h4"/><path d="M10 8h4"/><path d="M14 21v-3a2 2 0 0 0-4 0v3"/><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"/><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/></g>
 <text x="448" y="236" font-size="19" font-weight="700" fill="#a5caff" text-anchor="start">Yazılım A.Ş.</text>
-<text x="415" y="276" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Kargo   /   K-02</text>
+<text x="415" y="276" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Kargo   /   BG-02</text>
 <text x="415" y="311" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Destek   ·   Cihaz iadesi</text>
 <rect x="24" y="355" width="712" height="57" rx="10" fill="#24322f" stroke="none"/>
 <g transform="translate(42 372) scale(0.875)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="16" r="1"/><rect x="3" y="10" width="18" height="12" rx="2"/><path d="M7 10V7a5 5 0 0 1 10 0v3"/></g>

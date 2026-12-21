@@ -38,5 +38,5 @@
 <text x="470" y="412" font-size="14" font-weight="700" fill="#bbbdc6" text-anchor="middle">Yerel düğüm</text>
 <rect x="564" y="321" width="172" height="109" rx="10" fill="#28282d" stroke="none"/>
 <g transform="translate(637 333) scale(1.0833333333333333)" fill="none" stroke="#cfb1ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M9 17H7A5 5 0 0 1 7 7h2"/><path d="M15 7h2a5 5 0 1 1 0 10h-2"/><line x1="8" x2="16" y1="12" y2="12"/></g>
-<text x="650" y="385" font-size="16" font-weight="700" fill="#cfb1ff" text-anchor="middle">Google Drive</text>
+<text x="650" y="385" font-size="16" font-weight="700" fill="#cfb1ff" text-anchor="middle">Harici bulut depolama</text>
 <text x="650" y="412" font-size="14" font-weight="700" fill="#bbbdc6" text-anchor="middle">Bağlı hesap</text></svg>

@@ -26,8 +26,8 @@
 <text x="522" y="251" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Bugünkü görev</text>
 <g transform="translate(696 235) scale(0.875)" fill="none" stroke="#a5caff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></g>
 <rect x="24" y="291" width="405" height="164" rx="10" fill="#28282d" stroke="none"/>
-<text x="41" y="324" font-size="18" font-weight="700" fill="#fafafa" text-anchor="start">Bekleyen onaylar</text>
-<text x="42" y="363" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Satın alma  ·  SA-218</text>
+<text x="41" y="324" font-size="18" font-weight="700" fill="#fafafa" text-anchor="start">Onay beklediklerim</text>
+<text x="42" y="363" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">Satın alma  ·  ST-218</text>
 <text x="410" y="363" font-size="16" font-weight="700" fill="#ffce86" text-anchor="end">₺24.600</text>
 <text x="42" y="419" font-size="16" font-weight="400" fill="#fafafa" text-anchor="start">İskonto  ·  T-826</text>
 <text x="410" y="419" font-size="16" font-weight="700" fill="#ffce86" text-anchor="end">%8</text>

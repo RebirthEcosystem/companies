@@ -36,7 +36,7 @@ Birim ve yönetici değişikliği geçerlilik tarihiyle ortak organizasyon kayd�
 
 ## Bu izni onaylarsam ekipte kim kalıyor?
 
-Antalya showroom’unda üç kişi çalışıyor. Cuma için bir izin onaylandı. Selin de aynı günü istiyor. Yöneticisi talebi açtığında ikinci izni de verirse yalnız Ece’nin kalacağını görüyor.
+Antalya showroom’unda üç kişi çalışıyor. Cuma için bir izin onaylandı. Gizem de aynı günü istiyor. Yöneticisi talebi açtığında ikinci izni de verirse yalnız Derya’nın kalacağını görüyor.
 
 <img src="gorseller/hr-izin.svg" width="800" alt="Haftalık kadro şeridinde cuma günü bir kişi kalıyor. Karar kartı talebi, hak ve bakiyeyi, kalan ekibi, zorunluluğu ve geri alma koşulunu gösteriyor.">
 
@@ -46,9 +46,9 @@ Kart açıkken başka bir izin onaylanırsa HR kadroyu yeniden kontrol eder. Esk
 
 ### Neden bu kadar iznim var?
 
-<img src="gorseller/hr-bakiye.svg" width="800" alt="Selin’in işe girişinden bugüne izin hakkı, kıdem eşiğinde değişen hak ve hesapta kullanılan ülke paketi sürümü aynı çizelgede.">
+<img src="gorseller/hr-bakiye.svg" width="800" alt="Gizem’in işe girişinden bugüne izin hakkı, kıdem eşiğinde değişen hak ve hesapta kullanılan ülke paketi sürümü aynı çizelgede.">
 
-Selin izin bakiyesini açtığında kıdem eşiğini, kazandığı hakkı, kullandığı izni ve ilgili tarihte uygulanan ülke paketi sürümünü görür. Hesabı HR yapar. Asistan hesabı kaynağıyla açıklar. Kayıtta bulunmayan bir hak için “Bulunamadı” yanıtını verir.
+Gizem izin bakiyesini açtığında kıdem eşiğini, kazandığı hakkı, kullandığı izni ve ilgili tarihte uygulanan ülke paketi sürümünü görür. Hesabı HR yapar. Asistan hesabı kaynağıyla açıklar. Kayıtta bulunmayan bir hak için “Bulunamadı” yanıtını verir.
 
 Yönetici kendi ekibinin izin ve devam durumunu görebilir. [WORK’te görev atayan kişi](work.md#ekip) yalnız müsaitlik bilgisini alır. İzin türü ve nedeni paylaşılmaz.
 
@@ -166,9 +166,9 @@ Asistan izin talebinizi hazırlayabilir. Siz teyit edip gönderirsiniz, yönetic
 
 ## Her çalışan için kullanıcı koltuğu gerekir mi?
 
-<img src="gorseller/hr-lisans.svg" width="800" alt="Hasan, Selin ve Mert aktif istihdam kapasitesinde sayılıyor. Örnekte yalnız bordro hazırlayan Mert adlandırılmış kullanıcı koltuğu kullanıyor.">
+<img src="gorseller/hr-lisans.svg" width="800" alt="Hasan, Gizem ve Mert aktif istihdam kapasitesinde sayılıyor. Örnekte yalnız bordro hazırlayan Mert adlandırılmış kullanıcı koltuğu kullanıyor.">
 
-[Aktif istihdam kapasitesi](../platform/lisans-sistemi.md#istihdam) aktif istihdam kayıtlarının sayısına göre ölçülür. Hesabı olmayan Hasan ve yalnız kendi işlemlerini yapan Selin için ayrıca kullanıcı koltuğu gerekmez. İK, bordro ve yönetici rollerinde çalışanlar adlandırılmış kullanıcıdır. Kapalı ağda kapasite imzalı lisans dosyasıyla çevrimdışı doğrulanır.
+[Aktif istihdam kapasitesi](../platform/lisans-sistemi.md#istihdam) aktif istihdam kayıtlarının sayısına göre ölçülür. Hesabı olmayan Hasan ve yalnız kendi işlemlerini yapan Gizem için ayrıca kullanıcı koltuğu gerekmez. İK, bordro ve yönetici rollerinde çalışanlar adlandırılmış kullanıcıdır. Kapalı ağda kapasite imzalı lisans dosyasıyla çevrimdışı doğrulanır.
 
 HR lisansı sona erdiğinde kayıtlar silinmez. Saklama süresi boyunca yetkili kişiler kayıtları okuyabilir ve dışa aktarabilir.
 

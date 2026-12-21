@@ -8,7 +8,7 @@
 <path d="M42 127l5 5 9 -11" fill="none" stroke="#191b21" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
 <text x="83" y="133" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="start">Satıcı</text>
 <text x="244" y="133" font-size="17" font-weight="400" fill="#90c5ff" text-anchor="start">Kimlik doğrulaması</text>
-<text x="498" y="133" font-size="17" font-weight="400" fill="#fafbfd" text-anchor="start">Deniz’in kimliği doğrulandı.</text>
+<text x="498" y="133" font-size="17" font-weight="400" fill="#fafbfd" text-anchor="start">Kerem’in kimliği doğrulandı.</text>
 <path d="M26 159H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
 <circle cx="49" cy="193" r="15" fill="#7fe3c3" stroke="none" stroke-width="1"/>
 <path d="M42 193l5 5 9 -11" fill="none" stroke="#191b21" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>

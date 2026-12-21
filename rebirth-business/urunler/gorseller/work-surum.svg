@@ -5,19 +5,19 @@
 <text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Yetkili görünüm   ·   ERP</text>
 <text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Teklif yenilendi. Görev hangi sürüme bağlı?</text>
 <rect x="26" y="117" width="367" height="185" fill="#252830" rx="11" stroke="none"/>
-<text x="46" y="155" font-size="20" font-weight="700" fill="#90c5ff" text-anchor="start">T-826    /    Sürüm 2</text>
+<text x="46" y="155" font-size="20" font-weight="700" fill="#90c5ff" text-anchor="start">T-880    /    Sürüm 2</text>
 <text x="46" y="192" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Görev açıldığında</text>
 <text x="46" y="235" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Miktar</text>
 <text x="370" y="235" font-size="17" font-weight="700" fill="#90c5ff" text-anchor="end">300 adet</text>
 <text x="46" y="271" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Birim fiyat</text>
-<text x="370" y="271" font-size="17" font-weight="700" fill="#90c5ff" text-anchor="end">8.000 TL</text>
+<text x="370" y="271" font-size="17" font-weight="700" fill="#90c5ff" text-anchor="end">7.500 TL</text>
 <rect x="487" y="117" width="367" height="185" fill="#252830" rx="11" stroke="none"/>
-<text x="507" y="155" font-size="20" font-weight="700" fill="#ffd183" text-anchor="start">T-826    /    Sürüm 3</text>
+<text x="507" y="155" font-size="20" font-weight="700" fill="#ffd183" text-anchor="start">T-880    /    Sürüm 3</text>
 <text x="507" y="192" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Şu anda</text>
 <text x="507" y="235" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Miktar</text>
 <text x="831" y="235" font-size="17" font-weight="700" fill="#ffd183" text-anchor="end">320 adet</text>
 <text x="507" y="271" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Birim fiyat</text>
-<text x="831" y="271" font-size="17" font-weight="700" fill="#ffd183" text-anchor="end">7.900 TL</text>
+<text x="831" y="271" font-size="17" font-weight="700" fill="#ffd183" text-anchor="end">7.400 TL</text>
 <path d="M407 208H472l-7 -6m7 6l-7 6" fill="none" stroke="#ffd183" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
 <path d="M65 302v31h35" fill="none" stroke="#90c5ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
 <circle cx="65" cy="302" r="6" fill="#90c5ff" stroke="none" stroke-width="1"/>

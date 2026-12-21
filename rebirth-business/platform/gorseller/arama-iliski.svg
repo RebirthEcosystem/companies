@@ -23,7 +23,7 @@
 <rect x="517" y="231" width="219" height="104" rx="13" fill="#282a32"/>
 <circle cx="538" cy="260" r="5" fill="#95c1ff"/>
 <text x="554" y="266" font-size="16" fill="#95c1ff" font-weight="700" text-anchor="start">Destek talebi</text>
-<text x="533" y="307" font-size="16" fill="#f7f8fc" font-weight="400" text-anchor="start">T-512  ·  Teslimat</text>
+<text x="533" y="307" font-size="16" fill="#f7f8fc" font-weight="400" text-anchor="start">#512  ·  Teslimat</text>
 <rect x="267" y="160" width="226" height="97" rx="13" fill="#19413d"/>
 <text x="380" y="200" font-size="19" fill="#74e2c0" font-weight="700" text-anchor="middle">Fatura F-184</text>
 <text x="380" y="229" font-size="15" fill="#f7f8fc" font-weight="400" text-anchor="middle">Mobilya A.Ş.</text>

@@ -2,9 +2,9 @@
 
 **“Tek koli geldi. Diğeri nerede?”**
 
-Bayi telefonda. Depo 50 sandalye göndermiş, bayi 30 tane saymış. [Destek Masası’ndaki](destek-masasi.md) talebi açtığınızda ilk koliyi Ece Kaya’nın saat 10.15’te teslim aldığını görürsünüz. Kalan 20 sandalye ikinci kolide. Taşıyıcının son kaydı saat 08.40’ta aktarma merkezinden gelmiş.
+Bayi telefonda. Depo 50 sandalye göndermiş, bayi 30 tane saymış. [Destek Masası’ndaki](destek-masasi.md) talebi açtığınızda ilk koliyi Hakan Er’in saat 10.15’te teslim aldığını görürsünüz. Kalan 20 sandalye ikinci kolide. Taşıyıcının son kaydı saat 08.40’ta aktarma merkezinden gelmiş.
 
-<img src="gorseller/lojistik-koli.svg" width="800" alt="İlk koliyi Ece Kaya teslim aldı. İkinci koliye ait son bildirim aktarma merkezinden. Güncel konumu henüz bilinmiyor.">
+<img src="gorseller/lojistik-koli.svg" width="800" alt="İlk koliyi Hakan Er teslim aldı. İkinci koliye ait son bildirim aktarma merkezinden. Güncel konumu henüz bilinmiyor.">
 
 Rebirth Lojistik’te sipariş satırından kolinin içine, taşıyıcının son bildiriminden teslim alan kişinin imzasına kadar ilerleyebilirsiniz. Kendi aracınızla çıktığınız seferleri de aynı yerden izler, ay sonunda taşıyıcının faturasını ve size aktardığı tahsilatları gönderi gönderi kontrol edersiniz.
 
@@ -114,9 +114,9 @@ Bir taşıyıcıyı seçip aynı bölgedeki bayilere zamanında ulaşan gönderi
 
 ## Aynı sözleşmeyle çalışan iki şirket
 
-[Entegrasyon Merkezi’nde](entegrasyon.md) Mobilya A.Ş. sevkiyatları K-01, Yazılım A.Ş. cihaz iadeleri K-02 bağlantısını kullanır. Her ikisinde yetkiniz varsa iki şirketi aynı listede görürsünüz. Etiket alma, iptal ve toplu işlem için tek şirket seçersiniz.
+[Entegrasyon Merkezi’nde](entegrasyon.md) Mobilya A.Ş. sevkiyatları BG-01, Yazılım A.Ş. cihaz iadeleri BG-02 bağlantısını kullanır. Her ikisinde yetkiniz varsa iki şirketi aynı listede görürsünüz. Etiket alma, iptal ve toplu işlem için tek şirket seçersiniz.
 
-<img src="gorseller/lojistik-sirket.svg" width="800" alt="K-01 seçildiğinde etiket yalnız Mobilya A.Ş. adına alınır. Yazılım A.Ş. kapsam dışındadır.">
+<img src="gorseller/lojistik-sirket.svg" width="800" alt="BG-01 seçildiğinde etiket yalnız Mobilya A.Ş. adına alınır. Yazılım A.Ş. kapsam dışındadır.">
 
 Yalnızca Mobilya A.Ş. yetkiniz varsa diğer şirketin gönderilerini, sayılarını veya takip numaralarını göremezsiniz. Yapay zekâ özetleri de aynı [şirket sınırına](../platform/sirket-yapisi-ve-calisma-baglami.md) uyar.
 

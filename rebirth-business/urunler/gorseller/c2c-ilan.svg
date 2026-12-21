@@ -45,10 +45,10 @@
 <rect x="440" y="109" width="226" height="30" fill="#213932" rx="15" stroke="none"/>
 <text x="453" y="129" font-size="14" font-weight="700" fill="#7fe3c3" text-anchor="start">Satış kaydıyla doğrulandı</text>
 <text x="440" y="181" font-size="32" font-weight="700" fill="#fafbfd" text-anchor="start">12.000 TL</text>
-<text x="440" y="212" font-size="17" font-weight="400" fill="#b8bfcc" text-anchor="start">Takım fiyatı   ·   Deniz</text>
+<text x="440" y="212" font-size="17" font-weight="400" fill="#b8bfcc" text-anchor="start">Takım fiyatı   ·   Kerem</text>
 <path d="M440 230H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
 <text x="440" y="259" font-size="18" font-weight="700" fill="#90c5ff" text-anchor="start">Ürün kartından</text>
 <text x="440" y="285" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">M2  /  Ceviz  ·  45 × 48 cm</text>
-<text x="440" y="322" font-size="18" font-weight="700" fill="#7fe3c3" text-anchor="start">Deniz’in notu</text>
+<text x="440" y="322" font-size="18" font-weight="700" fill="#7fe3c3" text-anchor="start">Kerem’in notu</text>
 <text x="440" y="348" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Bir oturakta hafif çizik var.</text>
 </svg>

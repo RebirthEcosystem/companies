@@ -6,16 +6,16 @@
 <path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="28" y="99" font-size="16" font-weight="700" fill="#8be0be" text-anchor="start">Tümü</text>
 <text x="115" y="99" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Güvenlik</text>
-<text x="245" y="99" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">İşlemler</text>
+<text x="245" y="99" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Onaylar</text>
 <text x="365" y="99" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Sistem</text>
 <g transform="translate(703 81) scale(0.875)" fill="none" stroke="#bbbdc6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"/><circle cx="12" cy="12" r="3"/></g>
 <path d="M26 116H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="27" y="114" width="48" height="3" rx="1" fill="#8be0be" stroke="none"/>
 <rect x="25" y="138" width="46" height="46" rx="10" fill="#28282d" stroke="none"/>
 <g transform="translate(36 149) scale(1.0)" fill="none" stroke="#ff9292" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="M12 8v4"/><path d="M12 16h.01"/></g>
-<text x="89" y="145" font-size="14" font-weight="700" fill="#ff9292" text-anchor="start">Rebirth Kimlik</text>
+<text x="89" y="145" font-size="14" font-weight="700" fill="#ff9292" text-anchor="start">Rebirth Hesabı</text>
 <text x="89" y="171" font-size="19" font-weight="700" fill="#fafafa" text-anchor="start">Yeni cihazdan oturum açıldı</text>
-<text x="89" y="196" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">Windows · Chrome</text>
+<text x="89" y="196" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">Masaüstü · Tarayıcı</text>
 <text x="700" y="167" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Şimdi</text>
 <rect x="719" y="157" width="9" height="9" rx="5" fill="#a5caff" stroke="none"/>
 <path d="M26 211H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
@@ -23,13 +23,13 @@
 <g transform="translate(36 245) scale(1.0)" fill="none" stroke="#ffce86" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></g>
 <text x="89" y="241" font-size="14" font-weight="700" fill="#ffce86" text-anchor="start">Rebirth ERP</text>
 <text x="89" y="267" font-size="19" font-weight="700" fill="#fafafa" text-anchor="start">Satın alma onayı bekliyor</text>
-<text x="89" y="292" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">SA-2026-00421 · Merkez</text>
+<text x="89" y="292" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">ST-2026-00421 · Merkez</text>
 <text x="700" y="263" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">5 dk</text>
 <rect x="719" y="253" width="9" height="9" rx="5" fill="#a5caff" stroke="none"/>
 <path d="M26 307H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="25" y="330" width="46" height="46" rx="10" fill="#28282d" stroke="none"/>
 <g transform="translate(36 341) scale(1.0)" fill="none" stroke="#a5caff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"/><path d="M21 16v2a4 4 0 0 1-4 4h-5"/></g>
-<text x="89" y="337" font-size="14" font-weight="700" fill="#a5caff" text-anchor="start">Rebirth Destek</text>
+<text x="89" y="337" font-size="14" font-weight="700" fill="#a5caff" text-anchor="start">Destek Masası</text>
 <text x="89" y="363" font-size="19" font-weight="700" fill="#fafafa" text-anchor="start">Yeni destek talebi atandı</text>
 <text x="89" y="388" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">#1048 · Yüksek öncelik</text>
 <text x="700" y="359" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">12 dk</text>
@@ -37,7 +37,7 @@
 <path d="M26 403H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="25" y="426" width="46" height="46" rx="10" fill="#28282d" stroke="none"/>
 <g transform="translate(36 437) scale(1.0)" fill="none" stroke="#cfb1ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></g>
-<text x="89" y="433" font-size="14" font-weight="700" fill="#cfb1ff" text-anchor="start">Rebirth Drive</text>
+<text x="89" y="433" font-size="14" font-weight="700" fill="#cfb1ff" text-anchor="start">AI Drive</text>
 <text x="89" y="459" font-size="19" font-weight="700" fill="#fafafa" text-anchor="start">Sizinle bir dosya paylaşıldı</text>
 <text x="89" y="484" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">2026 fiyat listesi.xlsx</text>
 <text x="700" y="455" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">24 dk</text>

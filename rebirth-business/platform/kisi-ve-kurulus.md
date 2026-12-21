@@ -16,7 +16,7 @@ Kişi ve Kuruluş Hizmeti, Rebirth uygulamalarının aynı kişi ve kuruluşla i
 |---|---|---|
 | Kişi | Selin Akın | Ad, iletişim bilgileri ve tercih edilen hitap |
 | Kuruluş | Atlas Yapı | Kuruluşun adı ve kurumsal iletişim yolları |
-| İlişki | Ekimden beri satın alma sorumlusu | Görev, başlangıç ve bitiş tarihi |
+| İlişki | 18 Aralık’tan beri Atlas Yapı satın alma sorumlusu | Görev, başlangıç ve bitiş tarihi |
 | İletişim noktası | Satın alma ekibinin ortak adresi | Adresi kullanan ekip veya muhatap |
 | Uygulama kaydı | Hazirandaki teklif | Muhatap bilgisi belgenin geçmişinde korunur |
 

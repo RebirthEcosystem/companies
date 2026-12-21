@@ -6,7 +6,7 @@
 
 Mobilya A.Ş. kargo hesabını bağladığında satış ekibi gönderinin durumunu siparişten, destek ekibi müşteri talebinden takip eder. İki ekibin de kargo şirketinin API anahtarını bilmesi gerekmez. Durum sorgulama izni, gönderi oluşturma veya iptal etme yetkisi vermez.
 
-<img src="gorseller/anahtar-baglanti.svg" width="760" alt="Mobilya A.Ş. K-01 kargo bağlantısında anahtar maskeli. Son sınama, son kullanım ve durum sorgulama izni görünüyor.">
+<img src="gorseller/anahtar-baglanti.svg" width="760" alt="Mobilya A.Ş. BG-01 kargo bağlantısında anahtar maskeli. Son sınama, son kullanım ve durum sorgulama izni görünüyor.">
 
 ## İlk bağlantınızı kurarken
 
@@ -31,7 +31,7 @@ Bağlantının çalıştığı ortam saklama yerini belirler. Müşteri düğüm
 
 | Örnek | [Rebirth AI Identity](../urunler/ai-identity.md) | Gizli Anahtarlar |
 |---|---|---|
-| Kargo | Kurumsal kasadaki portal hesabı ve desteklenen izole web oturumu | K-01 bağlantısının API anahtarı |
+| Kargo | Kurumsal kasadaki portal hesabı ve desteklenen izole web oturumu | BG-01 bağlantısının API anahtarı |
 | Kişisel e-posta | Kişinin kasasına kaydettiği giriş parolası | [AI Mail](../urunler/ai-mail.md) için sağlayıcının verdiği kişisel erişim belirteci |
 | Yazılım geliştirme | Geliştiricinin sakladığı özel erişim bilgileri | Gelen webhook iletilerini doğrulayan hizmet anahtarı |
 

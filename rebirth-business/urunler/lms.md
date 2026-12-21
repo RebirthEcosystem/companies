@@ -2,9 +2,9 @@
 
 **“M2’nin menteşesini değiştirdik. Bayide yeni montajı kim biliyor?”**
 
-Ekin Bayi’de Selin ve Mert yeni pimin nasıl takılacağını öğrendi. Deniz’in de tamamlama belgesi var. Ancak Deniz eğitimi aldığında derste eski çizim kullanılıyordu. Şimdi telefonunda yalnız değişen adımı anlatan **Ne değişti?** modülü onu bekliyor.
+Ekin Bayi’de Nazlı ve Mert yeni pimin nasıl takılacağını öğrendi. Okan’ın de tamamlama belgesi var. Ancak Okan eğitimi aldığında derste eski çizim kullanılıyordu. Şimdi telefonunda yalnız değişen adımı anlatan **Ne değişti?** modülü onu bekliyor.
 
-<img src="gorseller/lms-surum.svg" width="800" alt="Ekin Bayi’de Selin ve Mert M2 kurulumunun dördüncü sürümünü tamamladı. Deniz’in üçüncü sürüm belgesi korunuyor ve fark modülü bekliyor.">
+<img src="gorseller/lms-surum.svg" width="800" alt="Ekin Bayi’de Nazlı ve Mert M2 kurulumunun dördüncü sürümünü tamamladı. Okan’ın üçüncü sürüm belgesi korunuyor ve fark modülü bekliyor.">
 
 Rebirth LMS ile çalışanlarınıza, bayilerinize ve müşterilerinize eğitim hazırlayabilir, atayabilir ve sonuçlarını izleyebilirsiniz. **Kimin hangi sürümü, hangi yöntemle tamamladığını** görür, bilgi değiştiğinde yeniden eğitim alması gerekenleri bulursunuz.
 
@@ -18,13 +18,13 @@ Rebirth LMS ile çalışanlarınıza, bayilerinize ve müşterilerinize eğitim 
 
 Mobilya A.Ş. güçlendirilmiş menteşe pimini gösteren çizimi [Drive’a](ai-drive.md) yükledi. İçerik sahibi çizimden onu kullanan derslere, o dersleri tamamlayanlara ve geçerli belgelere kadar değişikliğin etkisini izliyor.
 
-<img src="gorseller/lms-etki.svg" width="800" alt="Yeni pim çiziminden M2 kurulum dersine ve Deniz’in önceki belgesine ulaşılıyor. İçerik sahibi yeniden eğitim gerektiğine karar veriyor.">
+<img src="gorseller/lms-etki.svg" width="800" alt="Yeni pim çiziminden M2 kurulum dersine ve Okan’ın önceki belgesine ulaşılıyor. İçerik sahibi yeniden eğitim gerektiğine karar veriyor.">
 
 Her düzeltme tekrar gerektirmez. LMS etkilenen kayıtları gösterir. İçerik sahibi hangi bölümün yeniden öğrenilmesi gerektiğine karar verir. Koordinatör yalnızca o bölümü eski sürümü tamamlayanlara atayabilir. [Ülke paketi](../platform/yerellestirme.md) tam tekrar gerektiriyorsa atama ekranında fark modülünün neden yetmediğini görürsünüz.
 
 ### Eski belgeyi açtığımda hangi çizimi görürüm?
 
-Deniz’in üçüncü sürümde gördüğü çizimi açarsınız. Dördüncü sürüm yayımlandığında eski tamamlama kaydı ve belgesi kendiliğinden yükselmez. ERP’de M2’nin kodu değişirse ürün kimliğine bağlı dersin bağlantısı korunur.
+Okan’ın üçüncü sürümde gördüğü çizimi açarsınız. Dördüncü sürüm yayımlandığında eski tamamlama kaydı ve belgesi kendiliğinden yükselmez. ERP’de M2’nin kodu değişirse ürün kimliğine bağlı dersin bağlantısı korunur.
 
 Ders, modül, program ve sınav sürümlerini eğitim yönetiminde hazırlarsınız. Video, belge, görsel ve etkileşimli bölümlerde kullanılan kaynak sürümlerini yayın sırasında sabitlersiniz. Kaynak sabitlenemiyorsa yayın durur ve nedeni gösterilir. Gerektiğinde [Karar ve Onay](../platform/karar-ve-onay.md) üzerinden yayın onayı alırsınız. Yayımlanan sürüm değişmez. Düzeltme yeni sürümle çıkar. Tamamlama kaydı bulunan sürüm yalnızca arşivlenebilir.
 
@@ -117,9 +117,9 @@ Akademinizi şirketinize ait bir [Satış ve Yayın Noktası](../platform/satis-
 
 ### Bayi çalışanı başka bir kuruluşa geçtiğinde
 
-<img src="gorseller/lms-kurulus.svg" width="800" alt="Selin’in Ekin Bayi dönemindeki kayıtları korunur. Atlas Yapı önceki sonuçları kendiliğinden göremez.">
+<img src="gorseller/lms-kurulus.svg" width="800" alt="Nazlı’nın Ekin Bayi dönemindeki kayıtları korunur. Atlas Yapı önceki sonuçları kendiliğinden göremez.">
 
-Dış katılımcı [Rebirth Hesabı](hesap.md) ile kuruluşu adına, [dış taraf erişimiyle](yonetim.md#dis-taraf) girer. Belge verilmeyen kısa içeriklerde süreli davet bağlantısı da kullanılabilir. Selin Ekin Bayi’den ayrıldığında eski kuruluş onun bundan sonraki eğitimlerine erişemez. Atlas Yapı önceki sonuçları yalnız Selin izin verirse ve üreticinin politikası uygunsa görebilir.
+Dış katılımcı [Rebirth Hesabı](hesap.md) ile kuruluşu adına, [dış taraf erişimiyle](yonetim.md#dis-taraf) girer. Belge verilmeyen kısa içeriklerde süreli davet bağlantısı da kullanılabilir. Nazlı Ekin Bayi’den ayrıldığında eski kuruluş onun bundan sonraki eğitimlerine erişemez. Atlas Yapı önceki sonuçları yalnız Nazlı izin verirse ve üreticinin politikası uygunsa görebilir.
 
 <a id="baglanti"></a>
 

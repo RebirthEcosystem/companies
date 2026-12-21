@@ -16,9 +16,9 @@ Brifing hangi hesapların ne zamana kadar tarandığını da gösterir. Bağlant
 
 ## Tek gelen kutusu, doğru gönderen hesap
 
-[Rebirth Hesabınızla](hesap.md) başlayıp mevcut Gmail veya IMAP/SMTP hesaplarınızı bağlarsınız. Adreslerinizi ve posta sağlayıcınızı korursunuz. Kişisel kullanım için şirket, ERP veya başka bir iş uygulaması gerekmez. Hesapları okumak, posta kutusunda değişiklik yapmak ve ileti göndermek ayrı izinlere bağlıdır.
+[Rebirth Hesabınızla](hesap.md) başlayıp mevcut e-posta hesaplarınızı sağlayıcı bağlantısı veya IMAP/SMTP ile bağlarsınız. Adreslerinizi ve posta sağlayıcınızı korursunuz. Kişisel kullanım için şirket, ERP veya başka bir iş uygulaması gerekmez. Hesapları okumak, posta kutusunda değişiklik yapmak ve ileti göndermek ayrı izinlere bağlıdır.
 
-Şirket, hesap ve klasör seçiminizle liste ve sayaçlar birlikte değişir. Aynı Gmail iletisi birkaç etiket taşısa da birleşik sayımda bir kez yer alır. Farklı hesaplara yayılan bir konuşma ileti başlıklarındaki yanıt ilişkileriyle izlenir. Konu satırının benzemesi iki yazışmayı veya iki işi birleştirmeye yetmez.
+Şirket, hesap ve klasör seçiminizle liste ve sayaçlar birlikte değişir. Etiket kullanan bir sağlayıcıda aynı ileti birkaç etiket taşısa da birleşik sayımda bir kez yer alır. Farklı hesaplara yayılan bir konuşma ileti başlıklarındaki yanıt ilişkileriyle izlenir. Konu satırının benzemesi iki yazışmayı veya iki işi birleştirmeye yetmez.
 
 <img src="gorseller/mail-sirket.svg" width="720" alt="Kişisel kutu ve iki şirket aynı listede. Tasarım A.Ş. adına yanıt şirketin yetkili proje hesabından çıkıyor.">
 

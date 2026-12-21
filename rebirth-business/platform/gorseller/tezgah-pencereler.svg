@@ -21,24 +21,20 @@
 <text x="423" y="240" font-size="16" font-weight="700" fill="#25262e" text-anchor="end">Tutar</text>
 <path d="M40 257H425" fill="none" stroke="#dbd8d0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="41" y="286" font-size="15" font-weight="400" fill="#25262e" text-anchor="start">M2 sandalye</text>
-<text x="281" y="286" font-size="15" font-weight="700" fill="#25262e" text-anchor="end">12</text>
-<text x="423" y="286" font-size="16" font-weight="700" fill="#25262e" text-anchor="end">₺28.800</text>
+<text x="281" y="286" font-size="15" font-weight="700" fill="#25262e" text-anchor="end">10</text>
+<text x="423" y="286" font-size="16" font-weight="700" fill="#25262e" text-anchor="end">₺100.000</text>
 <path d="M40 303H425" fill="none" stroke="#dbd8d0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="41" y="332" font-size="15" font-weight="400" fill="#25262e" text-anchor="start">M4 masa</text>
-<text x="281" y="332" font-size="15" font-weight="700" fill="#25262e" text-anchor="end">3</text>
-<text x="423" y="332" font-size="16" font-weight="700" fill="#25262e" text-anchor="end">₺18.000</text>
-<path d="M40 349H425" fill="none" stroke="#dbd8d0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="41" y="378" font-size="15" font-weight="400" fill="#25262e" text-anchor="start"></text>
 <text x="281" y="378" font-size="15" font-weight="700" fill="#25262e" text-anchor="end">Toplam</text>
-<text x="423" y="378" font-size="16" font-weight="700" fill="#25262e" text-anchor="end">₺46.800</text>
+<text x="423" y="378" font-size="16" font-weight="700" fill="#25262e" text-anchor="end">₺100.000</text>
 <text x="473" y="166" font-size="20" font-weight="700" fill="#25262e" text-anchor="start">M2 sandalye</text>
 <text x="473" y="194" font-size="16" font-weight="400" fill="#62636b" text-anchor="start">Ana depo</text>
 <text x="473" y="253" font-size="40" font-weight="700" fill="#25262e" text-anchor="start">18</text>
 <text x="533" y="252" font-size="15" font-weight="400" fill="#62636b" text-anchor="start">adet kullanılabilir</text>
 <rect x="473" y="275" width="242" height="8" rx="4" fill="#d6d4cd" stroke="none"/>
-<rect x="473" y="275" width="161" height="8" rx="4" fill="#27806b" stroke="none"/>
+<rect x="473" y="275" width="134" height="8" rx="4" fill="#27806b" stroke="none"/>
 <text x="473" y="313" font-size="15" font-weight="400" fill="#62636b" text-anchor="start">Satış olursa</text>
-<text x="715" y="313" font-size="16" font-weight="700" fill="#25262e" text-anchor="end">6 adet</text>
+<text x="715" y="313" font-size="16" font-weight="700" fill="#25262e" text-anchor="end">8 adet</text>
 <rect x="472" y="342" width="244" height="44" rx="10" fill="#e1ebe6" stroke="none"/>
 <text x="594" y="370" font-size="15" font-weight="700" fill="#21584b" text-anchor="middle">Fiyat geçmişini aç</text>
 <rect x="24" y="432" width="228" height="30" rx="15" fill="#303036" stroke="none"/>

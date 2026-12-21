@@ -132,7 +132,7 @@ Klasörü bir ekiple, dosyayı seçtiğiniz kişilerle paylaşabilirsiniz. Taş�
 | Hibrit | İçerik kendi sunucunuzda kalır ve doğrudan oradan indirilir. Arayüz bulutta çalışır. Dosya adları, klasörler ve etiketler gibi buluta gidecek bilgileri görerek bu seçimi onaylarsınız. |
 | Yerel | Dosya içeriği, bilgileri ve yönetim arayüzü kendi düğümünüzde kalır. |
 
-**Google Drive** seçilebilir bir depolama hedefidir. [Store](store.md) üzerinden edindiğiniz bağlantıyı [Bağlantılarım](baglantilarim.md) içinde yetkilendirirsiniz. İçerik Google hesabında tutulur. Rebirth içindeki seçim, sürüm ve erişim işlemlerini yine Drive yönetir. [Kısıtlı ve kapalı ağlarda](../platform/sistem-sagligi.md#bağlantı-profilleri) Drive yerel çalışır. Hibrit kullanım ve dış depolama bağlantısı açılmaz.
+**Harici bulut depolama hesabınız** seçilebilir bir depolama hedefidir. [Store](store.md) üzerinden edindiğiniz bağlantıyı [Bağlantılarım](baglantilarim.md) içinde yetkilendirirsiniz. İçerik o hesapta tutulur. Rebirth içindeki seçim, sürüm ve erişim işlemlerini yine Drive yönetir. [Kısıtlı ve kapalı ağlarda](../platform/sistem-sagligi.md#bağlantı-profilleri) Drive yerel çalışır. Hibrit kullanım ve dış depolama bağlantısı açılmaz.
 
 <img src="gorseller/drive-koruma.svg" width="800" alt="Seçilen dış hesapta üçüncü sürümün korunacağı doğrulanamadığından F-119 taslakta kalıyor.">
 

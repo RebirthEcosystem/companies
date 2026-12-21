@@ -55,7 +55,7 @@ Doğrudan ERP’deki teklifi açabilirsiniz. Home’a uğramak gerekmez. Hangi y
 
 **Üç satın alma talebinden ikisini bugün onaylayın.** Mobilya A.Ş.’nin ana deposu için sandalye ve masa taleplerini seçtiğinizde toplam 42.600 TL görürsünüz. Üçüncü talebin fiyatı değiştiği için onu ayrıca incelersiniz. Onayınız yalnızca önizlemede gördüğünüz iki talebi kapsar.
 
-<img src="gorseller/toplu-karar-satinalma.svg" width="720" alt="SA-218 ve SA-219 toplam 42.600 TL. Fiyatı değişen SA-220 seçimin dışında.">
+<img src="gorseller/toplu-karar-satinalma.svg" width="720" alt="ST-218 ve ST-219 toplam 42.600 TL. Fiyatı değişen ST-220 seçimin dışında.">
 
 Her satırda kararın dayanağını ve sonucunu inceleyin. Birden fazla şirketi görseniz bile her toplu kararı tek şirket için verirsiniz. İlgili uygulama işlem anında her kayıt için yetkinizi, kullanım hakkınızı ve iş kurallarını yeniden kontrol eder. Tutar, kapsam, dayanak veya yetki değişirse etkilenen satır eski onayla işleme alınmaz.
 

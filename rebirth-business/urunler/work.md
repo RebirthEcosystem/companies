@@ -2,7 +2,7 @@
 
 **“M2’nin yeni menteşesini cumaya kadar test edelim.”**
 
-Pazartesi toplantısında Mert bu cümleyi seçiyor. Kalite ekibinden Ece testi üstleniyor. Cuma günü Mert görevi açtığında toplantıda ne konuştuklarını, tedarikçinin hangi raporu gönderdiğini ve teslimin neden hâlâ kabul beklediğini aynı yerde görüyor.
+Pazartesi toplantısında Mert bu cümleyi seçiyor. Satış müdürü Ece Kaya, müşteriye söz verilen testi üstleniyor. Cuma günü Mert görevi açtığında toplantıda ne konuştuklarını, tedarikçinin hangi raporu gönderdiğini ve teslimin neden hâlâ kabul beklediğini aynı yerde görüyor.
 
 <img src="gorseller/work-soz.svg" width="800" alt="Toplantı notunda seçilen cümleden AI Asistan bir görev taslağı hazırlıyor. Sorumlu Ece, tarih cuma, tamamlanma koşulu test raporunun kabulü.">
 
@@ -26,9 +26,9 @@ Davetler [Bildirim](bildirim.md) ve [İletişim Merkezi](iletisim.md) üzerinden
 
 ## Teklif değişti. Ölçü onayı görevim hâlâ geçerli mi?
 
-Deniz Otelcilik’in restoranı için ölçüleri kontrol edeceksiniz. Görev açıldığında T-826 teklifinde 300 sandalye vardı. Satış ekibi miktarı 320’ye çıkardı, birim fiyatı da değiştirdi. Eski yerleşim planı hâlâ yeterli mi?
+Deniz Otelcilik’in restoranı için ölçüleri kontrol edeceksiniz. Görev açıldığında T-880 teklifinde 300 sandalye vardı. Satış ekibi miktarı 320’ye çıkardı, birim fiyatı da değiştirdi. Eski yerleşim planı hâlâ yeterli mi?
 
-<img src="gorseller/work-surum.svg" width="800" alt="T-826’nın ikinci sürümündeki 300 adet ve 8.000 TL ile üçüncü sürümündeki 320 adet ve 7.900 TL karşılaştırılıyor. Teklifi açamayan kullanıcı yalnız değişiklik uyarısını görüyor.">
+<img src="gorseller/work-surum.svg" width="800" alt="T-880’in ikinci sürümündeki 300 adet ve 7.500 TL ile üçüncü sürümündeki 320 adet ve 7.400 TL karşılaştırılıyor. Teklifi açamayan kullanıcı yalnız değişiklik uyarısını görüyor.">
 
 **Dayanağı değişti** uyarısı geldiğinde görevin ilk bağlandığı sürüm korunur. Yetkiniz varsa iki sürümü karşılaştırır, işi yeni sürüme göre sürdürür veya artık gerekmiyorsa kapatırsınız. Sipariş iptal edildiğinde ya da çizim yenilendiğinde de hangi işlerin etkilendiğini görürsünüz.
 

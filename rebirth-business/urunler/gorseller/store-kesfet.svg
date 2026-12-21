@@ -26,7 +26,7 @@
 <rect x="400" y="208" width="178" height="142" rx="10" fill="none" stroke="#414145"/>
 <rect x="408" y="216" width="162" height="57" rx="7" fill="#2d2d30" stroke="none"/>
 <g transform="translate(474 229) scale(1.25)" fill="none" stroke="#f4f4f5" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"/><path d="M21 16v2a4 4 0 0 1-4 4h-5"/></g>
-<text x="411" y="295" font-size="14" font-weight="700" fill="#fafafa" text-anchor="start">Rebirth Support</text>
+<text x="411" y="295" font-size="14" font-weight="700" fill="#fafafa" text-anchor="start">Destek Masası</text>
 <text x="411" y="314" font-size="13" font-weight="400" fill="#bcbcc1" text-anchor="start">Destek masası</text>
 <text x="411" y="337" font-size="12" font-weight="400" fill="#bcbcc1" text-anchor="start">İncele</text>
 <rect x="22" y="360" width="178" height="142" rx="10" fill="none" stroke="#414145"/>
@@ -51,13 +51,13 @@
 <text x="22" y="555" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">Bağlantılar ve entegrasyonlar</text>
 <rect x="22" y="573" width="42" height="42" rx="10" fill="#303033" stroke="none"/>
 <g transform="translate(32 583) scale(0.9166666666666666)" fill="none" stroke="#f4f4f5" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/></g>
-<text x="78" y="589" font-size="15" font-weight="700" fill="#fafafa" text-anchor="start">Netgsm</text>
+<text x="78" y="589" font-size="15" font-weight="700" fill="#fafafa" text-anchor="start">SMS sağlayıcısı</text>
 <text x="78" y="609" font-size="13" font-weight="400" fill="#bcbcc1" text-anchor="start">SMS ve iletişim</text>
 <rect x="508" y="578" width="70" height="31" rx="10" fill="none" stroke="#414145"/>
 <text x="543" y="598" font-size="13" font-weight="400" fill="#fafafa" text-anchor="middle">İncele</text>
 <rect x="22" y="629" width="42" height="42" rx="10" fill="#303033" stroke="none"/>
 <g transform="translate(32 639) scale(0.9166666666666666)" fill="none" stroke="#f4f4f5" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></g>
-<text x="78" y="645" font-size="15" font-weight="700" fill="#fafafa" text-anchor="start">Microsoft 365</text>
+<text x="78" y="645" font-size="15" font-weight="700" fill="#fafafa" text-anchor="start">E-posta sağlayıcısı</text>
 <text x="78" y="665" font-size="13" font-weight="400" fill="#bcbcc1" text-anchor="start">Kurumsal kimlik ve e-posta</text>
 <rect x="508" y="634" width="70" height="31" rx="10" fill="none" stroke="#414145"/>
 <text x="543" y="654" font-size="13" font-weight="400" fill="#fafafa" text-anchor="middle">İncele</text>

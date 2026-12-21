@@ -10,7 +10,7 @@
 <path d="M514 155V364" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 6"/>
 <circle cx="50" cy="188" r="18" fill="#7fe3c3" stroke="none" stroke-width="1"/>
 <text x="50" y="193" font-size="14" font-weight="700" fill="#191b21" text-anchor="middle">S</text>
-<text x="85" y="194" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Selin</text>
+<text x="85" y="194" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Nazlı</text>
 <path d="M210 188H546" fill="none" stroke="#323641" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
 <circle cx="514" cy="188" r="13" fill="#7fe3c3" stroke="none" stroke-width="1"/>
 <text x="514" y="193" font-size="14" font-weight="700" fill="#191b21" text-anchor="middle">✓</text>
@@ -26,7 +26,7 @@
 <text x="603" y="270" font-size="14" font-weight="700" fill="#7fe3c3" text-anchor="start">Tamamladı</text>
 <circle cx="50" cy="342" r="18" fill="#ffd183" stroke="none" stroke-width="1"/>
 <text x="50" y="347" font-size="14" font-weight="700" fill="#191b21" text-anchor="middle">D</text>
-<text x="85" y="348" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Deniz</text>
+<text x="85" y="348" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Okan</text>
 <path d="M210 342H546" fill="none" stroke="#323641" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
 <path d="M322 342H514" fill="none" stroke="#ffd183" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
 <circle cx="514" cy="342" r="10" fill="#191b21" stroke="#ffd183" stroke-width="2"/>
@@ -35,5 +35,5 @@
 <rect x="590" y="327" width="193" height="30" fill="#382e24" rx="15" stroke="none"/>
 <text x="603" y="347" font-size="14" font-weight="700" fill="#ffd183" text-anchor="start">Fark modülü bekliyor</text>
 <path d="M26 380H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<text x="28" y="408" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Deniz’in belgesi, tamamladığı üçüncü sürümü doğrular.</text>
+<text x="28" y="408" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Okan’ın belgesi, tamamladığı üçüncü sürümü doğrular.</text>
 </svg>

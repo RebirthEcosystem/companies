@@ -28,13 +28,13 @@ Bağlantı profilinin dışarıya yayın izni, dışarıdan form yanıtı alma i
 
 ## Aynı sağlayıcı hesabı, ayrı şirket bağlantıları
 
-<img src="gorseller/entegrasyon-sirket.svg" width="720" alt="Aynı kargo sağlayıcısı hesabında Mobilya A.Ş. sevkiyat için K-01, Yazılım A.Ş. cihaz iadesi için K-02 bağlantısını kullanıyor.">
+<img src="gorseller/entegrasyon-sirket.svg" width="720" alt="Aynı kargo sağlayıcısı hesabında Mobilya A.Ş. sevkiyat için BG-01, Yazılım A.Ş. cihaz iadesi için BG-02 bağlantısını kullanıyor.">
 
-Holdingin tek kargo sözleşmesi olabilir. Mobilya A.Ş. [Lojistik](lojistik.md) sevkiyatları için **K-01**, Yazılım A.Ş. cihaz iadeleri için **K-02** bağlantısını kullanır. Her bağlantının tek bir sahibi vardır. Bir şirkette verilen izin diğer şirketin gönderilerini, iade kayıtlarını veya işlem geçmişini açmaz.
+Holdingin tek kargo sözleşmesi olabilir. Mobilya A.Ş. [Lojistik](lojistik.md) sevkiyatları için **BG-01**, Yazılım A.Ş. cihaz iadeleri için **BG-02** bağlantısını kullanır. Her bağlantının tek bir sahibi vardır. Bir şirkette verilen izin diğer şirketin gönderilerini, iade kayıtlarını veya işlem geçmişini açmaz.
 
 Hizmete göre Rebirth’ün yönettiği sağlayıcıyı veya kendi sağlayıcı hesabınızı kullanabilirsiniz. [Gizli Anahtarlar](../platform/gizli-anahtarlar.md), teknik parolaları ve API anahtarlarını bağlantının çalıştığı ortamda korur. Entegrasyon Merkezi bağlantı kaydında yalnızca bu değerlere ait referansı tutar.
 
-K-01 üzerinden kargo durumunu sorgularken kimsenin kişisel kasasını açması gerekmez. Yalnızca web paneli sunan desteklenen hizmetlerde ise [AI Identity](ai-identity.md#ajanlara-işlem-yetkisi) izole oturumu yönetir. Portal parolası bağlantı kaydına kopyalanmaz.
+BG-01 üzerinden kargo durumunu sorgularken kimsenin kişisel kasasını açması gerekmez. Yalnızca web paneli sunan desteklenen hizmetlerde ise [AI Identity](ai-identity.md#ajanlara-işlem-yetkisi) izole oturumu yönetir. Portal parolası bağlantı kaydına kopyalanmaz.
 
 <a id="sanal-pos"></a>
 
