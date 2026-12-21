@@ -118,9 +118,9 @@ Düzeltilmiş raporda ekim ve kasım satışları 60’ar M2. Her iki ayın net 
 | Cuma günü kasada ne kadar olabilir? | **Tahmin** · Mevcut bakiye, beklenen tahsilatlar ve ödemeler ayrı gösterilir. |
 | Kalan 20 sandalyeyi ne zaman gönderebiliriz? | **Tahmin** · Beklenen mal kabulüne bağlı tarih ve gecikirse etkilenecek siparişler |
 
-<img src="gorseller/erp-12-ajan.svg" width="840" alt="S–100 için kullanıcı yalnız taslak ister. Ayrı bir akşam görevinde uygun sevkler verilen yetkiyle faturalanır, istisnalar incelemeye gider.">
+<img src="gorseller/erp-12-ajan.svg" width="840" alt="S–100 için kullanıcı yalnız taslak ister. Akşam görevinde ajan teslimi, miktarı, fiyatı ve cari risk sınırını kontrol eder. Limit aşımı İşlerim’de onay bekler.">
 
-**Akşam faturalaması.** Yetkili yönetici, şirket adına çalışan ajana teslimi doğrulanmış ve miktarıyla fiyatı uyuşan sevkleri akşam faturalama yetkisi verir. Çalışma anında koşullar hâlâ geçerliyse ve ek onay gerekmiyorsa ajan faturayı kesinleştirir. Fiyat farkı olan satırlar [İşlerim’de](../platform/islerim.md) ilgili kişinin incelemesini bekler.
+**Akşam faturalaması.** Mobilya A.Ş.’nin yetkili yöneticisi, ajana akşamları şirket adına sevkleri faturalama yetkisi verir. Ajan işlem anında teslimin doğrulandığını, miktar ve fiyatın siparişle uyuştuğunu ve bayinin risk sınırının aşılmadığını kontrol eder. Tüm koşullar sağlanıyorsa ve ek onay gerekmiyorsa faturayı kesinleştirir. Miktar veya fiyat farkı olan satırları [İşlerim’de](../platform/islerim.md) incelemeye açar. Cari risk sınırı aşılmışsa ilgili satırı bekletir ve istisnayı bağımsız onay için yetkili kişiye iletir.
 
 Sevk, faturalama, tahsilat ve iptal için izinler ayrı tanımlanır. Ajanın yetkisi, yetkiyi veren kişinin devredebileceği işlemlerle sınırlıdır. Ajan kendi önerisini onaylayamaz. Şirket politikası veya mevzuat insan onayı gerektiriyorsa [bu kararı başka bir ajan da veremez](../platform/karar-ve-onay.md#teyit). [Denetim kaydında](../platform/denetim.md) işlemi yapan ajanı ve adına çalıştığı kişiyi veya şirketi ayrı görürsünüz.
 

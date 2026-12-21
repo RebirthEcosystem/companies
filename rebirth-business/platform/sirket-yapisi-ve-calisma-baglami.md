@@ -66,7 +66,7 @@ Mobilya A.Ş. adına satış yapan kişi kendi deposunda 80 sandalye görür. Di
 
 **Kaydın içinden başlatılan işlemlerde kaynak belge önemlidir.** İnşaat A.Ş.’nin siparişinden fatura oluşturursanız Rebirth faturanın İnşaat A.Ş. adına düzenleneceğini gösterir. İşlem şirketi çalışma şirketinizden farklıysa yeni belge oluşturmadan veya mali sonuç doğuran bir işlemi gerçekleştirmeden önce şirketi teyit etmenizi ister. Bu teyit [bağımsız onayın](karar-ve-onay.md#teyit) yerini tutmaz. [ERP’de örneği görün.](../urunler/erp.md#siparişten-fatura-oluşturma)
 
-Bir kaydı görüntülerken veya rutin destek yanıtı verirken sırf şirket farklı diye ek onay gerekmez. Kaydın şirketi görünür ve her işlemde yetkiniz kontrol edilir. Onay, eksik bir yetkinin yerine geçmez.
+Bir kaydı görüntülerken veya rutin destek yanıtı verirken şirket farkı tek başına teyit gerektirmez. Kaydın şirketi görünür ve her işlemde yetkiniz kontrol edilir. Şirketi teyit etmek size ek yetki vermez.
 
 ## Çalışma şirketini değiştirme
 

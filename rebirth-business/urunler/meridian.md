@@ -28,7 +28,7 @@ Meridian’ın blok tabanlı editöründe metin, görsel, dosya, alıntı ve kon
 
 Kariyerinizdeki dönüm noktalarını, girişimlerinizi ve aldığınız kararları kişisel zaman çizginizde birleştirin. Bir girişimi neden başlattığınızı anlatırken ilk müşteri görüşmesine kadar geri gidin. Ekibinizle ürün sayfasını paylaşırken özel notlarınızı kendi alanınızda tutun. Bir bağlantı kurmak, bağlı kayda erişim izni vermez.
 
-Yetkili olduğunuz iki şirketin sonuçlarını bir arada incelerken her bilginin hangi şirkete ait olduğunu görürsünüz. Kararı bir göreve dönüştürdüğünüzde görev tek şirkete bağlanır. Ajan bu şirket için kendisine verilen işlem yetkisiyle çalışır. Başka bir şirketin kayıtlarını incelemek çalışma şirketinizi değiştirmez. Oturumda sizin adınıza çalışan ajan, çalışma şirketinizden farklı bir şirket adına yeni belge üretmeden veya mali işlem yapmadan önce açık onayınızı ister.
+Yetkili olduğunuz iki şirketin sonuçlarını bir arada incelerken her bilginin hangi şirkete ait olduğunu görürsünüz. Kararı bir göreve dönüştürdüğünüzde görev tek şirkete bağlanır. Ajan bu şirket için kendisine verilen işlem yetkisiyle çalışır. Başka bir şirketin kayıtlarını incelemek çalışma şirketinizi değiştirmez. Oturumda sizin adınıza çalışan ajan, çalışma şirketinizden farklı bir şirket adına yeni belge üretmeden veya mali sonuç doğuran bir işlem yapmadan önce hangi şirket adına çalışacağını gösterir ve bu şirketi teyit etmenizi ister.
 
 ## Hangi sayfalar birlikte okunsun?
 
