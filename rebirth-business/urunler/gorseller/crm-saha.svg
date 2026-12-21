@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="482" viewBox="0 0 880 482" role="img" font-family="DejaVu Sans, sans-serif"><title>Lobiden çıkarken alınan kısa not</title>
+<rect x="0" y="0" width="880" height="482" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#d0afff" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#d0afff" text-anchor="start">SAHADA   /   MOBİL CRM</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Mobilya A.Ş.</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Lobiden çıkarken alınan kısa not</text>
+<rect x="32" y="110" width="305" height="342" fill="#101218" rx="26" stroke="#3b404b"/>
+<rect x="145" y="122" width="76" height="5" fill="#323641" rx="3" stroke="none"/>
+<text x="55" y="162" font-size="19" font-weight="700" fill="#fafbfd" text-anchor="start">Deniz Otelcilik</text>
+<text x="55" y="190" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">F-204    /    Görüşme notu</text>
+<rect x="50" y="211" width="267" height="137" fill="#253449" rx="10" stroke="none"/>
+<text x="66" y="246" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">“İki numune istediler.</text>
+<text x="66" y="274" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Kararı ocak toplantısında</text>
+<text x="66" y="302" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">verecekler.”</text>
+<rect x="55" y="380" width="180" height="40" fill="#d0afff" rx="8" stroke="none"/>
+<text x="72" y="406" font-size="16" font-weight="700" fill="#191b21" text-anchor="start">Taslağı incele  →</text>
+<path d="M337 276H369.0V276H401l-6 -6m6 6l-6 6" fill="none" stroke="#d0afff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="420" y="144" font-size="17" font-weight="700" fill="#d0afff" text-anchor="start">AI Asistan   /   Öneri</text>
+<text x="420" y="190" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Beklenen kapanış</text>
+<text x="850" y="190" font-size="15" font-weight="700" fill="#fafbfd" text-anchor="end">Aralık  →  Ocak</text>
+<path d="M420 208H852" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="420" y="244" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Sıradaki adım</text>
+<text x="850" y="244" font-size="15" font-weight="700" fill="#fafbfd" text-anchor="end">İki numune gönder</text>
+<path d="M420 262H852" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="420" y="298" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Kaynak</text>
+<text x="850" y="298" font-size="15" font-weight="700" fill="#fafbfd" text-anchor="end">Bugünkü görüşme notu</text>
+<path d="M420 316H852" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="419" y="344" width="83" height="30" fill="#382c4a" rx="15" stroke="none"/>
+<text x="432" y="364" font-size="14" font-weight="700" fill="#d0afff" text-anchor="start">Tahmin</text>
+<text x="532" y="365" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">%60   ·   40 benzer fırsat</text>
+<text x="419" y="420" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Temsilci onaylayana kadar kayıt değişmez.</text>
+</svg>

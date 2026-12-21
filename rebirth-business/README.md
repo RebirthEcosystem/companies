@@ -202,7 +202,7 @@ Müşterinin [Sistem Yönetim Paneli (Node Admin)](platform/node-admin.md) kendi
 | **[Lojistik](urunler/lojistik.md)** | ERP sevkiyatından teslimata ve iadeye kadar kolileri izler. Taşıyıcı tekliflerini karşılaştırır, seferleri yönetir ve taşıma maliyetiyle kapıda ödeme farklarını gösterir. |
 | **[Pazarlama ve Sadakat](urunler/pazarlama-sadakat.md)** | Kanal bazında ulaşılabilir kitleyi gösterir, iletişim kampanyasının getirdiği ek satışı ölçer ve şirkete ait sadakat puanlarını satıştan iadeye kadar izler. |
 | **[WORK](urunler/work.md)** | Ekiplerin iş, görev ve proje yönetimidir. |
-| **[CRM](urunler/crm.md)** | Satış ekibinin müşteri adaylarıyla ve müşterilerle birebir ilişkisini (aday, fırsat, görüşme, teklif süreci, satış hunisi) yönetir. |
+| **[CRM](urunler/crm.md)** | İlk temastan kesinleşen siparişe kadar fırsatları ve her aşamanın kanıtını gösterir. Sistem tahminini, temsilcinin taahhüdünü ve müdürün düzeltmesini ayrı izler. |
 | **[HR](urunler/hr.md)** | Personel, izin, bordro hazırlığı ve özlük süreçlerini yönetir. |
 | **[LMS](urunler/lms.md)** | Çalışan ve müşteri eğitimlerinin hazırlanıp takip edildiği öğrenme yönetimidir. |
 | **[Servis Yönetimi](urunler/servis-yonetimi.md)** | Satış sonrası teknik servis ve saha işleri. Destek Masası'ndan ayrı lisanslanan, tanımlı bir arayüzle ona bağlanan ürün olarak düşünüldü. Süresiz ertelendi. |

@@ -2,7 +2,7 @@
 
 **Hangi hesap bağlı, kim kullanıyor, bağlantıyı kaldırırsanız ne durur?**
 
-20 Aralık 2026 · [Rebirth Business](../README.md) · [Ortak çalışma deneyimi](../platform/deneyim.md)
+21 Aralık 2026 · [Rebirth Business](../README.md) · [Ortak çalışma deneyimi](../platform/deneyim.md)
 
 Bağlantılarım, [Entegrasyon Merkezi](entegrasyon.md) üzerinden çalışan hesapları, hatları ve izinleri yönettiğiniz ortak ekrandır. Bir bağlantıyı açtığınızda sahibini, bağlantıyı kuran kişiyi, kullanan uygulamaları, son işlemleri ve tüketimi görürsünüz.
 
@@ -31,7 +31,7 @@ Yazılım A.Ş.’nin WhatsApp hattında her uygulama, ajan ve otomasyon kuralı
 | Kullanıcı veya uygulama | Örnek izin | Sınır |
 |---|---|---|
 | Destek Masası | Destek mesajlarını alır ve yanıtlar. | Yalnızca yetkili ekibin görüşmelerini açar. |
-| CRM | Müşteriye teklif mesajı gönderir. | Destek görüşmesini devralamaz. |
+| [CRM](crm.md#ilk-temas) | ERP’de hazırlanan teklifi CRM fırsatından İletişim Merkezi ile gönderir. | Destek görüşmesini devralamaz. |
 | Destek ajanı | İzin verilen mesajdan yanıt taslağı hazırlar. | Taslağı müşteriye gönderemez. |
 | Teknik destek kuralı | Gelen mesajla yönlendirme başlatır. | Hat ayarlarını değiştiremez. |
 

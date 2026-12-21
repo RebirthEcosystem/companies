@@ -58,6 +58,8 @@ M2 ailesinden ceviz varyantını seçtiğinizde o varyantın stok kodunu, birime
 
 ## 06 · 100 adetlik siparişin ne kadarı tamamlandı?
 
+ERP’de hazırladığınız teklifi [CRM fırsatına](crm.md#ilk-temas) bağlar, cari kartındaki kısayoldan müşterinin açık fırsatlarına ve görüşmelerine dönersiniz.
+
 **Belge Akışı** panelinde teklifi, siparişi, irsaliyeleri, faturaları ve iadeleri satır satır izlersiniz. Depo önce 50, sonra 30 sandalye gönderdi. İlk sevkiyatın tamamı, ikincisinin 15 adedi faturalandı. Müşteri faturalanmış ürünlerden 5’ini iade ettiğinde net faturalı miktar 60’a iner. Sevk bekleyen 20 adet ve fatura bekleyen 15 adet ayrı kalır.
 
 <img src="gorseller/erp-06-akis.svg" width="840" alt="100 sipariş, 80 sevk, 65 fatura, 5 iade. İkinci sevkte 15 adet fatura, siparişte 20 adet sevk bekliyor. İlk faturada kısmi tahsilat var.">
@@ -107,6 +109,8 @@ e-Dönüşüm alanında gelen ve giden belgeleri, yanıt bekleyenleri ve gönder
 Düzeltilmiş raporda ekim ve kasım satışları 60’ar M2. Her iki ayın net satışı 480.000 TL iken kasımda satılan ürünlerin maliyeti 30.000 TL arttı. Yetkiniz kapsamında maliyet farkını açar, stok hareketinden mal kabulüne ve alış faturası satırına ulaşırsınız. Aynı görünümü kaydedip başka bir tarih itibarıyla tekrar inceleyebilirsiniz.
 
 <img src="gorseller/erp-11-analiz.svg" width="840" alt="M2 brüt kârı yüzde 20 düştü. Maliyet farkından alış faturasına, tedarikçi tekliflerine ve satın alma talebi taslağına geçilir.">
+
+Satış hedefiyle gerçekleşeni karşılaştırırken ekip ve temsilci hedefleri [CRM’den](crm.md#tahmin), gerçekleşen satışlar ERP belgelerinden gelir.
 
 **Brüt kâr %20 düştü. Şimdi ne yapabilirim?** 150.000 TL’den 120.000 TL’ye inen kârdan, birim maliyetin 5.500 TL’den 6.000 TL’ye çıktığı satırlara inin. Alış fiyatındaki değişimi kaynak faturalarla doğruladıktan sonra tedarikçi tekliflerini fiyat ve teslim tarihiyle karşılaştırın. İlgili ürün için **Satın alma talebi hazırla** ile taslak açın. Taslak tedarikçiye sipariş göndermez.
 

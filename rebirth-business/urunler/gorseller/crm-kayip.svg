@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="445" viewBox="0 0 880 445" role="img" font-family="DejaVu Sans, sans-serif"><title>En çok hangi aşamada kaybettik?</title>
+<rect x="0" y="0" width="880" height="445" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#ff9993" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#ff9993" text-anchor="start">KAYIP ANALİZİ    /    AKDENİZ EKİBİ</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Aralık    ·    12 fırsat</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">En çok hangi aşamada kaybettik?</text>
+<text x="28" y="133" font-size="15" font-weight="700" fill="#b8bfcc" text-anchor="start">Aşama</text>
+<text x="268" y="133" font-size="15" font-weight="700" fill="#b8bfcc" text-anchor="start">Teslim süresi</text>
+<text x="452" y="133" font-size="15" font-weight="700" fill="#b8bfcc" text-anchor="start">Fiyat</text>
+<text x="585" y="133" font-size="15" font-weight="700" fill="#b8bfcc" text-anchor="start">Proje iptali</text>
+<text x="768" y="133" font-size="15" font-weight="700" fill="#b8bfcc" text-anchor="start">Toplam</text>
+<text x="28" y="181" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">İlk görüşme</text>
+<rect x="250" y="152" width="145" height="42" fill="#252830" rx="7" stroke="none"/>
+<text x="322" y="180" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="middle">–</text>
+<rect x="413" y="152" width="145" height="42" fill="#252830" rx="7" stroke="none"/>
+<text x="485" y="180" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="middle">–</text>
+<rect x="570" y="152" width="145" height="42" fill="#364b65" rx="7" stroke="none"/>
+<text x="642" y="180" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="middle">2</text>
+<text x="800" y="181" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="middle">2</text>
+<text x="28" y="236" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">Teklif verildi</text>
+<rect x="250" y="207" width="145" height="42" fill="#63413b" rx="7" stroke="#ffd183"/>
+<text x="322" y="235" font-size="17" font-weight="700" fill="#ffd183" text-anchor="middle">4</text>
+<rect x="413" y="207" width="145" height="42" fill="#364b65" rx="7" stroke="none"/>
+<text x="485" y="235" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="middle">2</text>
+<rect x="570" y="207" width="145" height="42" fill="#253449" rx="7" stroke="none"/>
+<text x="642" y="235" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="middle">1</text>
+<text x="800" y="236" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="middle">7</text>
+<text x="28" y="291" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">Karar</text>
+<rect x="250" y="262" width="145" height="42" fill="#253449" rx="7" stroke="none"/>
+<text x="322" y="290" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="middle">1</text>
+<rect x="413" y="262" width="145" height="42" fill="#253449" rx="7" stroke="none"/>
+<text x="485" y="290" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="middle">1</text>
+<rect x="570" y="262" width="145" height="42" fill="#253449" rx="7" stroke="none"/>
+<text x="642" y="290" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="middle">1</text>
+<text x="800" y="291" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="middle">3</text>
+<path d="M323 249V257H238V343H252" fill="none" stroke="#ffd183" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="252" y="319" width="602" height="103" fill="#382e24" rx="10" stroke="none"/>
+<text x="272" y="349" font-size="16" font-weight="700" fill="#ffd183" text-anchor="start">4 kayıt   /   Teslim süresi</text>
+<text x="272" y="383" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">F-198   ·   Liman Ofis</text>
+<text x="272" y="409" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">ERP teklif reddi   →   Temsilci nedeni doğruladı</text>
+</svg>

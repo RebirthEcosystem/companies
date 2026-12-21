@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="368" viewBox="0 0 880 368" role="img" font-family="DejaVu Sans, sans-serif"><title>Aynı müşteri, iki ayrı satış görüşmesi</title>
+<rect x="0" y="0" width="880" height="368" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">GRUP GÖRÜNÜMÜ    /    SALT OKUNUR</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Yetkili şirketler</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Aynı müşteri, iki ayrı satış görüşmesi</text>
+<rect x="26" y="119" width="266" height="153" fill="#252830" rx="12" stroke="#3b404b"/>
+<rect x="41" y="136" width="124" height="30" fill="#213932" rx="15" stroke="none"/>
+<text x="54" y="156" font-size="14" font-weight="700" fill="#7fe3c3" text-anchor="start">Mobilya A.Ş.</text>
+<text x="43" y="206" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">Restoran sandalyeleri</text>
+<text x="43" y="243" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">F-204   ·   Açık fırsat</text>
+<rect x="587" y="119" width="266" height="153" fill="#252830" rx="12" stroke="#3b404b"/>
+<rect x="602" y="136" width="112" height="30" fill="#253449" rx="15" stroke="none"/>
+<text x="615" y="156" font-size="14" font-weight="700" fill="#90c5ff" text-anchor="start">İnşaat A.Ş.</text>
+<text x="604" y="206" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">Lobi tadilatı</text>
+<text x="604" y="243" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">F-072   ·   Açık fırsat</text>
+<path d="M292 196H328M551 196H586" fill="none" stroke="#b8bfcc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 5"/>
+<rect x="329" y="160" width="221" height="72" fill="#323641" rx="36" stroke="none"/>
+<text x="439" y="202" font-size="19" font-weight="700" fill="#fafbfd" text-anchor="middle">Deniz Otelcilik</text>
+<path d="M33 318v-5a7 7 0 0 1 14 0v5" fill="none" stroke="#ffd183" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="28" y="317" width="24" height="18" fill="#ffd183" rx="4" stroke="none"/>
+<circle cx="40" cy="325" r="2" fill="#191b21" stroke="none" stroke-width="1"/>
+<text x="68" y="329" font-size="17" font-weight="400" fill="#fafbfd" text-anchor="start">Teklifi veya aşamayı değiştirmek için fırsatın şirketine geçin.</text>
+</svg>

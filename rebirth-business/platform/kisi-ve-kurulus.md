@@ -20,6 +20,8 @@ Kişi ve Kuruluş Hizmeti, Rebirth uygulamalarının aynı kişi ve kuruluşla i
 
 Selin başka bir kuruluşta da görev yapabilir. Yeni bir görev eklerken kuruluşu ve tarihi seçersiniz. Haziran teklifini açtığınızda o günün muhatabı Mehmet’i, bugün yeni teklif hazırlarken Selin’i görürsünüz. Borçlar, satış fırsatları ve destek geçmişi Selin’in yeni iş yerine taşınmaz.
 
+Bir kişinin görevi bittiğinde [CRM’de rol aldığı açık fırsatları](../urunler/crm.md#hesap) inceleyebilirsiniz. Yeni görev, önceki fırsatlardaki karar veren kişiyi geriye dönük değiştirmez. Aday kişi ve kuruluş burada tanımlanır. Ticari ilişki doğduğunda cari hesabı ERP’de açarsınız.
+
 ## Her uygulama kendi işini yönetir
 
 [ERP](../urunler/erp.md) cari hesabı ve ticari belgeleri, [CRM](../urunler/crm.md) fırsatı, [Destek Masası](../urunler/destek-masasi.md) talebi, [AI Mail](../urunler/ai-mail.md) yazışmayı yönetir. Her biri yetkiniz dahilinde ilgili kişiyi bulur, yeni bir muhatap tanımlar veya mevcut kayda bağlar. Uygulamalar aynı kişi referansını kullanabilir. İlgili belge ve konuşmalar kaynaklarında kalır.

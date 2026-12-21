@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="425" viewBox="0 0 880 425" role="img" font-family="DejaVu Sans, sans-serif"><title>Masada kimin yeri boş?</title>
+<rect x="0" y="0" width="880" height="425" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">HESAP PLANI   /   DENİZ OTELCİLİK</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">F-204    ·    Satın alma komitesi</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Masada kimin yeri boş?</text>
+<rect x="312" y="168" width="250" height="110" fill="#263c39" rx="55" stroke="#56887d"/>
+<text x="437" y="216" font-size="19" font-weight="700" fill="#fafbfd" text-anchor="middle">Restoran projesi</text>
+<text x="437" y="246" font-size="16" font-weight="400" fill="#7fe3c3" text-anchor="middle">300 adet M2</text>
+<path d="M154 213H312" fill="none" stroke="#3b404b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="154" cy="165" r="20" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<text x="154" y="170" font-size="14" font-weight="700" fill="#191b21" text-anchor="middle">SA</text>
+<text x="154" y="207" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="middle">Selin Akın</text>
+<text x="154" y="245" font-size="16" font-weight="400" fill="#7fe3c3" text-anchor="middle">Karar veren</text>
+<path d="M720 213H562" fill="none" stroke="#3b404b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="720" cy="165" r="20" fill="#90c5ff" stroke="none" stroke-width="1"/>
+<text x="720" y="170" font-size="14" font-weight="700" fill="#191b21" text-anchor="middle">EK</text>
+<text x="720" y="207" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="middle">Ekin Kaya</text>
+<text x="720" y="245" font-size="16" font-weight="400" fill="#90c5ff" text-anchor="middle">Etkileyen</text>
+<path d="M437 278V314" fill="none" stroke="#ffd183" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 5"/>
+<circle cx="437" cy="330" r="18" fill="#382e24" stroke="#ffd183" stroke-width="2"/>
+<text x="437" y="336" font-size="17" font-weight="700" fill="#ffd183" text-anchor="middle">?</text>
+<text x="437" y="378" font-size="18" font-weight="700" fill="#ffd183" text-anchor="middle">Kullanıcı henüz belli değil</text>
+</svg>

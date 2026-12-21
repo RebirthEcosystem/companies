@@ -4,7 +4,7 @@
 
 Rebirth AI Contacts, telefon rehberinizi kişisel ve profesyonel ilişki hafızanıza dönüştürür. Adını unuttuğunuz birini birlikte yaptığınız işten bulur, son konuşmanızda kimin ne söz verdiğini görür, bir sonraki görüşmeye hazırlanırsınız. İsterseniz üç tedarikçiden fiyat toplama işini de asistana devredersiniz. Kimlerle, hangi koşullarda iletişim kuracağına siz karar verirsiniz.
 
-20 Aralık 2026 · [Rebirth Business](../README.md) · Katman 4a · Temel uygulamalar
+21 Aralık 2026 · [Rebirth Business](../README.md) · Katman 4a · Temel uygulamalar
 
 ## Adı aklınızdan çıktıysa işi tarif edin
 
@@ -100,7 +100,7 @@ Doğrudan kaydedilmiş bilgi, kendi notunuz ve yapay zekânın çıkardığı ol
 
 ## Bir görüşmenin öncesi ve sonrası
 
-Selin’i aramadan önce kartında son teklif sözünüzü, numune konusunu ve düzeltilen teslimat adresini görürsünüz. [AI Mail](ai-mail.md), [CRM](crm.md) ve [Destek Masası](destek-masasi.md) bağlandığında her satır kendi kaynağına açılır. [ERP](erp.md) bakiyesi yalnızca ilgili şirketin finans yetkisiyle görünür. Uzun vadeli proje notlarını [Meridian](meridian.md) sayfasına canlı referansla bağlayabilirsiniz.
+Selin’i aramadan önce kartında son teklif sözünüzü, numune konusunu ve düzeltilen teslimat adresini görürsünüz. [AI Mail](ai-mail.md), [CRM](crm.md#hesap) ve [Destek Masası](destek-masasi.md) bağlandığında her satır kendi kaynağına açılır. CRM’deki kurumsal görüşme notu şirkette kalır. Özel rehber notlarınız satış ekibine, arama önizlemesine veya yapay zekâ özetlerine açılmaz. [ERP](erp.md) bakiyesi yalnızca ilgili şirketin finans yetkisiyle görünür. Uzun vadeli proje notlarını [Meridian](meridian.md) sayfasına canlı referansla bağlayabilirsiniz.
 
 <img src="gorseller/contacts-gorusme.svg" width="800" alt="Selin’le görüşme için üç kaynaktan gelen kısa hazırlık özeti.">
 

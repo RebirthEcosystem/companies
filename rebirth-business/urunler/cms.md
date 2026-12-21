@@ -76,7 +76,7 @@ Türkçe açıklamayı yenilediğinizde İngilizce açıklama **Kaynak değişti
 
 <img src="gorseller/cms-formlar.svg" width="920" alt="Kuzey Güç sitesinde genel soru CMS’te kalır, KG–100 teklif isteği satışa, servis arızası bağlı Destek Masası’na gider.">
 
-- **Teklif iste** formunu satış ekibine yönlendirin. [CRM](crm.md) bağlıysa ilgili ürünle birlikte bir fırsat taslağı hazırlanabilir.
+- **Teklif iste** formunu satış ekibine yönlendirin. [CRM’de](crm.md#ilk-temas) ilgili ürün ve kaynak başvuruyla bir fırsat taslağı hazırlayabilirsiniz. Satış sorumlusu fırsatı kesinleştirir. Teklifi ERP’de açar.
 - **Servis talebi** için [Destek Masası](destek-masasi.md) bağlıysa mevcut taleple eşleştirme veya yeni talep açma kuralını kullanın.
 - **Genel iletişim** için yanıtı CMS’te tutup [Bildirim Merkezi](bildirim.md) üzerinden sorumluya haber verin. Birine işlem atandığında [İşlerim](../platform/islerim.md) aynı işe bağlantı verir.
 

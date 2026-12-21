@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="435" viewBox="0 0 880 435" role="img" font-family="DejaVu Sans, sans-serif"><title>Satış temsilcisi ayrıldığında</title>
+<rect x="0" y="0" width="880" height="435" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">YÖNETİM MERKEZİ    /    DEVİR ÖNİZLEMESİ</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Mobilya A.Ş.</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Satış temsilcisi ayrıldığında</text>
+<circle cx="53" cy="143" r="20" fill="#90c5ff" stroke="none" stroke-width="1"/>
+<text x="53" y="148" font-size="14" font-weight="700" fill="#191b21" text-anchor="middle">DY</text>
+<text x="89" y="149" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="start">Deniz Yalın</text>
+<path d="M240 142H387.0V142H534l-6 -6m6 6l-6 6" fill="none" stroke="#7fe3c3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="570" cy="143" r="20" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<text x="570" y="148" font-size="14" font-weight="700" fill="#191b21" text-anchor="middle">EK</text>
+<text x="605" y="149" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="start">Ece Kaya</text>
+<path d="M26 185H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="28" y="204" width="5" height="20" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="45" y="220" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="start">Şirkette kalır</text>
+<text x="219" y="220" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">8 açık fırsat ve kurumsal notlar</text>
+<text x="847" y="220" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Yeni sorumluya geçer</text>
+<path d="M26 246H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="28" y="265" width="5" height="20" fill="#ffd183" rx="2" stroke="none"/>
+<text x="45" y="281" font-size="16" font-weight="700" fill="#ffd183" text-anchor="start">Durur</text>
+<text x="219" y="281" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">2 zamanlanmış takip e-postası</text>
+<text x="847" y="281" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Kişisel bağlantı</text>
+<path d="M26 307H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="28" y="326" width="5" height="20" fill="#d0afff" rx="2" stroke="none"/>
+<text x="45" y="342" font-size="16" font-weight="700" fill="#d0afff" text-anchor="start">Kişide kalır</text>
+<text x="219" y="342" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Kişisel rehber ve özel notlar</text>
+<text x="847" y="342" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Devre dahil edilmez</text>
+<text x="27" y="406" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="start">Devir yetkisi fırsatların içeriğini okuma hakkı vermez.</text>
+</svg>

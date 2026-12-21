@@ -70,7 +70,7 @@
 <text x="44" y="859" font-size="21" fill="#f1b956" font-weight="700" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Çatı   Merkezi hizmetler</text>
 <text x="329" y="859" font-size="20" fill="#F5F6F8" font-weight="400" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Merkez Paneli   ·   KontrolSoft Lisans Sistemi   ·   Rebirth Status</text>
 <text x="42" y="920" font-size="18" fill="#c3c9d1" font-weight="700" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Ekip uygulamaları</text>
-<text x="329" y="920" font-size="19" fill="#F5F6F8" font-weight="400" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">WORK   ·   CRM   ·   HR   ·   LMS</text>
+<text x="329" y="920" font-size="19" fill="#F5F6F8" font-weight="400" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">WORK   ·   CRM <tspan fill="#8ce3cb">/ Fırsatlar, tahmin ve taahhüt</tspan>   ·   HR   ·   LMS</text>
 <text x="42" y="960" font-size="18" fill="#c3c9d1" font-weight="700" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Sonraki fikirler</text>
 <text x="329" y="960" font-size="19" fill="#F5F6F8" font-weight="400" text-anchor="start" font-family="IBM Plex Sans,Arial,sans-serif">Servis Yönetimi  /  ertelendi   ·   C2C Pazaryeri  /  uzun vadeli</text>
 </svg>

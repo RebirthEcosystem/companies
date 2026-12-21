@@ -4,7 +4,7 @@
 
 Rebirth AI Mail, kişisel ve kurumsal posta kutularınızı bir araya getirir. Size verilen sözleri, beklenen yanıtları, yaklaşan ödemeleri ve riskleri yazışmalardan çıkarır. Rutin işleri hangi hesabınızda hangi ajana bırakacağınıza siz karar verirsiniz. Günün sonunda hangi işin tamamlandığını, nerede bir yanıt beklendiğini ve hangi kararın hâlâ size ait olduğunu görürsünüz.
 
-20 Aralık 2026 · [Rebirth Business](../README.md) · Temel uygulamalar
+21 Aralık 2026 · [Rebirth Business](../README.md) · Temel uygulamalar
 
 ## Sabah ilk bakış
 
@@ -63,7 +63,7 @@ Deniz Otelcilik satış adresinize “40 adet M2 sandalye istiyoruz. Teslimat 8 
 | “40 adet M2 istiyoruz.” | [ERP’de](erp.md) kaynak iletiye bağlı satış siparişi taslağı |
 | “Yeni fiyat listemiz ekte.” | [Veri Entegrasyon Stüdyosu’nda](veri-entegrasyon-studyosu.md) sütun eşlemesi ve değişecek fiyatların önizlemesi |
 | “Rapor modülü açılmıyor.” | [Destek Masası’nda](destek-masasi.md) mevcut talebe bağlama önerisi veya yeni talep taslağı |
-| “Otel projemiz için teklif alabilir miyiz?” | [CRM’de](crm.md) satış fırsatı taslağı |
+| “Otel projemiz için teklif alabilir miyiz?” | [CRM’de](crm.md#ilk-temas) kaynak yazışma, kuruluş ve satış şirketiyle fırsat taslağı. Kesinleşene kadar tahmine girmez. |
 | “İmzalı sözleşme ekte.” | [Drive’da](ai-drive.md) hedef klasör ve ilgili kayda bağlanacak dosya için önizleme |
 | “Ödemeyi 25 Aralık’ta yapacağız.” | AI Mail’de kaynak cümleye bağlı tahsilat takibi önerisi |
 

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="421" viewBox="0 0 880 421" role="img" font-family="DejaVu Sans, sans-serif"><title>İki başvuru, aynı otel projesi</title>
+<rect x="0" y="0" width="880" height="421" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#ffd183" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#ffd183" text-anchor="start">B2B    /    PROJE TESCİLİ</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Kanal yöneticisi   ·   Mobilya A.Ş.</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">İki başvuru, aynı otel projesi</text>
+<rect x="25" y="121" width="273" height="78" fill="#252830" rx="10" stroke="none"/>
+<circle cx="58" cy="159" r="20" fill="#90c5ff" stroke="none" stroke-width="1"/>
+<text x="58" y="164" font-size="14" font-weight="700" fill="#191b21" text-anchor="middle">A</text>
+<text x="91" y="152" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Bayi başvurusu A</text>
+<text x="91" y="178" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">B2B portalı</text>
+<path d="M299 159H355.0V208H411l-6 -6m6 6l-6 6" fill="none" stroke="#90c5ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="25" y="220" width="273" height="78" fill="#252830" rx="10" stroke="none"/>
+<circle cx="58" cy="258" r="20" fill="#d0afff" stroke="none" stroke-width="1"/>
+<text x="58" y="263" font-size="14" font-weight="700" fill="#191b21" text-anchor="middle">B</text>
+<text x="91" y="251" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Bayi başvurusu B</text>
+<text x="91" y="277" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">B2B portalı</text>
+<path d="M299 258H355.0V208H411l-6 -6m6 6l-6 6" fill="none" stroke="#d0afff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="412" y="121" width="442" height="177" fill="#382e24" rx="10" stroke="none"/>
+<text x="433" y="158" font-size="20" font-weight="700" fill="#fafbfd" text-anchor="start">Deniz Otelcilik   /   Restoran</text>
+<text x="433" y="195" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Açık fırsat bulundu</text>
+<text x="433" y="233" font-size="20" font-weight="700" fill="#ffd183" text-anchor="start">Çakışma incelemede</text>
+<text x="433" y="274" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="start">Tescil kayıtlarını karşılaştır  →</text>
+<path d="M26 332H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M34 367v-5a7 7 0 0 1 14 0v5" fill="none" stroke="#ffd183" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="29" y="366" width="24" height="18" fill="#ffd183" rx="4" stroke="none"/>
+<circle cx="41" cy="374" r="2" fill="#191b21" stroke="none" stroke-width="1"/>
+<text x="73" y="379" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Bayi yalnız kendi başvurusunu görür. Diğer bayinin adı ve tutarı gizlidir.</text>
+</svg>

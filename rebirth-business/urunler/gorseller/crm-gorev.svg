@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="428" viewBox="0 0 880 428" role="img" font-family="DejaVu Sans, sans-serif"><title>Bir görev bitti, üç fırsatta uyarı var</title>
+<rect x="0" y="0" width="880" height="428" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#ffd183" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#ffd183" text-anchor="start">KİŞİ VE KURULUŞ   /   GÖREV GEÇMİŞİ</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Selin Akın</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Bir görev bitti, üç fırsatta uyarı var</text>
+<text x="26" y="128" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">Deniz Otelcilik</text>
+<text x="845" y="128" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="end">Yeni görev</text>
+<path d="M32 159H418" fill="none" stroke="#7fe3c3" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="417" cy="159" r="8" fill="#ffd183" stroke="none" stroke-width="1"/>
+<path d="M497 159H845" fill="none" stroke="#90c5ff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="497" cy="159" r="7" fill="#90c5ff" stroke="none" stroke-width="1"/>
+<text x="26" y="193" font-size="15" font-weight="400" fill="#7fe3c3" text-anchor="start">Satın alma</text>
+<text x="418" y="193" font-size="15" font-weight="700" fill="#ffd183" text-anchor="end">15 Ara  ·  Görev sonu</text>
+<text x="499" y="193" font-size="15" font-weight="400" fill="#90c5ff" text-anchor="start">18 Ara  ·  Başka kuruluş</text>
+<path d="M417 167V218H282V246" fill="none" stroke="#ffd183" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="26" y="241" width="514" height="156" fill="#252830" rx="10" stroke="none"/>
+<circle cx="48" cy="271" r="4" fill="#ffd183" stroke="none" stroke-width="1"/>
+<text x="65" y="275" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">F-204    Restoran sandalyeleri</text>
+<text x="521" y="275" font-size="14" font-weight="700" fill="#ffd183" text-anchor="end">Rolü incele</text>
+<circle cx="48" cy="316" r="4" fill="#ffd183" stroke="none" stroke-width="1"/>
+<text x="65" y="320" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">F-211    Lobi yenileme</text>
+<text x="521" y="320" font-size="14" font-weight="700" fill="#ffd183" text-anchor="end">Rolü incele</text>
+<circle cx="48" cy="361" r="4" fill="#ffd183" stroke="none" stroke-width="1"/>
+<text x="65" y="365" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">F-218    Teras masaları</text>
+<text x="521" y="365" font-size="14" font-weight="700" fill="#ffd183" text-anchor="end">Rolü incele</text>
+<path d="M576 273v-5a7 7 0 0 1 14 0v5" fill="none" stroke="#ffd183" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="571" y="272" width="24" height="18" fill="#ffd183" rx="4" stroke="none"/>
+<circle cx="583" cy="280" r="2" fill="#191b21" stroke="none" stroke-width="1"/>
+<text x="611" y="284" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Yeni kuruluşa taşınmaz</text>
+<text x="572" y="327" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Önceki görüşmeler ve fırsatlar</text>
+<text x="572" y="352" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Deniz Otelcilik’te kalır.</text>
+</svg>

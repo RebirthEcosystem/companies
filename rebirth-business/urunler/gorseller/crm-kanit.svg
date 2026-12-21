@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="399" viewBox="0 0 880 399" role="img" font-family="DejaVu Sans, sans-serif"><title>Teklif gönderildi. Peki ulaştı mı?</title>
+<rect x="0" y="0" width="880" height="399" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#ffd183" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#ffd183" text-anchor="start">F-204   /   DENİZ OTELCİLİK</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">T-826   ·   ERP teklifi</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Teklif gönderildi. Peki ulaştı mı?</text>
+<path d="M117 150H748" fill="none" stroke="#3b404b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M117 150H326" fill="none" stroke="#7fe3c3" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="117" cy="150" r="13" fill="#191b21" stroke="#7fe3c3" stroke-width="3"/>
+<text x="117" y="156" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="middle">✓</text>
+<text x="117" y="198" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="middle">İlk temas</text>
+<text x="117" y="226" font-size="15" font-weight="400" fill="#7fe3c3" text-anchor="middle">E-posta</text>
+<circle cx="327" cy="150" r="13" fill="#191b21" stroke="#7fe3c3" stroke-width="3"/>
+<text x="327" y="156" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="middle">✓</text>
+<text x="327" y="198" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="middle">Görüşme</text>
+<text x="327" y="226" font-size="15" font-weight="400" fill="#7fe3c3" text-anchor="middle">Kurumsal not</text>
+<circle cx="537" cy="150" r="13" fill="#191b21" stroke="#ffd183" stroke-width="3"/>
+<text x="537" y="156" font-size="16" font-weight="700" fill="#ffd183" text-anchor="middle">!</text>
+<text x="537" y="198" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="middle">Teklif verildi</text>
+<text x="537" y="226" font-size="15" font-weight="400" fill="#ffd183" text-anchor="middle">Kanıtsız</text>
+<circle cx="747" cy="150" r="13" fill="#191b21" stroke="#b8bfcc" stroke-width="3"/>
+<text x="747" y="156" font-size="16" font-weight="700" fill="#b8bfcc" text-anchor="middle">·</text>
+<text x="747" y="198" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="middle">Sipariş</text>
+<text x="747" y="226" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="middle">Bekleniyor</text>
+<rect x="25" y="254" width="828" height="110" fill="#382e24" rx="10" stroke="none"/>
+<text x="46" y="286" font-size="15" font-weight="700" fill="#ffd183" text-anchor="start">Temsilcinin gerekçesi</text>
+<text x="46" y="317" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">“Teklifi toplantıda sundum. E-posta teslim kaydı henüz gelmedi.”</text>
+<text x="46" y="346" font-size="15" font-weight="700" fill="#ffd183" text-anchor="start">Tahmin defteri   /   Kanıtsız fırsatlar</text>
+</svg>
