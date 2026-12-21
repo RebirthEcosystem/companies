@@ -28,7 +28,7 @@ Barkod alanı bir sonraki ürün için hazır kalır. Ürünü dokunarak da seç
 
 ### Dört sandalye şimdi, masa sonra
 
-**Şimdi teslim** seçilen sandalyeler mağaza deposundan çıkar. **Sonra teslim** seçilen masa için ERP’de sipariş açılır ve stok ayrılır. Müşteriden aldığınız 2.000 TL kaporayı S-184 siparişine bağlarsınız.
+**Şimdi teslim** seçilen sandalyeler mağaza deposundan çıkar. **Sonra teslim** seçilen masa için Ticari Çekirdek’te sipariş açılır ve stok ayrılır. Müşteriden aldığınız 2.000 TL kaporayı S-184 siparişine bağlarsınız.
 
 <img src="gorseller/pos-teslim.svg" width="800" alt="Aynı sepette dört M2 sandalye müşteriye veriliyor. T4 masa S-184 siparişine dönüştü. 2.000 TL kapora bu siparişe bağlı. 24 Aralık tahmini teslim tarihi.">
 
@@ -82,7 +82,7 @@ Müşterinin belgeyi almak için verdiği e-posta adresi kampanya izni sağlamaz
 
 ### İnternetten ödedi, mağazadan alacak
 
-Müşteri [E-Ticaret’te](e-ticaret.md#iade) mağazadan teslimi seçti. Mağaza deposu ERP siparişindeki ceviz M2’yi hazırlar. Müşteri geldiğinde POS’ta siparişi numarasıyla bulur ve ürünü verdiğiniz anda teslimi kaydedersiniz. Ödenmiş sipariş için yeniden satış açmaz veya para almazsınız.
+Müşteri [E-Ticaret’te](e-ticaret.md#iade) mağazadan teslimi seçti. Mağaza deposu siparişteki ceviz M2’yi hazırlar. Müşteri geldiğinde POS’ta siparişi numarasıyla bulur ve ürünü verdiğiniz anda teslimi kaydedersiniz. Ödenmiş sipariş için yeniden satış açmaz veya para almazsınız.
 
 <a id="iade"></a>
 
@@ -134,7 +134,7 @@ Kasiyerin satış ekranında yapay zekâ yoktur. [AI Asistan](../platform/ai-asi
 
 Antalya mağazasını [Satış ve Yayın Noktaları’nda](../platform/satis-ve-yayin-noktalari.md) bir kez tanımlarsınız. POS ilk kurulumda bu ortak ekranı kullanır. Terminal tek şirkete aittir. Vardiyayı, sepeti ve fişin açılıştan iptale kadar geçirdiği adımları POS yönetir. Kasa ayarları ve numara serileri [Yapılandırma](../platform/yapilandirma.md) üzerinden gelir.
 
-Dağıtım merkezindeki 100 sandalyenin 80’i Mobilya A.Ş.’ye, 20’si Tasarım A.Ş.’ye aitse Mobilya A.Ş. terminalinde en fazla 80 adet kullanılabilir görünür. Satış belgesi, stok ve rezervasyon ERP’de [satışın ait olduğu şirketle](../platform/sirket-yapisi-ve-calisma-baglami.md) sınırlıdır.
+Dağıtım merkezindeki 100 sandalyenin 80’i Mobilya A.Ş.’ye, 20’si Tasarım A.Ş.’ye aitse Mobilya A.Ş. terminalinde en fazla 80 adet kullanılabilir görünür. Satış belgesi, stok ve rezervasyon [satışın ait olduğu şirketle](../platform/sirket-yapisi-ve-calisma-baglami.md) sınırlıdır.
 
 İnşaat A.Ş. kendi adına alım yaptığında kasiyer onu ortak kuruluş kayıtlarından alıcı olarak seçer. Satıcı hâlâ Mobilya A.Ş.’dir. Veresiye istenirse cari hesabı ve riski ERP değerlendirir.
 

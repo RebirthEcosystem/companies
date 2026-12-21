@@ -16,7 +16,7 @@ Her kayıt tek şirkete bağlıdır. CMS, ERP, B2B ve e-ticaret uygulamaları ay
 
 [Rebirth POS](../urunler/pos.md) ilk kurulumda bu ortak ekranı açar. Antalya mağazasını seçip kasaları bu satış noktasına bağlarsınız. Aynı mağazaya ikinci terminali eklerken yeni bir satış noktası açmazsınız.
 
-[B2B portalına](../urunler/b2b.md#yayin) M2 sandalyeyi bu noktadan atarsınız. Sipariş gönderilirken atama yeniden kontrol edilir. Portal CMS veya Orbit gerektirmez. Orbit varsa ürün sunumunu zenginleştirir. Sipariş doğrudan ERP’de oluşur.
+[B2B portalına](../urunler/b2b.md#yayin) M2 sandalyeyi bu noktadan atarsınız. Sipariş gönderilirken atama yeniden kontrol edilir. Portal CMS veya Orbit gerektirmez. Orbit varsa ürün sunumunu zenginleştirir. Sipariş doğrudan Ticari Çekirdek’te oluşur.
 
 [LMS ile açılan markalı akademi](../urunler/lms.md#akademi) de tek şirkete ait bir yayın noktasıdır. Bağlı profilde düğüm seçilen ders sürümlerini Rebirth yayın ortamına gönderir ve katılım olaylarını kendisi çeker. Kısıtlı ve kapalı ağ profillerinde akademi dış katılımcılara açılmaz.
 

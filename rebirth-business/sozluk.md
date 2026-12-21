@@ -42,7 +42,7 @@
 |---|---|---|---|
 | Rebirth Ticari Çekirdek | Her kurumsal kurulumda bulunan ortak ticari temel: kişi ve cari bağı, ürün, stok, fiyat, ticari kurallar, teklif ve sipariş kaydı, stok tahsisi ve rezervasyon. Ayrı satın alınan bir ürün değildir. | [ERP](urunler/erp.md), [Lisans Sistemi](platform/lisans-sistemi.md) | ERP edisyonu |
 | ERP edisyonu | Ticari Çekirdek üzerinde fatura, muhasebe, finans ve e-belge gibi yetenekleri açan sürümlenmiş bileşim. | [Lisans Sistemi](platform/lisans-sistemi.md) | Ticari Çekirdek |
-| Tekil paket | Destek Masası, CMS, Servis Yönetimi veya C2C Pazaryeri'ni gereken çekirdek yetenekleri ve yalnız kendi işinin faturasıyla getiren paket. | [Lisans Sistemi](platform/lisans-sistemi.md) | ERP edisyonu |
+| Tekil paket | Destek Masası, CMS, Servis Yönetimi veya C2C Pazaryeri'ni gereken çekirdek yetenekleriyle getiren paket. Destek Masası, Servis Yönetimi ve C2C Pazaryeri yalnız kendi işinin faturasını keser; CMS fatura kesmez. | [Lisans Sistemi](platform/lisans-sistemi.md) | ERP edisyonu |
 | Satış ve yayın noktası | Mağaza, site, portal, pazaryeri mağazası gibi satış yapılan veya ürün yayımlanan her yer. "Satış kanalı" yerine bu ad kullanılır. | [Satış ve Yayın Noktaları](platform/satis-ve-yayin-noktalari.md) | Kanal |
 | Kanal | Yalnız iletişim yolu: e-posta, SMS, mesajlaşma hattı. | [Bildirim](urunler/bildirim.md), [İletişim](urunler/iletisim.md) | Satış ve yayın noktası |
 | Satış kotası | Bir noktaya ayrılan ve rezervasyonun anında düştüğü miktar. Sahibi Ticari Çekirdek; Orbit yönetim arayüzlerinden biridir. | [Satış ve Yayın Noktaları](platform/satis-ve-yayin-noktalari.md) | Kullanılabilir stok |

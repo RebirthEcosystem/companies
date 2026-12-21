@@ -93,8 +93,8 @@ Orbit müşterinin düğümünde veya müşterinin seçtiği yerleşimde çalı�
 | [Rebirth ERP](erp.md) | Ürün kartı, hazırlık hesabı, ticari kayıtlar, stok, maliyet, fiyat ve finansı yönetir. Satış Noktası Performansı satışları karşılaştırır. |
 | **Rebirth Orbit** | Noktaya özel sunumu, yayını, vitrin sırasını, stok ve fiyat eşitlemesini, pazaryeri siparişlerini, iadelerini ve mutabakatını yönetir. |
 | [CMS](cms.md) | Web sitesinin sayfalarını, içeriğini ve düzenini yönetir. |
-| [E-Ticaret](e-ticaret.md) | Sepeti ve ödemeyi yönetir. Site siparişi doğrudan ERP’de oluşur. Orbit siteye ayrılan miktarı ve sunumu düzenler, siparişleri kanallar arasında birlikte izlemenizi sağlar. |
-| [B2B](b2b.md) | Portal siparişi Orbit’ten geçmeden doğrudan ERP’de oluşur. Orbit yalnızca ürün sunumunu zenginleştirir. |
+| [E-Ticaret](e-ticaret.md) | Sepeti ve ödemeyi yönetir. Site siparişi doğrudan Ticari Çekirdek’te oluşur. Orbit siteye ayrılan miktarı ve sunumu düzenler, siparişleri kanallar arasında birlikte izlemenizi sağlar. |
+| [B2B](b2b.md) | Portal siparişi Orbit’ten geçmeden doğrudan Ticari Çekirdek’te oluşur. Orbit yalnızca ürün sunumunu zenginleştirir. |
 | [POS](pos.md) | Fiziksel mağazada satış işlemlerini yürütür. |
 | [CRM](crm.md) | Müşteri ilişkilerini ve satış fırsatlarını yönetir. |
 | [Pazarlama ve Sadakat](pazarlama-sadakat.md) | İletişim kampanyalarını, kitleleri ve sadakat programlarını yönetir. |

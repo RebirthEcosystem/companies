@@ -12,7 +12,7 @@ Rebirth E-Ticaret, kendi markanızla açtığınız çevrimiçi mağazadır. Mü
 
 *Şirketler, ürünler, tutarlar ve tarihler örnektir. Fiyat değişikliği, indirim ve parçalı teslim senaryoları ayrı alışverişleri gösterir.*
 
-Mobilya A.Ş. yeni sandalyeyi kendi mağazasında sattığında sipariş kendi ERP’sine girer. Müşterisi aynı sandalyeyi markanın [C2C Pazaryeri’nde](c2c.md) başka bir üyeye sattığında Mobilya A.Ş. pazarı işletir. Bu kez şirket kendi komisyonunu ve hizmet ücretlerini kaydeder.
+Mobilya A.Ş. yeni sandalyeyi kendi mağazasında sattığında sipariş kendi Ticari Çekirdek’ine girer. Müşterisi aynı sandalyeyi markanın [C2C Pazaryeri’nde](c2c.md) başka bir üyeye sattığında Mobilya A.Ş. pazarı işletir. Bu kez şirket kendi komisyonunu ve hizmet ücretlerini kaydeder.
 
 <a id="vitrin"></a>
 
@@ -56,7 +56,7 @@ Müşteri eski fiyatı, güncel fiyatı ve kargo dahil yeni toplamı birlikte g�
 
 <img src="gorseller/eticaret-sozlesme.svg" width="800" alt="S-240 siparişinde şubatta onaylanan üçüncü sürüm, ceviz M2 görseli ve fiyatı korunuyor. Martta sitede dördüncü sürüm yayımlanmış.">
 
-Site yönetiminde ön bilgilendirme ve sözleşme sürümlerini saklarsınız. CMS kullanıyorsanız metinleri oradan yönetirsiniz. E-Ticaret, müşterinin onayını o anki metin, fiyat ve ürün görseliyle birlikte ERP siparişine bağlar. Siparişi açtığınızda müşterinin gördüğü hâli inceleyebilirsiniz.
+Site yönetiminde ön bilgilendirme ve sözleşme sürümlerini saklarsınız. CMS kullanıyorsanız metinleri oradan yönetirsiniz. E-Ticaret, müşterinin onayını o anki metin, fiyat ve ürün görseliyle birlikte satış siparişine bağlar. Siparişi açtığınızda müşterinin gördüğü hâli inceleyebilirsiniz.
 
 Uygulanan ülke kuralının kaynağını ve geçerlilik tarihini görürsünüz. İşletmenizin müşteriye tanıdığı ek haklar, örneğin daha uzun iade süresi, ayrıca gösterilir.
 
@@ -71,7 +71,7 @@ Uygulanan ülke kuralının kaynağını ve geçerlilik tarihini görürsünüz.
 3D Secure dönüşü alınamazsa işlem **Ödeme belirsiz** durumunda kalır. İlk referansla sağlayıcıdan sonuç sorgulanır. Sonuç hâlâ belirsizse yetkili kişiye inceleme görevi açılır. Aynı başarılı bildirim tekrar gelse bile ikinci kez tahsilat, sipariş veya rezervasyon oluşmaz.
 
 - **Taksit seçerken** müşteri kartın bankasına ve ailesine uygun seçenekleri, vade farkını ve toplam tutarı görür. Kategori sınırını aşan seçenek sunulmaz. Ülke kuralı değiştiğinde açık sepetler yeniden hesaplanır.
-- **Ödeme alındığında** tek satış siparişi ERP’de oluşur. E-Ticaret, ödeme sonucu ve müşteri onayını bu kayda bağlar. Sipariş teyidi sitede ve ülke paketine göre en az bir iletişim kanalında, reklamsız olarak verilir.
+- **Ödeme alındığında** tek satış siparişi Ticari Çekirdek’te oluşur. E-Ticaret, ödeme sonucu ve müşteri onayını bu kayda bağlar. Sipariş teyidi sitede ve ülke paketine göre en az bir iletişim kanalında, reklamsız olarak verilir.
 - **Ödeme kesinleşene kadar son sandalye mağazada satılmışsa** sipariş korunur. Yetkili kişi şirket politikasına göre yeni tedarikten ayırma veya iptal ve geri ödeme seçeneklerini değerlendirir. Müşteriye otomatik iptal bildirimi gitmez.
 
 İşletme kendi sanal POS’unu veya ödeme kuruluşu hesabını bağlar. [B2B](b2b.md#ekstre) ile aynı ödeme bağlantısını kullanabilir. Fiziksel kasanın kart cihazı ayrı bağlanır. **Rebirth müşteri parasını tutmaz ve ödemeye aracılık etmez.** POS hesabı, kart aileleri, taksit oranları, tahsilat, komisyon ve mutabakat ERP Finans’ta yönetilir.
@@ -136,7 +136,7 @@ ERP’de hizmet ürünü olarak tanımladığınız eğitimi dijital teslimle sa
 
 Bağlı profilde işletmenin açık onayıyla vitrin, sepet ve ödeme dönüşü Rebirth’ün yayın ortamında çalışır. Düğümden çıkan pakete maliyet, kârlılık ve iç notlar girmez. Düğüme dışarıdan bağlantı açılmaz.
 
-Müşteri ödeme kuruluşunun güvenli sayfasına geçer. **Kart bilgisi Rebirth’e uğramaz.** [Entegrasyon Merkezi](entegrasyon.md#sanal-pos) bağlantıyı yönetir, [Gizli Anahtarlar](../platform/gizli-anahtarlar.md) erişim bilgilerini korur. Ödeme sonucu yayın ortamında kuyruğa alınır. Düğüm siparişi çeker, ERP rezervasyonu bağlar ve Finans tahsilatı ödeme referansıyla eşleştirir. Sipariş düğüme ulaştığında siparişe ait kişisel veriler yayın ortamından silinir. Kargo, iade ve geri ödeme durumları müşterinin sipariş sayfasına aynı yoldan yansır.
+Müşteri ödeme kuruluşunun güvenli sayfasına geçer. **Kart bilgisi Rebirth’e uğramaz.** [Entegrasyon Merkezi](entegrasyon.md#sanal-pos) bağlantıyı yönetir, [Gizli Anahtarlar](../platform/gizli-anahtarlar.md) erişim bilgilerini korur. Ödeme sonucu yayın ortamında kuyruğa alınır. Düğüm siparişi çeker, Ticari Çekirdek rezervasyonu bağlar ve Finans tahsilatı ödeme referansıyla eşleştirir. Sipariş düğüme ulaştığında siparişe ait kişisel veriler yayın ortamından silinir. Kargo, iade ve geri ödeme durumları müşterinin sipariş sayfasına aynı yoldan yansır.
 
 | Profil | Müşteri ne görür? | Sipariş ve ödeme |
 |---|---|---|
@@ -144,7 +144,7 @@ Müşteri ödeme kuruluşunun güvenli sayfasına geçer. **Kart bilgisi Rebirth
 | Kısıtlı | Yalnız vitrin yayını; form ve teklif başvurusu alınmaz | Canlı satış kapalıdır. Ödeme alınmaz. |
 | Kapalı ağ | Dosyayla taşınabilen statik vitrin | Canlı satış kapalıdır. Ödeme alınmaz. |
 
-Ürün, satış belgesi, fatura ve e-Arşiv kayıtları [ERP’de](erp.md) kalır. Siteyi satışa açarken bağlantı profili uygun değilse nedenini görürsünüz. Harici ERP kullanıyorsanız [Entegrasyon Merkezi](entegrasyon.md) üzerinden Ticari Çekirdek’e bağlarsınız. Her alanın kaynağını ayrı belirlersiniz. Fatura, e-Arşiv ve stok düşümü varsayılan olarak harici ERP’de yapılır; bağlantıyı kurarken belge türü bazında başka bir seçim yapabilirsiniz. Aktarım yapılsa da müşterinin sipariş numarası değişmez.
+Ürün, stok, rezervasyon ve sipariş Ticari Çekirdek’te; fatura ve e-Arşiv kayıtları [ERP’de](erp.md) kalır. Siteyi satışa açarken bağlantı profili uygun değilse nedenini görürsünüz. Harici ERP kullanıyorsanız [Entegrasyon Merkezi](entegrasyon.md) üzerinden Ticari Çekirdek’e bağlarsınız. Her alanın kaynağını ayrı belirlersiniz. Fatura, e-Arşiv ve stok düşümü varsayılan olarak harici ERP’de yapılır; bağlantıyı kurarken belge türü bazında başka bir seçim yapabilirsiniz. Aktarım yapılsa da müşterinin sipariş numarası değişmez.
 
 **Hesap silindiğinde** profil, adres defteri ve izinler kaldırılır. Saklanması gereken siparişler ve faturalar ilgili süre boyunca yalnız yetkili kişilere görünür.
 

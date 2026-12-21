@@ -56,7 +56,7 @@ Bir ürün detay şablonu hazırlayın. Yayına aldığınız 180 modelin her bi
 
 **Atama, hazırlık ve yayın ayrı adımlardır.** Bir ürünün siteye atanması onu ziyaretçilere açmaz. Hazırlık tamamlandığında yayın, tanımladığınız politikaya göre başlar. Ana sayfaya sekiz ürün seçmek ürünlerin site atamasını veya Orbit’teki kategori sırasını değiştirmez.
 
-CMS ile fiyat gösterebilir ve teklif isteği toplayabilirsiniz. Teklif Ticari Çekirdek’te hazırlanır; tekil CMS paketiyle teklif hazırlanabilir, fatura kesilemez. Çevrimiçi satışa geçtiğinizde aynı siteye [E-Ticaret](e-ticaret.md) eklersiniz. Sayfa adresleri, içerik ve satış noktası kaydı korunur. M2 sayfasında “Teklif iste” yerine “Sepete ekle” gösterebilirsiniz. E-Ticaret sepeti ve ödemeyi yönetir, ERP’den rezervasyon ister. Sipariş, rezervasyon ve stok hareketleri ERP’de kalır.
+CMS ile fiyat gösterebilir ve teklif isteği toplayabilirsiniz. Teklif Ticari Çekirdek’te hazırlanır; tekil CMS paketiyle teklif hazırlanabilir. CMS satış yapmaz ve fatura kesmez; fatura için ERP edisyonu ya da harici ERP gerekir. Çevrimiçi satışa geçtiğinizde aynı siteye [E-Ticaret](e-ticaret.md) eklersiniz. Sayfa adresleri, içerik ve satış noktası kaydı korunur. M2 sayfasında “Teklif iste” yerine “Sepete ekle” gösterebilirsiniz. E-Ticaret sepeti ve ödemeyi yönetir, Ticari Çekirdek’ten rezervasyon ister. Sipariş, rezervasyon ve stok hareketleri Ticari Çekirdek’te kalır.
 
 Tasarım paketi sepeti ve ödeme sayfalarını da kapsar. Tema zorunlu bilgileri veya güvenlik adımlarını kaldıramaz. Sözleşme sürümlerini CMS’te yönetirsiniz. [E-Ticaret](e-ticaret.md#fiyat) müşterinin onayladığı sürümü siparişe bağlar. CMS olmadan kurulan mağazada gereken site yönetimini E-Ticaret sağlar.
 

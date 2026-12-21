@@ -28,7 +28,7 @@ Satıcı, bayinin hangi ayrıntıları göreceğini seçer. Aylin net fiyatı ve
 
 Aylin önceki siparişini ya da kayıtlı şablonunu açıp miktarı değiştirir. Koli katını ve asgari miktarı satırda görür. Son 20 sandalye beklenen mal kabulüne bağlıdır. **Tahmin · 18 Aralık** ifadesi, o gün teslim taahhüdü verildiği anlamına gelmez.
 
-Stok, rezervasyon ve teslim tahmini ERP’den gelir. Satıcı uygun miktarı tam olarak gösterebilir, **Var / Az / Siparişle** olarak özetleyebilir veya gizleyebilir.
+Stok, rezervasyon ve teslim tahmini Ticari Çekirdek’ten gelir. Satıcı uygun miktarı tam olarak gösterebilir, **Var / Az / Siparişle** olarak özetleyebilir veya gizleyebilir.
 
 ### Elimdeki sipariş listesini yeniden mi yazacağım?
 
@@ -44,7 +44,7 @@ Tablo dosyanızı, PDF’nizi veya sipariş mesajınızı portala bırakın. B2B
 
 Gönderirken fiyat, uygunluk, risk ve ürünün hâlâ bu portala atanmış olup olmadığı yeniden kontrol edilir. Aylin yalnızca değişen satırlarla ilgilenir. Masanın yeni fiyatını teyit eder, artık sipariş edilemeyen kılıfı çıkarır. Sandalyelere dokunmaz.
 
-**Alındı, doğrulanıyor** mesajı isteğin ulaştığını bildirir. Bağlantı kesilip Aylin aynı isteği iki kez gönderse bile ERP’de tek satış siparişi oluşur. Düğüm siparişi çektiğinde fiyat veya risk durumu değişmişse sipariş **Teyit gerekiyor** olur ve bayiye bildirim gider; bayi yeni koşulları görüp teyit eder ya da vazgeçer. B2B sepeti ve gönderilmemiş taslağı tutar. Siparişin tek kaydı ERP’dedir.
+**Alındı, doğrulanıyor** mesajı isteğin ulaştığını bildirir. Bağlantı kesilip Aylin aynı isteği iki kez gönderse bile Ticari Çekirdek’te tek satış siparişi oluşur. Düğüm siparişi çektiğinde fiyat veya risk durumu değişmişse sipariş **Teyit gerekiyor** olur ve bayiye bildirim gider; bayi yeni koşulları görüp teyit eder ya da vazgeçer. B2B sepeti ve gönderilmemiş taslağı tutar. Siparişin tek kaydı Ticari Çekirdek’tedir; sevk, fatura ve tahsilat ERP’de ya da harici ERP’de yürür.
 
 <a id="onay"></a>
 ## Plasiyer benim adıma sipariş girdi. Haberim olur mu?
@@ -113,7 +113,7 @@ Bayi kendi çalışanlarına sipariş verme, onaylama ve ekstre görme rollerini
 
 Bağlı profilde portal Rebirth’ün yayın ortamında çalışır. Dışarıdan düğüme bağlantı açılmaz. Satıcı hangi alanların yayımlanacağını seçer. Düğüm bayiye özel net fiyatı, uygunluğu, sipariş durumunu ve cari özetini bu seçimle sınırlı, imzalı ve sürümlü bir paketle gönderir. Maliyet, kârlılık ve başka bayilerin bilgileri pakete girmez.
 
-Düğüm bekleyen istekleri kendisi çeker, gönderim koşullarını güncel kayıtlardan doğrular ve ERP’de oluşan siparişin sonucunu portala iletir.
+Düğüm bekleyen istekleri kendisi çeker, gönderim koşullarını güncel kayıtlardan doğrular ve Ticari Çekirdek’te oluşan siparişin sonucunu portala iletir.
 
 | Bağlantı profili | Bayi neye ulaşır? | Sipariş nasıl alınır? |
 |---|---|---|
@@ -123,10 +123,10 @@ Düğüm bekleyen istekleri kendisi çeker, gönderim koşullarını güncel kay
 
 ### Portalın diğer uygulamalarla ilişkisi
 
-Portal [Satış ve Yayın Noktaları](../platform/satis-ve-yayin-noktalari.md) içinde tek bir noktadır. B2B, Rebirth Ticari Çekirdek üzerinde çalışır. CMS veya [Orbit](orbit.md) gerektirmez. Orbit varsa ürün sunumunu zenginleştirir. Portal siparişi Orbit’e uğramadan doğrudan ERP’de oluşur.
+Portal [Satış ve Yayın Noktaları](../platform/satis-ve-yayin-noktalari.md) içinde tek bir noktadır. B2B, Rebirth Ticari Çekirdek üzerinde çalışır. CMS veya [Orbit](orbit.md) gerektirmez. Orbit varsa ürün sunumunu zenginleştirir. Portal siparişi Orbit’e uğramadan doğrudan Ticari Çekirdek’te oluşur.
 
 - **Proje tescili.** Bayi bulduğu projeyi portaldan iletir. [CRM](crm.md) tescil kaydını ve çakışma kararını tutar. Bayi diğer başvuru sahibinin adını veya teklif tutarını göremez.
-- **Destek ve eğitim.** Talep ve arızalar [Destek Masası](destek-masasi.md) üzerinden izlenir. Bayi kendisine açılan eğitime [LMS](lms.md) bağlantısıyla geçer. Eğitimi dijital teslimli bir hizmet olarak portalda satabilirsiniz. ERP siparişi kesinleşince [LMS](lms.md#akademi) erişimi açar. İadede erişim politikaya göre kapanabilir. Verilmiş belgenin iptali ayrı karardır.
+- **Destek ve eğitim.** Talep ve arızalar [Destek Masası](destek-masasi.md) üzerinden izlenir. Bayi kendisine açılan eğitime [LMS](lms.md) bağlantısıyla geçer. Eğitimi dijital teslimli bir hizmet olarak portalda satabilirsiniz. Satış siparişi kesinleşince [LMS](lms.md#akademi) erişimi açar. İadede erişim politikaya göre kapanabilir. Verilmiş belgenin iptali ayrı karardır.
 - **İletişim.** Sipariş onayı ve sevk bildirimi işlem iletisidir. Duyuru ve kampanyalar [Pazarlama ve Sadakat](pazarlama-sadakat.md) üzerinden izin ve ret kurallarına göre gönderilir.
 - **Bayinin satış fiyatı.** Portalda gösterilen tavsiye fiyatının bağlayıcı olmadığı açıkça belirtilir. Bayinin kendi satış fiyatı izlenmez ve hiçbir ticari koşul bu fiyata bağlanmaz.
 

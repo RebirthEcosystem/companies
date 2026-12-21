@@ -52,7 +52,7 @@ ERP Ürünler fiyat geçmişini satış kanalı bazında tutar. [E-Ticaret](e-ti
 
 ### Bayinin gördüğü fiyatı siparişte bulun
 
-[Ekin Bayi portaldan sipariş verdiğinde](b2b.md#fiyat) fiyat, uygunluk, risk ve ürünün portala atanmış olması yeniden kontrol edilir. Satış siparişi doğrudan ERP’de oluşur. Aynı gönderim yinelense de ikinci sipariş açılmaz. M2 satırındaki **koşul künyesi** o günkü listeyi, iskontoyu, geçerliliği ve varsa kur ile tarihini korur. Bugünkü listeyi kullanarak eski fiyatı yeniden hesaplamanız gerekmez.
+[Ekin Bayi portaldan sipariş verdiğinde](b2b.md#fiyat) fiyat, uygunluk, risk ve ürünün portala atanmış olması yeniden kontrol edilir. Satış siparişi doğrudan Ticari Çekirdek’te oluşur; ERP’de sevk, fatura ve tahsilatla devam eder. Aynı gönderim yinelense de ikinci sipariş açılmaz. M2 satırındaki **koşul künyesi** o günkü listeyi, iskontoyu, geçerliliği ve varsa kur ile tarihini korur. Bugünkü listeyi kullanarak eski fiyatı yeniden hesaplamanız gerekmez.
 
 <a id="stok"></a>
 
@@ -198,7 +198,7 @@ Siteye atama tek başına yayın başlatmaz. [CMS editörü](cms.md#vitrin) site
 
 <img src="gorseller/erp-14-ekosistem.svg" width="840" alt="ERP ve Orbit tek ürün–nokta atamasını kullanır. Kurumsal sitede fiyat gizlenir, bayi portalı fiyat gösterir, pazaryeri kategori bekler.">
 
-[Rebirth CMS](cms.md#vitrin) ile M2’yi ürün şablonunda sergiler, [B2B](b2b.md) ile bayi siparişlerini, [E-Ticaret](e-ticaret.md) ile çevrimiçi mağazayı, [POS](pos.md) ile mağaza satışını, [MRP](mrp.md) ile üretimi yönetirsiniz. Çevrimiçi ödeme adımında ERP seçilen varyantı kısa süreliğine ayırır. Ödeme kesinleştiğinde rezervasyonu satış siparişine bağlar. İrsaliye, stok hareketi, fatura ve e-Arşiv belgesi ERP’de izlenir.
+[Rebirth CMS](cms.md#vitrin) ile M2’yi ürün şablonunda sergiler, [B2B](b2b.md) ile bayi siparişlerini, [E-Ticaret](e-ticaret.md) ile çevrimiçi mağazayı, [POS](pos.md) ile mağaza satışını, [MRP](mrp.md) ile üretimi yönetirsiniz. Çevrimiçi ödeme adımında Ticari Çekirdek seçilen varyantı kısa süreliğine ayırır. Ödeme kesinleştiğinde rezervasyon satış siparişine bağlanır. İrsaliye, fatura ve e-Arşiv belgesi ERP’de izlenir.
 
 **E-postadan siparişe.** [AI Mail’den gelen 40 adetlik ayrı talebi](gorseller/mail-siparis.svg) taslak olarak açar, müşteri, fiyat ve teslim koşullarını doğrularsınız. Talep edilen tarih otomatik teslim sözüne dönüşmez. Banka hesabı değişikliği veya ödeme isteği [ayrı incelemeye](ai-mail.md#banka-bilgisi-değiştiğinde) gider.
 
