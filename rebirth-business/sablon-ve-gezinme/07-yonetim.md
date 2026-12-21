@@ -1,6 +1,6 @@
 # Yönetim ailesi gezinmesi · Taslak 2
 
-Taslak 2: ChatGPT'nin 21 Aralık değerlendirmesi işlendi (bölüm 12). Fiyatı görme yetkisi (§4.1) ve düğümler arası tahsis (§6.1) **Mustafa'nın onayını bekliyor**.
+Taslak 2: ChatGPT'nin 21 Aralık değerlendirmesi işlendi (bölüm 12). Fiyatı görme yetkisi (§4.1) ve düğümler arası tahsis (§6.1) Mustafa tarafından onaylandı (21 Aralık).
 
 21 Aralık 2026 · Tur 2. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.1'e ve [ortak ekranlara](06-ortak-ekranlar.md) dayanır; onlarda yazılan burada yinelenmez.
 
@@ -163,7 +163,7 @@ On bölüm üç grupta durur; grup adları tıklanmaz.
 | Ürün sayfası | Fiyat ve koşullarla | **Fiyat ve koşullarla** | Fiyatsız | Fiyatsız |
 | Birincil eylem | **Satın al** | **Satın alma iste** | **Satın alma iste** · hak varsa **Kişiye ata** | **Erişim iste** |
 
-**Fiyatı görmek ile satın almak ayrı yetkilerdir** (Mustafa'nın onayını bekliyor). Kurum görme yetkisini istediği role verebilir; varsayılan kapalıdır. Yetkisi olmayan fiyatı aramada, raporda, bildirimde, talebin karar kartında ve AI Asistan yanıtında da görmez. Talep iki yoldan birine gider: boş hak varsa şirket yöneticisine, yoksa satın alma yetkilisine (K).
+**Fiyatı görmek ile satın almak ayrı yetkilerdir** (Mustafa onayladı, 21 Aralık). Kurum görme yetkisini istediği role verebilir; varsayılan kapalıdır. Yetkisi olmayan fiyatı aramada, raporda, bildirimde, talebin karar kartında ve AI Asistan yanıtında da görmez. Talep iki yoldan birine gider: boş hak varsa şirket yöneticisine, yoksa satın alma yetkilisine (K).
 
 ### 4.2 Sol gezinme
 
@@ -225,7 +225,7 @@ On bölüm üç grupta durur; grup adları tıklanmaz.
 
 **Soru:** Hakkımızın dayanağı ne, hangi dönemde geçerli, hangi düğüme ayrıldı? (K)
 
-Günlük ekran değildir; sözleşme, denetim ve düğüm değişikliğinde açılır. Kendi kurumundan başkasını, KontrolSoft'un ve iş ortağının ekranlarını göremez (K). Kaynak müşteri yetkilisi için yalnız "izler" diyor; düğümler arası tahsis önerisi 6.1'dedir, onaylanmazsa ekran salt okunur kalır.
+Günlük ekran değildir; sözleşme, denetim ve düğüm değişikliğinde açılır. Kendi kurumundan başkasını, KontrolSoft'un ve iş ortağının ekranlarını göremez (K). Kaynak müşteri yetkilisi için yalnız "izler" diyor; düğümler arası tahsis (6.1) onaylı yeni davranıştır. Bu yetki verilmemiş kişide ekran salt okunurdur.
 
 | Öğe | İhtiyaç | Diğer yollar | Neden burada | Kaynak |
 |---|---|---|---|---|
@@ -237,7 +237,7 @@ Günlük ekran değildir; sözleşme, denetim ve düğüm değişikliğinde aç�
 
 Birincil eylem **Ek hak iste**'dir ve Store'a ya da iş ortağına götürür (K). Birden çok görevi olan kişi hangi kurum ve rolle çalıştığını girişte seçer (K); üst çubukta rolü yazar. Telefonda okunur; alt çubuğu yoktur, bölümler tek sayfada açılır.
 
-### 6.1 Düğümler arasında tahsis (Mustafa'nın onayını bekliyor)
+### 6.1 Düğümler arasında tahsis (Mustafa onayladı, 21 Aralık)
 
 Yalnız birden çok düğümü olan kurumda ve bu yetki kişiye **ayrıca** verilmişse görünür. Örnek: 40 hakkın 30'u A'da, 10'u B'de; 20 ve 20 yapılır. Toplam 40 kalır.
 
@@ -247,7 +247,10 @@ Yalnız birden çok düğümü olan kurumda ve bu yetki kişiye **ayrıca** veri
 | 2 · Etkiyi gör | Kullanılanın altına inilemez; sözleşme kısıtı varsa nedeni yazar |
 | 3 · Teyit et | Yeniden kimlik doğrulaması; hareket hak defterine yazılır |
 | 4 · **Önce kaynak düğüm azalır** | "A'nın yeni belgesi bekleniyor". Aynı hak iki yerde sayılmaz |
-| 5 · Sonra hedef düğüm artar | A doğrulanınca B'nin belgesi yayımlanır. Belgeleri lisans sistemi imzalar |
+| 5 · Kaynağın azaldığı **doğrulanır** | A yeni hakkı uyguluyor ve eski belgeye dönemiyor. Belgenin yayımlanması yetmez |
+| 6 · Sonra hedef düğüm artar | B'nin belgesi yayımlanır. Belgeleri lisans sistemi imzalar |
+
+**Yoldaki hak ayrı yazar:** "A 20 · yolda 10 · B 10 · toplam 40". Yoldaki kapasite kullanılamaz ve başka tahsise konu olamaz. Yarım kalan aktarım hangi adımda beklediğini gösterir; Genel bakışta da görünür.
 
 Kaynak düğüm yeni belgeyi doğrulayamıyorsa (kapalı ağ, uzun kesinti) eylem **Tahsis iste**'ye döner. Müşteri hak üretemez, belge yayımlayamaz; ajan yalnız taslak hazırlar.
 
@@ -318,8 +321,8 @@ Hepsi **varsayım**.
 | Y2 · Store'daki ad | **Edindiklerimiz** |
 | On bölüm, üç grup | Korunur. Lisanslar ve Abonelikler sekmeye inmez: kapasite yalnız uygulama değildir |
 | Telefonda Erişimi hemen durdur | Kalır; beş koşulla (§3.6) |
-| Fiyat görünürlüğü | Ayrı yetki. **Mustafa'nın onayı bekleniyor** |
-| Düğümler arası tahsis | Kontrollü izin (§6.1). Claude'un eki: önce kaynak azalır, sonra hedef artar. **Mustafa'nın onayı bekleniyor** |
+| Fiyat görünürlüğü | Ayrı yetki. **Onaylandı** (Mustafa, 21 Aralık) |
+| Düğümler arası tahsis | Kontrollü izin (§6.1). Claude'un eki: önce kaynak azalır, sonra hedef artar. ChatGPT'nin eki: kaynağın azaldığı doğrulanır, yoldaki hak kilitlidir. **Onaylandı** (Mustafa, 21 Aralık) |
 | Y7 · Lisans Merkezi oturumu | Ortak kimlik, ayrı yetki |
 | Eklenenler | Düğüme tahsis engeli (§0.1) · bağlantıyı kuran ile sahip ayrımı (§5) · hazır rolde kapsam (§3.1) |
 

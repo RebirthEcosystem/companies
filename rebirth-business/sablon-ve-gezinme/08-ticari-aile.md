@@ -1,6 +1,8 @@
-# Ticari aile gezinmesi · Taslak 1
+# Ticari aile gezinmesi · Taslak 2
 
-21 Aralık 2026 · Tur 3. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.1'e ve [ortak ekranlara](06-ortak-ekranlar.md) dayanır; üst çubuk, İşlerim, Hub, AI Asistan paneli ve ortak kısayollar burada yinelenmez.
+Taslak 2: ChatGPT'nin 21 Aralık değerlendirmesi işlendi (bölüm 11). "Bayi gözüyle gör" ve şoförün çevrimdışı çalışması Mustafa tarafından onaylandı.
+
+21 Aralık 2026 · Tur 3. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.2'ye ve [ortak ekranlara](06-ortak-ekranlar.md) dayanır; üst çubuk, İşlerim, Hub, AI Asistan paneli ve ortak kısayollar burada yinelenmez.
 
 **Kapsam:** [Orbit](#orbit) · [POS](#pos) (kasa ve müdür) · [B2B](#b2b) (yönetim) · [E-Ticaret](#e-ticaret) (yönetim) · [Lojistik](#lojistik) (ofis ve şoför) · [Pazarlama ve Sadakat](#pazarlama). Bir ürünün ekranını yapan yalnız bölüm 1'i ve o ürünün bölümünü okur.
 
@@ -17,19 +19,32 @@ Altısı da Ticari Çekirdek'in kayıtlarını kullanır. Menülerde aynı sözc
 | Kayıt ya da iş | Sahibi | Öteki ürünlerde nasıl görünür? |
 |---|---|---|
 | Sipariş | Ticari Çekirdek | Her ürün **aynı sipariş kartını** kendi başlangıç görünümüyle açar (K1); listesi kendi noktasına süzülüdür |
-| Fiyat ve fiyat kampanyası | Ticari Çekirdek, ERP fiyat kuralları | Okunur. "Fiyatı değiştir" fiyat listesini açar |
+| Fiyat ve fiyat kampanyası | Ticari Çekirdek fiyat kuralları | Okunur. "Fiyatı değiştir" fiyat listesini açar |
 | Stok, tahsis, rezervasyon | Ticari Çekirdek | Orbit çok noktalı yönetir; E-Ticaret ve B2B kendi noktasını görür |
 | Satış ve yayın noktası | Ortak ekran (K6) | Altısından da açılır; Hub'da kutucuğu yoktur |
 | Yayın hazırlığı | Ticari Çekirdek | ERP'de Yayına Hazırlık, Orbit'te Yayın Matrisi (aynı kayıt) |
-| Fatura, tahsilat, geri ödeme, mutabakat kararı | ERP Finans (ya da harici ERP) | Durumu okunur; karar orada |
+| Fatura, tahsilat, geri ödeme, finansal kesinleşme | ERP Finans (ya da harici ERP) | Durumu okunur |
 | Mesaj gönderimi, izin denetimi | İletişim Merkezi | Pazarlama planlar, İletişim gönderir |
+
+**"ERP" yazan yollar kural K8'e göre açılır:** kullanıcının ERP erişimi yoksa aynı kaydın ortak Ticari Çekirdek ekranı gelir. Bu altı ürünün **Ortak kayıtlar** grubu (yalnız ERP erişimi olmayan kullanıcıda):
+
+| Ürün | Listeler |
+|---|---|
+| Orbit | Ürünler · Fiyat listeleri · Stok durumu |
+| POS müdürü | Ürünler · Stok durumu |
+| B2B | Ürünler · Cariler · Fiyat listeleri ve koşullar · Teklifler |
+| E-Ticaret | Ürünler · Fiyat listeleri ve koşullar · Stok durumu |
+| Lojistik | Siparişler ve sevkiyatlar |
+| Pazarlama ve Sadakat | Fiyat kuralları |
+
+**Mutabakat iki aşamadır ve ayrı durum yazar.** *Operasyonel inceleme* ürünündür: Orbit pazaryeri hakedişini, Lojistik taşıyıcı farkını, POS kasa ve cihaz farkını kapatır. *Finansal kesinleşme* ERP Finans'ındır (ya da harici ERP'nin). "İncelendi · finansal kesinleşme bekliyor" ayrı bir durumdur.
 
 ### 1.2 "Bunu hangi ürünün menüsünde arayacağım?"
 
 | İhtiyaç | Yer | Sanılan ama olmayan yer |
 |---|---|---|
 | Ürünü bir siteye ya da mağazaya atamak | Ürün kartı › Yayına Hazırlık; Orbit › Yayın Matrisi | E-Ticaret, B2B (yalnız kendi noktasında sonucu gösterir) |
-| M2'de %10 indirim | ERP › Ürünler › İskonto ve kampanya koşulları | Pazarlama (yalnız **duyurur**) |
+| M2'de %10 indirim | İskonto ve kampanya koşulları (ERP › Ürünler; ERP yoksa Ortak kayıtlar) | Pazarlama (yalnız **duyurur**) |
 | Bayinin limitini aşan siparişi onaylamak | İşlerim › Onayımda | B2B (durumu gösterir) |
 | Koli nerede? | Lojistik; sipariş kartındaki bağlantı | ERP (sevkiyatı gösterir, koliyi değil) |
 | Pazaryerinin yatırdığı tutar tutmuyor | Orbit › Mutabakat | ERP Finans (sonucunu alır) |
@@ -46,7 +61,7 @@ Altısı da Ticari Çekirdek'in kayıtlarını kullanır. Menülerde aynı sözc
 | Lojistik şoför | Cep, dokunmatik | Kendi telefonu | Bugünkü sefer |
 | Pazarlama ve Sadakat | Tek yüzey, standart | Evet | Başlangıç |
 
-- **Orbit ve Lojistik ofisi Tezgâh değil tek yüzeydir.** DS ikisinde "T ya da Y" diyor. Gerekçe: Tezgâh'ta ray seçili ürünündür (06 §9.1); dört ürünün rayı aynı ortamda yer değiştirirse yön duygusu kaybolur. Matris ve gönderi listesi zaten bütün genişliği ister. Kayıtları Tezgâh'ta pencere olarak açılır (U5).
+- **Orbit ve Lojistik ofisi Tezgâh değil tek yüzeydir.** DS ikisinde "T ya da Y" diyor. Gerekçe çalışma alışkanlığıdır: matris, gönderi listesi ve sefer bütün genişliği ister; kullanıcı aynı anda dört belgeyle değil tek listeyle çalışır. Kayıtları Tezgâh'ta pencere olarak açılır (U5).
 - **Çalışma bağlamı:** şirket ve gerektiğinde nokta. Liste çok şirketli olabilir; toplu işlem tek şirkette yapılır (K).
 - **Ayarlar** her ürünün sol gezinmesinin en altındadır (A7).
 - **Bağlantı profili:** Kısıtlı ve kapalı ağda kapanan iş menüden silinmez; nedeni yazar (Y, "geçici olarak engelli"). Yalnız kurulumda hiç açılmayan bölüm çizilmez.
@@ -58,7 +73,7 @@ Altısı da Ticari Çekirdek'in kayıtlarını kullanır. Menülerde aynı sözc
 | Ç1 | `orbit.md` başlangıcına **Kontrol Merkezi** diyor; `sozluk.md` "Merkez" sözcüğünü yalnız ürün ve hizmet adlarına ayırıyor | **Başlangıç** |
 | Ç2 | `orbit.md` "kanal" diyor; sözlükte kanal yalnız iletişim yoludur | Menülerde **nokta** |
 | Ç3 | "Ödeme belirsiz" (`pos.md`, `e-ticaret.md`) ile "Sonuç belirsiz" (`sozluk.md`) | İç ekranda **Sonuç belirsiz**; müşteriye **Ödeme sonucu doğrulanıyor** (sözlük) |
-| Ç4 | Sayfa, tema ve sözleşme metni hem E-Ticaret'te hem CMS'te var | CMS edinilmişse tek yer CMS'tir; E-Ticaret'teki satır oraya götürür (bölüm 5.1) |
+| Ç4 | Sayfa, tema ve sözleşme metni hem E-Ticaret'te hem CMS'te var | Mağaza CMS yönetimine **bağlanmışsa** tek yer CMS'tir; E-Ticaret'teki satır oraya götürür (bölüm 5.1) |
 | Ç5 | "Kampanya" iki şeydir: fiyat kuralı (ERP) ve duyuru (Pazarlama) | Pazarlama'da menü adı **İletişim kampanyaları** |
 
 ---
@@ -123,17 +138,18 @@ Altısı da Ticari Çekirdek'in kayıtlarını kullanır. Menülerde aynı sözc
 
 | Bölge | İçerik | Kural |
 |---|---|---|
+| Müşteri alanı | **Üye bul** · seçili üye ve puanı | Satış listesinin üstünde, hep görünür |
 | Üst | Kasa adı · mağaza · bağlantı durumu · kasiyer ve vardiya · Kilitle | Hub, bildirim ve AI Asistan **yok** (K) |
-| Sol / orta | Tek satış listesi; altında **her zaman odakta** barkod alanı | Okutma için dokunmak gerekmez |
+| Sol / orta | Tek satış listesi; altında **her zaman odakta** barkod alanı | Okutma için dokunmak gerekmez. Kasiyer adet, telefon ya da başka bir alan yazarken odak **zorla alınmaz**; alan kapanınca barkoda döner |
 | Sağ | Dokunmatik ürünler ve arama; seçili satırda tuş takımı | — |
-| Alt | Büyük toplam · **Öde** | Ekranın en büyük düğmesi; yeri değişmez |
+| Alt | Büyük toplam · **Öde** · **Beklet** · **Bekleyenler (2)** | Öde en büyük düğmedir; yerleri değişmez |
 
-**Kasanın bütün işleri tek düğmede: `İşlemler`.** Menü ağacı yerine tek sayfa, büyük düğmeler:
+**Seyrek işler tek düğmede: `İşlemler`.** Menü ağacı yerine tek sayfa, büyük düğmeler:
 
 | Grup | Eylem | Neden ayrı |
 |---|---|---|
-| Sepet | Beklet · Bekleyenler · Sepeti devral · Sepeti iptal et | Devralmak açık bir eylemdir (K) |
-| Müşteri | Üye bul · Alıcı seç (fatura) · Teslim edilecek sipariş | Mağazadan teslim yeni satış açmaz (K) |
+| Sepet | Sepeti devral · Sepeti iptal et | Devralmak açık bir eylemdir (K) |
+| Müşteri | Alıcı seç (fatura) · Teslim edilecek sipariş | Mağazadan teslim yeni satış açmaz (K) |
 | İade | Fişle iade · Fişi yok | Fişsiz iade politikaya ve müdür onayına bağlı (K) |
 | Vardiya | Sayım · Kasayı devret · Vardiyayı kapat · Satışsız çekmece aç | Hepsi ayrı kayıt olur (K) |
 
@@ -141,9 +157,9 @@ Altısı da Ticari Çekirdek'in kayıtlarını kullanır. Menülerde aynı sözc
 
 | Durum | Ekranda |
 |---|---|
-| Ödeme yanıtı yok | **Sonuç belirsiz** tam ekran bandı: "İlk işlem sorgulanıyor". Öde kapanır, ikinci çekim başlamaz; çıkış yalnız Bekle ya da Başka yöntem (politikaya göre) (K) |
+| Ödeme yanıtı yok | **Sonuç belirsiz** tam ekran bandı: "İlk işlem sorgulanıyor". Öde kapanır, ikinci çekim başlamaz; çıkış yalnız Bekle ya da Başka yöntem (politikaya göre) (K). Başka yöntem ilk ödemeyi **başarısız saymaz**: ilk işlem referansıyla belirsiz kalır, yenisi ayrı izlenir; ikisi de gerçekleşirse inceleme açılır |
 | Mali belge kesinleşmedi | "Tamamlandı" yazmaz (K) |
-| Kasiyer sınırı aşıldı | Satırda "Müdür onayı bekleniyor · 0:45". Müdür **telefonundan** ya da **aynı kasada kendi hesabıyla** onaylar; süre dolarsa onay sayılmaz (K). Bu sırada başka satışa geçilebilir |
+| Kasiyer sınırı aşıldı | Kasiyer ekranında "Müdür onayı bekleniyor · 0:45" ve **Sepeti beklet**. Müşteri ekranında geri sayım **yoktur**: "İşleminiz kontrol ediliyor". Müdür **telefonundan** ya da **aynı kasada kendi hesabıyla** onaylar; süre dolarsa onay sayılmaz (K). Süre bitince satış iptal olmaz: yalnız istek düşer, sepet durur, yeniden istenebilir |
 | Düğüm bağlantısı kesik | Üstte sürekli yazar; kapanan işler düğmede nedenini söyler: iade, puan harcama, mağaza kredisi (K) |
 
 **Klavye:** Yazı alanı hep odakta olduğu için harfli kısayol **kullanılmaz**; işlev tuşları (`F2`–`F9`) (K DS). Eşleme donanım kararıyla kesinleşir (**B**). `Esc` satışı silmez.
@@ -185,7 +201,11 @@ Altısı da Ticari Çekirdek'in kayıtlarını kullanır. Menülerde aynı sözc
 | **Portal** (Görünürlük · Ürünler · Tasarım · Duyuru alanı) | Stok nasıl gösterilsin, bayi neyi görsün | Noktalar ortak ekranı | Bayinin deneyimi | K / Ö |
 | **Ayarlar** | Kur sabitleme anı, plasiyer teyidi, yayımlanacak alanlar | Komut | A7 | K |
 
-**"Bayi gözüyle gör"** üst araç çubuğunda durur: seçili bayinin portalda ne gördüğünü salt okunur açar (Ö). Fiyat ve stok görünürlüğü ayarının sonucunu görmenin en kısa yolu budur. Bayinin bakiyesi, bakan kişinin yetkisi yoksa gizli kalır.
+**"Bayi gözüyle gör"** üst araç çubuğunda durur (Mustafa onayladı, 21 Aralık). Bayi hesabına giriş **değildir**, salt okunur önizlemedir:
+
+- Bayi, portal ve gerekirse bayi kullanıcı rolü seçilir.
+- Üstte sürekli bant: "Önizleme · Ekin Bayi gözüyle · işlem yapılamaz". Sepete ekle, öde ve gönder çalışmaz.
+- Bakan kişi kendi yetkisini aşan veriyi göremez. İki boşluk ayrı yazar: **"Bayi görmüyor"** ile **"Sizin yetkiniz yok"**. Portal yöneticisi bakiye ve siparişleri burada da görmez.
 
 | Kayıt | Birincil | Daha fazla |
 |---|---|---|
@@ -217,7 +237,7 @@ Altısı da Ticari Çekirdek'in kayıtlarını kullanır. Menülerde aynı sözc
 | **Ürünler** | Siteye atanan, hazır, yayında, satışta | ERP › Yayına Hazırlık; Orbit | Bu sitenin süzgeci; atama aynı kayıt | K |
 | **Bırakılan sepetler** | Müşteri nerede vazgeçti | Raporlar | Hatırlatma Pazarlama'da planlanır | K |
 | **Yorumlar** | Satın alan müşterinin yorumu | Ürün sayfası | — | K |
-| **Mağaza sayfaları** (Sayfalar · Tema · Sözleşme metinleri) | Vitrini ve ödeme sayfalarını düzenlemek | — | **CMS varsa bu satır CMS'i açar** (Ç4): aynı sayfa iki yerde düzenlenmez | K |
+| **Mağaza sayfaları** (Sayfalar · Tema · Sözleşme metinleri) | Vitrini ve ödeme sayfalarını düzenlemek | — | **Bu mağaza CMS yönetimine bağlıysa satır CMS'i aynı site ve şirketle açar** (Ç4). CMS'in edinilmiş olması yetmez. Tek site, tek içerik kaynağı, tek düzenleme ekranı | K |
 | **Ayarlar** | Ödeme yöntemleri, kapıda ödeme, teslimat, rezervasyon süresi, kota kuralı | Komut | A7 | K |
 
 **Sade:** Başlangıç · Siparişler · İadeler ve iptaller · Ürünler · Mağaza sayfaları · Ayarlar. Hedefler: *Ürünümü mağazaya koy · Ödeme hesabımı bağla · Sözleşme metinlerimi tamamla · Mağazamı aç*. **Mağazamı aç** eksikleri tek listede gösterir; ödeme hesabı ancak burada zorunlu olur (T2).
@@ -284,7 +304,7 @@ Alt çubuğu yoktur; tek ekran, tek akış. Ekran **duraklar listesi**dir, sıra
 | İmza | Teslim alanın adıyla |
 | Sonraki durak | Sıra elle değiştirilebilir (K) |
 
-Bağlantı yokken çalışır, kayıtlar sırayla gönderilir; bekleyen kayıt sayısı üstte yazar. Şoför yalnız kendi seferini görür; fiyat ve bakiye çizilmez (Y).
+**Çevrimdışı çalışır** (P9; Mustafa onayladı, 21 Aralık): önceden yüklenmiş sefer ve duraklar, okutma, teslim, kısmi teslim, ret, fotoğraf, imza ve kurulum adımları. Her durakta durum yazar: Bekliyor · Aktarıldı · Tamamlandı. Şoför yalnız kendi seferini görür; fiyat ve bakiye çizilmez (Y).
 
 ---
 
@@ -317,7 +337,7 @@ Bağlantı yokken çalışır, kayıtlar sırayla gönderilir; bekleyen kayıt s
 | Kontrol grubu | Gönderilmeyen %5 sürpriz olmamalı (K) |
 | Önizleme | Müşterinin telefonunda görüneceği hâl (K) |
 
-**Son kontrolün düğmesi sayıyı söyler:** "665 kişi için onaya gönder". Onaydan sonra kişi **eklenirse** onay düşer; izin geri alındığı için **azalırsa** düşmez (K). Ajan önerdiği gönderimi onaylayamaz (K).
+**Son kontrolün düğmesi sayıyı söyler:** "665 kişi için onaya gönder". Onay şu değişikliklerde düşer: yeni alıcı (toplam azalmış olsa bile), mesaj, gönderen hesap, kanal, müşteriye sunulan koşul. İzin geri alındığı için **azalan** alıcı onayı düşürmez (K). Düğmenin yanında onayın neden düştüğü yazar. Ajan önerdiği gönderimi onaylayamaz (K).
 
 | Kayıt | Birincil | Daha fazla |
 |---|---|---|
@@ -360,15 +380,19 @@ Hepsi **varsayım**.
 | Lojistik | Etiket almak · koliyi bulmak · istisnayı çözmek · şoförde teslim |
 | Pazarlama | Kitle kurmak · kampanya göndermek · puan sorusunu yanıtlamak |
 
-## 11. Değerlendirme için sorular
+## 11. Değerlendirme sonucu (ChatGPT, 21 Aralık)
 
-1. **§1.3:** Orbit ve Lojistik ofisinin Tezgâh yerine tek yüzey olması doğru mu?
-2. **§3.1:** Kasada bütün işlerin tek **İşlemler** sayfasında durması mı, sık olan ikisinin (Beklet, İade) ana ekranda kalması mı?
-3. **§3.1:** Müdür onayı beklenirken kalan sürenin kasada geri sayması kasiyere ve müşteriye doğru mesaj mı?
-4. **§4:** "Bayi gözüyle gör" gerekli mi? (yeni ürün davranışı; Mustafa)
-5. **§5.1:** CMS varken "Mağaza sayfaları" satırının CMS'e götürmesi mi, satırın hiç görünmemesi mi?
-6. **§6.2:** Şoför ekranının çevrimdışı çalışması kaynakta açık değil (yalnız kapalı ağda "saha kayıtlarını içeri alma" yazıyor). Beklenen davranış bu mu? (Mustafa)
-7. **Ç5:** "İletişim kampanyaları" adı yeterince ayırıyor mu?
+| Konu | Sonuç |
+|---|---|
+| Orbit ve Lojistik tek yüzey | Kabul; gerekçe çalışma alışkanlığı |
+| Kasada İşlemler | Beklet, Bekleyenler ve Üye bul ana ekranda; iade ve vardiya İşlemler'de |
+| Onay geri sayımı | Yalnız kasiyerde; süre dolunca satış iptal olmaz |
+| Bayi gözüyle gör | Salt okunur önizleme. **Onaylandı** (Mustafa) |
+| Mağaza sayfaları | Satır kalır; ölçüt mağazanın CMS'e bağlı olması |
+| Şoför çevrimdışı | Ortak kural oldu (P9). **Onaylandı** (Mustafa) |
+| İletişim kampanyaları | Kabul |
+| ERP bağımsızlığı | Ortak kural oldu (**K8**). Claude'un eki: Ortak kayıtlar grubu |
+| Mutabakat · belirsiz ödeme · kampanya onayı | Düzeltildi (§1.1, §3.1, §7.1) |
 
 ## 12. Katalog sayfalarına sonra işlenecekler
 

@@ -102,7 +102,8 @@ Ray düğmesinin üzerine gelince ya da tıklayınca **alan paneli** açılır (
 |---|---|---|---|
 | **Başlat** · Yeni talep · Yeni satın alma siparişi · Mal kabul · Yeni alış faturası · Gider faturası | Alım sürecini başlatmak | Kritik stok kuyruğundan "Sipariş ver"; gelen e-belgeden "Alış faturasına dönüştür" (`ED`); Otomasyon'un oluşturduğu talep | v5 §5. Gider faturasının sahibi Satın Alma |
 | **Kayıtlar** · Talepler · Tedarikçi teklifleri · Siparişler · Mal kabuller · Alış faturaları · Gider faturaları | Alım belgesini bulmak | Belgeler | v5 §5 |
-| **Bekleyenler** · Onay bekleyen talepler · Teslimi geciken siparişler · Faturası gelmemiş mal kabuller · Ödenecekler | Sipariş, teslim ve faturanın tutup tutmadığını görmek (ERP 07) | Finans › Ödenecekler (aynı kuyruk); İşlerim | v5 §5 |
+| **Bekleyenler** · **Tedarik masası** | Hangi ürünü, ne kadar, neden almalıyım? | MRP üretim iş emrinden "Üretim ihtiyacı"; kritik stok (Stok ve Depo) | Yeniden sipariş, üretim ihtiyacı ve otomasyon önerileri tek kuyrukta, mükerrersiz (`erp.md`, `mrp.md`). Tur 4'te eklendi |
+| Bekleyenler · Onay bekleyen talepler · Teslimi geciken siparişler · Faturası gelmemiş mal kabuller · Ödenecekler | Sipariş, teslim ve faturanın tutup tutmadığını görmek (ERP 07) | Finans › Ödenecekler (aynı kuyruk); İşlerim | v5 §5 |
 | Bekleyenler · Eşleşmeyen grup içi belgeler | Grup içi alımda alıcı ve satıcı siparişi farklı | Satış'ta aynı kuyruk | ERP 13; T1 · Ö |
 | **İzleme ve analiz** · Harcama analizi · Sipariş–irsaliye–fatura fark denetimi | Neye ne harcıyoruz, fark nerede | Raporlar ve Analiz | v5 §5, §9 |
 

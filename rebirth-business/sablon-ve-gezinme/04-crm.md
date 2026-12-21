@@ -13,7 +13,7 @@ Taslak 2: ChatGPT'nin 21 Aralık değerlendirmesi işlendi (kapanış sonuçlar�
 1. **Kip:** Masaüstünde tek yüzey (Y · St), telefonda Cep. Tezgâh'ta çalışan kullanıcı CRM fırsatını Tezgâh penceresi olarak da açabilir; pencere CRM'indir (U5).
 2. **Başlangıç Bugün'dür** (P5). CRM logosu Bugün'e götürür. İşlerim sorumluluklarımı, Bugün satış günümü gösterir; Bugün'deki satırların çoğu sinyaldir (İ, İ1).
 3. **CRM'de ikinci kişi kartı ve ikinci teklif belgesi yok.** Kişi ve Kuruluş kartı (K4) ile Ticari Çekirdek teklifi (K1) CRM'den açılır; CRM rolü, aşamayı ve kanıtı tutar.
-4. **Ortak kayıtta görünürlüğü yetenek ve yetki belirler** (Y1). Cari kartında ne görüleceğini ERP edisyonu değil, Ticari Çekirdek yeteneği ve kullanıcının alan ve işlem yetkisi belirler.
+4. **Ortak kayıtta görünürlüğü yetenek ve yetki belirler** (Y1). ERP erişimi olmayan kullanıcıda sol gezinmede **Ortak kayıtlar** grubu görünür: Cariler · Teklifler · Ürünler (K8). Cari kartında ne görüleceğini ERP edisyonu değil, Ticari Çekirdek yeteneği ve kullanıcının alan ve işlem yetkisi belirler.
 5. **Derinlik katmanlı** (T1). Tahmin defteri ekip ve hedef tanımlanınca, bayi tescili B2B bağlıysa, grup görünümü açık yetkiyle görünür.
 
 ## 1. Profiller

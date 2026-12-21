@@ -1,8 +1,10 @@
-# Ortak gezinme kuralları · Sürüm 1.1 (mutabık)
+# Ortak gezinme kuralları · Sürüm 1.2 (mutabık)
 
 21 Aralık 2026 · Proje belgesi. Bu klasör dışında hiçbir depoya aktarılmaz; kalıcı yeri sonra belirlenir (Mustafa, 21 Aralık). Bütün ürünlerin menüleri bu kurallarla yazılır.
 
-**Sürüm 1.1 (21 Aralık, Tur 1 sonucu; Claude ve ChatGPT mutabık):** değişen kurallar Y, İ, U3, E4, E5, P6; yeni kural P5a (Mustafa'nın onayını bekliyor). Değişen yerler **(1.1)** ile işaretlidir.
+**Sürüm 1.2 (21 Aralık, Tur 3 sonucu):** yeni kurallar **K8** (ERP zorunlu kapı değildir) ve **P9** (çevrimdışı saha); P5a onaylandı. Yeni yerler **(1.2)** ile işaretlidir.
+
+**Sürüm 1.1 (21 Aralık, Tur 1 sonucu; Claude ve ChatGPT mutabık):** değişen kurallar Y, İ, U3, E4, E5, P6; yeni kural P5a. Değişen yerler **(1.1)** ile işaretlidir.
 
 **Durum (Sürüm 1):** ChatGPT bu kuralları 21 Aralık'ta aşağıdaki düzeltmelerle onayladı; Mustafa büyüme ilkesini ve dil stratejisini ayrıca onayladı. Sürüm 1'de işlenenler: dil ve pazar aşamaları, büyüme ilkesi ve kullanım profilleri (T), iş hedefiyle başlayan ilk kullanım, Home kısayolu, İşlerim'in üç grubu, ortak hizmetlerin kayıt ekranı ilkesi, yetenek ve yetkiye dayalı görünürlük, ortak şablon değişikliğinin etkisi, dört kullanıcı ölçütü.
 
@@ -208,6 +210,17 @@ Kaydetmeden önce şunlar gösterilir: etkilenen kayıtlar, mevcut ve yeni değe
 
 **İ3 · Teyit ile bağımsız onay ayrıdır.** Bir işlemi kendi yetkisiyle sonuçlandıran kullanıcı **teyit eder**; politikanın başka bir yetkiliye bıraktığı kararda yetkili **bağımsız onay verir** (Companies `platform/karar-ve-onay.md#teyit`). Menü, kuyruk ve düğme adları bu ayrımı korur: "Onay bekleyen" yalnız bağımsız onay içindir.
 
+**K8 · ERP, ortak ticari kaydın yönetim yüzlerinden biridir; o kayda ulaşmanın zorunlu kapısı değildir (1.2).** Ürünler kendi haklarıyla edinilebilir; kurumda ya da kullanıcıda ERP olmayabilir. Belgelerde "ERP'de aç" yazan her yol şu sırayla çalışır:
+
+| Durum | Açılan |
+|---|---|
+| Kullanıcının ERP erişimi var | Kaydın ERP görünümü |
+| ERP yok, yetenek ve yetki var | Aynı kaydın **ortak Ticari Çekirdek ekranı** (K1); üst çubuk açan ürününkidir |
+| Yetenek yok | Neden açılmadığı ve hak talebi ya da edinim yolu (07 §0.1) |
+| Esas kaynak harici ERP | Kayıt okunur; değişikliğin hangi sistemde yapılacağı yazar |
+
+**Ortak kayıtlar grubu.** ERP erişimi olmayan kullanıcı, fiyat listesine ya da carilere yalnız bir kaydın içinden değil, listeden de ulaşabilmelidir. Bu kullanıcıda ürünün sol gezinmesinde, Ayarlar'ın hemen üstünde **Ortak kayıtlar** grubu görünür: ürünün işi için gereken listeler (ör. Ürünler, Cariler, Fiyat listeleri, Teklifler). ERP erişimi olan kullanıcıda grup çizilmez; aynı listeler ERP'dedir. Ölçüt kurum değil, **kullanıcıdır**.
+
 **K4 · Kişi ve Kuruluş kartı da ortak karttır, sahipliği ayrıdır (K6).** CRM, Destek Masası, AI Contacts, HR, B2B ve Servis Yönetimi arasındaki ana geçiş buradadır. Karttan ticari hesaba (cari) geçiş ayrıca gösterilir; her kişi cari değildir.
 
 **K3 · Kayıt üzerindeki "İlgili uygulamalar"** yalnız kurumun edindiği ve kullanıcının erişebildiği uygulamaları gösterir; edinilmemiş uygulama "Edinilebilir" olarak, kullanıcı bunu görmeye yetkiliyse, en sonda görünür (menü v5 §6 görünürlük tablosu).
@@ -228,7 +241,7 @@ Kaydetmeden önce şunlar gösterilir: etkilenen kayıtlar, mevcut ve yeni değe
 
 **P5 · Ürün başlangıcı.** Her ürünün bir başlangıç ekranı vardır ve ürün kimliği oraya götürür. Günlük ritmi olan ürünlerde bu bir **ürün günü ekranıdır** (CRM Bugün; bölüm İ). Home ayrıdır: ekosistemin kişisel başlangıcı, Hub'ın ilk satırı.
 
-**P5a · Açılış ekranı (1.1; Mustafa'nın onayını bekliyor).** Sıra: doğrudan hedef → kişinin hâlâ erişebildiği tercihi → iki ya da daha çok uygulama: Home → bir uygulama: onun başlangıcı → uygulama yok, yönetim yetkisi var: Yönetim Merkezi → satın alma yetkisi var: Store → hiçbiri: davet ya da erişim isteği. Sayım kişinin kullanabildiği uygulamalardır. Yeni uygulama açılış ekranını kendiliğinden değiştirmez. Ayrıntı 06 §2.1.
+**P5a · Açılış ekranı (1.1; Mustafa onayladı, 21 Aralık).** Sıra: doğrudan hedef → kişinin hâlâ erişebildiği tercihi → iki ya da daha çok uygulama: Home → bir uygulama: onun başlangıcı → uygulama yok, yönetim yetkisi var: Yönetim Merkezi → satın alma yetkisi var: Store → hiçbiri: davet ya da erişim isteği. Sayım kişinin kullanabildiği uygulamalardır. Yeni uygulama açılış ekranını kendiliğinden değiştirmez. Ayrıntı 06 §2.1.
 
 **P3 · Ürün menüsünün sonu sabittir.** Son iki öğe: **Ayarlar** (A2) ve, varsa, **Yardım ve kısayollar** hesap menüsüne bağlantı. (Ö)
 
@@ -237,6 +250,18 @@ Kaydetmeden önce şunlar gösterilir: etkilenen kayıtlar, mevcut ve yeni değe
 **P7 · Her ürün aynı şablona zorlanmaz.** POS kasası, MRP üretim istasyonu, servis teknisyeni ve AI Mail kendi çalışma alışkanlıklarını korur; ortak kurallardan yalnız ortak erişim, yetki, ortak kayıt ve geçiş kuralları zorunludur.
 
 **P8 · Sağ panel paylaşılır, durum korunur.** Kayıt yan paneli ile AI Asistan paneli aynı sağ alanı paylaşır; aralarında sekmeyle geçilir. Teklifin ayrıntısını incelerken AI Asistan'a soru sorulduğunda ayrıntı kaybolmaz; iki panelin de durumu korunur. AI Asistan gerektiğinde geniş çalışma alanına açılır (DS 06).
+
+**P9 · Çevrimdışı saha (1.2; Mustafa onayladı, 21 Aralık).** Şoför, servis teknisyeni ve atölye istasyonu bağlantı olmadan işini bitirebilir.
+
+| Durum | Kullanıcıya yazan | Anlamı |
+|---|---|---|
+| Cihazda kaydedildi | Bekliyor | Bağlantı bekleniyor |
+| Merkeze aktarıldı | Aktarıldı | Kanıt sunucuya ulaştı |
+| Doğrulandı | Tamamlandı | İlgili kayıt güncellendi |
+
+- Cihazda yalnız atanmış işin verisi, şifreli durur. Kayıt zamanı ile ulaşma zamanı ayrı tutulur.
+- Yeniden aktarım ikinci kayıt oluşturmaz. Çakışan ya da artık geçerli olmayan iş **incelemeye** düşer, sessizce silinmez.
+- Bekleyen kayıt sayısı ekranda sürekli görünür; oturum kapatılırken söylenir.
 
 **P6 · Tezgâh bir çalışma ortamıdır, uygulama değildir.** Kullanıcı ERP'yi açarak Tezgâh'a girer ve orada CRM fırsatını da açabilir (U5). Hub'da ayrı kutucuk yoktur. **(1.1)** Tek Tezgâh vardır: ray seçili ürünündür, etkin pencereye göre değişmez; başka ürün seçilince pencereler ve iş rafı yerinde kalır (06 §9.1).
 

@@ -1,0 +1,340 @@
+# Operasyon ailesi gezinmesi · Taslak 1
+
+21 Aralık 2026 · Tur 4. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.2'ye ve [ortak ekranlara](06-ortak-ekranlar.md) dayanır; onlarda yazılan burada yinelenmez.
+
+**Kapsam:** [Destek Masası](#destek) · [Servis Yönetimi](#servis) (planlama, saha, atölye) · [MRP](#mrp) (planlama, istasyon) · [C2C Pazaryeri](#c2c) (operatör, moderatör). Bir ürünün ekranını yapan yalnız bölüm 1'i ve o ürünün bölümünü okur.
+
+**Kaynaklar:** Companies'in dört ürün sayfası, `erp.md`, `sozluk.md`; Design Lab 1.2 DS 03, 12. **K** kaynakta yazılı · **Ö** öneri · **B** belirsiz. Kaynağı yazılmamış satır **Ö**'dür.
+
+---
+
+## 1. Ortak zemin
+
+### 1.1 Dört ayrı "iş"
+
+Bu ailede en çok karışan şey sözcüktür. Menüde, düğmede ve bildirimde yalın "iş emri" ve yalın "talep" **yazılmaz**.
+
+| Kayıt | Soru | Sahibi | Kim kapatır |
+|---|---|---|---|
+| **Destek talebi** `#2184` | Müşterinin sorunu çözüldü mü? | Destek Masası | Temsilci, müşteriden doğrulayınca |
+| **Servis iş emri** `SE-36` | Teknik müdahale yapıldı mı? | Servis Yönetimi | Teknik tamamlama; talebi kapatmaz (K) |
+| **Üretim iş emri** `İE-41` | Ürün üretildi mi? | MRP | Son operasyon bitince |
+| **Görev** | Ekipten kim, ne yapacak? | WORK | Görevin sahibi |
+
+### 1.2 Bir arıza dört ürünü nasıl geçer?
+
+| Adım | Ekran | Ötekilerde görünen |
+|---|---|---|
+| 1 · Bayi yazar | Destek Masası, `#2184` | — |
+| 2 · **Servis iş emri aç** | Servis Yönetimi, `SE-36`; talep dolu gelir | Talepte "SE-36 · planlanıyor" |
+| 3 · Teknisyen gider, imza alır | Teknisyenin telefonu | Talepte "SE-36 · tamamlandı"; talep **açık kalır** |
+| 4 · Temsilci bayiyi arar, kapatır | Destek Masası | — |
+| 5 · Aynı lotta üç arıza | Servis › Arıza analizi → **Üretime inceleme öner** | MRP'de iş emrinin sürümü ve lotu |
+
+Her geçişte dönüş yeri açılan kayıttır (U4). Aynı istek yinelenirse yeni kayıt açılmaz, var olan öne gelir (K).
+
+### 1.3 Kipler
+
+| Yüz | Kip | Hub'da | Başlangıç |
+|---|---|---|---|
+| Destek temsilcisi | Tek yüzey, standart, klavye | Evet | Gelen kutusu |
+| Servis planlama | Tek yüzey, standart | Evet | Bugün |
+| Saha teknisyeni | Cep, dokunmatik, **çevrimdışı** (P9) | Kendi telefonu | Bugünkü ziyaretler |
+| Servis atölyesi | İstasyon, dokunmatik | Hayır | Sıradaki cihaz |
+| MRP planlama | **Tezgâh**, yoğun | Evet | `ANA` |
+| MRP istasyonu | İstasyon, dokunmatik, **çevrimdışı** (P9) | Hayır | Sıradaki iş |
+| C2C operatörü ve moderatörü | Tek yüzey, standart | Evet | Başlangıç |
+
+**Neden yalnız MRP Tezgâh?** Planlamacı aynı anda plan, reçete, stok ve siparişi karşılaştırır; öteki üçünde kullanıcı bir listeden tek kayda iner.
+
+### 1.4 Ortak kayıtlar (K8)
+
+ERP erişimi olmayan kullanıcıda görünen grup:
+
+| Ürün | Listeler |
+|---|---|
+| Destek Masası | Cariler · Siparişler · Hizmet faturaları (tekil paketin kendi faturası, K) |
+| Servis Yönetimi | Cariler · Kurulu cihazlar · Stok ve araç deposu · Servis faturaları |
+| MRP | Ürünler · Stok durumu · Siparişler · Satın alma talepleri |
+| C2C Pazaryeri | Ürünler · Cariler (kurumsal satıcılar) · Komisyon faturaları |
+
+### 1.5 Kaynaklardaki çelişkiler
+
+| # | Çelişki | Bu belgede |
+|---|---|---|
+| Ç6 | `servis-yonetimi.md` çoğu yerde yalın "iş emri" diyor; `sozluk.md` ve `mrp.md` niteleyici istiyor | **Servis iş emri**, **Üretim iş emri** |
+| Ç7 | `servis-yonetimi.md` fotoğrafın "AI Drive üzerinden" imha edildiğini yazıyor; `drive-hizmeti.md` imhayı Drive Hizmeti'ne veriyor, AI Drive ayrı ürün | İmha **Drive Hizmeti**'nindir; AI Drive edinmek gerekmez |
+| Ç8 | `destek-masasi.md` "SLA" ve "hizmet taahhüdü" diyor; `sozluk.md` **Hizmet seviyesi** | **Hizmet seviyesi** |
+| Ç9 | `mrp.md` ve `erp.md` ERP'nin **Tedarik masası**ndan söz ediyor; menü v5'te ve `03-erp.md`'de yoktu | `03-erp.md` Satın Alma › Bekleyenler'e eklendi |
+| Ç10 | `c2c.md` mutabakatın "ERP'de" izlendiğini yazıyor; tekil pakette ERP yok | Operasyonel inceleme C2C'de (08 §1.1); finansal kesinleşme ERP'de ya da harici ERP'de |
+
+---
+
+<a id="destek"></a>
+
+## 2. Destek Masası
+
+**Soru:** Sıradaki müşteri kim, ne istedi, hangi şirket adına ne yanıt vereceğim?
+
+### 2.1 Sol gezinme
+
+Temsilci bütün gün kuyrukta çalışır; bu yüzden gelen kutusunun görünümleri **menüde klasör olarak** durur. G4'ün bilinçli istisnasıdır (P7).
+
+| Öğe | İhtiyaç | Diğer yollar | Neden burada | Kaynak |
+|---|---|---|---|---|
+| **Gelen kutusu** › Bana atanan talepler · Atanmamış · Yanıt bekleyenler · Süresi yaklaşan · Tümü | Sıradaki talebi açmak | Bildirim; İşlerim (yalnız bana atananlar) | Başlangıç | K |
+| **Ön kabul** (yalnız kayıt varsa sayı) | Şirketi belirsiz mesajı doğru şirkete vermek | Gelen kutusu uyarısı | Müşteri geçmişi açılmadan karar verilir (K) | K |
+| **Bilgi bankası** | Çözümü bulmak, makale yazmak | Talepte öneri | Müşteriye açık makalelerin yeri | K |
+| **Hizmet kalitesi** | İlk yanıt, çözüm, memnuniyet; geciken talepler | Raporlar | Yöneticinin ekranı | K |
+| **Ayarlar** | Masalar ve ekipler · hizmet seviyeleri ve takvim · yönlendirme · hazır yanıtlar | Komut | A7; hatlar Bağlantılarım'da | K |
+
+**Sade:** Gelen kutusu · Bilgi bankası · Ayarlar. Hedefler (T2a): *Destek adresimi bağla · İlk talebimi yanıtla · Bir çalışma arkadaşımı ekle*.
+**Gizli İK kategorisi** yetkisi olmayana çizilmez; sayısı da yansımaz (K, Y).
+
+### 2.2 Talep ekranı
+
+| Bölge | İçerik | Kural |
+|---|---|---|
+| Sol | Kuyruk | Kayıt açılınca kapanmaz |
+| Orta | Zaman çizgisi: bütün kanallar tek akışta; altında yanıt alanı | — |
+| Sağ (P8) | **Kişi ve kuruluş** · siparişler, koliler, faturalar (yetkiyle) · bağlı servis iş emri · AI Asistan | Cari yoksa açılmaz; talep cari oluşturmaz (K) |
+
+**Yanıt alanı iki kiptir ve karıştırılamaz:** *Müşteriye yanıt* ("Mobilya A.Ş. mesajlaşma hattından") ile *İç not*. Kip adı düğmede de yazar: **Müşteriye gönder** / **Not ekle**. İç notun zemini farklıdır, ama ayrımı yalnız renk taşımaz.
+
+### 2.3 Eylemler
+
+| Kayıt | Birincil | Dönüşümler | Daha fazla |
+|---|---|---|---|
+| Destek talebi | **Yanıtla** | **Servis iş emri aç** · İkinci talep ayır (aynı konuşmadan) · Var olan talebe bağla | Üstlen · Devret · Öncelik · Kategori · Fırsat öner (CRM) · Ödeme sözü öner (cari kartta aday) · Kapat |
+| Ön kabuldeki mesaj | **Şirketi doğrula** | — | İstenmeyen |
+| Makale | Yayımla | Talepten makale çıkar | Kullanıldığı talepler |
+
+- **Kapat**, bağlı servis iş emri açıksa uyarır; servis tamamlandığında talep kendiliğinden kapanmaz (K).
+- Servis Yönetimi yoksa düğme yerine **Dış servis referansı ekle** durur (K).
+- Banka hesabı değişikliği istenirse talepte yalnız uyarı vardır, eylem yoktur (K).
+
+**Kısayollar:** `J` / `K` sonraki, önceki · `R` yanıtla · `N` iç not · `A` üstlen · `Ctrl Enter` gönder. Ajan yazdıysa ya da taahhüt içeriyorsa son kontrol açılır (E5).
+**Sağ tık:** Aç · Üstlen · Devret · Öncelik › · Numarayı kopyala.
+**Telefon:** `Bana atanan | Gelen kutusu | Ara`. `+` yoktur: talebi müşteri başlatır; telefonla gelen için "Talep aç" Gelen kutusu'nun başındadır.
+**AI Asistan:** özet, benzer talep, taslak. Gönderim temsilcidedir (K).
+
+---
+
+<a id="servis"></a>
+
+## 3. Servis Yönetimi
+
+### 3.1 Planlama (ofis)
+
+**Soru:** Hangi işe kim gidecek, eksiği var mı, dönen işin parası ve raporu tamam mı?
+
+| Öğe | İhtiyaç | Diğer yollar | Neden burada | Kaynak |
+|---|---|---|---|---|
+| **Bugün** | Yoldakiler, geciken ziyaret, eksikli iş, süresi yaklaşan tamir | Home kartı | Başlangıç | K içerik |
+| **Servis iş emirleri** (görünümler: Planlanacak · Eksiği var · Kabul bekleyen · Faturaya aday) | İşi bulmak, durumunu görmek | Destek talebi; cihaz kartı; komut | Ana kayıt | K |
+| **Takvim** | Teknisyen × saat; boşluk ve çakışma | İş emrindeki "Randevu ver" | Planlama işi zaman eksenlidir | K |
+| **Atölye** | Teslim alınan cihazlar, tamir süresi sayacı | İş emri | Kargo ve kabul akışı sahadan farklı | K |
+| **Bakım sözleşmeleri** | Kalan ziyaret hakkı, yaklaşan periyodik iş | Cari kart | Sözleşme ortak kayıttır; kullanım burada sayılır | K |
+| **Cihazlar** | Seri no ile geçmiş ve garanti | Seri no komutta | Ortak kurulu cihaz kaydı | K |
+| **Servis ağı** | Yetkili servisler, belge tarihleri, geri ödeme | Yönetim › Dış taraflar | Yalnız dış servisi olan kurumda (T1) | K |
+| **Arıza analizi** | Aynı lotta tekrar | Cihaz kartı | Üretime dönen bilgi | K |
+| **Ayarlar** | Beceri ve bölgeler · şikâyet ve çözüm listeleri · formlar · fotoğraf saklama süresi | Komut | A7 | K |
+
+**Sade:** Bugün · Servis iş emirleri · Cihazlar · Ayarlar.
+
+**Servis iş emri** kartında iki şerit hep görünür:
+
+| Şerit | İçerik |
+|---|---|
+| **Hazır mı?** | Parça · teknisyen · garanti · randevu teyidi. Eksik olan yazar. **Eksikle yola çıkar** gerekçe ister (K) |
+| **Kapanış** | Teknik tamamlama · müşteri kabulü · fatura · tahsilat. Dördü ayrıdır, tek "Tamamlandı" yoktur (K) |
+
+| Kayıt | Birincil | Daha fazla |
+|---|---|---|
+| Servis iş emri | Duruma göre: Randevu ver · Raporu incele · Fatura adayını gönder | Teknisyen ekle · İkinci ziyaret · Garantiyi değerlendir · Talebi aç · Koliler |
+| Ziyaret | Taşı ya da ata | Müşteriyi ara · Ziyareti iptal et (nedenli) |
+| Atölyedeki cihaz | Sıradaki adımı başlat | Teslim alma belgesi · Muadil ürün iste · Dönüş gönderisi |
+
+**Takvimde sürükle bırak** taslaktır; planlamacı kesinleştirir. Aynı teknisyene aynı saat verilemez (K). Klavye karşılığı: kaydı seç, `Randevu ver`.
+**Sağ tık (takvim):** Aç · Teknisyen değiştir · Müşteriyi ara. **Ofisin telefonu:** `Bugün | İş emirleri | + | Ara`; `+`: Servis iş emri aç.
+
+### 3.2 Saha teknisyeni
+
+**Soru:** Şimdi nereye, ne yapmaya, yanımda ne var?
+
+`Bugün | Araçtaki parçalar | Ara`
+
+Ziyaret tek akıştır; bir sonraki adım hep en alttaki büyük düğmedir:
+
+`Yola çıktım → Vardım → Kontrol listesi → Fotoğraf → Parça → Rapor → İmza → Bitirdim`
+
+| Yer | Kural |
+|---|---|
+| Çevrimdışı (P9) | Form, fotoğraf ve parça **ayrı ayrı** durum yazar: Bekliyor · Aktarıldı · Tamamlandı (K) |
+| Parça | Takıldı · Araçta kaldı · Söküldü (emanet, garanti iadesi, hurda). Çevrimdışı sarf "geçici" yazar (K) |
+| İmza | Hangi rapor sürümünün imzalandığı yazar. İmzadan sonra satır eklenirse **yalnız fark** yeniden imzalatılır (K) |
+| Müdahale yapılamadı | Her adımda görünür; neden ister, ikinci ziyaret önerir |
+| Konum | Yalnız Yola çıktım, Vardım, Bitirdim anında; ekranda söylenir (K) |
+
+Teknisyen yalnız o günkü kendi işlerini ve izinli cihaz geçmişini görür; iç maliyet çizilmez (K). Yetkili servisin teknisyeni aynı akışı kendi kuruluşu adına kullanır; İşlerim yerine kendi atamalarını görür (K).
+**AI Asistan:** Rapor taslağı ve önceki onarımlardan adımlar. Garanti reddi, ücret ve sarf önerilmez, karar insandadır (K).
+
+### 3.3 Atölye istasyonu
+
+MRP istasyonuyla aynı düzendir (bölüm 4.3): kişi kart ya da PIN ile tanınır, tek cihaz açılır, büyük düğmeler. Fark: adet yerine **adımlar** (tanı, onarım, sınama) ve müşteriye görünen tamir süresi sayacı.
+
+---
+
+<a id="mrp"></a>
+
+## 4. MRP / Üretim
+
+### 4.1 Planlama · Tezgâh rayı
+
+**Soru:** Ne üreteceğim, ne zaman biter, önünde ne engel var?
+
+Rayı MRP getirir (06 §9). Alan panelleri dört yuvalıdır (P2): Başlat · Kayıtlar · Bekleyenler · İzleme ve analiz.
+
+| Öğe | Başlat | Kayıtlar | Bekleyenler | İzleme ve analiz |
+|---|---|---|---|---|
+| `ANA` Başlangıç | — | — | Bugün başlayacak, durmuş hat, malzeme bekleyen, geciken sipariş | Kokpit |
+| `İŞ` İşlerim · `FAV` Favoriler | — | — | Ortak (06 §5) | — |
+| `PL` **Planlama** | Yeni plan taslağı · Tarih provası | **Çizelge** · Yayımlanmış planlar | Onay bekleyen plan · Fazla mesai talebi | Kapasite doluluğu · Plan–gerçekleşen |
+| `İE` **Üretim iş emirleri** | Yeni üretim iş emri | Üretim iş emirleri | Malzeme bekleyen · Başlayabilir · Anormal fire onayı | Gecikme nedenleri |
+| `RÇ` **Reçeteler** | Yeni reçete · Yeni sürüm | Reçeteler · Rotalar · İş merkezleri | Eksik bilgi (kurulum doğrulayıcısı) | Nerede kullanılıyor |
+| `AT` **Atölye** | — | İstasyonlar · Bildirimler | Kalite kararı bekleyen · İncelemeye düşen bildirim | İş merkezi durumu |
+| `FS` **Fason** | Gidiş irsaliyesi hazırla | Fason partileri | Eksik dönen · Geciken | Fasoncu performansı |
+| `ML` **Maliyet** (yalnız yetkiyle, K) | — | Maliyet kartları | — | Plan–gerçekleşen fark · Fire |
+| `TÜM` Tümü | — | Keşfet · Çalışma düzenim · **Üretim Ayarları** (A7) · Yönetim bağlantıları | — | — |
+
+ERP erişimi olmayan planlamacıda raya `KY` **Ortak kayıtlar** eklenir (K8).
+
+**Sade profil (tek kişilik atölye):** `ANA` · `İŞ` · `İE` · `RÇ` · `TÜM`. İş merkezi, kapasite, fason ve lot kullanılmaya başlanınca belirir (K: "ihtiyaç duydukça"). Hedefler: *İlk reçetemi yaz · İlk üretim iş emrimi aç · Üretildi de*.
+
+### 4.2 Çizelge ve kayıt eylemleri
+
+| Yer | Davranış |
+|---|---|
+| Çizelge penceresi | İş merkezi × gün; tam genişlikte açılır, siparişe ve reçeteye yan pencerede bakılır |
+| Taslak ve yayımlanmış plan | Başlıkta sürekli yazar. Atölye **yalnız yayımlananı** görür (K) |
+| Taşıma | Taslağı değiştirir. Sağ panel: kayan siparişler, öne çekilecek satın alma, ek mesai |
+| **Karşılaştır** | İki plan yan yana (K) |
+| **Yayımla** | Etkilenen iş ve siparişlerle son kontrol. Ajan yayımlayamaz (K) |
+
+| Kayıt | Birincil | Daha fazla |
+|---|---|---|
+| Üretim iş emri | Duruma göre: Atölyeye ver · Kalite kararı ver · Kapat | Böl · Alternatif bileşen · Satın alma talebi hazırla · Yeni reçete sürümüne geçir · Föy ve etiket bas · Siparişi aç |
+| Tarih provası | **Dayanakları gör** | Satışa "Tahmin" olarak bildir. Söz verme eylemi yoktur; sözü satış verir (K) |
+| Reçete | Yeni sürüm | Etkilenen iş emirleri · Kullanıldığı yerler |
+| Fason partisi | Dönüşü kaydet | Eksik için inceleme aç. "Fireye yaz" sonuç netleşmeden kapalıdır (K) |
+
+**Kısayollar:** Tezgâh'ınkiler (06 §9.4) ve çizelgede `← → ↑ ↓` seçim, `Alt ←/→` bir gün kaydır (taslakta), `Enter` ayrıntı.
+**Telefon (planlamacı):** `Bugün | İş emirleri | Ara`. Çizelge okunur; plan masaüstünde yayımlanır.
+**AI Asistan:** "Profil üç gün gecikirse?" → etkilenen siparişler ve taslak plan. Tarihi, kapasiteyi ve maliyeti MRP hesaplar, asistan açıklar (K).
+
+### 4.3 Atölye istasyonu
+
+**Soru:** Önümdeki iş ne, kaç yaptım?
+
+| Bölge | İçerik |
+|---|---|
+| Üst | İstasyon adı · kişi · bağlantı ve **bekleyen bildirim sayısı** · Değiştir |
+| Orta | Ürün, çizim, büyük sayaç: **84 / 120** |
+| Alt | Altı büyük düğme: **Başlat / Duraklat · Adet bildir · Fire · Kalite · Talimat · Bitir** |
+
+- Giriş kart ya da PIN ile; cihazın tanınması kişiye yetki vermez (K). Hareketsizlikte kişi düşer, **iş ve sayaç durur sanılmaz**: sayacın sürdüğü yazar.
+- Duraklat neden ister; en sık dört neden büyük düğmedir.
+- Yanlış bildirim silinmez: **Son bildirimi düzelt** yeni kayıt ekler (K).
+- Menü, Hub, bildirim ve AI Asistan yoktur. Sıradaki iş "Bitir"den sonra kendiliğinden gelir; usta yayımlanmış sırayı görür, değiştiremez.
+
+---
+
+<a id="c2c"></a>
+
+## 5. C2C Pazaryeri (pazarı işleten)
+
+**Soru:** Pazarımda hangi ilan, satıcı ya da anlaşmazlık karar bekliyor?
+
+Alıcı ve satıcının pazarı işletmenin kimliğindedir, bu dilin dışındadır. Aşağıdaki **işletenin** ekranıdır.
+
+| Öğe | İhtiyaç | Diğer yollar | Neden burada | Kaynak |
+|---|---|---|---|---|
+| **Başlangıç** | Karar bekleyen dosyalar, süresi yaklaşan, sonucu belirsiz ödeme | Home kartı | Günlük giriş | K içerik |
+| **Moderasyon** (görünümler: Bildirilen ilan · Hak sahibi şikâyeti · Doğrulama) | İlanı kaldırmak ya da bırakmak | İşlerim (bana atananlar) | Süreli kuyruk | K |
+| **Uyuşmazlıklar** | İki tarafın kanıtıyla karar vermek | İşlem kartı | Parayı durduran iş; ayrı yetki | K |
+| **İlanlar** | Yayındaki ilanı bulmak | Komut | Bütün ilanlar | K |
+| **Satıcılar** | Doğrulama, kapasite, risk işareti | İlan; kişi kartı | Etkin satıcı lisansla sayılır | K |
+| **İşlemler** (görünüm: Sonuç belirsiz) | Para nerede bekliyor | Uyuşmazlık | Ödeme kuruluşundaki durum; Rebirth para tutmaz (K) | K |
+| **Mutabakat** | Kuruluşun hesap özeti ile işlemler | Başlangıç uyarısı | Operasyonel inceleme (08 §1.1) | K |
+| **Pazar sayfaları** | Vitrin ve tasarım | — | Pazar CMS'e bağlıysa CMS'i açar (08 §5.1 ile aynı kural) | K |
+| **Ayarlar** | Kategoriler ve kurallar · **ücret politikası (sürümlü)** · serbest bırakma kuralı · satıcı kabulü | Komut | A7 | K |
+
+**Yetki bölünmesi menüyü belirler (K):** Pazar yöneticisinde Uyuşmazlıklar'ın mesajları çizilmez; moderatörde Mutabakat ve ücretler yoktur; finansta ilan kaldırma yoktur. Küçük işletmede hepsi aynı kişide olabilir, menü yine aynıdır.
+
+### 5.1 Uyuşmazlık dosyası
+
+| Bölge | İçerik |
+|---|---|
+| Üst | Tutar nerede bekliyor · kalan süre · iki taraf |
+| Orta | **Yan yana karşılaştırma:** satış anındaki ilan ve alıcının kanıtı. İlanın bugünkü hâli gösterilmez (K) |
+| Sağ | Yazışma (yalnız dosyaya bağlı) · kargo hareketleri · AI Asistan: Doğrulandı, Çelişki, İncelenemedi (K) |
+| Alt | **Karar ver ▾** Tam iade · Ürün iadesiyle iade · Kısmi iade · Satıcı lehine |
+
+Karar düğmesi sonucu yazar: "Kısmi iade · alıcıya 3.000 TL, satıcıya 8.280 TL". Gerekçe zorunludur. Para talimatı **bağımsız onaya** gider (K). Moderatör taraflardan biriyse dosya açılmaz, başka yetkiliye geçer (K). Ajan karar veremez (K).
+
+| Kayıt | Birincil | Daha fazla |
+|---|---|---|
+| Bildirilen ilan | Bırak ya da Kaldır (nedenli) | Satıcının öteki ilanları · Toplu kaldır → Birlikte incele |
+| Satıcı | Doğrulamayı gör | Risk işareti · Yeni işlemi durdur · Kapasiteden düşür |
+| Belirsiz ödeme | Durumu sorgula | İncelemeye al. "Yeniden tahsil et" yoktur (K) |
+
+**Kısayollar:** Moderasyon ve uyuşmazlık listesinde `J` / `K`; karar için tuş yoktur.
+**Telefon:** `Başlangıç | Moderasyon | Uyuşmazlıklar | Ara`. Karar telefonda verilebilir, karşılaştırma alt alta dizilir.
+**Kapalı ağ:** Yalnız ödemesiz pano: İlanlar ve Ayarlar kalır; işlem, uyuşmazlık ve mutabakat çizilmez (K).
+
+---
+
+## 6. Kısa kodlar
+
+`gk` Gelen kutusu · `sie` Servis iş emirleri · `tkv` Takvim · `uie` Üretim iş emirleri · `czl` Çizelge · `mod` Moderasyon. Tur 8'de sınanır.
+
+## 7. Dört kullanıcıyla sınama (R1)
+
+Kâğıt üzerinde yürütüldü.
+
+| Kullanıcı | Senaryo | Sonuç |
+|---|---|---|
+| İlk kez kullanan işletme sahibi | Tek kişilik atölyede ilk üretimi kaydetmek | Reçete → üretim iş emri → Üretildi. **Risk:** Tezgâh rayı beş düğmeyle bile tek kişiye fazla görünebilir; sade profilde tam metin ray (T5) şart |
+| Deneyimli operasyon çalışanı | Günde 80 talep | `J` `R` `Ctrl Enter` ile eller klavyede. **Risk:** iç notu müşteriye göndermek; düğme adı ve kip ayrımı bunun için |
+| Kurumsal yönetici | Üç şirketin taleplerini tek ekiple yönetmek | Kutu ortak, yanıt talebin şirketinden; rapor şirket bazında |
+| Yapay zekâya iş devreden | "Montaj 1 durdu, Ekin Bayi'yi kurtar" | Taslak plan ve gecikme iletisi; yayım ve gönderim insanda |
+
+## 8. En sık işlemler (R2)
+
+Hepsi **varsayım**.
+
+| Ürün | İşlemler |
+|---|---|
+| Destek Masası | Yanıtlamak · üstlenmek · kapatmak · servis iş emri açmak · talebi bağlamak |
+| Servis planlama | Randevu vermek · eksiği gidermek · raporu incelemek |
+| Saha teknisyeni | Vardım · parça · fotoğraf · imza |
+| MRP planlama | Malzeme bekleyene bakmak · işi taşımak · yayımlamak · tarih provası |
+| İstasyon | Adet bildirmek · duraklatmak · bitirmek |
+| C2C | İlan kararı · uyuşmazlık kararı · satıcı doğrulamak |
+
+## 9. Değerlendirme için sorular
+
+1. **§1.3:** Yalnız MRP planlamasının Tezgâh olması doğru mu? Servis takvimi de Tezgâh ister mi?
+2. **§2.1:** Gelen kutusu görünümlerinin menüde klasör olması (G4 istisnası) kabul mü?
+3. **§3.1:** "Hazır mı?" ve "Kapanış" şeritleri birlikte fazla mı? Şerit duruma göre biri mi olmalı?
+4. **§4.1:** Atölye ile Üretim iş emirleri iki ayrı alan mı kalmalı, tek alan mı olmalı?
+5. **§4.3:** Usta sıradaki işi değiştiremiyor. Hat beklerken "başka işe geç" gerekir mi? (yeni ürün davranışı; Mustafa)
+6. **§5:** Küçük pazarda Moderasyon ile Uyuşmazlıklar tek kuyruk olabilir mi, yoksa para etkisi ayrımı korunmalı mı?
+7. **K8 · Ortak kayıtlar grubu** (Claude'un eki): ölçütün kurum değil kullanıcı olması doğru mu?
+
+## 10. Katalog sayfalarına sonra işlenecekler
+
+- `servis-yonetimi.md`: yalın "iş emri" → "servis iş emri" (Ç6); fotoğraf imhası Drive Hizmeti'nde (Ç7).
+- `destek-masasi.md`: "SLA", "hizmet taahhüdü" → "hizmet seviyesi" (Ç8).
+- `c2c.md`: mutabakatın operasyonel ve finansal kısmı (Ç10).
+- Genel: "ERP'de açılır" cümleleri kural K8 ile gözden geçirilir.

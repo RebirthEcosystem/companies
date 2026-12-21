@@ -174,7 +174,7 @@ Haritanın en kritik konusu. **Tek kayıt, ortak bileşen, bağlama göre görü
 | Sipariş | Ticari Çekirdek | ERP, B2B, E-Ticaret, POS, Orbit, Lojistik, MRP | Açanın aşaması: Lojistik'te koliler, MRP'de üretim durumu | Siparişin tek kaydı çekirdekte (K) |
 | **Kişi ve Kuruluş kartı** | Kişi ve Kuruluş (sahipliği Ticari Çekirdek'ten ayrı, K) | CRM, Destek Masası, AI Contacts, HR, B2B, Servis Yönetimi | CRM'de karar masasındaki rol; Destek'te talepler; HR'de çalışan bağı (yetkiye göre) | Karttan ticari hesaba (cari) geçiş ayrıca gösterilir; her kişi cari değildir (K, ChatGPT) |
 
-Kartın üst çubuğu açan uygulamanınkidir; "Bu kaydı ERP'de aç" yalnız ERP yetkisi olana görünür (Ö).
+Kartın üst çubuğu açan uygulamanınkidir; "Bu kaydı ERP'de aç" yalnız ERP yetkisi olana görünür (Ö). ERP'si olmayan kullanıcı aynı kaydı ortak ekranda açar (kurallar K8).
 
 ## 6. Açık kalanlar
 

@@ -1,6 +1,6 @@
 # Ortak ekranlar gezinmesi · Taslak 2
 
-Taslak 2: ChatGPT'nin 21 Aralık değerlendirmesi işlendi (bölüm 15). Claude ve ChatGPT mutabık; **S2** (açılış ekranı) Mustafa'nın onayını bekliyor.
+Taslak 2: ChatGPT'nin 21 Aralık değerlendirmesi işlendi (bölüm 15). Claude ve ChatGPT mutabık; **S2** (açılış ekranı) Mustafa tarafından onaylandı.
 
 21 Aralık 2026 · Tur 1. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. Ortak gezinme kuralları Sürüm 1'e (`01-ortak-gezinme-kurallari.md`) dayanır; kural kodları (T0, G1, İ2, P5…) oradandır.
 
@@ -16,7 +16,7 @@ Taslak 2: ChatGPT'nin 21 Aralık değerlendirmesi işlendi (bölüm 15). Claude 
 
 ## 0. Kaynaklardaki çelişkiler ve sonuçları
 
-Kaynakları okurken birbirini tutmayan yerler çıktı. Yalnız **S2** Mustafa'nın kararını bekliyor. S10 bilerek açık bırakıldı. Ötekilerde Claude ve ChatGPT mutabık. Metnin geri kalanı son sütuna göre yazıldı.
+Kaynakları okurken birbirini tutmayan yerler çıktı. **S2** onaylandı (Mustafa, 21 Aralık). S10 bilerek açık bırakıldı. Ötekilerde Claude ve ChatGPT mutabık. Metnin geri kalanı son sütuna göre yazıldı.
 
 | # | Konu | Çelişki ya da boşluk | Bu belgede geçerli olan |
 |---|---|---|---|
@@ -79,7 +79,7 @@ K (`deneyim.md`): Telefonda Home, İşlerim, Bildirimler ve çalışma şirketi 
 - ERP'nin telefon yüzünde İşlerim alt çubuktadır (ERP belgesi §11); hesap sayfasındaki satır yine kalır, ikisi aynı ekranı açar.
 - **Cihaz bildirimi** ilgili karta ya da kayda doğrudan açılır. Oturum bitmişse önce giriş yapılır, sonra aynı yere dönülür (K `login.md`).
 
-### 2.1 Açılış ekranı (S2; Mustafa'nın onayını bekliyor)
+### 2.1 Açılış ekranı (S2; Mustafa onayladı, 21 Aralık)
 
 Oturum açılınca sırayla bakılır; ilk uyan geçerlidir.
 
@@ -550,7 +550,7 @@ Hepsi **varsayım**; kullanım verisiyle doğrulanacak.
 | Konu | Sonuç |
 |---|---|
 | S1 · Bekleyenler | Kabul. Yetkim dahilindeki kuyruk + **Bana atanan** süzgeci; süzgeç erişim vermez |
-| S2 · Açılış ekranı | Öneri destekleniyor; sayım kişiye göre. Claude'un eki: uygulaması olmayan yönetici Yönetim Merkezi'nde açılır; ilk sonuç tercih olarak saklanır. **Mustafa'nın onayı bekleniyor** |
+| S2 · Açılış ekranı | Öneri destekleniyor; sayım kişiye göre. Claude'un eki: uygulaması olmayan yönetici Yönetim Merkezi'nde açılır; ilk sonuç tercih olarak saklanır. **Onaylandı** (Mustafa, 21 Aralık) |
 | S3 · `G H` | Kabul. Harf yazmanın süzme olduğu yerde çalışmaz; kısa kod yeterli |
 | S6 · Tek Tezgâh | Kabul; dört bağlam ayrıldı (bölüm 9.1) |
 | İşlerim sayısı | Beklediklerim hariç; aynı iş bir kez |
