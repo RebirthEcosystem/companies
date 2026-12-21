@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="390" viewBox="0 0 880 390" role="img" font-family="DejaVu Sans, sans-serif"><title>Ekibiniz ve dış servisler ayrı sayılır</title>
+<rect x="0" y="0" width="880" height="390" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">LİSANS    /    SERVİS AĞI</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Örnek kullanım</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Ekibiniz ve dış servisler ayrı sayılır</text>
+<text x="29" y="162" font-size="18" font-weight="700" fill="#7fe3c3" text-anchor="start">Şirket teknisyenleri</text>
+<circle cx="338" cy="146" r="9" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<path d="M323 173q0 -18 15 -18t15 18z" fill="#7fe3c3" stroke="#7fe3c3" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="406" cy="146" r="9" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<path d="M391 173q0 -18 15 -18t15 18z" fill="#7fe3c3" stroke="#7fe3c3" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="474" cy="146" r="9" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<path d="M459 173q0 -18 15 -18t15 18z" fill="#7fe3c3" stroke="#7fe3c3" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="542" cy="146" r="9" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<path d="M527 173q0 -18 15 -18t15 18z" fill="#7fe3c3" stroke="#7fe3c3" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="610" cy="146" r="9" fill="#323641" stroke="none" stroke-width="1"/>
+<path d="M595 173q0 -18 15 -18t15 18z" fill="#323641" stroke="#323641" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="678" cy="146" r="9" fill="#323641" stroke="none" stroke-width="1"/>
+<path d="M663 173q0 -18 15 -18t15 18z" fill="#323641" stroke="#323641" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="746" cy="146" r="9" fill="#323641" stroke="none" stroke-width="1"/>
+<path d="M731 173q0 -18 15 -18t15 18z" fill="#323641" stroke="#323641" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="814" cy="146" r="9" fill="#323641" stroke="none" stroke-width="1"/>
+<path d="M799 173q0 -18 15 -18t15 18z" fill="#323641" stroke="#323641" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="29" y="253" font-size="18" font-weight="700" fill="#90c5ff" text-anchor="start">Dış teknisyenler</text>
+<circle cx="338" cy="237" r="9" fill="#90c5ff" stroke="none" stroke-width="1"/>
+<path d="M323 264q0 -18 15 -18t15 18z" fill="#90c5ff" stroke="#90c5ff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="406" cy="237" r="9" fill="#90c5ff" stroke="none" stroke-width="1"/>
+<path d="M391 264q0 -18 15 -18t15 18z" fill="#90c5ff" stroke="#90c5ff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="474" cy="237" r="9" fill="#90c5ff" stroke="none" stroke-width="1"/>
+<path d="M459 264q0 -18 15 -18t15 18z" fill="#90c5ff" stroke="#90c5ff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="542" cy="237" r="9" fill="#90c5ff" stroke="none" stroke-width="1"/>
+<path d="M527 264q0 -18 15 -18t15 18z" fill="#90c5ff" stroke="#90c5ff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="610" cy="237" r="9" fill="#90c5ff" stroke="none" stroke-width="1"/>
+<path d="M595 264q0 -18 15 -18t15 18z" fill="#90c5ff" stroke="#90c5ff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="678" cy="237" r="9" fill="#90c5ff" stroke="none" stroke-width="1"/>
+<path d="M663 264q0 -18 15 -18t15 18z" fill="#90c5ff" stroke="#90c5ff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="746" cy="237" r="9" fill="#323641" stroke="none" stroke-width="1"/>
+<path d="M731 264q0 -18 15 -18t15 18z" fill="#323641" stroke="#323641" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="814" cy="237" r="9" fill="#323641" stroke="none" stroke-width="1"/>
+<path d="M799 264q0 -18 15 -18t15 18z" fill="#323641" stroke="#323641" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M26 301H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="26" y="347" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Planlamacı, servis müdürü ve depo sorumlusu adlandırılmış kullanıcıdır.</text>
+</svg>

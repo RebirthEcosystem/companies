@@ -52,6 +52,8 @@ Her şablon için **ticari** veya **bilgilendirme** seçersiniz. Bilgilendirme �
 
 İletişim Merkezi gönderim anında ilgili şirket ve kanal için [Kişi ve Kuruluş Hizmeti’ndeki](../platform/kisi-ve-kurulus.md) güncel izin ve ret kayıtlarını kontrol eder. SMS reddi o kanaldaki tüm ticari iletileri durdurur. Tanıtımsız teslimat bildirimi sürebilir. Kişisel veri açık rızası ticari ileti onayı yerine geçmez. [Pazarlama ve Sadakat](pazarlama-sadakat.md#izin) gönderim dışında kalan her kişi için gerekçeyi gösterir.
 
+“Randevunuz yarın” bir [servis bilgilendirmesidir](servis-yonetimi.md#emir). Kampanya eklerseniz bilgilendirme şablonu ile gönderim durur. Tanıtım için ticari ileti izin ve kayıt kontrolleri uygulanır. Destek Masası ile Servis Yönetimi aynı ziyaret için iki ayrı mesaj göndermez. Kısıtlı ve kapalı ağda otomatik randevu ve yola çıkış iletileri gönderilmez.
+
 ## Şablon hangi durumda otomatik gönderilir?
 
 Kargo kaydı oluştuğunda sipariş sahibine takip numarasını ileten kuralı düşünün. Alıcı, gönderici hesap, zaman ve onaylı şablon önceden belirlenmişse yetkili kural gönderimi otomatik başlatabilir.

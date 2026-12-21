@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="464" viewBox="0 0 880 464" role="img" font-family="DejaVu Sans, sans-serif"><title>Bir vida eklendi. Eski imza bu satırı kapsıyor mu?</title>
+<rect x="0" y="0" width="880" height="464" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">SERVİS RAPORU    /    SE-36</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Ekin Bayi   ·   Sürüm geçmişi</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Bir vida eklendi. Eski imza bu satırı kapsıyor mu?</text>
+<rect x="25" y="117" width="390" height="313" fill="#fff3d3" rx="7" stroke="none"/>
+<text x="47" y="157" font-size="20" font-weight="700" fill="#3c3021" text-anchor="start">Servis raporu   /   v2</text>
+<path d="M47 176h345" fill="none" stroke="#baaf96" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="47" y="211" font-size="16" font-weight="700" fill="#3c3021" text-anchor="start">M2   ·   Menteşe değişimi</text>
+<text x="47" y="250" font-size="17" font-weight="400" fill="#3c3021" text-anchor="start">1 menteşe takıldı</text>
+<path d="M54 336q69 -91 22 -15t48 -22q-39 66 32 15l-22 16 121 -11" fill="none" stroke="#385683" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="48" y="369" width="168" height="30" fill="#213932" rx="15" stroke="none"/>
+<text x="61" y="389" font-size="14" font-weight="700" fill="#7fe3c3" text-anchor="start">Bayi imzası   ·   v2</text>
+<rect x="463" y="117" width="390" height="313" fill="#fff3d3" rx="7" stroke="none"/>
+<text x="485" y="157" font-size="20" font-weight="700" fill="#3c3021" text-anchor="start">Servis raporu   /   v3</text>
+<path d="M485 176h345" fill="none" stroke="#baaf96" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="485" y="211" font-size="16" font-weight="700" fill="#3c3021" text-anchor="start">M2   ·   Menteşe değişimi</text>
+<text x="485" y="250" font-size="17" font-weight="400" fill="#3c3021" text-anchor="start">1 menteşe takıldı</text>
+<rect x="478" y="270" width="356" height="46" fill="#ffda75" rx="3" stroke="none"/>
+<text x="486" y="299" font-size="16" font-weight="700" fill="#3c3021" text-anchor="start">+ 1 vida    /    Yeni satır</text>
+<rect x="486" y="369" width="156" height="30" fill="#382e24" rx="15" stroke="none"/>
+<text x="499" y="389" font-size="14" font-weight="700" fill="#ffd183" text-anchor="start">Ek onay bekliyor</text>
+<path d="M421 290H457l-7 -6m7 6l-7 6" fill="none" stroke="#ffd183" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+</svg>

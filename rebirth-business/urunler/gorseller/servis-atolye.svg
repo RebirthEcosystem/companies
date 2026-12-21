@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="413" viewBox="0 0 880 413" role="img" font-family="DejaVu Sans, sans-serif"><title>Cihaz nerede, onarım hangi aşamada?</title>
+<rect x="0" y="0" width="880" height="413" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">ATÖLYE    /    TESLİM ZİNCİRİ</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Kargoyla gelen cihaz</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Cihaz nerede, onarım hangi aşamada?</text>
+<path d="M95 196H777" fill="none" stroke="#3b404b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M95 196H540" fill="none" stroke="#90c5ff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="95" cy="196" r="13" fill="#191b21" stroke="#90c5ff" stroke-width="4"/>
+<text x="95" y="244" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="middle">Gelen kargo</text>
+<text x="95" y="274" font-size="15" font-weight="700" fill="#b8bfcc" text-anchor="middle">Lojistik</text>
+<g transform="translate(69 110) scale(0.65)">
+<path d="M0 19L39 0L80 18L41 38Z" fill="#edc18b" stroke="#f4d3a1" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M0 19L41 38V84L0 64Z" fill="#c78e56" stroke="#c78e56" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M41 38L80 18V64L41 84Z" fill="#a77045" stroke="#9f683e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M15 12L56 31V46L65 41V26L24 8Z" fill="#ffe4ad" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M5 31L29 42V60L5 49Z" fill="#fffaea" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M8 34.6v10" fill="none" stroke="#191b21" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M11 35.95v10" fill="none" stroke="#191b21" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M15 37.75v10" fill="none" stroke="#191b21" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M17 38.65v10" fill="none" stroke="#191b21" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M21 40.45v10" fill="none" stroke="#191b21" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M24 41.8v10" fill="none" stroke="#191b21" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+</g>
+<circle cx="321" cy="196" r="13" fill="#191b21" stroke="#90c5ff" stroke-width="4"/>
+<text x="321" y="244" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="middle">Teslim belgesi</text>
+<text x="321" y="274" font-size="15" font-weight="700" fill="#b8bfcc" text-anchor="middle">Servis</text>
+<rect x="301" y="110" width="40" height="55" fill="#fff3d3" rx="3" stroke="none"/>
+<path d="M308 122h25" fill="none" stroke="#3c3021" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M308 131h25" fill="none" stroke="#3c3021" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M308 140h25" fill="none" stroke="#3c3021" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M308 149h25" fill="none" stroke="#3c3021" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="547" cy="196" r="13" fill="#191b21" stroke="#90c5ff" stroke-width="4"/>
+<text x="547" y="244" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="middle">Onarım</text>
+<text x="547" y="274" font-size="15" font-weight="700" fill="#b8bfcc" text-anchor="middle">Servis</text>
+<g transform="translate(518 111) scale(0.4)">
+<rect x="0" y="0" width="70" height="132" fill="#395577" rx="6" stroke="#90c5ff"/>
+<circle cx="34" cy="24" r="10" fill="#253449" stroke="#90c5ff" stroke-width="2"/>
+<path d="M30 24h8m-4 -4v8" fill="none" stroke="#90c5ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="34" cy="66" r="10" fill="#253449" stroke="#90c5ff" stroke-width="2"/>
+<path d="M30 66h8m-4 -4v8" fill="none" stroke="#90c5ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="34" cy="108" r="10" fill="#253449" stroke="#90c5ff" stroke-width="2"/>
+<path d="M30 108h8m-4 -4v8" fill="none" stroke="#90c5ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="76" y="0" width="70" height="132" fill="#395577" rx="6" stroke="#90c5ff"/>
+<circle cx="110" cy="24" r="10" fill="#253449" stroke="#90c5ff" stroke-width="2"/>
+<path d="M106 24h8m-4 -4v8" fill="none" stroke="#90c5ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="110" cy="66" r="10" fill="#253449" stroke="#90c5ff" stroke-width="2"/>
+<path d="M106 66h8m-4 -4v8" fill="none" stroke="#90c5ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="110" cy="108" r="10" fill="#253449" stroke="#90c5ff" stroke-width="2"/>
+<path d="M106 108h8m-4 -4v8" fill="none" stroke="#90c5ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="64" y="-7" width="18" height="146" fill="#ffd183" rx="6" stroke="none"/>
+<rect x="59" y="5" width="28" height="33" fill="#253449" rx="4" stroke="#ffd183"/>
+<rect x="59" y="48" width="28" height="33" fill="#253449" rx="4" stroke="#ffd183"/>
+<rect x="59" y="91" width="28" height="33" fill="#253449" rx="4" stroke="#ffd183"/>
+</g>
+<circle cx="773" cy="196" r="13" fill="#191b21" stroke="#3b404b" stroke-width="4"/>
+<text x="773" y="244" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="middle">Dönüş kargosu</text>
+<text x="773" y="274" font-size="15" font-weight="700" fill="#b8bfcc" text-anchor="middle">Lojistik</text>
+<g transform="translate(747 110) scale(0.65)">
+<path d="M0 19L39 0L80 18L41 38Z" fill="#edc18b" stroke="#f4d3a1" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M0 19L41 38V84L0 64Z" fill="#c78e56" stroke="#c78e56" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M41 38L80 18V64L41 84Z" fill="#a77045" stroke="#9f683e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M15 12L56 31V46L65 41V26L24 8Z" fill="#ffe4ad" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M5 31L29 42V60L5 49Z" fill="#fffaea" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M8 34.6v10" fill="none" stroke="#191b21" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M11 35.95v10" fill="none" stroke="#191b21" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M15 37.75v10" fill="none" stroke="#191b21" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M17 38.65v10" fill="none" stroke="#191b21" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M21 40.45v10" fill="none" stroke="#191b21" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M24 41.8v10" fill="none" stroke="#191b21" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+</g>
+<rect x="25" y="314" width="830" height="67" fill="#382e24" rx="10" stroke="none"/>
+<text x="42" y="355" font-size="16" font-weight="700" fill="#ffd183" text-anchor="start">Tamir süresi   ·   Belirsiz</text>
+<text x="819" y="355" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="end">Ülke paketinde mal grubu eşleşmesi yok.</text>
+</svg>

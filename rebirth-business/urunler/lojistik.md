@@ -78,6 +78,10 @@ Müşteri iade istediğinde satış noktasında beyan edilen taşıyıcıyı ve 
 
 Dönüş gönderisini ERP’deki mal kabulüne bağlarsınız. Taşıyıcının teslim kaydıyla depo kontrolü ayrı izlenir. İade belgesini, mal kabulünü ve gerekiyorsa karantinayı ERP’de yönetirsiniz.
 
+### Onarım için gönderilen cihaz nerede?
+
+[Atölye servisine](servis-yonetimi.md#atolye) giden cihazın geliş ve dönüş kargolarını aynı servis iş emrine bağlayın. Lojistik her gönderinin taşıma durumunu ve teslim kanıtını gösterir. Teslim alma belgesi, onarım ve servis fişi Servis Yönetimi’nde kalır.
+
 ### Mağazanın iade süresini hangi kayıt başlatır?
 
 [E-Ticaret siparişinde](e-ticaret.md#iade) son kolinin tüketiciye teslimiyle iade ürününün belirlenen taşıyıcıya teslimi iki ayrı olaydır. Lojistik her olayın zamanını ve kanıtını iletir. E-Ticaret ilgili ülke kuralına göre cayma ve geri ödeme sürelerini izler. Geri ödeme talimatı ERP Finans’ta yürür.

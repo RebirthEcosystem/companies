@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="439" viewBox="0 0 880 439" role="img" font-family="DejaVu Sans, sans-serif"><title>Hangi iş için ek fatura gerekir?</title>
+<rect x="0" y="0" width="880" height="439" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">KUZEY GÜÇ    /    JENERATÖR</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">ERP   ·   Yıllık bakım sözleşmesi</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Hangi iş için ek fatura gerekir?</text>
+<rect x="24" y="115" width="262" height="287" fill="#253449" rx="10" stroke="none"/>
+<text x="155" y="162" font-size="19" font-weight="700" fill="#90c5ff" text-anchor="middle">Ziyaret hakkı</text>
+<circle cx="155" cy="255" r="62" fill="#253449" stroke="#3b404b" stroke-width="15"/>
+<path d="M155 193A62 62 0 1 1 93 255" fill="none" stroke="#7fe3c3" stroke-width="15" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="155" y="263" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="middle">3 / 4</text>
+<text x="155" y="366" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="middle">1 ziyaret kaldı</text>
+<text x="323" y="142" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="start">Periyodik bakım</text>
+<text x="323" y="174" font-size="17" font-weight="400" fill="#7fe3c3" text-anchor="start">Sözleşme kapsamında</text>
+<path d="M324 195H844" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="808" cy="150" r="17" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<text x="808" y="156" font-size="18" font-weight="700" fill="#191b21" text-anchor="middle">✓</text>
+<text x="323" y="242" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="start">Dahil filtre değişimi</text>
+<text x="323" y="274" font-size="17" font-weight="400" fill="#7fe3c3" text-anchor="start">Ek fatura satırı yok</text>
+<path d="M324 295H844" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="808" cy="250" r="17" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<text x="808" y="256" font-size="18" font-weight="700" fill="#191b21" text-anchor="middle">✓</text>
+<text x="323" y="342" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="start">İlave akü değişimi</text>
+<text x="323" y="374" font-size="17" font-weight="400" fill="#ffd183" text-anchor="start">ERP’ye ayrı fatura adayı</text>
+<path d="M324 395H844" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="808" cy="350" r="17" fill="#ffd183" stroke="none" stroke-width="1"/>
+<text x="808" y="356" font-size="18" font-weight="700" fill="#191b21" text-anchor="middle">+</text>
+</svg>

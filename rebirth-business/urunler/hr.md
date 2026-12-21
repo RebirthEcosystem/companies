@@ -90,6 +90,8 @@ Yönetim Merkezi’nde İK uzmanı, bordro hazırlayıcı, yönetici ve hassas v
 
 Her belge türünün saklama dayanağı ülke paketinden ve şirket politikasından gelir. Süre dolunca İşlerim’e imha önerisi düşer. İnsan onayı gerekir. Dava veya denetim nedeniyle bekletilen belge imha edilmez. Gerçekleşen imha kayda alınır.
 
+[Servis Yönetimi](servis-yonetimi.md#emir) ziyaret öncesinde teknisyenin özlük kaydındaki yetki belgesinin geçerliliğini kontrol eder. İzin takviminden yalnız müsaitlik bilgisi paylaşılır. Bu kontrol diğer özlük belgelerine erişim vermez.
+
 <a id="sure"></a>
 
 ## Bu hafta hangi bildirimlerin süresi doluyor?

@@ -17,5 +17,5 @@
 <text x="792" y="118" fill="white" font-size="18" font-weight="700" text-anchor="middle">Tritium</text>
 <text x="24" y="231" fill="#193651" font-size="17" font-weight="400" text-anchor="start">Seri ilerledikçe kapasite artar. Destek Masası ve CMS de kapsama katılır.</text>
 <text x="24" y="270" fill="#006b61" font-size="17" font-weight="700" text-anchor="start">Tekil paketler</text>
-<text x="168" y="270" fill="#193651" font-size="16" font-weight="400" text-anchor="start">Destek Masası veya CMS için ayrıca Oxygen almanız gerekmez.</text>
+<text x="168" y="270" fill="#193651" font-size="16" font-weight="400" text-anchor="start">Destek Masası, CMS veya Servis Yönetimi için ayrıca Oxygen gerekmez.</text>
 </svg>

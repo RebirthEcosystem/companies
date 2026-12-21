@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="462" viewBox="0 0 880 462" role="img" font-family="DejaVu Sans, sans-serif"><title>Teknik iş tamamlandı. Talep neden hâlâ açık?</title>
+<rect x="0" y="0" width="880" height="462" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">SE-36    /    KAPANIŞ</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Mobilya A.Ş.   ·   Garanti</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Teknik iş tamamlandı. Talep neden hâlâ açık?</text>
+<text x="30" y="149" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="start">Teknik işlem</text>
+<rect x="246" y="120" width="607" height="44" fill="#252830" rx="6" stroke="none"/>
+<rect x="246" y="120" width="6" height="44" fill="#7fe3c3" rx="3" stroke="none"/>
+<text x="270" y="149" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Menteşe değiştirildi</text>
+<text x="30" y="206" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="start">Müşteri kabulü</text>
+<rect x="246" y="177" width="607" height="44" fill="#252830" rx="6" stroke="none"/>
+<rect x="246" y="177" width="6" height="44" fill="#7fe3c3" rx="3" stroke="none"/>
+<text x="270" y="206" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Son rapor kabul edildi</text>
+<text x="30" y="263" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="start">Fatura</text>
+<rect x="246" y="234" width="607" height="44" fill="#252830" rx="6" stroke="none"/>
+<rect x="246" y="234" width="6" height="44" fill="#90c5ff" rx="3" stroke="none"/>
+<text x="270" y="263" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">ERP   ·   Garanti kapsamında, sıfır tutarlı</text>
+<text x="30" y="320" font-size="16" font-weight="700" fill="#b8bfcc" text-anchor="start">Tahsilat</text>
+<rect x="246" y="291" width="607" height="44" fill="#252830" rx="6" stroke="none"/>
+<rect x="246" y="291" width="6" height="44" fill="#b8bfcc" rx="3" stroke="none"/>
+<text x="270" y="320" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Ödenecek tutar yok</text>
+<path d="M26 359H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="26" y="380" width="828" height="54" fill="#382e24" rx="10" stroke="none"/>
+<text x="45" y="413" font-size="16" font-weight="700" fill="#ffd183" text-anchor="start">Destek Masası    /    #2184</text>
+<text x="834" y="413" font-size="17" font-weight="700" fill="#ffd183" text-anchor="end">Bayi çözümü doğrulayacak</text>
+</svg>

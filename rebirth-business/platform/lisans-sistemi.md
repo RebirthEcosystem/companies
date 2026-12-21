@@ -10,9 +10,9 @@ Mobilya A.Ş. önce müşterilerinden gelen talepleri yönetmek istiyor. Destek 
 
 **Standart ERP serisi** Oxygen, Ruthenium, Palladium, Rhodium, Platinum ve Tritium sırasıyla genişler. Üst basamaklarda kapasite artar, önce Destek Masası, ardından CMS de kapsama katılır.
 
-<img src="gorseller/lisans-seri.svg" width="880" alt="ERP serisi Oxygen’den Tritium’a genişler. Destek Masası ve CMS için tekil paketler de vardır.">
+<img src="gorseller/lisans-seri.svg" width="880" alt="ERP serisi Oxygen’den Tritium’a genişler. Destek Masası, CMS ve Servis Yönetimi için tekil paketler de vardır.">
 
-**Tekil paketler.** Destek Masası ve CMS ayrı ayrı edinilebilir. Her biri Rebirth ortamında, ihtiyaç duyduğu ticari çekirdek yetenekleriyle çalışır. Ayrıca Oxygen almanız gerekmez. Bu paketlerle ERP’nin tüm işlemleri açılmaz.
+**Tekil paketler.** Destek Masası, CMS ve [Servis Yönetimi](../urunler/servis-yonetimi.md) ayrı ayrı edinilebilir. Her biri Rebirth ortamında, ihtiyaç duyduğu ticari çekirdek yetenekleriyle çalışır. Ayrıca Oxygen almanız gerekmez. Bu paketlerle ERP’nin tüm işlemleri açılmaz.
 
 **Özel paketler.** KontrolSoft, kurumunuza özel bir bileşim hazırlayabilir ve farklı ürün aileleri için yeni paket serileri tanımlayabilir. Bir edisyon, açtığı yetenekler ve kapasitelerle birlikte sürümlenir. Yeni bir katalog sürümü yayımlanması mevcut sözleşmeden doğan hakları kendiliğinden değiştirmez.
 
@@ -60,6 +60,12 @@ Sözleşmenize ek kapasite aldığınızda hak defterine kaynağı belli bir har
 [Rebirth LMS](../urunler/lms.md#lisans) için **çalışan öğrenen kapasitesi** ve **dış öğrenen kapasitesi** ayrı haklardır. Eğitim atanırken ilgili grubun kapasitesi denetlenir. Dış öğrenen kapasitesi dolduğunda yeni dış atama yapılamaz. Çalışan kapasitesinde yer varsa çalışanlara atama sürebilir. Başlamış eğitimler iki grupta da devam eder.
 
 Koordinatör, içerik sahibi ve eğitici adlandırılmış kullanıcıdır. HR’daki aktif istihdam sayısı LMS’e eğitim atanan çalışan sayısından ayrı izlenir.
+
+<a id="teknisyen"></a>
+
+### Servis Yönetimi’nde teknisyen kapasiteleri
+
+[Servis Yönetimi](../urunler/servis-yonetimi.md#lisans) şirketin kendi ekibini **teknisyen kapasitesi**, yetkili servis ve alt servis ekiplerini **dış teknisyen kapasitesi** içinde sayar. İki kapasite ayrı izlenir. Planlamacı, servis müdürü ve depo sorumlusu adlandırılmış kullanıcıdır.
 
 ## Davetle giriş ve onay
 

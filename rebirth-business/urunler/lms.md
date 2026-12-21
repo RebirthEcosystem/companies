@@ -60,6 +60,8 @@ Uzaktan, yüz yüze ve karma eğitimlerde her tamamlamanın dayanağı saklanır
 
 Dışarıdan doğrulama yapan kişi yalnızca ilgili belgenin o kişi ve tarih için geçerlilik veya iptal durumunu görür. Başka eğitimlere ulaşamaz. LMS, yetkili kuruluşların verdiği resmî belgelerin geçerliliğini takip eder. Bu belgeleri kendisi düzenlemez.
 
+[Servis Yönetimi](servis-yonetimi.md#emir) teknisyen atarken iş için gereken eğitimin tamamlanma ve belge geçerlilik bilgisini LMS’ten okur. Resmî yetki belgesinin özlük kaydını HR yönetir.
+
 ### İnternet yokken eğitim nasıl kayda geçer?
 
 <img src="gorseller/lms-saat.svg" width="800" alt="Eğitim tablette 10.15’te tamamlandı. Kayıt 15.15’te düğüme ulaştı. Örnekte sapma şirketin belirlediği eşiği aştığı için incelemeye alındı.">

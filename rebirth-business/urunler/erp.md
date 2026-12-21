@@ -64,6 +64,16 @@ ERP Ürünler fiyat geçmişini satış kanalı bazında tutar. [E-Ticaret](e-ti
 
 Ürün kartında **Kullanıldığı yerler** ile parçanın bağlı olduğu [üretim reçetelerini](mrp.md#recete) görür, beklenen giriş ve çıkışlardan iş emrine, Tedarik masasındaki **Üretim ihtiyacı** satırından da ihtiyacı doğuran işe geçersiniz.
 
+<a id="kurulu-cihaz"></a>
+
+### Satılan ürün servise geldiğinde
+
+ERP, satış ve teslimle birlikte seri numarasını **kurulu cihaz** kaydına bağlar. Ürün, satış belgesi, teslim ve garanti başlangıcı bu kayıttan izlenir. [Servis Yönetimi](servis-yonetimi.md#garanti) garanti değerlendirmesini bu dayanakla yapar. Destek Masası ve Orbit aynı cihaz kaydını yetkileri kapsamında okur.
+
+**Araç deposu** ERP’de ilgili şirkete bağlıdır. Araca yükleme, parçayı takma, kullanılmayan parçanın dönüşü ve sökülen parçanın kabulü ayrı izlenir. Çevrimdışı sarf ERP teyidiyle kesinleşir.
+
+**Bakım sözleşmesinde** ticari koşulları, dahil ziyaretleri, parçaları ve dönemsel faturayı ERP yönetir. [Servis Yönetimi](servis-yonetimi.md#bakim) planı ve kullanılan hakları izler. Sözleşmeye dahil iş ikinci kez ücretlendirilmez. Ek işleri ERP’de inceleyip faturalandırırsınız.
+
 <a id="belge-akisi"></a>
 
 ## 06 · 100 adetlik siparişin ne kadarı tamamlandı?

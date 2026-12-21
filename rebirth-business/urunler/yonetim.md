@@ -47,6 +47,10 @@ Bir çalışanı organizasyona kaydetmek, ona uygulama erişimi vermekten ayrı 
 
 [LMS](lms.md#yetki) çalışanları ortak organizasyondan seçer. Henüz hesap açmamış çalışan yüz yüze oturuma katılabilir. Dış katılımcı kendi Rebirth Hesabı ve kuruluşundaki tarihli göreviyle, kendisine açılan eğitimlere erişir. LMS ayarlarını yönetme izni cevap anahtarını veya kişisel sınav sonuçlarını açmaz. Zorunlu eğitim süresi dolduğunda yöneticiye inceleme görevi gider. Roller kendiliğinden değişmez.
 
+### Servis ağında kim hangi işi görür?
+
+[Yetkili servis ve alt servis](servis-yonetimi.md#ag) teknisyenleri kendi Rebirth Hesaplarıyla kuruluşları adına girer. Erişim yalnız atanan işin paylaşılan bölümüyle sınırlıdır. Rol atayan yöneticinin adresi, fotoğrafları veya iş emrinin içeriğini görebilmesi için ayrıca yetkisi olmalıdır.
+
 ### Erişim Gezgini
 
 Deniz, Antalya şubesinde T-826 teklifini hazırlıyor. İskonto talep edebiliyor ama onaylayamıyor. **Bu bir yetki eksikliği mi, yoksa şirketin istediği görev ayrımı mı?**

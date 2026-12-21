@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="398" viewBox="0 0 880 398" role="img" font-family="DejaVu Sans, sans-serif"><title>İlk onarım garanti bitişini nasıl etkiledi?</title>
+<rect x="0" y="0" width="880" height="398" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">CİHAZ GEÇMİŞİ    /    M2</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Dayanak   ·   Ülke paketi</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">İlk onarım garanti bitişini nasıl etkiledi?</text>
+<rect x="64" y="188" width="600" height="23" fill="#213932" rx="3" stroke="none"/>
+<rect x="290" y="188" width="121" height="23" fill="#ffd183" rx="2" stroke="none"/>
+<rect x="664" y="188" width="121" height="23" fill="#7fe3c3" rx="2" stroke="none"/>
+<path d="M64 199V165" fill="none" stroke="#90c5ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="64" cy="199" r="7" fill="#90c5ff" stroke="none" stroke-width="1"/>
+<text x="64" y="150" font-size="15" font-weight="700" fill="#90c5ff" text-anchor="middle">Teslim</text>
+<path d="M290 199V240" fill="none" stroke="#ffd183" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="290" cy="199" r="7" fill="#ffd183" stroke="none" stroke-width="1"/>
+<text x="290" y="265" font-size="15" font-weight="700" fill="#ffd183" text-anchor="middle">İlk arıza</text>
+<path d="M411 199V165" fill="none" stroke="#ffd183" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="411" cy="199" r="7" fill="#ffd183" stroke="none" stroke-width="1"/>
+<text x="411" y="150" font-size="15" font-weight="700" fill="#ffd183" text-anchor="middle">Teslim edildi</text>
+<path d="M664 199V240" fill="none" stroke="#b8bfcc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="664" cy="199" r="7" fill="#b8bfcc" stroke="none" stroke-width="1"/>
+<text x="664" y="265" font-size="15" font-weight="700" fill="#b8bfcc" text-anchor="middle">İlk bitiş</text>
+<path d="M785 199V165" fill="none" stroke="#7fe3c3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="785" cy="199" r="7" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<text x="785" y="150" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="middle">Yeni bitiş</text>
+<text x="350" y="204" font-size="14" font-weight="700" fill="#191b21" text-anchor="middle">Tamir</text>
+<text x="724" y="204" font-size="14" font-weight="700" fill="#191b21" text-anchor="middle">Ek süre</text>
+<rect x="25" y="306" width="830" height="62" fill="#252830" rx="10" stroke="none"/>
+<text x="46" y="345" font-size="16" font-weight="700" fill="#b8bfcc" text-anchor="start">Seri numarası yoksa</text>
+<rect x="276" y="322" width="117" height="30" fill="#382e24" rx="15" stroke="none"/>
+<text x="289" y="342" font-size="14" font-weight="700" fill="#ffd183" text-anchor="start">İncelemede</text>
+<text x="469" y="345" font-size="17" font-weight="400" fill="#fafbfd" text-anchor="start">Garanti sözü verilmez.</text>
+</svg>

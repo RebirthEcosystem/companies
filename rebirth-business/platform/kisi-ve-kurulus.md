@@ -32,6 +32,8 @@ Temel kişi işlemleri için ayrı hizmet lisansı veya [AI Contacts](../urunler
 
 [Markalı akademide](../urunler/lms.md#akademi) dış katılımcı Rebirth Hesabı ile kuruluşu adına girer. Tarihli görev sona erince eski kuruluş yeni eğitimleri göremez. Yeni kuruluş önceki sonuçlara ancak kişi izin verirse ve üreticinin politikası uygunsa erişir.
 
+[Yetkili servis ve alt servis](../urunler/servis-yonetimi.md#ag) birer dış kuruluştur. Teknisyenin hangi kuruluş adına çalıştığı tarihli görevinde görünür. İş emri erişimi ayrıca tanımlanır. Bir kişiyle eşleşme diğer iş emirlerini açmaz.
+
 ## Hangi kanaldan ileti gönderilebilir?
 
 [E-Ticaret mağazasında](../urunler/e-ticaret.md#vitrin) müşteri misafir olarak veya mağaza hesabıyla alışveriş yapar. Rebirth Hesabı gerekmez. Mağaza hesabı yalnız gerektiğinde kişi kaydına bağlanır. Üyelik kendiliğinden pazarlama izni vermez ve başka şirketlerin sitelerine taşınmaz.

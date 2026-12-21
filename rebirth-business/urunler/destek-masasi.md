@@ -86,17 +86,21 @@ Taslağı inceleyin, düzenleyin ve ilgili şirketin yetkili hesabından yanıtl
 
 Örnekte temsilci 15 dakikalık hedef içinde, altıncı dakikada fotoğraf istedi. İlk yanıt hedefi karşılandı. Arıza sürdüğü için çözüm süresi işlemeye devam eder. **Sürenin aşılması tek başına yeni talep oluşturmaz.**
 
-## Destek talebinden saha iş emrine
+## Destek talebinden servis iş emrine
 
-Yerinde müdahale gerektiğinde [Servis Yönetimi](servis-yonetimi.md) bağlantısıyla mevcut talepten bir iş emri oluşturun. Servis ekibi randevuyu ve saha işlemlerini kendi uygulamasında yönetir. Destek temsilcisi, bağlı iş emrinin durumunu müşterinin talebinden takip eder.
+Yerinde müdahale gerektiğinde [Servis Yönetimi](servis-yonetimi.md) bağlantısıyla mevcut talepten bir servis iş emri oluşturun. Aynı istek yinelenirse mevcut servis iş emri döner. Servis ekibi randevuyu ve saha işlemlerini kendi uygulamasında yönetir. Destek temsilcisi, bağlı iş emrinin durumunu müşterinin talebinden takip eder.
 
-<img src="gorseller/destek-servis.svg" width="720" alt="2184 numaralı talepten SE-36 iş emri açılıyor. Menteşe değiştiriliyor, bayi çözümü doğruluyor ve talep kapanıyor.">
+<img src="gorseller/destek-servis.svg" width="720" alt="2184 numaralı talepten SE-36 servis iş emri açılıyor. Menteşe değiştiriliyor, bayi çözümü doğruluyor ve talep kapanıyor.">
+
+Talep, müşteriyle görüşme ve hizmet seviyesi Destek Masası’nda kalır. İki uygulama birlikte kullanıldığında ziyaret için müşteriye tek ileti gider. [Kısıtlı ve kapalı ağ profillerinde](servis-yonetimi.md#baglanti) otomatik servis iletisi gönderilmez. Ofis müşteriyi arar.
+
+Servis Yönetimi yoksa dışarıdaki servisin referansını talebe ekleyebilirsiniz. İş emri oluşturma seçeneği gizlenir veya edinilebilir olarak gösterilir. Müşteriye açık çözüm makaleleri Destek Masası’nda, teknik kontrol listeleri ve onarım talimatları Servis Yönetimi’nde tutulur.
 
 ### Servis tamamlandığında müşteriye dönün
 
-M2 sandalye için açılan **SE-36** numaralı iş emrinde teknisyen menteşeyi değiştirdi. Servis sonucu **#2184** numaralı talebe yansıdı. Temsilci raporu inceleyip bayiyle görüştü. Bayi sandalyenin artık sorunsuz kapandığını doğrulayınca temsilci talebi kapattı.
+M2 sandalye için açılan **SE-36** numaralı servis iş emrinde teknisyen menteşeyi değiştirdi. Servis sonucu **#2184** numaralı talebe yansıdı. Temsilci raporu inceleyip bayiyle görüştü. Bayi sandalyenin artık sorunsuz kapandığını doğrulayınca temsilci talebi kapattı.
 
-İş emrinin tamamlanması ve müşterinin sorununun çözülmesi ayrı ayrı izlenir. Saha çalışması gerektirmeyen fatura kopyası gibi talepleri doğrudan Destek Masası’nda sonuçlandırırsınız.
+Servis iş emri tamamlandığında talep kendiliğinden kapanmaz. Saha çalışması gerektirmeyen fatura kopyası gibi talepleri doğrudan Destek Masası’nda sonuçlandırırsınız.
 
 ### Aynı soru sık geliyorsa
 

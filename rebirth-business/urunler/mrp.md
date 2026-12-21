@@ -30,7 +30,7 @@ Tedarikçi 18 Aralık’taki teslimatı 21 Aralık’a çekiyor. Profil satırı
 
 ### Kesime şimdi başlayabilir miyiz?
 
-Her iş emrinde ve sipariş satırında tek bir hazırlık durumu görürsünüz. İE-41’de **Malzeme bekliyor** yazıyor. Kesim için 240 metre profil gerekiyor, 180 metresi kullanılabilir. İki kesim diski de eksik. Bağlantı parçalarının tamamı hazır.
+Her üretim iş emrinde ve sipariş satırında tek bir hazırlık durumu görürsünüz. İE-41’de **Malzeme bekliyor** yazıyor. Kesim için 240 metre profil gerekiyor, 180 metresi kullanılabilir. İki kesim diski de eksik. Bağlantı parçalarının tamamı hazır.
 
 <img src="gorseller/mrp-hazir.svg" width="800" alt="İE-41 için 60 metre profil ve iki kesim diski eksik. Satın alma talebi hazırlama, ikameyi inceleme ve işi bölme seçenekleri.">
 
@@ -47,6 +47,8 @@ Salı sabahı Montaj 1 arızalandı. Planlamacı, İE-42’yi Montaj 2’ye taş
 MRP her iş merkezinde vardiya takvimine göre gerçekten kullanılabilir süreyi dikkate alır. İş emrindeki işçilik süresi üretim ve maliyet hesabında kullanılır. Çalışanın [puantajı ve fazla çalışma onayı](hr.md#puantaj) HR’da ayrı tutulur. Arızalı veya güvenlik nedeniyle durdurulmuş makineyi kapasiteden çıkarır ve nedenini gösterir. Taslakta hangi siparişin kaydığını, hangi satın almanın öne çekilmesi gerektiğini ve hangi işler için ek süre gerektiğini incelersiniz.
 
 Planı ve ek mesai talebini vardiya amirine iletirsiniz. Mesai kararını insan verir. **Yetkili kişi yeni planı yayımlayana kadar atölyede son yayımlanan plan görünür.** Durdurulmuş makine bu sırada kapasiteye geri dönmez. Plan, mesai, sapma ve fire kararları ortak [Karar ve Onay](../platform/karar-ve-onay.md) ekranında izlenir.
+
+MRP’de İE-41 bir **üretim iş emridir**. Bir müşterinin ürününe müdahale gerektiğinde [Servis Yönetimi](servis-yonetimi.md#emir) ayrı bir servis iş emri açar. SE-36 gibi servis kayıtları üretim planına iş emri olarak eklenmez.
 
 <a id="recete"></a>
 
@@ -66,7 +68,7 @@ Satış temsilcisi koltuğun ölçüsünü, kumaşını ve rengini sipariş sat�
 
 <img src="gorseller/mrp-surum.svg" width="800" alt="19 Aralık’taki reçete değişikliğinden önce başlayan İE-31 sürüm 1 ve çizim A ile sürüyor. Yeni İE-32 sürüm 2 ve çizim B ile açılıyor.">
 
-İE-31 başladığında kullanılan reçete ve çizim korunur. Yeni iş emri İE-32 güncel sürümle açılır. Kalan üretimi yeni sürüme geçirmek isterseniz planlamacı bu kararı ayrıca verir. Karar denetim kaydında görünür.
+İE-31 başladığında kullanılan reçete ve çizim korunur. Yeni üretim iş emri İE-32 güncel sürümle açılır. Kalan üretimi yeni sürüme geçirmek isterseniz planlamacı bu kararı ayrıca verir. Karar denetim kaydında görünür.
 
 Teknik çizimleri ve montaj talimatlarını [Drive Hizmeti](ai-drive.md) üzerinden bağlarsınız. Kesinleşmiş iş emrini aylar sonra açtığınızda ustanın o gün kullandığı sürümü görürsünüz.
 
@@ -130,7 +132,7 @@ Tasarım A.Ş.’nin 20 ayağı diğer şirket adına rezerve edilemez veya tük
 
 | İşlem | Bağlı | Kısıtlı | Kapalı ağ |
 |---|---|---|---|
-| Reçete, rota, iş emri, plan, teslim tarihi provası ve maliyet | Var | Var | Var |
+| Reçete, rota, üretim iş emri, plan, teslim tarihi provası ve maliyet | Var | Var | Var |
 | Atölye bildirimi | Yerel ağda, kopmada kuyruk | Yerel ağda, kopmada kuyruk | Yerel ağda, kopmada kuyruk |
 | Fason irsaliyesi | ERP’nin e-belge bağlantısı | ERP’nin profile uygun e-belge yolu | ERP’nin profile uygun e-belge yolu |
 | Bayiye veya fasoncuya dış ileti | İletişim Merkezi, insan onayıyla | Profil ve kurum izin veriyorsa insan onayıyla | Yok |

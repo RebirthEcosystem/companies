@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="449" viewBox="0 0 880 449" role="img" font-family="DejaVu Sans, sans-serif"><title>Aynı iş emrinde kim ne görür?</title>
+<rect x="0" y="0" width="880" height="449" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#d0afff" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#d0afff" text-anchor="start">YETKİLİ SERVİS AĞI    /    DIŞ ERİŞİM</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Örnek paylaşım</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Aynı iş emrinde kim ne görür?</text>
+<text x="395" y="138" font-size="16" font-weight="700" fill="#b8bfcc" text-anchor="middle">Üretici</text>
+<text x="589" y="138" font-size="16" font-weight="700" fill="#b8bfcc" text-anchor="middle">Yetkili servis</text>
+<text x="780" y="138" font-size="16" font-weight="700" fill="#b8bfcc" text-anchor="middle">Bayi</text>
+<path d="M26 158H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="29" y="192" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Atanan müdahale</text>
+<circle cx="395" cy="187" r="17" fill="#213932" stroke="none" stroke-width="1"/>
+<text x="395" y="193" font-size="19" font-weight="700" fill="#7fe3c3" text-anchor="middle">✓</text>
+<circle cx="589" cy="187" r="17" fill="#213932" stroke="none" stroke-width="1"/>
+<text x="589" y="193" font-size="19" font-weight="700" fill="#7fe3c3" text-anchor="middle">✓</text>
+<text x="780" y="192" font-size="16" font-weight="700" fill="#b8bfcc" text-anchor="middle">—</text>
+<path d="M26 215H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="29" y="249" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Servis içi maliyet</text>
+<circle cx="395" cy="244" r="17" fill="#213932" stroke="none" stroke-width="1"/>
+<text x="395" y="250" font-size="19" font-weight="700" fill="#7fe3c3" text-anchor="middle">✓</text>
+<text x="589" y="249" font-size="16" font-weight="700" fill="#b8bfcc" text-anchor="middle">—</text>
+<text x="780" y="249" font-size="16" font-weight="700" fill="#b8bfcc" text-anchor="middle">—</text>
+<path d="M26 272H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="29" y="306" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Paylaşılan rapor</text>
+<circle cx="395" cy="301" r="17" fill="#213932" stroke="none" stroke-width="1"/>
+<text x="395" y="307" font-size="19" font-weight="700" fill="#7fe3c3" text-anchor="middle">✓</text>
+<circle cx="589" cy="301" r="17" fill="#213932" stroke="none" stroke-width="1"/>
+<text x="589" y="307" font-size="19" font-weight="700" fill="#7fe3c3" text-anchor="middle">✓</text>
+<circle cx="780" cy="301" r="17" fill="#213932" stroke="none" stroke-width="1"/>
+<text x="780" y="307" font-size="19" font-weight="700" fill="#7fe3c3" text-anchor="middle">✓</text>
+<path d="M26 329H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="29" y="363" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Randevu durumu</text>
+<circle cx="395" cy="358" r="17" fill="#213932" stroke="none" stroke-width="1"/>
+<text x="395" y="364" font-size="19" font-weight="700" fill="#7fe3c3" text-anchor="middle">✓</text>
+<circle cx="589" cy="358" r="17" fill="#213932" stroke="none" stroke-width="1"/>
+<text x="589" y="364" font-size="19" font-weight="700" fill="#7fe3c3" text-anchor="middle">✓</text>
+<circle cx="780" cy="358" r="17" fill="#213932" stroke="none" stroke-width="1"/>
+<text x="780" y="364" font-size="19" font-weight="700" fill="#7fe3c3" text-anchor="middle">✓</text>
+<text x="27" y="422" font-size="16" font-weight="400" fill="#d0afff" text-anchor="start">Yalnız ilgili kuruluş ve görev için açıkça paylaşılan alanlar görünür.</text>
+</svg>
