@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="356" viewBox="0 0 840 356" font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="ttl dsc"><title id="ttl">Tezgâh  /  Teklif açık kalır</title><desc id="dsc">Teklifin üçüncü satırında F2 ile ürün rehberi açılır. M2 ceviz seçilince odak aynı satırın miktar alanına döner.</desc>
+<rect x="0" y="0" width="840" height="356" rx="19" fill="#101925"/>
+<rect x="24" y="21" width="44" height="35" rx="10" fill="#194339"/>
+<text x="46" y="45" fill="#63e4c2" font-size="17" font-weight="700" text-anchor="middle">02</text>
+<text x="83" y="46" fill="#f3f6fc" font-size="22" font-weight="700" text-anchor="start">Tezgâh  /  Teklif açık kalır</text>
+<text x="812" y="44" fill="#b1bfd1" font-size="13" font-weight="700" text-anchor="end">REBIRTH ERP   /   ÖRNEK</text>
+<rect x="26" y="78" width="498" height="203" rx="10" fill="#1b2b3e"/>
+<rect x="26" y="78" width="498" height="41" rx="10" fill="#254063"/>
+<text x="44" y="105" fill="#f3f6fc" font-size="17" font-weight="700" text-anchor="start">T–826    /    Satış teklifi</text>
+<text x="50" y="153" fill="#b1bfd1" font-size="17" font-weight="700" text-anchor="start">01    M1   ·   Masa</text>
+<text x="50" y="196" fill="#b1bfd1" font-size="17" font-weight="700" text-anchor="start">02    S1    ·   Sehpa</text>
+<rect x="38" y="211" width="386" height="43" rx="10" fill="#16443e"/>
+<text x="50" y="239" fill="#63e4c2" font-size="17" font-weight="700" text-anchor="start">03    M2   ·   Ceviz</text>
+<rect x="282" y="219" width="86" height="27" rx="4" fill="#63e4c2"/>
+<text x="325" y="239" fill="#101925" font-size="15" font-weight="700" text-anchor="middle">100  ▏</text>
+<rect x="432" y="103" width="382" height="182" rx="10" fill="#314967"/>
+<text x="452" y="134" fill="#f3f6fc" font-size="18" font-weight="700" text-anchor="start">F2    Ürün rehberi</text>
+<text x="457" y="173" fill="#f3f6fc" font-size="16" font-weight="400" text-anchor="start">M2   /   Meşe</text>
+<rect x="444" y="188" width="358" height="42" rx="10" fill="#17453c"/>
+<text x="457" y="215" fill="#63e4c2" font-size="16" font-weight="400" text-anchor="start">M2   /   Ceviz</text>
+<text x="457" y="257" fill="#f3f6fc" font-size="16" font-weight="400" text-anchor="start">M2   /   Siyah</text>
+<text x="774" y="215" fill="#63e4c2" font-size="15" font-weight="700" text-anchor="end">Enter</text>
+<path d="M432 209 H401 V232 H378 m8 -6 l-8 6 8 6" stroke="#63e4c2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="26" y="301" width="788" height="1" rx="0.5" fill="#35475e"/>
+<rect x="28" y="323" width="8" height="8" rx="4.0" fill="#63e4c2"/>
+<text x="48" y="333" fill="#63e4c2" font-size="16" font-weight="700" text-anchor="start">Seçimden sonra imleç teklifin 3. satırındaki miktar alanına döner.</text>
+</svg>

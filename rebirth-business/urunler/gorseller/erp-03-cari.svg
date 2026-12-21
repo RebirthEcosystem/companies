@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="356" viewBox="0 0 840 356" font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="ttl dsc"><title id="ttl">Bayi hesabı  /  Açık kalemler</title><desc id="dsc">120 bin TL açık alacağın 30 bini gecikmiş, 90 bininin vadesi gelmemiş. İki kalem ayrı ayrı açılabilir.</desc>
+<rect x="0" y="0" width="840" height="356" rx="19" fill="#101925"/>
+<rect x="24" y="21" width="44" height="35" rx="10" fill="#194339"/>
+<text x="46" y="45" fill="#63e4c2" font-size="17" font-weight="700" text-anchor="middle">03</text>
+<text x="83" y="46" fill="#f3f6fc" font-size="22" font-weight="700" text-anchor="start">Bayi hesabı  /  Açık kalemler</text>
+<text x="812" y="44" fill="#b1bfd1" font-size="13" font-weight="700" text-anchor="end">REBIRTH ERP   /   ÖRNEK</text>
+<rect x="26" y="78" width="304" height="98" rx="10" fill="#1b2b3e"/>
+<text x="42" y="104" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">Toplam açık alacak</text>
+<text x="42" y="160" fill="#f3f6fc" font-size="21" font-weight="700" text-anchor="start">120.000 TL</text>
+<rect x="26" y="194" width="73" height="17" rx="5" fill="#ffcd82"/>
+<rect x="103" y="194" width="227" height="17" rx="5" fill="#87bcff"/>
+<text x="26" y="241" fill="#ffcd82" font-size="16" font-weight="700" text-anchor="start">¼  Vadesi geçmiş</text>
+<text x="26" y="270" fill="#87bcff" font-size="16" font-weight="700" text-anchor="start">¾  Vadesi gelmemiş</text>
+<rect x="356" y="78" width="458" height="94" rx="10" fill="#1b2b3e"/>
+<text x="372" y="104" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">F–201   /   8 gün gecikmiş</text>
+<text x="372" y="156" fill="#ffcd82" font-size="21" font-weight="700" text-anchor="start">30.000 TL</text>
+<rect x="356" y="188" width="458" height="94" rx="10" fill="#1b2b3e"/>
+<text x="372" y="214" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">F–215   /   Vadeye 12 gün</text>
+<text x="372" y="266" fill="#87bcff" font-size="21" font-weight="700" text-anchor="start">90.000 TL</text>
+<rect x="26" y="301" width="788" height="1" rx="0.5" fill="#35475e"/>
+<rect x="28" y="323" width="8" height="8" rx="4.0" fill="#63e4c2"/>
+<text x="48" y="333" fill="#63e4c2" font-size="16" font-weight="700" text-anchor="start">Bakiyeden açık faturaya, oradan tahsilat geçmişine geçin.</text>
+</svg>

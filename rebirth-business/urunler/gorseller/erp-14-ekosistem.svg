@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="356" viewBox="0 0 840 356" font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="ttl dsc"><title id="ttl">M2  /  Bir ürün, farklı satış noktaları</title><desc id="dsc">ERP ve Orbit tek ürün–nokta atamasını kullanır. Kurumsal sitede fiyat gizlenir, bayi portalı fiyat gösterir, pazaryeri kategori bekler.</desc>
+<rect x="0" y="0" width="840" height="356" rx="19" fill="#101925"/>
+<rect x="24" y="21" width="44" height="35" rx="10" fill="#194339"/>
+<text x="46" y="45" fill="#63e4c2" font-size="17" font-weight="700" text-anchor="middle">14</text>
+<text x="83" y="46" fill="#f3f6fc" font-size="22" font-weight="700" text-anchor="start">M2  /  Bir ürün, farklı satış noktaları</text>
+<text x="812" y="44" fill="#b1bfd1" font-size="13" font-weight="700" text-anchor="end">REBIRTH ERP   /   ÖRNEK</text>
+<rect x="26" y="79" width="330" height="80" rx="10" fill="#1b2b3e"/>
+<text x="42" y="105" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">ERP  /  Ürün Kartı</text>
+<text x="42" y="143" fill="#63e4c2" font-size="21" font-weight="700" text-anchor="start">Yayına Hazırlık</text>
+<rect x="484" y="79" width="330" height="80" rx="10" fill="#1b2b3e"/>
+<text x="500" y="105" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">Orbit  /  Sunum ve yayın</text>
+<text x="500" y="143" fill="#87bcff" font-size="21" font-weight="700" text-anchor="start">Yayın Matrisi</text>
+<path d="M361 119 H478 M367 113 L361 119 L367 125 M472 113 L478 119 L472 125" stroke="#63e4c2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="420" y="102" fill="#63e4c2" font-size="14" font-weight="700" text-anchor="middle">Tek atama</text>
+<rect x="26" y="198" width="256" height="80" rx="10" fill="#1b2b3e"/>
+<text x="42" y="224" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">CMS  /  Site</text>
+<text x="42" y="262" fill="#87bcff" font-size="21" font-weight="700" text-anchor="start">Fiyatsız vitrin</text>
+<rect x="292" y="198" width="256" height="80" rx="10" fill="#1b2b3e"/>
+<text x="308" y="224" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">B2B  /  Portal</text>
+<text x="308" y="262" fill="#63e4c2" font-size="21" font-weight="700" text-anchor="start">8.000 TL</text>
+<rect x="558" y="198" width="256" height="80" rx="10" fill="#1b2b3e"/>
+<text x="574" y="224" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">Pazaryeri A</text>
+<text x="574" y="262" fill="#ffcd82" font-size="21" font-weight="700" text-anchor="start">Kategori eksik</text>
+<rect x="26" y="301" width="788" height="1" rx="0.5" fill="#35475e"/>
+<rect x="28" y="323" width="8" height="8" rx="4.0" fill="#63e4c2"/>
+<text x="48" y="333" fill="#63e4c2" font-size="16" font-weight="700" text-anchor="start">Satış Noktası Performansı satış belgesindeki noktayı kullanır.</text>
+</svg>

@@ -20,7 +20,7 @@ Her hizmet yalnızca yetkisi kapsamındaki ilgili olayları alır. Bir hizmet ge
 
 ## 5.000 faturayı dışa aktarın
 
-Mobilya A.Ş.’nin aralık faturalarını [ERP](../urunler/erp.md) üzerinden seçip dışa aktarımı başlatın. Teklif hazırlamaya dönebilir, daha sonra aynı işlemi açıp kaç faturanın tamamlandığını görebilirsiniz.
+Mobilya A.Ş.’nin aralık faturalarını [ERP](../urunler/erp.md#tezgah) üzerinden seçip dışa aktarımı başlatın. Teklif hazırlamaya dönebilir, daha sonra aynı işlemi açıp kaç faturanın tamamlandığını görebilirsiniz.
 
 <img src="gorseller/olay-faturalar.svg" width="760" alt="ERP’de 5.000 faturanın 3.750’si dışa aktarıldı. 1.250 fatura sırada, ilerleme yüzde 75.">
 

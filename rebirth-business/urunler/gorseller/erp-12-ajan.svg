@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="356" viewBox="0 0 840 356" font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="ttl dsc"><title id="ttl">Rebirth AI Asistan  /  Satış incelemesi</title><desc id="dsc">Asistan 15 adetlik fatura taslağı hazırlar. Risk uyarısını insan değerlendirir. Kesinleştirme için açık talimat gerekir.</desc>
+<rect x="0" y="0" width="840" height="356" rx="19" fill="#101925"/>
+<rect x="24" y="21" width="44" height="35" rx="10" fill="#194339"/>
+<text x="46" y="45" fill="#63e4c2" font-size="17" font-weight="700" text-anchor="middle">12</text>
+<text x="83" y="46" fill="#f3f6fc" font-size="22" font-weight="700" text-anchor="start">Rebirth AI Asistan  /  Satış incelemesi</text>
+<text x="812" y="44" fill="#b1bfd1" font-size="13" font-weight="700" text-anchor="end">REBIRTH ERP   /   ÖRNEK</text>
+<rect x="26" y="78" width="788" height="55" rx="10" fill="#2e2b48"/>
+<text x="44" y="112" fill="#c3aaff" font-size="17" font-weight="700" text-anchor="start">“S–100 siparişinin faturalanmamış sevklerini bul. Yalnızca taslak hazırla.”</text>
+<rect x="26" y="152" width="256" height="84" rx="10" fill="#1b2b3e"/>
+<text x="42" y="178" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">Kaynak satırlar</text>
+<text x="42" y="220" fill="#87bcff" font-size="21" font-weight="700" text-anchor="start">80 − 65 adet</text>
+<rect x="292" y="152" width="256" height="84" rx="10" fill="#1b2b3e"/>
+<text x="308" y="178" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">Taslak</text>
+<text x="308" y="220" fill="#63e4c2" font-size="21" font-weight="700" text-anchor="start">15 adet</text>
+<rect x="558" y="152" width="256" height="84" rx="10" fill="#1b2b3e"/>
+<text x="574" y="178" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">Kesinleştirme</text>
+<text x="574" y="220" fill="#ffcd82" font-size="21" font-weight="700" text-anchor="start">Talimat yok</text>
+<text x="27" y="275" fill="#b1bfd1" font-size="16" font-weight="400" text-anchor="start">Sınır   /   Ajan taslağı incelemeye sunar. Risk uyarısını insan teyit eder.</text>
+<rect x="26" y="301" width="788" height="1" rx="0.5" fill="#35475e"/>
+<rect x="28" y="323" width="8" height="8" rx="4.0" fill="#c3aaff"/>
+<text x="48" y="333" fill="#c3aaff" font-size="16" font-weight="700" text-anchor="start">Taslak hazır. Fatura kesinleşmedi ve müşteriye gönderilmedi.</text>
+</svg>

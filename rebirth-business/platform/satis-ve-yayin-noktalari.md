@@ -24,6 +24,6 @@ SMS veya e-posta [iletişim kanalıdır](../urunler/iletisim.md). Mağazaya gele
 
 M2 sandalyeyi pazaryerindeki A mağazasına atar, B mağazasını kapsam dışında bırakırsınız. [ERP](../urunler/erp.md) Ürün Kartı’nda **Yayına Hazırlık** ile yaptığınız seçim [Rebirth Orbit](../urunler/orbit.md) **Yayın Matrisi**’nde de görünür. İki ekran aynı ürün–nokta kaydını düzenler. Rebirth ERP’de yönetilen ürünlerde hazırlığı ERP, diğerlerinde Orbit aynı kurallarla hesaplar. Her ürün–nokta eşleşmesinin tek bir hazırlık sonucu vardır. Atama tek başına ürünü yayımlamaz.
 
-Noktaya özel başlığı, görseli, kategori eşlemesini ve satışa sunulan miktarı Orbit yönetir. ERP’de **Satış Noktası Performansı** satış belgesindeki noktayı esas alır. Bir satış noktasını tanımlamak için Orbit satın almanız gerekmez.
+Noktaya özel başlığı, görseli, kategori eşlemesini ve satışa sunulan miktarı Orbit yönetir. ERP’de [Satış Noktası Performansı](../urunler/erp.md#noktalar) satış belgesindeki noktayı esas alır. Bir satış noktasını tanımlamak için Orbit satın almanız gerekmez.
 
 [Entegrasyon Merkezi](../urunler/entegrasyon.md) · [Ürün haritası](../README.md)

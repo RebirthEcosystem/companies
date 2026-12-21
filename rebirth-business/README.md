@@ -185,7 +185,7 @@ Müşterinin [Sistem Yönetim Paneli (Node Admin)](platform/node-admin.md) kendi
 |---|---|
 | **[Rebirth Destek Masası](urunler/destek-masasi.md)** | Müşteri, bayi ve çalışan taleplerini tek kutuda toplar. Her şirketin erişim sınırlarını koruyarak görüşmeleri, ekip atamalarını, hizmet sürelerini ve çözümü takip eder. Ortak ekip her talebi kendi şirketi adına yanıtlar. Hizmet süresinin dolması tek başına yeni talep açmaz. |
 | **[CMS](urunler/cms.md)** | Kurumsal web sitelerinin sayfa, blog, form ve SEO yönetimidir. Ürünleri kendi kataloğundan ya da ERP'den sergiler. |
-| **[ERP](urunler/erp.md)** | Satıştan tahsilata ve satın almadan ödemeye kadar ticari hareketleri birbirine bağlar. Ürün, fiyat, stok, cari ve finans bilgisini diğer iş uygulamalarıyla paylaşır. [Mali yıl değiştiğinde](urunler/erp.md#aralıkta-kesilen-fatura-ocakta-gelen-ödeme) ticari geçmiş aynı veritabanında devam eder. |
+| **[Rebirth ERP](urunler/erp.md)** | Satıştan tahsilata, satın almadan ödemeye kadar ürün, stok, cari hesap, finans, muhasebe ve e-belgeleri birlikte yönetirsiniz. [Siparişin kalanını](urunler/erp.md#belge-akisi) ve [kârın nasıl oluştuğunu](urunler/erp.md#analiz) kaynak satırlarına kadar izlersiniz. [Mali yıl değiştiğinde](urunler/erp.md#aralıkta-kesilen-fatura-ocakta-gelen-ödeme) ticari geçmiş korunur. |
 | **[Meridian](urunler/meridian.md)** | İlişkili sayfalarda belgeleri, yazışmaları ve kararları bir araya getirir. Uzman ajanlarla seçenekleri değerlendirirsiniz. |
 | **[Rebirth Orbit](urunler/orbit.md)** | Mağaza, site, bayi portalı ve pazaryerlerinde ürün sunumunu, yayını, stok ve fiyat eşitlemesini, siparişleri, iadeleri ve mutabakatı tek merkezden yönetir. Rebirth ERP, harici ERP veya onaylı dosyayla çalışır. |
 | **[MRP / Üretim](urunler/mrp.md)** | Ürün ağacı, üretim planı ve iş emirleriyle üretimi yönetir. |
@@ -212,7 +212,7 @@ Müşterinin [Sistem Yönetim Paneli (Node Admin)](platform/node-admin.md) kendi
 - **AI Mail** — Gerçek posta hesaplarıyla denendi. AI Identity ve AI Contacts kendi geliştirme aşamalarında.
 - **Gelecek fikirleri** — Servis Yönetimi ertelendi. C2C Pazaryeri uzun vadeli fikir olarak tutuluyor.
 
-[Meridian PDF](urunler/meridian.pdf) · [Store PDF](urunler/store.pdf) · [ERP PDF](urunler/erp.pdf) · [Bildirim PDF](urunler/bildirim.pdf) · [İletişim PDF](urunler/iletisim.pdf) · [Otomasyon PDF](urunler/otomasyon.pdf) · [Destek Masası PDF](urunler/destek-masasi.pdf)
+[Meridian PDF](urunler/meridian.pdf) · [Store PDF](urunler/store.pdf) · [Bildirim PDF](urunler/bildirim.pdf) · [İletişim PDF](urunler/iletisim.pdf) · [Otomasyon PDF](urunler/otomasyon.pdf) · [Destek Masası PDF](urunler/destek-masasi.pdf)
 
 <details>
 <summary>Kaynaklar ve GitHub depoları</summary>

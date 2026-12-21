@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="356" viewBox="0 0 840 356" font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="ttl dsc"><title id="ttl">Neden 120 sandalyeden 80’i kullanılabilir?</title><desc id="dsc">120 elde, 35 siparişe rezerve, 5 taslak transferde. Kullanılabilir 80 ve beklenen 50 ile tahmini miktar 130.</desc>
+<rect x="0" y="0" width="840" height="356" rx="19" fill="#101925"/>
+<rect x="24" y="21" width="44" height="35" rx="10" fill="#194339"/>
+<text x="46" y="45" fill="#63e4c2" font-size="17" font-weight="700" text-anchor="middle">05</text>
+<text x="83" y="46" fill="#f3f6fc" font-size="22" font-weight="700" text-anchor="start">Neden 120 sandalyeden 80’i kullanılabilir?</text>
+<text x="812" y="44" fill="#b1bfd1" font-size="13" font-weight="700" text-anchor="end">REBIRTH ERP   /   ÖRNEK</text>
+<rect x="26" y="82" width="517" height="51" rx="6" fill="#63e4c2"/>
+<text x="284.5" y="115" fill="#101925" font-size="20" font-weight="700" text-anchor="middle">80</text>
+<rect x="547" y="82" width="230" height="51" rx="6" fill="#87bcff"/>
+<text x="662.0" y="115" fill="#101925" font-size="20" font-weight="700" text-anchor="middle">35</text>
+<rect x="781" y="82" width="33" height="51" rx="6" fill="#ffcd82"/>
+<text x="797.5" y="115" fill="#101925" font-size="20" font-weight="700" text-anchor="middle">5</text>
+<text x="26" y="164" fill="#63e4c2" font-size="17" font-weight="700" text-anchor="start">80 kullanılabilir</text>
+<text x="286" y="164" fill="#87bcff" font-size="17" font-weight="700" text-anchor="start">35 siparişe ayrılmış</text>
+<text x="565" y="164" fill="#ffcd82" font-size="17" font-weight="700" text-anchor="start">5 transfere ayrılmış</text>
+<rect x="26" y="199" width="256" height="82" rx="10" fill="#1b2b3e"/>
+<text x="42" y="225" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">Bugün</text>
+<text x="42" y="265" fill="#63e4c2" font-size="21" font-weight="700" text-anchor="start">120 − 35 − 5 = 80</text>
+<rect x="292" y="199" width="256" height="82" rx="10" fill="#1b2b3e"/>
+<text x="308" y="225" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">Beklenen mal kabulü</text>
+<text x="308" y="265" fill="#87bcff" font-size="21" font-weight="700" text-anchor="start">+50 adet</text>
+<rect x="558" y="199" width="256" height="82" rx="10" fill="#1b2b3e"/>
+<text x="574" y="225" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">Tahmini miktar</text>
+<text x="574" y="265" fill="#c3aaff" font-size="21" font-weight="700" text-anchor="start">80 + 50 = 130</text>
+<rect x="26" y="301" width="788" height="1" rx="0.5" fill="#35475e"/>
+<rect x="28" y="323" width="8" height="8" rx="4.0" fill="#63e4c2"/>
+<text x="48" y="333" fill="#63e4c2" font-size="16" font-weight="700" text-anchor="start">Beklenen 50 adet henüz depoya girmedi. Bugünkü kullanılabilir miktar 80.</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="356" viewBox="0 0 840 356" font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="ttl dsc"><title id="ttl">e-Dönüşüm  /  Fatura hangi aşamada?</title><desc id="dsc">Fatura gönderildi. Teslim bilgisi bekleniyor. Yanıt gelmeden ikinci bir gönderim başlatılmıyor.</desc>
+<rect x="0" y="0" width="840" height="356" rx="19" fill="#101925"/>
+<rect x="24" y="21" width="44" height="35" rx="10" fill="#194339"/>
+<text x="46" y="45" fill="#63e4c2" font-size="17" font-weight="700" text-anchor="middle">10</text>
+<text x="83" y="46" fill="#f3f6fc" font-size="22" font-weight="700" text-anchor="start">e-Dönüşüm  /  Fatura hangi aşamada?</text>
+<text x="812" y="44" fill="#b1bfd1" font-size="13" font-weight="700" text-anchor="end">REBIRTH ERP   /   ÖRNEK</text>
+<rect x="26" y="78" width="256" height="80" rx="10" fill="#1b2b3e"/>
+<text x="42" y="104" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">Belge</text>
+<text x="42" y="142" fill="#63e4c2" font-size="21" font-weight="700" text-anchor="start">Kesinleşti</text>
+<rect x="26" y="165" width="256" height="5" rx="2.5" fill="#63e4c2"/>
+<rect x="292" y="78" width="256" height="80" rx="10" fill="#1b2b3e"/>
+<text x="308" y="104" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">Gönderim</text>
+<text x="308" y="142" fill="#63e4c2" font-size="21" font-weight="700" text-anchor="start">İletildi</text>
+<rect x="292" y="165" width="256" height="5" rx="2.5" fill="#63e4c2"/>
+<rect x="558" y="78" width="256" height="80" rx="10" fill="#1b2b3e"/>
+<text x="574" y="104" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">Teslim bilgisi</text>
+<text x="574" y="142" fill="#ffcd82" font-size="21" font-weight="700" text-anchor="start">Bekleniyor</text>
+<rect x="558" y="165" width="256" height="5" rx="2.5" fill="#ffcd82"/>
+<rect x="26" y="198" width="788" height="79" rx="10" fill="#1b2b3e"/>
+<text x="44" y="228" fill="#b1bfd1" font-size="16" font-weight="400" text-anchor="start">Son kayıt   /   14.32</text>
+<text x="44" y="257" fill="#f3f6fc" font-size="18" font-weight="700" text-anchor="start">Sağlayıcıdan teslim teyidi gelmedi.</text>
+<rect x="585" y="221" width="202" height="32" rx="16" fill="#493828"/>
+<text x="686.0" y="243" fill="#ffcd82" font-size="15" font-weight="700" text-anchor="middle">Durumu sorgula</text>
+<rect x="26" y="301" width="788" height="1" rx="0.5" fill="#35475e"/>
+<rect x="28" y="323" width="8" height="8" rx="4.0" fill="#ffcd82"/>
+<text x="48" y="333" fill="#ffcd82" font-size="16" font-weight="700" text-anchor="start">Gönderim, teslim ve alıcının yanıtı ayrı aşamalardır.</text>
+</svg>

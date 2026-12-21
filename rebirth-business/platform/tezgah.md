@@ -26,7 +26,7 @@ Pencereyi küçültmek de belgeyi kaydetmez. Kaydedilmemiş değişiklikler kapa
 
 **Ctrl + K** ile komut aramasını açın. İşlemin adını, kısa kodunu veya aradığınız kaydı yazın. Örneğin **ck** ve **Enter** ile cari kartına ulaşabilirsiniz. **Alt + 1…9** ile alt şeritteki pencerelere geçebilirsiniz.
 
-Ürün kodunu biliyorsanız satıra doğrudan yazın. Bilmiyorsanız alanın yanındaki seçim rehberini açın, sütunları süzün ve ürünü seçin. Uzun belgelerde sabit başlıklar ve toplamlar görünür kalır. Satırın kısayol menüsünden ilişkili belgelere, dosyalara ve işlem geçmişine ulaşabilirsiniz.
+Ürün kodunu biliyorsanız satıra doğrudan yazın. Bilmiyorsanız alanın yanındaki düğmeyle veya [ERP teklifinde F2 ile seçim rehberini açın](../urunler/erp.md#tezgah), sütunları süzün ve ürünü seçin. Uzun belgelerde sabit başlıklar ve toplamlar görünür kalır. Satırın kısayol menüsünden ilişkili belgelere, dosyalara ve işlem geçmişine ulaşabilirsiniz.
 
 ## Dört bölüm, her iş alanında aynı düzen
 
