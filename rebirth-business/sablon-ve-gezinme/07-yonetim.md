@@ -1,4 +1,6 @@
-# Yönetim ailesi gezinmesi · Taslak 1
+# Yönetim ailesi gezinmesi · Taslak 2
+
+Taslak 2: ChatGPT'nin 21 Aralık değerlendirmesi işlendi (bölüm 12). Fiyatı görme yetkisi (§4.1) ve düğümler arası tahsis (§6.1) **Mustafa'nın onayını bekliyor**.
 
 21 Aralık 2026 · Tur 2. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.1'e ve [ortak ekranlara](06-ortak-ekranlar.md) dayanır; onlarda yazılan burada yinelenmez.
 
@@ -30,25 +32,26 @@ Engel nerede görünürse görünsün, bağlantı doğrudan çözecek ekrana ve 
 | Eksik olan | Yetkiliyse açılan | Yetkili değilse |
 |---|---|---|
 | Kurumun ürün ya da yetenek hakkı | Store'da ilgili ürün | "Satın alma yetkilisinden iste" |
-| Boş kullanıcı hakkı (kapasite) | Yönetim Merkezi › atamalar; hepsi doluysa Store | "Satın alma yetkilisinden iste" |
+| Kurumda hak var, **bu düğüme tahsis edilmemiş** (yalnız birden çok düğümü olan kurumda, T1) | Lisans Merkezi › Düğümler | "Müşteri yetkilisinden iste" |
+| Düğümde boş kullanıcı hakkı kalmamış | Yönetim Merkezi › atamalar; kurumda da boş yoksa Store | "Satın alma yetkilisinden iste" |
 | Kişiye uygulama atanmamış | Yönetim Merkezi'nde kişinin kartı | "Şirket yöneticisinden iste" |
 | İşlem izni | Erişim Gezgini, o kişi ve o işlem seçili | "Şirket yöneticisinden iste" |
 | Görev ayrılığı (kendi talebim) | — | Kimin onaylayacağı yazar; istenecek bir şey yoktur |
 | Bağlantı kesik ya da yetkisi bitmiş | Bağlantılarım'da o bağlantı | Bağlantının sorumlusu yazar |
 
-Birden çok eksik varsa hepsi birlikte listelenir (K). **Görev ayrılığı eksik yetki gibi gösterilmez.**
+Sıra yukarıdan aşağıdır: **kurumda boş hak varken Store önerilmez**, gereksiz alım olmaz. Birden çok eksik varsa hepsi birlikte listelenir (K). **Görev ayrılığı eksik yetki gibi gösterilmez.**
 
 ## 1. Kaynaklardaki çelişkiler
 
 | # | Çelişki | Bu belgede |
 |---|---|---|
 | Y1 | `store.md` "Yönetici **Kişiler ve Erişim** bölümünde…"; `yonetim.md` bölümün adını **Kullanıcılar ve Yetkiler** diye veriyor | **Kullanıcılar ve Yetkiler** |
-| Y2 | Store'daki **Uygulamalarım** kurumun edindikleri, Hub'daki **Uygulamalarım** (06 §7) kişinin kullanabildikleri. Aynı ad, iki anlam | Store'da **Kurumun uygulamaları**. Hub'daki ad kalır |
+| Y2 | Store'daki **Uygulamalarım** kurumun edindikleri, Hub'daki **Uygulamalarım** (06 §7) kişinin kullanabildikleri. Aynı ad, iki anlam | Store'da **Edindiklerimiz**: Store uygulamanın yanında eklenti, bağlantı, şablon ve hizmet de sunar. Üç ad, üç ihtiyaç: Hub › Uygulamalarım (benim kullandıklarım) · Store › Edindiklerimiz (kurumun aldıkları) · Yönetim › Uygulamalar (kim kullanıyor, etkin mi) |
 | Y3 | Haklar üç yerde görünüyor: Store › Lisanslarım, Yönetim › Lisanslar ve Abonelikler, Lisans Merkezi | Üçü de kalır (K: "Lisans Merkezi hakkın kaynağıdır…"), ama her biri **tek soruyu** yanıtlar ve ötekine bağlantı verir (bölüm 0) |
 | Y4 | `merkez-paneli.md` Lisans Merkezi'nde **İşlerim** diyor; `sozluk.md` **Lisans işleri** | **Lisans işleri** |
 | Y5 | `yonetim.md` metninde on, görselinde sekiz bölüm var (Lisanslar ve Yapılandırma görselde yok; "Ajanlar" kısaltılmış) | Metin esas: on bölüm, tam adlarıyla |
 | Y6 | Yeni satın alma talebini alan kişi `store.md` ve `uygulama-yasam-dongusu.md`'de "Çatı'daki ticari yetkili", `lisans-denetimi.md`'de "satın alma yetkilisi" | **Satın alma yetkilisi** (müşterinin kendi çalışanı). "Çatı" sözcüğü müşteri ekranında geçmez |
-| Y7 | Lisans Merkezi davetle ve zorunlu iki adımlı doğrulamayla açılıyor; ortak oturumla aynı oturum mu, yazılı değil | **B.** Belge iki duruma da uyar: bağlantı Lisans Merkezi'nin ilgili ekranına gider, gerekirse orada doğrulama istenir |
+| Y7 | Lisans Merkezi davetle ve zorunlu iki adımlı doğrulamayla açılıyor; ortak oturumla aynı oturum mu, yazılı değil | **Ortak kimlik, ayrı yetki** (öneri). Kişi Rebirth Hesabı ile girer, ikinci hesap açmaz. Üyelik davetle oluşur, iki adımlı doğrulama zorunlu kalır, hassas işlemde yeniden sorulur. Yönetim Merkezi'nde yönetici olmak Lisans Merkezi'nde yetki vermez. Ayrı adres kalabilir |
 
 ---
 
@@ -80,7 +83,7 @@ Birden çok eksik varsa hepsi birlikte listelenir (K). **Görev ayrılığı eks
 | Kim | İlk çalışanını davet eden işletme sahibi | Şube ya da şirket yöneticisi | BT yöneticisi, çok şirketli kurum, denetçi |
 | Gezinme | Genel bakış · Kullanıcılar ve Yetkiler · Uygulamalar · Bağlantılar · Güvenlik | + Organizasyon · Lisanslar ve Abonelikler · Yapay zekâ ve Ajanlar | + Yapılandırma · Denetim |
 | Genel bakış | Hedefler: **İlk çalışma arkadaşımı davet et · İki adımlı doğrulamayı aç** (T2a) | Bekleyenler | Şirket bazında bekleyenler |
-| Yetki verme | Hazır rol seçilir ("Satış", "Depo", "Muhasebe"); kapsam bütün şirket | Rol + şube | Rol, grup, kapsam, süre, görev ayrılığı |
+| Yetki verme | Hazır rol seçilir ("Satış", "Depo", "Muhasebe") ve **provada görünür**. Kapsam kendiliğinden "bütün şirket" olmaz: tek şube varsa o yazılır, birden çok şube varsa sorulur. Profil deneyimi belirler, güvenlik kapsamını değil | Rol + şube | Rol, grup, kapsam, süre, görev ayrılığı |
 
 Gizlenen bölüm aramada çıkar (T1); profil yetki değildir. Görev verilmiş yönetici yalnız yetkili olduğu bölümleri görür (Y).
 
@@ -94,7 +97,7 @@ On bölüm üç grupta durur; grup adları tıklanmaz.
 | Kişi ve yetki | **Organizasyon** | Şirket, işletme, şube, birim, depo, tesis, mali dönem | HR'da nakil; Yapılandırma | Yetkinin kapsamı buradan gelir | K |
 | Kişi ve yetki | **Kullanıcılar ve Yetkiler** | Davet, rol, kapsam, ayrılış | Kişi kartı; uyarıdaki bağlantı; komut | Merkezin asıl işi | K |
 | Kişi ve yetki | **Yapay zekâ ve Ajanlar** | Hangi ajan neyi okur, neyi önerir, nerede durur; hizmet kimlikleri | AI Asistan'daki "kimin adına" satırı | Ajan da yetkilidir; insanın yanında durur | K |
-| Uygulama ve hak | **Uygulamalar** | Şirkette hangisi etkin, kim kullanıyor; devre dışı bırakmak | Store › Kurumun uygulamaları | Kullanımı yönetmek; edinmek Store'da | K |
+| Uygulama ve hak | **Uygulamalar** | Şirkette hangisi etkin, kim kullanıyor; devre dışı bırakmak | Store › Edindiklerimiz | Kullanımı yönetmek; edinmek Store'da | K |
 | Uygulama ve hak | **Lisanslar ve Abonelikler** | Kaç boş hak var, kime atandı, ne zaman yenilenir | Kişi kartı; Store | Atama buradadır | K |
 | Uygulama ve hak | **Bağlantılar** | Şirketin bağlı hesapları | Komut; uygulamadaki kesik bağlantı uyarısı | Bağlantılarım'ı **şirket kapsamında** açar; ikinci liste değildir | K |
 | Kural ve kayıt | **Güvenlik** | Doğrulama koşulu, riskler, yönetici erişimini kurtarma | Genel bakıştaki uyarı | Şirketin kuralı; kişinin güvenliği Hesap'ta | K |
@@ -144,7 +147,7 @@ On bölüm üç grupta durur; grup adları tıklanmaz.
 
 `Genel bakış | Kullanıcılar | + | Ara`
 
-`+`: Kişi davet et · Vekâlet ver. Kişi kartında **Erişimi hemen durdur** vardır: acil iş masa başını bekletmez. Rol tasarımı, birim taşıma, politika ve denetim masaüstündedir.
+`+`: Kişi davet et · Vekâlet ver. Kişi kartında **Erişimi hemen durdur** vardır: güvenlik olayı masa başını beklemez. Ekran sırayla kişiyi ve şirketi, durdurulacak kapsamı (oturumlar, roller, belirteçler) gösterir, yöneticiden yeniden kimlik doğrulaması ister ve sonucu Denetim'e yazar. Bağlantısız cihazda kesintinin ne zaman gerçekleşeceği ayrıca yazar (K). Rol tasarımı, birim taşıma, politika ve denetim masaüstündedir.
 
 ---
 
@@ -154,20 +157,20 @@ On bölüm üç grupta durur; grup adları tıklanmaz.
 
 ### 4.1 Kim ne görür?
 
-| | Satın alma yetkilisi | Şirket yöneticisi | Öteki çalışan |
-|---|---|---|---|
-| Hub'da Store | Görünür | Görünür | Şirket politikası izin veriyorsa |
-| Ürün sayfası | Fiyat ve koşullarla | Fiyatsız | Fiyatsız |
-| Birincil eylem | **Satın al** | **Satın alma iste** · hak varsa **Kişiye ata** | **Erişim iste** |
+| | Satın alma yetkilisi | Ticari bilgileri görme yetkisi olan (ör. finans yöneticisi) | Şirket yöneticisi | Öteki çalışan |
+|---|---|---|---|---|
+| Hub'da Store | Görünür | Görünür | Görünür | Şirket politikası izin veriyorsa |
+| Ürün sayfası | Fiyat ve koşullarla | **Fiyat ve koşullarla** | Fiyatsız | Fiyatsız |
+| Birincil eylem | **Satın al** | **Satın alma iste** | **Satın alma iste** · hak varsa **Kişiye ata** | **Erişim iste** |
 
-Fiyatın kime görüneceği kaynakta yazılı değil (**Ö**; kurallar Y'deki "ticari kapsamı görmeye yetkili kişi"). Talep iki yoldan birine gider: boş hak varsa şirket yöneticisine, yoksa satın alma yetkilisine (K).
+**Fiyatı görmek ile satın almak ayrı yetkilerdir** (Mustafa'nın onayını bekliyor). Kurum görme yetkisini istediği role verebilir; varsayılan kapalıdır. Yetkisi olmayan fiyatı aramada, raporda, bildirimde, talebin karar kartında ve AI Asistan yanıtında da görmez. Talep iki yoldan birine gider: boş hak varsa şirket yöneticisine, yoksa satın alma yetkilisine (K).
 
 ### 4.2 Sol gezinme
 
 | Öğe | İhtiyaç | Diğer yollar | Neden burada | Kaynak |
 |---|---|---|---|---|
 | **Keşfet** | Uygulama, eklenti, bağlantı, paket ya da hizmet bulmak | Aramadaki Edinilebilir; lisans engeli | Başlangıç; türler sayfada süzgeçtir, menü satırı değildir (G4) | K |
-| **Kurumun uygulamaları** (Y2) | Edindiklerimizi görmek, kurulumu tamamlamak | Yönetim › Uygulamalar | "Zaten var mı?" sorusu satın almadan önce gelir | K |
+| **Edindiklerimiz** (Y2) | Edindiklerimizi görmek, kurulumu tamamlamak | Yönetim › Uygulamalar | "Zaten var mı?" sorusu satın almadan önce gelir | K |
 | **Lisanslarım** | Satın almadan önce boş hak var mı | Yönetim › Lisanslar ve Abonelikler | Gereksiz alımı önler. Salt okunur; atama Yönetim'de, dayanak Lisans Merkezi'nde | K |
 | **Aboneliklerim** | Yenileme tarihi, yenilemek, iptal | Yenileme bildirimi | Ticari dönem Store'un işidir | K |
 | **Talepler** | İstediğim ne oldu; bekleyen talepler | İşlerim (Beklediklerim, Onayımda) | Talebin geçmişi; karar kartı İşlerim'dekiyle aynıdır | K akış, Ö satır |
@@ -212,6 +215,8 @@ Fiyatın kime görüneceği kaynakta yazılı değil (**Ö**; kurallar Y'deki "t
 
 **Sağ tık:** Aç · Sına · Yetkiyi yenile. Kaldır yoktur. **Telefon:** Hesap'tan açılır; durum görmek ve yetki yenilemek vardır.
 
+**Kuran kişi ile sahip ayrıdır.** Şirket bağlantısı, onu kuran çalışan ayrılınca kaldırılmaz. Dış sağlayıcıdaki izin o kişinin hesabına dayanıyorsa kartta "Ece Kaya'nın hesabına bağlı" yazar ve ayrılışta **yeniden yetkilendirme** istenir. Ayrılış ekranı kişisel ve şirket bağlantılarını ayrı listeler.
+
 **Sınırlar:** Sağlayıcının teknik durumu ve hata ayrıntısı Entegrasyon Merkezi'ndedir (Tur 7). Parola kasası AI Identity'dir; bağlantıya kendiliğinden aktarılmaz (K).
 
 ---
@@ -220,7 +225,7 @@ Fiyatın kime görüneceği kaynakta yazılı değil (**Ö**; kurallar Y'deki "t
 
 **Soru:** Hakkımızın dayanağı ne, hangi dönemde geçerli, hangi düğüme ayrıldı? (K)
 
-Günlük ekran değildir; sözleşme, denetim ve düğüm değişikliğinde açılır. Kendi kurumundan başkasını, KontrolSoft'un ve iş ortağının ekranlarını göremez (K). **Salt okunurdur:** kaynak müşteri yetkilisi için "izler" diyor; düğümler arasında tahsisi kendisinin değiştirip değiştiremeyeceği yazılı değil (**B**).
+Günlük ekran değildir; sözleşme, denetim ve düğüm değişikliğinde açılır. Kendi kurumundan başkasını, KontrolSoft'un ve iş ortağının ekranlarını göremez (K). Kaynak müşteri yetkilisi için yalnız "izler" diyor; düğümler arası tahsis önerisi 6.1'dedir, onaylanmazsa ekran salt okunur kalır.
 
 | Öğe | İhtiyaç | Diğer yollar | Neden burada | Kaynak |
 |---|---|---|---|---|
@@ -231,6 +236,20 @@ Günlük ekran değildir; sözleşme, denetim ve düğüm değişikliğinde aç�
 | **Lisans işleri** (Y4) | İş ortağının açtığı talep ne durumda | Store › Talepler | İşlerim'le karışmaz | K |
 
 Birincil eylem **Ek hak iste**'dir ve Store'a ya da iş ortağına götürür (K). Birden çok görevi olan kişi hangi kurum ve rolle çalıştığını girişte seçer (K); üst çubukta rolü yazar. Telefonda okunur; alt çubuğu yoktur, bölümler tek sayfada açılır.
+
+### 6.1 Düğümler arasında tahsis (Mustafa'nın onayını bekliyor)
+
+Yalnız birden çok düğümü olan kurumda ve bu yetki kişiye **ayrıca** verilmişse görünür. Örnek: 40 hakkın 30'u A'da, 10'u B'de; 20 ve 20 yapılır. Toplam 40 kalır.
+
+| Adım | Ekranda |
+|---|---|
+| 1 · **Tahsisi değiştir** (Düğümler'de) | Düğümler yan yana: tahsis, kullanılan, taşınabilir. Toplam sabit yazar |
+| 2 · Etkiyi gör | Kullanılanın altına inilemez; sözleşme kısıtı varsa nedeni yazar |
+| 3 · Teyit et | Yeniden kimlik doğrulaması; hareket hak defterine yazılır |
+| 4 · **Önce kaynak düğüm azalır** | "A'nın yeni belgesi bekleniyor". Aynı hak iki yerde sayılmaz |
+| 5 · Sonra hedef düğüm artar | A doğrulanınca B'nin belgesi yayımlanır. Belgeleri lisans sistemi imzalar |
+
+Kaynak düğüm yeni belgeyi doğrulayamıyorsa (kapalı ağ, uzun kesinti) eylem **Tahsis iste**'ye döner. Müşteri hak üretemez, belge yayımlayamaz; ajan yalnız taslak hazırlar.
 
 ---
 
@@ -292,14 +311,17 @@ Hepsi **varsayım**.
 | 6 | Bağlantının yetkisini yenilemek | Bildirimden bağlantı kartı |
 | 7 | Ek kullanıcı hakkı almak | Atama ekranındaki "Store'da aç" |
 
-## 12. Değerlendirme için sorular
+## 12. Değerlendirme sonucu (ChatGPT, 21 Aralık)
 
-1. **Y2:** Store'da "Kurumun uygulamaları" adı doğru mu, yoksa "Edindiklerimiz" mi?
-2. **Bölüm 3.2:** On bölümü üç grupta tutmak yeterli mi? Lisanslar ve Abonelikler, Uygulamalar'ın sekmesi olabilir mi?
-3. **Bölüm 3.6:** Erişimi hemen durdur telefonda olmalı mı? Yanlışlıkla kullanma riski, acil ihtiyaca değer mi?
-4. **Bölüm 4.1:** Fiyat yalnız satın alma yetkilisine mi görünsün? (yeni ürün davranışı; Mustafa)
-5. **Bölüm 6:** Müşteri yetkilisi düğümler arasında tahsisi kendisi değiştirebilmeli mi? (yeni ürün davranışı; Mustafa)
-6. **Y7:** Lisans Merkezi ortak Rebirth oturumunu mu kullanmalı, ayrı mı kalmalı?
+| Konu | Sonuç |
+|---|---|
+| Y2 · Store'daki ad | **Edindiklerimiz** |
+| On bölüm, üç grup | Korunur. Lisanslar ve Abonelikler sekmeye inmez: kapasite yalnız uygulama değildir |
+| Telefonda Erişimi hemen durdur | Kalır; beş koşulla (§3.6) |
+| Fiyat görünürlüğü | Ayrı yetki. **Mustafa'nın onayı bekleniyor** |
+| Düğümler arası tahsis | Kontrollü izin (§6.1). Claude'un eki: önce kaynak azalır, sonra hedef artar. **Mustafa'nın onayı bekleniyor** |
+| Y7 · Lisans Merkezi oturumu | Ortak kimlik, ayrı yetki |
+| Eklenenler | Düğüme tahsis engeli (§0.1) · bağlantıyı kuran ile sahip ayrımı (§5) · hazır rolde kapsam (§3.1) |
 
 ## 13. Katalog sayfalarına sonra işlenecekler
 

@@ -15,9 +15,9 @@ Ekranı olan her Rebirth ürününün gezinmesini yazılı hâle getiriyoruz: ü
 | — | [04 · CRM](04-crm.md) | Taslak 2.1; kapanış ve erteleme kararları onaylı |
 | — | [05 · CMS](05-cms.md) | Taslak 2 |
 | 1 | [06 · Ortak ekranlar](06-ortak-ekranlar.md) | Taslak 2; ChatGPT değerlendirmesi işlendi. Açılış ekranı (§2.1) onay bekliyor |
-| 2 | [07 · Yönetim ailesi](07-yonetim.md): Yönetim Merkezi · Store · Bağlantılarım · Lisans Merkezi (müşteri yetkilisi) | **Taslak 1; değerlendirme bekleniyor** |
-| 3 | Orbit · POS · B2B · E-Ticaret · Lojistik · Pazarlama ve Sadakat | Sırada |
-| 4 | MRP · Servis Yönetimi · Destek Masası · C2C | |
+| 2 | [07 · Yönetim ailesi](07-yonetim.md): Yönetim Merkezi · Store · Bağlantılarım · Lisans Merkezi (müşteri yetkilisi) | Taslak 2; ChatGPT değerlendirmesi işlendi. İki karar onay bekliyor |
+| 3 | [08 · Ticari aile](08-ticari-aile.md): Orbit · POS · B2B · E-Ticaret · Lojistik · Pazarlama ve Sadakat | **Taslak 1; değerlendirme bekleniyor** |
+| 4 | MRP · Servis Yönetimi · Destek Masası · C2C | Sırada |
 | 5 | HR · WORK · LMS · Meridian | |
 | 6 | AI Mail · AI Contacts · AI Drive · AI Identity | Mevcut arayüzleri de incelenecek |
 | 7 | Otomasyon · Entegrasyon Merkezi · Veri Entegrasyon Stüdyosu · Çıktı Merkezi · İletişim Merkezi · Satış ve Yayın Noktaları · Sistem Sağlığı · Node Admin · Merkez Paneli · Login · Rebirth Status | |
@@ -29,13 +29,12 @@ Sıra Mustafa tarafından onaylandı (21 Aralık).
 
 **ChatGPT**
 
-1. [07 · Yönetim ailesi](07-yonetim.md): bölüm 0 (altı soru, altı sahip), bölüm 1 (çelişkiler), **bölüm 12** (altı soru).
-2. [06 · Ortak ekranlar](06-ortak-ekranlar.md): yalnız **§2.1** (açılış ekranı; Claude iki kural ekledi) ve **§15** (işlenen sonuçlar).
-3. [01 · Kurallar](01-ortak-gezinme-kurallari.md): yalnız **(1.1)** işaretli yerler.
+1. [08 · Ticari aile](08-ticari-aile.md): bölüm 1 (ortak zemin ve çelişkiler), altı ürün, **bölüm 11** (yedi soru).
+2. [07 · Yönetim ailesi](07-yonetim.md): yalnız **§6.1** (tahsis adımları; Claude önce kaynağın azalması sırasını ekledi) ve **§12** (işlenen sonuçlar).
 
 **Gemini (dış göz, ilk okuma)**
 
-1. Bu sayfa → [01 · Kurallar](01-ortak-gezinme-kurallari.md) → [06 · Ortak ekranlar](06-ortak-ekranlar.md) → [07 · Yönetim ailesi](07-yonetim.md). Ürün örneği için [04 · CRM](04-crm.md).
+1. Bu sayfa → [01 · Kurallar](01-ortak-gezinme-kurallari.md) → [06 · Ortak ekranlar](06-ortak-ekranlar.md) → [07 · Yönetim ailesi](07-yonetim.md) → [08 · Ticari aile](08-ticari-aile.md).
 2. Aranan: birbirini tutmayan yerler, ilk kez kullananın takılacağı adımlar, gereksiz karmaşıklık. Rebirth ürün işletmez, ürün sağlar; değerlendirme buna göre yapılır.
 
 Yanıtta belge ve bölüm numarası ver ("06 §9.1"). Metnin tamamını yeniden yazma; yalnız itirazını, gerekçesini ve önerini yaz. Klasöre kimin yazacağını Mustafa belirler.
@@ -59,9 +58,10 @@ Son okunan kaynak sürümleri: Companies `c954ae0`, Design Lab `dbb7025`. Kaynak
 
 ## Bekleyen kararlar
 
-1. **İlk açılış ekranı** (Mustafa; 06 §2.1). ChatGPT de destekliyor: tek uygulaması olan o uygulamada, birden çok uygulaması olan Home'da başlar; sayım kişiye göredir.
-1. **Store'da fiyatı kim görür?** (Mustafa; 07 §4.1). Öneri: yalnız satın alma yetkilisi.
-1. **Müşteri yetkilisi düğümler arasında hak taşıyabilir mi?** (Mustafa; 07 §6). Kaynak yalnız "izler" diyor.
+1. **İlk açılış ekranı** (Mustafa; 06 §2.1). Claude ve ChatGPT mutabık: tek uygulaması olan o uygulamada, birden çok uygulaması olan Home'da başlar.
+1. **Store'da fiyat** (Mustafa; 07 §4.1). Mutabık öneri: fiyatı görmek ile satın almak ayrı yetki; varsayılan kapalı.
+1. **Düğümler arasında hak tahsisi** (Mustafa; 07 §6.1). Mutabık öneri: ayrıca yetki verilmiş müşteri yetkilisi, toplamı artırmadan taşıyabilir.
+1. **"Bayi gözüyle gör"** ve **şoförün çevrimdışı çalışması** (Mustafa; 08 §4, §6.2). ChatGPT'nin görüşü bekleniyor.
 1. "Cari"nin İngilizce karşılığı.
 1. `G` sonrası kısayol harfleri (kullanıcı testi) ve Tezgâh'taki sınırı (06 S3).
 
@@ -70,5 +70,5 @@ Son okunan kaynak sürümleri: Companies `c954ae0`, Design Lab `dbb7025`. Kaynak
 - `crm.md`: "ERP’de teklif hazırla" → "Teklif hazırla". `#sonuc`: üç kapanış sonucu, iki başarı oranı, ertelenen fırsat.
 - Bekleyenler tanımı (06 S1): `sozluk.md`, `tezgah.md`, `islerim.md`, `deneyim.md`, README, `readme_for_agents.md`, `kisa-tanitim.md`.
 - `bildirim.md`: "İşlemler" sekmesi → "Onaylar".
-- Tur 2'nin notları: 07 §13.
+- Tur 2'nin notları: 07 §13. Tur 3'ün notları: 08 §12.
 - `ai-contacts.md`: kişisel söz İşlerim'de yalnız WORK görevine bağlıysa görünür.

@@ -228,7 +228,7 @@ Kaydetmeden önce şunlar gösterilir: etkilenen kayıtlar, mevcut ve yeni değe
 
 **P5 · Ürün başlangıcı.** Her ürünün bir başlangıç ekranı vardır ve ürün kimliği oraya götürür. Günlük ritmi olan ürünlerde bu bir **ürün günü ekranıdır** (CRM Bugün; bölüm İ). Home ayrıdır: ekosistemin kişisel başlangıcı, Hub'ın ilk satırı.
 
-**P5a · Açılış ekranı (1.1; Mustafa'nın onayını bekliyor).** Sıra: doğrudan hedef → kişinin tercihi → iki ya da daha çok uygulama: Home → bir uygulama: onun başlangıcı → uygulama yok, yönetim yetkisi var: Yönetim Merkezi → hiçbiri: davet ya da erişim isteği. Sayım kişinin kullanabildiği uygulamalardır. Yeni uygulama açılış ekranını kendiliğinden değiştirmez. Ayrıntı 06 §2.1.
+**P5a · Açılış ekranı (1.1; Mustafa'nın onayını bekliyor).** Sıra: doğrudan hedef → kişinin hâlâ erişebildiği tercihi → iki ya da daha çok uygulama: Home → bir uygulama: onun başlangıcı → uygulama yok, yönetim yetkisi var: Yönetim Merkezi → satın alma yetkisi var: Store → hiçbiri: davet ya da erişim isteği. Sayım kişinin kullanabildiği uygulamalardır. Yeni uygulama açılış ekranını kendiliğinden değiştirmez. Ayrıntı 06 §2.1.
 
 **P3 · Ürün menüsünün sonu sabittir.** Son iki öğe: **Ayarlar** (A2) ve, varsa, **Yardım ve kısayollar** hesap menüsüne bağlantı. (Ö)
 

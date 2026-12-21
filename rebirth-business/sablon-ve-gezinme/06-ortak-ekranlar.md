@@ -86,11 +86,12 @@ Oturum açılınca sırayla bakılır; ilk uyan geçerlidir.
 | Sıra | Durum | Açılan |
 |---|---|---|
 | 1 | Doğrudan bir hedefe geldim (kayıt bağlantısı, bildirim, uygulama adresi) ve yetkim var | O hedef (K `login.md`) |
-| 2 | Açılış tercihim var | Tercihim (Hesap › Tercihler) |
+| 2 | Açılış tercihim var **ve hâlâ erişebiliyorum** | Tercihim (Hesap › Tercihler). Erişim kalkmışsa alttaki sıraya geçilir |
 | 3 | Kullanabildiğim **iki ya da daha çok** uygulama var | Home |
 | 4 | Kullanabildiğim **bir** uygulama var | O uygulamanın başlangıcı |
 | 5 | Uygulamam yok, yönetim yetkim var (ör. BT yöneticisi) | Yönetim Merkezi |
-| 6 | Hiçbiri yok | Bekleyen davetim varsa o; yoksa "Erişim iste". Edinme seçeneği yalnız satın alma yetkilisine (Y) |
+| 6 | Uygulamam ve yönetim yetkim yok, satın alma yetkim var | Store |
+| 7 | Hiçbiri yok | Bekleyen davetim varsa o; yoksa "Erişim iste" |
 
 - **Sayılan:** oturum açan kişinin kullanmaya yetkili olduğu iş ve bireysel uygulamalar. **Sayılmayan:** Home, Hub, Store, ortak hizmetler, yönetim ekranları; kurumun edindiği ama kişiye atanmamış uygulamalar.
 - **Yeni uygulama açılış ekranını değiştirmez.** İlk açılışta bulunan sonuç kişinin tercihi olarak saklanır; ikinci uygulama gelince Home bir kez **önerilir**, kendiliğinden geçilmez (T3a ile aynı ilke).
