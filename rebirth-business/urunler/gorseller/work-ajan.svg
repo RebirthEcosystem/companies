@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="419" viewBox="0 0 880 419" role="img" font-family="DejaVu Sans, sans-serif"><title>Ajan karşılaştırdı. Kim kabul etti?</title>
+<rect x="0" y="0" width="880" height="419" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#d0afff" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#d0afff" text-anchor="start">İŞLEM ZİNCİRİ    /    NUMUNE</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Teslim kaydı</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Ajan karşılaştırdı. Kim kabul etti?</text>
+<path d="M58 147V350" fill="none" stroke="#3b404b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="58" cy="147" r="18" fill="#90c5ff" stroke="none" stroke-width="1"/>
+<text x="58" y="152" font-size="14" font-weight="700" fill="#191b21" text-anchor="middle">E</text>
+<text x="96" y="145" font-size="17" font-weight="700" fill="#90c5ff" text-anchor="start">Ece adına</text>
+<text x="96" y="173" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">İki test raporunu karşılaştır.</text>
+<circle cx="58" cy="248" r="18" fill="#d0afff" stroke="none" stroke-width="1"/>
+<text x="58" y="253" font-size="14" font-weight="700" fill="#191b21" text-anchor="middle">✦</text>
+<text x="96" y="246" font-size="17" font-weight="700" fill="#d0afff" text-anchor="start">Kalite ajanı</text>
+<text x="96" y="274" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Farkları işaretledi ve teslim etti.</text>
+<circle cx="58" cy="349" r="18" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<text x="58" y="354" font-size="14" font-weight="700" fill="#191b21" text-anchor="middle">M</text>
+<text x="96" y="347" font-size="17" font-weight="700" fill="#7fe3c3" text-anchor="start">Mert   /   Görevi açan</text>
+<text x="96" y="375" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Teslimi inceleyip kabul etti.</text>
+<rect x="514" y="113" width="337" height="263" fill="#252830" rx="10" stroke="none"/>
+<text x="535" y="148" font-size="16" font-weight="700" fill="#b8bfcc" text-anchor="start">Teslim kanıtı</text>
+<rect x="539" y="170" width="283" height="151" fill="#eef2eb" rx="6" stroke="none"/>
+<text x="557" y="202" font-size="17" font-weight="700" fill="#3c3021" text-anchor="start">Karşılaştırma   /   v2</text>
+<rect x="559" y="220" width="220" height="8" fill="#bbc5be" rx="3" stroke="none"/>
+<rect x="559" y="237" width="158" height="8" fill="#bbc5be" rx="3" stroke="none"/>
+<rect x="559" y="254" width="236" height="8" fill="#62b199" rx="3" stroke="none"/>
+<rect x="559" y="271" width="186" height="8" fill="#bbc5be" rx="3" stroke="none"/>
+<rect x="559" y="288" width="142" height="8" fill="#62b199" rx="3" stroke="none"/>
+<text x="535" y="355" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="start">Drive sürümünü aç   ↗</text>
+</svg>

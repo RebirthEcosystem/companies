@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="452" viewBox="0 0 880 452" role="img" font-family="DejaVu Sans, sans-serif"><title>Rapor geldi. Test görevi bitti mi?</title>
+<rect x="0" y="0" width="880" height="452" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">TESLİM KONTROLÜ    /    M2</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Kalite ekibi</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Rapor geldi. Test görevi bitti mi?</text>
+<path d="M88 150H763" fill="none" stroke="#3b404b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M88 150H430" fill="none" stroke="#7fe3c3" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="88" cy="150" r="12" fill="#191b21" stroke="#7fe3c3" stroke-width="4"/>
+<text x="88" y="194" font-size="17" font-weight="700" fill="#7fe3c3" text-anchor="middle">Açık</text>
+<text x="88" y="221" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="middle">Test başladı</text>
+<circle cx="430" cy="150" r="12" fill="#191b21" stroke="#ffd183" stroke-width="4"/>
+<text x="430" y="194" font-size="17" font-weight="700" fill="#ffd183" text-anchor="middle">Tamamlanmaya aday</text>
+<text x="430" y="221" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="middle">Drive’da rapor kabul edildi</text>
+<circle cx="763" cy="150" r="12" fill="#191b21" stroke="#b8bfcc" stroke-width="4"/>
+<text x="763" y="194" font-size="17" font-weight="700" fill="#b8bfcc" text-anchor="middle">Tamamlandı</text>
+<text x="763" y="221" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="middle">Teyit sonrası</text>
+<rect x="26" y="256" width="828" height="52" fill="#252830" rx="10" stroke="none"/>
+<text x="45" y="288" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="start">Teyit</text>
+<text x="254" y="288" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Görevi açan kişi teslimi kontrol eder.</text>
+<rect x="26" y="317" width="828" height="52" fill="#252830" rx="10" stroke="none"/>
+<text x="45" y="349" font-size="16" font-weight="700" fill="#d0afff" text-anchor="start">Bağımsız onay</text>
+<text x="254" y="349" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Politika gerektirirse başka bir yetkili karar verir.</text>
+<text x="31" y="417" font-size="16" font-weight="400" fill="#ffd183" text-anchor="start">İptal edilen taslak sipariş, “deneme siparişi verildi” koşulunu karşılamaz.</text>
+</svg>

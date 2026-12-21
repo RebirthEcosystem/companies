@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="456" viewBox="0 0 880 456" role="img" font-family="DejaVu Sans, sans-serif"><title>Teklif yenilendi. Görev hangi sürüme bağlı?</title>
+<rect x="0" y="0" width="880" height="456" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#ffd183" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#ffd183" text-anchor="start">ÖLÇÜ ONAYI    /    DENİZ OTELCİLİK</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Yetkili görünüm   ·   ERP</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Teklif yenilendi. Görev hangi sürüme bağlı?</text>
+<rect x="26" y="117" width="367" height="185" fill="#252830" rx="11" stroke="none"/>
+<text x="46" y="155" font-size="20" font-weight="700" fill="#90c5ff" text-anchor="start">T-826    /    Sürüm 2</text>
+<text x="46" y="192" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Görev açıldığında</text>
+<text x="46" y="235" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Miktar</text>
+<text x="370" y="235" font-size="17" font-weight="700" fill="#90c5ff" text-anchor="end">300 adet</text>
+<text x="46" y="271" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Birim fiyat</text>
+<text x="370" y="271" font-size="17" font-weight="700" fill="#90c5ff" text-anchor="end">8.000 TL</text>
+<rect x="487" y="117" width="367" height="185" fill="#252830" rx="11" stroke="none"/>
+<text x="507" y="155" font-size="20" font-weight="700" fill="#ffd183" text-anchor="start">T-826    /    Sürüm 3</text>
+<text x="507" y="192" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Şu anda</text>
+<text x="507" y="235" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Miktar</text>
+<text x="831" y="235" font-size="17" font-weight="700" fill="#ffd183" text-anchor="end">320 adet</text>
+<text x="507" y="271" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Birim fiyat</text>
+<text x="831" y="271" font-size="17" font-weight="700" fill="#ffd183" text-anchor="end">7.900 TL</text>
+<path d="M407 208H472l-7 -6m7 6l-7 6" fill="none" stroke="#ffd183" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M65 302v31h35" fill="none" stroke="#90c5ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="65" cy="302" r="6" fill="#90c5ff" stroke="none" stroke-width="1"/>
+<text x="115" y="340" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="start">İlk bağ korunuyor.</text>
+<rect x="522" y="318" width="158" height="30" fill="#382e24" rx="15" stroke="none"/>
+<text x="535" y="338" font-size="14" font-weight="700" fill="#ffd183" text-anchor="start">Dayanağı değişti</text>
+<rect x="25" y="372" width="829" height="59" fill="#323641" rx="10" stroke="none"/>
+<text x="45" y="408" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Teklifi görme yetkisi olmayan kişi</text>
+<text x="520" y="408" font-size="16" font-weight="700" fill="#ffd183" text-anchor="start">Dayanağı değişti</text>
+</svg>

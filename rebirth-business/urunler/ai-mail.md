@@ -48,7 +48,7 @@ Murat İnşaat “25 Aralık’ta 125.000 TL ödeyeceğiz” yazdı. **Karar Mas
 
 “Cuma” ifadesi belirsizse tarihi siz netleştirirsiniz. Ödeme takvimindeki tutar, iletideki beyana dayanır. Gerçek tahsilatı yetkili bir kayıtla veya sizin teyidinizle doğrularsınız. Yanıt vermek, takibi ertelemek ve işi tamamlamak ayrı işlemlerdir. Gerektiğinde işi yeniden açabilirsiniz.
 
-[İşlerim](../platform/islerim.md) üzerinden size atanan incelemeye döndüğünüzde aynı kaynak kayıt açılır. AI Mail’in kendi takipleri bağımsız çalışır.
+[İşlerim](../platform/islerim.md) üzerinden size atanan incelemeye döndüğünüzde aynı kaynak kayıt açılır. AI Mail’in kendi takipleri bağımsız çalışır. Ekibin üstleneceği bir sözü [WORK görevine](work.md#soz) bağlayabilirsiniz. Yazışma ve taahhüt AI Mail’de kalır. Görevi paylaşmak posta kutusuna erişim sağlamaz.
 
 ## Gelen e-postadan iş kaydına
 
@@ -81,7 +81,7 @@ Tanıdığınız tedarikçiden “Yeni IBAN’a ödeme yapın” iletisi gelse b
 
 [Kişi ve Kuruluş Hizmeti](../platform/kisi-ve-kurulus.md) üzerinden alıcının güncel görevini kontrol edersiniz. Eski bir yazışmayı yanıtladığınızda görev değişmişse alıcıyı yeniden seçebilirsiniz. İmzadaki yeni numara, teyit edilene kadar bir öneri olarak kalır.
 
-**İletişim hafızası** bir kişiyle yürüttüğünüz açık konuları, önceki taahhütleri ve ilgili belgeleri bir arada gösterir. [AI Contacts](ai-contacts.md) bağlıysa kişinin kurum ve ilişki bilgilerini de erişim kapsamınızda inceleyebilirsiniz. Aynı teklif sözü kişi kartında ve İşlerim’de tek göreve bağlanır.
+**İletişim hafızası** bir kişiyle yürüttüğünüz açık konuları, önceki taahhütleri ve ilgili belgeleri bir arada gösterir. [AI Contacts](ai-contacts.md) bağlıysa kişinin kurum ve ilişki bilgilerini de erişim kapsamınızda inceleyebilirsiniz. Teklif sözünü bir ekip görevine bağladıysanız kişi kartından ve İşlerim’den aynı göreve ulaşırsınız.
 
 Ahmet Demir’e KontrolSoft hesabından lisans yenilemesi için yazarken asistan bu müşteri ilişkisine ait yazışmaları ve hitap tercihini kullanır. Kişisel sohbetleriniz ve RIV7 adına yaptığınız alımlar taslağa girmez. Gönderen hesabı değiştirirseniz yeni kapsamda kaynaklar yeniden kontrol edilir ve önceki gönderim onayı geçersiz olur.
 

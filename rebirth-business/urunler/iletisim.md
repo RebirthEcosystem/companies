@@ -10,7 +10,7 @@ Rebirth İletişim Merkezi, tüm Rebirth uygulamalarının e-posta, SMS ve mobil
 
 ## Gönderimleriniz tek listede
 
-Müşteriniz faturanın ulaşıp ulaşmadığını soruyor. Belge numarasıyla gönderimi bulun. Aynı listeden [Destek Masası](destek-masasi.md) üzerinden gönderilen servis mesajını, [WORK](work.md) görev bildirimini ve ERP’de hazırlanıp [CRM fırsatından](crm.md#ilk-temas) gönderilen teklifin teslim durumunu izleyin.
+Müşteriniz faturanın ulaşıp ulaşmadığını soruyor. Belge numarasıyla gönderimi bulun. Aynı listeden [Destek Masası](destek-masasi.md) üzerinden gönderilen servis mesajını, [WORK](work.md) görev bildirimini ve ERP’de hazırlanıp [CRM fırsatından](crm.md#ilk-temas) gönderilen teklifin teslim durumunu izleyin. [WORK toplantı daveti](work.md#soz) katılımcıya ulaştığında teslim bilgisini burada görürsünüz. Bir görev bildiriminin okunması görevi tamamlamaz.
 
 **Sırada** olan ileti gönderilmeyi bekler. **Kabul edildi** durumunda sağlayıcı isteği almıştır. **Teslim edildi** durumunda ilgili kanal teslimi doğrulamıştır. **Başarısız** kaydını açtığınızda sorunun nedenini ve hangi adımda oluştuğunu görürsünüz. **Belirsiz** durumunda sağlayıcının işlemi tamamlayıp tamamlamadığı henüz bilinmez.
 

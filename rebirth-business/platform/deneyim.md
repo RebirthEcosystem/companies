@@ -34,7 +34,7 @@ Doğrudan ERP’deki teklifi açabilirsiniz. Home’a uğramak gerekmez. Hangi y
 | Nerede kalmıştım? | [Tezgâh](tezgah.md) üzerinde **açık ve yarım işler** arasından taslağınıza dönersiniz. Bir teklifin açık kalması size onay görevi vermez. |
 | Ne oldu? | [Bildirim Merkezi](../urunler/bildirim.md) isteğin geldiğini haber verir. Bildirimi okuduğunuzda onay hâlâ bekler. |
 
-[Otomasyon hizmeti](hizmetler.md) onay, inceleme ve devir görevlerini izler. [WORK](../urunler/work.md) ekip ve proje görevlerini yönetir. İşlerim iki kaynaktaki atamaları birlikte gösterir. Teklifin gönderim saati geldiğinde [teknik iş kuyruğu](olay-ve-isleme-altyapisi.md) arka plan işlemini yürütür.
+[Otomasyon hizmeti](hizmetler.md) onay, inceleme ve devir görevlerini izler. [WORK](../urunler/work.md) ekip ve proje görevlerini yönetir. İşlerim iki kaynaktaki atamaları birlikte gösterir. Home’daki özetten, Tezgâh’tan veya İşlerim’den aynı göreve dönersiniz. Proje görevinin [dayanağı değiştiğinde](../urunler/work.md#dayanak) WORK sizi uyarır. Bağlı kaydın ayrıntılarını yalnız yetkiniz varsa görürsünüz. Teklifin gönderim saati geldiğinde [teknik iş kuyruğu](olay-ve-isleme-altyapisi.md) arka plan işlemini yürütür.
 
 ## Toplu karar ekranı
 

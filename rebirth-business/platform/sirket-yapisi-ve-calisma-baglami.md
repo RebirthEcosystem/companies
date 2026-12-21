@@ -100,6 +100,7 @@ Bir kaydı görüntülerken veya rutin destek yanıtı verirken şirket farkı t
 | [ERP](../urunler/erp.md) | Şirket, gerektiğinde işletme, şube ve mali dönem |
 | [POS](../urunler/pos.md) | Tek şirkete bağlı mağaza kasası (terminal) ve vardiya. Başka bir şirketi alıcı olarak seçmek satıcı şirketi değiştirmez. |
 | [CMS](../urunler/cms.md) | Yönetilen site ve çalışma ortamı |
+| [WORK](../urunler/work.md#ekip) | Projenin sahibi olan şirket ve proje rolü. Ortak listeden başka bir şirketin görevini tamamlamak çalışma şirketinizi değiştirmez. Yeni proje çalışma şirketinizde başlar. |
 | [AI Mail](../urunler/ai-mail.md) | Kişisel posta kutusu için şirket üyeliği gerekmez. Kurumsal kutuda ilgili şirketin izinleri geçerlidir. |
 
 Bu ortak yetenek sistem çekirdeğinde yer alır ve ayrı lisans gerektirmez. CMS kullanmak için ayrıca ERP edisyonu satın almanız veya mali yıl seçmeniz gerekmez. [Store](../urunler/store.md) üzerinden uygulama hakkı edinmek de tek başına şirket verilerine erişim sağlamaz.

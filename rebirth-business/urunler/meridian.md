@@ -78,7 +78,7 @@ Son sözü siz söylersiniz. Meridian, seçtiğiniz yolu, dayanaklarını ve aç
 
 ## Kararı işe, sonucu hafızaya aktarın
 
-Onayladığınız kararı [WORK](work.md) planına aktarın. Her adıma bir sorumlu, tarih ve tamamlanma koşulu ekleyin. Kalite ekibi numuneyi test eder. Test olumlu sonuçlandığında satın alma ekibi 50 adetlik deneme siparişini başlatır. Satış ekibi 90 gün sonra sonuçları değerlendirir.
+Onayladığınız kararı [WORK](work.md) planına aktarın. Plan kararın o günkü sürümüne bağlanır. Kararı revize ettiğinizde ilk bağ korunur ve planda [“Dayanağı değişti”](work.md#plan) uyarısı görünür. Her adıma bir sorumlu, tarih ve tamamlanma koşulu ekleyin. Kalite ekibi numuneyi test eder. Test olumlu sonuçlandığında satın alma ekibinden yetkili kişi 50 adetlik deneme siparişini ERP’de açar. WORK siparişin durumunu izler. Satış ekibi 90 gün sonra sonuçları değerlendirir.
 
 <img src="gorseller/meridian-sonuc.svg" width="720" alt="Örnek denemede 50 sandalyeden 44’ü satıldı. İki iadenin hiçbiri menteşe arızasından kaynaklanmadı.">
 

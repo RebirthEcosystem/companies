@@ -2,7 +2,7 @@
 
 **Güne kendi seçtiğiniz işlerle başlayın.**
 
-20 Aralık 2026 · [Ortak çalışma deneyimi](../platform/deneyim.md)
+21 Aralık 2026 · [Ortak çalışma deneyimi](../platform/deneyim.md)
 
 Rebirth Home, uygulamalarınızı, bekleyen işlerinizi ve bildirimlerinizi bir araya getiren kişisel başlangıç sayfanızdır. Sabah ilk iş satışları kontrol ediyorsanız ERP’nin satış özetini, müşteri taleplerinden sorumluysanız Destek Masası’nın kritik taleplerini öne alın.
 
@@ -10,7 +10,7 @@ Rebirth Home, uygulamalarınızı, bekleyen işlerinizi ve bildirimlerinizi bir 
 
 ## Sizin için önemli olanı seçin
 
-Uygulamalarınızın sunduğu kartları widget kataloğundan seçin. Kartların yerini ve boyutunu değiştirin. Sık açtığınız uygulamaları elinizin altında tutun. İsterseniz [Drive](ai-drive.md) dosyalarınızı WORK görevlerinizin yanına, satın alma onaylarını da satışların altına yerleştirin.
+Uygulamalarınızın sunduğu kartları widget kataloğundan seçin. Kartların yerini ve boyutunu değiştirin. Sık açtığınız uygulamaları elinizin altında tutun. İsterseniz [Drive](ai-drive.md) dosyalarınızı WORK görevlerinizin yanına, satın alma onaylarını da satışların altına yerleştirin. **Bekleyen işlerim** kartında [WORK proje göreviniz](work.md#islerim) ve ERP onayınız birer kez görünür. Satırı seçtiğinizde ilgili uygulamadaki kayıt açılır.
 
 Bir satış yöneticisi için günün ilk sorusu “Hangi teklifler onayımı bekliyor?” olabilir. Depo sorumlusu içinse “Bugün hangi siparişler çıkacak?” Aynı şirkette iki kişi, kendi sorularına göre farklı başlangıç sayfaları kurar.
 

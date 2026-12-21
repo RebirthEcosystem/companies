@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="452" viewBox="0 0 880 452" role="img" font-family="DejaVu Sans, sans-serif"><title>Çizim gecikirse hangi iş bekler?</title>
+<rect x="0" y="0" width="880" height="452" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#ffd183" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#ffd183" text-anchor="start">DÖŞEMEALTI    /    SAHA PLANI</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">İnşaat A.Ş.</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Çizim gecikirse hangi iş bekler?</text>
+<text x="359" y="138" font-size="15" font-weight="700" fill="#b8bfcc" text-anchor="middle">Pzt</text>
+<path d="M305 152V362" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="467" y="138" font-size="15" font-weight="700" fill="#b8bfcc" text-anchor="middle">Sal</text>
+<path d="M413 152V362" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="575" y="138" font-size="15" font-weight="700" fill="#b8bfcc" text-anchor="middle">Çar</text>
+<path d="M521 152V362" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="683" y="138" font-size="15" font-weight="700" fill="#b8bfcc" text-anchor="middle">Per</text>
+<path d="M629 152V362" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="791" y="138" font-size="15" font-weight="700" fill="#b8bfcc" text-anchor="middle">Cum</text>
+<path d="M737 152V362" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="30" y="194" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Çizim teslimi</text>
+<rect x="306" y="165" width="204" height="43" fill="#90c5ff" rx="5" stroke="none"/>
+<text x="408.0" y="193" font-size="15" font-weight="700" fill="#191b21" text-anchor="middle">Mimar</text>
+<path d="M510 186h10v50h16" fill="none" stroke="#90c5ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="30" y="265" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Çizimi incele</text>
+<rect x="522" y="236" width="98" height="43" fill="#ffd183" rx="5" stroke="none"/>
+<text x="571.0" y="264" font-size="15" font-weight="700" fill="#191b21" text-anchor="middle">Bekliyor</text>
+<path d="M620 257h10v50h14" fill="none" stroke="#ffd183" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="30" y="336" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">İmalat öncesi bildirim</text>
+<rect x="630" y="307" width="206" height="43" fill="#b8bfcc" rx="5" stroke="none"/>
+<text x="733.0" y="335" font-size="15" font-weight="700" fill="#191b21" text-anchor="middle">İncelemeye bağlı</text>
+<path d="M26 368H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="28" y="415" font-size="17" font-weight="700" fill="#ffd183" text-anchor="start">Çizim teslim edilmedi. Sonraki iki adım bu göreve bağlı.</text>
+</svg>

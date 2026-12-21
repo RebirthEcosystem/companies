@@ -31,6 +31,6 @@ Kritik bir uyarı ancak sizden işlem isteniyorsa görevle ilişkilendirilir. Ha
 
 ## Görev nerede saklanır?
 
-[Otomasyon hizmeti](hizmetler.md) sistemin oluşturduğu onay, inceleme ve devir görevlerini, [WORK](../urunler/work.md) ekip ve proje görevlerini yönetir. İşlerim kaynak kaydın kimliğini kullanır, ikinci bir görev oluşturmaz. Bir karar verdiğinizde kaynak hizmet güncel yetkiyi ve işin hâlâ size atanmış olduğunu kontrol eder. Başka bir yetkili işlemi bitirdiyse mevcut sonucu görürsünüz.
+[Otomasyon hizmeti](hizmetler.md) sistemin oluşturduğu onay, inceleme ve devir görevlerini, [WORK](../urunler/work.md) ekip ve proje görevlerini yönetir. İşlerim kaynak kaydın kimliğini kullanır, ikinci bir görev oluşturmaz. Örneğin Ece, [menteşe testi](../urunler/work.md#islerim) ile ERP iskonto talebini yan yana görür. Testi buradan tamamladığında WORK’teki görev güncellenir. Bildirimi okumak işi tamamlamaz. Bir karar verdiğinizde kaynak hizmet güncel yetkiyi ve işin hâlâ size atanmış olduğunu kontrol eder. Başka bir yetkili işlemi bitirdiyse mevcut sonucu görürsünüz.
 
 Birden fazla şirketten gelen talepleri birlikte görebilir, [toplu karar](karar-ve-onay.md) için tek şirketin aynı türdeki kayıtlarını seçebilirsiniz. Bir işi açmak çalışma şirketinizi değiştirmez. Standart onayları izlemek için WORK, Meridian veya Rebirth Otomasyon satın almanız gerekmez.

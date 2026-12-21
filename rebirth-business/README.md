@@ -201,7 +201,7 @@ Müşterinin [Sistem Yönetim Paneli (Node Admin)](platform/node-admin.md) kendi
 | **[Rebirth B2C / E-Ticaret](urunler/e-ticaret.md)** | Kendi markanızla çevrimiçi mağaza açarsınız. Müşteri ürünü seçer, öder, teslimi ve iadeyi izler. Stok, rezervasyon ve sipariş ERP’de kalır. CMS ve Orbit isteğe bağlıdır. |
 | **[Lojistik](urunler/lojistik.md)** | ERP sevkiyatından teslimata ve iadeye kadar kolileri izler. Taşıyıcı tekliflerini karşılaştırır, seferleri yönetir ve taşıma maliyetiyle kapıda ödeme farklarını gösterir. |
 | **[Pazarlama ve Sadakat](urunler/pazarlama-sadakat.md)** | Kanal bazında ulaşılabilir kitleyi gösterir, iletişim kampanyasının getirdiği ek satışı ölçer ve şirkete ait sadakat puanlarını satıştan iadeye kadar izler. |
-| **[WORK](urunler/work.md)** | Ekiplerin iş, görev ve proje yönetimidir. |
+| **[Rebirth WORK](urunler/work.md)** | Toplantı, karar ve yazışmalardaki sözleri sorumlusu, tarihi ve tamamlanma koşulu olan görevlere dönüştürür. Dayanak değiştiğinde ekibi uyarır. Ortak Rebirth altyapısında çalışır. ERP’nin satış, satın alma veya üretim modüllerini gerektirmez. |
 | **[CRM](urunler/crm.md)** | İlk temastan kesinleşen siparişe kadar fırsatları ve her aşamanın kanıtını gösterir. Sistem tahminini, temsilcinin taahhüdünü ve müdürün düzeltmesini ayrı izler. |
 | **[HR](urunler/hr.md)** | Personel, izin, bordro hazırlığı ve özlük süreçlerini yönetir. |
 | **[LMS](urunler/lms.md)** | Çalışan ve müşteri eğitimlerinin hazırlanıp takip edildiği öğrenme yönetimidir. |

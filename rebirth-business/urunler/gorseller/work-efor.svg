@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="422" viewBox="0 0 880 422" role="img" font-family="DejaVu Sans, sans-serif"><title>Projeye kaç saat ayırdık?</title>
+<rect x="0" y="0" width="880" height="422" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">KURULUM PROJESİ    /    HİZMET</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Yazılım A.Ş.</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Projeye kaç saat ayırdık?</text>
+<text x="30" y="147" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Hazırlık</text>
+<rect x="154" y="127" width="130" height="25" fill="#90c5ff" rx="4" stroke="none"/>
+<text x="297" y="147" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="start">2 sa.</text>
+<text x="30" y="202" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Kurulum</text>
+<rect x="154" y="182" width="195" height="25" fill="#7fe3c3" rx="4" stroke="none"/>
+<text x="362" y="202" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="start">3 sa.</text>
+<text x="30" y="257" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Test</text>
+<rect x="154" y="237" width="65" height="25" fill="#d0afff" rx="4" stroke="none"/>
+<text x="232" y="257" font-size="16" font-weight="700" fill="#d0afff" text-anchor="start">1 sa.</text>
+<path d="M440 123h12v141h-12" fill="none" stroke="#b8bfcc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M452 194H503l-7 -6m7 6l-7 6" fill="none" stroke="#7fe3c3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="511" y="110" width="342" height="177" fill="#213932" rx="10" stroke="none"/>
+<text x="531" y="149" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="start">WORK   /   Onaylı efor</text>
+<text x="531" y="196" font-size="29" font-weight="700" fill="#fafbfd" text-anchor="start">6 saat</text>
+<text x="531" y="234" font-size="17" font-weight="700" fill="#7fe3c3" text-anchor="start">ERP sipariş satırına öner</text>
+<text x="531" y="263" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Teslim edilen hizmet</text>
+<path d="M26 322H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="26" y="351" width="48" height="30" fill="#382e24" rx="15" stroke="none"/>
+<text x="39" y="371" font-size="14" font-weight="700" fill="#ffd183" text-anchor="start">HR</text>
+<text x="104" y="372" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Puantaj ve mesai</text>
+<text x="343" y="372" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Görev eforundan puantaj oluşturulmaz.</text>
+</svg>

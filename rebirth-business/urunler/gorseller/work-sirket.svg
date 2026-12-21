@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="447" viewBox="0 0 880 447" role="img" font-family="DejaVu Sans, sans-serif"><title>Birlikte izleyin, ilgili şirket adına tamamlayın.</title>
+<rect x="0" y="0" width="880" height="447" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">ORTAK BT    /    PROJELER</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Çalışma şirketi  ·  Mobilya A.Ş.</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Birlikte izleyin, ilgili şirket adına tamamlayın.</text>
+<rect x="26" y="110" width="715" height="62" fill="#252830" rx="10" stroke="none"/>
+<rect x="40" y="126" width="124" height="30" fill="#191b21" rx="15" stroke="none"/>
+<text x="53" y="146" font-size="14" font-weight="700" fill="#7fe3c3" text-anchor="start">Mobilya A.Ş.</text>
+<text x="230" y="148" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Antalya   /   Depo ağı</text>
+<text x="713" y="147" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="end">Aç</text>
+<rect x="26" y="187" width="715" height="62" fill="#252830" rx="10" stroke="none"/>
+<rect x="40" y="203" width="112" height="30" fill="#191b21" rx="15" stroke="none"/>
+<text x="53" y="223" font-size="14" font-weight="700" fill="#ffd183" text-anchor="start">İnşaat A.Ş.</text>
+<text x="230" y="225" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Döşemealtı   /   Şantiye</text>
+<text x="713" y="224" font-size="15" font-weight="700" fill="#ffd183" text-anchor="end">Açık proje</text>
+<rect x="26" y="264" width="715" height="62" fill="#252830" rx="10" stroke="none"/>
+<rect x="40" y="280" width="118" height="30" fill="#191b21" rx="15" stroke="none"/>
+<text x="53" y="300" font-size="14" font-weight="700" fill="#90c5ff" text-anchor="start">Yazılım A.Ş.</text>
+<text x="230" y="302" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Döşemealtı   /   Kurulum</text>
+<text x="713" y="301" font-size="15" font-weight="700" fill="#90c5ff" text-anchor="end">Aç</text>
+<path d="M743 218h36v77h-36" fill="none" stroke="#d0afff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="743" cy="218" r="6" fill="#ffd183" stroke="none" stroke-width="1"/>
+<circle cx="743" cy="295" r="6" fill="#90c5ff" stroke="none" stroke-width="1"/>
+<text x="790" y="262" font-size="16" font-weight="700" fill="#d0afff" text-anchor="start">Bağlı</text>
+<rect x="25" y="354" width="829" height="65" fill="#382e24" rx="10" stroke="none"/>
+<text x="45" y="393" font-size="16" font-weight="700" fill="#ffd183" text-anchor="start">Görevi tamamla   /   İnşaat A.Ş.</text>
+<text x="826" y="393" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="end">Yeni proje   /   Mobilya A.Ş.</text>
+</svg>

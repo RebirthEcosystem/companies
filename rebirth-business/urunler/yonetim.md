@@ -33,6 +33,10 @@ Bir çalışanı organizasyona kaydetmek, ona uygulama erişimi vermekten ayrı 
 3. **Kapsamı belirleyin.** Grup ve rollerle hangi şubede, hangi kayıtlar üzerinde, hangi işlemlerin yapılabileceğini ve erişimin süresini belirleyin.
 4. **Sonucu kontrol edin.** Kişinin tüm atamaları birlikte değerlendirildiğinde hangi yetkileri kazanacağını inceleyin.
 
+### Proje kapsamlı roller
+
+[WORK’te](work.md#ekip) üyeliği ve rolünü ilgili şirket ve projeyle sınırlarsınız. Uygulama yöneticiliği gizli projeleri açmaz. Üye olmayan kişi projenin varlığını, adını veya görev sayısını göremez. [Dış katılımcı](work.md#saha) yalnız kuruluşu adına kendisine açılan görev, alan ve eklere ulaşır.
+
 ### Erişim Gezgini
 
 Deniz, Antalya şubesinde T-826 teklifini hazırlıyor. İskonto talep edebiliyor ama onaylayamıyor. **Bu bir yetki eksikliği mi, yoksa şirketin istediği görev ayrımı mı?**
@@ -58,6 +62,8 @@ Deniz şirketten ayrıldığında Mobilya A.Ş. erişimini kapatıp devredilecek
 <img src="gorseller/yonetim-devir.svg" width="720" alt="Ece Kaya’ya devredilen üç teklif ERP tarafından doğrulandı. Bir müşteri talebi için Destek Masası teyidi bekleniyor.">
 
 Kişisel hesap ve diğer şirketlerdeki üyelikler korunur. Şirketin doğrulanmış alan adında oluşturduğu yönetilen hesap ise şirketin denetiminde kalır.
+
+Deniz’in [WORK](work.md#ekip) kayıtlarında 12 açık görevi ve üç proje yöneticiliğini ayrı ayrı devredersiniz. Tamamladığı 40 görevde “Tamamlayan” alanında Deniz’in adı kalır.
 
 ### Bir çalışan ayrılınca otomasyonları ne olur?
 
