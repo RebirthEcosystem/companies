@@ -16,7 +16,7 @@ Arama yalnızca [görüntüleme kapsamınızdaki](sirket-yapisi-ve-calisma-bagla
 
 ## İlişkiler Gezgini
 
-Faturadaki **İlişkili kayıtlar** bölümünden hangi siparişin faturaya dönüştüğünü, teslim belgesinin nerede olduğunu ve hangi destek talebinin faturaya atıf yaptığını izleyin. Kalıcı referans kaynağına gider. [Drive](../urunler/ai-drive.md) dosyasını veya faturayı başka bir uygulamaya kopyalamanız gerekmez.
+Faturadaki **İlişkili kayıtlar** bölümünden hangi siparişin faturaya dönüştüğünü, teslim belgesinin nerede olduğunu ve hangi destek talebinin faturaya atıf yaptığını izleyin. Kalıcı referans kaynağına gider. [AI Drive](../urunler/ai-drive.md) dosyasını veya faturayı başka bir uygulamaya kopyalamanız gerekmez.
 
 <img src="gorseller/arama-iliski.svg" width="760" alt="Fatura F-184’e bağlı sipariş, teslim belgesi, tahsilat ve destek talebi. Her bağlantı kendi kaynağında açılıyor.">
 

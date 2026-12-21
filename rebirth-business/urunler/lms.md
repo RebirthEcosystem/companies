@@ -156,4 +156,4 @@ Yerel model yoksa asistan görünmez. Eğitimler devam eder.
 - **Lisans sona erdiğinde** yeni atama ve sınav denemesi yapılamaz. Açık taslaklar korunur. Okuma, dışa aktarma ve belge doğrulama sürer.
 - **Uygulamayı kaldırmadan önce** açık atamalar, geçerli belgeler, planlı oturumlar ve bağlı dosyalar gösterilir. Teknik yöneticiye kişisel sınav sonuçları açılmaz.
 
-[Ürün haritası](../README.md) · [HR](hr.md) · [Drive](ai-drive.md) · [İşlerim](../platform/islerim.md)
+[Ürün haritası](../README.md) · [HR](hr.md) · [AI Drive](ai-drive.md) · [İşlerim](../platform/islerim.md)

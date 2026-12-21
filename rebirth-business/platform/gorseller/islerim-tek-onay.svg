@@ -11,7 +11,7 @@
 <rect x="265" y="87" width="230" height="118" rx="10" fill="#28282d" stroke="none"/>
 <g transform="translate(367 104) scale(1.0833333333333333)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M13 5h8"/><path d="M13 12h8"/><path d="M13 19h8"/><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/></g>
 <text x="380" y="158" font-size="18" font-weight="700" fill="#8be0be" text-anchor="middle">İşlerim</text>
-<text x="380" y="184" font-size="15" font-weight="700" fill="#fafafa" text-anchor="middle">Bana atananlar</text>
+<text x="380" y="184" font-size="15" font-weight="700" fill="#fafafa" text-anchor="middle">Onayımda</text>
 <rect x="506" y="87" width="230" height="118" rx="10" fill="#28282d" stroke="none"/>
 <g transform="translate(608 104) scale(1.0833333333333333)" fill="none" stroke="#cfb1ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></g>
 <text x="621" y="158" font-size="18" font-weight="700" fill="#cfb1ff" text-anchor="middle">Tezgâh</text>

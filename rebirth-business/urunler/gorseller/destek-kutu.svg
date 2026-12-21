@@ -5,7 +5,7 @@
 <text x="732" y="38" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">Ortak ekip   /   Gelen kutusu</text>
 <path d="M24 62H736" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="28" y="101" font-size="16" font-weight="700" fill="#8be0be" text-anchor="start">Tümü</text>
-<text x="128" y="101" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Bana atananlar</text>
+<text x="128" y="101" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Bana atanan talepler</text>
 <text x="325" y="101" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Yanıt bekleyenler</text>
 <text x="543" y="101" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Takip ettiklerim</text>
 <path d="M26 119H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>

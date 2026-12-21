@@ -10,7 +10,7 @@ Rebirth Hub, [ortak çalışma ortamının](../platform/deneyim.md) uygulamalar 
 
 ## Teklifi kapatmadan ölçülere bakın
 
-Deniz Otelcilik için teklif hazırlarken müşteri M2 sandalyenin ölçülerini soruyor. Hub’dan [Drive](ai-drive.md) uygulamasını açın, ürün belgesini inceleyin ve [ERP](erp.md) teklifine geri dönün. Açık oturumda teklifiniz ve üzerinde çalıştığınız satır sizi bekler.
+Deniz Otelcilik için teklif hazırlarken müşteri M2 sandalyenin ölçülerini soruyor. Hub’dan [AI Drive](ai-drive.md) uygulamasını açın, ürün belgesini inceleyin ve [ERP](erp.md) teklifine geri dönün. Açık oturumda teklifiniz ve üzerinde çalıştığınız satır sizi bekler.
 
 [Rebirth Login](login.md) geçerli oturumunuzu uygulamalar arasında korur. Hub hangi uygulamaya geçeceğinizi seçmenizi sağlar. [Tezgâh](../platform/tezgah.md) açık pencerelerinizi ve çalışma düzeninizi korur. Teklifin taslak olarak kaydedilmesini ERP yönetir. Size atanan iskonto onayını [İşlerim](../platform/islerim.md) listesinde bulursunuz.
 

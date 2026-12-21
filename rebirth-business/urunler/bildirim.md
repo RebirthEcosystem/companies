@@ -40,7 +40,7 @@ Farklı şirketlerin bildirimlerini aynı listede görebilirsiniz. İki şirketi
 
 **SA-2026-00421** numaralı siparişin bildirimini okudunuz. Sipariş hâlâ onay bekliyor. ERP’de 50 sandalyenin hangi depoya geleceğini, miktarı ve diğer koşulları incelersiniz. Siparişin durumu ancak yetkili kişi ilgili işlemi yaptığında değişir.
 
-Aynı şekilde bir [Destek Masası](destek-masasi.md) bildirimini okumak talebi çözmez. Bir [Drive](ai-drive.md) paylaşımını açtığınızda ise dosyaya o anki erişim haklarınızla ulaşırsınız.
+Aynı şekilde bir [Destek Masası](destek-masasi.md) bildirimini okumak talebi çözmez. Bir [AI Drive](ai-drive.md) paylaşımını açtığınızda ise dosyaya o anki erişim haklarınızla ulaşırsınız.
 
 AI tarafından hazırlanan bildirim özetinde [kaynak izinleri](../platform/rebirth-ai.md#bir-yanıtı-kimler-görebilir) alıcıya göre kontrol edilir. Korunan içerik konu satırına veya önizlemeye taşınmaz.
 

@@ -22,7 +22,7 @@ Meridian’ın blok tabanlı editöründe metin, görsel, dosya, alıntı ve kon
 
 <img src="gorseller/meridian-iliskiler.svg" width="720" alt="Teklif, geçmiş iadeler, kırık menteşe fotoğrafı ve numune testi arasındaki ilişkiler">
 
-[Destek Masası](destek-masasi.md) kaydına bağlı bir fotoğraf, müşterinin neden iade yaptığını gösterir. Aynı fotoğrafı numune testine bağladığınızda kalite ekibi hangi parçayı inceleyeceğini görür. Fotoğrafın tek kopyası [Drive](ai-drive.md) üzerinden açılır.
+[Destek Masası](destek-masasi.md) kaydına bağlı bir fotoğraf, müşterinin neden iade yaptığını gösterir. Aynı fotoğrafı numune testine bağladığınızda kalite ekibi hangi parçayı inceleyeceğini görür. Fotoğrafın tek kopyası [AI Drive](ai-drive.md) üzerinden açılır.
 
 ### Kendi geçmişiniz, şirketleriniz ve ekibiniz
 
@@ -111,4 +111,4 @@ Kurumsal ortamda tuttuğunuz kişisel sayfalar size aittir. Ayrıldığınızda 
 
 ---
 
-[Rebirth Business](../README.md) · [ERP](erp.md) · [Drive](ai-drive.md) · [WORK](work.md)
+[Rebirth Business](../README.md) · [ERP](erp.md) · [AI Drive](ai-drive.md) · [WORK](work.md)

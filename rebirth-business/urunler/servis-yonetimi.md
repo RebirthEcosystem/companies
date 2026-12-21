@@ -136,7 +136,7 @@ Garanti talebini, işçilik geri ödemesini ve parça iadesini aynı iş emrinde
 
 Konum yalnız iş sırasında “Yola çıktım”, “Vardım” ve “Bitirdim” adımlarında alınır. Sürekli takip, mesai dışında konum kaydı veya konumdan performans puanı üretimi yoktur.
 
-Fotoğrafın amacı, kimlerin görebileceği ve saklama süresi şirket politikasında belirlenir. Müşteri onayı ve şirket izni olmadan fotoğraf dış modele gönderilmez. Saklama süresi sonunda fotoğraf [Drive](ai-drive.md) üzerinden imha edilir. İşlem Zinciri’nde olay kaydı kalır, fotoğrafın içeriği kalmaz.
+Fotoğrafın amacı, kimlerin görebileceği ve saklama süresi şirket politikasında belirlenir. Müşteri onayı ve şirket izni olmadan fotoğraf dış modele gönderilmez. Saklama süresi sonunda fotoğraf [AI Drive](ai-drive.md) üzerinden imha edilir. İşlem Zinciri’nde olay kaydı kalır, fotoğrafın içeriği kalmaz.
 
 Telefon kaybolursa yetkili güvenlik sorumlusu cihazdaki şirketleri, iş emri ve fotoğraf sayılarını, kayıtlı adresleri yetkisi kapsamında inceleyebilir. Erişimi kaldırılan telefon yeniden bağlandığında yeni veri alamaz. Bekleyen değişiklikler incelemeye düşer.
 

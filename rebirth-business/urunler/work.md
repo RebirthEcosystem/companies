@@ -88,9 +88,9 @@ Haftalık özette gecikmeler görev tarihlerinden ve bağımlılıklardan hesapl
 
 ## Kimin müsait olduğunu nasıl görürüm?
 
-<img src="gorseller/work-musait.svg" width="800" alt="Haftalık ekip yükü toplu gösteriliyor. Atama sırasında Selin’in perşembe günü müsait olmadığı görülüyor. İzin gerekçesi görünmüyor.">
+<img src="gorseller/work-musait.svg" width="800" alt="Haftalık ekip yükü toplu gösteriliyor. Atama sırasında Esra’nın perşembe günü müsait olmadığı görülüyor. İzin gerekçesi görünmüyor.">
 
-Selin’e perşembe günü görev vermek istediğinizde yalnızca o tarihte müsait olmadığını görürsünüz. [HR izin takvimi](hr.md#izin) WORK’e yalnız müsaitlik bilgisini iletir. İzin türü ve gerekçesi paylaşılmaz. HR kullanılmıyorsa Selin’in kendi beyanı esas alınır. Ekip yükü toplu gösterilir. Kişinin iş yükü ayrıntılarını yalnız kendisi ve yetkili yöneticisi görebilir.
+Esra’ya perşembe günü görev vermek istediğinizde yalnızca o tarihte müsait olmadığını görürsünüz. [HR izin takvimi](hr.md#izin) WORK’e yalnız müsaitlik bilgisini iletir. İzin türü ve gerekçesi paylaşılmaz. HR kullanılmıyorsa Esra’nın kendi beyanı esas alınır. Ekip yükü toplu gösterilir. Kişinin iş yükü ayrıntılarını yalnız kendisi ve yetkili yöneticisi görebilir.
 
 **Deniz ekipten ayrıldığında** [Yönetim Merkezi](yonetim.md) devredilecek 12 açık görevi ve üç proje yöneticiliğini ayrı gösterir. Tamamladığı 40 görevde işi kimin bitirdiği bilgisi korunur.
 

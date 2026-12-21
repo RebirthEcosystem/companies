@@ -38,7 +38,7 @@ Belge türüne ad verin, uygulamanın sunduğu veri kaynağını seçin ve alanl
 
 <img src="gorseller/cikti-profil.svg" width="720" alt="Kuzey Yazılım marka profili, şirketin standart formu, Deniz Otelcilik’e özel İmzalı teslim şablonu ve Antalya şubesinin baskı ayarları birlikte gösteriliyor.">
 
-Logo, renkler ve iletişim bilgilerini marka profilinde yönetin. Logoyu [Drive](ai-drive.md) üzerinden seçin. Şirketin standart formunu tüm müşterilerde kullanabilir, özel bir düzen isteyen müşteriye ayrı şablon atayabilirsiniz.
+Logo, renkler ve iletişim bilgilerini marka profilinde yönetin. Logoyu [AI Drive](ai-drive.md) üzerinden seçin. Şirketin standart formunu tüm müşterilerde kullanabilir, özel bir düzen isteyen müşteriye ayrı şablon atayabilirsiniz.
 
 Deniz Otelcilik için **İmzalı teslim** şablonu müşteri kartından, **Ofis 02, A4 ve iki kopya** ayarları Antalya şubesinin baskı profilinden gelir. Çıktı ekranında her seçimin kaynağını görebilirsiniz. Yetkiniz varsa yalnızca o baskı için yazıcıyı değiştirebilir veya kişisel varsayılanınızı belirleyebilirsiniz.
 
@@ -64,7 +64,7 @@ Elektronik belgelerin görünümünü aynı merkezde düzenleyin. Mevcut XSLT ş
 
 <img src="gorseller/cikti-akis.svg" width="720" alt="ERP teslimat verisini sağlar. Otomasyon onaydan sonra formun hazırlanmasını başlatır. Çıktı Merkezi formu üretir, Drive saklar, İletişim Merkezi müşteriye gönderir ve Bildirim Merkezi ekibe haber verir.">
 
-Teslimat onaylandığında [Otomasyon](otomasyon.md) formun üretilmesini başlatabilir. **Çıktı Merkezi belgeyi üretir, kalıcı dosyayı [Drive](ai-drive.md) saklar.** Çıktı geçmişi ilgili kayıt, şablon sürümü ve Drive’daki dosya referansını bir arada tutar. [İletişim Merkezi](iletisim.md) belgeyi yetkili kanaldan müşteriye gönderir. [Bildirim Merkezi](bildirim.md) ilgili çalışana haber verir.
+Teslimat onaylandığında [Otomasyon](otomasyon.md) formun üretilmesini başlatabilir. **Çıktı Merkezi belgeyi üretir, kalıcı dosyayı [AI Drive](ai-drive.md) saklar.** Çıktı geçmişi ilgili kayıt, şablon sürümü ve Drive’daki dosya referansını bir arada tutar. [İletişim Merkezi](iletisim.md) belgeyi yetkili kanaldan müşteriye gönderir. [Bildirim Merkezi](bildirim.md) ilgili çalışana haber verir.
 
 [Yerelleştirme](../platform/yerellestirme.md) şirketin ülke paketi ve alıcının belge dili için gerekli biçimleri sunar. Ortak tercihlerin kaynağını [Yapılandırma](../platform/yapilandirma.md) gösterir. Şablon ve baskı seçimini Çıktı Merkezi uygular.
 

@@ -65,9 +65,9 @@ Erişim Gezgini iki yönde çalışır. Kişiyi seçtiğinizde her iznin kaynağ
 
 ### Değişikliği uygulamadan önce etkisini görün
 
-Muhasebe birimini Finans altına taşıdığınızda Selin Aras, Finans’a bağlı bir rolden ödeme hazırlama yetkisi kazanacak. Prova, bu değişikliği kaydetmeden önce gösterir. Selin’in ödeme onaylama yetkisi değişmez.
+Muhasebe birimini Finans altına taşıdığınızda Nur Aras, Finans’a bağlı bir rolden ödeme hazırlama yetkisi kazanacak. Prova, bu değişikliği kaydetmeden önce gösterir. Selin’in ödeme onaylama yetkisi değişmez.
 
-<img src="gorseller/yonetim-prova.svg" width="720" alt="Muhasebe birimini taşımadan önce Selin’in kazanacağı ödeme hazırlama yetkisi ve kaynak rol gösteriliyor.">
+<img src="gorseller/yonetim-prova.svg" width="720" alt="Muhasebe birimini taşımadan önce Nur’un kazanacağı ödeme hazırlama yetkisi ve kaynak rol gösteriliyor.">
 
 Rol, grup veya birim değişikliğinde kazanılan ve kaybedilen izinleri karşılaştırırsınız. Geçici vekâletlerde kapsamı ve bitiş tarihini seçer, aynı kişide birleşmemesi gereken görevleri kontrol edersiniz.
 

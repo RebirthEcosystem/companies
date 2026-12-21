@@ -4,7 +4,7 @@
 
 Antalya mağazasında müşteri dört ceviz sandalye seçiyor. Masanın istediği modeli mağazada yok, dağıtım merkezinde var. Kasiyer aynı sepette sandalyeleri teslim ediyor, masa için sipariş açıp kaporayı alıyor. Müşteri kapıdan çıktığında hangi ürünü yanında götürdüğü, hangisini beklediği ve ne kadar ödediği belli.
 
-<img src="gorseller/pos-kasa.svg" width="800" alt="Antalya mağazasında Kasa 02. M2 ceviz satırında dört sandalye için 10.000 TL ara toplam görünüyor. Dokunmatik ürünler ve barkod alanı aynı ekranda.">
+<img src="gorseller/pos-kasa.svg" width="800" alt="Antalya mağazasında Kasa 02. M2 ceviz satırında dört sandalye için 40.000 TL ara toplam görünüyor. Dokunmatik ürünler ve barkod alanı aynı ekranda.">
 
 Rebirth POS, [Rebirth Ticari Çekirdek](erp.md) üzerinde çalışan mağaza uygulamasıdır. Kasiyer tek ekranda barkod okutur, sepeti düzenler, ödemeyi alır ve iadeyi özgün satışa bağlar. Mağaza müdürü vardiyaları, onay bekleyen işlemleri ve gün sonu farklarını aynı uygulamada izler.
 

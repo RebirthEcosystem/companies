@@ -78,4 +78,4 @@ Store üzerinden dağıtılan uygulamalar [Rebirth Platform SDK / API](../platfo
 
 ---
 
-[Rebirth Business](../README.md) · [ERP](erp.md) · [Drive](ai-drive.md) · [İletişim](iletisim.md)
+[Rebirth Business](../README.md) · [ERP](erp.md) · [AI Drive](ai-drive.md) · [İletişim](iletisim.md)
