@@ -174,4 +174,11 @@ Evet. Kapalı ağdaki kasa kendi düğümüne erişiyorsa yerel kayıtlarla iade
 
 Mali cihaz ve kart cihazı kendi iletişim kanallarını kullanır. Bu bağlantılar Rebirth düğümüne dış ağ erişimi açmaz.
 
+
+<a id="edinim"></a>
+
+**Nasıl edinilir?** Ayrı ürün hakkıyla edinilir ve gereken [Ticari Çekirdek](../platform/lisans-sistemi.md#edinim) yetenekleriyle gelir. Tam ERP değildir: fatura, muhasebe ve e-belge için ERP edisyonu ya da harici ERP bağlantısı gerekir.
+
+**Hak sona ererse.** POS hakkı sona erdiğinde yeni vardiya açılmaz. Açık vardiya kapatılır, gün sonu ve mutabakat yapılır; satış ve iade kayıtları okunabilir ve dışa aktarılabilir. Genel kural [Lisans Denetimi](../platform/lisans-denetimi.md)’ndedir.
+
 [Ürün haritası](../README.md) · [ERP](erp.md) · [E-Ticaret](e-ticaret.md) · [Pazarlama ve Sadakat](pazarlama-sadakat.md)

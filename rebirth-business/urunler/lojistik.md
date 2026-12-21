@@ -141,4 +141,11 @@ ERP’de tek taşıyıcıdan etiket ve takip numarası alabilirsiniz. [Store](st
 
 [Orbit](orbit.md) üzerinden gelen pazaryeri siparişleri ve [E-Ticaret](e-ticaret.md) siparişleri önce Rebirth Ticari Çekirdek’e kaydedilir. [B2B portalında](b2b.md#sevk) sipariş doğrudan ERP’de oluşur. Bayi, parçalı sevklerde her gönderinin koli hareketlerini portalda ayrı ayrı izler. Harici ERP’nizden gelen bilgiler de Entegrasyon Merkezi üzerinden bu kayıtlara bağlanır. Lojistik yeni cari veya adres kartı açmaz. Çıkış anında kaynak belgeden aldığı adresi korur. Bayi taşınsa bile önceki gönderinin adresi değişmez.
 
+
+<a id="edinim"></a>
+
+**Nasıl edinilir?** Ayrı ürün hakkıyla edinilir ve gereken [Ticari Çekirdek](../platform/lisans-sistemi.md#edinim) yetenekleriyle gelir. Tam ERP değildir: fatura, muhasebe ve e-belge için ERP edisyonu ya da harici ERP bağlantısı gerekir.
+
+**Hak sona ererse.** Lojistik hakkı sona erdiğinde yeni sefer ve taşıyıcı karşılaştırması açılmaz. Yoldaki gönderilerin takibi ve teslim kanıtı tamamlanır; ERP’deki tek taşıyıcılı sevk sürer. Genel kural [Lisans Denetimi](../platform/lisans-denetimi.md)’ndedir.
+
 [Ürün haritası](../README.md) · [Rebirth ERP](erp.md) · [Rebirth Orbit](orbit.md) · [Rebirth Destek Masası](destek-masasi.md)

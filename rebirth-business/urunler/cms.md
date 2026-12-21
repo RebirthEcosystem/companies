@@ -48,7 +48,7 @@ Bir ürün detay şablonu hazırlayın. Yayına aldığınız 180 modelin her bi
 
 | Çalışma biçiminiz | Ürün ve site ilişkisini nereden yönetirsiniz? |
 | --- | --- |
-| Tekil CMS paketi | CMS içinden ortak ürün kartına ad, açıklama, fotoğraf ve isteğe bağlı fiyat girer, siteyi seçersiniz. Ürün tanımlama hakkı fatura kesme hakkı vermez. |
+| Tekil CMS paketi | CMS içinden ortak ürün kartına ad, açıklama, fotoğraf ve isteğe bağlı fiyat girer, siteyi seçersiniz. Girdiğiniz fiyat Ticari Çekirdek’teki tek fiyat listesine yazılır ve onay eşiğinden geçer; siteye özel ikinci bir fiyat oluşmaz. Ürün tanımlama hakkı fatura kesme hakkı vermez. |
 | [Rebirth ERP](erp.md#noktalar) ekranından | Yayına Hazırlık’ta seçtiğiniz ürünlerin ortak bilgileri ERP’den gelir. Siteye özel tanıtımınızı korursunuz. |
 | [Rebirth Orbit](orbit.md) bağlı | Yayın Matrisi aynı ürün–nokta kaydını kullanır. Orbit’in kategori sırasını gösterebilir veya ana sayfa için ayrı bir seçki yapabilirsiniz. |
 
@@ -56,7 +56,7 @@ Bir ürün detay şablonu hazırlayın. Yayına aldığınız 180 modelin her bi
 
 **Atama, hazırlık ve yayın ayrı adımlardır.** Bir ürünün siteye atanması onu ziyaretçilere açmaz. Hazırlık tamamlandığında yayın, tanımladığınız politikaya göre başlar. Ana sayfaya sekiz ürün seçmek ürünlerin site atamasını veya Orbit’teki kategori sırasını değiştirmez.
 
-CMS ile fiyat gösterebilir ve teklif toplayabilirsiniz. Çevrimiçi satışa geçtiğinizde aynı siteye [E-Ticaret](e-ticaret.md) eklersiniz. Sayfa adresleri, içerik ve satış noktası kaydı korunur. M2 sayfasında “Teklif iste” yerine “Sepete ekle” gösterebilirsiniz. E-Ticaret sepeti ve ödemeyi yönetir, ERP’den rezervasyon ister. Sipariş, rezervasyon ve stok hareketleri ERP’de kalır.
+CMS ile fiyat gösterebilir ve teklif isteği toplayabilirsiniz. Teklif Ticari Çekirdek’te hazırlanır; tekil CMS paketiyle teklif hazırlanabilir, fatura kesilemez. Çevrimiçi satışa geçtiğinizde aynı siteye [E-Ticaret](e-ticaret.md) eklersiniz. Sayfa adresleri, içerik ve satış noktası kaydı korunur. M2 sayfasında “Teklif iste” yerine “Sepete ekle” gösterebilirsiniz. E-Ticaret sepeti ve ödemeyi yönetir, ERP’den rezervasyon ister. Sipariş, rezervasyon ve stok hareketleri ERP’de kalır.
 
 Tasarım paketi sepeti ve ödeme sayfalarını da kapsar. Tema zorunlu bilgileri veya güvenlik adımlarını kaldıramaz. Sözleşme sürümlerini CMS’te yönetirsiniz. [E-Ticaret](e-ticaret.md#fiyat) müşterinin onayladığı sürümü siparişe bağlar. CMS olmadan kurulan mağazada gereken site yönetimini E-Ticaret sağlar.
 
@@ -68,7 +68,7 @@ Türkçe açıklamayı yenilediğinizde İngilizce açıklama **Kaynak değişti
 
 <img src="gorseller/cms-diller.svg" width="920" alt="KG–100 için Türkçe açıklama güncel, İngilizce kaynağı değişmiş ve Arapça çeviri öneri durumunda. Önceki İngilizce yayın korunuyor.">
 
-Ürün adını, sayfa metnini, adresin son bölümünü, SEO açıklamasını ve görsel alternatif metnini alan bazında yönetirsiniz. ERP’den gelen çevirileri yeniden yazmazsınız. Her dil için hazırlık ve yayın zamanı ayrıdır. Türkçe, İngilizce ve sağdan sola okunan Arapça sayfalar aynı site içinde, dil yollarında veya ayrı alan adlarında sunulabilir.
+Ürün adını, sayfa metnini, adresin son bölümünü, SEO açıklamasını ve görsel alternatif metnini alan bazında yönetirsiniz. Ticari Çekirdek’ten gelen temel çevirileri yeniden yazmazsınız; site için yazdığınız metin üst katman olarak saklanır. Her dil için hazırlık ve yayın zamanı ayrıdır. Türkçe, İngilizce ve sağdan sola okunan Arapça sayfalar aynı site içinde, dil yollarında veya ayrı alan adlarında sunulabilir.
 
 <a id="formlar"></a>
 
@@ -90,7 +90,7 @@ Form bazında toplanacak alanları, bilgilendirme metnini, gerekli izinleri, sak
 
 ## Fotoğrafı yenilediğimde canlı site değişir mi?
 
-Fotoğrafın dördüncü sürümünü [Drive Hizmeti’ne](ai-drive.md#bağ) eklediğinizde güncel sürümü izleyen taslak yeni görseli gösterir. Kırpımı, odak noktasını ve alternatif metni kontrol edersiniz. Ziyaretçi, yeni yayın devreye girene kadar üçüncü sürümü görür.
+Fotoğrafın dördüncü sürümünü [Drive Hizmeti’ne](../platform/drive-hizmeti.md) eklediğinizde güncel sürümü izleyen taslak yeni görseli gösterir. Kırpımı, odak noktasını ve alternatif metni kontrol edersiniz. Ziyaretçi, yeni yayın devreye girene kadar üçüncü sürümü görür.
 
 <img src="gorseller/cms-yayin.svg" width="920" alt="Taslak sürüm 4’ü kullanırken canlı sitede sürüm 3 kalır. Zamanlanmış yayın etkinleşince sürüm 4 gösterilir. Önceki paket korunur.">
 
@@ -107,5 +107,12 @@ Mevcut sitenizin sayfalarını, yazılarını, görsellerini ve adreslerini [Ver
 <img src="gorseller/cms-gecis.svg" width="920" alt="Tasarım değişikliği provasında ürünler ve yazılar eşleşiyor. Güç hesaplayıcısı uyarlama bekliyor. Eski ürün adresi yeni adrese yönlendiriliyor.">
 
 Yıllar sonra tasarımınızı değiştirdiğinizde yeni şablonları mevcut kayıtlarınızla deneyin. Güç hesaplayıcısının yeni tasarımda karşılığı yoksa canlı site çalışmaya devam ederken bileşeni uyarlayabilirsiniz. Hazır olduğunuzda yeni tasarımı yayımlar, gerektiğinde önceki yayın paketine dönebilirsiniz.
+
+
+<a id="edinim"></a>
+
+**Nasıl edinilir?** Tekil paket olarak ya da ERP serisinin içinde edinilir; gereken Ticari Çekirdek yetenekleriyle gelir. [Edinim yolları](../platform/lisans-sistemi.md#edinim)
+
+**Hak sona ererse.** CMS hakkı sona erdiğinde site düzenlenemez ve yeni yayın yapılamaz. Yayındaki sitenin ne kadar açık kalacağı sözleşmede belirlenir. İçerik ve sayfalar okunabilir ve dışa aktarılabilir. Genel kural [Lisans Denetimi](../platform/lisans-denetimi.md)’ndedir.
 
 [Ürün haritası](../README.md) · [Rebirth Orbit](orbit.md) · [Rebirth AI Drive](ai-drive.md) · [Rebirth ERP](erp.md)

@@ -3,15 +3,17 @@
 **Kısa tanıtım · 21 Aralık 2026**  
 [Kurumsal kimlik](kurumsal-kimlik/README.md) · [Pazarlama](pazarlama/README.md) · [Fikirden brief’e](rehber.md) · [Şirketler](../README.md) · [Katalog çalışma rehberi](readme_for_agents.md) · [Sözlük](sozluk.md) · [Örnek veri](ornek-veri.md)
 
-Rebirth, bireylerin ve işletmelerin dijital yaşamlarını, iletişimlerini ve ticari faaliyetlerini ortak bir platformda buluşturan, yapay zekâyla birlikte çalışmak üzere tasarlanmış modüler bir yazılım ekosistemidir.
+Rebirth, bireylerin ve işletmelerin dijital yaşamlarını, iletişimlerini ve ticari faaliyetlerini ortak bir platformda buluşturan, yapay zekâyla birlikte çalışmak üzere tasarlanmış modüler bir yazılım ekosistemidir. Görmek işlem yetkisi vermez; ajan kendi önerisini onaylayamaz; her işlem tek bir şirket adına ve onu yapanın güncel yetkisiyle yürür.
 
 [![Rebirth ekosistemine kuş bakışı. Üstte temel uygulamalar ve iş uygulamaları, ortada ortak deneyim ve Rebirth AI, altta sistem çekirdeği ve Çatı.](platform/ekosistem.svg)](platform/ekosistem.svg)
 
-[Haritayı büyüt](platform/ekosistem.svg) · [Ürün haritası](#ürün-haritası) · [Çalışma modeli](#rebirth-nasıl-çalışır) · [Güncel durum](#aralık-2026-görünümü)
+[Haritayı büyüt](platform/ekosistem.svg) · [Ürün haritası](#ürün-haritası) · [Çalışma modeli](#rebirth-nasıl-çalışır)
 
 **Harita ürün vizyonunu gösterir.** Üstte kullanıcıların seçtiği uygulamalar, altta bunların paylaştığı hizmetler ve haklar var. [Rebirth Meridian](urunler/meridian.md) [Rebirth AI](platform/rebirth-ai.md) hizmetlerini kullanan Rebirth içindeki çalışma alanıdır. Kişisel ve kurumsal hafızanızı oluşturur, sayfalarınızı iş kayıtlarına bağlar ve ajanlarla birlikte karar alırsınız.
 
 Bir kişi [AI Mail](urunler/ai-mail.md) ve [AI Contacts](urunler/ai-contacts.md) ile başlayabilir. İş kurduğunda web sitesini [Rebirth CMS](urunler/cms.md) ile açar, satışlarını ERP’ye taşır ve bayi ağı büyüdüğünde B2B’yi ekler. Bir işletme doğrudan Destek Masası ile de başlayabilir. KontrolSoft Yazılım A.Ş. bu farklı giriş noktalarını aynı çalışma ortamında buluşturuyor.
+
+**Kişiselden kurumsala.** Şirketini kurduğunda kişi [kurulum adımlarında](platform/sirket-yapisi-ve-calisma-baglami.md#kurulus) hangi kişisel kayıtlarını kuruma taşıyacağını tek tek seçer. AI Contacts’taki kişiler açıkça kopyalanır, AI Drive dosyaları üç seçenekli devirle şirkete geçer, kişisel posta kutusu devre girmez. Seçilmeyenler kişisel alanda kalır.
 
 ## Ürün haritası
 
@@ -19,17 +21,17 @@ Bir kişi [AI Mail](urunler/ai-mail.md) ve [AI Contacts](urunler/ai-contacts.md)
 |---|---|---|
 | [Çatı](platform/cati.md) | Hizmetleri kim yönetir? | [Merkez Paneli](platform/merkez-paneli.md) · [KontrolSoft Lisans Sistemi](platform/lisans-sistemi.md) · [Rebirth Status](platform/status.md) |
 | [1 · Çekirdek](platform/cekirdek.md) | Kim, hangi kapsamda işlem yapabilir? | [Rebirth Hesabı](urunler/hesap.md) · [Login](urunler/login.md) · [Üyelik ve yetki](urunler/yonetim.md) · [Şirket Yapısı ve Çalışma Bağlamı](platform/sirket-yapisi-ve-calisma-baglami.md) · [Olay ve İşleme Altyapısı](platform/olay-ve-isleme-altyapisi.md) · [Gizli Anahtarlar](platform/gizli-anahtarlar.md) · [Sistem Sağlığı](platform/sistem-sagligi.md) |
-| [2 · Hizmetler](platform/hizmetler.md) | Uygulamalar neyi paylaşır? | [Kişi ve Kuruluş](platform/kisi-ve-kurulus.md) · [Bildirim](urunler/bildirim.md) · [İletişim](urunler/iletisim.md) · [Otomasyon](urunler/otomasyon.md) · [Rebirth Drive Hizmeti](platform/hizmetler.md#belge-nasıl-hazırlanır-ve-saklanır) · [Çıktı Merkezi](urunler/cikti.md) · [Entegrasyon](urunler/entegrasyon.md) · [Veri Entegrasyon Stüdyosu](urunler/veri-entegrasyon-studyosu.md) |
+| [2 · Hizmetler](platform/hizmetler.md) | Uygulamalar neyi paylaşır? | [Kişi ve Kuruluş](platform/kisi-ve-kurulus.md) · [Bildirim](urunler/bildirim.md) · [İletişim](urunler/iletisim.md) · [Otomasyon](urunler/otomasyon.md) · [Rebirth Drive Hizmeti](platform/drive-hizmeti.md) · [Çıktı Merkezi](urunler/cikti.md) · [Entegrasyon](urunler/entegrasyon.md) · [Veri Entegrasyon Stüdyosu](urunler/veri-entegrasyon-studyosu.md) |
 | [3 · Deneyim](platform/deneyim.md) | Nereye giderim, ne ekleyebilirim? | [Home](urunler/home.md) · [Hub](urunler/hub.md) · [Store](urunler/store.md) · [Tezgâh](platform/tezgah.md) · [Yönetim Merkezi](urunler/yonetim.md) · [Bağlantılarım](urunler/baglantilarim.md) · [İşlerim](platform/islerim.md) · [Karar ve onay](platform/karar-ve-onay.md) · [AI Asistan](platform/ai-asistan.md) · [Tasarım sistemi](platform/tasarim-sistemi.md) · [Uygulama yaşam döngüsü](platform/uygulama-yasam-dongusu.md) |
 | [SDK / API](platform/platform-sdk-api.md) | Uygulamalar nasıl bağlanır? | Katmanlar arası geliştirici altyapısı |
 | 4a · Temel uygulamalar | Günlük işlerimi nerede yürütürüm? | [Rebirth AI Identity](urunler/ai-identity.md) · [Rebirth AI Mail](urunler/ai-mail.md) · [Rebirth AI Contacts](urunler/ai-contacts.md) · [Rebirth AI Drive](urunler/ai-drive.md) |
-| 4b · İş uygulamaları | İşimi nerede yönetirim? | [ERP](urunler/erp.md) · [Destek Masası](urunler/destek-masasi.md) · [CMS](urunler/cms.md) · [Rebirth Orbit](urunler/orbit.md) · [Meridian](urunler/meridian.md) |
+| 4b · İş uygulamaları | İşimi nerede yönetirim? | [ERP](urunler/erp.md) · [Destek Masası](urunler/destek-masasi.md) · [CMS](urunler/cms.md) · [Rebirth Orbit](urunler/orbit.md) · [Meridian](urunler/meridian.md) · [WORK](urunler/work.md) · [CRM](urunler/crm.md) · [HR](urunler/hr.md) · [LMS](urunler/lms.md) · [MRP](urunler/mrp.md) · [POS](urunler/pos.md) · [B2B](urunler/b2b.md) · [E-Ticaret](urunler/e-ticaret.md) · [C2C Pazaryeri](urunler/c2c.md) · [Lojistik](urunler/lojistik.md) · [Servis Yönetimi](urunler/servis-yonetimi.md) · [Pazarlama ve Sadakat](urunler/pazarlama-sadakat.md) · [Rebirth Otomasyon](urunler/otomasyon.md) |
 
 **Hesap, kimlik ve lisans farklı soruları yanıtlar.** Rebirth Hesabı kişiyi tanımlar. Rebirth Login kimliği doğrular ve oturumu açar. AI Identity ile parolalarınızı ve dijital kimliklerinizi yönetirsiniz. Oturum açmak veya hesabınızı kurtarmak kişisel kasanızın kilidini açmaz. Çatı kurumun edindiği hakları, şirket içindeki roller ise kişinin hangi işlemleri yapabileceğini belirler.
 
 ## Bir müşterinin hikâyesi
 
-Bayi “Ödemeyi teslimattan sonra yapacağım” yazdı. [AI Mail](urunler/ai-mail.md) sözü, [ERP](urunler/erp.md) açık faturayı, [Drive](urunler/ai-drive.md) teslim belgesini tutar. [Meridian](urunler/meridian.md) görüşme öncesinde kaynakları bir araya getirir. Teslimat gerçekleştiğinde [Bildirim](urunler/bildirim.md) finans sorumlusuna hatırlatma gönderir. Ajan bir yanıt önerirse yetkili kişi alıcıyı, metni ve güncel bakiyeyi inceler. [İletişim](urunler/iletisim.md) onaylanan iletiyi şirketin yetkili hesabından gönderir. Ödeme bu sırada geldiyse [Otomasyon](urunler/otomasyon.md#onaydan-sonra-ödeme-gelirse) hatırlatmayı durdurur.
+Bayi “Ödemeyi teslimattan sonra yapacağım” yazdı. [AI Mail](urunler/ai-mail.md) sözü fark edip cari karta aday olarak önerir. [ERP](urunler/erp.md) sözün tek kaydını ve açık faturayı, [Drive Hizmeti](platform/drive-hizmeti.md) teslim belgesini tutar. [Meridian](urunler/meridian.md) görüşme öncesinde kaynakları bir araya getirir. Teslimat gerçekleştiğinde [Bildirim](urunler/bildirim.md) finans sorumlusuna hatırlatma gönderir. Ajan bir yanıt önerirse yetkili kişi alıcıyı, metni ve güncel bakiyeyi inceler. [İletişim](urunler/iletisim.md) onaylanan iletiyi şirketin yetkili hesabından gönderir. Ödeme bu sırada geldiyse [Otomasyon](urunler/otomasyon.md#onaydan-sonra-ödeme-gelirse) hatırlatmayı durdurur.
 
 ### İki katman birlikte nasıl çalışır?
 
@@ -131,7 +133,7 @@ Müşterinin [Sistem Yönetim Paneli (Node Admin)](platform/node-admin.md) kendi
 
 | Bileşen | Ne işe yarar? |
 |---|---|
-| **[Rebirth Drive Hizmeti](platform/hizmetler.md#belge-nasıl-hazırlanır-ve-saklanır)** | Dosyayı kayıtlara referansla bağlar, kullanıldığı sürümü ve erişimi korur. Uygulamalar temel dosya işlemleri için ayrıca AI Drive lisansı gerektirmez. |
+| **[Rebirth Drive Hizmeti](platform/drive-hizmeti.md)** | Dosyayı kayıtlara referansla bağlar, kullanıldığı sürümü ve erişimi korur. Uygulamalar temel dosya işlemleri için ayrıca AI Drive lisansı gerektirmez. |
 | **[Çıktı Merkezi](urunler/cikti.md)** | Tüm uygulamalarda belge, rapor ve etiket tasarımını, önizlemeyi, baskıyı ve PDF üretimini bir araya getirir. Kesinleşen belgenin özgün hâli korunur. Kalıcı dosya Drive’da saklanır. |
 | **Yönetim** | Şirket yapısını, üyelikleri ve erişim kurallarını uygulamalara sunar. Yöneticiler bu hizmetleri [Yönetim Merkezi](urunler/yonetim.md) üzerinden kullanır. |
 | **[Kişi ve Kuruluş Hizmeti](platform/kisi-ve-kurulus.md)** | Kişiyi, kuruluşu ve tarihli görevini uygulamalara bağlar. Temel muhatap kaydı için AI Contacts gerekmez. |
@@ -224,18 +226,10 @@ Müşterinin [Sistem Yönetim Paneli (Node Admin)](platform/node-admin.md) kendi
 
 </details>
 
-## Aralık 2026 görünümü
-
-Öncelik ERP, Destek Masası ve CMS sırasındadır. Meridian ERP ile paralel ilerler. Çatı ile ilk üç katman da bu çalışmaya eşlik eder.
-
-- **Çatı** — 19 Aralık’ta [canlı kurulum doğrulandı](https://github.com/RebirthEcosystem/rebirth-engineering/blob/main/knowledge/product-research/lisans-sistemi-canli-kurulum-2026-12-19.md). Bu kayıt gerçek müşteri kullanımını doğrulamıyor.
-- **ERP, Drive, Yönetim ve Çıktı** — Araştırma ve kullanıcı deneyimi prototipleri mevcut.
-- **AI Mail** — Gerçek posta hesaplarıyla denendi. AI Identity ve AI Contacts kendi geliştirme aşamalarında.
-
-[Meridian PDF · önceki sürüm](urunler/meridian.pdf) · [Bildirim PDF](urunler/bildirim.pdf) · [İletişim PDF](urunler/iletisim.pdf) · [Otomasyon PDF](urunler/otomasyon.pdf) · [Destek Masası PDF · önceki sürüm](urunler/destek-masasi.pdf)
-
 <details>
 <summary>Kaynaklar ve GitHub depoları</summary>
+
+[Arşiv](arsiv/README.md): kavram aşamasından kalan PDF ve görseller; güncel kaynak değildir.
 
 [Kısa tanıtım](https://github.com/RebirthEcosystem/rebirth-engineering/blob/main/knowledge/rebirth-kisa-tanitim.md) · [Ekosistem iskeleti](https://github.com/RebirthEcosystem/rebirth-engineering/blob/main/knowledge/architectural-decisions/rebirth-ekosistem-iskeleti-2026-12-16.md)
 

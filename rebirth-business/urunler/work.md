@@ -50,7 +50,7 @@ Projede görevleri ve kilometre taşlarını liste, pano, zaman çizelgesi veya 
 
 ## Rapor geldiğinde iş bitmiş sayılır mı?
 
-Tedarikçi raporu [Dosya Talep Odası’na](ai-drive.md) yükledi. Kalite ekibi raporu inceleyip kabul etti. Görevin koşulu karşılandı ve Mert’in önüne **Tamamlanmaya aday** olarak geldi.
+Tedarikçi raporu görevdeki dış yükleme isteğine yükledi. Dosya [Drive Hizmeti’nde](../platform/drive-hizmeti.md) taranıp göreve bağlandı; AI Drive kullanıyorsanız aynı isteği [Dosya Talep Odası’ndan](ai-drive.md#dosya-talep-odası) da izleyebilirsiniz. Kalite ekibi raporu inceleyip kabul etti. Görevin koşulu karşılandı ve Mert’in önüne **Tamamlanmaya aday** olarak geldi.
 
 <img src="gorseller/work-teslim.svg" width="800" alt="Raporun kabulü görevi tamamlanmaya aday yapıyor. Görevi açan kişinin teyidi ile şirketin isteyebileceği bağımsız onay ayrı gösteriliyor.">
 
@@ -58,7 +58,7 @@ Varsayılan olarak teslimi görevi açan kişi kabul eder. Şirket politikası i
 
 Bütçe artışı veya dış teslim kabulü gibi mali ya da hukuki sonuçları olan işlerde şirket ayrıca [bağımsız onay](../platform/karar-ve-onay.md#teyit) isteyebilir. Bu adımı Otomasyon hizmeti yürütür. Kişinin kendi işlemini teyit etmesi bağımsız onay yerine geçmez.
 
-Ekler ve teslim belgeleri Drive Hizmeti’nde kalır. Kabulün dayandığı rapor sürümünü sabitleyebilirsiniz. Bu işlem için ayrıca AI Drive lisansı gerekmez.
+Ekler ve teslim belgeleri [Drive Hizmeti’nde](../platform/drive-hizmeti.md) kalır. Kabulün dayandığı rapor sürümünü sabitleyebilirsiniz. Bu işlem için ayrıca AI Drive lisansı gerekmez.
 
 <a id="islerim"></a>
 
@@ -122,7 +122,7 @@ Mimar [kendi Rebirth Hesabı](hesap.md) ile kuruluşu adına girer. [Yönetim Me
 
 <img src="gorseller/work-efor.svg" width="800" alt="Hazırlık iki, kurulum üç, test bir saat sürdü. Altı saatlik onaylı efor ERP’ye hizmet teslimi olarak önerilebilir. HR puantajı ayrı tutulur.">
 
-Göreve süre girmek isteğe bağlıdır. Faturalanabilir işlerde WORK, onaylanmış eforu ERP satış siparişindeki hizmet satırına **teslim edilen hizmet** olarak önerir. Faturayı ERP düzenler. Bütçe, maliyet ve hakediş ERP’de proje bazında izlenir.
+Göreve süre girmek isteğe bağlıdır. Faturalanabilir işlerde WORK, onaylanmış eforu ERP satış siparişindeki hizmet satırına **teslim edilen hizmet** olarak önerir. Faturayı ERP düzenler. Bütçe, gelir ve maliyet ERP’deki [finansal proje boyutunda](erp.md#proje) izlenir; birden fazla WORK projesi aynı finansal projeye bağlanabilir, finansal karşılığı olmayan WORK projesi de açılabilir.
 
 Görev eforu mesai belgesi sayılmaz. [Puantaj, mesai, fazla çalışma onayı ve özlük kayıtları](hr.md#puantaj) HR’da kalır. Görev eforu puantaja aktarılmaz. WORK biyometrik giriş istemez, ekran veya klavye hareketi izlemez, kişilere verimlilik puanı vermez.
 

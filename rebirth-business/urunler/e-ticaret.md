@@ -148,6 +148,10 @@ Müşteri ödeme kuruluşunun güvenli sayfasına geçer. **Kart bilgisi Rebirth
 
 **Hesap silindiğinde** profil, adres defteri ve izinler kaldırılır. Saklanması gereken siparişler ve faturalar ilgili süre boyunca yalnız yetkili kişilere görünür.
 
+<a id="edinim"></a>
+
+**Nasıl edinilir?** Ayrı ürün hakkıyla edinilir ve gereken [Ticari Çekirdek](../platform/lisans-sistemi.md#edinim) yetenekleriyle gelir. Tam ERP değildir: fatura, muhasebe ve e-belge için ERP edisyonu ya da harici ERP bağlantısı gerekir.
+
 **E-Ticaret lisansı bittiğinde** site vitrine döner ve yeni sepet açılmaz. Açık siparişlerin sevki, iadesi ve geri ödemesi ERP’de sürer. Müşterinin sipariş ve iade sayfası haklarını kullanabileceği süre boyunca açık kalır. Uygulama kaldırılsa da sözleşme onayları ve sipariş kayıtları zorunlu saklama süresince korunur.
 
 [Ürün haritası](../README.md) · [CMS](cms.md) · [ERP](erp.md) · [Orbit](orbit.md) · [Lojistik](lojistik.md)

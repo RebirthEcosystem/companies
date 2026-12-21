@@ -140,4 +140,11 @@ Yöneticinin açıkça verdiği yetkiyle iki şirketin aynı müşteriye açtı�
 | Bayi tescili | B2B portalı | Portal yayımlanmaz | Yok |
 | Yapay zekâ | İzinli model | Yerel model varsa | Yerel model varsa |
 
+
+<a id="edinim"></a>
+
+**Nasıl edinilir?** Ayrı ürün hakkıyla edinilir ve gereken [Ticari Çekirdek](../platform/lisans-sistemi.md#edinim) yetenekleriyle gelir. Tam ERP değildir: fatura, muhasebe ve e-belge için ERP edisyonu ya da harici ERP bağlantısı gerekir.
+
+**Hak sona ererse.** CRM hakkı sona erdiğinde yeni fırsat açılmaz. Fırsatlar ve görüşmeler okunabilir ve dışa aktarılabilir; ERP’deki teklif ve siparişler etkilenmez. Genel kural [Lisans Denetimi](../platform/lisans-denetimi.md)’ndedir.
+
 [Ürün haritası](../README.md) · [Rebirth ERP](erp.md) · [Rebirth AI Mail](ai-mail.md) · [Rebirth Pazarlama ve Sadakat](pazarlama-sadakat.md)

@@ -12,7 +12,7 @@ Dubai’de çalışan Deniz, Türkiye’deki şirketi için bir teklif hazırlar
 
 Kişisel [tercihleriniz](yapilandirma.md) arayüz dilini, bölgesel gösterimi ve ekranda gördüğünüz saati belirler. Şirketin yasal saat dilimi ve ülke paketi kendi kayıtlarında tanımlanır. Dışarı gönderilen belgenin dili alıcıya ve belgeye göre seçilir.
 
-Türkçe ve İngilizce arayüzler aynı kayıtlarla çalışır. Sayı, para, tarih ve ölçü birimi gösterimleri seçtiğiniz bölgeye uyar. Birimi farklı biçimde göstermek stok miktarını değiştirmez. Ürünlerin farklı dillerdeki açıklamalarını [Rebirth Orbit](../urunler/orbit.md) üzerinden ayrıca düzenlersiniz.
+Türkçe ve İngilizce arayüzler aynı kayıtlarla çalışır. Sayı, para, tarih ve ölçü birimi gösterimleri seçtiğiniz bölgeye uyar. Birimi farklı biçimde göstermek stok miktarını değiştirmez. Ürünün ana alanları ve temel çevirisi Ticari Çekirdek’teki ürün kartındadır. [Rebirth CMS](../urunler/cms.md#diller) ve [Rebirth Orbit](../urunler/orbit.md) yalnız noktaya özel metni üst katman olarak ekler; temel çeviriyi yeniden yazmaz.
 
 Bir editör Türkçe arayüzle [Rebirth CMS’te İngilizce bir sayfa](../urunler/cms.md#diller) hazırlayabilir. Sayfanın dili, yazım yönü ve yayın durumu editörün arayüz dilinden bağımsızdır.
 
@@ -25,6 +25,8 @@ Bir editör Türkçe arayüzle [Rebirth CMS’te İngilizce bir sayfa](../urunle
 ## Ülke paketleri
 
 Aynı müşteri alanındaki iki şirket farklı ülke paketleri seçebilir. Paket, ülkeye özgü tanımları, belge biçimlerini, doğrulama kurallarını ve e-belge standartlarını geçerlilik tarihleriyle birlikte sunar. İlgili iş uygulaması o tarihteki kuralları kullanarak hesabı yapar. [Çıktı Merkezi](../urunler/cikti.md) uygun şablonu ve izin verilen belge dilini uygular.
+
+**Türkiye ülke paketi** şu elektronik belge ve defter türlerini kapsar: e-Fatura, e-Arşiv, e-İrsaliye ve e-Defter. Mali müşavire aktarım bu belge ve defterlerin dışa aktarımıyla yapılır. Mevzuat yorumu, şartnameler, eşikler, süreler ve kurum bağlantıları ülke paketinin kendi bilgi kaynaklarındadır; katalogda yazılmaz.
 
 Yeni bir paket sürümü geçmişte kesinleşmiş belgeleri değiştirmez. Bir arayüz dilinin bulunması o ülkedeki bütün mevzuat işlemlerinin desteklendiği anlamına gelmez.
 

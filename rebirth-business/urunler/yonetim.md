@@ -118,7 +118,7 @@ Başka bir kuruluşun çalışanı kendi [Rebirth Hesabı](hesap.md) ile, kurulu
 | Alan | Burada ne yaparsınız? |
 |---|---|
 | Uygulamalar | Şirkette etkin uygulamaları ve bunlara kimlerin eriştiğini incelersiniz. |
-| [Lisanslar ve Abonelikler](../platform/lisans-denetimi.md) | Kullanıcı kapasitesini, atamaları ve yenileme tarihlerini izlersiniz. Satın alma ve yenileme için Store’a geçersiniz. |
+| [Lisanslar ve Abonelikler](../platform/lisans-denetimi.md) | Kullanıcı kapasitesini, atamaları ve yenileme tarihlerini izlersiniz. Satın alma ve yenileme için Store’a geçersiniz. Lisans Merkezi hakkın kaynağıdır; Yönetim Merkezi düğümdeki tahsisi ve kişiye atamayı, Store edinme ve talepleri gösterir. |
 | Güvenlik | Şirketin doğrulama koşullarını, erişim risklerini ve yönetici erişimini kurtarma seçeneklerini kontrol edersiniz. |
 | [Yapay zekâ ve Ajanlar](../platform/rebirth-ai.md) | Hangi ajanın hangi şirket verisini okuyabileceğini, ne önerebileceğini ve hangi işlemler için onay isteyeceğini belirlersiniz. |
 | Bağlantılar | [Bağlantılarım](baglantilarim.md) üzerinden şirket hesaplarını, kullanım izinlerini ve bir bağlantıyı kaldırmanın etkisini incelersiniz. |

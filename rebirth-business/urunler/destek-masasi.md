@@ -2,7 +2,7 @@
 
 **Talebi, görüşme geçmişini ve ilgili ticari kayıtları aynı ekranda görün.**
 
-21 Aralık 2026 · [Önceki tanıtım PDF](destek-masasi.pdf)
+21 Aralık 2026
 
 Rebirth Destek Masası, müşterilerinize, bayilerinize ve çalışanlarınıza verdiğiniz desteği tek merkezden yönetmenizi sağlar. Farklı kanallardan gelen mesajları bir arada görür, her talebi doğru ekibe atar ve ilk temastan çözümün doğrulanmasına kadar takip edersiniz.
 
@@ -134,6 +134,13 @@ Kısıtlı profilin genel kuralı [README](../README.md#veri-yeri)’dedir.
 ## Talebi açan kişi
 
 [Kişi ve Kuruluş Hizmeti](../platform/kisi-ve-kurulus.md) ile talebi açan kişiyi kuruluşuna bağlarsınız. Ortak bir telefon numarası müşteri kimliğini doğrulamaz. [AI Contacts](ai-contacts.md) kartından bir talebi açtığınızda Destek Masası ilgili şirketteki yetkinizi yeniden denetler.
+
+
+<a id="edinim"></a>
+
+**Nasıl edinilir?** Tekil paket olarak ya da ERP serisinin içinde edinilir; gereken Ticari Çekirdek yetenekleriyle ve kendi hizmet faturasıyla gelir. [Edinim yolları](../platform/lisans-sistemi.md#edinim)
+
+**Hak sona ererse.** Destek Masası hakkı sona erdiğinde yeni talep alınmaz. Açık talepler ve geçmiş okunabilir ve dışa aktarılabilir. Genel kural [Lisans Denetimi](../platform/lisans-denetimi.md)’ndedir.
 
 ---
 

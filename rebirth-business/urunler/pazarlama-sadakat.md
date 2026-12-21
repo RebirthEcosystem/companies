@@ -133,4 +133,11 @@ Kasada mağaza içi kampanya bilgisini açar, puan kazandırır, kullandırır v
 | Kontrol grubu ve ölçüm | Var | Var | Var |
 | Yapay zekâ | İzinli model | Yerel model varsa | Yerel model varsa |
 
+
+<a id="edinim"></a>
+
+**Nasıl edinilir?** Ayrı ürün hakkıyla edinilir ve gereken [Ticari Çekirdek](../platform/lisans-sistemi.md#edinim) yetenekleriyle gelir. Tam ERP değildir: fatura, muhasebe ve e-belge için ERP edisyonu ya da harici ERP bağlantısı gerekir.
+
+**Hak sona ererse.** Pazarlama ve Sadakat hakkı sona erdiğinde yeni kampanya başlamaz. Müşterilerin kazandığı puanlar program koşullarına göre korunur; kayıtlar okunabilir ve dışa aktarılabilir. Genel kural [Lisans Denetimi](../platform/lisans-denetimi.md)’ndedir.
+
 [Ürün haritası](../README.md) · [ERP fiyat kuralları](erp.md#fiyat) · [İletişim Merkezi](iletisim.md) · [Rebirth Otomasyon](otomasyon.md)

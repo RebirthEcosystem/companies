@@ -16,7 +16,7 @@ Rebirth uygulamalarını ve üçüncü taraf uygulamalarını Store’da keşfed
 
 **Uygulamalarım** şirketinizin edindiği yazılımları gösterir. Kurulumu tamamlayabilir veya etkin bir uygulamayı açabilirsiniz.
 
-**Lisanslarım** sahip olduğunuz hakları ve kullanılabilir kapasiteyi gösterir. Ek kullanıcı almadan önce kaç boş hakkınız olduğunu buradan kontrol edin.
+**Lisanslarım** sahip olduğunuz hakları ve kullanılabilir kapasiteyi gösterir. Lisans Merkezi hakkın kaynağıdır; Yönetim Merkezi düğümdeki tahsisi ve kişiye atamayı, Store edinme ve talepleri gösterir. Ek kullanıcı almadan önce kaç boş hakkınız olduğunu buradan kontrol edin.
 
 **Aboneliklerim** bölümünde kullanım dönemlerini ve yaklaşan yenilemeleri takip eder, lisansınızı yenilersiniz.
 

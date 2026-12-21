@@ -2,7 +2,7 @@
 
 **Yapay zekâyla işine hâkim ol.**
 
-21 Aralık 2026 · [Önceki tanıtım PDF](meridian.pdf)
+21 Aralık 2026
 
 Rebirth Meridian, kişisel ve kurumsal hafızanızı oluşturduğunuz, bilgilerinizi ilişkilendirdiğiniz ve yapay zekâ ajanlarıyla birlikte çalıştığınız akıllı çalışma alanıdır. Kendi notlarınızı Rebirth’teki güncel iş kayıtlarıyla buluşturur, farklı görüşleri aynı masada tartışır ve aldığınız kararların sonuçlarını takip edersiniz.
 
@@ -96,6 +96,10 @@ Onayladığınız kararı [WORK](work.md) planına aktarın. Plan kararın o gü
 
 [AI Contacts](ai-contacts.md) kartındaki bir proje ilişkisini sayfanıza canlı referansla bağlayabilirsiniz. Her okuyucu kendi erişim kapsamındaki güncel bilgiyi görür. Örneğin RIV7 teslimat sayfasına Ahmet Demir’in tedarikçi ilişkisini bağlarsınız. Kişisel notlarınız ve KontrolSoft müşteri görüşmeleri bu bağlantıyla sayfaya veya özetine girmez.
 
+
+## Çalışan ayrılınca kişisel sayfalar
+
+Kurumsal ortamda tuttuğunuz kişisel sayfalar size aittir. Ayrıldığınızda bu sayfalardaki kurumsal kaynaklara verilen canlı referanslar kapanır; kurumsal içerik kişisel alanınıza kopyalanmaz. Kurumsal sayfalar ve kararlar şirkette kalır.
 
 ## Bağlantı profiline göre
 

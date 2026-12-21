@@ -104,4 +104,11 @@ Orbit müşterinin düğümünde veya müşterinin seçtiği yerleşimde çalı�
 | [Otomasyon](otomasyon.md) | İşletmenin tanımladığı özel iş akışlarını yürütür. |
 | [Rebirth AI](../platform/rebirth-ai.md) | Ticaret Kâhyası’nın kullandığı ortak yapay zekâ hizmetlerini sağlar. |
 
+
+<a id="edinim"></a>
+
+**Nasıl edinilir?** Ayrı ürün hakkıyla edinilir ve gereken [Ticari Çekirdek](../platform/lisans-sistemi.md#edinim) yetenekleriyle gelir. Tam ERP değildir: fatura, muhasebe ve e-belge için ERP edisyonu ya da harici ERP bağlantısı gerekir.
+
+**Hak sona ererse.** Orbit hakkı sona erdiğinde yeni yayın ve eşitleme başlamaz; noktalardaki temel tahsis Ticari Çekirdek’te sürer. Kayıtlar okunabilir ve dışa aktarılabilir. Genel kural [Lisans Denetimi](../platform/lisans-denetimi.md)’ndedir.
+
 [Ürün haritası](../README.md) · [Bağlantılarım](baglantilarim.md)

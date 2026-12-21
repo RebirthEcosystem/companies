@@ -2,7 +2,7 @@
 
 **E-posta, SMS ve mobil bildirimlerinizi gönderimden teslimata kadar izleyin.**
 
-21 Aralık 2026 · [Ürün tanıtımı PDF](iletisim.pdf)
+21 Aralık 2026
 
 Rebirth İletişim Merkezi, tüm Rebirth uygulamalarının e-posta, SMS ve mobil bildirimlerini seçtiğiniz sağlayıcılar üzerinden gönderir. Şirketinizin gönderen kimliklerini, şablonlarını ve kullanım kotalarını tek yerden yönetirsiniz. Hangi iletinin teslim edildiğini, hangisinin beklediğini ve nerede müdahale gerektiğini görürsünüz.
 

@@ -2,7 +2,7 @@
 
 **İş akışlarınızı kod yazmadan kurun.**
 
-21 Aralık 2026 · [Ürün tanıtımı PDF](otomasyon.pdf)
+21 Aralık 2026
 
 **Rebirth Otomasyon, kaynak ile hedef arasındaki işleyişi yönetir.** Akışı başlatan olayı veya zamanı seçer, hangi koşulda hangi uygulamanın ne yapacağını belirlersiniz. Görsel tasarımcıda uygulama işlemlerini, yapay zekâ ajanlarını ve insan onaylarını birbirine bağlar, her adımın sonucunu izlersiniz.
 

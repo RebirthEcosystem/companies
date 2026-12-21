@@ -129,3 +129,10 @@ Portal [Satış ve Yayın Noktaları](../platform/satis-ve-yayin-noktalari.md) i
 - **Destek ve eğitim.** Talep ve arızalar [Destek Masası](destek-masasi.md) üzerinden izlenir. Bayi kendisine açılan eğitime [LMS](lms.md) bağlantısıyla geçer. Eğitimi dijital teslimli bir hizmet olarak portalda satabilirsiniz. ERP siparişi kesinleşince [LMS](lms.md#akademi) erişimi açar. İadede erişim politikaya göre kapanabilir. Verilmiş belgenin iptali ayrı karardır.
 - **İletişim.** Sipariş onayı ve sevk bildirimi işlem iletisidir. Duyuru ve kampanyalar [Pazarlama ve Sadakat](pazarlama-sadakat.md) üzerinden izin ve ret kurallarına göre gönderilir.
 - **Bayinin satış fiyatı.** Portalda gösterilen tavsiye fiyatının bağlayıcı olmadığı açıkça belirtilir. Bayinin kendi satış fiyatı izlenmez ve hiçbir ticari koşul bu fiyata bağlanmaz.
+
+<a id="edinim"></a>
+
+**Nasıl edinilir?** Ayrı ürün hakkıyla edinilir ve gereken [Ticari Çekirdek](../platform/lisans-sistemi.md#edinim) yetenekleriyle gelir. Tam ERP değildir: fatura, muhasebe ve e-belge için ERP edisyonu ya da harici ERP bağlantısı gerekir.
+
+**Hak sona ererse.** B2B hakkı sona erdiğinde portal yeni sipariş almaz. Açık siparişlerin sevki, faturası ve tahsilatı ERP’de sürer; bayi geçmiş siparişlerini ve ekstresini sözleşmedeki süre boyunca görür. Genel kural [Lisans Denetimi](../platform/lisans-denetimi.md)’ndedir.
+

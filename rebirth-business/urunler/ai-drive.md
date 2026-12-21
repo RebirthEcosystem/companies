@@ -122,7 +122,7 @@ Klasörü bir ekiple, dosyayı seçtiğiniz kişilerle paylaşabilirsiniz. Taş�
 
 ### Dosyanın nerede tutulacağını siz seçin
 
-**Rebirth AI Drive** ekosistemin dosya uygulamasıdır. **[Rebirth Drive Hizmeti](../platform/hizmetler.md)** Katman 2’de dosya kimliğini, sürümleri, izinleri, işlemleri ve kullanım bağlarını yönetir. Diğer uygulamalar temel dosya seçimini AI Drive’ı ayrıca satın almadan kullanabilir.
+**Rebirth AI Drive** ekosistemin dosya uygulamasıdır. **[Rebirth Drive Hizmeti](../platform/drive-hizmeti.md)** Katman 2’de dosya kimliğini, sürümleri, izinleri, işlemleri ve kullanım bağlarını yönetir. Diğer uygulamalar temel dosya seçimini AI Drive’ı ayrıca satın almadan kullanabilir.
 
 <img src="gorseller/drive-depolama.svg" width="760" alt="AI Drive, ERP, CMS ve Destek Masası aynı Rebirth Drive Hizmetini kullanır. İçeriğin saklanacağı yer seçilebilir.">
 

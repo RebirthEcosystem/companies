@@ -60,7 +60,7 @@ Yönetici kendi ekibinin izin ve devam durumunu görebilir. [WORK’te görev at
 
 Kasiyer vardiyayı devrettikten sonra sayıma katılabilir. [POS](pos.md#vardiya) kasa oturumunu kapatır. Çalışanın çıkışı HR’da ayrıca kaydedilir. [MRP](mrp.md) iş emrine ayrılan işçiliği, [WORK](work.md#efor) projeye harcanan eforu izler. Bu süreler HR puantajına aktarılmaz.
 
-Çalışma düzenlerini ve vardiyaları HR’da tanımlarsınız. Giriş çıkışlar kart, PIN, QR veya yönetici onaylı elle girişle kaydedilir. [Entegrasyon Merkezi](entegrasyon.md) üzerinden bağlanan mevcut cihazdan yalnız kart kimliği ve zaman damgası alınır. Biyometrik veri alınmaz. Devam, fazla çalışma ve fazla çalışma onayı HR’da izlenir.
+Çalışma düzenlerini ve vardiyaları HR’da tanımlarsınız. MRP’den gelen fazla mesai talebini HR onaylar ve puantaja yazar. Giriş çıkışlar kart, PIN, QR veya yönetici onaylı elle girişle kaydedilir. [Entegrasyon Merkezi](entegrasyon.md) üzerinden bağlanan mevcut cihazdan yalnız kart kimliği ve zaman damgası alınır. Biyometrik veri alınmaz. Devam, fazla çalışma ve fazla çalışma onayı HR’da izlenir.
 
 <a id="bordro"></a>
 
@@ -82,7 +82,7 @@ HR ortak Rebirth altyapısında çalışır. ERP’nin ticari modülleri gerekme
 
 <img src="gorseller/hr-bolme.svg" width="800" alt="Yetki modelinde Genel, Ücret, Sağlık ve Hukuki bölmelerinin okuma izinleri ayrıdır. Saklama süresi belgenin türüne göre belirlenir.">
 
-HR gerekli belgeleri, eksikleri, kesinleşme tarihlerini ve saklama kurallarını izler. Dosyalar [Drive Hizmeti’nde](ai-drive.md#güven), şablonlar [Çıktı Merkezi’nde](cikti.md) tutulur. **Yetkiniz olmayan bölmenin adı, varlığı ve belge sayısı görünmez.**
+HR gerekli belgeleri, eksikleri, kesinleşme tarihlerini ve saklama kurallarını izler. Dosyalar [Drive Hizmeti’nde](../platform/drive-hizmeti.md), şablonlar [Çıktı Merkezi’nde](cikti.md) tutulur. **Yetkiniz olmayan bölmenin adı, varlığı ve belge sayısı görünmez.**
 
 Yönetim Merkezi’nde İK uzmanı, bordro hazırlayıcı, yönetici ve hassas veri yetkilisi için izinleri ayrı tanımlarsınız. Ekip, ERP, kullanıcı veya kitaplık yöneticiliği tek başına maaş ve sağlık kayıtlarını açmaz. Ücret ve sağlık için ayrıca yetki gerekir. Dönem değerlendirmesini insan yazar. Hedefler ve görüşme notları ücret bilgileri kadar sınırlı erişime sahiptir.
 
@@ -130,7 +130,7 @@ Deniz’in çıkış tarihini kesinleştirdiğinizde her ekip kendi kaydını ta
 |---|---|
 | Yönetim Merkezi | Erişimlerin kapatılması, açık işlerin ve yöneticiliklerin devri |
 | ERP | Zimmet iadesinin varlık kaydı, açık avans ve personel cari bakiyesi |
-| Drive | Kurumsal dosyaların devri |
+| Drive Hizmeti | Kurumsal dosyaların devri |
 | Otomasyon | Çalışanın sorumlu olduğu akışların devri |
 | HR | Çıkış bildirimi, kullanılmayan izin verisi ve çalışma belgesi |
 

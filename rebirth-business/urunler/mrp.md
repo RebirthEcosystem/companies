@@ -46,7 +46,7 @@ Salı sabahı Montaj 1 arızalandı. Planlamacı, İE-42 numaralı üretim iş e
 
 MRP her iş merkezinde vardiya takvimine göre gerçekten kullanılabilir süreyi dikkate alır. İş emrindeki işçilik süresi üretim ve maliyet hesabında kullanılır. Çalışanın [puantajı ve fazla çalışma onayı](hr.md#puantaj) HR’da ayrı tutulur. Arızalı veya güvenlik nedeniyle durdurulmuş makineyi kapasiteden çıkarır ve nedenini gösterir. Taslakta hangi siparişin kaydığını, hangi satın almanın öne çekilmesi gerektiğini ve hangi işler için ek süre gerektiğini incelersiniz.
 
-Planı ve ek mesai talebini vardiya amirine iletirsiniz. Mesai kararını insan verir. **Yetkili kişi yeni planı yayımlayana kadar atölyede son yayımlanan plan görünür.** Durdurulmuş makine bu sırada kapasiteye geri dönmez. Plan, mesai, sapma ve fire kararları ortak [Karar ve Onay](../platform/karar-ve-onay.md) ekranında izlenir.
+Planı ve ek mesai talebini vardiya amirine iletirsiniz. Mesai kararını insan verir. MRP fazla mesaiyi talep eder; [HR](hr.md#puantaj) onaylar ve puantaja yazar. **Yetkili kişi yeni planı yayımlayana kadar atölyede son yayımlanan plan görünür.** Durdurulmuş makine bu sırada kapasiteye geri dönmez. Plan, mesai, sapma ve fire kararları ortak [Karar ve Onay](../platform/karar-ve-onay.md) ekranında izlenir.
 
 MRP’de İE-41 bir **üretim iş emridir**. Bir müşterinin ürününe müdahale gerektiğinde [Servis Yönetimi](servis-yonetimi.md#emir) ayrı bir servis iş emri açar. SE-36 gibi servis kayıtları üretim planına iş emri olarak eklenmez.
 
@@ -70,7 +70,7 @@ Satış temsilcisi koltuğun ölçüsünü, kumaşını ve rengini sipariş sat�
 
 İE-31 başladığında kullanılan reçete ve çizim korunur. Yeni üretim iş emri İE-32 güncel sürümle açılır. Kalan üretimi yeni sürüme geçirmek isterseniz planlamacı bu kararı ayrıca verir. Karar denetim kaydında görünür.
 
-Teknik çizimleri ve montaj talimatlarını [Drive Hizmeti](ai-drive.md) üzerinden bağlarsınız. Kesinleşmiş iş emrini aylar sonra açtığınızda ustanın o gün kullandığı sürümü görürsünüz.
+Teknik çizimleri ve montaj talimatlarını [Drive Hizmeti](../platform/drive-hizmeti.md) üzerinden bağlarsınız. Kesinleşmiş iş emrini aylar sonra açtığınızda ustanın o gün kullandığı sürümü görürsünüz.
 
 ### Hesaplamadan önce hangi bilgiler eksik?
 
@@ -139,5 +139,12 @@ Tasarım A.Ş.’nin 20 ayağı diğer şirket adına rezerve edilemez veya tük
 | Yapay zekâ | İzinli model | Yerel model varsa | Yerel model varsa |
 
 Mevcut ERP’nizle çalışıyorsanız [Entegrasyon Merkezi](entegrasyon.md) dış verileri Rebirth modeline eşler. MRP planlama ve atölye işlemlerinde Rebirth Ticari Çekirdek’i kullanır.
+
+
+<a id="edinim"></a>
+
+**Nasıl edinilir?** Ayrı ürün hakkıyla edinilir ve gereken [Ticari Çekirdek](../platform/lisans-sistemi.md#edinim) yetenekleriyle gelir. Tam ERP değildir: fatura, muhasebe ve e-belge için ERP edisyonu ya da harici ERP bağlantısı gerekir.
+
+**Hak sona ererse.** MRP hakkı sona erdiğinde yeni üretim iş emri açılmaz. Başlamış iş emrinin atölye bildirimi ve üretim girişi tamamlanabilir; kayıtlar okunabilir ve dışa aktarılabilir. Genel kural [Lisans Denetimi](../platform/lisans-denetimi.md)’ndedir.
 
 [Ürün haritası](../README.md) · [ERP](erp.md) · [Lojistik](lojistik.md) · [Store](store.md)

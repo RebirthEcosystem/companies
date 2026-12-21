@@ -2,7 +2,7 @@
 
 **Tüm uygulamalarınızdan gelen bildirimler tek kutuda.**
 
-20 Aralık 2026 · [Ürün tanıtımı PDF](bildirim.pdf)
+20 Aralık 2026
 
 Rebirth Bildirim Merkezi, sizi ilgilendiren gelişmeleri tek yerde toplar. Bir olayın kimi ilgilendirdiğini, ne kadar acil olduğunu ve size hangi kanaldan ulaşacağını belirler. Uygulamalar arasında dolaşmadan bekleyen onaylarınızı, size atanan işleri, dosya paylaşımlarını ve hesap güvenliği uyarılarını takip edersiniz.
 
