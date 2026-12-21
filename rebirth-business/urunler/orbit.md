@@ -39,7 +39,7 @@ Satırlarda ürünler, sütunlarda tek tek satış ve yayın noktaları yer alı
 
 ## Satışa kaç adet açılsın?
 
-Fiziksel stok, rezervasyon ve stok hareketlerini yetkilendirdiğiniz ticari sistem yönetir. Orbit, kullanılabilir miktarın ne kadarını hangi noktada satışa sunacağınızı belirler. Sabit adet veya oran kullanabilir, güncel rezervasyon bilgisi sağlayan bir kaynakla ortak havuzdan çalışabilirsiniz.
+Orbit fiziksel stok, rezervasyon ve stok hareketlerini Rebirth ERP’nin ticari çekirdeğinden alır. Orbit, kullanılabilir miktarın ne kadarını hangi noktada satışa sunacağınızı belirler. Sabit adet veya oran kullanabilir, güncel rezervasyon bilgisi sağlayan bir kaynakla ortak havuzdan çalışabilirsiniz.
 
 <img src="gorseller/orbit-stok.svg" width="800" alt="100 sandalyenin 20’si mağazaya, 50’si pazaryeri A’ya, 15’i siteye ve 10’u bayilere ayrıldı. 5 adet yayın dışında.">
 
@@ -47,7 +47,7 @@ M2 için kategori eşlemesi tamamlandıktan sonra bu dağılımı uygularsınız
 
 ## Sipariş ve iadeler
 
-Siparişi hangi mağazanın aldığını, hangi ticari kayda aktarıldığını ve hangi satırların kargoya verildiğini tek ekranda izlersiniz. Aynı mağazadan aynı sipariş tekrar geldiğinde Orbit mevcut kaydı bulur. Sonucu belirsiz bir aktarımı tekrarlamadan önce hedefteki durumu kontrol eder.
+Mağazadan gelen sipariş önce Rebirth ERP’nin ticari çekirdeğinde ilgili şirket adına kaydedilir. Harici ERP kullanıyorsanız [Entegrasyon Merkezi](entegrasyon.md) siparişi yetkilendirdiğiniz bağlantı üzerinden o sisteme aktarır. Siparişin geldiği mağazayı, aktarım durumunu ve kargoya verilen satırları tek ekranda izlersiniz. Aynı mağazadan aynı sipariş tekrar geldiğinde Orbit mevcut kaydı bulur. Sonucu belirsiz bir aktarımı tekrarlamadan önce hedefteki durumu kontrol eder.
 
 Örneğin dört sandalyeden üçünü teslim ettiniz. Müşteri birini iade etti, henüz göndermediğiniz dördüncüyü iptal etti. Orbit iki işlemi ilgili sipariş satırlarıyla ilişkilendirir. Geri gelen ürünün stok kabulünü ve para iadesini kendi kaynaklarından ayrı ayrı izlersiniz.
 
@@ -71,11 +71,11 @@ Perakende fiyatı yetkiniz kapsamında görebildiğiniz bayi fiyatının altına
 
 Orbit, Rebirth ortamında ürün, fiyat ve stok bilgilerini ERP’nin ticari çekirdeğinden alır. [Entegrasyon Merkezi](entegrasyon.md) ve Veri Entegrasyon Stüdyosu dış verileri Rebirth modeline eşler. Hangi kaynağın hangi alanda esas alınacağını belirlersiniz. Örneğin fiyatı harici ERP belirliyorsa Orbit o fiyatı ezmez. Çelişen değerler incelemeye ayrılır.
 
-| Kaynak | Orbit’te çalışma |
+| Veri kaynağı | Bilgi Rebirth ERP’nin ticari çekirdeğine nasıl gelir? |
 |---|---|
-| Rebirth ERP | Ürün kartı ve ortak atamalarla çalışır, siparişleri ilgili şirketin satış sürecine aktarırsınız. |
-| Harici ERP | Yetkili bağlantının desteklediği alanları eşitler, siparişleri tanımlı hedefe yönlendirirsiniz. Canlı stok ve rezervasyon kapsamı bağlantıya bağlıdır. |
-| Onaylı dosya | Eşlemeyi doğrular, toplu yayın yapar, siparişleri izleyip dışa aktarırsınız. Dosya yalnızca alındığı anın miktarını gösterir. Canlı stok veya rezervasyon sağlamaz. |
+| Rebirth ERP | Ürün kartını ve satış noktası atamalarını ortak kayıtlarda yönetirsiniz. Orbit aynı kayıtları kullanır. |
+| Harici ERP | Entegrasyon Merkezi, yetkili bağlantı üzerinden belirlediğiniz alanları eşitler. Canlı stok ve rezervasyon kapsamı bağlantının sunduğu verilere bağlıdır. |
+| Onaylı dosya | [Veri Entegrasyon Stüdyosu](veri-entegrasyon-studyosu.md) ile dosyadaki alanları ortak kayıtlarla eşler, doğrular ve içeri alırsınız. Dosyadaki miktar yalnızca alındığı anı gösterir. Dosya canlı stok veya rezervasyon sağlamaz. |
 
 Orbit müşterinin düğümünde veya müşterinin seçtiği yerleşimde çalışır. Siparişler, maliyetler, komisyonlar ve kârlılık verileri müşteri onayı olmadan Rebirth Bulutu’na taşınmaz. Maliyet ve kârlılığı yalnızca finans yetkisi bulunan kişiler görür.
 
