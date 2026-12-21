@@ -6,7 +6,7 @@
 
 Mobilya A.Ş. kurumsal web sitesinde ürünlerini sergiliyor, Antalya mağazasında perakende satış yapıyor, bayi portalında toptan fiyat yayımlıyor. Bu üç nokta aynı şirkete ait. İkinci web sitesi açılırsa kendi nokta kaydı olur.
 
-<img src="gorseller/ticari-kayit.svg" width="760" alt="Mobilya A.Ş. adına açılan vitrin, fiziksel mağaza ve bayi portalı farklı uygulamalarda aynı kanal kimlikleriyle kullanılıyor.">
+<img src="gorseller/ticari-kayit.svg" width="760" alt="Mobilya A.Ş. adına açılan vitrin, fiziksel mağaza ve bayi portalı farklı uygulamalarda aynı nokta kayıtlarıyla kullanılıyor.">
 
 ## Bir şirket, birden fazla yayın yeri
 
@@ -22,7 +22,7 @@ SMS veya e-posta [iletişim kanalıdır](../urunler/iletisim.md). Mağazaya gele
 
 ## Bir atama, iki ekran
 
-M2 sandalyeyi pazaryerindeki A mağazasına atar, B mağazasını kapsam dışında bırakırsınız. [ERP](../urunler/erp.md) Ürün Kartı’nda **Yayına Hazırlık** ile yaptığınız seçim [Rebirth Orbit](../urunler/orbit.md) **Yayın Matrisi**’nde de görünür. İki ekran aynı ürün–nokta kaydını düzenler. ERP’nin hesapladığı hazırlık sonucunu Orbit de kullanır. Atama tek başına ürünü yayımlamaz.
+M2 sandalyeyi pazaryerindeki A mağazasına atar, B mağazasını kapsam dışında bırakırsınız. [ERP](../urunler/erp.md) Ürün Kartı’nda **Yayına Hazırlık** ile yaptığınız seçim [Rebirth Orbit](../urunler/orbit.md) **Yayın Matrisi**’nde de görünür. İki ekran aynı ürün–nokta kaydını düzenler. Rebirth ERP’de yönetilen ürünlerde hazırlığı ERP, diğerlerinde Orbit aynı kurallarla hesaplar. Her ürün–nokta eşleşmesinin tek bir hazırlık sonucu vardır. Atama tek başına ürünü yayımlamaz.
 
 Noktaya özel başlığı, görseli, kategori eşlemesini ve satışa sunulan miktarı Orbit yönetir. ERP’de **Satış Noktası Performansı** satış belgesindeki noktayı esas alır. Bir satış noktasını tanımlamak için Orbit satın almanız gerekmez.
 

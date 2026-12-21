@@ -21,7 +21,9 @@ Satırlarda ürünler, sütunlarda tek tek satış ve yayın noktaları yer alı
 
 **Kapsam dışı** bıraktığınız ürün eksik işler listesine düşmez. **Hazır** olan ürünün yayını henüz doğrulanmamış olabilir. Örnekte A mağazasının kategori eşlemesini tamamladığınızda yalnızca o mağazadaki yayını başlatabilirsiniz.
 
-[Satış ve Yayın Noktaları](../platform/satis-ve-yayin-noktalari.md) ürünle nokta arasındaki atamayı bir kez tutar. ERP Ürün Kartı’ndaki **Yayına Hazırlık** ve Orbit’teki **Yayın Matrisi** aynı kaydı düzenler. ERP’de hazırlanan ürünün eksiklerini ERP hesaplar. Orbit aynı sonucu gösterir. Bir ekranda seçtiğiniz ürünü diğerinde yeniden seçmezsiniz.
+[Satış ve Yayın Noktaları](../platform/satis-ve-yayin-noktalari.md) ürünle nokta arasındaki atamayı bir kez tutar. ERP Ürün Kartı’ndaki **Yayına Hazırlık** ve Orbit’teki **Yayın Matrisi** aynı kaydı düzenler. Bir ekranda seçtiğiniz ürünü diğerinde yeniden seçmezsiniz.
+
+Rebirth ERP bağlı değilse Orbit, harici ERP’den veya onaylı dosyadan gelen ürünlerin yayına hazırlığını aynı kurallarla hesaplar. Ürünü Rebirth ERP’de yönetmeye başladığınızda hazırlık hesabını ERP devralır. Orbit bu sonucu gösterir. Her ürün ve nokta için tek bir hazırlık sonucu vardır.
 
 ## Aynı ürünün her noktadaki sunumu
 
