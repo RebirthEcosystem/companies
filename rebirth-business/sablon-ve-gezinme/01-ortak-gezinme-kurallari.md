@@ -1,8 +1,10 @@
-# Ortak gezinme kuralları · Sürüm 1 (mutabık)
+# Ortak gezinme kuralları · Sürüm 1.1 (mutabık)
 
 21 Aralık 2026 · Proje belgesi. Bu klasör dışında hiçbir depoya aktarılmaz; kalıcı yeri sonra belirlenir (Mustafa, 21 Aralık). Bütün ürünlerin menüleri bu kurallarla yazılır.
 
-**Durum:** ChatGPT bu kuralları 21 Aralık'ta aşağıdaki düzeltmelerle onayladı; Mustafa büyüme ilkesini ve dil stratejisini ayrıca onayladı. Sürüm 1'de işlenenler: dil ve pazar aşamaları, büyüme ilkesi ve kullanım profilleri (T), iş hedefiyle başlayan ilk kullanım, Home kısayolu, İşlerim'in üç grubu, ortak hizmetlerin kayıt ekranı ilkesi, yetenek ve yetkiye dayalı görünürlük, ortak şablon değişikliğinin etkisi, dört kullanıcı ölçütü.
+**Sürüm 1.1 (21 Aralık, Tur 1 sonucu; Claude ve ChatGPT mutabık):** değişen kurallar Y, İ, U3, E4, E5, P6; yeni kural P5a (Mustafa'nın onayını bekliyor). Değişen yerler **(1.1)** ile işaretlidir.
+
+**Durum (Sürüm 1):** ChatGPT bu kuralları 21 Aralık'ta aşağıdaki düzeltmelerle onayladı; Mustafa büyüme ilkesini ve dil stratejisini ayrıca onayladı. Sürüm 1'de işlenenler: dil ve pazar aşamaları, büyüme ilkesi ve kullanım profilleri (T), iş hedefiyle başlayan ilk kullanım, Home kısayolu, İşlerim'in üç grubu, ortak hizmetlerin kayıt ekranı ilkesi, yetenek ve yetkiye dayalı görünürlük, ortak şablon değişikliğinin etkisi, dört kullanıcı ölçütü.
 
 ## T · Ticari bağlam gezinmeyi nasıl etkiler?
 
@@ -101,19 +103,22 @@ Yanıtı olmayan öğe menüye girmez. Menü ağacı özellik envanteri değildi
 | `G` ardından `H` | Rebirth Home (masaüstü) |
 | Hub › Çalışma alanına dön | Açık Tezgâh düzeni |
 
-Kısayol metin girişi sırasında çalışmaz; kullanıcı kapatabilir ya da değiştirebilir. Home'a geçiş açık belgeleri kapatmaz, çalışma şirketini değiştirmez, yarım işi kaybettirmez.
+Kısayol metin girişi sırasında çalışmaz; kullanıcı kapatabilir ya da değiştirebilir. **(1.1)** Harf yazmanın süzme ya da arama olduğu yerde (Tezgâh listeleri, menü paneli) `G H` çalışmaz; orada yol `Ctrl K` · `ho` · `Enter`'dır. Home'a geçiş açık belgeleri kapatmaz, çalışma şirketini değiştirmez, yarım işi kaybettirmez.
 
 **E5 · Klavye kısayolları.**
 - Ortak varsayılan kısayollar Türkçe ve İngilizce klavyede aynı tuşla basılabilir: `İ`, `Ş`, `Ğ` gibi bir dile özgü harf varsayılan olmaz.
 - Tarayıcı ve işletim sistemi kısayollarıyla (`Ctrl N`, `Ctrl T`, `Ctrl W`, `Ctrl P`…) çakışma ayrıca denetlenir.
 - Kritik işlem kısayolu zorunlu karar adımını atlamaz: `Ctrl Enter` kesinleştirmeyi başlatır; teyit, gerekçe ya da bağımsız onay adımı yine açılır.
 - Harfli kısayollar metin girişinde çalışmaz; kullanıcı değiştirebilir; `?` listeyi açar.
+- **(1.1)** `Ctrl Alt` birleşimi kullanılmaz: Windows'ta `AltGr` ile aynıdır. `Alt M` AI Asistan'ındır.
+- **(1.1)** `G` sonrasında `H` (Home), `W` (İşlerim) ve `A` (ürünün başlangıcı) bütün ürünlerde ayrılmıştır.
+- **(1.1)** Bütün tuşlar Tur 8'deki çapraz denetime kadar öneridir.
 
 ## Y · Görünürlük ve yetki
 
 | Durum | Davranış |
 |---|---|
-| Kaydı görme yetkim yok | Kayıt da varlığı da gösterilmez: listede, aramada, sayıda, AI Asistan yanıtında yoktur |
+| Kaydı görme yetkim yok | Kayıt da varlığı da gösterilmez: listede, aramada, sayıda, AI Asistan yanıtında yoktur. **(1.1)** Erişim sonradan kalkarsa bildirim, Home kartı, favori ve son açılanlar da iz bırakmaz |
 | Kaydı görüyorum, işlem yetkim yok | İşlem kapalı görünebilir; gerekçesi ve kimden isteneceği gösterilir |
 | Ürün hakkı yok | Ticari kapsamı görmeye yetkili kişiye edinme seçeneği gösterilebilir; ötekilere gösterilmez |
 | İşlem geçici olarak engelli (dönem kapalı, bağlantı kesik, onay bekliyor) | Nedeni ve mümkünse çözüm yolu gösterilir |
@@ -126,7 +131,7 @@ Kısayol metin girişi sırasında çalışmaz; kullanıcı kapatabilir ya da de
 |---|---|---|
 | **İşlerim** (ortak, erişim 8) | Yetkili olduğum bütün uygulamalardan üç grup (Companies `platform/islerim.md`): **Onayımda** (kararımı bekleyen), **Bana atanan** (yapmam ya da incelemem gereken), **Beklediklerim** (benim başlattığım, başkasından beklediğim) | Onayımı bekleyen iskonto; bana atanmış kur farkı incelemesi; onaya gönderdiğim limit artışı |
 | **Ürün içindeki İşlerim** | Ortak İşlerim'in o ürüne süzülmüş hâli; süzgeç (ör. **ERP**) görünür ve kaldırılabilir | ERP rayındaki `İŞ` |
-| **Bekleyenler** (operasyonel kuyruk) | Alanın bütün kuyruğu, kime atandığından bağımsız; İşlerim'in üç grubuyla karışmaz | Şirketin 500 vadesi geçmiş faturası: Cari › Bekleyenler'de; benim İşlerim'imde değil |
+| **Bekleyenler** (operasyonel kuyruk) | Alanın, **yetkim dahilindeki** bütün kuyruğu, kime atandığından bağımsız; başında **Bana atanan** süzgeci durur, süzgeç erişim vermez **(1.1)**; İşlerim'in üç grubuyla karışmaz | Şirketin 500 vadesi geçmiş faturası: Cari › Bekleyenler'de; benim İşlerim'imde değil |
 | **Ürün günü ekranı** (ör. CRM Bugün) | O ürünle günümü yönetmem için görevler ve **sinyaller** | Hareketsiz fırsat bir sinyaldir, görev değildir |
 | **Bildirimler** | Bilmem gereken gelişmeler | Paylaşılan dosya |
 
@@ -170,7 +175,7 @@ Alan panelindeki ayar satırı (ör. Cari panelinin sonunda "Cari ayarları") ay
 
 **U2 · Bir uygulama başka uygulamanın ana giriş kapısı olmaz.** ERP menüsünde CRM, POS, MRP, CMS, Orbit, Pazarlama ve Servis için satır bulunmaz. Gerekirse kaydın içinde "İlgili uygulamalar" bağlantısı olur. (Menü v5 §6'nın "Bir uygulama menüye nasıl katkı yapar" kuralı yalnız Ticari Çekirdek kaydına görünüm ve eylem eklemek için geçerli kalır; ray düğmesi eklemez.)
 
-**U3 · Bağlam taşınır, çalışma şirketi değişmez.** Bağlamsal geçişte kayıt ve kaydın şirketi taşınır; kullanıcının çalışma şirketi değişmez (Companies Şirket Yapısı).
+**U3 · Bağlam taşınır, çalışma şirketi değişmez.** Bağlamsal geçişte kayıt ve kaydın şirketi taşınır; kullanıcının çalışma şirketi değişmez (Companies Şirket Yapısı). **(1.1)** Kayda uygulanan her işlem, mali olsun olmasın, kaydın şirketinde yapılır ve şirket eylemin yanında yazar.
 
 **U4 · Dönüş açıktır.** Bağlamsal geçişle açılan ekran kapanınca kullanıcı açıldığı kayda döner. Uygulamaya geçişte dönüş Hub'dan yapılır.
 
@@ -223,6 +228,8 @@ Kaydetmeden önce şunlar gösterilir: etkilenen kayıtlar, mevcut ve yeni değe
 
 **P5 · Ürün başlangıcı.** Her ürünün bir başlangıç ekranı vardır ve ürün kimliği oraya götürür. Günlük ritmi olan ürünlerde bu bir **ürün günü ekranıdır** (CRM Bugün; bölüm İ). Home ayrıdır: ekosistemin kişisel başlangıcı, Hub'ın ilk satırı.
 
+**P5a · Açılış ekranı (1.1; Mustafa'nın onayını bekliyor).** Sıra: doğrudan hedef → kişinin tercihi → iki ya da daha çok uygulama: Home → bir uygulama: onun başlangıcı → uygulama yok, yönetim yetkisi var: Yönetim Merkezi → hiçbiri: davet ya da erişim isteği. Sayım kişinin kullanabildiği uygulamalardır. Yeni uygulama açılış ekranını kendiliğinden değiştirmez. Ayrıntı 06 §2.1.
+
 **P3 · Ürün menüsünün sonu sabittir.** Son iki öğe: **Ayarlar** (A2) ve, varsa, **Yardım ve kısayollar** hesap menüsüne bağlantı. (Ö)
 
 **P4 · Dört bölümlü menüyü kullanan ürün bölüm adlarını değiştirmez** (DS 07).
@@ -231,7 +238,7 @@ Kaydetmeden önce şunlar gösterilir: etkilenen kayıtlar, mevcut ve yeni değe
 
 **P8 · Sağ panel paylaşılır, durum korunur.** Kayıt yan paneli ile AI Asistan paneli aynı sağ alanı paylaşır; aralarında sekmeyle geçilir. Teklifin ayrıntısını incelerken AI Asistan'a soru sorulduğunda ayrıntı kaybolmaz; iki panelin de durumu korunur. AI Asistan gerektiğinde geniş çalışma alanına açılır (DS 06).
 
-**P6 · Tezgâh bir çalışma ortamıdır, uygulama değildir.** Kullanıcı ERP'yi açarak Tezgâh'a girer ve orada CRM fırsatını da açabilir (U5). Hub'da ayrı kutucuk yoktur.
+**P6 · Tezgâh bir çalışma ortamıdır, uygulama değildir.** Kullanıcı ERP'yi açarak Tezgâh'a girer ve orada CRM fırsatını da açabilir (U5). Hub'da ayrı kutucuk yoktur. **(1.1)** Tek Tezgâh vardır: ray seçili ürünündür, etkin pencereye göre değişmez; başka ürün seçilince pencereler ve iş rafı yerinde kalır (06 §9.1).
 
 ## R · Her ürün için yazılacak yerleşimler
 

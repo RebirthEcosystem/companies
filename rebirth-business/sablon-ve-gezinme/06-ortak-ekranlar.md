@@ -1,4 +1,6 @@
-# Ortak ekranlar gezinmesi · Taslak 1
+# Ortak ekranlar gezinmesi · Taslak 2
+
+Taslak 2: ChatGPT'nin 21 Aralık değerlendirmesi işlendi (bölüm 15). Claude ve ChatGPT mutabık; **S2** (açılış ekranı) Mustafa'nın onayını bekliyor.
 
 21 Aralık 2026 · Tur 1. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. Ortak gezinme kuralları Sürüm 1'e (`01-ortak-gezinme-kurallari.md`) dayanır; kural kodları (T0, G1, İ2, P5…) oradandır.
 
@@ -12,20 +14,20 @@
 
 ---
 
-## 0. Önce karar isteyenler
+## 0. Kaynaklardaki çelişkiler ve sonuçları
 
-Kaynakları okurken birbirini tutmayan yerler çıktı. Yalnız **S2** Mustafa'nın kararını bekliyor; ötekiler ChatGPT değerlendirmesine açık. Metin geri kalanında son sütundaki varsayılana göre yazıldı.
+Kaynakları okurken birbirini tutmayan yerler çıktı. Yalnız **S2** Mustafa'nın kararını bekliyor. S10 bilerek açık bırakıldı. Ötekilerde Claude ve ChatGPT mutabık. Metnin geri kalanı son sütuna göre yazıldı.
 
-| # | Konu | Çelişki ya da boşluk | Bu belgede varsayılan |
+| # | Konu | Çelişki ya da boşluk | Bu belgede geçerli olan |
 |---|---|---|---|
-| **S1** | **Bekleyenler'in anlamı** | Kurallar İ ve ERP belgesi: Bekleyenler alanın **bütün** operasyonel kuyruğudur. Companies tersini söylüyor: `sozluk.md` "Operasyon kuyrukları burada değil, Kayıtlar ve İzleme bölümlerindedir"; `tezgah.md`, `islerim.md`, `deneyim.md` ve README Bekleyenler'i "bu alanda **size atanan** görevler" diye anlatıyor | **Kurallar İ geçerli** (Mustafa 21 Aralık'ta mevcut kararların geçerli olduğunu bildirdi; bu çelişki kendisine ayrıca gösterildi). Kuyruğun başında **Bana atanan** süzgeci durur; Companies'teki ihtiyaç kaybolmaz. Gerekçe: tahsilat ekibi 500 kalemlik kuyruğu çalışır, kime atandığı sonraki sorudur. Companies metni sonraki turda uyarlanır; tersi istenirse ERP belgesinin alan panelleri değişir |
-| **S2** | **İlk açılış ekranı** (Mustafa) | `home.md` "Açılış ekranını siz seçin" diyor; kullanıcı hiç seçmediyse ne açılacağı yazılı değil | Tek uygulaması olan kullanıcı **o uygulamanın başlangıcında**, birden çok uygulaması olan **Home'da** açılır. Yalnız ERP kullanan küçük işletmeye iki ayrı başlangıç ekranı gösterilmez |
-| S3 | `G` sonra `H` Tezgâh'ta | Tezgâh listelerinde arama kutusu hep odaktadır ve panelde harf yazmak süzgece geçer (DS 02, PR). `G` tuşu bu durumda aramaya yazılır; E4'teki kısayol ERP'nin çoğu ekranında **çalışmaz** | `G H` tek yüzeyli uygulamalarda ve kokpitte kalır. Tezgâh'ın güvenilir yolu komut aramasında kısa kod: `Ctrl K` · `ho` (Home), `Ctrl K` · `is` (İşlerim, K v5 §8) |
+| **S1** | **Bekleyenler'in anlamı** | Kurallar İ ve ERP belgesi: Bekleyenler alanın, **yetkim dahilindeki bütün** operasyonel kuyruğudur. Companies tersini söylüyor: `sozluk.md` "Operasyon kuyrukları burada değil, Kayıtlar ve İzleme bölümlerindedir"; `tezgah.md`, `islerim.md`, `deneyim.md` ve README Bekleyenler'i "bu alanda **size atanan** görevler" diye anlatıyor | **Kurallar İ geçerli** (Mustafa 21 Aralık'ta mevcut kararların geçerli olduğunu bildirdi; bu çelişki kendisine ayrıca gösterildi). Kuyruğun başında **Bana atanan** süzgeci durur; Companies'teki ihtiyaç kaybolmaz. Gerekçe: tahsilat ekibi 500 kalemlik kuyruğu çalışır, kime atandığı sonraki sorudur. Companies metni sonraki turda uyarlanır; tersi istenirse ERP belgesinin alan panelleri değişir |
+| **S2** | **İlk açılış ekranı** (Mustafa) | `home.md` "Açılış ekranını siz seçin" diyor; kullanıcı hiç seçmediyse ne açılacağı yazılı değil | Tek uygulaması olan kullanıcı **o uygulamanın başlangıcında**, birden çok uygulaması olan **Home'da** açılır. Akış bölüm 2.1'de |
+| S3 | `G` sonra `H` Tezgâh'ta | Tezgâh listelerinde arama kutusu hep odaktadır ve panelde harf yazmak süzgece geçer (DS 02, PR). `G` tuşu bu durumda aramaya yazılır; E4'teki kısayol ERP'nin çoğu ekranında **çalışmaz** | `G H` tek yüzeyli uygulamalarda ve kokpitte kalır. Tezgâh'ın güvenilir yolu komut aramasında kısa kod: `Ctrl K` · `ho` · `Enter` (Home), `Ctrl K` · `is` · `Enter` (İşlerim, K v5 §8) |
 | S4 | `Alt M` | DS 1.2 ekosistem genelinde Meridian düğmesine (bugünkü AI Asistan) öneriyor; prototipte "Menüde süz"e atanmış | `Alt M` **AI Asistan'ındır.** Menüde süzmenin ayrı tuşa ihtiyacı yok; açık panelde harf yazmak zaten süzer |
-| S5 | `Ctrl Alt N` (ERP belgesi §9) | Windows'ta `Ctrl Alt`, `AltGr` ile aynıdır; Türkçe klavyede `AltGr` karakter yazar. Prototipte "Yeni kayıt" `Alt N` | ERP belgesinde `Alt N`'ye dönülür |
+| S5 | `Ctrl Alt N` (ERP belgesi §9) | Windows'ta `Ctrl Alt`, `AltGr` ile aynıdır; Türkçe klavyede `AltGr` karakter yazar. Prototipte "Yeni kayıt" `Alt N` | ERP belgesinde `Alt N`'ye dönüldü; sınanana kadar öneridir (bölüm 12) |
 | S6 | Tezgâh'ta iki ürün | ERP de MRP de Tezgâh kipindedir. İkisi birlikte açıkken hangi ray görünür, kaynakta yok | **Tek Tezgâh.** Ray, ürün kimliğinde yazan ürününkidir; Hub'dan MRP seçilince ray değişir, açık pencereler ve iş rafı yerinde kalır (bölüm 9) |
 | S7 | Bildirim sekmesi | `sozluk.md` ve kutu görseli "Onaylar"; `bildirim.md` metni "İşlemler" | **Onaylar** (sözlük esastır) |
-| S8 | Başka şirketin bildirimi | DS Notification: "tek kapsamlı uygulamada kapsam değişimi açıkça sorulur". Companies: kayıt açılır, çalışma şirketi değişmez | **Companies.** Yalnız yeni belge ya da mali sonuç doğuran işlemde şirket teyit edilir |
+| S8 | Başka şirketin bildirimi | DS Notification: "tek kapsamlı uygulamada kapsam değişimi açıkça sorulur". Companies: kayıt açılır, çalışma şirketi değişmez | **Companies.** İşlem türü ne olursa olsun **daima kaydın şirketine** bağlıdır; ayrıca teyit isteyen durumlar bölüm 4'te |
 | S9 | Yetkisiz ya da kullanılamayan erişim | DS 02: "gizlenmez, pasif durur". Companies: kullanılabilir model yoksa AI Asistan **görünmez** | **Companies ve kurallar Y.** AI Asistan düğmesi hiç çizilmez |
 | S10 | Telefon uygulaması | Companies telefonda Home, İşlerim, Bildirim ve şirket değişimi var diyor; bunların tek bir "Rebirth" uygulamasında mı, her ürünün içinde mi durduğu yazılı değil | **B.** Gezinme iki duruma da uyacak biçimde yazıldı (bölüm 2) |
 
@@ -53,7 +55,7 @@ Bütün ürünlerde aynı sırada, soldan sağa. Başka sıra, başka ad kullan�
 | İşlerim | **Onayımda** ve **Bana atanan** açık işler | Beklediklerim (sıra bende değil) |
 | Bildirimler | Okunmamış bildirimler | Okunmuş ama işi açık olanlar |
 
-Sayı görüntüleme kapsamına uyar; erişemediğim kaydı hiçbir biçimde ima etmez (Y). 99'dan sonra "99+" yazar.
+Aynı iş birden çok görünümde olsa da **bir kez** sayılır. Beklediklerim'in sayısı yalnız kendi sekmesinde yazar. Sayı görüntüleme kapsamına uyar; erişemediğim kaydı hiçbir biçimde ima etmez (Y). 99'dan sonra "99+" yazar.
 
 **Aynı anda tek katman:** Hub, Bildirimler, Hesap ve bağlam listesi birbirinin yerine açılır; `Esc` kapatır ve odağı açan düğmeye döndürür. AI Asistan katman değil paneldir, bunlarla birlikte açık kalabilir.
 
@@ -77,6 +79,23 @@ K (`deneyim.md`): Telefonda Home, İşlerim, Bildirimler ve çalışma şirketi 
 - ERP'nin telefon yüzünde İşlerim alt çubuktadır (ERP belgesi §11); hesap sayfasındaki satır yine kalır, ikisi aynı ekranı açar.
 - **Cihaz bildirimi** ilgili karta ya da kayda doğrudan açılır. Oturum bitmişse önce giriş yapılır, sonra aynı yere dönülür (K `login.md`).
 
+### 2.1 Açılış ekranı (S2; Mustafa'nın onayını bekliyor)
+
+Oturum açılınca sırayla bakılır; ilk uyan geçerlidir.
+
+| Sıra | Durum | Açılan |
+|---|---|---|
+| 1 | Doğrudan bir hedefe geldim (kayıt bağlantısı, bildirim, uygulama adresi) ve yetkim var | O hedef (K `login.md`) |
+| 2 | Açılış tercihim var | Tercihim (Hesap › Tercihler) |
+| 3 | Kullanabildiğim **iki ya da daha çok** uygulama var | Home |
+| 4 | Kullanabildiğim **bir** uygulama var | O uygulamanın başlangıcı |
+| 5 | Uygulamam yok, yönetim yetkim var (ör. BT yöneticisi) | Yönetim Merkezi |
+| 6 | Hiçbiri yok | Bekleyen davetim varsa o; yoksa "Erişim iste". Edinme seçeneği yalnız satın alma yetkilisine (Y) |
+
+- **Sayılan:** oturum açan kişinin kullanmaya yetkili olduğu iş ve bireysel uygulamalar. **Sayılmayan:** Home, Hub, Store, ortak hizmetler, yönetim ekranları; kurumun edindiği ama kişiye atanmamış uygulamalar.
+- **Yeni uygulama açılış ekranını değiştirmez.** İlk açılışta bulunan sonuç kişinin tercihi olarak saklanır; ikinci uygulama gelince Home bir kez **önerilir**, kendiliğinden geçilmez (T3a ile aynı ilke).
+- POS kasası, üretim istasyonu ve dış portallar kendi girişini korur.
+
 ---
 
 ## 3. Arama ve komut
@@ -91,6 +110,8 @@ K (`deneyim.md`): Telefonda Home, İşlerim, Bildirimler ve çalışma şirketi 
 | 2 | **Kayıt** | Cari, belge, ürün, kişi; her satırda **şirket, kaynak uygulama, tür** | Aynı adın hangi şirkette olduğu görülmeli | K `arama-ve-referans.md` |
 | 3 | **Sor** | Yazılanı AI Asistan'a sorar ya da işi **başlatır** (E2) | Aradığını bulamayanın sonraki yolu | K DS; E2 |
 | 4 | **Edinilebilir** | Kurumda olmayan uygulama; yalnız görmeye yetkili kişiye (Y) | İş sonuçlarına karışmaz | K `arama-ve-referans.md` |
+
+**Yeni iş ile açık kayda işlem ayrı görünür.** Bir kayıt açıkken onun eylemleri "Bu kayıtta · T-826 · Tasarım A.Ş." başlığıyla, "Yeni …" komutları çalışma şirketinin adıyla yazılır.
 
 Boş grup yazılmaz. Bulunduğum ürünün komutları önce gelir; öteki uygulamaların komutları uygulama adıyla görünür (K DS).
 
@@ -126,6 +147,16 @@ Boş grup yazılmaz. Bulunduğum ürünün komutları önce gelir; öteki uygula
 | Ürünün seçimi | ERP'de şube ve dönem · CMS'te site ve ortam · POS'ta kasa ve vardiya | Ürün belgesi belirler |
 | Görüntüleme kapsamı | Hangi şirketlerin kayıtlarını göreceğim | Ayrı bölüm, ayrı başlık. Yeni yetki vermez (K) |
 | Varsayılan yap | Açılışta hangi şirket | Yalnız başlangıç seçimidir (K) |
+
+**İşlem hangi şirkette yapılır?**
+
+| İşlem | Şirket | Ayrıca teyit |
+|---|---|---|
+| Menüden ya da komuttan yeni iş | Çalışma şirketi | Yok |
+| Açık kayda uygulanan **her** işlem: mali, stok, personel, dış iletişim, alan değişikliği | **Kaydın şirketi**; eylemin yanında yazar | Yok |
+| Başka şirketin kaydından yeni belge ya da mali sonuç | Kaydın şirketi | **Var** (K `sirket-yapisi…`) |
+
+Teyit, bağlılığın yerine geçmez: teyit istenmeyen işlem de yanlış şirkette yapılamaz.
 
 **Değişince ne olur (K):** Açık pencere ve taslaklar kendi şirketinde kalır. Uygulama değiştirmek, bildirim ya da kayıt açmak çalışma şirketini **değiştirmez**. Bir kısa bildirim yeni şirketi yazar; "Geri al" sunar (Ö).
 
@@ -189,7 +220,7 @@ Karardan sonra aynı listede **sıradaki iş** seçilir; kullanıcı listeye dö
 
 ### 5.4 Sağ tık, kısayol, telefon
 
-- **Sağ tık:** Aç · Kaynak kaydı aç · Numarayı kopyala · AI Asistan'a sor. **Onayla ve Reddet sağ tıkta yoktur:** karar, dayanağı görülmeden verilmez.
+- **Sağ tık:** Aç · Kaynak kaydı aç · Karar kartını aç · Numarayı kopyala · AI Asistan'a sor. **Onayla ve Reddet sağ tıkta yoktur:** karar, dayanağı görülmeden verilmez.
 - **Kısayol:** `↑ ↓` satır · `Enter` aç · `1` `2` `3` sekmeler · `Space` seç · `Ctrl Enter` karar kartının son kontrolünü açar, atlamaz (E5).
 - **Telefon:** Sekmeler üstte; satıra dokununca kart tam ekran; Onayla ve Reddet altta, başparmak bölgesinde. Kaydırarak onaylama **yoktur**.
 
@@ -215,7 +246,7 @@ Karardan sonra aynı listede **sıradaki iş** seçilir; kullanıcı listeye dö
 | Durum | Satırda |
 |---|---|
 | Okundu, iş bitmedi | "Okundu · iş açık" ve İşlerim'e bağlantı (K DS) |
-| Erişimim kalktı | Satır durur, içerik göstermez, kaydı açmaz (K DS) |
+| Erişimim kalktı | **Satır kalkar, sayı düşer.** Kaydın adı, şirketi, türü ve varlığı ima edilmez (Y). DS'nin "satır silinmez" kuralının yerine geçer |
 | Aynı kayıtta aynı olay | Yeni satır yok, sayaç artar (K DS) |
 | Kritik güvenlik uyarısı | Sessiz saatte de gelir; kapatılamaz (K) |
 
@@ -275,7 +306,18 @@ Biçim değişince soru, kaynaklar ve taslaklar kaybolmaz (K DS). Tezgâh'ta gen
 | Gövde | Yanıt, kaynak çipleri; öneri varsa **karar kartı** | Dayanağa tek dokunuşla inmek | Kaynaksız iddia yok (K DS) |
 | Alt | Yazım alanı; altında kimin adına ve hangi sınırla: "Yalnız incele · gönderme" | Sınırı görmek ve değiştirmek | Kısıt iş bitene dek görünür (K DS) |
 
-**Geçmiş konuşma listesi yoktur.** Kaynakta tanımlı değil; saklanacak çalışma Meridian'da, yapılmış işlem kaydın işlem geçmişindedir. Gerekli görülürse yeni ürün davranışıdır (**B**).
+**Sohbet arşivi yoktur, süreklilik vardır.** AI Asistan ikinci bir Meridian değildir; ama konuşma ve süren iş kaybolmaz.
+
+| İhtiyaç | Karşılığı |
+|---|---|
+| Paneli kapatıp açmak | Aynı kayıtta, yetkim sürüyorsa konuşma kaldığı yerden devam eder |
+| Başka kayda geçmek | Her kaydın konuşması ayrıdır; öncekine dönünce yerindedir |
+| Saklamak, araştırmak | Meridian (edinilmişse) |
+| Yapılmış işlemin kanıtı | Kaydın geçmişi, İşlem Zinciri |
+| Süren ajan işi | Süren işler; kararım gerekiyorsa İşlerim |
+| Kurumsal müşteri değiştirmek | Önceki müşterinin hiçbir bağlamı taşınmaz |
+
+Konuşmanın ne kadar süre korunacağı kaynakta yok (**B**).
 
 ### 8.3 Ajana verilen iş nerede görünür?
 
@@ -318,6 +360,15 @@ Tezgâh Hub'da kutucuk değildir, menüsü de yoktur (P6): **rayı açan ürün 
 | MRP rayındayken bir ERP penceresine geçilir | Ray **değişmez**; pencere başlığı "ERP · Mobilya A.Ş." yazar |
 | CRM fırsatı pencere olarak açılır | Ray değişmez. CRM'in kendi gezinmesi gerekiyorsa pencerede **CRM'de aç** (tek yüzeye geçer) |
 | Ürün logosuna dokunulur | Rayı görünen ürünün kokpiti; pencereler rafa iner, kapanmaz (K PR) |
+
+**Hangi işlem hangi bağlamı kullanır?**
+
+| İşlem | Bağlam |
+|---|---|
+| Gezinme rayı | Seçili ürün |
+| Raydan başlatılan yeni iş | Seçili ürün ve çalışma şirketi |
+| Açık kayda uygulanan işlem | Kaydın sahibi uygulama ve şirketi |
+| AI Asistan'a kayıtla ilgili istek | Etkin pencere ve kaydın şirketi |
 
 ### 9.2 Pencere
 
@@ -415,9 +466,9 @@ Tek yüzey, solda gezinme. Kendi adresi vardır.
 | Sıra | Bölüm | İhtiyaç | Diğer yollar | Neden burada | Kaynak |
 |---|---|---|---|---|---|
 | 1 | Selam · görüntüleme kapsamı · **Düzenle** | Kimin özetine bakıyorum | Üst çubuk çipi | Kartların kapsamı baştan belli olsun | K |
-| 2 | **Kesinti etkisi** (yalnız varsa) | Bekleyen faturalarım hangileri | Bildirim | İşimi etkileyen en acil haber | K |
+| 2 | **Kesinti etkisi** (yalnız varsa) | Bekleyen faturalarım hangileri | Bildirim | Zorunlu sistem uyarısıdır; kart değildir, kaldırılamaz ve taşınamaz | K / Ö |
 | 3 | **İş hedefleri** (yalnız tamamlanmamışsa) | İlk ne yapacağım | Ürünün başlangıcı | Ürünlerin hedefleri; ilerleme tek kayıt (T2a) | Kural |
-| 4 | **Bekleyen işlerim** | Benden ne bekleniyor | Üst çubuk İşlerim | Onayımda ve Bana atanan; ilk beş, sonra "Tümü". Kaldırılamaz, yeri değişir (Ö) | K |
+| 4 | **Bekleyen işlerim** | Benden ne bekleniyor | Üst çubuk İşlerim | Onayımda ve Bana atanan; ilk beş, sonra "Tümü". Hazır gelir, **kaldırılabilir**; İşlerim üst çubukta zaten vardır | K |
 | 5 | **Uygulama kartları** | Satış, kritik talep, bugünkü görev, tahsilat hatırlatmaları, son dosyalar | Uygulamanın kendisi | Kullanıcının seçimi | K |
 | 6 | **Uygulamalarım** | Sık açtığım uygulama | Hub | Kart; sabitlediğim uygulamalar | K |
 
@@ -437,7 +488,7 @@ Tek yüzey, solda gezinme. Kendi adresi vardır.
 | Karta dokunmak | Uygulama **aynı süzgeçle** açılır: üç talep görüyorsam o üç talep (K) |
 | Çok şirketli kart | Toplam ve şirket payı; şirket satırı o şirketin kayıtlarını açar, çalışma şirketi değişmez (K) |
 | Kart menüsü (`⋯` ve sağ tık) | Aç · Kapsamı ve süzgeci değiştir · Boyut · Kaldır |
-| Erişim kalktıysa | Kart içerik göstermez: "Bu karta erişiminiz yok · Kaldır" |
+| Erişim kalktıysa | Kart adını ve içeriğini göstermez: "Bu kart artık kullanılamıyor · Kaldır" (Y) |
 | Düzenle | Kart kataloğu; sürükle ya da klavyeyle taşı; "Hazır düzene dön" |
 
 Kart kataloğu yalnız erişebildiğim uygulamaların kartlarını gösterir; kart eklemek erişim vermez (K).
@@ -462,6 +513,8 @@ Kart kataloğu yalnız erişebildiğim uygulamaların kartlarını gösterir; ka
 | `?` · Tezgâh'ta `F1` | Kısayol listesi | E5 · K PR |
 
 `H`, `W` ve `A` bütün ürünlerde ayrılmış harftir; ürünler `G` sonrasında başka harf seçer (CRM'in `T` ve `F`'si uyumlu). Bildirimler ve Hub için varsayılan tuş yoktur (K DS).
+
+**Hiçbiri doğrulanmış değildir.** `Alt N` ve `Alt M` dahil bütün tuşlar Tur 8'de Türkçe ve İngilizce klavyede, tarayıcı ve işletim sistemiyle birlikte sınanır.
 
 ---
 
@@ -491,25 +544,33 @@ Hepsi **varsayım**; kullanım verisiyle doğrulanacak.
 | 7 | Açık kayıt hakkında soru sormak | `Alt M` · kayıtta "Sor" |
 | 8 | Çalışma şirketini değiştirmek | Üst çubuk çipi · hesap menüsü |
 
-## 15. Değerlendirme için sorular (ChatGPT)
+## 15. Değerlendirme sonucu (ChatGPT, 21 Aralık)
 
-1. **S1:** "Bekleyenler = bütün kuyruk + Bana atanan süzgeci" iki ihtiyacı birden karşılıyor mu, yoksa ERP'de iki ayrı ada mı ihtiyaç var?
-2. **S3:** Tezgâh'ta `G H` yerine kısa kod yeterli mi?
-3. **S6:** Ray ürün kimliğini izlesin, etkin pencereyi izlemesin; katılıyor musun?
-4. **Bölüm 1:** İşlerim sayısına Beklediklerim'in girmemesi doğru mu?
-5. **Bölüm 5.4:** Sağ tıkta ve kaydırmada onay olmaması yoğun onaycıyı gereksiz yavaşlatır mı?
-6. **Bölüm 11:** "Bekleyen işlerim" kartının kaldırılamaz olması, `home.md`'deki "kartları siz seçin" ilkesine aykırı mı?
-7. **Bölüm 8.2:** AI Asistan'da geçmiş konuşma listesi olmaması kabul edilebilir mi?
+| Konu | Sonuç |
+|---|---|
+| S1 · Bekleyenler | Kabul. Yetkim dahilindeki kuyruk + **Bana atanan** süzgeci; süzgeç erişim vermez |
+| S2 · Açılış ekranı | Öneri destekleniyor; sayım kişiye göre. Claude'un eki: uygulaması olmayan yönetici Yönetim Merkezi'nde açılır; ilk sonuç tercih olarak saklanır. **Mustafa'nın onayı bekleniyor** |
+| S3 · `G H` | Kabul. Harf yazmanın süzme olduğu yerde çalışmaz; kısa kod yeterli |
+| S6 · Tek Tezgâh | Kabul; dört bağlam ayrıldı (bölüm 9.1) |
+| İşlerim sayısı | Beklediklerim hariç; aynı iş bir kez |
+| Sağ tık ve kaydırmayla onay | Yok; karar kartını açabilir |
+| Bekleyen işlerim kartı | **Düzeltildi:** kaldırılabilir |
+| AI Asistan geçmişi | Arşiv yok, süreklilik var (bölüm 8.2) |
+| Erişimi kalkan bildirim | **Düzeltildi:** satır kalkar. Aynı ilke Home kartına da uygulandı |
+| Şirket bağlamı | **Düzeltildi:** her işlem kaydın şirketinde (bölüm 4) |
+| Kısayollar | Tur 8'de sınanacak |
+| Telefon uygulaması (S10) | Açık kalabilir |
 
 ## 16. Bu belgenin başka belgelere etkisi
 
-Onaylanmadan hiçbiri uygulanmadı.
+Kurallar (Sürüm 1.1) ve ERP belgesine işlendi. Katalog sayfaları ve Design Lab sonraki turu bekliyor.
 
 | Belge | Değişiklik | Dayanak |
 |---|---|---|
+| Kurallar P5a, U3, Y, İ | Açılış ekranı; kaydın şirketi; erişim kaybında iz bırakmama; kuyrukta yetki | S2, S8, bölüm 6, S1 |
 | Kurallar E4 | `G H`'nin Tezgâh sınırı ve `ho` kodu | S3 |
 | Kurallar E5 | `Ctrl Alt` birleşimlerinin kullanılmaması; `H` `W` `A` ayrılmış harf | S5, bölüm 12 |
 | Kurallar P6 | İki ürünlü Tezgâh | S6 |
 | ERP §9 | `Ctrl Alt N` → `Alt N` | S5 |
 | Companies (sonraki tur; şimdi yazılmaz) | Bekleyenler tanımı: `sozluk.md`, `tezgah.md`, `islerim.md`, `deneyim.md`, README, `readme_for_agents.md`, `kisa-tanitim.md` · `bildirim.md` "İşlemler" → "Onaylar" · `ai-contacts.md` kişisel sözün İşlerim'den açılması yalnız WORK görevine bağlıysa (`islerim.md` ile uyum) | S1, S7 |
-| Design Lab (sonraki tur; şimdi yazılmaz) | Notification kapsam sorusu · "gizlenmez, pasif durur" ilkesi · `Alt M` | S4, S8, S9 |
+| Design Lab (sonraki tur; şimdi yazılmaz) | Notification kapsam sorusu ve erişimi kalkan satır · "gizlenmez, pasif durur" ilkesi · `Alt M` | S4, S8, S9 |

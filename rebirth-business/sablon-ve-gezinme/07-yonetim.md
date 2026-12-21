@@ -1,0 +1,309 @@
+# Yönetim ailesi gezinmesi · Taslak 1
+
+21 Aralık 2026 · Tur 2. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.1'e ve [ortak ekranlara](06-ortak-ekranlar.md) dayanır; onlarda yazılan burada yinelenmez.
+
+**Kapsam:** Yönetim Merkezi · Store · Bağlantılarım · Lisans Merkezi (yalnız müşteri yetkilisi görünümü; KontrolSoft ve iş ortağı görünümü Tur 7'de Merkez Paneli ile).
+
+**Kaynaklar:** Companies `yonetim.md`, `store.md`, `baglantilarim.md`, `lisans-sistemi.md`, `lisans-denetimi.md`, `merkez-paneli.md`, `uygulama-yasam-dongusu.md`, `sozluk.md`; Design Lab 1.2 DS 03 ve prototipin yönetim matrisi (**PR**). **K** kaynakta yazılı · **Ö** öneri · **B** belirsiz. Kaynağı yazılmamış satır **Ö**'dür.
+
+---
+
+## 0. Altı soru, altı sahip
+
+Bu ailenin bütün gezinmesi tek ayrıma dayanır: her sorunun **tek** ekranı vardır.
+
+| Soru | Nerede yanıtlanır | Kim | Orada yapılamayan |
+|---|---|---|---|
+| **Ticari edinim:** Ne alabiliriz, kaça? | **Store** | Satın alma yetkilisi; öteki çalışan talep eder | Kişiye hak vermek |
+| **Lisans hakkı:** Neye hakkımız var, dayanağı ne, hangi düğüme ayrıldı? | **Lisans Merkezi** | Müşteri yetkilisi | Satın almak, kişiye atamak |
+| **Kişiye atama:** Bu hakkı kim kullanacak? | **Yönetim Merkezi** › Lisanslar ve Abonelikler, kişi kartı | Şirket yöneticisi | Hakkı artırmak |
+| **Kurumsal yönetim:** Kim, nerede, hangi işlemi yapabilir? | **Yönetim Merkezi** | Şirket yöneticisi; görev verilen yöneticiler | İş kayıtlarını okumak |
+| **Bağlantı sahipliği:** Hangi hesap bağlı, kimin, kim kullanıyor? | **Bağlantılarım** | Kişisel bağlantıda kişi; şirket bağlantısında yetkili yönetici | Kayıtlı anahtarı görmek |
+| **Teknik yönetim:** Düğüm çalışıyor mu, güncel mi, yedekli mi? | **Sistem Yönetim Paneli (Node Admin)** | Düğüm yöneticisi | Şirket belgelerini açmak |
+
+**Sözcük kuralı:** Hak düğüme **tahsis edilir**, kişiye **atanır** (K `lisans-sistemi.md`, `lisans-denetimi.md`). Menüde ve düğmede ikisi karıştırılmaz.
+
+### 0.1 "Neden yapamıyorum?" nereye götürür?
+
+Engel nerede görünürse görünsün, bağlantı doğrudan çözecek ekrana ve ilgili kişiye gider (K `lisans-denetimi.md`).
+
+| Eksik olan | Yetkiliyse açılan | Yetkili değilse |
+|---|---|---|
+| Kurumun ürün ya da yetenek hakkı | Store'da ilgili ürün | "Satın alma yetkilisinden iste" |
+| Boş kullanıcı hakkı (kapasite) | Yönetim Merkezi › atamalar; hepsi doluysa Store | "Satın alma yetkilisinden iste" |
+| Kişiye uygulama atanmamış | Yönetim Merkezi'nde kişinin kartı | "Şirket yöneticisinden iste" |
+| İşlem izni | Erişim Gezgini, o kişi ve o işlem seçili | "Şirket yöneticisinden iste" |
+| Görev ayrılığı (kendi talebim) | — | Kimin onaylayacağı yazar; istenecek bir şey yoktur |
+| Bağlantı kesik ya da yetkisi bitmiş | Bağlantılarım'da o bağlantı | Bağlantının sorumlusu yazar |
+
+Birden çok eksik varsa hepsi birlikte listelenir (K). **Görev ayrılığı eksik yetki gibi gösterilmez.**
+
+## 1. Kaynaklardaki çelişkiler
+
+| # | Çelişki | Bu belgede |
+|---|---|---|
+| Y1 | `store.md` "Yönetici **Kişiler ve Erişim** bölümünde…"; `yonetim.md` bölümün adını **Kullanıcılar ve Yetkiler** diye veriyor | **Kullanıcılar ve Yetkiler** |
+| Y2 | Store'daki **Uygulamalarım** kurumun edindikleri, Hub'daki **Uygulamalarım** (06 §7) kişinin kullanabildikleri. Aynı ad, iki anlam | Store'da **Kurumun uygulamaları**. Hub'daki ad kalır |
+| Y3 | Haklar üç yerde görünüyor: Store › Lisanslarım, Yönetim › Lisanslar ve Abonelikler, Lisans Merkezi | Üçü de kalır (K: "Lisans Merkezi hakkın kaynağıdır…"), ama her biri **tek soruyu** yanıtlar ve ötekine bağlantı verir (bölüm 0) |
+| Y4 | `merkez-paneli.md` Lisans Merkezi'nde **İşlerim** diyor; `sozluk.md` **Lisans işleri** | **Lisans işleri** |
+| Y5 | `yonetim.md` metninde on, görselinde sekiz bölüm var (Lisanslar ve Yapılandırma görselde yok; "Ajanlar" kısaltılmış) | Metin esas: on bölüm, tam adlarıyla |
+| Y6 | Yeni satın alma talebini alan kişi `store.md` ve `uygulama-yasam-dongusu.md`'de "Çatı'daki ticari yetkili", `lisans-denetimi.md`'de "satın alma yetkilisi" | **Satın alma yetkilisi** (müşterinin kendi çalışanı). "Çatı" sözcüğü müşteri ekranında geçmez |
+| Y7 | Lisans Merkezi davetle ve zorunlu iki adımlı doğrulamayla açılıyor; ortak oturumla aynı oturum mu, yazılı değil | **B.** Belge iki duruma da uyar: bağlantı Lisans Merkezi'nin ilgili ekranına gider, gerekirse orada doğrulama istenir |
+
+---
+
+## 2. Ortak davranış
+
+| Konu | Yönetim Merkezi | Store | Bağlantılarım | Lisans Merkezi |
+|---|---|---|---|---|
+| Kip | Tek yüzey, solda gezinme; Tezgâh'ta pencere | Tek yüzey, solda gezinme | Tek yüzey, liste + ayrıntı | Tek yüzey, solda gezinme |
+| Hub'da | Evet, "Kurum" bölümünde; yalnız yönetim yetkisi olana | Evet, aynı bölümde | Hayır | Hayır |
+| Nereden açılır | Hub · Erişim Gezgini bağlantıları · Hesap › Şirketlerim · komut | Hub · "Satın alma yetkilisinden iste" · aramadaki Edinilebilir | Hesap (kişisel) · Yönetim Merkezi › Bağlantılar (şirket) · komut | Store ve Yönetim Merkezi'ndeki "Hakkın kaynağını gör" · kendi adresi |
+| Çalışma bağlamı | **Çalışma şirketi.** Şirket ağacında birden çok şirkete ait öğe "Ortak" yazar | Kurum (müşteri) | Kişi ya da şirket; başlıkta yazar | Kurum |
+| Kapalı ağda | Tam | **Çizilmez** (K DS) | Dış bağlantı bölümleri çizilmez | Çizilmez; hak düğümün imzalı belgesinden okunur (K) |
+| AI Asistan | Açıklar, prova hazırlar | Karşılaştırır | Etkiyi açıklar | Yalnız açıklar |
+
+**AI Asistan'ın ortak sınırı (K):** Yetki veremez, satın alamaz, hak hareketi oluşturamaz, kayıtlı anahtarı okuyamaz. Taslak ve prova hazırlar; uygulayan insandır.
+
+**Bu dört ekranda "Ayarlar" satırı yoktur.** Yönetim Merkezi'nin kendisi ayar ekranıdır; A7'nin istisnasıdır. Kişisel tercih Hesap'tadır (A1).
+
+---
+
+## 3. Yönetim Merkezi
+
+**Soru:** Hangi şirkette, kim, nerede, hangi işlemi yapabilir? (K)
+
+### 3.1 Profiller
+
+| | Sade | Standart | Yoğun |
+|---|---|---|---|
+| Kim | İlk çalışanını davet eden işletme sahibi | Şube ya da şirket yöneticisi | BT yöneticisi, çok şirketli kurum, denetçi |
+| Gezinme | Genel bakış · Kullanıcılar ve Yetkiler · Uygulamalar · Bağlantılar · Güvenlik | + Organizasyon · Lisanslar ve Abonelikler · Yapay zekâ ve Ajanlar | + Yapılandırma · Denetim |
+| Genel bakış | Hedefler: **İlk çalışma arkadaşımı davet et · İki adımlı doğrulamayı aç** (T2a) | Bekleyenler | Şirket bazında bekleyenler |
+| Yetki verme | Hazır rol seçilir ("Satış", "Depo", "Muhasebe"); kapsam bütün şirket | Rol + şube | Rol, grup, kapsam, süre, görev ayrılığı |
+
+Gizlenen bölüm aramada çıkar (T1); profil yetki değildir. Görev verilmiş yönetici yalnız yetkili olduğu bölümleri görür (Y).
+
+### 3.2 Sol gezinme
+
+On bölüm üç grupta durur; grup adları tıklanmaz.
+
+| Grup | Öğe | İhtiyaç | Diğer yollar | Neden burada | Kaynak |
+|---|---|---|---|---|---|
+| — | **Genel bakış** | Bugün ilgilenmem gerekenler: davet, biten vekâlet, boş hak, incelenecek erişim | Merkez logosu; İşlerim (bana atanan incelemeler) | Başlangıç (P5) | K |
+| Kişi ve yetki | **Organizasyon** | Şirket, işletme, şube, birim, depo, tesis, mali dönem | HR'da nakil; Yapılandırma | Yetkinin kapsamı buradan gelir | K |
+| Kişi ve yetki | **Kullanıcılar ve Yetkiler** | Davet, rol, kapsam, ayrılış | Kişi kartı; uyarıdaki bağlantı; komut | Merkezin asıl işi | K |
+| Kişi ve yetki | **Yapay zekâ ve Ajanlar** | Hangi ajan neyi okur, neyi önerir, nerede durur; hizmet kimlikleri | AI Asistan'daki "kimin adına" satırı | Ajan da yetkilidir; insanın yanında durur | K |
+| Uygulama ve hak | **Uygulamalar** | Şirkette hangisi etkin, kim kullanıyor; devre dışı bırakmak | Store › Kurumun uygulamaları | Kullanımı yönetmek; edinmek Store'da | K |
+| Uygulama ve hak | **Lisanslar ve Abonelikler** | Kaç boş hak var, kime atandı, ne zaman yenilenir | Kişi kartı; Store | Atama buradadır | K |
+| Uygulama ve hak | **Bağlantılar** | Şirketin bağlı hesapları | Komut; uygulamadaki kesik bağlantı uyarısı | Bağlantılarım'ı **şirket kapsamında** açar; ikinci liste değildir | K |
+| Kural ve kayıt | **Güvenlik** | Doğrulama koşulu, riskler, yönetici erişimini kurtarma | Genel bakıştaki uyarı | Şirketin kuralı; kişinin güvenliği Hesap'ta | K |
+| Kural ve kayıt | **Yapılandırma** | Ortak tanımlar, varsayılanlar, politikalar | Uygulama ayarlarındaki bağlantı | Birden çok uygulamanın paylaştığı tanım | K |
+| Kural ve kayıt | **Denetim** | Kim, ne zaman, neyi değiştirdi | Kişi ve rol kartındaki Geçmiş | Kanıt; salt okunur | K |
+
+### 3.3 Kullanıcılar ve Yetkiler'in sekmeleri
+
+| Sekme | İhtiyaç | Not |
+|---|---|---|
+| **Kullanıcılar** (görünümler: etkin · davet bekleyen · askıda · ayrılan) | Kişiyi bulmak | Görünüm satır değildir (G4) |
+| **Roller ve gruplar** | İzin paketini düzenlemek | Kaydetmeden önce prova (K) |
+| **Vekâletler** | İzinli yöneticinin yerine geçeni belirlemek | Kapsam ve bitiş tarihi zorunlu (K) |
+| **Dış taraflar** | Bayi çalışanı, dış teknisyen, müşavir | B2B, WORK, Servis, LMS ve C2C'nin **tek** dış erişim ekranı (K) |
+| **Erişim Gezgini** | "Bu kişi neyi yapabilir?" ve "Bunu kim yapabilir?" | İki yön, üstte iki düğme (K). Uyarıdan gelen kişi ve işlem seçili açılır |
+| **Devirler** | Ayrılanın sorumlusuz kalan işleri | Bana atananlar İşlerim'e düşer (K) |
+
+**Veri talebi yetkilisi** bu sekmeleri görmez; işi Kişi ve Kuruluş'tadır, İşlerim'den açılır (K).
+
+### 3.4 Sağ panel ve açılırlar
+
+| Yer | İçerik |
+|---|---|
+| Sağ panel | Seçili kişi: roller, kapsam, uygulamalar, oturumlar, son değişiklik. İkinci sekme AI Asistan (P8) |
+| Listede **Yeni ▾** | Kişi davet et · Dış taraf ekle · Rol · Grup · Vekâlet |
+| Organizasyon › **Ekle ▾** | Şirket (kapasite aşılırsa ticari onay, K) · İşletme · Şube · Birim · Depo · Tesis |
+
+### 3.5 Kayıt eylemleri
+
+| Kayıt | Birincil | Dönüşümler | Daha fazla |
+|---|---|---|---|
+| Kişi | **Yetkileri düzenle** → Prova → Uygula | Uygulama ata · Vekâlet ver | Erişim Gezgini'nde aç · **Ayrılışı başlat** · **Erişimi hemen durdur** · Geçmiş |
+| Davet | Yeniden gönder | Rolü değiştir | İptal et |
+| Rol, grup | Düzenle → Prova → Uygula | Kopyala | Kullananları gör · Arşivle |
+| Birim | Taşı → Prova → Uygula | Yönetici ata (tarihli) | Geçmiş |
+| Ajan, hizmet kimliği | Sınırları düzenle | Sorumlu ata | **Durdur** · İşlem Zinciri'nde gör |
+| Uygulama | Kişi ata | — | Devre dışı bırak → etki haritası · Store'da aç |
+
+- **Prova her yetki değişikliğinin zorunlu adımıdır:** kazanılan ve kaybedilen izinler kaydetmeden önce görünür (K).
+- **Ayrılışı başlat ile Erişimi hemen durdur iki ayrı eylemdir** (K). Birincisi planlı devirdir; ikincisi acildir, tek adımda etki listesini gösterir ve teyit ister. İkisi de işten çıkış oluşturmaz.
+- Devre dışı bırak, Kaldır, Aboneliği iptal et ve Verileri sil dört ayrı karardır (K); aynı menüde yan yana durmaz. Kaldırma Node Admin'e, abonelik Store'a götürür.
+- Yönetici kendi yetkisini genişletemez (PR); eylem kapalıdır ve kimin yapabileceği yazar.
+
+**Sağ tık:** Kişi satırında Aç · Erişim Gezgini'nde aç · Uygulama ata · Rolü kopyala. Ayrılış, durdurma ve silme sağ tıkta yoktur.
+
+### 3.6 Telefon
+
+`Genel bakış | Kullanıcılar | + | Ara`
+
+`+`: Kişi davet et · Vekâlet ver. Kişi kartında **Erişimi hemen durdur** vardır: acil iş masa başını bekletmez. Rol tasarımı, birim taşıma, politika ve denetim masaüstündedir.
+
+---
+
+## 4. Store
+
+**Soru:** Ne alabiliriz, ne işe yarar, nasıl ücretlendirilir? (K)
+
+### 4.1 Kim ne görür?
+
+| | Satın alma yetkilisi | Şirket yöneticisi | Öteki çalışan |
+|---|---|---|---|
+| Hub'da Store | Görünür | Görünür | Şirket politikası izin veriyorsa |
+| Ürün sayfası | Fiyat ve koşullarla | Fiyatsız | Fiyatsız |
+| Birincil eylem | **Satın al** | **Satın alma iste** · hak varsa **Kişiye ata** | **Erişim iste** |
+
+Fiyatın kime görüneceği kaynakta yazılı değil (**Ö**; kurallar Y'deki "ticari kapsamı görmeye yetkili kişi"). Talep iki yoldan birine gider: boş hak varsa şirket yöneticisine, yoksa satın alma yetkilisine (K).
+
+### 4.2 Sol gezinme
+
+| Öğe | İhtiyaç | Diğer yollar | Neden burada | Kaynak |
+|---|---|---|---|---|
+| **Keşfet** | Uygulama, eklenti, bağlantı, paket ya da hizmet bulmak | Aramadaki Edinilebilir; lisans engeli | Başlangıç; türler sayfada süzgeçtir, menü satırı değildir (G4) | K |
+| **Kurumun uygulamaları** (Y2) | Edindiklerimizi görmek, kurulumu tamamlamak | Yönetim › Uygulamalar | "Zaten var mı?" sorusu satın almadan önce gelir | K |
+| **Lisanslarım** | Satın almadan önce boş hak var mı | Yönetim › Lisanslar ve Abonelikler | Gereksiz alımı önler. Salt okunur; atama Yönetim'de, dayanak Lisans Merkezi'nde | K |
+| **Aboneliklerim** | Yenileme tarihi, yenilemek, iptal | Yenileme bildirimi | Ticari dönem Store'un işidir | K |
+| **Talepler** | İstediğim ne oldu; bekleyen talepler | İşlerim (Beklediklerim, Onayımda) | Talebin geçmişi; karar kartı İşlerim'dekiyle aynıdır | K akış, Ö satır |
+
+### 4.3 Yol ve eylemler
+
+`Ürün sayfası → Paketi karşılaştır → Sipariş özeti → (gerekiyorsa bağımsız onay) → Edinildi`
+
+| Yer | Eylem |
+|---|---|
+| Ürün sayfası | Satın al ya da İste · Paketleri karşılaştır · Neyle çalışır · Zaten sahipsek **Aç** |
+| Sipariş özeti | Kurum, ürün, kapasite, dönem ve toplam birlikte; düğme ne olacağını söyler: "5 kullanıcı hakkı satın al". `Ctrl Enter` yalnız son kontrolü açar (E5) |
+| Edinildi | **Sıradaki adım tek düğmedir**, türe göre: uygulama → *Kişilere ata* (Yönetim) · bağlantı → *Hesabı bağla* (Bağlantılarım) · şablon → *Çıktı seçeneklerinde gör* · kapasite → *Atamaya dön* |
+| Abonelik | Yenile · Kapasite değiştir → sınırı aşacak kaynakların önizlemesi (K) · Aboneliği iptal et (kayıtların okunur ve dışa aktarılır kaldığı yazar, K) |
+
+**Kurulu ama atanmamış uygulama Hub'da görünmez.** Satın alan kişi bunu "olmadı" sanmasın diye Edinildi ekranı atama adımını açıkça söyler.
+
+**Telefon:** `Keşfet | Kurum | Talepler | Ara`. Satın alma ve onay yapılabilir; paket karşılaştırma tek sütuna iner. `+` yoktur. **Sağ tık menüsü yoktur:** sık yinelenen kayıt işi değildir.
+
+---
+
+## 5. Bağlantılarım
+
+**Soru:** Hangi hesap bağlı, kim kullanıyor, kaldırırsam ne durur? (K)
+
+**Tek ekran, iki kapı** (K): Hesap'tan açılınca kişisel, Yönetim Merkezi'nden açılınca şirket kapsamı seçili gelir. Sol gezinmesi yoktur.
+
+| Öğe | İhtiyaç | Diğer yollar | Neden burada |
+|---|---|---|---|
+| **Şirket bağlantıları** · **Kişisel bağlantılarım** sekmeleri | Hesabın sahibini karıştırmamak | Hesap; Yönetim Merkezi | Sahiplik ilk ayrımdır (K). Şirket sekmesi yalnız yetkiliye çizilir |
+| Süzgeç: Sorunlu · Uygulama | Yetkisi biten hesabı bulmak | Bildirim | Sorunlu olan üstte |
+| **Bağlantı ekle** | Yeni hesap bağlamak | Store'da bağlayıcı kurulunca "Hesabı bağla" | Bağlayıcı kurulu değilse Store'daki sayfasını açar |
+
+**Bağlantı kartı** (sağda, ayrıntı): sahibi ve bağlayan kişi · kullanan uygulama, ajan ve akışlar, her birinin izni · sağlık · tüketim · son işlemler (K).
+
+| Eylem | Davranış |
+|---|---|
+| **Yetkiyi yenile** (sorunluyken birincil) | Hesabı yeniden doğrular; bekleyen gönderimleri yinelemez (K) |
+| İzinleri düzenle | Uygulama, ajan ya da akış bazında daralt, kaldır |
+| Sına | Sonucu yazar; kayıtlı değeri göstermez (K) |
+| **Kaldır** | Önce etki listesi: hangi işlem duracak. Yalnız bir uygulamanın iznini kaldırmak seçenek olarak önce sunulur (K) |
+
+**Sağ tık:** Aç · Sına · Yetkiyi yenile. Kaldır yoktur. **Telefon:** Hesap'tan açılır; durum görmek ve yetki yenilemek vardır.
+
+**Sınırlar:** Sağlayıcının teknik durumu ve hata ayrıntısı Entegrasyon Merkezi'ndedir (Tur 7). Parola kasası AI Identity'dir; bağlantıya kendiliğinden aktarılmaz (K).
+
+---
+
+## 6. Lisans Merkezi · müşteri yetkilisi
+
+**Soru:** Hakkımızın dayanağı ne, hangi dönemde geçerli, hangi düğüme ayrıldı? (K)
+
+Günlük ekran değildir; sözleşme, denetim ve düğüm değişikliğinde açılır. Kendi kurumundan başkasını, KontrolSoft'un ve iş ortağının ekranlarını göremez (K). **Salt okunurdur:** kaynak müşteri yetkilisi için "izler" diyor; düğümler arasında tahsisi kendisinin değiştirip değiştiremeyeceği yazılı değil (**B**).
+
+| Öğe | İhtiyaç | Diğer yollar | Neden burada | Kaynak |
+|---|---|---|---|---|
+| **Genel bakış** | Geçerli haklar, yaklaşan tarihler | Store › Aboneliklerim | Rol seçimine göre açılır | K |
+| **Haklar** | Ürün, yetenek, kapasite, tüketim ve her birinin dayanağı (hak defteri) | "Hakkın kaynağını gör" | Değiştirilemez kayıt | K |
+| **Düğümler** | Hangi hak hangi düğümde; belge güncel mi | Node Admin (teknik yüz) | Tahsis burada, işletim Node Admin'de | K |
+| **Sözleşmeler** | Taraflar, dönem, destek seviyesi | — | Destek seviyesi yalnız sözleşmededir | K |
+| **Lisans işleri** (Y4) | İş ortağının açtığı talep ne durumda | Store › Talepler | İşlerim'le karışmaz | K |
+
+Birincil eylem **Ek hak iste**'dir ve Store'a ya da iş ortağına götürür (K). Birden çok görevi olan kişi hangi kurum ve rolle çalıştığını girişte seçer (K); üst çubukta rolü yazar. Telefonda okunur; alt çubuğu yoktur, bölümler tek sayfada açılır.
+
+---
+
+## 7. Bir işin dört ekrandan geçişi
+
+**"Beşinci satışçıma ERP lazım":**
+
+| Adım | Ekran | Dönüş |
+|---|---|---|
+| 1 · Kişiyi davet eder, ERP atamak ister | Yönetim Merkezi | — |
+| 2 · Boş hak yok: "Satın alma yetkilisinden iste" ya da yetkiliyse "Store'da aç" | Yönetim Merkezi → Store | Taslak davet bekler, kaybolmaz |
+| 3 · Bir kullanıcı hakkı satın alır | Store | **Atamaya dön** |
+| 4 · Atar, rol ve şube seçer, provayı görür, uygular | Yönetim Merkezi | Kişi kartı |
+
+Kişi dört ekrandan hangisine gideceğini bilmek zorunda değildir: her adımın düğmesi sonrakini açar, **iş başladığı yerde biter** (U4).
+
+## 8. Kısayollar
+
+| Kısayol | İşlev |
+|---|---|
+| `Ctrl K` · kişi adı | Yönetim Merkezi'ndeyken kişinin yönetim kartı; Enter açar |
+| `Alt N` | Yönetim'de **Kişi davet et**; Bağlantılarım'da **Bağlantı ekle** |
+| `Ctrl Enter` | Provayı ya da son kontrolü açar; atlamaz |
+
+Store ve Lisans Merkezi'nin kendine özgü kısayolu yoktur. Kısa kodlar: `ym` Yönetim Merkezi · `eg` Erişim Gezgini · `st` Store · `bg` Bağlantılarım. Hepsi Tur 8'de sınanır.
+
+## 9. AI Asistan
+
+| İstek | Davranış |
+|---|---|
+| "Deniz neden iskontoyu onaylayamıyor?" | Kaynağı ve engeli gösterir; Erişim Gezgini'ni seçili açar. Görev ayrılığıysa yetki genişletmeyi **önermez** |
+| "Yeni depocu için Ali'nin yetkilerinin aynısını hazırla" | Taslak ve prova; uygulayan yöneticidir |
+| "Kaç boş ERP hakkımız var?" | Sayı ve kaynağı |
+| "Kargo bağlantısını kaldırırsam ne olur?" | Etki listesi |
+| "Beş kullanıcı daha al" | Sipariş özetini hazırlar; satın almaz |
+
+## 10. Dört kullanıcıyla sınama (R1)
+
+Kâğıt üzerinde yürütüldü.
+
+| Kullanıcı | Senaryo | Sonuç |
+|---|---|---|
+| İlk kez kullanan işletme sahibi | İlk çalışanını davet etmek | Hazır rol ve bütün şirket kapsamıyla üç adım. **Risk:** boş hak yoksa Store'a geçer; dönüş çalışmazsa yarıda kalır (bölüm 7) |
+| Deneyimli yönetici | Haftada 20 erişim sorusu | Uyarıdan Erişim Gezgini'ne kişi ve işlem seçili gelir; yeniden arama yok |
+| Kurumsal yönetici | Ayrılan çalışanın erişimini kapatıp işini devretmek | Acil durdurma ile planlı devir ayrı; bütün uygulamalar tek ayrılış ekranında |
+| Yapay zekâya iş devreden | "Muhasebeyi Finans altına taşı, ne değişir?" | Prova gelir; uygulama insanda |
+
+## 11. En sık işlemler (R2)
+
+Hepsi **varsayım**.
+
+| # | İşlem | En erişilebilir yeri |
+|---|---|---|
+| 1 | Kişi davet etmek ve uygulama atamak | Yönetim › `Alt N` · telefonda `+` |
+| 2 | "Neden yapamıyor?" sorusunu yanıtlamak | Uyarıdaki bağlantı · `eg` |
+| 3 | Rol ya da şube değiştirmek | Kişi kartı |
+| 4 | Vekâlet vermek | Kullanıcılar ve Yetkiler › Vekâletler · telefonda `+` |
+| 5 | Ayrılanın erişimini kapatmak | Kişi kartı |
+| 6 | Bağlantının yetkisini yenilemek | Bildirimden bağlantı kartı |
+| 7 | Ek kullanıcı hakkı almak | Atama ekranındaki "Store'da aç" |
+
+## 12. Değerlendirme için sorular
+
+1. **Y2:** Store'da "Kurumun uygulamaları" adı doğru mu, yoksa "Edindiklerimiz" mi?
+2. **Bölüm 3.2:** On bölümü üç grupta tutmak yeterli mi? Lisanslar ve Abonelikler, Uygulamalar'ın sekmesi olabilir mi?
+3. **Bölüm 3.6:** Erişimi hemen durdur telefonda olmalı mı? Yanlışlıkla kullanma riski, acil ihtiyaca değer mi?
+4. **Bölüm 4.1:** Fiyat yalnız satın alma yetkilisine mi görünsün? (yeni ürün davranışı; Mustafa)
+5. **Bölüm 6:** Müşteri yetkilisi düğümler arasında tahsisi kendisi değiştirebilmeli mi? (yeni ürün davranışı; Mustafa)
+6. **Y7:** Lisans Merkezi ortak Rebirth oturumunu mu kullanmalı, ayrı mı kalmalı?
+
+## 13. Katalog sayfalarına sonra işlenecekler
+
+- `store.md`: "Kişiler ve Erişim" → "Kullanıcılar ve Yetkiler" (Y1); "Uygulamalarım" → kabul edilen ad (Y2).
+- `merkez-paneli.md`: Lisans Merkezi'nde "İşlerim" → "Lisans işleri" (Y4).
+- `yonetim-genel.svg`: bölüm adları metinle eşitlenir (Y5).
+- `store.md`, `uygulama-yasam-dongusu.md`: "Çatı'daki ticari yetkili" → "satın alma yetkilisi" (Y6).

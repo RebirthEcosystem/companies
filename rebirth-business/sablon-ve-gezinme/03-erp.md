@@ -236,7 +236,7 @@ Eylem çubuğunun sırası her kayıtta aynıdır (Ö): **birincil eylem** · **
 | Kısayol | İşlev | Kaynak |
 |---|---|---|
 | `Ctrl K` | Arama ve komut | Ortak (E1) |
-| `G` sonra `H` | Rebirth Home | E4 |
+| `G` sonra `H` | Rebirth Home; listede ve menüde `Ctrl K` · `ho` | E4 |
 | `G` sonra `A` | ERP başlangıcı (`ANA`) | Ö |
 | `G` sonra `W` | İşlerim (ERP süzgeci); `İ` gibi dile özgü harf ortak varsayılan olamaz (E5). Harf seçimi kullanıcı testiyle kesinleşir | Ö |
 | `F2` | Ürün rehberi; seçim imleci aynı satırın miktarına döndürür | ERP 02 |
@@ -244,7 +244,7 @@ Eylem çubuğunun sırası her kayıtta aynıdır (Ö): **birincil eylem** · **
 | `Ctrl Enter` | Birincil eylem (kesinleştir, gönder); teyit, gerekçe ya da bağımsız onay adımını atlamaz, açar (E5) | Ö |
 | `Esc` | Açılır ya da paneli kapatır; veri kaybettirmez | E1 |
 | `Alt` + `1`…`9` | İş rafındaki n'inci pencere | Ö |
-| `Ctrl Alt N` | Odaktaki alanda "Yeni …" | Ö (tarayıcının `Ctrl N` ve `Ctrl T`'si kullanılmaz) |
+| `Alt N` | Odaktaki alanda "Yeni …" | Prototip; `Ctrl Alt N` yerine (E5). Sınanacak |
 
 Kısa kodlar komut aramasındadır, kısayol değildir: `yc` Yeni cari · `ck` Cari kartı aç · `cil` Cariler · `sf` Yeni satış faturası · `is` İşlerim · `tum` Keşfet · `ra` Raporlar ve Analiz (v5 §8). Kısayollar metin girişi sırasında çalışmaz (harfli olanlar), kullanıcı değiştirebilir; `?` kısayol listesini açar (Ö).
 
