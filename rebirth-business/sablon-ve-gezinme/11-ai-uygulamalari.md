@@ -1,58 +1,56 @@
-# AI uygulamaları · Ekleme istekleri · Taslak 1
+# AI uygulamaları · Ekleme istekleri ve tasarım notları · Taslak 2
 
-21 Aralık 2026 · Tur 6. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.4'e dayanır.
+22 Aralık 2026 · Tur 6. Çalışma belgesi; bu klasör dışında hiçbir depoya ya da tasarıma aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.4'e dayanır.
 
-**Kapsam:** [AI Mail](#mail) · [AI Contacts](#contacts) · [AI Drive](#drive) · [AI Identity](#identity).
+**Kapsam:** [AI Mail](#mail) · [AI Contacts](#contacts) · [AI Identity](#identity) için **ekleme istekleri**; [AI Drive](#drive) için **tasarım notları**.
 
-> **Bu belge ötekilerden farklıdır (Mustafa'nın yönü, kural P11).** Bu dört uygulama kendi şablonuyla geliştirildi ve büyük ölçüde tamamlandı. Baştan şablon değiştirmeleri istenmez. Belge gezinme tarif etmez; yalnız **ekosisteme bağlanmak için eklenmesini istediklerimizi** ve **dokunulmayacakları** yazar.
+> **Bu belge ötekilerden farklıdır (Mustafa'nın yönü, kural P11).** Bu uygulamaların kendi şablonu var ve bitmek üzereler; **henüz hiçbiri bitmedi**. Baştan şablon değiştirmeleri istenmez, yalnız eklenmesini istediklerimiz yazılır. AI Drive ayrı durumdadır: Tezgâh dışında çalışacak tasarımı henüz yapılmadı, bu yüzden ona not düşülür.
+
+**Taslak 2'de ne değişti?** Taslak 1 gerçek ekranlar görülmeden yazılmıştı. Mustafa'nın gönderdiği ekranlar ve tasarımlar incelendi; zaten çözülmüş istekler çıkarıldı, kalanların yeri gerçek ekrana göre yazıldı.
 
 ---
 
 ## 1. Nasıl okunur?
 
-### 1.1 Dört kural
+### 1.1 Ürünler bugün nerede?
 
-1. Her istek **eklemedir**: var olan bir çubuğa, menüye ya da karta girer; var olanı yerinden oynatmaz.
-2. Ürün aynı işi başka yolla zaten yapıyorsa istek **karşılanmıştır**; yeniden yapılmaz.
-3. "Nereye" sütunu öneridir. Ürün ekibi kendi yerleşimine daha uygun bir yer seçebilir.
-4. Bir istek şablonu bozmadan yapılamıyorsa **yapılmaz**, nedeni buraya yazılır.
-
-| Öncelik | Anlamı |
-|---|---|
-| **Gerekli** | Yoksa güvenlik açığı oluşur ya da uygulama ekosistemden kopuk kalır |
-| **Faydalı** | İki uygulama arasında elle yapılan bir işi kaldırır |
-| **Sonra** | İlk sürümden sonra |
-
-### 1.2 Neye baktım?
-
-| Ürün | Görebildiğim | Göremediğim |
+| Ürün | Durum (22 Aralık) | Eklemeler nereye işlenir? |
 |---|---|---|
-| AI Identity | Depodaki 0.34.0 laboratuvar sürümü; ekranları çalıştırıldı | Yayımlanmış ürün. Depo kendini "private lab preview" diye tanımlıyor |
-| AI Mail | Design Lab'in **yeniden kurduğu örnek** (`mail.html`) ve Companies sayfası | Gerçek uygulama. Atlas: ekosistem depolarının dışında geliştiriliyor |
-| AI Contacts | Companies sayfası; Design Lab geçiş notları | Gerçek uygulama (aynı neden) |
-| AI Drive | Design Lab'deki Dosyalar ve Gezgin prototipinin kaynak kodu; Companies sayfası | Ayrı bir AI Drive uygulaması |
+| **AI Mail** | Çalışan sürüm (logosunda **Mail Command** yazıyor) eski tasarımda. [Yeni tasarım](https://claude.ai/artifact/CUdhSTFad4z27LEpRuUT5e) 25 ekran; henüz çalışan sürüme geçirilmedi | **Yalnız yeni tasarıma.** Eski arayüze ekleme yapılmaz; aynı iş iki kez çıkmasın |
+| **AI Contacts** | [Tur 3 prototipi](https://claude.ai/artifact/NwbdhirBR5SYJ21st738ti), telefon ve masaüstü | Prototipin sonraki turuna. V1 kapsamı dışındakiler "Sonra" |
+| **AI Identity** | Laboratuvar sürümü 0.34.0 | Uygulamanın kendisine |
+| **AI Drive** | Tezgâh içinde çalışan arayüz var; Companies'teki tarife uyan bağımsız uygulama tasarlanmadı | Yapılacak tasarıma (bölüm 6) |
 
-Bu yüzden AI Mail ve AI Contacts isteklerinin bir kısmı üründe **zaten var olabilir**. Bölüm 7'deki liste bunu ürün ekibinin işaretlemesi içindir.
+İncelenen: AI Mail'de Komuta merkezi, Gelen kutusu, Okuma ve zincir, Yeni ileti, Brifing, Ayarlar, Tüm ekranlar ve Mobil yazma ekranlarının kaynağı, ötekilerin adı. AI Contacts'ta kaynağın kart, yeni kişi, düzen ve yönetim bölümleri. AI Identity'de ekranlar çalıştırılarak. AI Drive'da Tezgâh ekranı ve prototip kodu.
+
+### 1.2 Dört kural
+
+1. Her istek **eklemedir**; var olanı yerinden oynatmaz.
+2. Ürün aynı işi başka yolla yapıyorsa istek **karşılanmıştır**.
+3. "Nereye" sütunu öneridir; tasarımcı daha uygun yer seçebilir.
+4. Şablonu bozmadan yapılamıyorsa **yapılmaz**, nedeni buraya yazılır.
+
+**Gerekli:** yoksa güvenlik açığı oluşur ya da uygulama ekosistemden kopuk kalır. **Faydalı:** elle yapılan bir işi kaldırır. **Sonra:** ilk sürümden sonra.
 
 ### 1.3 Dokunulmayacaklar
 
-Yerleşim ve bölmeler · menü sırası ve adları · renk, tema ve yazı · telefon alt çubuğu · tek harfli kısayollar · ana ekran. Dört kuralın dışında kalan ortak kurallar (dört yuva, Tezgâh, sol gezinme düzeni, profil önerisi) bu ürünler için **geçerli değildir**.
+Yerleşim ve bölmeler · menü sırası · renk, tema, yazı · telefon alt çubuğu · kısayollar · ana ekran. Dört yuva, Tezgâh, sol gezinme düzeni ve profil önerisi kuralları bu ürünler için geçerli değildir.
 
 ---
 
-## 2. Dördüne ortak istekler
+## 2. Ortak istekler
 
-| # | İstek | Nereye | Neden | Öncelik |
-|---|---|---|---|---|
-| O1 | **Ekosisteme çıkış yolu:** uygulamalar (Hub), bildirimler, Rebirth Hesabı | Var olan üst çubuğun sonuna ya da hesap menüsüne. Telefonda yalnız profil ekranına; alt çubuğa girmez | Kullanıcı ERP'den gelip geri dönebilmeli | Gerekli |
-| O2 | **Geldiğin kayda dön:** "‹ T-826 teklifi" | Başlığın üstünde tek satır; yalnız başka uygulamadan gelindiyse | Bağlam kaybolmasın (U4) | Gerekli |
-| O3 | **Doğrudan bağlantı:** belirli bir kaydı açan adres | Ekran değil, davranış. Yetki açılışta yeniden denetlenir; yetki yoksa kaydın adı yazmaz | Öteki uygulamaların "aç" düğmeleri buna dayanır | Gerekli |
-| O4 | **Şirketsiz tam çalışma:** şirketi olmayan kullanıcıda şirket çipi, ERP ya da "edinilebilir" düğmesi çizilmez | — | Dördü de kişisel hesapla başlar (K) | Gerekli |
-| O5 | **İlgili uygulamalar:** kayıttan ERP, CRM, WORK, Destek'e geçiş | Var olan "daha fazla" menüsü; yalnız edinilmiş ve yetkili olunan (K3) | Tek yerden devam | Faydalı |
-| O6 | `Ctrl K` içinde **Home** ve **İşlerim** satırları | Var olan komut listesinin sonu. `Ctrl K` yoksa yeni palet istenmez | Klavye kullanıcısı için O1'in kısa yolu | Faydalı |
-| O7 | Ortak AI Asistan | **Ayrı düğme istenmez.** Üründe kendi asistanı varsa (Dosya Kâhyası, Rehber Kâhyası) o kalır | İki asistan yan yana karışıklık yaratır | — |
+| # | İstek | AI Mail | AI Contacts | AI Identity | Öncelik |
+|---|---|---|---|---|---|
+| O1 | **Ekosisteme çıkış:** Uygulamalar (Hub), Bildirimler, Rebirth Hesabı | Yok. Üst çubuğun sonu; Komuta merkezinde "Tüm yetkileri dondur"dan sonra | Yok. Masaüstünde "Yeni kişi"den sonra; telefonda **Yönetim** listesinin ilk satırı | Yok. Kilit düğmesinin yanı ya da alttaki hesap alanı | Gerekli |
+| O2 | **Geldiğin kayda dön:** "‹ T-826 teklifi" | Kapsam çubuğunun başı | Kartın üstü; telefonda geri okunun yanı | Ekmek kırıntısının başı | Gerekli |
+| O3 | **Doğrudan bağlantı:** belirli bir kaydı açan adres; yetki açılışta denetlenir | İleti, yeni ileti | Kişi, kurum | Yalnız izin isteği (I3); **kasa kaydı için bağlantı yok** | Gerekli |
+| O4 | **Şirketsiz tam çalışma:** şirketi olmayanda şirket ve ERP öğesi çizilmez | "Kapsam" yalnız hesapları listeler | Kişisel alanla zaten çalışıyor | Kişisel alanla zaten çalışıyor | Gerekli |
+| O5 | `Ctrl K` içinde **Home** ve **İşlerim** satırları | "Tüm ekranlar" listesindeki **Komutlar** grubu | Arama sonuçlarındaki eylemler | Hızlı erişimdeki **Sayfalar** grubunun sonu | Faydalı |
 
-**Bildirim sayısı iki yerde tutulmaz:** uygulamanın kendi sayacı (okunmamış ileti) kalır; ortak bildirim ayrı simgedir.
+**Ortak AI Asistan düğmesi istenmez.** AI Mail'in ajan merkezi, AI Contacts'ın dış asistan bağlantıları kendi yolunu kurmuş; ikinci asistan karışıklık yaratır.
+
+Design Lab'in `mail.html` örneği O1'i üst çubukta zaten çiziyor; AI Mail aynı parçayı alabilir. Örnekteki "Meridian" düğmesinin adı artık AI Asistan'dır ve alınmaz.
 
 ---
 
@@ -60,21 +58,26 @@ Yerleşim ve bölmeler · menü sırası ve adları · renk, tema ve yazı · te
 
 ## 3. AI Mail
 
-**Korunacak özgün yanlar:** klasör ve hesapların doğrudan solda olması · liste ve okuma bölmesi · `J K R E C` · taslak rafı · Posta özeti · Karar Masası · Söz Defteri · gölge modu ve yetki haritası.
+**Korunacak özgün yanlar:** Kapsam, Sabitlenenler, Takip, Sistem grupları ve sabitlenebilen menü · Komuta merkezindeki karar kartları · taslak rafı · kontrol şeridi · yetki haritası ve seviyeler · Bana Sor · kanıt ve katman etiketleri · Arapça yerleşim.
 
-| # | İstek | Nereye | Neden | Öncelik | Kaynak |
+**Zaten çözülmüş, istenmiyor:** gönderen hesabın tahmin edilmemesi · yanlış hesaptan yanıtta kritik onay · iki adımlı gönderim · bayat kanıtla onay verilememesi · banka bilgisi değişikliğinde ajanın taslak önermemesi · benzer alan adı uyarısı · açılış ekranı seçimi · komut listesi.
+
+| # | İstek | Nereye (yeni tasarım) | Neden | Öncelik | Kaynak |
 |---|---|---|---|---|---|
-| M1 | **İşe dönüştür ▾**: Sipariş taslağı · Fırsat · Destek talebi · Dosyayı kaydet · WORK görevi | İletinin var olan eylem çubuğu; tek düğme, altında liste | E-postadan iş kaydına elle kopyalama bitsin. Taslağı hedef uygulamada yetkili kesinleştirir | Gerekli | K |
-| M2 | İletide **"Bundan doğan kayıt"** çipi: "Sipariş taslağı · ERP'de aç" | İletinin başlık satırı | Aynı ileti iki kez siparişe dönmesin | Gerekli | Ö |
-| M3 | Dışarıdan **yeni ileti aç**: alıcı, konu ve bağlı kayıt dolu gelir | Var olan yazma penceresi | ERP, CRM ve kişi kartındaki "E-posta yaz" | Gerekli | Ö |
-| M4 | Gönderen hesabın şirketi, gelinen kaydın şirketinden farklıysa **uyarı** | Yazma penceresinde Gönderen'in altı | Yanlış şirket adına gönderim | Gerekli | K kural |
-| M5 | Kişi adına tıklayınca **kişi kartı** | Var olan kişi ipucu; AI Contacts varsa orada, yoksa ortak Kişi ve Kuruluş kartı | Kişinin güncel görevi (K) | Faydalı | K |
-| M6 | Söz Defteri'nde **WORK görevine bağla** | Söz satırının menüsü | Yalnız bağlanan söz İşlerim'de görünür (K) | Faydalı | K |
-| M7 | Ekte **Dosya Kâhyası kontrolü** | Gönderim öncesi son kontrolün içinde bir satır | Gizli sayfa ya da eski fiyat listesi dışarı çıkmasın | Faydalı | K |
-| M8 | Kaydın yazışmalarını veren **salt okunur liste**: "Bu teklifin yazışmaları" | Mail'de ekran değil; öteki uygulamanın yan panelinde görünür, yalnız kendi kutumdakiler | Teklif ekranından çıkmadan bakmak | Sonra | Ö |
+| M1 | **İşe dönüştür ▾**: Sipariş taslağı · Fırsat · Destek talebi · Dosyayı kaydet · WORK görevi. Hedefte yetkili kesinleştirir | Gelen kutusunda ve zincirde, Yanıtla · Tümünü yanıtla · İlet sırasının sonu | Companies'in ana senaryosu; tasarımda henüz yok | Gerekli | K |
+| M2 | **Bundan doğan kayıt**: "Sipariş taslağı · aç" | Okuma panelinde ekin durduğu satır | Aynı ileti iki kez siparişe dönmesin | Gerekli | Ö |
+| M3 | Dışarıdan **yeni ileti**: alıcı, konu, bağlı kayıt dolu gelir; **gönderen yine seçilir** | Yeni ileti ekranı, olduğu gibi | ERP, CRM ve AI Contacts kartındaki "E-posta" düğmesi buraya gelir | Gerekli | Ö |
+| M4 | Gönderen hesabın şirketi, gelinen kaydın şirketi değilse **kritik şerit** | Var olan "Bu zincir ATL hesabına geldi" şeridinin aynısı: "Bu teklif Mobilya A.Ş.'nin" | Aynı koruma, dışarıdan gelen ileti için | Gerekli | K kural |
+| M5 | Bağlam kartında **Kişi kartını aç** ve, yetki varsa, **Faturayı aç** | Zincirdeki "Bağlam" kartının Kişi ve Fatura satırları | Bilgi orada, yolu yok | Faydalı | K |
+| M6 | **WORK görevine bağla** | Yanıt takibinde "Takibi kapat"ın yanı | Yalnız bağlanan söz İşlerim'de görünür (K) | Faydalı | K |
+| M7 | Büyük dosyada **Drive bağlantısı olarak ekle** | "48 MB · sınır aşıldı" satırında Kaldır'ın yanı | Tasarımda sınır dosya başına 2 MB; kullanıcının başka yolu kalmıyor | Faydalı | Ö |
+| M8 | Ekte **gizli sayfa ya da eski liste** uyarısı | Kontrol şeridindeki "2 ek" yazısı | Dosya Kâhyası'nın bulgusu (K) | Faydalı | K |
+| M9 | Kurumsal hesapta **kurumun belirlediği** ayar kilidi | Ayarlar'da var olan kilit simgesi; "Kurumunuz belirledi" | Tasarım "Tek sahip" modelinde: bütün ayarlar sahibin. Şirket kutusunda bazı kararlar şirketindir | Faydalı | K ilke; yer Ö |
 
-**Yapılmayacak:** Karar Masası'nı İşlerim'e taşımak. Karar Masası postanın kendi kararlarıdır; İşlerim'e yalnız atanan inceleme ve WORK'e bağlı söz düşer (K).
-**Banka bilgisi değişikliği** iletisinde "İşe dönüştür" listesi ERP cari kartını düzenleme seçeneği **sunmaz** (K).
+**M1'in kapalı olduğu yer:** Benzer alan adı ya da banka bilgisi değişikliği işaretli iletide **İşe dönüştür** çalışmaz, nedenini yazar.
+**Karar kartları İşlerim'e taşınmaz.** Komuta merkezindeki kararlar postanın kendi işidir. İşlerim'e yalnız başkasının atadığı inceleme ve WORK'e bağlı söz düşer (K).
+
+**Ad farkı (tasarım değişmez, katalog sonra uyarlanır):** Companies "Karar Masası", "Söz Defteri", "Dijital Envanter", "Posta güvenliği" diyor; tasarımda karşılıkları **Komuta merkezi**, **Yanıt takibi**, **Üyelik ve bülten**, **Güvenlik merkezi**. Hangi adın kalacağı Mustafa'nın kararıdır.
 
 ---
 
@@ -82,86 +85,129 @@ Yerleşim ve bölmeler · menü sırası ve adları · renk, tema ve yazı · te
 
 ## 4. AI Contacts
 
-**Korunacak özgün yanlar:** telefon öncelikli tek el kullanımı · harf şeridi · masaüstünde üç bölme · tek arama alanındaki Kişiler, Bağlam, Kuruluşlar, Eylemler · ilişki hafızası · Rehber Kâhyası · röntgen.
+**Korunacak özgün yanlar:** telefonda altta arama kutusu ve üç sekme (Kişiler, Düzen, Yönetim) · harf şeridi · masaüstünde boyutlanan üç bölme · alan seçici · İlişki hafızası paneli · Düzen'deki risk sırası ve bağımsız teyit · dört ayrı kaynak işlemi · asistan yetki kartı.
 
-| # | İstek | Nereye | Neden | Öncelik | Kaynak |
+**Zaten çözülmüş, istenmiyor:** asistanın alan bazında yetkisi ve kesilmesi · kurumsal kaynağın ayrılınca kaldırılması · üyesi olunmayan alanın hiç görünmemesi · silmeden önce kapsamın gösterilmesi · kritik değişiklikte bağımsız teyit · çevrimdışı kayıt.
+
+| # | İstek | Nereye (prototip) | Neden | Öncelik | Kaynak |
 |---|---|---|---|---|---|
-| C1 | Dışarıdan **kişiyi aç** ve **kişi seç** (seçip geri dön) | Var olan kişi kartı ve arama ekranı | ERP, CRM ve Dosya Talep Odası'nın muhatap seçmesi | Gerekli | K kısmen |
-| C2 | Not yazarken **hafızanın sahibi** her zaman görünür: "Kişisel" ya da "KontrolSoft" | Not alanının üstü | Kurumsal not şirkette, kişisel not kişide kalır (K) | Gerekli | K |
-| C3 | Kurumsal ilişkide **CRM'de aç · Cari kartı aç · Destek talepleri** | İlişki seçiliyken var olan "daha fazla" | Karttan işe geçiş; yalnız yetkili olunan | Faydalı | K |
-| C4 | Görüşme notundan çıkan önerilerde **hedef** yazar: "WORK görevi", "CRM notu", "Kişisel hatırlatma" | Var olan öneri kartları | Kullanıcı kaydın nereye gideceğini bilsin | Faydalı | K kısmen |
-| C5 | Dışarıdan **numara ya da adresle bul** | Ekran değil, davranış | Destek Masası'nda arayanı tanımak; yalnız kurumsal kayıtta arar | Faydalı | Ö |
-| C6 | Bakiye alanında **Bağlantı gerekli** | Var olan alan | Boş alan sıfır sanılmasın | Gerekli | K |
+| C1 | Dışarıdan **kişiyi aç** ve **kişi seç** (seçip geri dön) | Var olan kart ve arama | ERP, CRM, AI Mail ve Dosya Talep Odası muhatap seçer | Gerekli | K kısmen |
+| C2 | Not yazarken **nereye kaydedildiği**: "Atlas Yapı alanına kaydedilir · kurumun verisi" | Not kutusunda Kaydet'in solu | Kartta alan etiketi var, not yazarken yok. Kurumsal not şirkette kalır (K) | Gerekli | K |
+| C3 | **E-posta** düğmesi AI Mail'in yeni iletisini açar (M3); AI Mail yoksa cihazın uygulaması | Var olan düğme | İki uygulamanın doğal buluşma yeri | Faydalı | Ö |
+| C4 | Kurulumda "Rebirth kimliğin" → **Rebirth Hesabın** | Kurulum 1. adım; yalnız metin | Giriş hesabının ortak adı; "Identity" ile karışıyor | Faydalı | K sözlük |
+| C5 | Dışarıdan **numara ya da adresle bul** | Ekran değil, davranış | Destek Masası'nda arayanı tanımak; yalnız kurum alanında arar | Sonra | Ö |
+| C6 | Kurum alanındaki kişide **CRM'de aç · Cari kartı aç · Destek talepleri** | "Kaynak ve işlemler" kutusu | Prototip cari bilgisini V1 dışında tutuyor; bu karar korunur | Sonra | K |
+| C7 | Bakiye gösterilirse çevrimdışında **Bağlantı gerekli** | C6 ile birlikte | Boş alan sıfır sanılmasın | Sonra | K |
 
-**Sınır:** C1 ve C5 öteki uygulamalara **kişisel** rehberden sonuç vermez. "Böyle biri kişisel rehberde var" bilgisi de verilmez (K, Y).
-AI Contacts edinilmemişse öteki uygulamalar ortak Kişi ve Kuruluş kartını açar; hiçbir ekran AI Contacts'a bağımlı değildir (K4).
+**Sınır:** C1 ve C5 öteki uygulamalara **kişisel** alandan sonuç vermez; "böyle biri var" da demez (K, Y).
 
----
-
-<a id="drive"></a>
-
-## 5. AI Drive
-
-**Korunacak özgün yanlar:** klasör ağacı ve adres çubuğu · beş görünüm · dosya gezgini alışkanlıkları (`F2` ad değiştir, kes, kopyala, yapıştır, sürükle bırak) · sağ tık menüsü · Kullanım defteri · Zaman Çizgisi · Dosya Soy Ağacı.
-
-| # | İstek | Nereye | Neden | Öncelik | Kaynak |
-|---|---|---|---|---|---|
-| D1 | **Seçim kipi** bütün uygulamalarda aynı: "Bu dosyayı kullan" ve geri dön | Prototipte var; aynen korunur | CMS, Mail, LMS, Destek ek almak için ayrı pencere yapmasın | Gerekli | K PR |
-| D2 | Kullanım defterinden **kaydı aç** | Var olan kullanım satırı | "Nerede kullanılıyor?" sorusundan işin kendisine | Gerekli | K |
-| D3 | Dışarıdan **kaydın klasörünü aç** | Var olan gezgin; O2 satırıyla | Uygulama içi dosyalardan "AI Drive'da aç" (karar 3) | Gerekli | K |
-| D4 | Kişisel dosya kurumsal kayda bağlanırken üç seçenek: **Şirkete devret · Kurumsal kopya · Geçici referans** | Seçim kipinin son adımı | Çalışan ayrılınca dayanak kaybolmasın | Gerekli | K |
-| D5 | Yeni sürüm yüklenince **etki önizlemesi** açılır | Var olan yükleme akışının sonu; kullanım yoksa açılmaz | Canlı sayfa ve ders fark edilmeden değişmesin | Faydalı | K |
-| D6 | Dosya Talep Odası'nda inceleme **İşlerim**'e düşer; bağlantı odayı açar | Ekran değil, davranış | Teslim alınan belge beklemesin | Faydalı | K |
-| D7 | Şirketin kitaplığında **şirket adı** görünür | Kitaplık başlığı | Birden çok şirketle çalışanda yanlış yere yükleme | Faydalı | Ö |
-
-**Sınır:** Saklama süresi, imha ve hukuki koruma Drive Hizmeti'nindir; AI Drive bunları gösterir. Hiçbir uygulama dosya eklemek için AI Drive edinmeyi istemez (K).
+**Birlikte bakılacak bir fark:** Companies aynı kişiyi **tek kart, birden çok ilişki** olarak anlatıyor. Prototip alan başına **ayrı kayıt** tutup bunları bağlıyor ("iki kayıt bağlı olur ama birleşmez"). Prototipin yolu sahiplik açısından daha güvenlidir. Şablon değişikliği istenmez; kartta bağlı kayıtlar arasında geçiş görünürse iki anlatım aynı sonuca varır. (Ö)
 
 ---
 
 <a id="identity"></a>
 
-## 6. AI Identity
+## 5. AI Identity
 
-**Korunacak özgün yanlar:** koyu ve sessiz görünüm · liste ve ayrıntı kartı · kasa seçici · kilit düğmesi · kodun süre sayacı · Identity Graph ve erişim kaybı provası · telefon alt çubuğu (Genel, Hesaplar, Kodlar, Güvenlik, Graph).
+**Korunacak özgün yanlar:** liste ve ayrıntı kartı · alan seçici · kilit düğmesi · kodun süre sayacı · Identity Graph ve erişim provası · telefon alt çubuğu (Genel, Hesaplar, Kodlar, Güvenlik, Graph).
 
-Laboratuvar sürümünde **zaten olanlar**, yeniden istenmez: `Ctrl K` hızlı erişim · "Sırlar arama dizinine girmez" ilkesi · Hub, HR, WORK, Meridian ve Rebirth AI için izinli bağlayıcı kataloğu.
+**Zaten çözülmüş, istenmiyor:** `Ctrl K` hızlı erişim · "Sırlar arama dizinine girmez" · Hub, HR, WORK, Meridian ve Rebirth AI için izinli bağlayıcı kataloğu.
 
 | # | İstek | Nereye | Neden | Öncelik | Kaynak |
 |---|---|---|---|---|---|
-| I1 | O1 çıkış yolu **kasa kilitliyken de** çalışır; kasayı açmaz | Üst çubuktaki kilit düğmesinin yanı ya da alttaki hesap alanı | Oturum ile kasa ayrıdır (K). Görülen sürümde Hub ve bildirim yolu yok | Gerekli | K |
-| I2 | Ekosistem araması ve AI Asistan **kasadaki hiçbir kaydın adını** göstermez; "AI Identity'de ara" satırı sunar | Öteki uygulamaların arama sonucu | Hangi sitelere üye olunduğu da özel bilgidir | Gerekli | Ö; K ilkesiyle uyumlu |
-| I3 | **Ajan izin isteği** ekranı: hangi ajan, hangi hesap, hangi işlem, ne kadar süre. *İzin ver · Reddet* | Dışarıdan açılan tek kart; geçmişi var olan paylaşım ya da ajan bölümünde | Meridian ve öteki ajanlar buraya gelir | Gerekli | K |
-| I4 | Bildirimlerde **sır ve hesap adı yok**: "Kasanızda incelenecek bir konu var" | Bildirim Merkezi'ne giden metin | Kilit ekranında görünür | Gerekli | K |
-| I5 | Kurumsal kasada **şirket adı**; ayrılan çalışanda "yenilenecek parolalar" listesi | Kasa seçici; var olan güvenlik listesi | Yönetim Merkezi'nin iş devrine bağlanır | Faydalı | K |
-| I6 | Arayüz dili seçilince menü adları da o dilde | Yalnız metin; menü sırası değişmez | Türkçe arayüzde "Migration Intelligence", "Recovery Center" yazıyor; Companies "Dijital kimlik haritası", "Erişim Kaybı Provası" diyor | Faydalı | K ad |
-| I7 | Laboratuvar bölümleri son kullanıcıda görünmez: Release Integrity, Üretim ve Kabul Merkezi, Deneyim ve kabul, Service & Operations | "Uzman modülleri" listesi | Kullanıcının işi değil; büyük olasılıkla zaten planlı | Faydalı | Ö |
+| I1 | O1 çıkışı **kasa kilitliyken de** çalışır; kasayı açmaz | Kilit düğmesinin yanı | Oturum ile kasa ayrıdır (K) | Gerekli | K |
+| I2 | Ekosistem araması ve AI Asistan **kasadaki hiçbir kaydın adını** göstermez; "AI Identity'de ara" sunar | Öteki uygulamaların araması | Hangi sitelere üye olunduğu da özel bilgidir | Gerekli | Ö; var olan ilkenin devamı |
+| I3 | **Ajan izin isteği** kartı: hangi ajan, hangi hesap, hangi işlem, ne kadar süre. *İzin ver · Reddet* | Dışarıdan açılan tek kart | Meridian ve öteki ajanlar buraya gelir | Gerekli | K |
+| I4 | Bildirimde **sır ve hesap adı yok**: "Kasanızda incelenecek bir konu var" | Bildirim Merkezi'ne giden metin | Kilit ekranında görünür | Gerekli | K |
+| I5 | Kurumsal kasada **şirket adı**; ayrılan çalışanda "yenilenecek parolalar" | Alan seçici; güvenlik listesi | Yönetim Merkezi'nin iş devrine bağlanır | Faydalı | K |
+| I6 | Türkçe arayüzde Türkçe bölüm adları | Yalnız metin; sıra değişmez | "Migration Intelligence", "Recovery Center" gibi adlar Türkçe menüde İngilizce | Faydalı | Ö |
+| I7 | Laboratuvar bölümleri son kullanıcıda görünmez | "Uzman modülleri": Release Integrity, Üretim ve Kabul Merkezi, Deneyim ve kabul, Service & Operations | Kullanıcının işi değil | Faydalı | Ö |
 
-**Sınır:** Hiçbir uygulama parolayı ya da kodu AI Identity'den **okuyamaz**; giriş yaptırır ve sonucu alır (K).
+**Sınır:** Hiçbir uygulama parolayı ya da kodu **okuyamaz**; giriş yaptırır ve sonucu alır (K).
 
 ---
 
-## 7. Ürün ekipleri için işaretleme listesi
+<a id="drive"></a>
 
-Her satıra **Var · Yapılır · Uymaz (nedeni)** yazılır. "Uymaz" geçerli bir yanıttır.
+## 6. AI Drive · Tasarım notları
+
+Bağımsız AI Drive tasarlanırken kullanılacak notlardır. Tezgâh'taki **Dosyalar ve medya** penceresi kalır; iki yüz aynı dosyaları, aynı adları ve aynı sırayı kullanır.
+
+### 6.1 Tezgâh'tan aynen taşınacaklar
+
+| Parça | Neden |
+|---|---|
+| Sol gruplar: Gelenler, Son kullanılanlar, Tüm dosyalar, Benimle paylaşılanlar · **Kitaplıklar** · **İş** · **Yaşam döngüsü** | Kullanıcı iki yerde ayrı düzen öğrenmesin |
+| Geri, ileri, üst klasör; yazılabilir adres; yıldız | Dosya gezgini alışkanlığı |
+| Beş görünüm, süzgeçler, "Alt klasörler" kutusu | Medya ve belge farklı bakılır |
+| Sağ panelin sırası: önizleme · kimlik · erişim · eylemler · **Sürümler** · **kullanım** · hukuki koruma | "Güvenle değiştirebilir miyim?" sorusunun yanıtı bu sırada |
+| `F2` ad değiştir · `Ctrl X/C/V` · `Alt ↑` · `Delete` · `Shift F10` · sürükle, `Ctrl` ile kopyala | Bilgisayardaki alışkanlık |
+| Seçim kipi: "Bu dosyayı kullan" | Bütün uygulamaların dosya seçicisi; Drive Hizmeti'nin parçasıdır |
+
+### 6.2 Dışarıda farklı olacaklar
+
+| Konu | Not |
+|---|---|
+| Kabuk | Tek yüzey; pencere, ray ve `DM·1` numarası yok. Üst çubukta O1 vardır |
+| İlk açılış | Şirketsiz kullanıcı yalnız **Kişisel alanım**'ı görür. Hedefler: *İlk dosyamı yükle · Bir klasör paylaş · Bir şeyi içeriğinden bul* |
+| Kitaplıklar | Şirketi olanda şirket adıyla gruplanır; yükleme yapılan yerin şirketi başlıkta yazar |
+| **İş** grubu | Eksik dayanaklar ve Toplu görsel eşleme yalnız ERP yeteneği ve yetkisi varsa çizilir |
+| Arama | Klasör içi arama yerinde kalır. Üst çubuktaki arama **içeriğe** bakar ve sonuçta sayfayı ya da çizimin yerini gösterir (K) |
+| İki klasör yan yana | Tezgâh'ta ikinci pencere var; burada **Yanda aç** (Ö) |
+| Telefon | `Son kullanılan · Dosyalar · + · Paylaşılan · Ara`; `+`: Fotoğraf çek · Belge tara · Dosya yükle. Eşleme ve dayanak işleri masaüstündedir (Ö) |
+| Dosya Kâhyası | Sağ panelin sekmesi; kapatılınca gezgin tam çalışır (K) |
+
+### 6.3 Companies'te olup prototipte olmayanlar nereye?
+
+| Yetenek (K) | Yeri |
+|---|---|
+| Dosya Kâhyası'nın dosyalama önerileri | **Gelenler**; seçilenler birlikte incelenir |
+| Etki önizlemesi | "Yeni sürüm yükle" akışının son adımı; kullanım yoksa açılmaz |
+| Dosya Soy Ağacı | Sağ panelde Sürümler'in altında **Türetilenler** |
+| Zaman Çizgisi | Adres çubuğunun sonunda tarih seçici: "15 Kasım'daki hâli" (salt okunur, üstte şerit) |
+| Belge karşılaştırma | İki dosya seçilince eylem çubuğunda **Karşılaştır** |
+| Güncellik radarı | **İş** grubunda *Güncelliğini yitirenler* |
+| Dosya Talep Odası | Sol listede Benimle paylaşılanlar'ın altında **Talep odaları** |
+| Akıllı koleksiyon | Kitaplıklar'ın altında **Koleksiyonlar**; dosya yerinde kalır |
+| Kişisel dosyanın şirkete geçişi | Seçim kipinin ve taşımanın son adımı: **Şirkete devret · Kurumsal kopya · Geçici referans** |
+| Paylaşmadan önce alıcının göreceği hâl | "Paylaş…" penceresinin ikinci adımı |
+| Saklama yeri (bulut, hibrit, yerel) | Kitaplık ayarı; satırda küçük simge |
+
+### 6.4 Çizilecek ekranlar
+
+Gezgin (dolu, boş, kişisel) · Dosya ayrıntısı · Seçim kipi · Gelenler ve öneriler · Yeni sürüm ve etki önizlemesi · Zaman Çizgisi · Karşılaştırma · Paylaş · Talep odası (sahibi ve yükleyen dış kişi) · Arama sonucu · Çöp ve hukuki koruma · Ayarlar · Telefonda gezgin ve önizleme.
+
+### 6.5 Kararlaştırılacak ad
+
+Companies **Kullanım defteri**, prototip **Kullanım haritası** diyor. Öneri: ikisinde de **Kullanım defteri**.
+
+**Sınır:** Saklama süresi, imha ve hukuki koruma Drive Hizmeti'nindir; AI Drive gösterir. Hiçbir uygulama dosya eklemek için AI Drive edinmeyi istemez (K).
+
+---
+
+## 7. İşaretleme listesi
+
+Her satıra **Yapılır · Sonra · Uymaz (nedeni)** yazılır. "Uymaz" geçerli bir yanıttır.
 
 | Ürün | Gerekli | Faydalı | Sonra |
 |---|---|---|---|
-| Dördü | O1 · O2 · O3 · O4 | O5 · O6 | — |
-| AI Mail | M1 · M2 · M3 · M4 | M5 · M6 · M7 | M8 |
-| AI Contacts | C1 · C2 · C6 | C3 · C4 · C5 | — |
-| AI Drive | D1 · D2 · D3 · D4 | D5 · D6 · D7 | — |
+| Üçü | O1 · O2 · O3 · O4 | O5 | — |
+| AI Mail | M1 · M2 · M3 · M4 | M5 · M6 · M7 · M8 · M9 | — |
+| AI Contacts | C1 · C2 | C3 · C4 | C5 · C6 · C7 |
 | AI Identity | I1 · I2 · I3 · I4 | I5 · I6 · I7 | — |
+
+O2 ve O3 öteki uygulamalar çalışmaya başlayınca anlam kazanır; tasarımda yeri ayrılır, bağlanması sonra yapılabilir.
 
 ## 8. Öteki ürünler bu dördünü nasıl çağırır?
 
-Bu tablo ERP, CRM ve öteki ekranları yapanlar içindir. **Uygulama edinilmemişse** sağ sütun geçerlidir; düğme bozuk ya da boş kalmaz.
+**Uygulama edinilmemişse** sağ sütun geçerlidir; düğme bozuk ya da boş kalmaz.
 
 | Öteki ekrandaki düğme | Açılan | Uygulama yoksa |
 |---|---|---|
-| E-posta yaz | AI Mail yazma penceresi (M3) | İletişim Merkezi'nin gönderim penceresi; o da yoksa cihazın e-posta uygulaması |
+| E-posta yaz | AI Mail yeni ileti (M3) | İletişim Merkezi'nin gönderim penceresi; o da yoksa cihazın e-posta uygulaması |
 | Kişiyi aç | AI Contacts kartı (C1) | Ortak Kişi ve Kuruluş kartı |
-| Dosya ekle | Ortak seçim kipi (D1) | Aynısı; Drive Hizmeti'ndedir |
-| AI Drive'da aç | Gezgin (D3) | Düğme çizilmez |
+| Dosya ekle | Ortak seçim kipi | Aynısı; Drive Hizmeti'ndedir |
+| AI Drive'da aç | AI Drive, aynı klasör | Tezgâh'ta Dosyalar ve medya; o da yoksa düğme çizilmez |
 | Ajan bu hesabı kullansın | AI Identity izin kartı (I3) | Yalnız resmî API bağlantısı: Bağlantılarım |
 
 ## 9. Dört kullanıcıyla sınama (R1)
@@ -170,23 +216,24 @@ Kâğıt üzerinde yürütüldü.
 
 | Kullanıcı | Senaryo | Sonuç |
 |---|---|---|
-| Yalnız AI Mail kullanan kişi | Şirketi yok, ERP yok | O4: ekosistem düğmeleri yük olmaz; "İşe dönüştür"de yalnız kullanabildikleri görünür, hiçbiri yoksa düğme çizilmez |
-| Deneyimli operasyon çalışanı | ERP'den e-posta yazıp teklife dönmek | M3 ve O2. **Risk:** iki uygulama iki sekmede açılırsa dönüş satırı işe yaramaz; aynı sekme mi, yeni sekme mi Tur 8'de kesinleşir |
+| Yalnız AI Mail kullanan kişi | Şirketi ve ERP'si yok | İşe dönüştür'de yalnız kullanabildikleri görünür; hiçbiri yoksa düğme çizilmez |
+| Deneyimli operasyon çalışanı | ERP'den e-posta yazıp teklife dönmek | M3 ve O2. **Risk:** gönderen seçimi zorunlu, bu yüzden bir adım fazladır; kaydın şirketine ait hesaplar üstte sıralanırsa hızlanır |
 | Kurumsal yönetici | Çalışan ayrılıyor | Kişisel kutu, rehber ve kasa kişide; kurumsal olanlar devredilir (K) |
 | Yapay zekâya iş devreden | Ajan kargo paneline girecek | I3 kartı; parola ajana gitmez |
 
 ## 10. Değerlendirme için sorular
 
-1. **P11 ve §1.1:** "Yalnız ekleme" ilkesi yeterince sıkı mı? Zorunlu saydığımız dört şey (yetki, ortak kayıt, geçiş, çıkış yolu) doğru mu?
-2. **§2 O1:** Telefonda çıkış yolunun yalnız profil ekranında olması yeterli mi?
-3. **§2 O7:** Bu dört uygulamada ortak AI Asistan düğmesini istememek doğru mu, yoksa ekosistem tutarlılığı için gerekli mi?
-4. **§3 M1–M2:** "İşe dönüştür" AI Mail'in özgün akışını bozar mı? Karar Masası ile çakışır mı?
-5. **§6 I2:** Kasadaki kayıt adlarını ekosistem aramasına hiç vermemek fazla mı katı?
-6. **§8:** "Uygulama yoksa" sütununda eksik bir yol var mı?
-7. Gerekli saydıklarımdan **ilk sürümü geciktirmeye değmeyen** var mı?
+1. **§1.2, P11:** "Yalnız ekleme" ilkesi yeterince açık mı?
+2. **§2 O1:** Telefonda çıkışın yalnız Yönetim ya da profil ekranında olması yeterli mi?
+3. **§3 M1–M2:** "İşe dönüştür" yanıtlama düğmelerinin yanında AI Mail'in akışını bozar mı?
+4. **§3 M9:** AI Mail'in "Tek sahip" modeli şirket kutularında yeterli mi, yoksa kurum politikası ilk sürümde mi gerekir?
+5. **§4:** Tek kart ile alan başına ayrı kayıt arasındaki farkı Companies mi, prototip mi belirlemeli?
+6. **§6:** AI Drive notlarında eksik ekran ya da yanlış yerleştirilmiş yetenek var mı?
+7. "Gerekli" saydıklarımdan **ilk sürümü geciktirmeye değmeyen** var mı?
 
 ## 11. Katalog sayfalarına sonra işlenecekler
 
-- `ai-drive.md`: ERP, mail ve öteki uygulamalardaki "Gözat"ın Drive Hizmeti'nin ortak seçim kipi olduğu; "AI Drive'ı seçim için açar" cümlesi AI Drive gerekiyormuş gibi okunuyor.
-- `ai-identity.md`: ekosistem aramasının kasadaki adları göstermediği (I2 kabul edilirse).
-- `ai-mail.md`: iletiden doğan kaydın iletide görünmesi (M2 kabul edilirse).
+- `ai-mail.md`: Karar Masası, Söz Defteri, Dijital Envanter, Posta güvenliği adları (§3).
+- `ai-contacts.md`: tek kart ile alan başına kayıt (§4).
+- `ai-drive.md`: "Gözat düğmesi AI Drive'ı seçim için açar" cümlesi AI Drive gerekiyormuş gibi okunuyor; açılan Drive Hizmeti'nin seçim kipidir.
+- `ai-identity.md`: ekosistem araması kasadaki adları göstermez (I2 kabul edilirse).

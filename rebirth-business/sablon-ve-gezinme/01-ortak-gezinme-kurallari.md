@@ -2,7 +2,7 @@
 
 21 Aralık 2026 · Proje belgesi. Bu klasör dışında hiçbir depoya aktarılmaz; kalıcı yeri sonra belirlenir (Mustafa, 21 Aralık). Bütün ürünlerin menüleri bu kurallarla yazılır.
 
-**Sürüm 1.4 (21 Aralık, Tur 5 sonucu):** P9'un güvenlik sınırı onaylandı ve düzeltildi; yeni kurallar **P10** (kendi sayfam) ve **P11** (bitmiş ürünün şablonu değiştirilmez). P11 Mustafa'nın yönüdür, ChatGPT henüz değerlendirmedi. Yeni yerler **(1.4)** ile işaretlidir.
+**Sürüm 1.4 (21 Aralık, Tur 5 sonucu):** P9'un güvenlik sınırı onaylandı ve düzeltildi; yeni kurallar **P10** (kendi sayfam) ve **P11** (kendi şablonu olan ürünün şablonu değiştirilmez). P11 Mustafa'nın yönüdür, ChatGPT henüz değerlendirmedi. Yeni yerler **(1.4)** ile işaretlidir.
 
 **Sürüm 1.3 (21 Aralık, Tur 4 sonucu):** K8 kayıt türü bazında netleşti, P9'a güvenlik sınırı eklendi. Yeni yerler **(1.3)** ile işaretlidir.
 
@@ -290,7 +290,7 @@ Hiçbir liste kalmazsa grup çizilmez. Ürün belgelerindeki "Ortak kayıtlar" t
 
 **P10 · Kendi sayfam (1.4).** Kişinin kendisiyle ilgili kayıtları, başkalarının kaydını yönettiği ekranlardan ayrı bir yüzdür: HR'da **Benim**, LMS'te **Eğitimlerim**. İkinci uygulama ya da hesap gerekmez. Uzman ve yönetici menüsünde **Ayarlar'ın hemen üstünde** durur; menü uzunsa bu iki satır altta sabit kalır, kaydırınca kaybolmaz. Kişi bu yüzde yönetici yetkisini kendi talebi için kullanamaz. Ayrıntı: 10 §1.1.
 
-**P11 · Bitmiş ürünün şablonu değiştirilmez (1.4; Mustafa'nın yönü, 21 Aralık).** AI Mail, AI Contacts, AI Drive ve AI Identity kendi şablonlarıyla geliştirildi ve büyük ölçüde tamamlandı. Bu belgeler onlardan yerleşim, menü sırası, renk, kısayol ya da alt çubuk değişikliği **istemez**; yalnız **ekleme** ister. Ekleme var olan bir yere yapılır, var olanı yerinden oynatmaz; ürün aynı işi başka yolla zaten yapıyorsa istek karşılanmış sayılır. Ortak kurallardan yalnız yetki (Y), ortak kayıt (K1, K4), geçiş (U) ve ekosisteme çıkış yolu zorunludur. Ayrıntı: 11.
+**P11 · Kendi şablonu olan ürünün şablonu değiştirilmez (1.4; Mustafa'nın yönü, 21–22 Aralık).** AI Mail, AI Contacts ve AI Identity kendi şablonlarıyla geliştiriliyor; henüz bitmediler ama bitmek üzereler. Bu belgeler onlardan yerleşim, menü sırası, renk, kısayol ya da alt çubuk değişikliği **istemez**; yalnız **ekleme** ister. Ekleme var olan bir yere yapılır; ürün aynı işi başka yolla zaten yapıyorsa istek karşılanmış sayılır. Eklemeler ürünün **sıradaki** tasarımına işlenir, yerine geçilecek eski arayüze değil. AI Drive'ın bağımsız tasarımı henüz yapılmadığı için ona tasarım notu yazılır. Ortak kurallardan yalnız yetki (Y), ortak kayıt (K1, K4), geçiş (U) ve ekosisteme çıkış yolu zorunludur. Ayrıntı: 11.
 
 **P6 · Tezgâh bir çalışma ortamıdır, uygulama değildir.** Kullanıcı ERP'yi açarak Tezgâh'a girer ve orada CRM fırsatını da açabilir (U5). Hub'da ayrı kutucuk yoktur. **(1.1)** Tek Tezgâh vardır: ray seçili ürünündür, etkin pencereye göre değişmez; başka ürün seçilince pencereler ve iş rafı yerinde kalır (06 §9.1).
 
