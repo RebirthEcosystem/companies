@@ -32,17 +32,17 @@ Aynı müşteri alanındaki iki şirket farklı ülke paketleri seçebilir. Pake
 
 ### Ülke paketleri bir bakışta
 
-| | Türkiye | Birleşik Arap Emirlikleri | Suudi Arabistan |
-|---|---|---|---|
-| Belge dili | Türkçe, İngilizce | Arapça, İngilizce | Arapça, İngilizce |
-| Yazım yönü | Soldan sağa | Arapça belgede sağdan sola | Arapça belgede sağdan sola |
-| Para birimi | Türk lirası | BAE dirhemi | Suudi riyali |
-| Elektronik belge türleri | e-Fatura, e-Arşiv, e-İrsaliye, e-Defter | İşletmeler ve kamu arasında yapılandırılmış elektronik fatura ve alacak dekontu | Vergi faturası (işletmeye), basitleştirilmiş vergi faturası (tüketiciye), alacak ve borç dekontları |
-| Ülke paketinde yerleşik | Belge türleri, alanlar, doğrulama, numaralama, vergi hesabı, hesap planı şablonu, iş günü takvimi | Belge türleri, alanlar, doğrulama, vergi hesabı, iş günü takvimi | Belge türleri, alanlar, doğrulama, belge zinciri ve karekod, vergi hesabı, iş günü takvimi |
-| Entegrasyonla çözülen | Belgenin iletimi, yetkili elektronik belge sağlayıcısı üzerinden | Belgenin iletimi ve vergi idaresine raporlanması, yetkili hizmet sağlayıcısı üzerinden | Belgenin onaya ve bildirime gönderilmesi, vergi idaresinin sistemiyle |
-| Beyan | Beyana esas raporlar ve defterler ülke paketinde; beyanın gönderimi mali müşavirde | Beyana esas raporlar ülke paketinde | Beyana esas raporlar ülke paketinde |
+| | Türkiye | Birleşik Arap Emirlikleri | Suudi Arabistan | Amerika Birleşik Devletleri |
+|---|---|---|---|---|
+| Belge dili | Türkçe, İngilizce | Arapça, İngilizce | Arapça, İngilizce | İngilizce |
+| Yazım yönü | Soldan sağa | Arapça belgede sağdan sola | Arapça belgede sağdan sola | Soldan sağa |
+| Para birimi | Türk lirası | BAE dirhemi | Suudi riyali | ABD doları |
+| Elektronik belge türleri | e-Fatura, e-Arşiv, e-İrsaliye, e-Defter | İşletmeler ve kamu arasında yapılandırılmış elektronik fatura ve alacak dekontu | Vergi faturası (işletmeye), basitleştirilmiş vergi faturası (tüketiciye), alacak ve borç dekontları | İşletmeler arasında zorunlu elektronik belge yok; fatura ve alacak dekontu PDF veya yapılandırılmış biçimde, kamuya satışta istenen elektronik fatura |
+| Ülke paketinde yerleşik | Belge türleri, alanlar, doğrulama, numaralama, vergi hesabı, hesap planı şablonu, iş günü takvimi | Belge türleri, alanlar, doğrulama, vergi hesabı, iş günü takvimi | Belge türleri, alanlar, doğrulama, belge zinciri ve karekod, vergi hesabı, iş günü takvimi | Belge türleri, alanlar, eyalet ve posta kodu adres biçimi, muafiyet belgesi kaydı, iş günü takvimi |
+| Entegrasyonla çözülen | Belgenin iletimi, yetkili elektronik belge sağlayıcısı üzerinden | Belgenin iletimi ve vergi idaresine raporlanması, yetkili hizmet sağlayıcısı üzerinden | Belgenin onaya ve bildirime gönderilmesi, vergi idaresinin sistemiyle | Eyalet ve yerel satış vergisi oranları, yetkili vergi hesaplama sağlayıcısından |
+| Beyan | Beyana esas raporlar ve defterler ülke paketinde; beyanın gönderimi mali müşavirde | Beyana esas raporlar ülke paketinde | Beyana esas raporlar ülke paketinde | Satış vergisi beyanına esas raporlar ülke paketinde; beyanın gönderimi vergi hesaplama sağlayıcısında veya mali danışmanda |
 
-Sağlayıcı bağlantıları [Entegrasyon Merkezi](../urunler/entegrasyon.md)’nden kurulur; sonucu belirsiz belge kendiliğinden yeniden gönderilmez. Tüketiciye satışta belge yükümlülüğü ülkeden ülkeye değişir; [POS](../urunler/pos.md) ve [E-Ticaret](../urunler/e-ticaret.md) hangi belgenin gerektiğini ülke paketinden öğrenir. Başka ülkelerin paketleri eklendikçe bu tabloya satır olarak girer.
+Sağlayıcı bağlantıları [Entegrasyon Merkezi](../urunler/entegrasyon.md)’nden kurulur; sonucu belirsiz belge kendiliğinden yeniden gönderilmez. Tüketiciye satışta belge yükümlülüğü ülkeden ülkeye değişir; [POS](../urunler/pos.md) ve [E-Ticaret](../urunler/e-ticaret.md) hangi belgenin gerektiğini ülke paketinden öğrenir. Başka ülkelerin paketleri eklendikçe bu tabloya sütun olarak girer.
 
 Yeni bir paket sürümü geçmişte kesinleşmiş belgeleri değiştirmez. Bir arayüz dilinin bulunması o ülkedeki bütün mevzuat işlemlerinin desteklendiği anlamına gelmez.
 
