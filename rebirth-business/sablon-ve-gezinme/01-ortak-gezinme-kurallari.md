@@ -1,0 +1,270 @@
+# Ortak gezinme kuralları · Sürüm 1 (mutabık)
+
+21 Aralık 2026 · Proje belgesi. Bu klasör dışında hiçbir depoya aktarılmaz; kalıcı yeri sonra belirlenir (Mustafa, 21 Aralık). Bütün ürünlerin menüleri bu kurallarla yazılır.
+
+**Durum:** ChatGPT bu kuralları 21 Aralık'ta aşağıdaki düzeltmelerle onayladı; Mustafa büyüme ilkesini ve dil stratejisini ayrıca onayladı. Sürüm 1'de işlenenler: dil ve pazar aşamaları, büyüme ilkesi ve kullanım profilleri (T), iş hedefiyle başlayan ilk kullanım, Home kısayolu, İşlerim'in üç grubu, ortak hizmetlerin kayıt ekranı ilkesi, yetenek ve yetkiye dayalı görünürlük, ortak şablon değişikliğinin etkisi, dört kullanıcı ölçütü.
+
+## T · Ticari bağlam gezinmeyi nasıl etkiler?
+
+Müşteri dağılımı ve pazar planı iç bağlamdır, bu klasöre yazılmaz. Gezinmeyi etkileyen sonuçları şunlardır:
+
+- Ürün, tek kişilik işletmeden çok şirketli kuruma kadar aynı deneyimle kullanılır. Küçük işletme desteğe ihtiyaç duymadan kendi başına kurabilmeli; büyük kurum yetki, denetim ve düğüm derinliğini aynı üründe bulabilmelidir.
+- Arayüz önce Türkçe ve İngilizcedir. Arapça ve sağdan sola arayüz sonraki aşamadadır (T4).
+
+**T0 · Büyüme ilkesi (Mustafa'nın onayı).** *Kullanıcının işletmesi büyüdükçe öğrendiği yazılım aynı kalır, kullanabildiği yetenekler genişler.* Küçük işletme için ikinci bir ürün deneyimi tasarlanmaz: tek ERP, tek bileşen sistemi, ortak iş kuralları.
+
+| # | Kural | Neden |
+|---|---|---|
+| T1 | **Derinlik katmanlıdır, gizli değil.** Çok şirket, ayrıntılı yetki, denetim ve düğüm öğeleri yalnız onları kullanan kuruma görünür; küçük işletmenin menüsünde boş yer kaplamaz | Küçük işletme yorulmamalı; büyük kurum aynı üründe derinliği bulmalı |
+| T2 | **İlk kullanım bir iş hedefiyle başlar, kurulum listesiyle değil.** Başlangıçta doğrudan hedefler sunulur (ör. ilk müşterimi ekle, ürünlerimi içeri aktar, ilk teklifimi hazırla, ilk satışımı yap, banka hesabımı bağla). Bir zorunluluk (depo düzeni, banka bağlantısı, e-belge) yalnız onu gerektiren işlemden hemen önce istenir: yalnız teklif hazırlamak isteyen kullanıcı e-belge kurulumunu beklemez. Hedefler menü öğesi değildir; tamamlandıkça çekilir. AI Asistan burada kurulum danışmanı, kullanım eğitmeni ve ilk destek temsilcisidir | Kendi başına edinme, kurma ve kullanma; amaç bütün ayarları doldurmak değil, ilk gerçek işi bitirmek |
+| T3 | **Çalışma ortamı ile karmaşıklık ayrıdır.** Ürünün kipi değişmez; değişen kullanım profilidir (aşağıdaki tablo). ERP'nin çalışma ortamı her profilde Tezgâh'tır. Kullanıcıya ilk girişte "Tezgâh mı, tek yüzey mi?", "yoğunluk" gibi tasarım terimleriyle seçim sorulmaz. Profil şirket büyüklüğünden çok kullanıcının rolü, işi ve alışkanlığıyla belirlenir: küçük işletmenin deneyimli muhasebecisi yoğun profili, büyük şirketin seyrek kullanıcısı sade profili kullanabilir | Tek ürün, düşük bakım maliyeti; kullanıcı büyüdükçe yeniden öğrenmez |
+| T4 | **Yön ve dil değişikliğine hazır mimari.** Şimdilik sağdan sola ekran ve prototip hazırlanmaz; Arapça için ayrı tasarım ve test turu ikinci aşamada yapılır. Ama bugünden: arayüz metinleri çok dilli altyapıdan gelir; bileşenler yön değişikliğine elverişli kurulur (yerleşim "sol / sağ" yerine "başlangıç / bitiş" kenarıyla tanımlanır); arayüz dili, belge dili, ülke paketi ve para birimi birbirinden bağımsız seçilir | Arapça bugünkü geliştirmeyi uzatmamalı; sonradan eklenmesini zorlaştıracak karar da alınmamalı |
+
+**Kullanım profilleri** (ERP örneği; ChatGPT, Mustafa onayı):
+
+| Özellik | Sade | Standart | Yoğun |
+|---|---|---|---|
+| Çalışma ortamı | Tezgâh | Tezgâh | Tezgâh |
+| Başlangıç | Yönlendirmeli (iş hedefleri) | Kişisel kokpit | Kayıtlı çalışma düzeni |
+| Menü | Temel işlevler | Role göre (başlangıç düzenleri, menü v5 §9) | Özelleştirilmiş |
+| Pencereler | Tek pencere ağırlıklı | Çoklu pencere | Çoklu pencere ve ekran |
+| Bilgi yoğunluğu | Rahat | Standart | Yoğun |
+| Gelişmiş alanlar | İhtiyaç hâlinde | Role göre | Kullanıcı tercihine göre |
+| AI Asistan | Rehberlik ağırlıklı | İşlem desteği | Görev devri ve otomasyon |
+
+Profil bir **başlangıç düzenidir, yetki değildir** (menü v5 §9): profil değişince yerleşim değişir, hiçbir komut erişilir ya da erişilmez hâle gelmez.
+
+**T3a · Profil önerisi.** Sistem kullanım davranışından profil önerebilir ("Son zamanlarda birden fazla belgeyle birlikte çalışıyorsunuz. Belgeleri yan yana açabileceğiniz düzeni denemek ister misiniz?"). Kullanıcının açık tercihi olmadan düzen değişmez. Kullanıcı deneyebilir, eski düzenine dönebilir ve öneriyi bir daha görmemeyi seçebilir.
+
+**T2a · İlk kullanım hedeflerinin sahibi ürünün kendisidir.** Her ürün kendi başlangıç hedeflerini tanımlar (CRM: ilk müşterini ekle, ilk fırsatını oluştur, ilk görüşmeni kaydet, ilk teklifini hazırla). Home aynı hedeflerin ortak görünümünü sunar. İlerleme tek kayıttır: CRM'de tamamlanan hedef Home'da da tamamlanmış görünür.
+
+**T5 · Menü adları her profilde aynıdır.** Sade profilde farklı ad kullanılmaz (T0). Sade profilde:
+- Ray alan adlarını **tam metin** gösterir; iki harfli kodlar (`CR`, `FN`) yalnız daraltılmış rayda görünür ve daraltılmış ray deneyimli kullanıcının seçimidir.
+- Her alan adının altında kısa açıklama durur; yoğun profilde açıklama çekilebilir.
+- Gündelik dil **eşanlamlı** olarak komut aramasında her profilde çalışır.
+
+| Alan | Açıklama (sade profil) | Arama eşanlamlıları |
+|---|---|---|
+| Satış | Teklifler, siparişler ve faturalar | satışlarım, fatura kes |
+| Satın Alma | Tedarikçilerden yapılan alımlar | alışlarım, mal al |
+| Cari | Müşteri ve tedarikçi hesapları | müşterilerim, borçlarım |
+| Ürünler | Sattığınız ürün ve hizmetler | ürünlerim, hizmetlerim |
+| Finans | Kasa, banka, tahsilat ve ödeme | param, para durumum |
+| Stok ve Depo | Eldeki ürünler ve hareketleri | mevcutlar, envanter |
+| Raporlar ve Analiz | İşletmenizin performansı | kazancım, satış durumum |
+
+İngilizce adlar kelime kelime çevrilmez, yerelleştirilir. "Cari" kavramının İngilizce kullanıcıya nasıl sunulacağı ayrıca değerlendirilecek (bölüm S, açık).
+
+**Dayanak:** Design Lab 1.2 (`02-ortak-erisim`, `04-kabuk-kipler-yogunluk`, `07-urun-siniri`) korunur; değişen yerler aşağıda "1.2'den farkı" diye işaretlidir. Ürün kuralları Companies'ten gelir. Şablon haritasındaki sekiz karar burada kural olarak yazılmıştır.
+
+## G · Gezinme öğesi nasıl yazılır?
+
+**G1 · Her gezinme öğesi üç soruya yanıt verir.**
+1. Kullanıcı bu öğeyi hangi ihtiyacı için arayacak?
+2. Bu ihtiyaca başka hangi yollardan ulaşabilecek?
+3. Bu öğe neden tam olarak burada bulunmalı?
+
+Yanıtı olmayan öğe menüye girmez. Menü ağacı özellik envanteri değildir.
+
+**G2 · Ana çalışma ekranlarına en az iki doğal yoldan ulaşılır.** Yollar: menü, arama ve komut, ilgili kayıt, AI Asistan, İşlerim veya bildirim (ChatGPT E). Sihirbazın ara adımı, onay penceresi ve yalnız bir kayıt üzerinden anlam kazanan ekran için yapay ikinci giriş üretilmez. Ayar ekranları ana çalışma ekranı sayılmaz; ikinci yolları komut aramasıdır.
+
+**G3 · Menü satırı dört yapı taşından biridir.** Başlat (eylem), Kayıtlar (liste ve görünümleri), Bekleyenler (kuyruk), İzleme ve analiz. Belge dönüşümü ("Siparişe çevir", "Faturala") ve kayda uygulanan eylem menü satırı değildir; kaydın kendisindedir. (Kaynak: menü v5 §3–4; korunur.)
+
+**G4 · Görünüm satır değildir.** "Borçlu müşteriler" bir listenin görünümüdür; listede sekme ya da açılır olur, istenirse favoriye sabitlenir (menü v5 §3).
+
+## E · Ortak erişim (sekiz nokta)
+
+| # | Erişim | Yer | 1.2'den farkı |
+|---|---|---|---|
+| 1 | Ürün kimliği | Sol baş | İşlevi her üründe aynı: **o ürünün başlangıcı** (ERP başlangıcı, CRM Bugün, CMS başlangıcı). Home'a götürmez |
+| 2 | Arama ve komut (`Ctrl K`) | Üst çubuk ortası | Komut sonuçlarında AI Asistan'a "Bunu yap" satırı (E2) |
+| 3 | **AI Asistan** | Aramanın yanında | 1.2'de adı "Meridian". Meridian artık ayrı ürün; Hub'dan açılır (karar 1) |
+| 4 | Bildirimler | Üst çubuk, sayıyla | — |
+| 5 | Uygulamalar (Hub) | Sağ üst, ızgara | İlk satır **Home** (ekosistemin kişisel başlangıcı) ve, Tezgâh açıksa, **Çalışma alanına dön**. Tezgâh Hub'da ayrı uygulama değildir. Home'un öteki yolları E4'te |
+| 6 | Hesap, ayarlar, yardım | Sağ üst, avatar | Hesap menüsünde yalnız kişisel tercihler (A1) |
+| 7 | **Çalışma bağlamı** | Üst çubuk çipi | 1.2'de "Etkin kapsam". Çip iki bilgiyi ayrı gösterir: **çalışma şirketi** (kimin adına işlem yapıyorum) ve **görüntüleme kapsamı** (hangi şirketlerin kayıtlarını görüyorum). Örnek: üç şirketin faturalarını birlikte görürken Mobilya A.Ş. adına çalışmak. Komutlar: "Çalışma şirketini değiştir", "Kapsamı değiştir" (Companies sözlüğü) |
+| 8 | **İşlerim** ve **açık çalışmalar** | Üst çubuk (İşlerim, sayıyla) + iş rafı (açık pencere ve taslak) | 1.2'de tek erişim ("açık işler"). İkiye ayrıldı (karar 5); İşlerim'e ne düşeceği bölüm İ'de |
+
+**E1 · Değişmeyenler** (1.2 `02`'den): ekosistem köşesi üst çubuğun bitiş köşesidir (soldan sağa dillerde sağ üst; T4); kişisel ayarlar ve yardım hesap menüsündedir; `Ctrl K` başka işe verilmez; yüzen yardımcı düğmesi yoktur; çalışma bağlamı hep görünür; yarım iş kaybolmaz; `Esc` veri kaybettirmez. 1.2'deki "yetkim yoksa görürüm ama yapamam" ifadesi şirketler arası mahremiyet için fazla geniştir; yerine bölüm Y gelir.
+
+**E2 · İşi söyleyerek yapmak** (ChatGPT E). Her ürün için şu soru yanıtlanır: kullanıcı ekranın yerini bilmeden, yapmak istediği işi söyleyerek o işi başlatabilir mi? AI Asistan ve komut alanı aynı komut kaydını kullanır (menü v5 §8); AI Asistan işi başlatır, kesinleştirme ve onay kuralları değişmez.
+
+**E3 · Ortak çubuğun sadeleştiği ve olmadığı ortamlar** şablon haritası bölüm 4'tedir.
+
+**E4 · Home'a erişim.** Ortak çubuğa yeni zorunlu düğme eklenmez.
+
+| Erişim | Hedef |
+|---|---|
+| Ürün logosu | O ürünün başlangıcı |
+| Hub'ın ilk satırı | Rebirth Home |
+| Komut araması ("Home") | Rebirth Home |
+| `G` ardından `H` | Rebirth Home (masaüstü) |
+| Hub › Çalışma alanına dön | Açık Tezgâh düzeni |
+
+Kısayol metin girişi sırasında çalışmaz; kullanıcı kapatabilir ya da değiştirebilir. Home'a geçiş açık belgeleri kapatmaz, çalışma şirketini değiştirmez, yarım işi kaybettirmez.
+
+**E5 · Klavye kısayolları.**
+- Ortak varsayılan kısayollar Türkçe ve İngilizce klavyede aynı tuşla basılabilir: `İ`, `Ş`, `Ğ` gibi bir dile özgü harf varsayılan olmaz.
+- Tarayıcı ve işletim sistemi kısayollarıyla (`Ctrl N`, `Ctrl T`, `Ctrl W`, `Ctrl P`…) çakışma ayrıca denetlenir.
+- Kritik işlem kısayolu zorunlu karar adımını atlamaz: `Ctrl Enter` kesinleştirmeyi başlatır; teyit, gerekçe ya da bağımsız onay adımı yine açılır.
+- Harfli kısayollar metin girişinde çalışmaz; kullanıcı değiştirebilir; `?` listeyi açar.
+
+## Y · Görünürlük ve yetki
+
+| Durum | Davranış |
+|---|---|
+| Kaydı görme yetkim yok | Kayıt da varlığı da gösterilmez: listede, aramada, sayıda, AI Asistan yanıtında yoktur |
+| Kaydı görüyorum, işlem yetkim yok | İşlem kapalı görünebilir; gerekçesi ve kimden isteneceği gösterilir |
+| Ürün hakkı yok | Ticari kapsamı görmeye yetkili kişiye edinme seçeneği gösterilebilir; ötekilere gösterilmez |
+| İşlem geçici olarak engelli (dönem kapalı, bağlantı kesik, onay bekliyor) | Nedeni ve mümkünse çözüm yolu gösterilir |
+
+**Y1 · Ortak kayıtta görünürlüğü yetenek ve yetki belirler, edisyon değil.** Bir ortak kaydın (cari, ürün, teklif) hangi bölüm ve işlemlerinin görüneceğini kurumun edindiği Ticari Çekirdek yeteneği ile kullanıcının alan ve işlem yetkisi belirler. Bir uygulamanın edisyonunu (ör. ERP) edinmiş olmak tek başına belirleyici değildir.
+
+## İ · İşlerim, kuyruk ve ürün günü
+
+| Kavram | Ne gösterir | Örnek |
+|---|---|---|
+| **İşlerim** (ortak, erişim 8) | Yetkili olduğum bütün uygulamalardan üç grup (Companies `platform/islerim.md`): **Onayımda** (kararımı bekleyen), **Bana atanan** (yapmam ya da incelemem gereken), **Beklediklerim** (benim başlattığım, başkasından beklediğim) | Onayımı bekleyen iskonto; bana atanmış kur farkı incelemesi; onaya gönderdiğim limit artışı |
+| **Ürün içindeki İşlerim** | Ortak İşlerim'in o ürüne süzülmüş hâli; süzgeç (ör. **ERP**) görünür ve kaldırılabilir | ERP rayındaki `İŞ` |
+| **Bekleyenler** (operasyonel kuyruk) | Alanın bütün kuyruğu, kime atandığından bağımsız; İşlerim'in üç grubuyla karışmaz | Şirketin 500 vadesi geçmiş faturası: Cari › Bekleyenler'de; benim İşlerim'imde değil |
+| **Ürün günü ekranı** (ör. CRM Bugün) | O ürünle günümü yönetmem için görevler ve **sinyaller** | Hareketsiz fırsat bir sinyaldir, görev değildir |
+| **Bildirimler** | Bilmem gereken gelişmeler | Paylaşılan dosya |
+
+**İ1 · Sinyalden görev doğabilir, kendiliğinden doğmaz.** Kullanıcı ya da yetkilendirilmiş otomasyon sinyalden görev üretir; o zaman görev İşlerim'e düşer.
+
+**İ2 · Tek kuyruk, çok giriş.** Aynı kuyruk birden çok yerden açılabilir; hepsi aynı kayıtları gösterir, ayrı liste tutulmaz. Örnek, kur farkı: Cari › Bekleyenler (ana giriş), Finans › Bekleyenler (ikinci giriş), İşlerim (yalnız bana atanmış incelemeler), cari kart (o carinin kur farkları). Dönem sonu döviz değerlemesi ayrı bir Muhasebe işlemidir.
+
+## A · Ayarlar nerede durur?
+
+| # | Ayar | Yeri |
+|---|---|---|
+| A1 | Kişisel tercih: tema, yoğunluk, dil, kısayollar, bildirim önizlemesi | Hesap menüsü (erişim 6) |
+| A2 | Uygulamaya özgü tercih ve tanım | Uygulamanın kendi **Ayarlar** bölümü (ürün menüsünün sonunda) |
+| A3 | Kurumsal yetki, kullanıcı, rol, politika, dış taraf erişimi, ajan yetkileri | Yönetim Merkezi |
+| A4 | Lisansın ticari yönetimi | Lisans Merkezi (müşteri yetkilisi görünümü); edinme Store'da |
+| A5 | Teknik düğüm yönetimi | Sistem Yönetim Paneli (Node Admin) |
+| A6 | Kişisel ve kurumsal bağlantılar | Bağlantılarım |
+
+Bir ayar iki yerde düzenlenmez; diğer yerden bağlantıyla gidilir.
+
+**A7 · Uygulama ayarları: tek davranış, kipe göre yerleşim.**
+
+| Kip | Uygulama ayarlarının yeri |
+|---|---|
+| Tezgâh (T) | Tümü › [Ürün] Ayarları |
+| Tek yüzey (Y) | Sol gezinmenin en altı |
+| Cep (C) | Uygulamanın kendi menüsü |
+| İstasyon ve kasa | Yetkili yönetici erişimi |
+
+Alan panelindeki ayar satırı (ör. Cari panelinin sonunda "Cari ayarları") ayrı ayar ekranı değildir; ürün ayarlarının ilgili bölümüne kısayoldur.
+
+## U · Uygulamalar arası geçiş
+
+**U1 · Üç erişim biçimi** (karar 2):
+
+| Biçim | Ne zaman | Örnek |
+|---|---|---|
+| Uygulamaya geçiş | Kullanıcı o uygulamada çalışmaya başlıyor | Hub'dan CRM'i açmak |
+| Bağlamsal geçiş | Bir kayıttan başka uygulamadaki ilgili işe gidiyor | Cari karttan CRM fırsatlarını açmak |
+| Ortak yetenek kullanımı | Uygulama, Ticari Çekirdek'in ortak kaydını kendi işi için açıyor | CMS'ten ürün kartını açmak |
+
+**U2 · Bir uygulama başka uygulamanın ana giriş kapısı olmaz.** ERP menüsünde CRM, POS, MRP, CMS, Orbit, Pazarlama ve Servis için satır bulunmaz. Gerekirse kaydın içinde "İlgili uygulamalar" bağlantısı olur. (Menü v5 §6'nın "Bir uygulama menüye nasıl katkı yapar" kuralı yalnız Ticari Çekirdek kaydına görünüm ve eylem eklemek için geçerli kalır; ray düğmesi eklemez.)
+
+**U3 · Bağlam taşınır, çalışma şirketi değişmez.** Bağlamsal geçişte kayıt ve kaydın şirketi taşınır; kullanıcının çalışma şirketi değişmez (Companies Şirket Yapısı).
+
+**U4 · Dönüş açıktır.** Bağlamsal geçişle açılan ekran kapanınca kullanıcı açıldığı kayda döner. Uygulamaya geçişte dönüş Hub'dan yapılır.
+
+**U5 · Tezgâh birden çok uygulamanın penceresini barındırabilir.** Pencere, sahibinin adını ve kapsamını taşır; birlikte açık olmaları sahiplik değiştirmez (karar 2).
+
+## K · Ortak kayıt ekranları
+
+**K1 · Tek kayıt, ortak bileşen, bağlama göre görünüm.** Ortak kaydın tek kanonik bileşeni vardır (şablon haritası bölüm 5); uygulama kendi kopyasını çizmez. Açan uygulama **başlangıç görünümünü** seçer; yetkili kullanıcı aynı kartın öteki bölümlerine **sekmelerle** geçer. Masaüstünde geniş kart, telefonda sadeleşmiş görünüm, kasada hızlı özet.
+
+**K2 · Üç sınır.**
+1. Başlangıç görünümü bir yetkilendirme mekanizması değildir.
+2. Görmeye yetkili olunmayan alanlar yüklenmez (yalnız gizlenmez).
+3. Uygulamaya özgü verinin sahipliği o uygulamada kalır: ürün kartında reçetenin görünmesi reçetenin sahibini Ticari Çekirdek yapmaz.
+
+CMS'ten açılan ürün kartında ERP menüleri yoktur; kartın üst çubuğu açan uygulamanınkidir.
+
+**K5 · Ortak şablona dokunan değişiklik etki alanını önceden gösterir.** Bir sayfa ya da kayıttan ortak bir şablon düzenlenirken seçenekler ayrı sunulur (ör. "Yalnız bu sayfayı düzenle" · "Bu şablonu kullanan 180 ürün sayfasını düzenle"). Ortak seçenek şablon düzenleme yetkisine bağlıdır. Tasarımı değiştirmek kendiliğinden yayına almak değildir.
+
+**K6 · Kendi uygulama giriş kapısı olmayan ortak hizmetin, başka uygulamalardan açılan ortak kayıt ekranları olabilir.** Hub'da kutucuğu yoktur; kaydı ilgili uygulamadan açılır (Kişi ve Kuruluş, Satış ve Yayın Noktaları, Çıktı Merkezi'nin operatör ekranı).
+
+**K7 · Toplu değişiklik.** Toplu değişiklik, verinin sahibinde yapılır. Örnek, ürünler:
+
+| İşlem | Sahibi |
+|---|---|
+| Ürünlerin ortak ticari açıklamasını ve ana görselini değiştirmek | Ticari Çekirdek |
+| Bir siteye özgü içerikleri değiştirmek | CMS |
+| Ortak sayfa tasarımını değiştirmek | CMS şablon yönetimi (K5) |
+
+Kaydetmeden önce şunlar gösterilir: etkilenen kayıtlar, mevcut ve yeni değerler, istisnalar, yayın etkisi. İstisna korunabilir (ör. 180 üründen elle özelleştirilmiş 12'si). Toplu değişiklik kaydedilince kendiliğinden yayımlanmaz.
+
+**İ3 · Teyit ile bağımsız onay ayrıdır.** Bir işlemi kendi yetkisiyle sonuçlandıran kullanıcı **teyit eder**; politikanın başka bir yetkiliye bıraktığı kararda yetkili **bağımsız onay verir** (Companies `platform/karar-ve-onay.md#teyit`). Menü, kuyruk ve düğme adları bu ayrımı korur: "Onay bekleyen" yalnız bağımsız onay içindir.
+
+**K4 · Kişi ve Kuruluş kartı da ortak karttır, sahipliği ayrıdır (K6).** CRM, Destek Masası, AI Contacts, HR, B2B ve Servis Yönetimi arasındaki ana geçiş buradadır. Karttan ticari hesaba (cari) geçiş ayrıca gösterilir; her kişi cari değildir.
+
+**K3 · Kayıt üzerindeki "İlgili uygulamalar"** yalnız kurumun edindiği ve kullanıcının erişebildiği uygulamaları gösterir; edinilmemiş uygulama "Edinilebilir" olarak, kullanıcı bunu görmeye yetkiliyse, en sonda görünür (menü v5 §6 görünürlük tablosu).
+
+## P · Ürün gezinmesi
+
+**P1 · Bir ürünün birden çok profili olabilir** (ChatGPT B). Her profil kendi şablonunu (T, Y, C) ve gezinmesini alır: MRP planlamacısı ile atölye ustası, HR uzmanı ile izin isteyen çalışan aynı ekranı kullanmaz.
+
+**P2 · Gezinme biçimi profile göre seçilir.**
+
+| Kip | Gezinme | Kaynak |
+|---|---|---|
+| T (Tezgâh) | Ray + alan paneli (Başlat · Kayıtlar · Bekleyenler · İzleme ve analiz) | Menü v5 §4, DS 04 |
+| Y (Tek yüzey) | Ürünün kendi listesi ya da sol panel; dört yuva zorunlu değil | DS 04, 07 |
+| C (Cep) | Alt çubukta gezinme hedefleri; ortada isteğe bağlı `+` hızlı eylem düğmesi; ekosistem erişimleri hesap sayfasında | DS 02; `+` ChatGPT önerisi |
+
+**P2a · Alt çubukta eylem sekme olmaz.** Sekmeler gezinme hedefidir (Bugün, Fırsatlar); not, görüşme kaydı, yeni fırsat gibi eylemler ortadaki `+` düğmesinden açılır. Yeni hızlı eylem alt çubuğa sekme eklemez.
+
+**P5 · Ürün başlangıcı.** Her ürünün bir başlangıç ekranı vardır ve ürün kimliği oraya götürür. Günlük ritmi olan ürünlerde bu bir **ürün günü ekranıdır** (CRM Bugün; bölüm İ). Home ayrıdır: ekosistemin kişisel başlangıcı, Hub'ın ilk satırı.
+
+**P3 · Ürün menüsünün sonu sabittir.** Son iki öğe: **Ayarlar** (A2) ve, varsa, **Yardım ve kısayollar** hesap menüsüne bağlantı. (Ö)
+
+**P4 · Dört bölümlü menüyü kullanan ürün bölüm adlarını değiştirmez** (DS 07).
+
+**P7 · Her ürün aynı şablona zorlanmaz.** POS kasası, MRP üretim istasyonu, servis teknisyeni ve AI Mail kendi çalışma alışkanlıklarını korur; ortak kurallardan yalnız ortak erişim, yetki, ortak kayıt ve geçiş kuralları zorunludur.
+
+**P8 · Sağ panel paylaşılır, durum korunur.** Kayıt yan paneli ile AI Asistan paneli aynı sağ alanı paylaşır; aralarında sekmeyle geçilir. Teklifin ayrıntısını incelerken AI Asistan'a soru sorulduğunda ayrıntı kaybolmaz; iki panelin de durumu korunur. AI Asistan gerektiğinde geniş çalışma alanına açılır (DS 06).
+
+**P6 · Tezgâh bir çalışma ortamıdır, uygulama değildir.** Kullanıcı ERP'yi açarak Tezgâh'a girer ve orada CRM fırsatını da açabilir (U5). Hub'da ayrı kutucuk yoktur.
+
+## R · Her ürün için yazılacak yerleşimler
+
+Ürün menüleri yazılırken her ürün için ayrı ayrı dokuz yerleşim:
+1. Üst çubuk
+2. Alt çubuk
+3. Sol ve sağ paneller
+4. Açılır menüler
+5. Sağ tık menüleri
+6. Kayıt üzerindeki eylemler
+7. Klavye kısayolları
+8. Mobil gezinme
+9. AI Asistan üzerinden erişilen işlemler
+
+**R1 · Dört kullanıcı ölçütü.** Her ürünün gezinmesi şu dört kullanıcıyla ayrıca sınanır:
+
+| Kullanıcı | Başarı ölçütü |
+|---|---|
+| İlk kez kullanan işletme sahibi | Eğitim almadan ilk işini tamamlayabiliyor mu? |
+| Deneyimli operasyon çalışanı | Tekrarlı işlerini klavyeyle ve hızlı yapabiliyor mu? |
+| Kurumsal yönetici | Şirket, yetki, ekip ve denetim ihtiyaçlarına ulaşabiliyor mu? |
+| Yapay zekâya iş devreden kullanıcı | Menüleri öğrenmeden hedefini söyleyerek işlem başlatabiliyor mu? |
+
+**R2 · En sık işlemler.** Her ürün için ayrıca yanıtlanır: kullanıcı günlük işinin büyük bölümünü hangi beş ile on işlemle yapıyor? Bu işlemler en erişilebilir yerlerde durur (ray, alt çubuk, `+`, başlangıç, kısa kod). Sıklığı kullanım verisiyle doğrulanmamış işlem **varsayım** olarak işaretlenir.
+
+**R3 · Prototip sırası (Mustafa, 21 Aralık).** Prototip için acele edilmez. Bütün ürünlerin yazılı gezinmesi netleştikten sonra, Tezgâh'ı geliştirmiş olan Claude Fable'a tek ve eksiksiz bir brief verilir. Yazılı belgeler aynı zamanda sosyal medya, web sitesi ve katalog çalışmalarının kaynağıdır.
+
+## S · Kapanan sorular (21 Aralık)
+
+1. Küçük işletmede ERP'nin kipi: Tezgâh korunur; sade profil (T3).
+2. Sağdan sola: ikinci aşamada ayrı tasarım ve test turu; bugün yalnız uyumluluk ilkesi (T4). İkinci aşamada ele alınacaklar: panellerin ve yön simgelerinin aynalanması; ürün kodu, seri numarası ve e-posta gibi içeriğin kendi yazım yönünün korunması; Arapça ve İngilizcenin aynı satırda kullanılması; finansal tabloların sütun düzeni ve sayı hizalaması; grafik, zaman çizelgesi ve üretim planının körü körüne aynalanmaması.
+3. Home kısayolu: `G` ardından `H`; ortak çubuğa düğme eklenmez (E4).
+4. CMS Tasarım'ın ikinci yolu: sayfa, önizleme ve vitrinden şablon düzenleme (K5; CMS gezinme belgesi).
+5. Sade profilde menü adları: her profilde aynı; tam metin ray, açıklama ve eşanlamlı (T5).
+
+**Açık:** "Cari"nin İngilizce karşılığı ve sunumu (T5).
