@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="403" viewBox="0 0 880 403" role="img" font-family="DejaVu Sans, sans-serif"><title>Kimlere sepet hatırlatması gidecek?</title>
+<rect x="0" y="0" width="880" height="403" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">İLETİŞİM MERKEZİ    /    E-POSTA</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Aynı şirket   ·   Gönderim anı</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Kimlere sepet hatırlatması gidecek?</text>
+<text x="37" y="137" font-size="16" font-weight="700" fill="#b8bfcc" text-anchor="start">Alıcı</text>
+<text x="192" y="137" font-size="16" font-weight="700" fill="#b8bfcc" text-anchor="start">İleti izni</text>
+<text x="512" y="137" font-size="16" font-weight="700" fill="#b8bfcc" text-anchor="middle">Sepet hatırlatması</text>
+<text x="754" y="137" font-size="16" font-weight="700" fill="#b8bfcc" text-anchor="middle">Sipariş teyidi</text>
+<path d="M26 157H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="58" cy="190" r="18" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<text x="58" y="196" font-size="16" font-weight="700" fill="#191b21" text-anchor="middle">E</text>
+<text x="90" y="195" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">Eda</text>
+<text x="192" y="195" font-size="16" font-weight="400" fill="#7fe3c3" text-anchor="start">İzin verdi</text>
+<rect x="442" y="171" width="140" height="38" fill="#213932" rx="19" stroke="none"/>
+<text x="512" y="195" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="middle">Gönder</text>
+<rect x="684" y="171" width="140" height="38" fill="#213932" rx="19" stroke="none"/>
+<text x="754" y="195" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="middle">Gönder</text>
+<path d="M26 218H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="58" cy="251" r="18" fill="#b8bfcc" stroke="none" stroke-width="1"/>
+<text x="58" y="257" font-size="16" font-weight="700" fill="#191b21" text-anchor="middle">C</text>
+<text x="90" y="256" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">Can</text>
+<text x="192" y="256" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">İzin vermedi</text>
+<rect x="442" y="232" width="140" height="38" fill="#252830" rx="19" stroke="none"/>
+<text x="512" y="256" font-size="16" font-weight="700" fill="#b8bfcc" text-anchor="middle">Gönderme</text>
+<rect x="684" y="232" width="140" height="38" fill="#213932" rx="19" stroke="none"/>
+<text x="754" y="256" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="middle">Gönder</text>
+<path d="M26 279H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="58" cy="312" r="18" fill="#ffd183" stroke="none" stroke-width="1"/>
+<text x="58" y="318" font-size="16" font-weight="700" fill="#191b21" text-anchor="middle">A</text>
+<text x="90" y="317" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">Ali</text>
+<text x="192" y="317" font-size="16" font-weight="400" fill="#ffd183" text-anchor="start">İznini geri aldı</text>
+<rect x="442" y="293" width="140" height="38" fill="#252830" rx="19" stroke="none"/>
+<text x="512" y="317" font-size="16" font-weight="700" fill="#b8bfcc" text-anchor="middle">Gönderme</text>
+<rect x="684" y="293" width="140" height="38" fill="#213932" rx="19" stroke="none"/>
+<text x="754" y="317" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="middle">Gönder</text>
+<text x="36" y="376" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Sipariş teyidine kampanya metni eklenmez.</text>
+</svg>

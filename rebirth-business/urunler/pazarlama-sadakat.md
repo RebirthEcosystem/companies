@@ -72,6 +72,10 @@ Hoş geldin mesajını, uzun süre dönmeyen müşterilere duyuruyu ve puan sür
 
 **Bayilere** yeni koleksiyonu duyurabilir, katalog gönderebilirsiniz. [B2B portalındaki](b2b.md) sipariş onayı ve sevk bildirimi işlem iletisidir. Duyuru ve kampanyalarda izin ve ret kuralları uygulanır. Ön onay koşulunu ülke paketi belirler. Her iletide ret yolu sunulur ve retler kontrol edilir. Bayinin kendi satış fiyatını kitle koşulu olarak kullanamazsınız. Bayi primi, puanı ve teşviki bu programın dışındadır. Birebir satış görüşmelerini [CRM fırsatında](crm.md#ilk-temas) izler, teklifi ERP’de hazırlarsınız.
 
+### Sepetini bırakan müşteriye yazabilir miyim?
+
+[E-Ticaret](e-ticaret.md#izin) analiz izni olan ziyaretlerde sepetin hangi adımda bırakıldığını gösterir. Analiz izni kampanya gönderme hakkı vermez. Sepet hatırlatmasını burada planlarsınız. İletişim Merkezi, gönderim anında şirket ve kanal için geçerli izni ve retleri kontrol eder. Sipariş teyidi ve kargo bildirimi tanıtım içermez.
+
 <a id="puan"></a>
 
 ## Müşteri kasaya döndüğünde

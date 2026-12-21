@@ -89,6 +89,8 @@ Dekont bir **ödeme beyanıdır**. “Kanıt bekliyor” aşamasında fatura aç
 
 Kartla öderken taksit ve komisyonun toplamı nasıl etkilediğini görürsünüz. Kart bilgilerinizi sağlayıcının güvenli adımında girersiniz. Rebirth bu bilgileri saklamaz. [Entegrasyon Merkezi](entegrasyon.md) üzerinden kesin sonuç alınamazsa ekranda **Ödeme sonucu doğrulanıyor** yazar. Yeniden çekim yapılmadan durum sorgulanır. Sonuç hâlâ belirsizse inceleme görevi açılır.
 
+Aynı şirket [E-Ticaret mağazasıyla](e-ticaret.md#odeme) B2B portalında [aynı sanal POS bağlantısını](entegrasyon.md#sanal-pos) kullanabilir. Her tahsilat kendi siparişine ve ödeme referansına bağlıdır.
+
 <a id="erisim"></a>
 ## İki tedarikçimiz aynı gruptan. Bakiyelerimiz karışır mı?
 

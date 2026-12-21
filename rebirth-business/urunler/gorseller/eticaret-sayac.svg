@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="392" viewBox="0 0 880 392" role="img" font-family="DejaVu Sans, sans-serif"><title>Hangi teslim olayı hangi süreyi başlatır?</title>
+<rect x="0" y="0" width="880" height="392" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#90c5ff" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#90c5ff" text-anchor="start">İŞLERİM    /    S-240</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">İade takibi</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Hangi teslim olayı hangi süreyi başlatır?</text>
+<text x="191" y="150" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="middle">Son koli tüketiciye ulaştı</text>
+<circle cx="191" cy="178" r="9" fill="#90c5ff" stroke="none" stroke-width="1"/>
+<path d="M191 178H807" fill="none" stroke="#90c5ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="191" y="212" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Cayma süresi</text>
+<text x="457" y="261" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="middle">İade taşıyıcıya verildi</text>
+<circle cx="457" cy="289" r="9" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<path d="M457 289H807" fill="none" stroke="#7fe3c3" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="457" y="323" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Geri ödeme süresi</text>
+<path d="M722 272v38" fill="none" stroke="#ffd183" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="722" y="255" font-size="15" font-weight="700" fill="#ffd183" text-anchor="middle">Görev</text>
+<path d="M808 263V307" fill="none" stroke="#b8bfcc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 6"/>
+<text x="27" y="366" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">İade taşıyıcısını satıcı belirledi. Süreyi başlatan kayıt Lojistik’ten gelir.</text>
+</svg>

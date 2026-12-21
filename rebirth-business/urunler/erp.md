@@ -46,6 +46,10 @@ M2 ailesinden ceviz varyantını seçtiğinizde o varyantın stok kodunu, birime
 
 **Kampanya etkisi** analizinde fiyat kuralının dönem satışına etkisini, aynı kurala bağlı [Pazarlama ve Sadakat kampanyasında](pazarlama-sadakat.md#olcum) ise duyurunun kontrol grubuna kıyasla getirdiği ek satışı görürsünüz.
 
+### Sitenin önceki fiyatını bulun
+
+ERP Ürünler fiyat geçmişini satış kanalı bazında tutar. [E-Ticaret](e-ticaret.md#fiyat) indirimi gösterirken ülke paketinin belirlediği dönemdeki en düşük site fiyatını kullanır. Fiziksel mağazanın fiyatı bu hesaba girmez.
+
 ### Bayinin gördüğü fiyatı siparişte bulun
 
 [Ekin Bayi portaldan sipariş verdiğinde](b2b.md#fiyat) fiyat, uygunluk, risk ve ürünün portala atanmış olması yeniden kontrol edilir. Satış siparişi doğrudan ERP’de oluşur. Aynı gönderim yinelense de ikinci sipariş açılmaz. M2 satırındaki **koşul künyesi** o günkü listeyi, iskontoyu, geçerliliği ve varsa kur ile tarihini korur. Bugünkü listeyi kullanarak eski fiyatı yeniden hesaplamanız gerekmez.
@@ -91,6 +95,8 @@ Bayi, vadesi geçen F–201 için 30.000 TL’lik dekont gönderiyor. Ödeme sö
 <img src="gorseller/erp-08-finans.svg" width="840" alt="Bayi 30.000 TL gönderdiğini bildirir. Banka hareketi doğrulanınca ödeme F–201 ile eşleştirilir ve muhasebe izi açılır.">
 
 Mağazanın [Rebirth POS gün sonu kayıtlarından](pos.md#gun-sonu) ERP Finans’a geçer, nakit kasasındaki farkı inceler ve kart cihazı tahsilatlarını bankaya yatan net tutarla eşleştirirsiniz.
+
+**Sanal POS mutabakatı.** POS hesabını, kart ailesini, taksit ve komisyon oranlarını ERP Finans’ta tanımlarsınız. [Çevrimiçi mağazanın](e-ticaret.md#odeme) veya [B2B portalının](b2b.md#ekstre) ödeme referansından tahsilata, kesintiye ve bankaya geçen tutara ulaşırsınız. Aynı başarılı bildirim yeniden geldiğinde mevcut tahsilat bulunur.
 
 ## 09 · Fiş dengedeyken brüt kâr nasıl yanlış görünebilir?
 
@@ -166,7 +172,7 @@ Siteye atama tek başına yayın başlatmaz. [CMS editörü](cms.md#vitrin) site
 
 <img src="gorseller/erp-14-ekosistem.svg" width="840" alt="ERP ve Orbit tek ürün–nokta atamasını kullanır. Kurumsal sitede fiyat gizlenir, bayi portalı fiyat gösterir, pazaryeri kategori bekler.">
 
-[Rebirth CMS](cms.md#vitrin) ile M2’yi ürün şablonunda sergiler, [B2B](b2b.md) ile bayi siparişlerini, [E-Ticaret](e-ticaret.md) ile çevrimiçi mağazayı, [POS](pos.md) ile mağaza satışını, [MRP](mrp.md) ile üretimi yönetirsiniz.
+[Rebirth CMS](cms.md#vitrin) ile M2’yi ürün şablonunda sergiler, [B2B](b2b.md) ile bayi siparişlerini, [E-Ticaret](e-ticaret.md) ile çevrimiçi mağazayı, [POS](pos.md) ile mağaza satışını, [MRP](mrp.md) ile üretimi yönetirsiniz. Çevrimiçi ödeme adımında ERP seçilen varyantı kısa süreliğine ayırır. Ödeme kesinleştiğinde rezervasyonu satış siparişine bağlar. İrsaliye, stok hareketi, fatura ve e-Arşiv belgesi ERP’de izlenir.
 
 **E-postadan siparişe.** [AI Mail’den gelen 40 adetlik ayrı talebi](gorseller/mail-siparis.svg) taslak olarak açar, müşteri, fiyat ve teslim koşullarını doğrularsınız. Talep edilen tarih otomatik teslim sözüne dönüşmez. Banka hesabı değişikliği veya ödeme isteği [ayrı incelemeye](ai-mail.md#banka-bilgisi-değiştiğinde) gider.
 

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="471" viewBox="0 0 880 471" role="img" font-family="DejaVu Sans, sans-serif"><title>İadeyi kim hazırlıyor, parayı kim geri gönderiyor?</title>
+<rect x="0" y="0" width="880" height="471" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#d0afff" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#d0afff" text-anchor="start">YETKİLER    /    S-240</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Mobilya A.Ş.</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">İadeyi kim hazırlıyor, parayı kim geri gönderiyor?</text>
+<rect x="26" y="117" width="829" height="57" fill="#252830" rx="8" stroke="none"/>
+<rect x="26" y="117" width="6" height="57" fill="#d0afff" rx="3" stroke="none"/>
+<text x="50" y="152" font-size="16" font-weight="700" fill="#d0afff" text-anchor="start">Site yöneticisi</text>
+<text x="300" y="152" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Tema ve ödeme ayarları</text>
+<text x="831" y="152" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="end">Adres ve tutar gizli</text>
+<rect x="26" y="186" width="829" height="57" fill="#252830" rx="8" stroke="none"/>
+<rect x="26" y="186" width="6" height="57" fill="#90c5ff" rx="3" stroke="none"/>
+<text x="50" y="221" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="start">Operasyon</text>
+<text x="300" y="221" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Sipariş ve iade satırları</text>
+<text x="831" y="221" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="end">Yetkili olduğu şirket</text>
+<rect x="26" y="255" width="829" height="57" fill="#252830" rx="8" stroke="none"/>
+<rect x="26" y="255" width="6" height="57" fill="#b8bfcc" rx="3" stroke="none"/>
+<text x="50" y="290" font-size="16" font-weight="700" fill="#b8bfcc" text-anchor="start">Destek</text>
+<text x="300" y="290" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Talep ve müşteri yanıtı</text>
+<text x="831" y="290" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="end">Talep kapsamı</text>
+<rect x="26" y="324" width="829" height="57" fill="#252830" rx="8" stroke="none"/>
+<rect x="26" y="324" width="6" height="57" fill="#ffd183" rx="3" stroke="none"/>
+<text x="50" y="359" font-size="16" font-weight="700" fill="#ffd183" text-anchor="start">Yapay zekâ ajanı</text>
+<text x="300" y="359" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">İade ve yanıt taslağı</text>
+<text x="831" y="359" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="end">Onay veremez</text>
+<rect x="26" y="393" width="829" height="57" fill="#213932" rx="8" stroke="none"/>
+<rect x="26" y="393" width="6" height="57" fill="#7fe3c3" rx="3" stroke="none"/>
+<text x="50" y="428" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="start">Yetkili finans çalışanı</text>
+<text x="300" y="428" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Geri ödeme kararı</text>
+<text x="831" y="428" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="end">ERP Finans</text>
+</svg>

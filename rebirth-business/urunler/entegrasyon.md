@@ -36,6 +36,14 @@ Hizmete göre Rebirth’ün yönettiği sağlayıcıyı veya kendi sağlayıcı 
 
 K-01 üzerinden kargo durumunu sorgularken kimsenin kişisel kasasını açması gerekmez. Yalnızca web paneli sunan desteklenen hizmetlerde ise [AI Identity](ai-identity.md#ajanlara-işlem-yetkisi) izole oturumu yönetir. Portal parolası bağlantı kaydına kopyalanmaz.
 
+<a id="sanal-pos"></a>
+
+## İnternet mağazası ve bayi portalı aynı sanal POS’u kullanabilir mi?
+
+Aynı şirketin [E-Ticaret](e-ticaret.md#odeme) ve [B2B](b2b.md#ekstre) uygulamalarına, işletmenin kendi sözleşmesiyle açtığı ödeme bağlantısını yetkilendirebilirsiniz. Mağazadaki fiziksel kart cihazı ayrıca bağlanır. Erişim bilgileri [Gizli Anahtarlar](../platform/gizli-anahtarlar.md) hizmetinde kalır.
+
+Müşteri kart bilgilerini ödeme sağlayıcısının sayfasında girer. E-Ticaret’te ödeme sonucu yayın ortamına döner. Sonuç belirsizse ilk referansla sorgulanır. [Olay ve İşleme Altyapısı](../platform/olay-ve-isleme-altyapisi.md) yinelenen bildirimleri aynı işlemle ilişkilendirir. ERP Finans tahsilatı, komisyonu ve mutabakatı izler.
+
 ## Bir veri alışverişinde kim ne yapar?
 
 | İhtiyaç | Rebirth’teki karşılığı |

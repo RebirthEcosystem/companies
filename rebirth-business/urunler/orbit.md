@@ -3,7 +3,7 @@
 **Çok kanallı ticaret yönetimi · 21 Aralık 2026**  
 [Rebirth Business](../README.md) · [Satış ve Yayın Noktaları](../platform/satis-ve-yayin-noktalari.md) · [ERP](erp.md)
 
-Rebirth Orbit ile mağaza, toptan satış, e-ticaret sitesi, kurumsal web sitesi ve pazaryeri mağazalarınızı tek merkezden yönetirsiniz. Bir ürünün nerede yer alacağını seçer, her nokta için sunumunu, fiyatını ve satışa açılan miktarını düzenlersiniz. Bayi portalında ürün sunumunu zenginleştirirsiniz. Pazaryerlerinde siparişten iadeye kadar hareketleri izler, pazaryerinin hesabınıza yatırdığı tutarı satışlarla karşılaştırırsınız.
+Rebirth Orbit ile mağaza, toptan satış, e-ticaret sitesi, kurumsal web sitesi ve pazaryeri mağazalarınızı tek merkezden yönetirsiniz. Bir ürünün nerede yer alacağını seçersiniz. Kendi çevrimiçi mağazanızda ürüne ayırdığınız miktarı ve sunumunu yönetir, siparişleri diğer kanallarla birlikte izlersiniz. Bayi portalında ürün sunumunu zenginleştirirsiniz. Pazaryerlerinde siparişten iadeye kadar hareketleri izler, pazaryerinin hesabınıza yatırdığı tutarı satışlarla karşılaştırırsınız.
 
 Mobilya A.Ş. aynı sandalyeyi web sitesinde fiyat göstermeden sergiliyor, bayilerine kolilerle, Antalya mağazasında tek tek satıyor. İki pazaryeri mağazasından yalnızca birinde satışa açıyor. Ürün kartı bütün bu kullanımlarda aynı kalıyor.
 
@@ -91,7 +91,7 @@ Orbit müşterinin düğümünde veya müşterinin seçtiği yerleşimde çalı�
 | [Rebirth ERP](erp.md) | Ürün kartı, hazırlık hesabı, ticari kayıtlar, stok, maliyet, fiyat ve finansı yönetir. Satış Noktası Performansı satışları karşılaştırır. |
 | **Rebirth Orbit** | Noktaya özel sunumu, yayını, vitrin sırasını, stok ve fiyat eşitlemesini, pazaryeri siparişlerini, iadelerini ve mutabakatını yönetir. |
 | [CMS](cms.md) | Web sitesinin sayfalarını, içeriğini ve düzenini yönetir. |
-| [E-Ticaret](e-ticaret.md) | Çevrimiçi mağaza, sepet, ödeme ve müşteri deneyimini sunar. |
+| [E-Ticaret](e-ticaret.md) | Sepeti ve ödemeyi yönetir. Site siparişi doğrudan ERP’de oluşur. Orbit siteye ayrılan miktarı ve sunumu düzenler, siparişleri kanallar arasında birlikte izlemenizi sağlar. |
 | [B2B](b2b.md) | Portal siparişi Orbit’ten geçmeden doğrudan ERP’de oluşur. Orbit yalnızca ürün sunumunu zenginleştirir. |
 | [POS](pos.md) | Fiziksel mağazada satış işlemlerini yürütür. |
 | [CRM](crm.md) | Müşteri ilişkilerini ve satış fırsatlarını yönetir. |

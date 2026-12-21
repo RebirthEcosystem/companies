@@ -78,6 +78,12 @@ Kartın tam bilgileri kart cihazı ile banka arasında kalır. POS kartla ilgili
 
 Müşterinin belgeyi almak için verdiği e-posta adresi kampanya izni sağlamaz. Ticari ileti tercihi ayrıca sorulur ve kutu önceden işaretlenmez. Tercih [Kişi ve Kuruluş Hizmeti’ne](../platform/kisi-ve-kurulus.md) kaydedilir.
 
+<a id="teslim"></a>
+
+### İnternetten ödedi, mağazadan alacak
+
+Müşteri [E-Ticaret’te](e-ticaret.md#iade) mağazadan teslimi seçti. Mağaza deposu ERP siparişindeki ceviz M2’yi hazırlar. Müşteri geldiğinde POS’ta siparişi numarasıyla bulur ve ürünü verdiğiniz anda teslimi kaydedersiniz. Ödenmiş sipariş için yeniden satış açmaz veya para almazsınız.
+
 <a id="iade"></a>
 
 ## Öğleden sonra · İnternetten alınan sandalye mağazaya geldi

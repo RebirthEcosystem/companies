@@ -198,7 +198,7 @@ Müşterinin [Sistem Yönetim Paneli (Node Admin)](platform/node-admin.md) kendi
 | **[MRP / Üretim](urunler/mrp.md)** | Malzeme, kapasite ve fason sürelerinden teslim tarihi önerir. Planlamacı gecikmenin siparişlere etkisini, usta istasyonda kendi işini görür. Gerçekleşen maliyeti planla karşılaştırırsınız. |
 | **[POS](urunler/pos.md)** | Mağazada sepeti, ödemeyi, fişi ve iadeyi aynı satışa bağlar. Vardiya kapanışında POS kayıtlarını, mali cihaz raporunu, kart cihazı gün sonunu ve nakit sayımını karşılaştırır. |
 | **[Rebirth B2B](urunler/b2b.md)** | Bayiler ve kurumsal müşteriler kendi fiyatlarıyla sipariş verir, sevki izler, ekstrelerini kontrol eder ve ödeme yapar. Sipariş, koşul künyesiyle doğrudan ERP’de oluşur. |
-| **[B2C / E-Ticaret](urunler/e-ticaret.md)** | Son tüketiciye çevrimiçi satış yapılan sitedir. |
+| **[Rebirth B2C / E-Ticaret](urunler/e-ticaret.md)** | Kendi markanızla çevrimiçi mağaza açarsınız. Müşteri ürünü seçer, öder, teslimi ve iadeyi izler. Stok, rezervasyon ve sipariş ERP’de kalır. CMS ve Orbit isteğe bağlıdır. |
 | **[Lojistik](urunler/lojistik.md)** | ERP sevkiyatından teslimata ve iadeye kadar kolileri izler. Taşıyıcı tekliflerini karşılaştırır, seferleri yönetir ve taşıma maliyetiyle kapıda ödeme farklarını gösterir. |
 | **[Pazarlama ve Sadakat](urunler/pazarlama-sadakat.md)** | Kanal bazında ulaşılabilir kitleyi gösterir, iletişim kampanyasının getirdiği ek satışı ölçer ve şirkete ait sadakat puanlarını satıştan iadeye kadar izler. |
 | **[WORK](urunler/work.md)** | Ekiplerin iş, görev ve proje yönetimidir. |

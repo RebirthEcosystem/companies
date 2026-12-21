@@ -30,6 +30,8 @@ Temel kişi işlemleri için ayrı hizmet lisansı veya [AI Contacts](../urunler
 
 ## Hangi kanaldan ileti gönderilebilir?
 
+[E-Ticaret mağazasında](../urunler/e-ticaret.md#vitrin) müşteri misafir olarak veya mağaza hesabıyla alışveriş yapar. Rebirth Hesabı gerekmez. Mağaza hesabı yalnız gerektiğinde kişi kaydına bağlanır. Üyelik kendiliğinden pazarlama izni vermez ve başka şirketlerin sitelerine taşınmaz.
+
 CMS formunda, kasada veya e-ticaret sitesinde verdiğiniz ticari ileti onayı ve retleriniz ilgili şirket ve kanal için kaydedilir. Kaynağı, zamanı ve metin sürümünü görebilirsiniz. Kişisel veriler için açık rıza ayrı tutulur. Bu kayıtlardan biri diğerinin yerine geçmez.
 
 [Pazarlama ve Sadakat](../urunler/pazarlama-sadakat.md#izin) kitleyi hazırlarken bu kayıtları okur. [İletişim Merkezi](../urunler/iletisim.md) gönderim anında şablonun niteliğine göre güncel durumu uygular. Ret verdiğiniz kanalda ticari mesajlar durur. Tanıtım içermeyen teslimat bilgisi gönderilebilir.
