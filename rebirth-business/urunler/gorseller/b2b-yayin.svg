@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="489" viewBox="0 0 880 489" role="img" font-family="DejaVu Sans, sans-serif"><title>Bağlantıyı her seferinde düğüm başlatır</title>
+<rect x="0" y="0" width="880" height="489" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">BAĞLI PROFİL    /    SİPARİŞİN YOLU</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Mobilya A.Ş.   ·   Ekin Bayi</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Bağlantıyı her seferinde düğüm başlatır</text>
+<text x="105" y="137" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="middle">Müşteri Düğümü</text>
+<path d="M105 151V408" fill="none" stroke="#3b404b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 7"/>
+<text x="562" y="137" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="middle">Yayın ortamı</text>
+<path d="M562 151V408" fill="none" stroke="#3b404b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 7"/>
+<text x="791" y="137" font-size="16" font-weight="700" fill="#d0afff" text-anchor="middle">Bayi</text>
+<path d="M791 151V408" fill="none" stroke="#3b404b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 7"/>
+<text x="333.5" y="178" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="middle">İmzalı paket  ·  Sürüm 24</text>
+<circle cx="105" cy="187" r="5" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<path d="M105 187H562l-7 -6m7 6l-7 6" fill="none" stroke="#7fe3c3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="676.5" y="221" font-size="15" font-weight="700" fill="#90c5ff" text-anchor="middle">Fiyat ve uygunluk</text>
+<circle cx="562" cy="230" r="5" fill="#90c5ff" stroke="none" stroke-width="1"/>
+<path d="M562 230H791l-7 -6m7 6l-7 6" fill="none" stroke="#90c5ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="676.5" y="264" font-size="15" font-weight="700" fill="#d0afff" text-anchor="middle">Sipariş isteği</text>
+<circle cx="791" cy="273" r="5" fill="#d0afff" stroke="none" stroke-width="1"/>
+<path d="M791 273H562m9 -6l-9 6l9 6" fill="none" stroke="#d0afff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="333.5" y="307" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="middle">Düğüm bekleyen isteği çeker</text>
+<circle cx="105" cy="316" r="5" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<path d="M105 316H562l-7 -6m7 6l-7 6" fill="none" stroke="#7fe3c3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="333.5" y="350" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="middle">ERP sonucunu yayımlar</text>
+<circle cx="105" cy="359" r="5" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<path d="M105 359H562l-7 -6m7 6l-7 6" fill="none" stroke="#7fe3c3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="676.5" y="393" font-size="15" font-weight="700" fill="#90c5ff" text-anchor="middle">Sipariş durumu</text>
+<circle cx="562" cy="402" r="5" fill="#90c5ff" stroke="none" stroke-width="1"/>
+<path d="M562 402H791l-7 -6m7 6l-7 6" fill="none" stroke="#90c5ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="25" y="430" width="830" height="42" fill="#382e24" rx="10" stroke="none"/>
+<text x="440" y="457" font-size="16" font-weight="700" fill="#ffd183" text-anchor="middle">Düğümde kalır    /    Maliyet, kârlılık ve diğer bayilerin bilgileri</text>
+</svg>

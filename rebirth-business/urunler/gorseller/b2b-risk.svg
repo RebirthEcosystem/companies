@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="433" viewBox="0 0 880 433" role="img" font-family="DejaVu Sans, sans-serif"><title>“Alındı” mesajından sonra ne olur?</title>
+<rect x="0" y="0" width="880" height="433" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">SİPARİŞ TAKİBİ    /    EKİN BAYİ</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">S-100   ·   Mobilya A.Ş.</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">“Alındı” mesajından sonra ne olur?</text>
+<path d="M90 153H787" fill="none" stroke="#3b404b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M90 153H555" fill="none" stroke="#7fe3c3" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="90" cy="153" r="10" fill="#191b21" stroke="#7fe3c3" stroke-width="3"/>
+<text x="90" y="197" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="middle">Alındı</text>
+<text x="90" y="225" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="middle">Doğrulanıyor</text>
+<circle cx="322" cy="153" r="10" fill="#191b21" stroke="#7fe3c3" stroke-width="3"/>
+<text x="322" y="197" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="middle">ERP kaydı</text>
+<text x="322" y="225" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="middle">S-100</text>
+<circle cx="554" cy="153" r="10" fill="#191b21" stroke="#ffd183" stroke-width="3"/>
+<text x="554" y="197" font-size="16" font-weight="700" fill="#ffd183" text-anchor="middle">Onay bekliyor</text>
+<text x="554" y="225" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="middle"></text>
+<circle cx="786" cy="153" r="10" fill="#191b21" stroke="#b8bfcc" stroke-width="3"/>
+<text x="786" y="197" font-size="16" font-weight="700" fill="#b8bfcc" text-anchor="middle">Sevk</text>
+<text x="786" y="225" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="middle">Henüz başlamadı</text>
+<rect x="26" y="266" width="826" height="127" fill="#382e24" rx="10" stroke="none"/>
+<text x="47" y="301" font-size="18" font-weight="700" fill="#ffd183" text-anchor="start">Satıcının ekranı   /   Risk istisnası</text>
+<text x="47" y="337" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Limit aşıldı. Talep sahibi ve siparişi hazırlayan plasiyer onay veremez.</text>
+<text x="47" y="369" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Yetkili finans sorumlusuna yönlendirildi.</text>
+</svg>

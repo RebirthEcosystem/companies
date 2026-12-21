@@ -70,7 +70,7 @@ Her şablonu **ticari** veya **bilgilendirme** olarak işaretlersiniz. “Kolini
 
 Hoş geldin mesajını, uzun süre dönmeyen müşterilere duyuruyu ve puan süresi hatırlatmasını bir kez kurabilirsiniz. Şirketinize özel çok adımlı akışları [Rebirth Otomasyon](otomasyon.md) ile yönetirsiniz. **Arkadaşını getir** davetinde, davet edilen kişi kendi aydınlatma ve onay adımlarını tamamlamadan pazarlama iletisi almaz.
 
-**Bayilere** yeni koleksiyonu duyurabilir, katalog gönderebilirsiniz. Ön onay koşulunu ülke paketi belirler. Her iletide ret yolu sunulur ve retler kontrol edilir. Bayinin kendi satış fiyatını kitle koşulu olarak kullanamazsınız. Bayi primi, puanı ve teşviki bu programın dışındadır. Birebir satış görüşmelerini [CRM fırsatında](crm.md#ilk-temas) izler, teklifi ERP’de hazırlarsınız.
+**Bayilere** yeni koleksiyonu duyurabilir, katalog gönderebilirsiniz. [B2B portalındaki](b2b.md) sipariş onayı ve sevk bildirimi işlem iletisidir. Duyuru ve kampanyalarda izin ve ret kuralları uygulanır. Ön onay koşulunu ülke paketi belirler. Her iletide ret yolu sunulur ve retler kontrol edilir. Bayinin kendi satış fiyatını kitle koşulu olarak kullanamazsınız. Bayi primi, puanı ve teşviki bu programın dışındadır. Birebir satış görüşmelerini [CRM fırsatında](crm.md#ilk-temas) izler, teklifi ERP’de hazırlarsınız.
 
 <a id="puan"></a>
 

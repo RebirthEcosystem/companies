@@ -46,6 +46,10 @@ M2 ailesinden ceviz varyantını seçtiğinizde o varyantın stok kodunu, birime
 
 **Kampanya etkisi** analizinde fiyat kuralının dönem satışına etkisini, aynı kurala bağlı [Pazarlama ve Sadakat kampanyasında](pazarlama-sadakat.md#olcum) ise duyurunun kontrol grubuna kıyasla getirdiği ek satışı görürsünüz.
 
+### Bayinin gördüğü fiyatı siparişte bulun
+
+[Ekin Bayi portaldan sipariş verdiğinde](b2b.md#fiyat) fiyat, uygunluk, risk ve ürünün portala atanmış olması yeniden kontrol edilir. Satış siparişi doğrudan ERP’de oluşur. Aynı gönderim yinelense de ikinci sipariş açılmaz. M2 satırındaki **koşul künyesi** o günkü listeyi, iskontoyu, geçerliliği ve varsa kur ile tarihini korur. Bugünkü listeyi kullanarak eski fiyatı yeniden hesaplamanız gerekmez.
+
 <a id="stok"></a>
 
 ## 05 · Depoda 120 sandalye varken neden 80’i kullanılabilir?

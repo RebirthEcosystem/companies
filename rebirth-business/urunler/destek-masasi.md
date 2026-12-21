@@ -10,7 +10,7 @@ Rebirth Destek Masası, müşterilerinize, bayilerinize ve çalışanlarınıza 
 
 ## Güne tek bir gelen kutusundan başlayın
 
-WhatsApp Business, sosyal medya, e-posta, telefon, canlı sohbet, müşteri ve bayi portalları, mobil uygulamalar ve ERP üzerinden gelen talepleri aynı ekranda karşılayın. Kendi müşteri panelinizi de API üzerinden bağlayın.
+WhatsApp Business, sosyal medya, e-posta, telefon, canlı sohbet, müşteri ve bayi portalları, mobil uygulamalar ve ERP üzerinden gelen talepleri aynı ekranda karşılayın. Kendi müşteri panelinizi de API üzerinden bağlayın. [B2B portalından](b2b.md) gelen bayi talebini veya arıza bildirimini ilgili satıcı şirketin kutusunda karşılayın. Siparişi ERP’de, görüşmeyi Destek Masası’nda izleyin.
 
 **Bana atananlar** ile kendi işlerinize, **Yanıt bekleyenler** ile geri dönüş bekleyen müşterilere odaklanın. Bir talebi açtığınızda müşterinin hangi kanaldan yazdığını, önceki görüşmelerini ve ekibinizin son adımını görürsünüz.
 

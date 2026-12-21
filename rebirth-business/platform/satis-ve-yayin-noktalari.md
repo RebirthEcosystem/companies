@@ -14,6 +14,8 @@ Her kayıt tek şirkete bağlıdır. CMS, ERP, B2B ve e-ticaret uygulamaları ay
 
 [Rebirth POS](../urunler/pos.md) ilk kurulumda bu ortak ekranı açar. Antalya mağazasını seçip kasaları bu satış noktasına bağlarsınız. Aynı mağazaya ikinci terminali eklerken yeni bir satış noktası açmazsınız.
 
+[B2B portalına](../urunler/b2b.md#yayin) M2 sandalyeyi bu noktadan atarsınız. Sipariş gönderilirken atama yeniden kontrol edilir. Portal CMS veya Orbit gerektirmez. Orbit varsa ürün sunumunu zenginleştirir. Sipariş doğrudan ERP’de oluşur.
+
 ## Hangi nokta, hangi bağlantı?
 
 Bir pazaryerinde “Mobilya Mağazası” ürünün sergilendiği yerdir. Bu mağazaya ulaşmak için kullanılan sağlayıcı hesabı [Entegrasyon Merkezi](../urunler/entegrasyon.md) tarafından yönetilir. [Bağlantılarım](../urunler/baglantilarim.md) üzerinden izni inceler, değişiklikten etkilenecek uygulamaları görürsünüz. Erişim anahtarı [Gizli Anahtarlar](gizli-anahtarlar.md) hizmetinde kalır.
@@ -28,6 +30,6 @@ M2 sandalyeyi pazaryerindeki A mağazasına atar, B mağazasını kapsam dışı
 
 [Rebirth CMS’te ortak ürün kartından](../urunler/cms.md#vitrin) siteyi seçtiğinizde CMS aynı ortak kayda atamayı yazar ve site için gerekli alanları kontrol eder. Ürünü ana sayfadaki bir seçkiye eklemek ikinci bir atama oluşturmaz.
 
-Orbit bağlıysa noktaya özel başlığı, görseli, kategori eşlemesini ve satışa sunulan miktarı orada yönetirsiniz. ERP’de [Satış Noktası Performansı](../urunler/erp.md#noktalar) satış belgesindeki noktayı esas alır. Bir satış noktasını tanımlamak için Orbit satın almanız gerekmez.
+Bayi portalında fiyat ve uygunluk ERP’den gelir. Diğer noktalarda Orbit bağlıysa noktaya özel başlığı, görseli, kategori eşlemesini ve satışa sunulan miktarı orada yönetirsiniz. ERP’de [Satış Noktası Performansı](../urunler/erp.md#noktalar) satış belgesindeki noktayı esas alır. Bir satış noktasını tanımlamak için Orbit satın almanız gerekmez.
 
 [Entegrasyon Merkezi](../urunler/entegrasyon.md) · [Ürün haritası](../README.md)

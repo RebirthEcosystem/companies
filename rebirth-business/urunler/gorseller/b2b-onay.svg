@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="445" viewBox="0 0 880 445" role="img" font-family="DejaVu Sans, sans-serif"><title>Müdürümüz onayladı. Neden hâlâ bekliyor?</title>
+<rect x="0" y="0" width="880" height="445" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">KURUMSAL SATIN ALMA   /   ATLAS YAPI</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Örnek eşik   ·   300.000 TL</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Müdürümüz onayladı. Neden hâlâ bekliyor?</text>
+<rect x="26" y="115" width="385" height="241" fill="#252830" rx="10" stroke="none"/>
+<rect x="467" y="115" width="386" height="241" fill="#252830" rx="10" stroke="none"/>
+<text x="47" y="153" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="start">Atlas Yapı   /   Alıcı</text>
+<text x="47" y="204" font-size="21" font-weight="700" fill="#fafbfd" text-anchor="start">Satın alma yetkisi</text>
+<text x="47" y="248" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">400.000 TL &gt; 300.000 TL</text>
+<rect x="47" y="289" width="153" height="30" fill="#213932" rx="15" stroke="none"/>
+<text x="60" y="309" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="start">İç onay verildi</text>
+<text x="488" y="153" font-size="16" font-weight="700" fill="#ffd183" text-anchor="start">Mobilya A.Ş.   /   Satıcı</text>
+<text x="488" y="204" font-size="21" font-weight="700" fill="#fafbfd" text-anchor="start">Cari risk kontrolü</text>
+<text x="488" y="248" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Karar   ·   Satıcının finans ekibi</text>
+<rect x="488" y="289" width="151" height="30" fill="#382e24" rx="15" stroke="none"/>
+<text x="501" y="309" font-size="16" font-weight="700" fill="#ffd183" text-anchor="start">Onay bekliyor</text>
+<path d="M413 230H465l-7 -6m7 6l-7 6" fill="none" stroke="#90c5ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="27" y="404" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">İlk karar alıcının harcamasını, ikincisi satıcının üstleneceği riski ilgilendirir.</text>
+</svg>

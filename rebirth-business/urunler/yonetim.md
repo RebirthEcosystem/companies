@@ -77,6 +77,10 @@ Bir ajanın hangi şirket adına, hangi uygulamada ve hangi sınırlar içinde �
 
 Sizin adınıza çalışan bir ajanın yetki kaydında kendi işlem hakkınızı, kurum politikasını ve ajana devrettiğiniz izinleri birlikte görürsünüz. Şirket, şube, hesap ve kayıt kapsamını, geçerlilik süresini, tutar ve işlem limitlerini kontrol edebilirsiniz. Özerklik seviyesi, ayrıca gereken onay ve yetkiyi geri aldığınızda ne olacağı ayrı ayrı gösterilir. En dar sınır geçerlidir. Ajan sizin yetkinizi aşamaz.
 
+### Bayi çalışanına portal erişimi verin
+
+[B2B portalında](b2b.md#erisim) dış taraf erişimini satıcı şirket, portal ve bayi kuruluşuyla sınırlarsınız. Çalışan kendi [Rebirth Hesabı](hesap.md) ile girer ve geçerli görevi olan kuruluşu seçer. Bayinin portal yöneticisi bu sınırlar içinde sipariş, onay ve ekstre rollerini ayrı ayrı verir. Görev bitince ilgili erişim kapanır. Satıcının portal ayarlarını yönetme yetkisi bayi bakiyelerini veya siparişlerini okuma hakkı vermez.
+
 ## Şirketin diğer yönetim alanları
 
 | Alan | Burada ne yaparsınız? |

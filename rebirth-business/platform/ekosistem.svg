@@ -34,7 +34,7 @@
 <rect x="560.3333333333333" y="276" width="273.3333333333333" height="44" rx="7" fill="#252e39"/>
 <text x="696.9999999999999" y="305" font-size="19" fill="#fff" font-weight="700" text-anchor="middle" font-family="IBM Plex Sans,Arial,sans-serif"><tspan x="697" y="294" font-size="17">POS</tspan><tspan x="697" y="312" font-size="15" fill="#aee9dd">Mağaza · Kasa · Vardiya</tspan></text>
 <rect x="841.6666666666666" y="276" width="273.3333333333333" height="44" rx="7" fill="#252e39"/>
-<text x="978.3333333333333" y="305" font-size="19" fill="#fff" font-weight="700" text-anchor="middle" font-family="IBM Plex Sans,Arial,sans-serif">B2B</text>
+<text x="978.3333333333333" y="305" font-size="19" fill="#fff" font-weight="700" text-anchor="middle" font-family="IBM Plex Sans,Arial,sans-serif"><tspan x="978.33" y="294" font-size="17">B2B</tspan><tspan x="978.33" y="312" font-size="15" fill="#aee9dd">Bayi portalı · Sipariş</tspan></text>
 <rect x="279.0" y="329" width="273.3333333333333" height="44" rx="7" fill="#252e39"/>
 <text x="415.66666666666663" y="358" font-size="19" fill="#fff" font-weight="700" text-anchor="middle" font-family="IBM Plex Sans,Arial,sans-serif">B2C / E-Ticaret</text>
 <rect x="560.3333333333333" y="329" width="273.3333333333333" height="44" rx="7" fill="#252e39"/>

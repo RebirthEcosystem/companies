@@ -86,7 +86,7 @@ Her gönderim ayrı sürüm olarak saklanır. Dönem kapandığında o günkü g
 
 ## İki bayi aynı otel projesini bildirirse
 
-Bayi bulduğu projeyi [B2B portalından](b2b.md) tescile gönderir. Aynı kuruluş ve proje için açık fırsat varsa kanal yöneticisi iki başvuruyu karşılaştırabilir. Bayi kendi başvurusunu izlerken diğer bayinin adını veya teklif tutarını göremez.
+Bayi bulduğu projeyi [B2B portalından](b2b.md) tescile gönderir. Tescil kaydı ve çakışma kararı CRM’de tutulur. Sonuç bayiye portalda gösterilir. Aynı kuruluş ve proje için açık fırsat varsa kanal yöneticisi iki başvuruyu karşılaştırabilir. Bayi kendi başvurusunu izlerken diğer bayinin adını veya teklif tutarını göremez.
 
 <img src="gorseller/crm-bayi.svg" width="800" alt="Deniz Otelcilik restoran projesinde iki bayi başvurusu kanal yöneticisinin incelemesinde. Diğer bayinin adı ve tutarı başvuru sahibine kapalı.">
 

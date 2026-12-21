@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="415" viewBox="0 0 880 415" role="img" font-family="DejaVu Sans, sans-serif"><title>Aynı bayi, iki ayrı cari hesap</title>
+<rect x="0" y="0" width="880" height="415" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#d0afff" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#d0afff" text-anchor="start">KURULUŞ    /    EKİN BAYİ</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Akdeniz Grubu</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Aynı bayi, iki ayrı cari hesap</text>
+<rect x="24" y="118" width="386" height="219" fill="#252830" rx="12" stroke="none"/>
+<rect x="24" y="118" width="386" height="49" fill="#213932" rx="10" stroke="none"/>
+<text x="43" y="150" font-size="20" font-weight="700" fill="#7fe3c3" text-anchor="start">Mobilya A.Ş.</text>
+<text x="44" y="207" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Bu portalda görünen bakiye</text>
+<text x="44" y="254" font-size="30" font-weight="700" fill="#fafbfd" text-anchor="start">30.000 TL</text>
+<path d="M44 277H390" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="44" y="313" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">M2  /  Uygun miktar</text>
+<text x="389" y="313" font-size="17" font-weight="700" fill="#7fe3c3" text-anchor="end">80 adet</text>
+<rect x="470" y="118" width="386" height="219" fill="#252830" rx="12" stroke="none"/>
+<rect x="470" y="118" width="386" height="49" fill="#3b304b" rx="10" stroke="none"/>
+<text x="489" y="150" font-size="20" font-weight="700" fill="#d0afff" text-anchor="start">Tasarım A.Ş.</text>
+<text x="490" y="207" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Bu portalda görünen bakiye</text>
+<text x="490" y="254" font-size="30" font-weight="700" fill="#fafbfd" text-anchor="start">12.000 TL</text>
+<path d="M490 277H836" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="490" y="313" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">M2  /  Uygun miktar</text>
+<text x="835" y="313" font-size="17" font-weight="700" fill="#d0afff" text-anchor="end">15 adet</text>
+<path d="M440 120v210" fill="none" stroke="#3b404b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 7"/>
+<circle cx="440" cy="222" r="27" fill="#191b21" stroke="none" stroke-width="1"/>
+<path d="M430 221v-9a10 10 0 0 1 20 0v9" fill="none" stroke="#b8bfcc" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="424" y="218" width="32" height="24" fill="#b8bfcc" rx="5" stroke="none"/>
+<circle cx="440" cy="229" r="4" fill="#191b21" stroke="none" stroke-width="1"/>
+<text x="440" y="385" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="middle">Her görünüm yalnız ilgili tedarikçinin portalında açılır.</text>
+</svg>

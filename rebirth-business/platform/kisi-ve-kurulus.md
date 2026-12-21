@@ -54,6 +54,6 @@ Kişisel rehberle şirket arasında yalnızca iki tarafın da aktarımına izin 
 
 ## Rehbere eklemek ne sağlar?
 
-Selin’e teklif göndermek için onun adına [Rebirth Hesabı](../urunler/hesap.md) açmanız gerekmez. Bir kişiyle eşleşmek oturum, üyelik, portal erişimi veya imza yetkisi sağlamaz. Çalışanların üyelik ve rollerini [Yönetim Merkezi](../urunler/yonetim.md) yönetir. [AI Identity](../urunler/ai-identity.md) hesap sırlarını kasada korur. Kişi kartında yalnızca paylaşma yetkiniz olan iletişim bilgileri yer alır.
+Selin’e teklif göndermek için onun adına [Rebirth Hesabı](../urunler/hesap.md) açmanız gerekmez. Bir kişiyle eşleşmek oturum, üyelik, portal erişimi veya imza yetkisi sağlamaz. [B2B portalında](../urunler/b2b.md#erisim) bayi bir kuruluştur. Çalışanın tarihli görevi hangi bayi adına hareket edebileceğini gösterir. Ayrıca o kuruluş adına dış taraf erişimi tanımlanır. Görev sona erdiğinde erişim kapanır, siparişler ve sepet bayide kalır. Çalışanların üyelik ve rollerini [Yönetim Merkezi](../urunler/yonetim.md) yönetir. [AI Identity](../urunler/ai-identity.md) hesap sırlarını kasada korur. Kişi kartında yalnızca paylaşma yetkiniz olan iletişim bilgileri yer alır.
 
 [AI Contacts’ta güncel muhatabı bulma](../urunler/ai-contacts.md) · [Ürün haritası](../README.md)

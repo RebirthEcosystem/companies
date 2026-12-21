@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="455" viewBox="0 0 880 455" role="img" font-family="DejaVu Sans, sans-serif"><title>Siz sepeti hazırladıktan sonra iki satır değişti</title>
+<rect x="0" y="0" width="880" height="455" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#ffd183" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#ffd183" text-anchor="start">GÖNDERİM KONTROLÜ    /    SEPET</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">09.10   →   14.35</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Siz sepeti hazırladıktan sonra iki satır değişti</text>
+<text x="29" y="136" font-size="15" font-weight="700" fill="#b8bfcc" text-anchor="start">Ürün</text>
+<text x="298" y="136" font-size="15" font-weight="700" fill="#b8bfcc" text-anchor="start">Sabah</text>
+<text x="482" y="136" font-size="15" font-weight="700" fill="#b8bfcc" text-anchor="start">Şimdi</text>
+<text x="713" y="136" font-size="15" font-weight="700" fill="#b8bfcc" text-anchor="start">İşlem</text>
+<rect x="25" y="153" width="830" height="58" fill="#252830" rx="10" stroke="none"/>
+<text x="42" y="188" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">M2 ceviz   × 100</text>
+<text x="298" y="188" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">8.000 TL</text>
+<text x="482" y="188" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="start">8.000 TL</text>
+<rect x="708" y="167" width="60" height="30" fill="#213932" rx="15" stroke="none"/>
+<text x="721" y="187" font-size="14" font-weight="700" fill="#7fe3c3" text-anchor="start">Aynı</text>
+<rect x="25" y="219" width="830" height="58" fill="#252830" rx="10" stroke="none"/>
+<text x="42" y="254" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">T4 masa   × 3</text>
+<text x="298" y="254" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">15.000 TL</text>
+<text x="482" y="254" font-size="16" font-weight="700" fill="#ffd183" text-anchor="start">15.500 TL</text>
+<rect x="708" y="233" width="85" height="30" fill="#382e24" rx="15" stroke="none"/>
+<text x="721" y="253" font-size="14" font-weight="700" fill="#ffd183" text-anchor="start">Teyit et</text>
+<rect x="25" y="285" width="830" height="58" fill="#252830" rx="10" stroke="none"/>
+<text x="42" y="320" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Yedek kılıf   × 2</text>
+<text x="298" y="320" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">450 TL</text>
+<text x="482" y="320" font-size="16" font-weight="700" fill="#ff9993" text-anchor="start">Yayından kalktı</text>
+<rect x="708" y="299" width="67" height="30" fill="#462c33" rx="15" stroke="none"/>
+<text x="721" y="319" font-size="14" font-weight="700" fill="#ff9993" text-anchor="start">Çıkar</text>
+<text x="28" y="391" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Kılıf siparişe eklenemez. Masanın yeni fiyatı için teyidiniz gerekir.</text>
+<text x="28" y="424" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="start">M2 satırını yeniden girmeniz gerekmez.</text>
+</svg>

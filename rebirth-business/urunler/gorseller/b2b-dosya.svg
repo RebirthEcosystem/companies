@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="445" viewBox="0 0 880 445" role="img" font-family="DejaVu Sans, sans-serif"><title>Kendi ürün kodlarınızla sipariş verin</title>
+<rect x="0" y="0" width="880" height="445" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">HIZLI SİPARİŞ   /   DOSYADAN SEPETE</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Ekin Bayi   ·   Taslak</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Kendi ürün kodlarınızla sipariş verin</text>
+<rect x="25" y="116" width="295" height="235" fill="#eaf2ea" rx="10" stroke="none"/>
+<rect x="25" y="116" width="295" height="51" fill="#286454" rx="8" stroke="none"/>
+<text x="43" y="149" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">aralik-siparis.xlsx</text>
+<text x="44" y="195" font-size="16" font-weight="700" fill="#191b21" text-anchor="start">Ürün kodum</text>
+<text x="301" y="195" font-size="16" font-weight="700" fill="#191b21" text-anchor="end">Adet</text>
+<path d="M35 207H310" fill="none" stroke="#ccd5d1" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="44" y="238" font-size="16" font-weight="400" fill="#191b21" text-anchor="start">EK-CVZ</text>
+<text x="301" y="238" font-size="16" font-weight="700" fill="#191b21" text-anchor="end">100</text>
+<path d="M35 250H310" fill="none" stroke="#ccd5d1" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="44" y="281" font-size="16" font-weight="400" fill="#191b21" text-anchor="start">EK-MASA</text>
+<text x="301" y="281" font-size="16" font-weight="700" fill="#191b21" text-anchor="end">3</text>
+<path d="M35 293H310" fill="none" stroke="#ccd5d1" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="44" y="324" font-size="16" font-weight="400" fill="#191b21" text-anchor="start">EK-YDK</text>
+<text x="301" y="324" font-size="16" font-weight="700" fill="#191b21" text-anchor="end">2</text>
+<path d="M35 336H310" fill="none" stroke="#ccd5d1" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M321 233H395l-7 -6m7 6l-7 6" fill="none" stroke="#7fe3c3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="416" y="239" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">M2  ·  Ceviz</text>
+<text x="838" y="239" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="end">Yüksek</text>
+<path d="M321 276H395l-7 -6m7 6l-7 6" fill="none" stroke="#ffd183" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="416" y="282" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">T4  ·  Masa</text>
+<text x="838" y="282" font-size="16" font-weight="700" fill="#ffd183" text-anchor="end">İncele</text>
+<path d="M321 319H395l-7 -6m7 6l-7 6" fill="none" stroke="#7fe3c3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="416" y="325" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Yedek kılıf</text>
+<text x="838" y="325" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="end">Yüksek</text>
+<text x="415" y="192" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Önerilen ürün</text>
+<text x="840" y="192" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Eşleşme güveni</text>
+<path d="M26 373H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="28" y="414" font-size="16" font-weight="700" fill="#ffd183" text-anchor="start">3 satır   ·   1 seçim kontrol bekliyor</text>
+<rect x="606" y="387" width="208" height="40" fill="#90c5ff" rx="8" stroke="none"/>
+<text x="623" y="413" font-size="16" font-weight="700" fill="#191b21" text-anchor="start">Eşleşmeyi incele  →</text>
+</svg>

@@ -3,7 +3,7 @@
 **Çok kanallı ticaret yönetimi · 21 Aralık 2026**  
 [Rebirth Business](../README.md) · [Satış ve Yayın Noktaları](../platform/satis-ve-yayin-noktalari.md) · [ERP](erp.md)
 
-Rebirth Orbit ile mağaza, toptan satış, bayi portalı, e-ticaret sitesi, kurumsal web sitesi ve pazaryeri mağazalarınızı tek merkezden yönetirsiniz. Bir ürünün nerede yer alacağını seçer, her nokta için sunumunu, fiyatını ve satışa açılan miktarını düzenlersiniz. Siparişten iadeye kadar hareketleri izler, pazaryerinin hesabınıza yatırdığı tutarı satışlarla karşılaştırırsınız.
+Rebirth Orbit ile mağaza, toptan satış, e-ticaret sitesi, kurumsal web sitesi ve pazaryeri mağazalarınızı tek merkezden yönetirsiniz. Bir ürünün nerede yer alacağını seçer, her nokta için sunumunu, fiyatını ve satışa açılan miktarını düzenlersiniz. Bayi portalında ürün sunumunu zenginleştirirsiniz. Pazaryerlerinde siparişten iadeye kadar hareketleri izler, pazaryerinin hesabınıza yatırdığı tutarı satışlarla karşılaştırırsınız.
 
 Mobilya A.Ş. aynı sandalyeyi web sitesinde fiyat göstermeden sergiliyor, bayilerine kolilerle, Antalya mağazasında tek tek satıyor. İki pazaryeri mağazasından yalnızca birinde satışa açıyor. Ürün kartı bütün bu kullanımlarda aynı kalıyor.
 
@@ -29,7 +29,7 @@ Satırlarda ürünler, sütunlarda tek tek satış ve yayın noktaları yer alı
 
 <img src="gorseller/kanal-vitrin.svg" width="760" alt="M2 sandalye mağazada 10.000 TL, e-ticarette 9.500 TL, bayi portalında 8.000 TL. CMS fiyat göstermiyor. Pazaryeri A kategori bekliyor.">
 
-Ölçüleri ve malzemeyi ana karttan alır, bayi portalına koli bilgisini, kurumsal siteye tasarım hikâyesini eklersiniz. Orbit’te her noktanın başlığını, açıklamasını, dilini, görsellerini, belgelerini, kategori eşlemesini, fiyatını ve satılabilir varyantlarını seçersiniz. Ana karttan gelen alanlarla yalnızca o noktaya özgü düzenlemeleri ayırt edersiniz.
+Ölçüleri ve malzemeyi ana karttan alır, bayi portalına koli bilgisini, kurumsal siteye tasarım hikâyesini eklersiniz. Orbit’te ürünlerin başlığını, açıklamasını, dilini, görsellerini, belgelerini, kategori eşlemesini ve satılabilir varyantlarını seçersiniz. Bayinin fiyatını ERP kendi ticari koşullarına göre hesaplar. Ana karttan gelen alanlarla yalnızca o noktaya özgü düzenlemeleri ayırt edersiniz.
 
 <img src="gorseller/kanal-kontrol.svg" width="760" alt="A mağazasında açıklama, görseller ve fiyat hazır. Eksik kategori eşlemesi diğer yayınları durdurmuyor.">
 
@@ -43,13 +43,13 @@ Orbit fiziksel stok, rezervasyon ve stok hareketlerini Rebirth ERP’nin ticari 
 
 <img src="gorseller/orbit-stok.svg" width="800" alt="100 sandalyenin 20’si mağazaya, 50’si pazaryeri A’ya, 15’i siteye ve 10’u bayilere ayrıldı. 5 adet yayın dışında.">
 
-M2 için kategori eşlemesi tamamlandıktan sonra bu dağılımı uygularsınız. Dağılımı değiştirmek depolar arasında mal taşımaz. Stok ve fiyat eşitlemesinde son güncelleme zamanını ve bekleyen değişiklikleri görürsünüz. Bağlantı güncelliğini kaybettiğinde son bilinen miktar tarih bilgisiyle gösterilir.
+M2 için kategori eşlemesi tamamlandıktan sonra bu dağılımı uygularsınız. Bayilere ayrılan 10 adet, ERP’nin portal için bildirdiği miktardır. Bayiye ne kadar ayrıntı gösterileceğini B2B’de seçersiniz. Dağılımı değiştirmek depolar arasında mal taşımaz. Stok ve fiyat eşitlemesinde son güncelleme zamanını ve bekleyen değişiklikleri görürsünüz. Bağlantı güncelliğini kaybettiğinde son bilinen miktar tarih bilgisiyle gösterilir.
 
-## Sipariş ve iadeler
+## Pazaryeri siparişleri ve iadeleri
 
 Pazaryerinin anlaşmalı kargo etiketini Orbit’in pazaryeri bağlantısından alırsınız. [Rebirth Lojistik](lojistik.md) aynı gönderide kullanılan anlaşmayı, koli hareketlerini ve teslim kanıtlarını gösterir. Pazaryerine sipariş bildirimini Orbit üzerinden iletirsiniz.
 
-Mağazadan gelen sipariş önce Rebirth ERP’nin ticari çekirdeğinde ilgili şirket adına kaydedilir. Harici ERP kullanıyorsanız [Entegrasyon Merkezi](entegrasyon.md) siparişi yetkilendirdiğiniz bağlantı üzerinden o sisteme aktarır. Siparişin geldiği mağazayı, aktarım durumunu ve kargoya verilen satırları tek ekranda izlersiniz. Aynı mağazadan aynı sipariş tekrar geldiğinde Orbit mevcut kaydı bulur. Sonucu belirsiz bir aktarımı tekrarlamadan önce hedefteki durumu kontrol eder.
+Pazaryeri mağazasından gelen sipariş önce Rebirth ERP’nin ticari çekirdeğinde ilgili şirket adına kaydedilir. Harici ERP kullanıyorsanız [Entegrasyon Merkezi](entegrasyon.md) siparişi yetkilendirdiğiniz bağlantı üzerinden o sisteme aktarır. Siparişin geldiği mağazayı, aktarım durumunu ve kargoya verilen satırları tek ekranda izlersiniz. Aynı mağazadan aynı sipariş tekrar geldiğinde Orbit mevcut kaydı bulur. Sonucu belirsiz bir aktarımı tekrarlamadan önce hedefteki durumu kontrol eder.
 
 Örneğin dört sandalyeden üçünü teslim ettiniz. Müşteri birini iade etti, henüz göndermediğiniz dördüncüyü iptal etti. Orbit iki işlemi ilgili sipariş satırlarıyla ilişkilendirir. Geri gelen ürünün stok kabulünü ve para iadesini kendi kaynaklarından ayrı ayrı izlersiniz.
 
@@ -89,10 +89,10 @@ Orbit müşterinin düğümünde veya müşterinin seçtiği yerleşimde çalı�
 |---|---|
 | [Satış ve Yayın Noktaları](../platform/satis-ve-yayin-noktalari.md) | Mağaza, site, portal ve pazaryeri mağazasının şirketini, kimliğini ve ürün atamasını tutar. |
 | [Rebirth ERP](erp.md) | Ürün kartı, hazırlık hesabı, ticari kayıtlar, stok, maliyet, fiyat ve finansı yönetir. Satış Noktası Performansı satışları karşılaştırır. |
-| **Rebirth Orbit** | Noktaya özel sunumu, yayını, vitrin sırasını, stok ve fiyat eşitlemesini, siparişleri, iadeleri ve mutabakatı yönetir. |
+| **Rebirth Orbit** | Noktaya özel sunumu, yayını, vitrin sırasını, stok ve fiyat eşitlemesini, pazaryeri siparişlerini, iadelerini ve mutabakatını yönetir. |
 | [CMS](cms.md) | Web sitesinin sayfalarını, içeriğini ve düzenini yönetir. |
 | [E-Ticaret](e-ticaret.md) | Çevrimiçi mağaza, sepet, ödeme ve müşteri deneyimini sunar. |
-| [B2B](b2b.md) | Bayi ve kurumsal müşterilerin sipariş deneyimini sunar. |
+| [B2B](b2b.md) | Portal siparişi Orbit’ten geçmeden doğrudan ERP’de oluşur. Orbit yalnızca ürün sunumunu zenginleştirir. |
 | [POS](pos.md) | Fiziksel mağazada satış işlemlerini yürütür. |
 | [CRM](crm.md) | Müşteri ilişkilerini ve satış fırsatlarını yönetir. |
 | [Pazarlama ve Sadakat](pazarlama-sadakat.md) | İletişim kampanyalarını, kitleleri ve sadakat programlarını yönetir. |
