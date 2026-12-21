@@ -128,7 +128,7 @@ Müşterinin [Sistem Yönetim Paneli (Node Admin)](platform/node-admin.md) kendi
 | **[Rebirth Otomasyon](urunler/otomasyon.md)** | Görsel tasarımcıda işletmenize özel akışlar kurar, uygulama işlemlerini, ajanları ve insan onaylarını birleştirirsiniz. Akışlar olayla veya belirlenen saatte başlar. Standart uygulama onayları için bu ürünü ayrıca satın almanız gerekmez. |
 | **[Entegrasyon Merkezi](urunler/entegrasyon.md)** | Dış sistemlerle şirket bazında bağlantı kurar ve yetkili uygulamaların aynı bağlantıyı kullanmasını sağlar. Bağlantı kaydında [teknik sırrın](platform/gizli-anahtarlar.md) referansı tutulur. |
 | ↳ [Veri Entegrasyon Stüdyosu](urunler/veri-entegrasyon-studyosu.md) | Dosya alanlarını yapay zekâ desteğiyle eşleştirmeniz için öneri sunar. Güven puanı kayıt oluşturma yetkisi vermez. Geçiş Asistanı ile kayıtları değiştirmeden aktarım provası yaparsınız. |
-| **[Satış ve Yayın Noktaları](platform/satis-ve-yayin-noktalari.md)** | Mağaza, site, portal ve pazaryeri mağazalarını şirket bazında tanımlar. ERP, CMS ve [Rebirth Orbit](urunler/orbit.md) aynı kaydı kullanır. |
+| **[Satış ve Yayın Noktaları](platform/satis-ve-yayin-noktalari.md)** | Mağaza, site, portal ve pazaryeri mağazalarını şirket bazında tanımlar. ERP, CMS, [POS](urunler/pos.md) ve [Rebirth Orbit](urunler/orbit.md) aynı kaydı kullanır. |
 | **[Arama ve Referans](platform/arama-ve-referans.md)** | Yetkili kayıtları, belgeleri ve komutları bulur. İlişkiler Gezgini ile kayıttan kayda geçersiniz. |
 | **[Yerelleştirme](platform/yerellestirme.md)** | Ekran dili ve bölge tercihlerini, şirketin ülke paketini ve alıcının belge dilini ayrı yönetir. |
 | **[Rebirth AI · Ortak Yapay Zekâ Hizmetleri](platform/rebirth-ai.md)** | Model seçimini, izinli kaynakları, ajanları ve kullanım bütçelerini uygulamalara sunar. Rebirth AI Asistan ekran içinde çalışır. [Rebirth Meridian](urunler/meridian.md) Rebirth içinde bir bilgi ve çalışma alanıdır. |
@@ -196,7 +196,7 @@ Müşterinin [Sistem Yönetim Paneli (Node Admin)](platform/node-admin.md) kendi
 | **[Meridian](urunler/meridian.md)** | İlişkili sayfalarda belgeleri, yazışmaları ve kararları bir araya getirir. Uzman ajanlarla seçenekleri değerlendirirsiniz. |
 | **[Rebirth Orbit](urunler/orbit.md)** | Mağaza, site, bayi portalı ve pazaryerlerinde ürün sunumunu, yayını, stok ve fiyat eşitlemesini, siparişleri, iadeleri ve mutabakatı tek merkezden yönetir. Harici ERP ve dosya verileri de ortak ticari çekirdekten geçer. |
 | **[MRP / Üretim](urunler/mrp.md)** | Malzeme, kapasite ve fason sürelerinden teslim tarihi önerir. Planlamacı gecikmenin siparişlere etkisini, usta istasyonda kendi işini görür. Gerçekleşen maliyeti planla karşılaştırırsınız. |
-| **[POS](urunler/pos.md)** | Mağaza ve perakende satış noktası uygulamasıdır. |
+| **[POS](urunler/pos.md)** | Mağazada sepeti, ödemeyi, fişi ve iadeyi aynı satışa bağlar. Vardiya kapanışında POS kayıtlarını, mali cihaz raporunu, kart cihazı gün sonunu ve nakit sayımını karşılaştırır. |
 | **[B2B](urunler/b2b.md)** | Bayi ve kurumsal müşterilerin sipariş verdiği portaldır (bayi satış). |
 | **[B2C / E-Ticaret](urunler/e-ticaret.md)** | Son tüketiciye çevrimiçi satış yapılan sitedir. |
 | **[Lojistik](urunler/lojistik.md)** | ERP sevkiyatından teslimata ve iadeye kadar kolileri izler. Taşıyıcı tekliflerini karşılaştırır, seferleri yönetir ve taşıma maliyetiyle kapıda ödeme farklarını gösterir. |

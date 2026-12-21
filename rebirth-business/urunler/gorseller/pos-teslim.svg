@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="437" viewBox="0 0 880 437" role="img" font-family="DejaVu Sans, sans-serif"><title>Sandalyeler şimdi, masa depodan</title>
+<rect x="0" y="0" width="880" height="437" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">SEPET 184    /    TESLİM SEÇİMİ</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Antalya    ·    Kasa 02</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Sandalyeler şimdi, masa depodan</text>
+<rect x="25" y="111" width="829" height="103" fill="#252830" rx="10" stroke="none"/>
+<rect x="39" y="122" width="122" height="81" fill="#dfd1c0" rx="10" stroke="none"/>
+<g transform="translate(68 126) scale(0.72)">
+<path d="M12 16L18 53L8 90" fill="none" stroke="#283642" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M67 16L71 55L82 86" fill="none" stroke="#283642" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M35 67L31 97" fill="none" stroke="#283642" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M72 55L73 95" fill="none" stroke="#283642" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M5 4L61 0Q69 0 70 9L73 31L9 36Z" fill="#a47551" stroke="#263744" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M12 51L60 44L84 55L34 68Z" fill="#a47551" stroke="#283642" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M35 71L81 59" fill="none" stroke="#283642" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+</g>
+<text x="185" y="154" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="start">4 × M2 ceviz</text>
+<rect x="183" y="166" width="124" height="30" fill="#213932" rx="15" stroke="none"/>
+<text x="196" y="186" font-size="14" font-weight="700" fill="#7fe3c3" text-anchor="start">Şimdi teslim</text>
+<path d="M410 164H498l-7-6m7 6l-7 6" fill="none" stroke="#b8bfcc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="534" y="155" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="start">Mağaza deposu</text>
+<text x="534" y="185" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Müşteri beraberinde</text>
+<rect x="25" y="226" width="829" height="103" fill="#252830" rx="10" stroke="none"/>
+<rect x="39" y="237" width="122" height="81" fill="#dfd1c0" rx="10" stroke="none"/>
+<g transform="translate(51 241) scale(0.73)">
+<g transform="translate(0 0) scale(1)">
+<path d="M12 27L13 78M89 29V77M55 40L53 94M121 19L122 69" fill="none" stroke="#503d32" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M0 22L63 0L134 15L55 44Z" fill="#b6895f" stroke="#5c4133" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M0 22V31L55 53L134 23V15L55 44Z" fill="#83573c" stroke="#503d32" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+</g>
+</g>
+<text x="185" y="269" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="start">1 × T4 masa</text>
+<rect x="183" y="281" width="126" height="30" fill="#253449" rx="15" stroke="none"/>
+<text x="196" y="301" font-size="14" font-weight="700" fill="#90c5ff" text-anchor="start">Sonra teslim</text>
+<path d="M410 279H498l-7-6m7 6l-7 6" fill="none" stroke="#b8bfcc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="534" y="270" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="start">ERP siparişi  S-184</text>
+<text x="534" y="300" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Stok ayrıldı</text>
+<text x="29" y="371" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Masa için kaparo</text>
+<text x="28" y="405" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="start">2.000 TL   ·   S-184’e bağlı</text>
+<text x="514" y="371" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Teslim tarihi</text>
+<text x="514" y="405" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="start">24 Aralık</text>
+<rect x="644" y="382" width="83" height="30" fill="#382e24" rx="15" stroke="none"/>
+<text x="657" y="402" font-size="14" font-weight="700" fill="#ffd183" text-anchor="start">Tahmin</text>
+</svg>

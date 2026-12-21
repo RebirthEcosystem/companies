@@ -38,6 +38,10 @@ Etiket bedeli şirketin belirlediği sınır içindeyse sevkiyat sorumlusu işle
 
 Kendi taşıyıcı anlaşmanızla çıkan kolilerle pazaryeri anlaşmasını kullananları aynı listede görürsünüz. Gönderiyi açtığınızda hangi anlaşmanın kullanıldığı bellidir. Pazaryerinin anlaşmalı etiketi [Orbit’in](orbit.md) pazaryeri bağlantısından gelir.
 
+### Mağazada satılıp depodan çıkan ürünler
+
+[POS sepetinde](pos.md#satis) sandalyeleri mağazada teslim edip masa için **Sonra teslim** seçtiğinizde masa ERP’de sipariş olur. Depo bu siparişi sevk ettiğinde masanın taşıma ve teslim kayıtlarını Lojistik’te izlersiniz.
+
 <a id="teslimat"></a>
 
 ## K2’den haber geldi

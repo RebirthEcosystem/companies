@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="454" viewBox="0 0 880 454" role="img" font-family="DejaVu Sans, sans-serif"><title>Bugün hangi kayıtları açmalıyım?</title>
+<rect x="0" y="0" width="880" height="454" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#d0afff" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#d0afff" text-anchor="start">İŞLERİM    /    MAĞAZA MÜDÜRÜ</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Antalya   ·   Akşam özeti</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Bugün hangi kayıtları açmalıyım?</text>
+<rect x="26" y="106" width="105" height="30" fill="#372e47" rx="15" stroke="none"/>
+<text x="39" y="126" font-size="14" font-weight="700" fill="#d0afff" text-anchor="start">AI Asistan</text>
+<text x="170" y="126" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Yetkiniz kapsamındaki kayıtlar</text>
+<rect x="25" y="158" width="829" height="69" fill="#252830" rx="10" stroke="none"/>
+<rect x="25" y="158" width="5" height="69" fill="#90c5ff" rx="3" stroke="none"/>
+<text x="44" y="185" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">Kart yanıtı gecikti</text>
+<text x="44" y="210" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Satış 184   ·   Sorguda onay doğrulandı</text>
+<text x="829" y="200" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="end">Yanıtı aç  →</text>
+<rect x="25" y="238" width="829" height="69" fill="#252830" rx="10" stroke="none"/>
+<rect x="25" y="238" width="5" height="69" fill="#ffd183" rx="3" stroke="none"/>
+<text x="44" y="265" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">Fişsiz iadeler</text>
+<text x="44" y="290" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">İki işlemde özgün satış bulunamadı</text>
+<text x="829" y="280" font-size="16" font-weight="700" fill="#ffd183" text-anchor="end">İadeleri aç  →</text>
+<rect x="25" y="318" width="829" height="69" fill="#252830" rx="10" stroke="none"/>
+<rect x="25" y="318" width="5" height="69" fill="#d0afff" rx="3" stroke="none"/>
+<text x="44" y="345" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">İndirim yoğunluğu</text>
+<text x="44" y="370" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Öğle saatlerinde onay talepleri arttı</text>
+<text x="829" y="360" font-size="16" font-weight="700" fill="#d0afff" text-anchor="end">Onayları aç  →</text>
+<text x="26" y="431" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Özetteki her satır kendi kaydına bağlıdır. Kararı yetkili kişi verir.</text>
+</svg>

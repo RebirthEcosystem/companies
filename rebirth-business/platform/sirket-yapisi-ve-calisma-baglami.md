@@ -98,7 +98,7 @@ Bir kaydı görüntülerken veya rutin destek yanıtı verirken şirket farkı t
 | Uygulama | Çalışma bağlamı |
 |---|---|
 | [ERP](../urunler/erp.md) | Şirket, gerektiğinde işletme, şube ve mali dönem |
-| [POS](../urunler/pos.md) | İlgili şirketin satış noktasındaki terminal, kasa ve vardiya |
+| [POS](../urunler/pos.md) | Tek şirkete bağlı mağaza kasası (terminal) ve vardiya. Başka bir şirketi alıcı olarak seçmek satıcı şirketi değiştirmez. |
 | [CMS](../urunler/cms.md) | Yönetilen site ve çalışma ortamı |
 | [AI Mail](../urunler/ai-mail.md) | Kişisel posta kutusu için şirket üyeliği gerekmez. Kurumsal kutuda ilgili şirketin izinleri geçerlidir. |
 

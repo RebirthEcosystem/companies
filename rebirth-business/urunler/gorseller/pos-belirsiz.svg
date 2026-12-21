@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="449" viewBox="0 0 880 449" role="img" font-family="DejaVu Sans, sans-serif"><title>Kart cihazından yanıt gelmedi</title>
+<rect x="0" y="0" width="880" height="449" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#ffd183" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#ffd183" text-anchor="start">ÖDEME TAKİBİ    /    SATIŞ 184</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Kart işlemi   ·   11.42</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Kart cihazından yanıt gelmedi</text>
+<rect x="26" y="111" width="291" height="293" fill="#252830" rx="10" stroke="none"/>
+<g transform="translate(49 140) scale(1.03)">
+<rect x="0" y="0" width="238" height="144" fill="#284261" rx="14" stroke="#5885b0"/>
+<rect x="21" y="36" width="41" height="31" fill="#f1d49c" rx="6" stroke="none"/>
+<path d="M21 51H62M34 37V66M49 37V66" fill="none" stroke="#957f5b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="21" y="112" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="start">••••   ••••   ••••   4821</text>
+</g>
+<rect x="49" y="307" width="161" height="30" fill="#382e24" rx="15" stroke="none"/>
+<text x="62" y="327" font-size="16" font-weight="700" fill="#ffd183" text-anchor="start">Ödeme belirsiz</text>
+<text x="49" y="380" font-size="25" font-weight="700" fill="#fafbfd" text-anchor="start">11.200 TL</text>
+<path d="M364 142V339" fill="none" stroke="#3b404b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="364" cy="143" r="9" fill="#191b21" stroke="#7fe3c3" stroke-width="3"/>
+<text x="393" y="148" font-size="19" font-weight="700" fill="#7fe3c3" text-anchor="start">İstek gönderildi</text>
+<text x="393" y="178" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Aynı ödeme için tek istek var.</text>
+<circle cx="364" cy="239" r="9" fill="#191b21" stroke="#ffd183" stroke-width="3"/>
+<text x="393" y="244" font-size="19" font-weight="700" fill="#ffd183" text-anchor="start">Durum sorgulanıyor</text>
+<text x="393" y="274" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">İkinci çekim başlatılmadı.</text>
+<circle cx="364" cy="335" r="9" fill="#191b21" stroke="#b8bfcc" stroke-width="3"/>
+<text x="393" y="340" font-size="19" font-weight="700" fill="#b8bfcc" text-anchor="start">Yanıt alınamazsa</text>
+<text x="393" y="370" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Müdür ve Finans incelemesi</text>
+<text x="394" y="414" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="start">İşlem geçmişini aç  →</text>
+</svg>

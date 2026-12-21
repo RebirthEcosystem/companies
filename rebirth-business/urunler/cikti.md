@@ -48,6 +48,8 @@ Deniz Otelcilik için **İmzalı teslim** şablonu müşteri kartından, **Ofis 
 
 Raf etiketinde ürün adı, fiyat ve barkodu etiket ölçüsüne göre yerleştirin. İsterseniz ürün bağlantısını karekod olarak ekleyin. Kasada, fiş satırlarını termal yazıcının rulo genişliğine göre düzenleyin. Baskıdan önce seçilen yazıcıyla kâğıt veya etiket ölçüsünün uyumunu kontrol edin.
 
+[Rebirth POS](pos.md) için fiyatlar değişmeden önce mağazaya göre yeniden basılacak raf etiketlerini listelersiniz. Fiş ve vardiya raporunun baskı düzenini burada hazırlarsınız. Mali belgeyi ilgili mali cihaz veya e-Belge hizmeti düzenler.
+
 ### Atölyede iş emri föyü ve etiket
 
 [MRP’deki iş emrinden](mrp.md#atolye) operasyon föyünü açar, mamul ve yarı mamul etiketlerini yazdırırsınız. Üretim girişinde ERP’nin atadığı lot ve seri bilgileri etikete gelir.

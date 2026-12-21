@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="443" viewBox="0 0 880 443" role="img" font-family="DejaVu Sans, sans-serif"><title>Ödeme onaylandı. Belge kesinleşti mi?</title>
+<rect x="0" y="0" width="880" height="443" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">BELGE TAKİBİ    /    SATIŞ 184</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Ülke paketi   ·   Örnek akış</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Ödeme onaylandı. Belge kesinleşti mi?</text>
+<text x="28" y="141" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Alıcı türü</text>
+<text x="439" y="141" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="end">Bireysel</text>
+<path d="M28 162H444" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="28" y="196" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">İşlem tutarı</text>
+<text x="439" y="196" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="end">11.200 TL</text>
+<path d="M28 217H444" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="28" y="251" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Belge kuralı</text>
+<text x="439" y="251" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="end">Ülke paketi</text>
+<path d="M28 272H444" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="28" y="306" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Belgeyi düzenleyen</text>
+<text x="439" y="306" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="end">Mali cihaz</text>
+<path d="M28 327H444" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="28" y="360" width="244" height="30" fill="#213932" rx="15" stroke="none"/>
+<text x="41" y="380" font-size="14" font-weight="700" fill="#7fe3c3" text-anchor="start">Cihaz yanıtı satışa bağlandı</text>
+<path d="M459 219H521l-7-7m7 7l-7 7" fill="none" stroke="#7fe3c3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="540" y="111" width="307" height="283" fill="#f2eee1" rx="4" stroke="none"/>
+<circle cx="548.0" cy="394" r="6" fill="#191b21" stroke="none" stroke-width="1"/>
+<circle cx="567.3" cy="394" r="6" fill="#191b21" stroke="none" stroke-width="1"/>
+<circle cx="586.6" cy="394" r="6" fill="#191b21" stroke="none" stroke-width="1"/>
+<circle cx="605.9" cy="394" r="6" fill="#191b21" stroke="none" stroke-width="1"/>
+<circle cx="625.2" cy="394" r="6" fill="#191b21" stroke="none" stroke-width="1"/>
+<circle cx="644.5" cy="394" r="6" fill="#191b21" stroke="none" stroke-width="1"/>
+<circle cx="663.8" cy="394" r="6" fill="#191b21" stroke="none" stroke-width="1"/>
+<circle cx="683.1" cy="394" r="6" fill="#191b21" stroke="none" stroke-width="1"/>
+<circle cx="702.4" cy="394" r="6" fill="#191b21" stroke="none" stroke-width="1"/>
+<circle cx="721.7" cy="394" r="6" fill="#191b21" stroke="none" stroke-width="1"/>
+<circle cx="741.0" cy="394" r="6" fill="#191b21" stroke="none" stroke-width="1"/>
+<circle cx="760.3" cy="394" r="6" fill="#191b21" stroke="none" stroke-width="1"/>
+<circle cx="779.6" cy="394" r="6" fill="#191b21" stroke="none" stroke-width="1"/>
+<circle cx="798.9" cy="394" r="6" fill="#191b21" stroke="none" stroke-width="1"/>
+<circle cx="818.2" cy="394" r="6" fill="#191b21" stroke="none" stroke-width="1"/>
+<circle cx="837.5" cy="394" r="6" fill="#191b21" stroke="none" stroke-width="1"/>
+<text x="694" y="150" font-size="17" font-weight="700" fill="#191b21" text-anchor="middle">ANTALYA    /    02</text>
+<path d="M560 170H826" fill="none" stroke="#796e5e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="565" y="207" font-size="16" font-weight="400" fill="#191b21" text-anchor="start">Satış</text>
+<text x="821" y="207" font-size="16" font-weight="700" fill="#191b21" text-anchor="end">#184</text>
+<text x="565" y="242" font-size="16" font-weight="400" fill="#191b21" text-anchor="start">Belge</text>
+<text x="821" y="242" font-size="16" font-weight="700" fill="#191b21" text-anchor="end">B-0184</text>
+<text x="565" y="277" font-size="16" font-weight="400" fill="#191b21" text-anchor="start">Rapor</text>
+<text x="821" y="277" font-size="16" font-weight="700" fill="#191b21" text-anchor="end">R-21</text>
+<rect x="570" y="305" width="2" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="575" y="305" width="3" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="580" y="305" width="1" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="585" y="305" width="2" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="590" y="305" width="1" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="595" y="305" width="2" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="600" y="305" width="3" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="605" y="305" width="1" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="610" y="305" width="2" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="615" y="305" width="1" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="620" y="305" width="2" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="625" y="305" width="3" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="630" y="305" width="1" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="635" y="305" width="2" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="640" y="305" width="1" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="645" y="305" width="2" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="650" y="305" width="3" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="655" y="305" width="1" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="660" y="305" width="2" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="665" y="305" width="1" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="670" y="305" width="2" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="675" y="305" width="3" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="680" y="305" width="1" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="685" y="305" width="2" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="690" y="305" width="1" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="695" y="305" width="2" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="700" y="305" width="3" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="705" y="305" width="1" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="710" y="305" width="2" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="715" y="305" width="1" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="720" y="305" width="2" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="725" y="305" width="3" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="730" y="305" width="1" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="735" y="305" width="2" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="740" y="305" width="1" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="745" y="305" width="2" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="750" y="305" width="3" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="755" y="305" width="1" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="760" y="305" width="2" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="765" y="305" width="1" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="770" y="305" width="2" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="775" y="305" width="3" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="780" y="305" width="1" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="785" y="305" width="2" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="790" y="305" width="1" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="795" y="305" width="2" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="800" y="305" width="3" height="26" fill="#191b21" rx="0" stroke="none"/>
+<rect x="805" y="305" width="1" height="26" fill="#191b21" rx="0" stroke="none"/>
+<text x="694" y="364" font-size="17" font-weight="700" fill="#191b21" text-anchor="middle">KESİNLEŞTİ</text>
+</svg>

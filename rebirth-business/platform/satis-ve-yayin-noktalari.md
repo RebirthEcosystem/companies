@@ -12,6 +12,8 @@ Mobilya A.Ş. kurumsal web sitesinde ürünlerini sergiliyor, Antalya mağazası
 
 Her kayıt tek şirkete bağlıdır. CMS, ERP, B2B ve e-ticaret uygulamaları aynı kimliğe başvurur. Aynı gruptaki başka bir şirket aynı sağlayıcıyı kullansa bile kendi noktasını ve bağlantısını tanımlar. Ortak kayıt hizmeti için ayrı bir satın alma gerekmez. [CMS](../urunler/cms.md) tekil paketle bir vitrin açabilir.
 
+[Rebirth POS](../urunler/pos.md) ilk kurulumda bu ortak ekranı açar. Antalya mağazasını seçip kasaları bu satış noktasına bağlarsınız. Aynı mağazaya ikinci terminali eklerken yeni bir satış noktası açmazsınız.
+
 ## Hangi nokta, hangi bağlantı?
 
 Bir pazaryerinde “Mobilya Mağazası” ürünün sergilendiği yerdir. Bu mağazaya ulaşmak için kullanılan sağlayıcı hesabı [Entegrasyon Merkezi](../urunler/entegrasyon.md) tarafından yönetilir. [Bağlantılarım](../urunler/baglantilarim.md) üzerinden izni inceler, değişiklikten etkilenecek uygulamaları görürsünüz. Erişim anahtarı [Gizli Anahtarlar](gizli-anahtarlar.md) hizmetinde kalır.

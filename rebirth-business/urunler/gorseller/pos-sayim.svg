@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="505" viewBox="0 0 880 505" role="img" font-family="DejaVu Sans, sans-serif"><title>150 TL fark nerede oluştu?</title>
+<rect x="0" y="0" width="880" height="505" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">VARDİYA KAPANIŞI    /    KASA 02</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Antalya   ·   Nakit ve kart</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">150 TL fark nerede oluştu?</text>
+<text x="29" y="128" font-size="15" font-weight="700" fill="#b8bfcc" text-anchor="start">Kaynak</text>
+<text x="437" y="128" font-size="15" font-weight="700" fill="#b8bfcc" text-anchor="start">Nakit</text>
+<text x="656" y="128" font-size="15" font-weight="700" fill="#b8bfcc" text-anchor="start">Kart</text>
+<path d="M26 147H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="29" y="177" font-size="17" font-weight="400" fill="#fafbfd" text-anchor="start">POS satışları</text>
+<text x="542" y="177" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="end">12.000 TL</text>
+<text x="770" y="177" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="end">28.400 TL</text>
+<path d="M26 201H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="29" y="231" font-size="17" font-weight="400" fill="#fafbfd" text-anchor="start">Mali cihaz raporu</text>
+<text x="542" y="231" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="end">12.000 TL</text>
+<text x="770" y="231" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="end">28.400 TL</text>
+<path d="M26 255H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="29" y="285" font-size="17" font-weight="400" fill="#fafbfd" text-anchor="start">Banka cihazı gün sonu</text>
+<text x="542" y="285" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="end">—</text>
+<text x="770" y="285" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="end">28.400 TL</text>
+<path d="M26 309H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="29" y="339" font-size="17" font-weight="400" fill="#fafbfd" text-anchor="start">Fiziksel sayım¹</text>
+<text x="542" y="339" font-size="18" font-weight="700" fill="#ffd183" text-anchor="end">11.850 TL</text>
+<text x="770" y="339" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="end">—</text>
+<text x="29" y="378" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">¹ Açılış nakdi düşüldükten sonra.   —  Bu kaynakta ölçülmez.</text>
+<rect x="25" y="404" width="830" height="75" fill="#382e24" rx="10" stroke="none"/>
+<text x="46" y="435" font-size="18" font-weight="700" fill="#ffd183" text-anchor="start">Nakit   −150 TL</text>
+<text x="46" y="460" font-size="15" font-weight="400" fill="#fafbfd" text-anchor="start">Nedeni incele   →</text>
+<text x="829" y="449" font-size="18" font-weight="700" fill="#7fe3c3" text-anchor="end">Kart eşleşti</text>
+</svg>

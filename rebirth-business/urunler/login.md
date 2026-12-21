@@ -2,7 +2,7 @@
 
 **Bir kez giriş yapın. Yetkiniz olan her yerde çalışın.**
 
-20 Aralık 2026 · [Rebirth Business](../README.md) · [Sistem çekirdeği](../platform/cekirdek.md)
+21 Aralık 2026 · [Rebirth Business](../README.md) · [Sistem çekirdeği](../platform/cekirdek.md)
 
 Rebirth Login, web’de, masaüstünde ve mobilde Rebirth uygulamalarına ortak giriş sağlar. Bir uygulamayı, bildirimi veya size gönderilen bir kayıt bağlantısını açtığınızda oturumunuzu kontrol eder. Oturumunuz geçerliyse ve hedef belliyse yeniden parola girmeden, şirket seçmeden veya [Home](home.md) üzerinden geçmeden doğrudan işinize ulaşırsınız.
 
@@ -21,6 +21,8 @@ Bir uygulamayı doğrudan açtığınızda Login o uygulamada çalışmak için 
 <img src="gorseller/login-baglam.svg" width="720" alt="ERP’de şube ve dönem, POS’ta terminal ve vardiya, CMS’te site ve ortam seçilir. Kişisel AI Mail doğrudan gelen kutusunu açar.">
 
 Örneğin iki şubede satış yapabiliyor ancak yalnızca bir mali dönemde çalışabiliyorsanız ERP size sadece şubeyi sorar. Kişisel [AI Mail](ai-mail.md) hesabınızın gelen kutusuna ulaşmak için bir şirkete üye olmanız bile gerekmez.
+
+[POS’ta](pos.md#vardiya) aynı terminali kullanan her kasiyer kendi hesabıyla vardiya açar. Bekleyen sepeti devraldığınızda yalnızca kendi işlem yetkileriniz geçerlidir.
 
 ## Uygulama değiştirirken oturumunuzu koruyun
 

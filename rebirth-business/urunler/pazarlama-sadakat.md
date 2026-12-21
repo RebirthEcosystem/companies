@@ -78,11 +78,13 @@ Hoş geldin mesajını, uzun süre dönmeyen müşterilere duyuruyu ve puan sür
 
 ### “Geçen sefer 100 puan kazanmıştım. Neden kullanamıyorum?”
 
-Kasiyer üyeliği açıyor. Müşterinin bugün kullanabileceği 240 puanı var. Bunun 60’ının süresi yaklaşıyor. Son alışverişteki 100 puan ise henüz beklemede. S-104 satırını açınca nedeni görülüyor. Şirketin belirlediği iade süresi henüz dolmamış.
+Kasiyer [Rebirth POS’ta](pos.md#satis) üyeliği açıyor. Müşterinin bugün kullanabileceği 240 puanı var. Bunun 60’ının süresi yaklaşıyor. Son alışverişteki 100 puan ise henüz beklemede. S-104 satırını açınca nedeni görülüyor. Şirketin belirlediği iade süresi henüz dolmamış.
 
 <img src="gorseller/pazarlama-puan.svg" width="800" alt="Puan defterinde S-081 ve S-093 satışlarından toplam 240 puan kullanılabilir. S-104’ün 100 puanı bekliyor.">
 
 İade süresi dolduğunda bekleyen kazanım kullanılabilir bakiyeye geçer. Müşteri kasada veya sitede puan harcadığında Pazarlama ve Sadakat bakiyeyi doğrular ve kullanılan puanı düşer. **Kademe puanı** ayrı izlenir. Kademe düşmeden önce müşteriye haber verilir.
+
+[Kasada iade](pos.md#iade) özgün satış satırına bağlanır. Puanla yapılan ödemenin iadedeki karşılığını sadakat programının kuralları belirler.
 
 ### Aynı alışverişin bir kısmı iade edilirse
 

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="390" viewBox="0 0 880 390" role="img" font-family="DejaVu Sans, sans-serif"><title>Bekleyen sepeti kim tamamlayacak?</title>
+<rect x="0" y="0" width="880" height="390" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">VARDİYA DEVRİ    /    KASA 02</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Mobilya A.Ş.   ·   Antalya</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Bekleyen sepeti kim tamamlayacak?</text>
+<circle cx="117" cy="174" r="38" fill="#90c5ff" stroke="none" stroke-width="1"/>
+<text x="117" y="184" font-size="28" font-weight="700" fill="#191b21" text-anchor="middle">E</text>
+<text x="117" y="248" font-size="19" font-weight="700" fill="#fafbfd" text-anchor="middle">Ece</text>
+<text x="117" y="275" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="middle">İlk kasiyer</text>
+<circle cx="760" cy="174" r="38" fill="#7fe3c3" stroke="none" stroke-width="1"/>
+<text x="760" y="184" font-size="28" font-weight="700" fill="#191b21" text-anchor="middle">D</text>
+<text x="760" y="248" font-size="19" font-weight="700" fill="#fafbfd" text-anchor="middle">Deniz</text>
+<text x="760" y="275" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="middle">Yeni kasiyer</text>
+<path d="M158 174H290M588 174H714l-7 -7m7 7l-7 7" fill="none" stroke="#b8bfcc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<rect x="286" y="120" width="307" height="158" fill="#252830" rx="10" stroke="none"/>
+<text x="439" y="156" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="middle">Bekleyen sepet   #205</text>
+<text x="439" y="189" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="middle">Ece adına açık</text>
+<rect x="340" y="213" width="179" height="40" fill="#7fe3c3" rx="8" stroke="none"/>
+<text x="357" y="239" font-size="16" font-weight="700" fill="#191b21" text-anchor="start">Sepeti devral  →</text>
+<path d="M26 306H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="27" y="350" font-size="17" font-weight="700" fill="#7fe3c3" text-anchor="start">Deniz sepeti devralırsa kendi indirim ve işlem yetkileriyle devam eder.</text>
+</svg>

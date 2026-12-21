@@ -86,6 +86,8 @@ Bayi, vadesi geçen F–201 için 30.000 TL’lik dekont gönderiyor. Ödeme sö
 
 <img src="gorseller/erp-08-finans.svg" width="840" alt="Bayi 30.000 TL gönderdiğini bildirir. Banka hareketi doğrulanınca ödeme F–201 ile eşleştirilir ve muhasebe izi açılır.">
 
+Mağazanın [Rebirth POS gün sonu kayıtlarından](pos.md#gun-sonu) ERP Finans’a geçer, nakit kasasındaki farkı inceler ve kart cihazı tahsilatlarını bankaya yatan net tutarla eşleştirirsiniz.
+
 ## 09 · Fiş dengedeyken brüt kâr nasıl yanlış görünebilir?
 
 Kasımda 12 adet M2’yi birim başına 8.000 TL’den sattınız. Net satış 96.000 TL, birim maliyet 6.000 TL. K–14 kuralı 72.000 TL’yi satış maliyeti yerine makine ve ekipman hesabına kaydetti. Fişte borç ve alacak eşit olsa da bu satışın brüt kârı **24.000 TL yerine 96.000 TL** görünüyor.
