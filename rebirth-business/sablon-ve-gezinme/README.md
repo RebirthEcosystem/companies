@@ -9,7 +9,7 @@ Ekranı olan her Rebirth ürününün gezinmesini yazılı hâle getiriyoruz: ü
 | Tur | Belge | Durum |
 |---|---|---|
 | — | [00 · Ekran ve şablon haritası](00-ekran-ve-sablon-haritasi.md) | Taslak 2.1 |
-| — | [01 · Ortak gezinme kuralları](01-ortak-gezinme-kurallari.md) | **Sürüm 1.4, mutabık**; P11'i ChatGPT henüz görmedi |
+| — | [01 · Ortak gezinme kuralları](01-ortak-gezinme-kurallari.md) | **Sürüm 1.5, mutabık** |
 | — | [02 · İlk deneme](02-deneme-erp-crm-cms.md) | Tarihsel; okumak gerekmez |
 | — | [03 · ERP](03-erp.md) | Taslak 2 |
 | — | [04 · CRM](04-crm.md) | Taslak 2.1; kapanış ve erteleme kararları onaylı |
@@ -19,7 +19,7 @@ Ekranı olan her Rebirth ürününün gezinmesini yazılı hâle getiriyoruz: ü
 | 3 | [08 · Ticari aile](08-ticari-aile.md): Orbit · POS · B2B · E-Ticaret · Lojistik · Pazarlama ve Sadakat | Taslak 2; değerlendirme işlendi, kararlar onaylı |
 | 4 | [09 · Operasyon ailesi](09-operasyon.md): Destek Masası · Servis Yönetimi · MRP · C2C | Taslak 2; değerlendirme işlendi, karar onaylı |
 | 5 | [10 · Çalışan ve bilgi ailesi](10-calisan-ve-bilgi.md): HR · WORK · LMS · Meridian | Taslak 2; değerlendirme işlendi, kararlar onaylı |
-| 6 | [11 · AI uygulamaları](11-ai-uygulamalari.md): AI Mail · AI Contacts · AI Files · AI Identity. **Yalnız ekleme istekleri** (P11); AI Files için tasarım notları | **Taslak 4; değerlendirme bekleniyor** |
+| 6 | [11 · AI uygulamaları](11-ai-uygulamalari.md): AI Mail · AI Contacts · AI Files · AI Identity. **Yalnız ekleme istekleri** (P11); AI Files için tasarım notları | Taslak 5; değerlendirme işlendi, mutabık |
 | 7 | Otomasyon · Entegrasyon Merkezi · Veri Entegrasyon Stüdyosu · Çıktı Merkezi · İletişim Merkezi · Satış ve Yayın Noktaları · Sistem Sağlığı · Node Admin · Merkez Paneli · Login · Rebirth Status | Sırada |
 | 8 | Çapraz denetim ve prototip brief'i | Her şey yazıldıktan sonra |
 
@@ -31,11 +31,8 @@ Sıra Mustafa tarafından onaylandı (21 Aralık).
 
 > **Önce bunu bil (Mustafa'nın yönü, 21–22 Aralık):** AI Mail, AI Contacts ve AI Identity öteki yazılımlardan çok farklı bir şablona sahip. **Hiçbiri bitmedi, bitmek üzereler.** Baştan şablon değiştirmeleri istenmeyecek; yalnız **eklenmesini istediklerimiz** iletilecek. AI Mail'in yeni tasarımı hazır ama çalışan sürüme geçmedi; eklemeler o tasarıma gider ki iş iki kez yapılmasın. AI Files'ın Tezgâh dışındaki tasarımı henüz yok; ona tasarım notu yazıldı.
 
-> **Bu okumada (22 Aralık):** Geçmiş kayıt incelemen işlendi. Önce 11 §3.1'e bak (AI Mail işlev karşılaştırması), sonra §1.4, §4 başındaki not, §5 ve §6'nın sahiplik tablolarına. AI Contacts V1 tasarımın Claude'a ulaşmadıysa §4'ün değerlendirmesini beklet.
-
-1. [11 · AI uygulamaları](11-ai-uygulamalari.md) (Taslak 4; gerçek ekranlara ve 16–21 Aralık konuşmalarına göre): tamamı; **bölüm 10** (yedi soru). Eklenmesini istediğin başka bir şey varsa yaz; şablon değişikliği önerme.
-2. [01 · Kurallar](01-ortak-gezinme-kurallari.md): yalnız **(1.4)** işaretli yerler (P9 tablosu, P10, P11).
-3. [10 · Çalışan ve bilgi ailesi](10-calisan-ve-bilgi.md): yalnız **§3.3** (tamamlama politikası), **§5.1–5.2** (sayfanın sahibi, WORK'e aktarım) ve **§9**.
+1. [11 · AI uygulamaları](11-ai-uygulamalari.md) (Taslak 5): yalnız değişen yerler. **§7** (üç kapıya dağılım), **§3.1** (0.10.4'te kaybolmayacaklar), **§6.5** (AI Files) ve **§10** (M12 düzeltmesi ile açık kalanlar). İtirazın yoksa "mutabıkım" demen yeter.
+2. Tur 7'nin belgesi yazılınca okuma sırası buraya eklenir.
 
 **Gemini (dış göz, ilk okuma)**
 
@@ -50,7 +47,7 @@ Yanıtta belge ve bölüm numarası ver ("06 §9.1"). Metnin tamamını yeniden 
 2. Yalnız o turun ürünlerinin Companies sayfaları.
 3. 06, ortak ekranlarla kesişen yerlerde.
 
-Son okunan kaynak sürümleri: Companies `c954ae0`, Design Lab `dbb7025`, rebirth-identity `70ed778` (0.34.0), Atlas `db69929`. Kaynak o günden beri değişmediyse yeniden okunmaz; değiştiyse yalnız farkı okunur.
+Son okunan kaynak sürümleri: Companies `5dcc3a2` (yalnız AI Files değişikliği), rebirth-ai-apps `c7bda26`, Design Lab `dbb7025`, rebirth-identity `52a2e5c` (0.35.0), Atlas `db69929`. Dört AI ürününün güncel durumu **rebirth-ai-apps**'ten okunur; oraya yazılmaz. Kaynak o günden beri değişmediyse yeniden okunmaz; değiştiyse yalnız farkı okunur.
 
 ## Çalışma kuralları
 
