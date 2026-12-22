@@ -50,7 +50,7 @@ Projede görevleri ve kilometre taşlarını liste, pano, zaman çizelgesi veya 
 
 ## Rapor geldiğinde iş bitmiş sayılır mı?
 
-Tedarikçi raporu görevdeki dış yükleme isteğine yükledi. Dosya [ortak dosya hizmetinde](../platform/dosya-hizmeti.md) taranıp göreve bağlandı; AI Files kullanıyorsanız aynı isteği [Dosya Talep Odası’ndan](ai-files.md#dosya-talep-odası) da izleyebilirsiniz. Kalite ekibi raporu inceleyip kabul etti. Görevin koşulu karşılandı ve Mert’in önüne **Tamamlanmaya aday** olarak geldi.
+Tedarikçi raporu görevdeki dış yükleme isteğine yükledi. Dosya [ortak dosya hizmetinde](../platform/dosya-hizmeti.md) taranıp göreve bağlandı; aynı isteği AI Files’taki [Dosya Talep Odası’ndan](ai-files.md#dosya-talep-odası) da izlersiniz. Kalite ekibi raporu inceleyip kabul etti. Görevin koşulu karşılandı ve Mert’in önüne **Tamamlanmaya aday** olarak geldi.
 
 <img src="gorseller/work-teslim.svg" width="800" alt="Raporun kabulü görevi tamamlanmaya aday yapıyor. Görevi açan kişinin teyidi ile şirketin isteyebileceği bağımsız onay ayrı gösteriliyor.">
 
@@ -58,7 +58,7 @@ Varsayılan olarak teslimi görevi açan kişi kabul eder. Şirket politikası i
 
 Bütçe artışı veya dış teslim kabulü gibi mali ya da hukuki sonuçları olan işlerde şirket ayrıca [bağımsız onay](../platform/karar-ve-onay.md#teyit) isteyebilir. Bu adımı Otomasyon hizmeti yürütür. Kişinin kendi işlemini teyit etmesi bağımsız onay yerine geçmez.
 
-Ekler ve teslim belgeleri [ortak dosya hizmetinde](../platform/dosya-hizmeti.md) kalır. Kabulün dayandığı rapor sürümünü sabitleyebilirsiniz. Bu işlem için ayrıca AI Files lisansı gerekmez.
+Ekler ve teslim belgeleri [ortak dosya hizmetinde](../platform/dosya-hizmeti.md) kalır. Kabulün dayandığı rapor sürümünü sabitleyebilirsiniz.
 
 <a id="islerim"></a>
 

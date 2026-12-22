@@ -133,7 +133,7 @@ Müşterinin [Sistem Yönetim Paneli (Node Admin)](platform/node-admin.md) kendi
 
 | Bileşen | Ne işe yarar? |
 |---|---|
-| **[Ortak dosya hizmeti](platform/dosya-hizmeti.md)** | Dosyayı kayıtlara referansla bağlar, kullanıldığı sürümü ve erişimi korur. Uygulamalar temel dosya işlemleri için ayrıca AI Files lisansı gerektirmez. |
+| **[Ortak dosya hizmeti](platform/dosya-hizmeti.md)** | Dosyayı kayıtlara referansla bağlar, kullanıldığı sürümü ve erişimi korur. Her kurulumda bulunur, ayrı bir ürün değildir. |
 | **[Çıktı Merkezi](urunler/cikti.md)** | Tüm uygulamalarda belge, rapor ve etiket tasarımını, önizlemeyi, baskıyı ve PDF üretimini bir araya getirir. Kesinleşen belgenin özgün hâli korunur. Kalıcı dosya ortak dosya hizmetinde saklanır. |
 | **Yönetim** | Şirket yapısını, üyelikleri ve erişim kurallarını uygulamalara sunar. Yöneticiler bu hizmetleri [Yönetim Merkezi](urunler/yonetim.md) üzerinden kullanır. |
 | **[Kişi ve Kuruluş Hizmeti](platform/kisi-ve-kurulus.md)** | Kişiyi, kuruluşu ve tarihli görevini uygulamalara bağlar. Temel muhatap kaydı için AI Contacts gerekmez. |
@@ -197,7 +197,7 @@ Müşterinin [Sistem Yönetim Paneli (Node Admin)](platform/node-admin.md) kendi
 | **[Rebirth AI Identity](urunler/ai-identity.md)** | Rebirth Hesabı ile şirket üyeliği veya ticari lisans olmadan kullanılır. Parolaları, geçiş anahtarlarını ve doğrulama kodlarını yönetir. Identity Graph ile erişim kaybını prova eder, desteklenen sistemlerde ajanlara sırları vermeden işlem yetkisi tanırsınız. |
 | **[Rebirth AI Mail](urunler/ai-mail.md)** | Kişisel ve kurumsal kutulardan bekleyen yanıtları, taahhütleri ve yenilemeleri çıkarır. Güvenilirliğini sınadığınız ajanlara hesap bazında rutin işleri devredersiniz. Yazışma arşivlense de takip açık kalır. [Gelen e-postadan](urunler/ai-mail.md#gelen-e-postadan-iş-kaydına) sipariş, fırsat veya destek talebi taslağı hazırlayabilirsiniz. |
 | **[Rebirth AI Contacts](urunler/ai-contacts.md)** | Adını unuttuğunuz kişiyi birlikte yaptığınız işten bulursunuz. Aynı kartta arkadaşlık, müşteri ve tedarikçi geçmişini ayrı izinlerle görürsünüz. Rehber Kâhyası ile kayıtları düzenler, izin verdiğiniz iletişim işlerini asistana devredersiniz. |
-| **[Rebirth AI Files](urunler/ai-files.md)** | Dosya Kâhyası ile içeriğinden arayın, [Dosya Soy Ağacı](urunler/ai-files.md#dosya-soy-ağacı) ile kullanımları izleyin. [Dosya Talep Odası](urunler/ai-files.md#dosya-talep-odası) eksik belgeleri toplar. Bulut, hibrit, yerel ve harici bulut depolama seçeneklerinde yönetim Rebirth’te kalır. |
+| **[Rebirth AI Files](urunler/ai-files.md)** | Dosyanın nerede ve hangi sürümüyle kullanıldığını görün. Dosya Kâhyası ile içeriğinden arayın, [Dosya Soy Ağacı](urunler/ai-files.md#dosya-soy-ağacı) ile ondan üretilenleri izleyin. [Dosya Talep Odası](urunler/ai-files.md#dosya-talep-odası) eksik belgeleri toplar. Bulut, hibrit, yerel ve harici bulut depolama seçeneklerinde yönetim Rebirth’te kalır. |
 
 </details>
 

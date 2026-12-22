@@ -29,7 +29,7 @@ Rebirth uygulamalarını ve üçüncü taraf uygulamalarını Store’da keşfed
 | Eklenti | Gelişmiş barkod | Stok işlemlerinde yeni barkod seçenekleri açılır. |
 | Entegrasyon | Kargo bağlantısı | Kendi taşıyıcı hesabınızı bağlarsınız. Koli takibi ve taşıyıcı karşılaştırması [Lojistik](lojistik.md) kapsamındadır. |
 | Kullanıcı hakkı | Ek ERP kullanıcısı | Yeni bir kullanıcıya erişim atayabilirsiniz. |
-| Kapasite | Ek Drive alanı | Dosya saklama sınırınız artar. |
+| Kapasite | Ek depolama kapasitesi | Rebirth’ün barındırdığı kurulumunuzda dosya saklama sınırınız artar. |
 | Tüketim paketi | Yapay zekâ kredisi | Kredi kullanan işlemlerde kalan bakiyeyi izlersiniz. |
 | Abonelik | ERP yenilemesi | Kullanım hakkınız yeni döneme uzanır. |
 | İçerik paketi | Teklif şablonları | Yeni düzenler teklifin çıktı seçeneklerinde görünür. |

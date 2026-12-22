@@ -64,7 +64,7 @@ Elektronik belgelerin görünümünü aynı merkezde düzenleyin. Mevcut XSLT ş
 
 <img src="gorseller/cikti-akis.svg" width="720" alt="ERP teslimat verisini sağlar. Otomasyon onaydan sonra formun hazırlanmasını başlatır. Çıktı Merkezi formu üretir, ortak dosya hizmeti saklar, İletişim Merkezi müşteriye gönderir ve Bildirim Merkezi ekibe haber verir.">
 
-Teslimat onaylandığında [Otomasyon](otomasyon.md) formun üretilmesini başlatabilir. **Çıktı Merkezi belgeyi üretir, kalıcı dosyayı [AI Files](ai-files.md) saklar.** Çıktı geçmişi ilgili kayıt, şablon sürümü ve dosya referansını bir arada tutar. [İletişim Merkezi](iletisim.md) belgeyi yetkili kanaldan müşteriye gönderir. [Bildirim Merkezi](bildirim.md) ilgili çalışana haber verir.
+Teslimat onaylandığında [Otomasyon](otomasyon.md) formun üretilmesini başlatabilir. **Çıktı Merkezi belgeyi üretir, kalıcı dosyayı [ortak dosya hizmeti](../platform/dosya-hizmeti.md) saklar.** Çıktı geçmişi ilgili kayıt, şablon sürümü ve dosya referansını bir arada tutar. [İletişim Merkezi](iletisim.md) belgeyi yetkili kanaldan müşteriye gönderir. [Bildirim Merkezi](bildirim.md) ilgili çalışana haber verir.
 
 [Yerelleştirme](../platform/yerellestirme.md) şirketin ülke paketi ve alıcının belge dili için gerekli biçimleri sunar. Ortak tercihlerin kaynağını [Yapılandırma](../platform/yapilandirma.md) gösterir. Şablon ve baskı seçimini Çıktı Merkezi uygular.
 

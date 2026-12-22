@@ -94,7 +94,7 @@ Bulut hesabıyla girişte kimliği Rebirth Login doğrular. Kurumsal kayıtlarda
 |---|---|
 | Kişi ve Kuruluş | Aynı insanı farklı şirketlerdeki görevleri ve tarihleriyle tanımlar. Muhatap kaydı için AI Contacts gerekmez. Ticari hesap (cari) Ticari Çekirdek’te tutulur. Bir kişinin kendi verisine ilişkin talepleri de buradan yürür. |
 | Yönetim ve Yapılandırma | Organizasyonu, erişim kurallarını, dış taraf erişimini, ortak tanımları, numara serilerini, politikaları ve tercihleri sunar. |
-| Ortak dosya hizmeti | Ayrıca ürün lisansı gerektirmeyen ortak dosya hizmetidir. Dosyayı kullanıldığı kayda bağlar, sürümü sabitler, saklama süresini, yasal bekletmeyi ve imhayı uygular, dışarıdan gelen dosyayı taramadan açmaz. İmza, doğrulama ve zaman damgası buradadır. |
+| Ortak dosya hizmeti | Her kurulumda bulunur, ayrı bir ürün değildir. Dosyayı kullanıldığı kayda bağlar, sürümü sabitler, saklama süresini, yasal bekletmeyi ve imhayı uygular, dışarıdan gelen dosyayı taramadan açmaz. İmza, doğrulama ve zaman damgası buradadır. |
 | Çıktı Merkezi | Belge, rapor, etiket ve fiş tasarımını, önizlemeyi ve baskıyı bir araya getirir. |
 | Bildirim ve İletişim | Bildirim kime, ne zaman ve hangi kanaldan ulaşılacağını belirler. İletişim seçilen kanaldaki sağlayıcıyla gönderimi yapar ve teslim sonucunu izler; kayıtlı elektronik posta da bir kanaldır. |
 | Otomasyon hizmeti | Kaynak uygulamanın belirlediği kuralları çalıştırır. Onay, vekâlet, inceleme ve devir görevlerini takip eder. Standart talep yönlendirmesi ve hazır tahsilat taraması bu ortak hizmetle gelir. |
@@ -140,7 +140,7 @@ AI Identity, AI Mail, AI Contacts ve AI Files ile şirket kurmadan ve kurumsal b
 - **Rebirth AI Identity** parolalarınızı, geçiş anahtarlarınızı ve doğrulama kodlarınızı yönetir. Telefonunuzu kaybettiğinizde hangi hesaplara erişiminizin etkileneceğini gösterir. Desteklenen işlemleri sırlarınızı açıklamadan bir ajana devredebilirsiniz. Rebirth Hesabı’nı kurtarmak kişisel kasayı açmaz.
 - **Rebirth AI Mail** farklı posta kutularındaki sözleri, beklenen yanıtları, yenilemeleri ve riskleri izler. Yazışmayı arşivleseniz bile takip açık kalır. Gelen bir iletiyi sipariş, satış fırsatı veya destek talebi taslağına dönüştürebilirsiniz.
 - **Rebirth AI Contacts** kişiyi adıyla veya birlikte yaptığınız işle bulur. Aynı insanla arkadaşlık, müşterilik ve tedarik ilişkilerinizi kendi izinleriyle gösterir. Şirket adına tuttuğunuz notlar şirkette kalır. Rehber Kâhyası mükerrer kayıtları ve düzeltme önerilerini incelemenize yardımcı olur.
-- **Rebirth AI Files** Rebirth ortamının dosya uygulamasıdır. Genel amaçlı bir bulut deposu olmaya değil, dosyanın hangi teklifte, hangi müşteriyle, hangi ürün veya sözleşmede kullanıldığını bilmeye odaklanır. Dosyaları içeriklerinden bulur, sürümleri ve kullanım yerlerini izler; Dosya Talep Odası eksik belgeleri toplar. Bulut, yerel, hibrit ve harici bulut depolama seçenekleriyle çalışır.
+- **Rebirth AI Files** Rebirth ortamının dosya uygulamasıdır ve ayrıca satılmaz. Genel amaçlı bir bulut deposu olmaya değil, dosyanın hangi teklifte, hangi müşteriyle, hangi ürün veya sözleşmede kullanıldığını bilmeye odaklanır. Dosyaları içeriklerinden bulur, sürümleri ve kullanım yerlerini izler; Dosya Talep Odası eksik belgeleri toplar. Bulut, yerel, hibrit ve harici bulut depolama seçenekleriyle çalışır.
 
 # Katman 4b — İş uygulamaları
 

@@ -4,7 +4,7 @@
 
 21 Aralık 2026 · [Rebirth Business](../README.md) · [Tasarım paketi](#tasarim) · [Ürün vitrini](#vitrin) · [Formlar](#formlar) · [Yayın](#yayin) · [Site taşıma](#tasima)
 
-Rebirth CMS ile şirketinizin markalarına ait web sitelerini tek yerden yönetirsiniz. Sade başlangıç temasıyla hemen içerik girebilir, markanıza özel tasarımı bir tasarımcıya veya dilediğiniz yapay zekâya hazırlatabilirsiniz. Tasarımı yıllar sonra yenilediğinizde ürünlerinizi, yazılarınızı ve çevirilerinizi yeniden girmeniz gerekmez. Ürün sergilemeyen bir site de Rebirth ortamında çalışır. [Tekil CMS paketi](../platform/lisans-sistemi.md) ile ayrıca ERP edisyonu, Orbit veya AI Files almadan sitenizi açabilirsiniz.
+Rebirth CMS ile şirketinizin markalarına ait web sitelerini tek yerden yönetirsiniz. Sade başlangıç temasıyla hemen içerik girebilir, markanıza özel tasarımı bir tasarımcıya veya dilediğiniz yapay zekâya hazırlatabilirsiniz. Tasarımı yıllar sonra yenilediğinizde ürünlerinizi, yazılarınızı ve çevirilerinizi yeniden girmeniz gerekmez. Ürün sergilemeyen bir site de Rebirth ortamında çalışır. [Tekil CMS paketi](../platform/lisans-sistemi.md) ile ayrıca ERP edisyonu veya Orbit almadan sitenizi açabilirsiniz.
 
 *Örneklerdeki Kuzey Güç markası, ürünler, adresler ve kontrol sonuçları temsilidir.*
 

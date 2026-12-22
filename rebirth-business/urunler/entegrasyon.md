@@ -54,6 +54,10 @@ Müşteri kart bilgilerini ödeme sağlayıcısının sayfasında girer. E-Ticar
 | Bankanın dosyasındaki sütunları tanımak | [Veri Entegrasyon Stüdyosu](veri-entegrasyon-studyosu.md) içinde sütunları hedef alanlarla eşleştirip doğrularsınız. |
 | Eşitleme aksadığında finans ekibini uyarmak | [Otomasyon](otomasyon.md) kuralı ilgili çalışanlara bildirim gönderilmesini sağlar. |
 
+## Harici depolama hesabı da bağlantı mıdır?
+
+Evet. Kendi bulut depolama hesabınızı [Bağlantılarım](baglantilarim.md) içinde yetkilendirirsiniz. Entegrasyon Merkezi bağlantıyı, [Gizli Anahtarlar](../platform/gizli-anahtarlar.md) erişim bilgisini korur. [Ortak dosya hizmeti](../platform/dosya-hizmeti.md) hedefin sürüm koruması, saklama ve imha yeteneklerini denetler. Hesap markasına göre değil, doğrulanabilen korumaya göre değerlendirilir. Gereken koruma sağlanamıyorsa o hedefteki dosya kesinleşecek kayda dayanak olamaz.
+
 ## Bağlantı nerede çalışır?
 
 **Bağlı** düğümde izin verilen dış hizmetler kullanılabilir. **Kısıtlı** düğümde genel kural lisans ve güncelleme trafiğidir. Müşterinin açtığı [satış noktası](../platform/satis-ve-yayin-noktalari.md) yayını istisnası sipariş veya stok çekme izni vermez. **Kapalı ağda** dış sağlayıcılara bağlantı kurulmaz. Yerel dosyalar Stüdyo’da düğüm içinde işlenir.

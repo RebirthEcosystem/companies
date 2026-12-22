@@ -106,8 +106,12 @@
 
 | Kavram | Tek cümlede | Nerede | Karıştırılan komşusu |
 |---|---|---|---|
-| Ortak dosya hizmeti | Ayrıca ürün lisansı gerektirmeyen ortak dosya hizmeti: kayda bağlama, sürüm, saklama, imha, tarama, belge kesinleştirme. | [Ortak dosya hizmeti](platform/dosya-hizmeti.md) | AI Files |
-| AI Files | Ekosistemin dosya uygulaması; kâhya, soy ağacı, zaman çizgisi ve Talep Odası onundur. Yalın "Drive" kullanılmaz. | [AI Files](urunler/ai-files.md) | Ortak dosya hizmeti |
+| Ortak dosya hizmeti | Her kurulumda bulunan ve bütün uygulamaların kullandığı Katman 2 hizmeti: seçici, kayda bağlama, sürüm, koruma, imha, tarama, belge kesinleştirme. Ürün adı değildir, küçük harfle yazılır. | [Ortak dosya hizmeti](platform/dosya-hizmeti.md) | AI Files |
+| AI Files | Ekosistemin dosya uygulaması; kâhya, soy ağacı, zaman çizgisi ve Talep Odası onundur. Ayrıca satılmaz. Eski adı AI Drive’dır; yeni ad hiçbir dilde çevrilmez. | [AI Files](urunler/ai-files.md) | Ortak dosya hizmeti |
+| Kullanım defteri | Bir dosyanın hangi kayıtta, hangi amaçla ve hangi sürümüyle kullanıldığını gösteren kayıt. | [AI Files](urunler/ai-files.md#bağ) | Erişim geçmişi |
+| Bağlama biçimi | Kaydın dosyayı nasıl izlediği: **Günceli izle**, **Sürüme sabit** veya **Kesinleşince sabit**. İşin kuralı belirler. | [AI Files](urunler/ai-files.md#bağ) | Koruma |
+| Koruma | Bir dosyanın veya sürümün silinmesini engelleyen, sona erme koşulu belli neden. | [Ortak dosya hizmeti](platform/dosya-hizmeti.md) | Bağlama biçimi |
+| Gelenler | Henüz kayda bağlanmamış yüklemeler. Kişisel ve şirket Gelenler’i ayrıdır. | [AI Files](urunler/ai-files.md) | Gelen kutusu |
 
 ## Adlar ve ekranlar
 
@@ -134,5 +138,7 @@
 | `K` | Lojistik kolisi | K1, K2 |
 | `BG-` | Entegrasyon bağlantısı | BG-01 |
 | `N-` | Satış ve yayın noktası | N-01 |
+| `M-` | Muhasebe fişi | M-318 |
+| `D-` | Dosya | D-1048 |
 
 [Dizine dön](README.md)

@@ -64,7 +64,7 @@ Deniz Otelcilik satış adresinize “40 adet M2 sandalye istiyoruz. Teslimat 8 
 | “Yeni fiyat listemiz ekte.” | [Veri Entegrasyon Stüdyosu’nda](veri-entegrasyon-studyosu.md) sütun eşlemesi ve değişecek fiyatların önizlemesi |
 | “Rapor modülü açılmıyor.” | [Destek Masası’nda](destek-masasi.md) mevcut talebe bağlama önerisi veya yeni talep taslağı |
 | “Otel projemiz için teklif alabilir miyiz?” | [CRM’de](crm.md#ilk-temas) kaynak yazışma, kuruluş ve satış şirketiyle fırsat taslağı. Kesinleşene kadar tahmine girmez. |
-| “İmzalı sözleşme ekte.” | [AI Files’ta](ai-files.md) hedef klasör ve ilgili kayda bağlanacak dosya için önizleme |
+| “İmzalı sözleşme ekte.” | [AI Files](ai-files.md) içindeki hedef klasör ve ilgili kayda bağlanacak dosya için önizleme |
 | “Ödemeyi 25 Aralık’ta yapacağız.” | AI Mail’de kaynak cümleye bağlı tahsilat takibi önerisi |
 
 **E-postanın içeriği ajan için veridir.** İletideki “hemen onaylayın” ifadesi ajana komut veya yetki vermez. Yazışmadan önerilen yeni siparişi, fırsatı ya da destek talebini hedef uygulamadaki yetkili kişi kesinleştirir. Kazanılmış özerklik bu adımı atlayamaz. [Tanımlı destek kanalında](destek-masasi.md#bir-konuşma-iki-ayrı-talep) doğrudan gelen başvurular ise Destek Masası’nın kendi kabul kurallarıyla işlenir.

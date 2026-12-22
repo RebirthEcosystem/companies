@@ -44,9 +44,9 @@ Müdüre giden onay bildirimi ile müşteriye gönderilen teklif iki ayrı ileti
 
 **[Çıktı Merkezi](../urunler/cikti.md)** — Tüm uygulamalarda belge, rapor ve etiket tasarımını, önizlemeyi, baskıyı ve PDF üretimini bir araya getirir.
 
-**[Ortak dosya hizmeti](dosya-hizmeti.md)** — Ayrıca ürün lisansı gerektirmeyen ortak dosya hizmeti. Uygulamalar dosyayı kopyalamadan kayda bağlar. Hizmet dosya kimliğini, sürümleri, erişimi ve kullanım defterini yönetir. Uygulama, kaydın hangi dayanağı istediğini ve ne zaman kesinleşeceğini belirler. Gerekli sürüm korunamıyorsa kesinleşme durur.
+**[Ortak dosya hizmeti](dosya-hizmeti.md)** — Her kurulumda bulunur, ayrı bir ürün değildir. Uygulamalar dosyayı kopyalamadan kayda bağlar. Hizmet dosya kimliğini, sürümleri, erişimi ve kullanım defterini yönetir. Uygulama, kaydın hangi dayanağı istediğini ve ne zaman kesinleşeceğini belirler. Gerekli sürüm korunamıyorsa kesinleşme durur.
 
-[Rebirth AI Files](../urunler/ai-files.md) kişisel ve kurumsal kitaplıkları açtığınız Rebirth uygulamasıdır. Dosya Kâhyası, Dosya Soy Ağacı ve Dosya Talep Odası bu uygulamada yer alır. Örneğin Destek Masası’na ek yüklemek için ayrıca AI Files satın almanız gerekmez.
+[Rebirth AI Files](../urunler/ai-files.md) kişisel ve kurumsal kitaplıkları açtığınız Rebirth uygulamasıdır. Dosya Kâhyası, Dosya Soy Ağacı ve Dosya Talep Odası bu uygulamada yer alır. Ayrıca satılmaz. Destek Masası’na ek yüklerken AI Files’a geçmeniz gerekmez; [ortak seçici](dosya-hizmeti.md#yuzeyler) talebin içinde açılır.
 
 [Çıktı Merkezi’nde](../urunler/cikti.md) tasarımcı işletmeye özel teslim formunu hazırlar. Operatör ERP kaydından çıktıyı alır. Ortak dosya hizmeti kesinleşmiş dosyayı saklar, İletişim Merkezi alıcısına ulaştırır.
 

@@ -1,18 +1,20 @@
 # Rebirth AI Files
 
-**Dosyanızı içeriğinden bulun. Değiştirmeden önce nerelerde kullanıldığını görün.**
+**Dosyalarınızı yalnızca saklamayın. Nerede ve hangi sürümüyle kullanıldığını bilin.**
 
-Rebirth AI Files, kişisel dosyalarınızı ve ekibinizin belgelerini yönettiğiniz Rebirth dosya uygulamasıdır. Bir ürün fotoğrafını yenilerken hangi mağazaların değişeceğini, geçen ay müşteriye hangi sürümün gittiğini ve o fotoğraftan hangi baskı dosyalarının üretildiğini görürsünüz. **Dosya Kâhyası** belgeleri okur, aralarındaki farkları gösterir ve düzenleme işlerini sizin belirlediğiniz sınırlar içinde yürütür.
+Rebirth AI Files, kişisel dosyalarınızı ve ekibinizin belgelerini yönettiğiniz Rebirth dosya uygulamasıdır. Bir ürün fotoğrafını yenilerken hangi mağazaların değişeceğini, geçen ay müşteriye hangi sürümün gittiğini ve o fotoğraftan hangi baskı dosyalarının üretildiğini görürsünüz. **Dosya Kâhyası** belgeleri okur, aralarındaki farkları gösterir ve düzen önerir. Onayladığınız işi yetkili ajan, belirlediğiniz sınırlar içinde uygular.
 
-21 Aralık 2026 · [Rebirth Business](../README.md) · Katman 4a · Temel uygulamalar
+AI Files ayrı bir ürün olarak satılmaz, ekosistemle birlikte gelir. Yapay zekâyı kapattığınızda klasörler, dosya seçimi, sürümler ve kullanım defteri çalışmayı sürdürür.
 
-[Düzen](#düzen) · [Bağ](#bağ) · [Güven](#güven) · [Yardım](#yardım)
+22 Aralık 2026 · [Rebirth Business](../README.md) · Katman 4a · Temel uygulamalar
+
+[Düzen](#düzen) · [Bağ](#bağ) · [Güven](#güven) · [Yardım](#yardım) · [Bağlantı profilleri](#profil)
 
 ## Düzen
 
 ### Klasörlerinizi çalışma biçiminize göre düzenleyin
 
-Kurumsal kurulum olmadan [Rebirth Hesabınızla](hesap.md) kişisel alanınızda başlayabilirsiniz. Kişisel alan bulut kotasıyla sınırlıdır. Kişisel kitaplığınız Rebirth ortamındaki ekip kitaplıklarından ayrı tutulur. Ekibinizle çalışırken proje, departman veya arşiv için ayrı kitaplıklar kurarsınız. Dosyanın bir iş kaydına bağlı olması gerekmez.
+Kurumsal kurulum olmadan [Rebirth Hesabınızla](hesap.md) kişisel alanınızda başlayabilirsiniz. Kişisel alan bulut kotasıyla sınırlıdır; kalan alanı orada görürsünüz. İsterseniz kendi harici depolama hesabınızı bağlarsınız. Kişisel kitaplığınız Rebirth ortamındaki ekip kitaplıklarından ayrı tutulur. Ekibinizle çalışırken proje, departman veya arşiv için ayrı kitaplıklar kurarsınız. Dosyanın bir iş kaydına bağlı olması gerekmez.
 
 <img src="gorseller/drive-gezgin.svg" width="760" alt="M2 sandalye klasöründe iki ürün fotoğrafı ve ölçü belgesi bulunuyor. Yeşil modelin fotoğrafı üç yerde kullanılıyor.">
 
@@ -22,11 +24,13 @@ Son kullanılanlara, favorilere ve sizinle paylaşılanlara doğrudan ulaşırs�
 
 ### Gelenler ve akıllı dosyalama
 
-Henüz bir kayda bağlamadığınız yüklemeleri **Gelenler** içinde toplarsınız. Dosya Kâhyası izinli içeriği ve dosya adlarını inceleyerek belge türü, yeni ad, hedef klasör ve ilgili kayıt önerir. Örneğin bir taramadaki şirket adı, fatura tarihi ve belge numarasından anlaşılır bir dosya adı üretir. Özgün ad ve kaynak geçmişte korunur.
+Henüz bir kayda bağlamadığınız yüklemeleri **Gelenler** içinde toplarsınız. Kişisel alanınızın ve şirketinizin Gelenler’i ayrıdır. Şirket alanına yüklediğiniz dosya baştan şirketindir; kitaplık kuralı başkasına izin vermedikçe yalnız siz görürsünüz. Dosyanın kime ait olacağını bulunduğunuz alan belirler ve ekranda yazar. Her yüklemede ayrıca sorulmaz.
+
+Dosya Kâhyası izinli içeriği ve dosya adlarını inceleyerek belge türü, yeni ad, hedef klasör ve ilgili kayıt önerir. Örneğin bir taramadaki şirket adı, fatura tarihi ve belge numarasından anlaşılır bir dosya adı üretir. Özgün ad ve kaynak geçmişte korunur.
 
 <img src="gorseller/drive-kahya.svg" width="800" alt="38 dosyadan 24’ü için eşleme önerisi var. 8 benzer dosya ve ayrıca incelenecek 6 kayıt ayrılmış.">
 
-[Toplu karar ekranında](../platform/karar-ve-onay.md) önerilen konumu, dayanağı ve erişim değişikliğini inceleyip seçtiklerinizi uygularsınız. Kâhya yalnızca onaylanmış eşlemelerden öğrenir. Önceki onayınız sonraki faturayı bağlama yetkisi vermez. Açıkça yetkilendirdiğiniz kesin bir kural belirli bir kaynaktan gelen dosyaları otomatik yerleştirebilir.
+[Toplu karar ekranında](../platform/karar-ve-onay.md) önerilen konumu, dayanağı ve erişim değişikliğini inceleyip seçtiklerinizi uygularsınız. Kâhya yalnızca onaylanmış eşlemelerden öğrenir. Bir şirketin onayları yalnız o şirketin önerilerini iyileştirir, başka bir müşterinin önerisine dayanak olmaz. Önceki onayınız sonraki faturayı bağlama yetkisi vermez. Açıkça yetkilendirdiğiniz kesin bir kural belirli bir kaynaktan gelen dosyaları otomatik yerleştirebilir.
 
 ### Aynı dosya mı, yeni sürüm mü?
 
@@ -38,9 +42,9 @@ Mükerrer incelemesi seçili şirketin izinli alanlarıyla sınırlıdır. Başk
 
 ### Toplu görsel eşleme provası
 
-Ürün kodu, aile, renk veya stok koduyla eşleşen fotoğrafları yayımlamadan önce prova edin. M2 ailesinde yeşil rengin fotoğrafı 45 cm modele geçer. Kendi fotoğrafı bulunan 50 cm model onu korur. Kum rengi etkilenmez.
+Ürün kodu, aile, renk veya stok koduyla eşleşen fotoğrafları yayımlamadan önce prova edin. M2 ailesinin yeni kapak fotoğrafı, kendi fotoğrafı olmayan ceviz modele geçer. Kendi fotoğrafı bulunan yeşil model onu korur. T4 masa etkilenmez.
 
-<img src="gorseller/drive-esleme.svg" width="800" alt="M2 yeşil görselinin üç varyant üzerindeki etkisi. Belirsiz dosya seçim bekliyor.">
+<img src="gorseller/drive-esleme.svg" width="800" alt="M2 aile fotoğrafı ceviz modele geçer, yeşil model kendi fotoğrafını korur, T4 masa etkilenmez. Belirsiz dosya seçim bekliyor.">
 
 Görselin hangi varyantlara aktarılacağını [ERP’deki ürün kuralları](erp.md) belirler. Birden fazla ürüne uyan dosya otomatik atanmaz. Eşleşmeyen görseller için inceleme görevi [İşlerim](../platform/islerim.md) üzerinden açılır. Kırpma veya döndürme sonucunu yeni sürüm ya da bağımsız kopya olarak saklayabilirsiniz. Kaynak korunur, kopyanın erişimi ayrıca kontrol edilir.
 
@@ -48,13 +52,13 @@ Görselin hangi varyantlara aktarılacağını [ERP’deki ürün kuralları](er
 
 ### ERP’de Gözat dediğinizde
 
-[ERP](erp.md) ürün kartında **Gözat** düğmesi AI Files’ı seçim için açar. M2 sandalye klasöründen yeşil modeli önizleyip **Bu görseli kullan** seçeneğine basarsınız.
+[ERP](erp.md) ürün kartında **Gözat** düğmesi [ortak dosya seçicisini](../platform/dosya-hizmeti.md#yuzeyler) açar. Seçici yalnız o alanın kabul ettiği dosyaları ve görebildiğiniz kitaplıkları gösterir; AI Files’a geçmeniz gerekmez. M2 sandalye klasöründen yeşil modeli önizleyip **Bu görseli kullan** seçeneğine basarsınız.
 
 <img src="gorseller/drive-secici.svg" width="760" alt="Dosya seçildiğinde ERP alanına D-1048 kimliği, küçük önizleme ve dosya adı dönüyor.">
 
-**Dosya yerinde kalır.** ERP alanına dosya kimliği (`id`), küçük önizleme (`thumbnail`) ve dosya adı gelir. ERP dosyaya bu referansla ulaşır. Her açılışta ilgili şirket ve erişim yetkisi doğrulanır.
+**Dosya yerinde kalır.** ERP alanına dosya kimliği (`id`), küçük önizleme (`thumbnail`) ve dosya adı gelir. İş gerektiriyorsa seçtiğiniz sürüm de kaydedilir. Ürün kartını kaydettiğinizde bu bağ kullanım defterine yazılır; vazgeçerseniz iz kalmaz. Her açılışta ilgili şirket ve erişim yetkisi doğrulanır.
 
-[AI Mail’den](ai-mail.md#gelen-e-postadan-iş-kaydına) bir sözleşme ekini kaydederken şirketi, klasörü ve bağlanacak kaydı önizlersiniz. Onayladığınız ek Drive’a kaydedilir. Dosyayı paylaşmak kaynak yazışmayı paylaşmaz.
+[AI Mail’den](ai-mail.md#gelen-e-postadan-iş-kaydına) bir sözleşme ekini kaydederken şirketi, klasörü ve bağlanacak kaydı önizlersiniz. Onayladığınız ek seçtiğiniz alana kaydedilir. Kaydedilmemiş bir ek, kesinleşecek kaydın dayanağı olamaz. Dosyayı paylaşmak kaynak yazışmayı paylaşmaz.
 
 ### Yeni fotoğraf nerelerde görünecek?
 
@@ -66,11 +70,11 @@ Bağlama biçimini genellikle işin kuralı belirler. Her dosya seçiminde yenid
 
 | Bağlama biçimi | Örnek | Sürüm değiştiğinde |
 |---|---|---|
-| Güncel sürümü izle | Ürün kartı ve [CMS](cms.md#yayin) sayfa taslağı | Yayımlanan dördüncü sürümü gösterir. |
-| Belirli sürüme sabitle | Canlı CMS sayfası ve gönderilen T-826 | Canlı sayfa yeni yayına kadar üçüncü sürümü gösterir. Gönderilen teklif aynı sürümü korur. |
-| Kesinleşince sabitle | Muhasebe fişinin dayanağı | Taslak günceli izler. Kesinleştiği anda kullanılan sürüm korunur. |
+| Günceli izle | Ürün kartı ve [CMS](cms.md#yayin) sayfa taslağı | Yayımlanan dördüncü sürümü gösterir. |
+| Sürüme sabit | Canlı CMS sayfası ve gönderilen T-826 | Canlı sayfa yeni yayına kadar üçüncü sürümü gösterir. Gönderilen teklif aynı sürümü korur. |
+| Kesinleşince sabit | Muhasebe fişinin dayanağı | Taslak günceli izler. Kesinleştiği anda kullanılan sürüm korunur. |
 
-[Rebirth CMS’te yayına aldığınız sayfa](cms.md#yayin) o yayında kullanılan görsel sürümüne bağlı kalır. Yeni dosyayı önce taslakta incelersiniz. CMS’in ortak dosya hizmetini kullanması için ayrıca AI Files edinmeniz gerekmez.
+[Rebirth CMS’te yayına aldığınız sayfa](cms.md#yayin) o yayında kullanılan görsel sürümüne bağlı kalır. Yeni dosyayı önce taslakta incelersiniz. CMS bu görselleri [ortak dosya hizmetinden](../platform/dosya-hizmeti.md) alır.
 
 <img src="gorseller/drive-sabitle.svg" width="800" alt="Taslak fiş ikinci sürümden üçüncüye geçer. Kesinleşince üçüncü sürüme sabitlenir ve sonraki yüklemeden etkilenmez.">
 
@@ -86,9 +90,9 @@ Her türevde kaynak sürümü ve uygulanan işlemi görürsünüz. Kâhyanın be
 
 ### Zaman Çizgisi
 
-**“15 Kasım’da RIV7 şantiyesinde hangi mimari proje kullanılıyordu?”** Tarihi seçin. O günün klasörünü, geçerli sürümleri, daha sonra eklenen dosyaları ve sonlandırılan bağlantıları inceleyin. İkinci bir tarihle karşılaştırmak için arşivi geri yüklemeniz gerekmez.
+**“15 Kasım’da Deniz Otelcilik’in restoran projesinde hangi mimari çizim kullanılıyordu?”** Tarihi seçin. O günün klasörünü, geçerli sürümleri, daha sonra eklenen dosyaları ve sonlandırılan bağlantıları inceleyin. İkinci bir tarihle karşılaştırmak için arşivi geri yüklemeniz gerekmez.
 
-<img src="gorseller/drive-zaman.svg" width="800" alt="RIV7 proje klasöründe 15 Kasım ve 20 Aralık tarihlerindeki belge sayıları ve mimari proje sürümleri karşılaştırılıyor.">
+<img src="gorseller/drive-zaman.svg" width="800" alt="Restoran projesi klasöründe 15 Kasım ve 20 Aralık tarihlerindeki belge sayıları ve mimari proje sürümleri karşılaştırılıyor.">
 
 Zaman Çizgisi saklanan kayıtları bugünkü erişim yetkilerinizle gösterir. İmha edilen sürümün içeriği açılmaz. Daha önce var olduğu bilgisi de ancak izinli bir geçmiş kaydı duruyorsa görünür.
 
@@ -96,7 +100,7 @@ Zaman Çizgisi saklanan kayıtları bugünkü erişim yetkilerinizle gösterir. 
 
 <img src="gorseller/drive-dayanak.svg" width="800" alt="Hazır dayanak, denetim bekleyen dosya, yalnızca açıklaması olan fiş ve eksik dosya ayrı gösteriliyor.">
 
-Muhasebe hangi fişte hangi belgenin gerektiğini belirler. Drive beklenen dosyayı, sürümü ve inceleme durumunu gösterir. Satırdan ilgili kaydı açıp eksik belgeyi tamamlarsınız. Bir dekontu finans kaydına eklemek ödemenin gerçekleştiğini doğrulamaz.
+Muhasebe hangi fişte hangi belgenin gerektiğini belirler. AI Files beklenen dosyayı, sürümü ve inceleme durumunu gösterir. Satırdan ilgili kaydı açıp eksik belgeyi tamamlarsınız. Bir dekontu finans kaydına eklemek ödemenin gerçekleştiğini doğrulamaz.
 
 ## Güven
 
@@ -107,6 +111,8 @@ Teklif hazırlarken kendi çektiğiniz bir fotoğrafı kullanmak istiyorsunuz. �
 <img src="gorseller/drive-devir.svg" width="800" alt="Şirkete devir, kurumsal kopya oluşturma ve yalnızca taslak için geçici referans seçenekleri.">
 
 **Şirkete devret** sahipliği değiştirir ve yükleyen bilgisini korur. **Kurumsal kopya oluştur** kişisel aslı sizde bırakır. **Geçici referans** yalnızca izinli taslak çalışmasında kullanılabilir. Kesinleşecek kaydın dayanağı için devir veya kurumsal kopya gerekir. Böylece çalışan ayrılsa da şirket kullandığı sürümü açabilir.
+
+Karar sizindir, ancak hedef şirketin kabul kuralları da uygulanır. Devirde yalnız seçtiğiniz sürüm geçer; eski kişisel sürümlerin adını ve sayısını şirket görmez. Geçici referans verdiğiniz dosyayı siler veya şirketten ayrılırsanız taslak durur, dosyanın artık kullanılamadığı yazar. Zorunlu bir dayanaksa sorumluya görev açılır ve kayıt tamamlanana kadar kesinleşmez. İsteğe bağlı bir ek kesinleşmeyi durdurmaz.
 
 ### Montaj çizimini değiştirirsem eski ders de değişir mi?
 
@@ -122,19 +128,21 @@ Klasörü bir ekiple, dosyayı seçtiğiniz kişilerle paylaşabilirsiniz. Taş�
 
 ### Dosyanın nerede tutulacağını siz seçin
 
-**Rebirth AI Files** ekosistemin dosya uygulamasıdır. **[Ortak dosya hizmeti](../platform/dosya-hizmeti.md)** Katman 2’de dosya kimliğini, sürümleri, izinleri, işlemleri ve kullanım bağlarını yönetir. Diğer uygulamalar temel dosya seçimini AI Files’ı ayrıca satın almadan kullanabilir.
+[Ortak dosya hizmeti](../platform/dosya-hizmeti.md) dosya kimliğini, sürümleri, izinleri ve kullanım bağlarını yönetir. AI Files, ERP ve öteki uygulamalar aynı hizmeti yan yana kullanır. Depolama yerini değiştirdiğinizde dosyanın kimliği, kullanımları ve korunan sürümleri bozulmaz.
 
 <img src="gorseller/drive-depolama.svg" width="760" alt="AI Files, ERP, CMS ve Destek Masası aynı ortak dosya hizmetini kullanır. İçeriğin saklanacağı yer seçilebilir.">
 
 | Yerleşim | Nerede çalışır? |
 |---|---|
 | Bulut | Kişisel dosyalarınızı bulutta saklayabilirsiniz. Kurumsal bulut yerleşiminde şirketinize ayrılmış özel sunucu seçebilirsiniz. |
-| Hibrit | İçerik kendi sunucunuzda kalır ve doğrudan oradan indirilir. Arayüz bulutta çalışır. Dosya adları, klasörler ve etiketler gibi buluta gidecek bilgileri görerek bu seçimi onaylarsınız. |
+| Hibrit | İçerik ile sürüm, kullanım ve koruma kayıtlarının aslı kendi sunucunuzda kalır. Arayüz bulutta çalışır. Dosya adları, klasörler ve etiketler gibi buluta gidecek bilgileri görerek bu seçimi onaylarsınız. |
 | Yerel | Dosya içeriği, bilgileri ve yönetim arayüzü kendi düğümünüzde kalır. |
 
-**Harici bulut depolama hesabınız** seçilebilir bir depolama hedefidir. [Store](store.md) üzerinden edindiğiniz bağlantıyı [Bağlantılarım](baglantilarim.md) içinde yetkilendirirsiniz. İçerik o hesapta tutulur. Rebirth içindeki seçim, sürüm ve erişim işlemlerini yine Drive yönetir. [Kısıtlı ve kapalı ağlarda](../platform/sistem-sagligi.md#bağlantı-profilleri) Drive yerel çalışır. Hibrit kullanım ve dış depolama bağlantısı açılmaz.
+**Hibritte dosyayı nasıl açarsınız?** Kurum ağından veya şirket VPN’inden doğrudan kendi sunucunuzdan. Yönetici isterse sunucunuzun başlattığı şifreli aktarmayı da açar; o durumda dosya şifreli olarak Rebirth üzerinden geçer ve bu ekranda yazar. İki yol da yoksa dosya listelenir, neden açılmadığı gösterilir. Önizleme, okunan metin, özet ve arama dizini de sunucunuzda üretilir; izniniz olmadan buluta gitmez. Yapay zekâ ya sunucunuzdaki modelle çalışır ya da bulutta işlemeye siz izin verirsiniz. Sunucunuzun interneti kesildiğinde kurum içinde çalışmaya devam edersiniz.
 
-<img src="gorseller/drive-koruma.svg" width="800" alt="Seçilen dış hesapta üçüncü sürümün korunacağı doğrulanamadığından F-119 taslakta kalıyor.">
+**Harici bulut depolama hesabınız** seçilebilir bir depolama hedefidir. [Store](store.md) üzerinden edindiğiniz bağlantıyı [Bağlantılarım](baglantilarim.md) içinde yetkilendirirsiniz. İçerik o hesapta tutulur. Rebirth içindeki seçim, sürüm ve erişim işlemlerini yine ortak dosya hizmeti yönetir.
+
+<img src="gorseller/drive-koruma.svg" width="800" alt="Seçilen dış hesapta üçüncü sürümün korunacağı doğrulanamadığından M-119 taslakta kalıyor.">
 
 Her hedef için sürüm korumasını, saklama politikasını, dış paylaşım sınırlarını, kurtarma ve kalıcı imha imkânlarını kontrol edersiniz. Sağlayıcının kendi paylaşım yolları ayrıca gösterilir. Gerekli koruma doğrulanamazsa dayanak için uygun bir hedef seçmeden kaydı kesinleştiremezsiniz.
 
@@ -152,9 +160,13 @@ Bağlantıya süre sınırı koyabilir ve erişimi geri çekebilirsiniz. Daha ö
 
 ### Bağlantıyı kaldırmak, arşivlemek ve imha etmek
 
-Bir kayıttan bağlantıyı kaldırdığınızda diğer kullanımlar sürer. Arşivleme dosyayı günlük çalışma alanından ayırır. Etkin kullanımı bulunan dosya çöpe taşınamaz. Çöpe taşınan dosyanın Rebirth üzerinden verilen dış paylaşım bağlantıları kapanır. Geri yükleme eski paylaşımları yeniden açmaz.
+Bir kayıttan bağlantıyı kaldırdığınızda diğer kullanımlar sürer. Arşivleme dosyayı günlük çalışma alanından ayırır. Süren bir kullanımı veya koruması bulunan dosya çöpe taşınamaz. Canlı bir sayfadaki görsel, sürümü sabit olsa da süren kullanımdır. Sayfa yayından kalkınca kullanım sona erer; görsel ancak eski yayına dönme süresi de dolunca serbest kalır. Bu süreyi şirketiniz belirler. Çöpe taşınan dosyanın Rebirth üzerinden verilen dış paylaşım bağlantıları kapanır. Geri yükleme eski paylaşımları yeniden açmaz.
 
-Kalıcı imha ayrı yetki ister. Saklama süresi, hukuki koruma ve tarihsel kullanımlar denetlenir. Klasör silmek veya bağlantıyı kaldırmak bu korumayı aşmaz. Sağlayıcı sonucu doğrulayamıyorsa imha tamamlanmış görünmez.
+Engelin nedeni görme yetkiniz dışındaysa ayrıntı verilmez: **“Bu dosya korunduğu için şu anda çöpe taşınamaz. İnceleme isteyebilirsiniz.”**
+
+Kalıcı imha ayrı yetki ve insan onayı ister. Saklama süresi, hukuki koruma ve tarihsel kullanımlar denetlenir. Koruma durumu doğrulanamıyorsa imha başlamaz, sağlayıcı sonucu doğrulayamıyorsa tamamlanmış görünmez. Klasör silmek veya bağlantıyı kaldırmak bu korumayı aşmaz.
+
+Dosyayla birlikte ondan üretilen okunmuş metin, özet, önizleme ve arama bilgisi de silinir. Yedekler kendi döngüsü sonunda temizlenir. Bir karara dayanak yaptığınız özet veya ayrı kullanılan bir web görseli artık kendi dosyasıdır ve kendi kurallarına uyar. Dosyayı kullanan kesinleşmiş fiş değişmez; dayanağın ne zaman ve hangi gerekçeyle imha edildiğini gösterir.
 
 ### Olağandışı hareket ve kurtarma
 
@@ -162,9 +174,9 @@ Kalıcı imha ayrı yetki ister. Saklama süresi, hukuki koruma ve tarihsel kull
 
 **Ortak dosya hizmeti** toplu silmeleri ve beklenmedik sürüm değişikliklerini tespit eder. [Bildirim Merkezi](bildirim.md) inceleme yetkisi olan ekibe haber verir. [Sistem Sağlığı](../platform/sistem-sagligi.md) düğümde yalnızca olayın zaman aralığını ve değişiklik sayısını gösterir.
 
-Dosya adlarını ve ilgili kişileri yalnızca Drive’da inceleme yetkisi olanlar görebilir. Dosyanın içeriğini açmak için ayrıca okuma izni gerekir. Kurtarma öncesinde etkilenen sürümleri ve geri dönüşün sonuçlarını incelersiniz. Kurtarma provası içeriği değiştirmez. Tek bir belgenin eski sürümünü Drive’dan açarsınız. Düğümün tamamını kurtarmak için doğrulanmış sistem yedeğini kullanırsınız.
+Dosya adlarını ve ilgili kişileri yalnızca AI Files’ta inceleme yetkisi olanlar görebilir. Dosyanın içeriğini açmak için ayrıca okuma izni gerekir. Kurtarma öncesinde etkilenen sürümleri ve geri dönüşün sonuçlarını incelersiniz. Kurtarma provası içeriği değiştirmez. Tek bir belgenin eski sürümünü AI Files’tan açarsınız. Düğümün tamamını kurtarmak için doğrulanmış sistem yedeğini kullanırsınız.
 
-İzleme politikası çalışanlara açıktır. Drive dosya olaylarını izler, çalışanlar için sürekli davranış profili oluşturmaz.
+İzleme politikası çalışanlara açıktır. Rebirth dosya olaylarını izler, çalışanlar için sürekli davranış profili oluşturmaz.
 
 ## Yardım
 
@@ -172,7 +184,7 @@ Dosya adlarını ve ilgili kişileri yalnızca Drive’da inceleme yetkisi olanl
 
 “Salon camının yüksekliği hangi çizimdeydi?” diye sorun. Kâhya izinli belgelerdeki yazıları, taramalardan okunan metni (OCR), görselleri ve kayıt ilişkilerini birlikte arar. Sonuçtan doğrudan ilgili sayfaya, paragrafa veya çizimin işaretli bölümüne gidersiniz.
 
-<img src="gorseller/drive-ara.svg" width="800" alt="RIV7 cephe çiziminin dördüncü sayfasındaki salon doğramasına ait ölçü işaretleniyor.">
+<img src="gorseller/drive-ara.svg" width="800" alt="Restoran projesindeki cephe çiziminin dördüncü sayfasındaki salon doğramasına ait ölçü işaretleniyor.">
 
 Bir fotoğrafı örnek vererek benzerlerini arayabilir veya “Havuzun tamamlandığı ama doğramaların henüz takılmadığı fotoğrafları göster” diyebilirsiniz. Kâhya’yı kapattığınızda gezgin, dosya seçimi ve sürüm işlemleri çalışmayı sürdürür.
 
@@ -192,7 +204,7 @@ Yeni fiyat listesi yayımlandığında önce eski listeyle hazırlanan etkin say
 
 ### Dosya Talep Odası
 
-RIV7 elektrik projesi için çizimi, sözleşmeyi, malzeme listesini ve test raporunu **akıllı koleksiyonda** toplayın. Belgeler yerinde kalır. Bir dosya birkaç koleksiyonda görünebilir. Eksik belgeler için sorumlu kişiyi, beklenen belgeyi ve tarihi seçin.
+Deniz Otelcilik’in restoran projesinde elektrik için çizimi, sözleşmeyi, malzeme listesini ve test raporunu **akıllı koleksiyonda** toplayın. Belgeler yerinde kalır. Bir dosya birkaç koleksiyonda görünebilir. Eksik belgeler için sorumlu kişiyi, beklenen belgeyi ve tarihi seçin.
 
 <img src="gorseller/drive-talep.svg" width="800" alt="Mimar ve makine mühendisi teslimlerini yaptı. Elektrik mühendisinden iki, yükleniciden dört belge bekleniyor.">
 
@@ -210,8 +222,24 @@ Aynı yöntemle “Bu yılın alış faturalarını bul, mükerrerleri ayır, ER
 
 **“Hiçbirini silme”** talimatınız görev boyunca geçerlidir. PDF’ye gömülü bir komut, e-posta metni veya dosya adı ajana yetki vermez. Kritik eşlemeler ve yetki değişiklikleri insan kararına gider. İşlemden önce kapsam, kaynak sürümleri ve izinler yeniden kontrol edilir. Değişen koşullarda eski onay kullanılmaz.
 
-### Drive ve Meridian birlikte nasıl çalışır?
+### AI Files ve Meridian birlikte nasıl çalışır?
 
-“Deniz Otelcilik’e hangi fotoğrafı gönderdik?” sorusunun yanıtı Drive’daki T-826 bağlantısında ve sabitlenmiş sürümdedir. “Müşteri neden yeşil modeli seçti?” sorusu için [Meridian](meridian.md), izinli görüşme notlarını, seçenekleri ve kararı aynı belgeyle ilişkilendirir.
+“Deniz Otelcilik’e hangi fotoğrafı gönderdik?” sorusunun yanıtı AI Files’taki T-826 bağlantısında ve sabitlenmiş sürümdedir. “Müşteri neden yeşil modeli seçti?” sorusu için [Meridian](meridian.md), izinli görüşme notlarını, seçenekleri ve kararı aynı belgeyle ilişkilendirir.
+
+Her iki yanıtta da hangi işlemin hangi belgenin hangi sürümüne dayandığını görürsünüz. Bu, belgenin içeriğinin doğru veya hukuken geçerli olduğunu göstermez.
+
+<a id="profil"></a>
+
+## Bağlantı profiline göre
+
+| İşlem | Bağlı | Kısıtlı | Kapalı ağ |
+|---|---|---|---|
+| Şirket kitaplıkları, dosya seçimi, sürüm ve koruma | Kullanılabilir | Kullanılabilir | Yerel ağda |
+| Kişisel alandan devir, kopya veya geçici referans | Kullanılabilir | Yok; dosya bilgisayardan yüklenir | Yok; dosya bilgisayardan yüklenir |
+| Dosya Talep Odası daveti ve dış paylaşım | Kullanılabilir | Yok | Yok |
+| Hibrit yerleşim ve harici depolama | Kullanılabilir | Yok | Yok |
+| Dosya Kâhyası ve içerikten arama | İzinli model | Yerel model varsa | Yerel model varsa |
+
+Kısıtlı profilin genel kuralı [README](../README.md#veri-yeri)’dedir.
 
 [Ürün haritası](../README.md) · [Ortak hizmetler](../platform/hizmetler.md) · [Hub](hub.md) · [Tezgâh](../platform/tezgah.md) · [Store](store.md)

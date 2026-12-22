@@ -2,30 +2,47 @@
 
 **Teklifin eki, çalışanın özlük belgesi, iş emrinin çizimi: dosya nerede durur, hangi sürümü kullanılır, ne zaman imha edilir?**
 
-21 Aralık 2026 · [Ortak hizmetler](hizmetler.md) · [Rebirth AI Files](../urunler/ai-files.md) · [Rebirth Business](../README.md)
+22 Aralık 2026 · [Ortak hizmetler](hizmetler.md) · [Rebirth AI Files](../urunler/ai-files.md) · [Rebirth Business](../README.md)
 
-Ortak dosya hizmeti, Katman 2’de bütün uygulamaların kullandığı ortak dosya hizmetidir. **Ayrıca ürün lisansı gerektirmez.** Yalnız HR kullanan bir şirket özlük belgelerinde saklama süresi ve imha uygular; Destek Masası talebe ek alır; MRP iş emrine çizim bağlar. Hiçbiri için AI Files satın almanız gerekmez. Depolama kapasitesi ise [lisansa tabi olabilir](lisans-sistemi.md#kapasite).
+Katman 2’deki bu hizmeti bütün uygulamalar kullanır. **Ayrı bir ürün değildir, her kurulumda bulunur.** Yalnız HR kullanan bir şirket özlük belgelerinde saklama süresi ve imha uygular; Destek Masası talebe ek alır; MRP iş emrine çizim bağlar. Yapay zekâ kapalıyken de çalışır. [Depolama kapasitesi](lisans-sistemi.md#kapasite) kurulumun nerede barındırıldığına bağlıdır.
 
-## Hizmet neyi yapar, AI Files neyi ekler?
+## Ortak yetenekler ve uygulama yetenekleri
 
-| Ortak dosya hizmeti · ortak | AI Files · uygulama |
+| Ortak dosya hizmeti | [Rebirth AI Files](../urunler/ai-files.md) uygulaması |
 |---|---|
-| Dosyayı kopyalamadan kayda bağlama | Kişisel ve ekip kitaplıkları |
+| Dosya seçme, yükleme ve kayda bağlama | Kişisel ve ekip kitaplıklarında gezinme |
 | Sürüm ve kullanılan sürümün sabitlenmesi | [Dosya Kâhyası](../urunler/ai-files.md#yardım) ve akıllı dosyalama |
 | Erişim ve kullanım defteri | [Dosya Soy Ağacı](../urunler/ai-files.md#dosya-soy-ağacı) ve [Zaman Çizgisi](../urunler/ai-files.md#zaman-çizgisi) |
-| Saklama süresi ve yasal bekletme | [Dosya Talep Odası](../urunler/ai-files.md#dosya-talep-odası) ve akıllı koleksiyonlar |
-| İnsan onayıyla kalıcı imha | [Güvenli paylaşım](../urunler/ai-files.md#paylaşmadan-önce-alıcının-göreceği-dosyayı-inceleyin) |
-| Dış kaynaktan gelen her dosyanın taranmadan kullanıma açılmaması | Belge karşılaştırma ve güncellik radarı |
-| Olağandışı dosya hareketinin temel güvenlik kontrolleri | Olağandışı hareketin gelişmiş analizi ve önerileri |
+| Koruma, saklama süresi ve yasal bekletme | [Dosya Talep Odası](../urunler/ai-files.md#dosya-talep-odası) ve akıllı koleksiyonlar |
+| İnsan onayıyla kalıcı imha | [Paylaşım önizlemesi](../urunler/ai-files.md#paylaşmadan-önce-alıcının-göreceği-dosyayı-inceleyin) |
+| Dışarıdan gelen dosyanın taranması | Belge karşılaştırma ve güncellik radarı |
+| Olağandışı dosya hareketinin tespiti | Olayın incelenmesi ve [kurtarma provası](../urunler/ai-files.md#olağandışı-hareket-ve-kurtarma) |
 | Belge kesinleştirme: imza, doğrulama ve zaman damgası | — |
+
+<a id="yuzeyler"></a>
+
+## Dosyaya nereden ulaşırsınız?
+
+| Ekran | Ne için? |
+|---|---|
+| Ortak seçici | ERP ürün kartında, CMS sayfasında veya destek talebinde uygun dosyayı seçer ya da yüklersiniz. |
+| Kaydın dosyaları | Açık faturanın veya görevin belgelerini görürsünüz. |
+| Dış teslim ekranı | Bayi, dış katılımcı veya davet ettiğiniz mimar yalnız istenen dosyayı yükler. Şirket kitaplıklarını görmez. |
+| [Rebirth AI Files](../urunler/ai-files.md) | Bütün dosyalarınız üzerinde çalışırsınız. |
+
+Dış teslim daveti AI Files’ı açmaz. Şirkette ayrıca yetkisi olan kişi kendi yetkisiyle girer.
 
 ## Kayıt dosyayı nasıl kullanır?
 
-Uygulama, kaydın hangi dayanağı istediğini ve ne zaman kesinleşeceğini belirler. Ortak dosya hizmeti o sürümü şirket adına korur. Gerekli sürüm korunamıyorsa kesinleşme durur. Dosya sonradan değişse de kesinleşmiş kayıt kendi sürümünü gösterir.
+Uygulama, kaydın hangi dayanağı istediğini ve ne zaman kesinleşeceğini belirler. Kaydı saklarken dosyayla kurduğunuz bağ kullanım defterine yazılır. Önizlemek veya seçimden vazgeçmek iz bırakmaz. Gerekli sürüm korunamıyorsa kesinleşme durur. Dosya sonradan değişse de kesinleşmiş kayıt kendi sürümünü gösterir.
+
+Bir dosyanın birden çok koruma nedeni olabilir: kesinleşmiş fiş, saklama süresi, hukuki koruma. Biri sona erdiğinde ötekiler sürer. Saklama süresinin yasal alt sınırı [ülke paketinden](yerellestirme.md) gelir, gerisini şirketin yetkilisi belirler. Uygulamanın eski bir sürüme dönebilmesi, o sürümün süresiz saklanacağı anlamına gelmez.
 
 **Dışarıdan gelen dosya** (e-posta eki, portal yüklemesi, tedarikçi raporu) güvenlik taraması bitmeden kayda bağlanmaz ve açılmaz.
 
-**Kalıcı imha** ayrı yetki ve insan onayı ister. Saklama süresi, yasal bekletme ve tarihsel kullanımlar denetlenir. Sağlayıcı sonucu doğrulayamıyorsa imha tamamlanmış görünmez.
+**Her şirketin dosyası kendisindedir.** Bir şirketin kaydı başka şirketin dosyasına bağlanmaz. Grup içi işlemde her şirket kendi nüshasını saklar.
+
+**Kalıcı imha** ayrı yetki ve insan onayı ister. Bütün korumalar ve tarihsel kullanımlar denetlenir. Koruma durumu doğrulanamıyorsa imha başlamaz, sağlayıcı sonucu doğrulayamıyorsa tamamlanmış görünmez. İmhanın kanıtı dosya adı ve içerik olmadan [Denetim](denetim.md)’de kalır. [Silme ve imha adımları](../urunler/ai-files.md#bağlantıyı-kaldırmak-arşivlemek-ve-imha-etmek)
 
 <a id="imza"></a>
 

@@ -132,7 +132,7 @@ Fişten K–14’e geçip 15 Kasım’dan beri aynı kuralla işlenen kayıtlar�
 
 Defterinizi Rebirth’te tutabilir veya kayıtları mali müşavirinize aktarabilirsiniz.
 
-[AI Files’taki](ai-files.md#bağ) zorunlu dayanağın kullanılan sürümü şirket adına korunup sabitlenmeden fiş kesinleşmez. Sonraki dosya değişiklikleri kesinleşmiş fişin dayanağını değiştirmez.
+[Zorunlu dayanağın](ai-files.md#bağ) kullanılan sürümü [ortak dosya hizmetinde](../platform/dosya-hizmeti.md) şirket adına korunup sabitlenmeden fiş kesinleşmez. Sonraki dosya değişiklikleri kesinleşmiş fişin dayanağını değiştirmez.
 
 ## 10 · Elektronik faturam karşı tarafa ulaştı mı?
 

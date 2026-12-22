@@ -29,7 +29,8 @@ Mobilya A.Ş. önce müşterilerinden gelen talepleri yönetmek istiyor. Destek 
 | CMS | Tekil paket veya ERP serisinin içinde | Fatura kesmez; teklif hazırlanabilir | Kayıtlar Entegrasyon Merkezi üzerinden ortak modele bağlanır |
 | Orbit, B2B, E-Ticaret, POS, CRM, MRP, Lojistik, Pazarlama ve Sadakat | Ayrı ürün hakkı; gereken çekirdek yetenekleriyle gelir | Tam ERP değildir: ERP edisyonu ya da harici ERP bağlantısı gerekir | Sipariş, irsaliye ve stok, fatura ve e-belge, tahsilat için entegrasyonda esas alınan kaynak sistem belge türü bazında seçilir |
 | WORK, HR, LMS, Meridian, Rebirth Otomasyon | Ayrı ürün hakkı | Ücretli eğitim ve faturalanabilir efor ERP’ye gider | Gerekirse ortak kayıtları entegrasyonla okur |
-| AI Identity, AI Mail, AI Contacts, AI Files | Kurumsal kurulum olmadan bireysel olarak; kurumsal kullanım ayrıca | — | — |
+| AI Identity, AI Mail, AI Contacts | Kurumsal kurulum olmadan bireysel olarak; kurumsal kullanım ayrıca | — | — |
+| AI Files | Ayrıca satılmaz. Kişisel alan Rebirth Hesabı ile, şirket alanı kurumsal kurulumla birlikte gelir | — | — |
 
 Hakkın kaynağı Lisans Merkezi’dir. [Yönetim Merkezi](../urunler/yonetim.md) düğümdeki tahsisi ve kişiye atamayı, [Store](../urunler/store.md) edinme ve talepleri gösterir.
 
@@ -84,6 +85,8 @@ Sözleşmenize ek kapasite aldığınızda hak defterine kaynağı belli bir har
 | Otomasyon ve yapay zekâ | [Etkin hizmet kimliği](#hizmet-kimligi), yapay zekâ kredisi |
 
 Tabloda sayı yoktur; sınırlar sözleşmede ve paket sürümünde belirlenir.
+
+**Depolama kapasitesi** yalnız Rebirth’ün barındırdığı kurulumda sınırlanır ve artırılabilir. Kendi sunucunuzu kullanıyorsanız alanı donanımınız belirler. AI Files’taki kişisel alanın kotası Rebirth Hesabı’na bağlıdır, şirket kapasitesinden düşmez.
 
 <a id="istihdam"></a>
 

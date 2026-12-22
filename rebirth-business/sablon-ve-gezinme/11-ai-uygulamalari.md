@@ -211,7 +211,7 @@ Bağımsız AI Files tasarlanırken kullanılacak notlardır. **Yön:** genel bi
 
 **Kim neyin sahibi? (K)**
 
-| Ortak dosya hizmeti (ortak, ekranı yok) | AI Files (uygulama) |
+| Ortak dosya hizmeti (giriş kapısı yok, ortak ekranları var) | AI Files (uygulama) |
 |---|---|
 | Dosya kimliği, sürüm, izin, kullanım kaydı, tarama, saklama ve imha, depolama hedefi | Gezgin, arama, Dosya Kâhyası, karşılaştırma, soy ağacı ve zaman görünümü, paylaşım ve talep odası ekranları |
 | Her uygulamanın "Dosya ekle" ve seçim kipi | Tezgâh dışındaki bütün yüz |
@@ -267,7 +267,7 @@ Bağımsız AI Files tasarlanırken kullanılacak notlardır. **Yön:** genel bi
 
 | Konu | Ekranda |
 |---|---|
-| Üç bağlama biçimi | Kullanım satırında yazar: **Günceli izler · Sürüme sabit · Kesinleşince sabitlenir**. Her bağlamada kullanıcıya sorulmaz |
+| Üç bağlama biçimi | Kullanım satırında yazar: **Günceli izler · Sürüme sabit · Kesinleşince sabit**. Her bağlamada kullanıcıya sorulmaz |
 | Eksik görünürlük | "Hiçbir yerde kullanılmıyor" denmez; bir uygulama bildiremiyorsa **Kapsam eksik**. Yetki dışındaki kullanımın adı ve sayısı yazmaz |
 | Yönetmek okumak değildir | Kitaplık yöneticisi kısıtlı içeriği açamaz; ekran yetkiyi "Yönetir · içeriği göremez" diye ayırır |
 | Silme kademeleri | Bağlantıyı kaldır · Arşivle · Çöpe taşı · Kalıcı imha; dördü ayrı. Kullanımdaki dosya çöpe taşınamaz, nedeni yazar |
@@ -338,5 +338,5 @@ Kâğıt üzerinde yürütüldü.
 ## 11. Katalog sayfalarına sonra işlenecekler
 
 - `ai-mail.md`: "Posta özeti" ile tasarımdaki "Komuta merkezi" arasında tek ad seçilmeli; Karar Masası'nın onun içindeki yeri yazılmalı (§3.1).
-- `ai-files.md`: "Gözat düğmesi AI Files'ı seçim için açar" cümlesi AI Files gerekiyormuş gibi okunuyor; açılan ortak dosya hizmetinin seçim kipidir.
+- ~~`ai-files.md`: "Gözat" düğmesinin açtığı ekranın sahibi.~~ 22 Aralık'ta düzeltildi: ortak seçici.
 - `ai-identity.md`: ekosistem araması kasadaki adları göstermez (I2 kabul edilirse).
