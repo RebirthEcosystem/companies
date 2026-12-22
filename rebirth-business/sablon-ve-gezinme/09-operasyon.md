@@ -1,6 +1,6 @@
 # Operasyon ailesi gezinmesi · Taslak 2
 
-21 Aralık 2026 · Tur 4; ChatGPT değerlendirmesi işlendi, sonuçlar bölüm 9'da. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.3'e ve [ortak ekranlara](06-ortak-ekranlar.md) dayanır; onlarda yazılan burada yinelenmez.
+21 Aralık 2026 · Tur 4; ChatGPT değerlendirmesi işlendi, sonuçlar bölüm 9'da. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.6'ya ve [ortak ekranlara](06-ortak-ekranlar.md) dayanır; onlarda yazılan burada yinelenmez.
 
 **Kapsam:** [Destek Masası](#destek) · [Servis Yönetimi](#servis) (planlama, saha, atölye) · [MRP](#mrp) (planlama, istasyon) · [C2C Pazaryeri](#c2c) (operatör, moderatör). Bir ürünün ekranını yapan yalnız bölüm 1'i ve o ürünün bölümünü okur.
 
@@ -29,7 +29,7 @@ Bu ailede en çok karışan şey sözcüktür. Menüde, düğmede ve bildirimde 
 | 2 · **Servis iş emri aç** | Servis Yönetimi, `SE-36`; talep dolu gelir | Talepte "SE-36 · planlanıyor" |
 | 3 · Teknisyen gider, imza alır | Teknisyenin telefonu | Talepte "SE-36 · tamamlandı"; talep **açık kalır** |
 | 4 · Temsilci bayiyi arar, kapatır | Destek Masası | — |
-| 5 · Aynı lotta üç arıza | Servis › Arıza analizi → **Üretime inceleme öner** | MRP'de iş emrinin sürümü ve lotu |
+| 5 · Aynı lotta üç arıza | Servis › Arıza analizi → **Üretime inceleme öner** | MRP'de üretim iş emrinin sürümü ve lotu |
 
 Her geçişte dönüş yeri açılan kayıttır (U4). Aynı istek yinelenirse yeni kayıt açılmaz, var olan öne gelir (K).
 
@@ -162,7 +162,7 @@ Ayrım davranışta da vardır:
 | Atölyedeki cihaz | Sıradaki adımı başlat | Teslim alma belgesi · Muadil ürün iste · Dönüş gönderisi |
 
 **Takvimde sürükle bırak** taslaktır; planlamacı kesinleştirir. Aynı teknisyene aynı saat verilemez (K). Klavye karşılığı: kaydı seç, `Randevu ver`.
-**Sağ tık (takvim):** Aç · Teknisyen değiştir · Müşteriyi ara. **Ofisin telefonu:** `Bugün | İş emirleri | + | Ara`; `+`: Servis iş emri aç.
+**Sağ tık (takvim):** Aç · Teknisyen değiştir · Müşteriyi ara. **Ofisin telefonu:** `Bugün | Servis iş emirleri | + | Ara`; `+`: Servis iş emri aç.
 
 ### 3.2 Saha teknisyeni
 
@@ -206,7 +206,7 @@ Rayı MRP getirir (06 §9). Alan panelleri dört yuvalıdır (P2): Başlat · Ka
 | `ANA` Başlangıç | — | — | Bugün başlayacak, durmuş hat, malzeme bekleyen, geciken sipariş | Kokpit |
 | `İŞ` İşlerim · `FAV` Favoriler | — | — | Ortak (06 §5) | — |
 | `PL` **Planlama** | Yeni plan taslağı · Tarih provası | **Çizelge** · Yayımlanmış planlar | Onay bekleyen plan · Fazla çalışma talebi | Kapasite doluluğu · Plan–gerçekleşen |
-| `İE` **Üretim iş emirleri** (ne üreteceğiz, hazır mı?) | Yeni üretim iş emri | Üretim iş emirleri | Malzeme bekleyen · Başlayabilir · Kapanışı bekleyen · Anormal fire onayı | Gecikme nedenleri |
+| `İE` **Üretim iş emirleri** (ne üreteceğiz, hazır mı?) | Yeni üretim iş emri | Üretim iş emirleri | **Planlanmamış siparişler** (ERP'deki "Planlanmadı" buraya gelir) · Malzeme bekleyen · Başlayabilir · Kapanışı bekleyen · Anormal fire onayı | Gecikme nedenleri |
 | `RÇ` **Reçeteler** | Yeni reçete · Yeni sürüm | Reçeteler · Rotalar · İş merkezleri | Eksik bilgi (kurulum doğrulayıcısı) | Nerede kullanılıyor |
 | `AT` **Atölye** (canlı durum: şu anda ne oluyor?) | — | İstasyonlar · Bildirimler | Kalite kararı bekleyen · İncelemeye düşen bildirim | İş merkezi durumu |
 | `FS` **Fason** | Gidiş irsaliyesi hazırla | Fason partileri | Eksik dönen · Geciken | Fasoncu performansı |
@@ -231,7 +231,7 @@ ERP'de açamadığı yetkili listeler varsa raya `KY` **Ortak kayıtlar** ekleni
 |---|---|---|
 | Üretim iş emri | Duruma göre: Atölyeye ver · Kalite kararı ver · Kapat | Böl · Alternatif bileşen · Satın alma talebi hazırla · Yeni reçete sürümüne geçir · Föy ve etiket bas · Siparişi aç |
 | Tarih provası | **Dayanakları gör** | Satışa "Tahmin" olarak bildir. Söz verme eylemi yoktur; sözü satış verir (K) |
-| Reçete | Yeni sürüm | Etkilenen iş emirleri · Kullanıldığı yerler |
+| Reçete | Yeni sürüm | Etkilenen üretim iş emirleri · Kullanıldığı yerler |
 | Fason partisi | Dönüşü kaydet | Eksik için inceleme aç. "Fireye yaz" sonuç netleşmeden kapalıdır (K) |
 
 **Üretim iş emri dört ayrı durumdan geçer:**
@@ -245,8 +245,8 @@ ERP'de açamadığı yetkili listeler varsa raya `KY` **Ortak kayıtlar** ekleni
 
 Sade profildeki **Üretildi** bu durumları tek adımda geçirir; açık kontrol varsa geçirmez ve hangisinin eksik olduğunu yazar.
 
-**Kısayollar:** Tezgâh'ınkiler (06 §9.4) ve çizelgede `← → ↑ ↓` seçim, `Alt ←/→` bir gün kaydır (taslakta), `Enter` ayrıntı.
-**Telefon (planlamacı):** `Bugün | İş emirleri | Ara`. Çizelge okunur; plan masaüstünde yayımlanır.
+**Kısayollar:** Tezgâh'ınkiler (06 §9.4) ve çizelgede `← → ↑ ↓` seçim, `Shift ←/→` bir gün kaydır (taslakta; CRM panosuyla aynı, `Alt ←` tarayıcıda geri gider), `Enter` ayrıntı.
+**Telefon (planlamacı):** `Başlangıç | Üretim iş emirleri | Ara`. Çizelge okunur; plan masaüstünde yayımlanır.
 **AI Asistan:** "Profil üç gün gecikirse?" → etkilenen siparişler ve taslak plan. Tarihi, kapasiteyi ve maliyeti MRP hesaplar, asistan açıklar (K).
 
 ### 4.3 Atölye istasyonu
@@ -331,7 +331,7 @@ Para talimatı **bağımsız onaya** gider (K). Küçük pazarda aynı kişi hem
 
 ## 6. Kısa kodlar
 
-`gk` Gelen kutusu · `sie` Servis iş emirleri · `tkv` Takvim · `uie` Üretim iş emirleri · `czl` Çizelge · `mod` Moderasyon. Tur 8'de sınanır.
+`gk` Gelen kutusu · `sie` Servis iş emirleri · `tkv` Takvim · `uie` Üretim iş emirleri · `czl` Çizelge · `mod` Moderasyon. Denetim: 13 §3.
 
 ## 7. Dört kullanıcıyla sınama (R1)
 

@@ -1,8 +1,10 @@
-# Ortak ekranlar gezinmesi · Taslak 2
+# Ortak ekranlar gezinmesi · Taslak 2.1
+
+Taslak 2.1: Tur 8 çapraz denetimi (Hub'da üç merkez, tek yüzeyde yarım iş, kısayol tablosu).
 
 Taslak 2: ChatGPT'nin 21 Aralık değerlendirmesi işlendi (bölüm 15). Claude ve ChatGPT mutabık; **S2** (açılış ekranı) Mustafa tarafından onaylandı.
 
-21 Aralık 2026 · Tur 1. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. Ortak gezinme kuralları Sürüm 1'e (`01-ortak-gezinme-kurallari.md`) dayanır; kural kodları (T0, G1, İ2, P5…) oradandır.
+21 Aralık 2026 · Tur 1. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. Ortak gezinme kuralları Sürüm 1.6'ya (`01-ortak-gezinme-kurallari.md`) dayanır; kural kodları (T0, G1, İ2, P5…) oradandır.
 
 **Kapsam:** Home · Hub · İşlerim (toplu karar ekranıyla) · Bildirimler · Hesap · AI Asistan · Tezgâh (çalışma ortamı). Turların hiçbirinde yeri olmayan iki ortak erişim de buraya alındı: **Arama ve komut** (erişim 2) ile **Çalışma bağlamı** (erişim 7).
 
@@ -202,7 +204,7 @@ Satırda: iş · kaynak kayıt · uygulama · şirket · son tarih · (varsa) ki
 | Devir | Devralanı ata | Yönetim Merkezi |
 | WORK görevi | Görevi açan da benimse **Tamamla**, değilse **Teslim et** (10 §3.3) · Görevi aç | **Burada** ya da WORK'te |
 | Zorunlu eğitim | Eğitimi aç | LMS |
-| Destek talebi · Servis ziyareti · Lojistik istisnası | Talebi aç · İş emrini aç · Gönderiyi aç | Kendi uygulaması |
+| Destek talebi · Servis ziyareti · Lojistik istisnası | Talebi aç · Servis iş emrini aç · Gönderiyi aç | Kendi uygulaması |
 | Veri talebi | Adımı aç | Kişi ve Kuruluş |
 | Beklediğim | Durumu izle | Yetkim ölçüsünde |
 
@@ -264,7 +266,7 @@ Karardan sonra aynı listede **sıradaki iş** seçilir; kullanıcı listeye dö
 | 1 | **Home** | Tek satır | Günümün tamamına dönmek | Kurallar E, 5 |
 | 2 | **Çalışma alanına dön** | Yalnız Tezgâh'ta açık pencere varsa: "4 pencere" | Yarım işe dönmek | Tezgâh uygulama değildir (P6) |
 | 3 | **Uygulamalarım** | Edinilmiş **ve** yetkili olduğum uygulamalar: simge, ad, tek gerçek durum ("9 talep açık") | Geçmek | Hub'ın asıl işi |
-| 4 | **Kurum** | Store · Yönetim Merkezi | Edinmek, yönetmek | Seyrek; yalnız yetkiliye |
+| 4 | **Kurum** | Store · Yönetim Merkezi · Entegrasyon Merkezi · Çıktı Merkezi · İletişim Merkezi; düğüm yöneticisine **Sistem Yönetim Paneli** (dış bağlantı işaretiyle) | Edinmek, yönetmek, bakmak | Seyrek. Her satır yalnız yetkili olana çizilir; işletme büyüklüğüne bakılmaz (12 §2.2) |
 | 5 | **Edinilebilir** | Kurumda olmayanlar, tek satır "Store'da gör" | Var olduğunu bilmek | Yalnız ticari kapsamı görmeye yetkili kişiye (Y); reklam dili yok (K DS) |
 
 | Konu | Kural |
@@ -279,7 +281,7 @@ Karardan sonra aynı listede **sıradaki iş** seçilir; kullanıcı listeye dö
 
 **Hub'da olmayanlar:** İşlerim, Bildirimler, Hesap (kendi erişimleri var) · Bağlantılarım (Hesap ve Yönetim Merkezi'nden) · şirket seçimi (K) · Tezgâh kutucuğu (P6) · **toplam bekleyen iş**.
 
-**Sade profil:** Tek uygulaması olan işletme sahibinin Hub'ında Home, o uygulama ve Store görünür. Hub'ı hiç açmadan da çalışır (K DS).
+**Sade profil:** Tek uygulaması olan işletme sahibinin Hub'ında Home, o uygulama ve Store görünür; yetkili olduğu merkezler de Kurum'da durur. Hub'ı hiç açmadan da çalışır (K DS).
 
 ---
 
@@ -408,6 +410,10 @@ Hepsi prototipte öneridir; kullanıcı testiyle kesinleşir.
 
 **Telefonda Tezgâh yoktur** (K). Tablette tek yüzeye iner; pencereler rafa sıralanır (K DS 04). Masaüstünde açık bırakılan ve sunucuya kaydedilmiş taslak telefonda **yarım iş** olarak ürünün başlangıcında görünür (K / Ö).
 
+### 9.5 Tek yüzeyde yarım iş
+
+İş rafı yalnız Tezgâh'tadır. Tek yüzeyli üründe yarım kalan taslak iki yerde bulunur: ürünün başlangıcında en üstteki **Yarım kalanlar** satırı ve boş komut alanı (`Ctrl K`). Yarım iş yoksa satır çizilmez. Telefonda aynı satır kullanılır. Kaydetmeden ayrılırken 9.2'deki soru sorulur.
+
 ---
 
 ## 10. Hesap
@@ -507,15 +513,17 @@ Kart kataloğu yalnız erişebildiğim uygulamaların kartlarını gösterir; ka
 | `Ctrl K` · yazı alanı dışında `/` | Arama ve komut | K. `/` CMS editöründe "bölüm ekle"dir; yalnız editörün içinde |
 | `Alt M` | AI Asistan | K DS öneri; S4 |
 | `G H` | Home | E4; S3 sınırıyla |
-| `G W` | İşlerim | ERP belgesinde öneriydi; ortak yapılması önerilir |
-| `G A` | Ürünün başlangıcı | ERP belgesinde öneriydi; ortak yapılması önerilir |
+| `G W` | İşlerim | Ortak (E5) |
+| `Alt N` | Ürünün ana "Yeni"si; her ürün belgesinde yazar | Ortak; öneri |
+| `Alt P` | Kayıtta ve listede **Çıktı al** | Ortak; 12 §14 |
+| `G A` | Ürünün başlangıcı | Ortak (E5) |
 | `Esc` | En üstteki katmanı kapatır, veri kaybettirmez | K |
 | `Ctrl Enter` | Birincil eylem; zorunlu kararı atlamaz | E5 |
 | `?` · Tezgâh'ta `F1` | Kısayol listesi | E5 · K PR |
 
 `H`, `W` ve `A` bütün ürünlerde ayrılmış harftir; ürünler `G` sonrasında başka harf seçer (CRM'in `T` ve `F`'si uyumlu). Bildirimler ve Hub için varsayılan tuş yoktur (K DS).
 
-**Hiçbiri doğrulanmış değildir.** `Alt N` ve `Alt M` dahil bütün tuşlar Tur 8'de Türkçe ve İngilizce klavyede, tarayıcı ve işletim sistemiyle birlikte sınanır.
+**Hiçbiri doğrulanmış değildir.** `Alt N` ve `Alt M` dahil bütün tuşlar Tur 8'de kâğıt üzerinde denetlendi (13 §3); gerçek klavye, tarayıcı ve işletim sisteminde prototiple birlikte sınanacak.
 
 ---
 
@@ -559,7 +567,7 @@ Hepsi **varsayım**; kullanım verisiyle doğrulanacak.
 | AI Asistan geçmişi | Arşiv yok, süreklilik var (bölüm 8.2) |
 | Erişimi kalkan bildirim | **Düzeltildi:** satır kalkar. Aynı ilke Home kartına da uygulandı |
 | Şirket bağlamı | **Düzeltildi:** her işlem kaydın şirketinde (bölüm 4) |
-| Kısayollar | Tur 8'de sınanacak |
+| Kısayollar | Kâğıt denetimi bitti (13 §3); gerçek cihaz sınaması prototipte |
 | Telefon uygulaması (S10) | Açık kalabilir |
 
 ## 16. Bu belgenin başka belgelere etkisi

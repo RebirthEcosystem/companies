@@ -2,7 +2,7 @@
 
 Taslak 2: ChatGPT'nin 21 Aralık değerlendirmesi işlendi (bölüm 11). "Bayi gözüyle gör" ve şoförün çevrimdışı çalışması Mustafa tarafından onaylandı.
 
-21 Aralık 2026 · Tur 3. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.2'ye ve [ortak ekranlara](06-ortak-ekranlar.md) dayanır; üst çubuk, İşlerim, Hub, AI Asistan paneli ve ortak kısayollar burada yinelenmez.
+21 Aralık 2026 · Tur 3. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.6'ya ve [ortak ekranlara](06-ortak-ekranlar.md) dayanır; üst çubuk, İşlerim, Hub, AI Asistan paneli ve ortak kısayollar burada yinelenmez.
 
 **Kapsam:** [Orbit](#orbit) · [POS](#pos) (kasa ve müdür) · [B2B](#b2b) (yönetim) · [E-Ticaret](#e-ticaret) (yönetim) · [Lojistik](#lojistik) (ofis ve şoför) · [Pazarlama ve Sadakat](#pazarlama). Bir ürünün ekranını yapan yalnız bölüm 1'i ve o ürünün bölümünü okur.
 
@@ -180,7 +180,7 @@ Altısı da Ticari Çekirdek'in kayıtlarını kullanır. Menülerde aynı sözc
 
 **Gün sonu eylemleri:** Nedeni incele · Farkı açıklamayla kaydet · Vardiyayı kapat. Üç durum ayrı yazar: **sayım, vardiya kapanışı, finansal mutabakat** (K). "Farkı kapat" yoktur; karar ERP Finans'tadır (K).
 
-**Müdürün telefonu:** `Bugün | Onaylar | Vardiyalar | Ara`. **Onaylar**, İşlerim › Onayımda'nın POS süzgeçli hâlidir (İ). Kasada müşteri beklediği için bildirimi doğrudan karar kartını açar.
+**Müdürün telefonu:** `Bugün | Onayımda | Vardiyalar | Ara`. **Onayımda**, İşlerim'deki sekmenin POS süzgeçli hâlidir (İ). Kasada müşteri beklediği için bildirimi doğrudan karar kartını açar.
 **AI Asistan:** Yalnız müdürde; gün sonunu özetler, kişiyi "şüpheli" diye etiketlemez (K).
 
 ---
@@ -353,7 +353,7 @@ Alt çubuğu yoktur; tek ekran, tek akış. Ekran **duraklar listesi**dir, sıra
 
 Ürüne özgü tuş az tutuldu: `Alt N` ürünün ana "Yeni"si (Orbit'te yoktur, B2B'de Sepet hazırla, Lojistik'te Sefer, Pazarlama'da Kampanya) · listelerde `↑ ↓`, `Enter`, `Space` · `Ctrl Enter` son kontrol. POS kasası bunların dışındadır (bölüm 3.1).
 
-Kısa kodlar: `ymx` Yayın Matrisi · `gsn` Gün sonu · `gnd` Gönderiler · `ist` İstisna masası · `kmp` İletişim kampanyaları. Tur 8'de sınanır.
+Kısa kodlar: `ymx` Yayın Matrisi · `gsn` Gün sonu · `gnd` Gönderiler · `ist` İstisna masası · `kmp` İletişim kampanyaları. Denetim: 13 §3.
 
 ## 9. Dört kullanıcıyla sınama (R1)
 

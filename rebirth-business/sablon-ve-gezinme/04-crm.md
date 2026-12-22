@@ -1,10 +1,12 @@
-# CRM gezinmesi · Taslak 2.1
+# CRM gezinmesi · Taslak 2.2
+
+Taslak 2.2: Tur 8 çapraz denetimi (yarım iş, E-posta yaz).
 
 Taslak 2.1: Mustafa'nın 21 Aralık onayı işlendi (İptal edildi, iki başarı oranı, ertelenen fırsat, ajanın kapatma sınırı).
 
 Taslak 2: ChatGPT'nin 21 Aralık değerlendirmesi işlendi (kapanış sonuçları, ekip süzgeci, ilk kullanım hedefleri, kısayollar, en sık işlemler).
 
-21 Aralık 2026 · Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. Ortak gezinme kuralları Sürüm 1'e dayanır; kural kodları oradandır.
+21 Aralık 2026 · Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. Ortak gezinme kuralları Sürüm 1.6'ya dayanır; kural kodları oradandır.
 
 **Kaynaklar:** Companies `crm.md` (bölüm çapalarıyla: ilk-temas, hesap, tahmin, bayi, sonuc, devir); Design Lab 1.2 (CRM: Y, telefonda C). **Ö** işaretli öğeler öneridir.
 
@@ -37,7 +39,7 @@ Alan ve öğe adları her profilde aynıdır (T0).
 
 ## 3. Alt çubuk (masaüstü)
 
-Tek yüzeyde iş rafı yoktur; açık çalışmalar (taslak fırsat, yazılmamış not) erişim 8'in açık çalışmalar yarısında görünür (karar 5). CRM'e özgü alt çubuk yok (Ö).
+Tek yüzeyde iş rafı yoktur; yarım kalanlar (taslak fırsat, bitmemiş not) Bugün'ün başındaki **Yarım kalanlar** satırında ve boş komut alanında durur (06 §9.5). CRM'e özgü alt çubuk yok (Ö).
 
 ## 4. Sol gezinme
 
@@ -78,7 +80,7 @@ Tek yüzeyde iş rafı yoktur; açık çalışmalar (taslak fırsat, yazılmamı
 | Nerede | Satırlar |
 |---|---|
 | Panoda fırsat kartı | Aç · Yan panelde önizle · Aşamaya taşı › · Sıradaki adımı belirle · Ertele · Sahibini değiştir (yetkiyle) · Göreve dönüştür (WORK) · AI Asistan'a sor |
-| Listede kişi ya da hesap | Aç · Kişi ve Kuruluş kartını aç · Fırsat aç · E-posta yaz (İletişim Merkezi) |
+| Listede kişi ya da hesap | Aç · Kişi ve Kuruluş kartını aç · Fırsat aç · E-posta yaz (AI Mail; yoksa İletişim Merkezi'nin gönderim penceresi: 11 §8) |
 | Tahmin satırı | Fırsatı aç · Değişikliği gör (önceki sürümle) |
 
 Her satır eylem çubuğunda da vardır; dokunmatikte uzun basış (ERP bölüm 7 ile aynı kural).

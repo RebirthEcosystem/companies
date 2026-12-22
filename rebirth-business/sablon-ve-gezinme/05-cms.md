@@ -1,8 +1,10 @@
-# CMS gezinmesi · Taslak 2
+# CMS gezinmesi · Taslak 2.1
+
+Taslak 2.1: Tur 8 çapraz denetimi (önizleme tuşu, sayfa arşivleme).
 
 Taslak 2: ChatGPT'nin 21 Aralık değerlendirmesi işlendi (toplu değişiklik, sözleşme metinleri, medya, telefon, teyit ve bağımsız onay, en sık işlemler).
 
-21 Aralık 2026 · Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. Ortak gezinme kuralları Sürüm 1'e dayanır; kural kodları oradandır.
+21 Aralık 2026 · Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. Ortak gezinme kuralları Sürüm 1.6'ya dayanır; kural kodları oradandır.
 
 **Kaynaklar:** Companies `cms.md` (çapalarıyla: tasarim, vitrin, diller, formlar, yayin, tasima); Design Lab 1.2 (CMS: Y · St; site ağacı ve sayfa editörü). **Ö** işaretli öğeler öneridir.
 
@@ -78,8 +80,8 @@ Yok. Sayfa editöründe alt kenarda **önizleme cihazı seçici** (masaüstü ·
 
 | Nerede | Satırlar |
 |---|---|
-| Site ağacında sayfa | Düzenle · Önizle · Alt sayfa ekle · Kopyala · Taşı · Menüye ekle · Arşivle |
-| Vitrin listesinde ürün | Ürün sayfasını önizle · Ürün kartını aç (CMS başlangıç görünümü) · Seçkiye ekle · Site atamasını kaldır |
+| Site ağacında sayfa | Düzenle · Önizle · Alt sayfa ekle · Kopyala · Taşı · Menüye ekle. Arşivle yalnız "Daha fazla"dadır: yayındaki sayfayı ziyaretçiden kaldırır |
+| Vitrin listesinde ürün | Ürün sayfasını önizle · Ürün kartını aç (CMS başlangıç görünümü) · Seçkiye ekle · Site atamasını kaldır (son kontrolü açar) |
 | Editörde bölüm | Yukarı / aşağı taşı · Gizle · Kopyala · Bu bölümün şablonunu düzenle (K5) |
 | Form yanıtı | Aç · Yönlendir › · Kapat |
 
@@ -105,7 +107,7 @@ Her satır eylem çubuğunda ya da açılırda da vardır.
 | `Ctrl K` | Arama ve komut ("Tasarım", sayfa adı, "Kaynak değişti") | E1 |
 | `G` sonra `H` | Home | E4 |
 | `Ctrl S` | Taslağı kaydet | Ö |
-| `Ctrl Shift O` | Önizleme | Ö (tarayıcının `Ctrl P`'si yazdırmada kalır) |
+| `Alt O` | Önizleme | Ö. `Ctrl Shift O` bırakıldı: Chrome'da yer işareti yöneticisini açar. `Ctrl P` tarayıcının yazdırmasında kalır |
 | `/` (boş satırda) | Bölüm ekle | Ö |
 | `Alt` + `↑` / `↓` | Seçili bölümü taşı | Ö |
 | `?` | Kısayol listesi | Ö |
@@ -144,7 +146,7 @@ Kapsamlı şablon tasarımı ve toplu düzenleme masaüstünde kalır.
 | Kullanıcı | Senaryo | Yol | Sonuç |
 |---|---|---|---|
 | İlk kez kullanan işletme sahibi | Tasarım beklemeden ilk sayfayı yayımlamak | Başlangıç › "İlk sayfamı hazırla" → başlangıç teması → Yayınla | Tamamlanır; alan adı yayın adımında istenir (T2) |
-| Deneyimli operasyon çalışanı | 30 ürün sayfasında görsel güncellemek | Ürün vitrini → sağ tık → editör; `Ctrl S`, `Alt ↑↓` | Hızlı. **Eksik:** toplu görsel değiştirme eylemi yok (açık soru) |
+| Deneyimli operasyon çalışanı | 30 ürün sayfasında görsel güncellemek | Ürün vitrini → sağ tık → editör; `Ctrl S`, `Alt ↑↓` | Hızlı. Toplu görsel değiştirme **Toplu düzenle** ile yapılır (bölüm 8, K7) |
 | Kurumsal yönetici | Editöre yalnız bir sitede yetki vermek | Yönetim Merkezi (A3); CMS Ayarlar › yayın onay politikası | Ulaşılır; yetki CMS'te değil Yönetim Merkezi'nde |
 | Yapay zekâya iş devreden | "Kampanya alanını cuma akşamına kadar göster" | AI Asistan → bölümün zamanlaması (taslak) → yayın teyidi | Menü bilmeden başlar; yayın insan teyitli |
 
@@ -156,7 +158,6 @@ Kapsamlı şablon tasarımı ve toplu düzenleme masaüstünde kalır.
 | 2 | Sözleşme metinleri | Ayarlar'da; E-Ticaret'ten bağlamsal bağlantı; kabul edilen sürüm korunur |
 | 3 | Medya | Ayrı öğe; editördeki seçici aynı kayıtları kullanır; dosya ortak dosya hizmetinde |
 
-Deneyimli kullanıcı sınamasındaki (bölüm 12) "toplu görsel değiştirme eylemi yok" eksiği bu kararla kapandı.
 
 ## 14. En sık işlemler (R2)
 
@@ -166,7 +167,7 @@ Hepsi **varsayım**; kullanım verisiyle doğrulanacak.
 |---|---|---|
 | 1 | Sayfa metnini düzenlemek | Sayfalar › editör · Siteyi aç'tan "Bu sayfayı düzenle" · telefonda `+` |
 | 2 | Görsel eklemek ya da değiştirmek | Editörde medya seçici · Medya · telefonda `+` |
-| 3 | Taslağı önizlemek | Editörde Önizle · `Ctrl Shift O` |
+| 3 | Taslağı önizlemek | Editörde Önizle · `Alt O` |
 | 4 | Yayınlamak ya da zamanlamak | Editörde Yayınla ▾ · Yayın |
 | 5 | Gelen formu yönlendirmek | Formlar ve yanıtlar · telefonda Formlar |
 | 6 | Yazı yayımlamak | Yazılar |

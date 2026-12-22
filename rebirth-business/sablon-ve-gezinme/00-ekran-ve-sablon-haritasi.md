@@ -1,6 +1,6 @@
-# Ekran ve gezinme şablon haritası · Taslak 2.1
+# Ekran ve gezinme şablon haritası · Taslak 3
 
-21 Aralık 2026 · Taslak 1'in üzerine ChatGPT ile Claude'un mutabakatı ve Mustafa'nın yönü işlendi. 2.1: ChatGPT'nin taslak değerlendirmesi (Home, Tezgâh, Meridian, ortak kart, Kişi ve Kuruluş kartı). Proje belgesidir.
+22 Aralık 2026 · Taslak 3: Tur 8'de bölüm 3 ve 6, ürün belgelerindeki kesin kararlarla eşitlendi. **Ayrıntıda ürün belgesi (03–12) geçerlidir.** Taslak 1'in üzerine ChatGPT ile Claude'un mutabakatı ve Mustafa'nın yönü işlendi. 2.1: ChatGPT'nin taslak değerlendirmesi (Home, Tezgâh, Meridian, ortak kart, Kişi ve Kuruluş kartı). Proje belgesidir.
 
 **Kaynaklar:** Companies `379fb1d`; Atlas `db69929`; Design Lab `dbb7025` (tasarım sistemi 1.2, `docs/Rebirth_V2_Menu_Mimarisi_v5.md`, prototip `src/`).
 
@@ -37,7 +37,7 @@ Her eski karar yeniden doğrulanır; doğru olan aynen kullanılır. Menü ağac
 
 | # | Konu | Karar | Değişen kaynak (aktarılacak) |
 |---|---|---|---|
-| 1 | Meridian ve AI Asistan | Ortak çubuğun üçüncü erişimi **AI Asistan**. Design Lab'deki ipucu, panel ve geniş çalışma alanı deneyimi AI Asistan'ındır; tam ekran için Meridian gerekmez. **Meridian** kendi çalışma alanı, sayfaları ve hafızası olan üründür. AI Asistan'da başlayan iş **Meridian'da devam et** komutuyla kalıcı çalışmaya dönüşebilir | Design Lab 1.2 `02-ortak-erisim`, `06-meridian`; karşılaştırma listesi 43 |
+| 1 | Meridian ve AI Asistan | Ortak çubuğun üçüncü erişimi **AI Asistan**. Design Lab'deki ipucu, panel ve geniş çalışma alanı deneyimi AI Asistan'ındır; tam ekran için Meridian gerekmez. **Meridian** kendi çalışma alanı, sayfaları ve hafızası olan üründür. AI Asistan'da başlayan iş **Meridian'da devam et** komutuyla kalıcı çalışmaya dönüşebilir | Design Lab 1.2 `02-ortak-erisim`, `06-meridian`, `10-acik-kararlar` 4; karşılaştırma listesi 43 |
 | 2 | ERP içindeki "Opsiyonel uygulamalar" | ERP'nin ana menü ağacından kaldırılır. Üç erişim biçimi: **uygulamaya geçiş** (Hub), **bağlamsal geçiş** (ERP cari kartından CRM fırsatları), **ortak yetenek kullanımı** (CMS'ten Ticari Çekirdek ürün kartı). ERP içinde gerekirse "İlgili uygulamalar" bağlantıları olur; ana giriş kapısı olmaz. Tezgâh'ta ERP, CRM ve MRP pencerelerinin birlikte açık olması sahiplik anlamına gelmez | Menü v5 §4 (ray), §6; Atlas `navigation.paths` (crm, pos, mrp, cms, channels, marketing, service) |
 | 3 | AI Files ve dosyalar | Dört yüzey (22 Aralık): **ortak seçici ve yükleme**, **uygulama içi dosyalar** (kaydın dosyaları; ERP'deki Dosyalar deneyimi korunabilir, **AI Files'ta aç** komutuyla tam uygulamaya geçilir), **dış teslim ekranı** (davetli yalnız istenen dosyayı yükler), **AI Files** (kendi adresi ve gezinmesi olan uygulama). İlk üçü ortak dosya hizmetine dayanır; hizmetin kendi giriş kapısı yoktur (kurallar K6) | Atlas `drive` menü yolu; Design Lab `dm` çalışma alanı |
 | 4 | Yönetim Merkezi | Kendi adresi ve Hub erişimi olan merkezi yönetim uygulaması; Tezgâh'ta pencere olarak da açılabilir. Ayarların yeri: kişisel tercih → **Hesap**; uygulamaya özgü tercih → **Uygulama ayarları**; kurumsal yetki, kullanıcı, politika → **Yönetim Merkezi**; lisansın ticari yönetimi → **Lisans Merkezi**; teknik düğüm yönetimi → **Sistem Yönetim Paneli (Node Admin)** | Design Lab 1.2 `03` "Organizasyon ve kullanıcı yönetimi" satırı |
@@ -64,10 +64,10 @@ Kendi uygulama giriş kapısı olmayan bileşenler (Kişi ve Kuruluş, ortak dos
 
 | Ekran | Sahip | Adres | Hub | Başka yerden | Biçim | Bağlam | Dönüş | Profiller |
 |---|---|---|---|---|---|---|---|---|
-| Merkez Paneli | Çatı | Evet (K, Companies) | Hayır; müşteri Hub'ında görünmez (K, DS 03 "müşteriye görünmez") | — | B (DS: T · Yğ (v)) | — | — | KontrolSoft personeli; iş ortağı (Ö) |
-| Lisans Merkezi | Çatı | B (canlı sistem ayrı uygulama; Companies Merkez Paneli içinden) | Hayır | Merkez Paneli (K, Companies); Store ve Yönetim'den müşteri yetkilisi görünümü (Ö) | B | Müşteri yetkilisinde kendi kurumu (K) | — | KontrolSoft personeli; iş ortağı; müşteri yetkilisi (karar 8) |
+| Merkez Paneli | Çatı | Evet (K, Companies) | Hayır; müşteri Hub'ında görünmez (K) | Lisans Merkezi'nden kurum kartı (12 §11) | Tek yüzey, bağımsız | Kurum ve rol | — | KontrolSoft personeli; Rebirth iş ortağı |
+| Lisans Merkezi | Çatı | Evet; canlı, ayrı uygulama | Hayır | Store ve Yönetim Merkezi'nden "Hakkın kaynağını gör" (07 §6) | Tek yüzey; canlı şablon korunur (12 §11.2) | Müşteri yetkilisinde kendi kurumu (K) | Açıldığı ekran | KontrolSoft personeli; iş ortağı; müşteri yetkilisi |
 | Rebirth Status | Çatı | Evet, herkese açık (K) | Hayır | Login ve hata ekranlarından bağlantı (Ö) | Sayfa | Yok | — | Herkes; ortak çubuk yok (karar 6) |
-| Sistem Yönetim Paneli (Node Admin) | Müşteri düğümü | Evet (K) | Yalnız düğüm yöneticisine (Ö) | Sistem Sağlığı özetinden (Ö) | DS: Y · Yğ (K, "Sistem yönetimi ve denetim") | Düğüm; şirket değil (K, Companies) | — | Düğüm yöneticisi; teknik ekip |
+| Sistem Yönetim Paneli (Node Admin) | Müşteri düğümü | Evet, ayrı oturum (K) | Yalnız düğüm yöneticisine, dış bağlantı | Kesinti raporundan "Teknik durumu aç" (12 §9) | Tek yüzey, bağımsız; ortak çubuk yok | Düğüm; şirket değil (K) | — | Sahip; operatör; denetçi |
 
 ### Katman 1
 
@@ -75,19 +75,19 @@ Kendi uygulama giriş kapısı olmayan bileşenler (Kişi ve Kuruluş, ortak dos
 |---|---|---|---|---|---|---|---|---|
 | Rebirth Login | Katman 1 | Evet (K) | Hayır | Her uygulamadan oturum gerekince (K, Companies `login.md`) | Tek kart, kabuk zemininde (K, DS 04) | Gidilecek kaydı korur (K) | Açılmak istenen kayıt (K) | Herkes; ortak çubuk yok |
 | Rebirth Hesabı | Katman 1 | Evet (K) | Hesap menüsünden; uygulama kutucuğu değil (Ö) | Her ekrandan hesap menüsü (K, DS 02) | Hesap menüsü + hesap sayfası (K) | Kişi; şirket değil | Açıldığı ekran (Ö) | Herkes |
-| Sistem Sağlığı | Katman 1 | B | Hayır | Home özeti, Node Admin (karar 6) | B | Yetkiye göre (karar 6) | B | İş kullanıcısı (etkilenen kayıtlar); teknik ekip (K, Companies) |
+| Sistem Sağlığı | Katman 1 | Hayır; ayrı uygulama değil (12 §9) | Hayır | İş yüzü: Home kartı, bildirim, etkilenen kayıt. Teknik yüz: Node Admin › Durum | Kesinti raporu tek sayfa | Yetkiye göre | Açıldığı ekran | İş kullanıcısı; düğüm yöneticisi |
 
 ### Katman 2
 
 | Ekran | Sahip | Adres | Hub | Başka yerden | Biçim | Bağlam | Dönüş | Profiller |
 |---|---|---|---|---|---|---|---|---|
-| Yapılandırma | Katman 2 | B | Hayır | Uygulama ayarları ve Yönetim Merkezi'nden (Ö) | Açıldığı uygulamanın kipi (K, DS 03) | Evet (K, DS) | Açıldığı uygulama | Uygulama yöneticisi |
-| Satış ve Yayın Noktaları | Katman 2 | Evet (karar 6) | B | POS ilk kurulum, ERP Yayına Hazırlık, Orbit Yayın Matrisi, CMS site seçimi (K, Companies) | Yüzey (Ö) | Şirket (K, "her kayıt tek şirkete bağlı") | Açıldığı uygulama | Satış ve kanal sorumlusu |
-| Çıktı Merkezi | Katman 2 | B | B | Kaydın "Yazdır / Çıktı" eylemi (K, Companies `cikti.md`) | Tasarımcı T · St (K, DS 03); operatör ekranı kaydın içinde (K) | Evet | Kayıt | Tasarımcı; operatör |
+| Yapılandırma | Katman 2 | Hayır | Hayır | Yönetim Merkezi › Yapılandırma (07 §3.2); uygulama ayarlarından bağlantı | Yönetim Merkezi'nin bölümü | Evet | Açıldığı uygulama | Uygulama yöneticisi |
+| Satış ve Yayın Noktaları | Katman 2 | Kaydın adresi | Hayır (K6) | POS, ERP, Orbit, CMS, B2B, LMS; komut `nok` (12 §8) | Ortak liste ve kart | Şirket (K) | Açıldığı uygulama | Kanal, mağaza ya da site sorumlusu |
+| Çıktı Merkezi | Katman 2 | Evet | Kurum'da, yetkiliye (12 §2.2) | Kaydın **Çıktı al** eylemi merkezi açmaz; "Bu şablonu düzenle" açar | Tek yüzey; operatör penceresi kaydın içinde | Evet | Kayıt | Tasarımcı; operatör |
 | Bildirim Merkezi | Katman 2 | Hayır (Ö) | Hayır | Üst çubuk erişim 4 (K, DS 02) | Açılır katman + ayar sayfası (K, DS 03) | Bildirimin kaydına götürür, çalışma şirketini değiştirmez (K, Companies `deneyim.md`) | Açıldığı ekran | Herkes; kural yöneticisi |
-| İletişim Merkezi | Katman 2 | Evet (Ö) | B | Kaydın gönderim geçmişinden (K, Companies "Teslimat geçmişi") | Y (Ö) | Şirket | Kayıt | İletişim yöneticisi |
-| Entegrasyon Merkezi | Katman 2 | Evet (Ö) | B | Bağlantılarım, Store (K, Companies) | Y · St (K, DS 03) | Şirket | — | BT yöneticisi |
-| Veri Entegrasyon Stüdyosu | Katman 2 | Evet (karar 6) | B | Uygulama içinden "İçe aktar" (karar 6) | Kendi çalışma alanı, tam ekran (karar 6) | Hedef şirket (K, Companies) | Başlatıldığı uygulama (Ö) | Geçiş sorumlusu |
+| İletişim Merkezi | Katman 2 | Evet | Kurum'da, yetkiliye | Kaydın gönderim durumundan | Tek yüzey | Şirket | Kayıt | İletişim sorumlusu |
+| Entegrasyon Merkezi | Katman 2 | Evet | Kurum'da, yetkiliye | Kayıttaki bağlantı uyarısı; Bağlantılarım kartı | Tek yüzey | Şirket | Açıldığı ekran | BT yöneticisi |
+| Veri Entegrasyon Stüdyosu | Katman 2 | Evet (karar 6) | Hayır | Listedeki **İçe aktar**; komut `ice`; Tezgâh'ta Tümü | Tam ekran, adımlı | Hedef şirket (K) | Açıldığı liste | Geçiş ya da veri sorumlusu |
 | Rebirth Otomasyon | Ürün (Katman 2 listesinde) | Evet (Ö) | Evet (Ö) | Uygulamadan "Akış kur" (Ö) | Y · St; akış kurucu özgü (K, DS 03) | Şirket | — | Süreç sahibi |
 
 ### Katman 3
@@ -99,7 +99,7 @@ Kendi uygulama giriş kapısı olmayan bileşenler (Kişi ve Kuruluş, ortak dos
 | Store | Katman 3 | Evet (Ö) | Evet (Ö) | Lisans engelinden "Edin" (Ö) | day · Y · St (K) | Kurum | — | Şirket sahibi, BT yöneticisi |
 | Tezgâh | Katman 3; çalışma ortamı, uygulama değil (kurallar P6) | Evet (Ö) | Hayır; Hub'da "Çalışma alanına dön" (ChatGPT) | ERP açılınca; içinde başka uygulamaların pencereleri (U5) | T (K) | Çalışma şirketi (K) | — | Yoğun veri girişi yapan kullanıcı |
 | Yönetim Merkezi | Katman 3 | Evet (karar 4) | Evet (karar 4) | Tezgâh'ta pencere (karar 4); Erişim Gezgini bağlantıları (K, Companies) | Y; Tezgâh'ta T (Ö) | Şirket | Açıldığı ekran | BT yöneticisi, şirket yöneticisi |
-| Bağlantılarım | Katman 3 | B | Hayır (Ö) | Kişisel bölüm Hesap'tan, şirket bölümü Yönetim'den (K, Companies) | Y · St (K, DS) | Kişi / şirket | Açıldığı ekran | Kullanıcı; BT yöneticisi |
+| Bağlantılarım | Katman 3 | Evet; iki kapı (07 §5) | Hayır | Kişisel bölüm Hesap'tan, şirket bölümü Yönetim Merkezi'nden (K) | Tek yüzey, liste ve ayrıntı | Kişi / şirket | Açıldığı ekran | Kullanıcı; BT yöneticisi |
 | İşlerim | Katman 3 | Evet (Ö) | Hayır; erişim 8 (karar 5) | Home "Bekleyen işlerim", Tezgâh "Bekleyenler", bildirim (K, Companies) | Y; telefonda C (Ö) | Görüntüleme kapsamı (K) | Kaynak kayıttaki karardan sonra İşlerim (Ö) | Herkes |
 | Toplu karar ekranı | Katman 3 | Hayır | Hayır | İşlerim, Home kartı, uygulama kuyruğu (K, Companies) | Y (Ö) | Tek şirket (K) | Açıldığı liste | Onaycı |
 | AI Asistan | Katman 3 | Hayır | Hayır; erişim 3 (karar 1) | Her ekran | İpucu, panel, geniş çalışma alanı (K, DS 06; karar 1) | Ekranın kaydı ve yetkisi (K) | Açıldığı ekran; "Meridian'da devam et" (karar 1) | Herkes |
@@ -125,13 +125,13 @@ Kendi uygulama giriş kapısı olmayan bileşenler (Kişi ve Kuruluş, ortak dos
 | LMS | Ürün | Evet | Evet | İşlerim'den zorunlu eğitim (K) | Koordinatör Y; öğrenen C (K, DS (v)) | Kurum | — | Koordinatör; öğrenen; dış öğrenen (akademi, ortak çubuk yok) |
 | CMS | Ürün | Evet (karar 2) | Evet | — | Y · St (K, DS) | Site, şirket (K) | — | Editör; tasarımcı. Yayımlanan site ortak çubuk taşımaz |
 | Destek Masası | Ürün | Evet | Evet | Kayıttan "Talepler" (Ö) | Y · St (K, DS) | Ortak kutu çok şirket, yanıt tek şirket (K) | — | Temsilci; ekip yöneticisi |
-| Orbit | Ürün | Evet (karar 2) | Evet | ERP ürün kartından "Yayın Matrisi" (K, Companies) | T ya da Y · Yğ (K, DS (v)) | Şirket, nokta | Açıldığı kayıt (Ö) | Kanal sorumlusu |
-| POS | Ürün | Evet (karar 2) | Evet (müdür) | — | Kasa Y · Dk, sadeleşmiş çubuk (K, DS 02); müdür yüzü B | Mağaza, kasa, vardiya (K) | — | Kasiyer (kasa ortamı); mağaza müdürü |
+| Orbit | Ürün | Evet (karar 2) | Evet | ERP ürün kartından "Yayın Matrisi" (K) | Tek yüzey, yoğun (08 §1.3) | Şirket, nokta | Açıldığı kayıt | Kanal sorumlusu |
+| POS | Ürün | Evet (karar 2) | Evet (müdür) | — | Kasa kendi düzeni, dokunmatik; müdür tek yüzey, telefonda Cep (08 §3) | Mağaza, kasa, vardiya (K) | — | Kasiyer; mağaza müdürü |
 | B2B | Ürün | Evet | Evet (yönetim) | — | Yönetim Y · St (K) | Şirket, portal | — | Satıcı yönetimi; bayi portalı (dış, ortak çubuk yok) |
 | E-Ticaret | Ürün | Evet | Evet (yönetim) | — | Yönetim Y · St (K) | Şirket, site | — | Yönetim; vitrin (dış, ortak çubuk yok) |
-| Lojistik | Ürün | Evet | Evet | ERP sevkiyatından "Koliler" (Ö) | Ofis T ya da Y · Yğ; saha C · Dk (K, DS) | Şirket, depo | Açıldığı sevkiyat (Ö) | Sevkiyat sorumlusu; şoför (saha) |
+| Lojistik | Ürün | Evet | Evet | ERP sevkiyatından "Koliler" | Ofis tek yüzey, yoğun; şoför Cep, çevrimdışı (08 §6) | Şirket, depo | Açıldığı sevkiyat | Sevkiyat sorumlusu; şoför |
 | Pazarlama ve Sadakat | Ürün | Evet (karar 2) | Evet | — | Y · St (K, DS (v)) | Şirket | — | Pazarlama yöneticisi |
-| Servis Yönetimi | Ürün | Evet | Evet | Destek talebinden "Servis iş emri aç" (K, Companies) | Planlama T ya da Y; atölye Y istasyon; saha C (karar 7) | Şirket | Talep (Ö) | Planlamacı; atölye teknisyeni; saha teknisyeni; yetkili servis (dış) |
+| Servis Yönetimi | Ürün | Evet | Evet | Destek talebinden "Servis iş emri aç" (K) | Planlama tek yüzey; atölye istasyon; saha Cep, çevrimdışı (09 §3) | Şirket | Talep | Planlamacı; atölye ve saha teknisyeni; yetkili servis (dış) |
 | C2C Pazaryeri | Ürün | Evet | Evet (operatör) | — | Operatör Y; moderasyon Y, karşılaştırmalı inceleme (karar 7) | Pazar | — | Operatör; moderatör; alıcı ve satıcı (operatör markalı dış deneyim) |
 | Meridian | Ürün | Evet (karar 1) | Evet | AI Asistan'dan "Meridian'da devam et" (karar 1) | İlk öneri (ChatGPT): masaüstünde Y; solda çalışma alanları ve sayfa ağacı, ortada içerik, sağda isteğe bağlı kaynaklar, ilişkiler ve AI Asistan; telefonda C. Ayrıntı Meridian'ın kendi turunda | Kişisel / kurumsal sayfa (K, Companies) | — | Karar veren yönetici; bilgi çalışanı |
 
@@ -178,9 +178,4 @@ Kartın üst çubuğu açan uygulamanınkidir; "Bu kaydı ERP'de aç" yalnız ER
 
 ## 6. Açık kalanlar
 
-1. Merkez Paneli ve Lisans Merkezi'nin canlı arayüzü (rebirth-license) okunmadı.
-2. AI Identity ve AI Mail'in mevcut kabukları ayrı depolarda; inceleme işi (karar 8).
-3. ~~Tezgâh'ın Hub'daki yeri~~ Kapandı: çalışma ortamı, Hub'da kutucuk yok.
-4. POS müdür yüzünün şablonu.
-5. ~~Küçük işletmede ERP'nin varsayılan kipi ve Arapça~~ Kapandı: ERP her profilde Tezgâh (kurallar T3); Arapça ikinci aşamada, bugün yalnız uyumluluk ilkesi (T4).
-6. "Ö" işaretli hücrelerin hepsi mutabakat bekliyor.
+Bu belgenin açık soruları kapandı: canlı Lisans Merkezi okundu (12 §11.2) · AI Identity ve AI Mail incelendi (11) · POS müdürü tek yüzey, telefonda Cep (08 §3.2) · Tezgâh Hub'da kutucuk değil (P6) · ERP her profilde Tezgâh (T3) · Arapça ikinci aşama (T4). Kalan **B** hücreleri donanım ve telefon uygulaması kararlarını bekler; toplu liste [13 §7](13-capraz-denetim.md)'dedir.

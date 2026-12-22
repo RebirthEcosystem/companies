@@ -1,6 +1,8 @@
-# Ortak gezinme kuralları · Sürüm 1.5 (mutabık)
+# Ortak gezinme kuralları · Sürüm 1.6
 
 21 Aralık 2026 · Proje belgesi. Bu klasör dışında hiçbir depoya aktarılmaz; kalıcı yeri sonra belirlenir (Mustafa, 21 Aralık). Bütün ürünlerin menüleri bu kurallarla yazılır.
+
+**Sürüm 1.6 (22 Aralık, Tur 8 çapraz denetimi):** yeni ürün davranışı yok; belgelerde zaten uygulanan ama yazılmamış ortak düzen kurala bağlandı: **P12–P16**, U4'ün tek yüzeydeki karşılığı, E5'in klavye eşlemesi. Yeni yerler **(1.6)** ile işaretlidir. Dayanak: [13](13-capraz-denetim.md).
 
 **Sürüm 1.5 (22 Aralık, Tur 6 sonucu):** ChatGPT P11'i kabul etti; güvenlik ve sahiplik sınırı açıkça yazıldı. Yeni yer **(1.5)** ile işaretlidir.
 
@@ -120,7 +122,10 @@ Kısayol metin girişi sırasında çalışmaz; kullanıcı kapatabilir ya da de
 - Harfli kısayollar metin girişinde çalışmaz; kullanıcı değiştirebilir; `?` listeyi açar.
 - **(1.1)** `Ctrl Alt` birleşimi kullanılmaz: Windows'ta `AltGr` ile aynıdır. `Alt M` AI Asistan'ındır.
 - **(1.1)** `G` sonrasında `H` (Home), `W` (İşlerim) ve `A` (ürünün başlangıcı) bütün ürünlerde ayrılmıştır.
-- **(1.1)** Bütün tuşlar Tur 8'deki çapraz denetime kadar öneridir.
+- **(1.6)** Tuşlar çapraz denetimden geçti ([13 §3](13-capraz-denetim.md)); gerçek klavye ve tarayıcıda **denenmedi**, kullanıcı testine kadar öneridir.
+- **(1.6)** Harfli kısayol, basılan **harfe** göre eşlenir (Türkçe F klavyede de `K` harfi `K`'dir); harf üretilmiyorsa (macOS'ta Option) tuşun yerine bakılır. `?`, `/` ve `@` her zaman karaktere göre eşlenir: Türkçe Q'da `/` `Shift 7`'dir. `I`, `İ`, `ı`, `i` kısayolda kullanılmaz.
+- **(1.6)** Kısa kod ve arama Türkçe harfi katlar: `ı İ i I` bir, `ş s`, `ç c`, `ğ g`, `ö o`, `ü u` birdir.
+- **(1.6)** macOS'ta `Ctrl` yerine `⌘`, `Alt` yerine `Option` geçerlidir; ekranda o cihazın tuşu yazar.
 
 ## Y · Görünürlük ve yetki
 
@@ -185,7 +190,15 @@ Alan panelindeki ayar satırı (ör. Cari panelinin sonunda "Cari ayarları") ay
 
 **U3 · Bağlam taşınır, çalışma şirketi değişmez.** Bağlamsal geçişte kayıt ve kaydın şirketi taşınır; kullanıcının çalışma şirketi değişmez (Companies Şirket Yapısı). **(1.1)** Kayda uygulanan her işlem, mali olsun olmasın, kaydın şirketinde yapılır ve şirket eylemin yanında yazar.
 
-**U4 · Dönüş açıktır.** Bağlamsal geçişle açılan ekran kapanınca kullanıcı açıldığı kayda döner. Uygulamaya geçişte dönüş Hub'dan yapılır.
+**U4 · Dönüş açıktır.** Bağlamsal geçişle açılan ekran kapanınca kullanıcı açıldığı kayda döner. Uygulamaya geçişte dönüş Hub'dan yapılır. **(1.6)** Dönüşün görünen yeri kipe göredir:
+
+| Kip | Dönüş |
+|---|---|
+| Tezgâh | Kayıt pencere olarak açılır; kapatınca alttaki pencere öne gelir |
+| Tek yüzey | Başlığın önünde kaynağın adıyla dönüş: **‹ T-826 teklifi**. Kullanıcı ürünün menüsünden başka yere giderse kalkar |
+| Cep | Üstteki geri oku; yanında kaynağın adı |
+
+Dönülecek kayda erişim kalkmışsa adı yazmaz; ürünün başlangıcına dönülür (Y).
 
 **U5 · Tezgâh birden çok uygulamanın penceresini barındırabilir.** Pencere, sahibinin adını ve kapsamını taşır; birlikte açık olmaları sahiplik değiştirmez (karar 2).
 
@@ -295,6 +308,18 @@ Hiçbir liste kalmazsa grup çizilmez. Ürün belgelerindeki "Ortak kayıtlar" t
 **P11 · Kendi şablonu olan ürünün şablonu değiştirilmez (1.4; Mustafa'nın yönü, 21–22 Aralık).** AI Mail, AI Contacts ve AI Identity kendi şablonlarıyla geliştiriliyor; henüz bitmediler ama bitmek üzereler. Bu belgeler onlardan yerleşim, menü sırası, renk, kısayol ya da alt çubuk değişikliği **istemez**; yalnız **ekleme** ister. Ekleme var olan bir yere yapılır; ürün aynı işi başka yolla zaten yapıyorsa istek karşılanmış sayılır. Eklemeler ürünün **sıradaki** tasarımına işlenir, yerine geçilecek eski arayüze değil. AI Files'ın bağımsız tasarımı henüz yapılmadığı için ona tasarım notu yazılır. Ortak kurallardan yalnız yetki (Y), ortak kayıt (K1, K4), geçiş (U) ve ekosisteme çıkış yolu zorunludur. **(1.5)** Şablonu korumak, güvenlik ya da veri sahipliği davranışından vazgeçme gerekçesi değildir: önerilen yer uymazsa ürünün tasarımcısı başka yer seçer, karşılanamıyorsa teslim engeli olarak kaydedilir. Ekosistem bağlantıları ise ürünün bağımsız geliştirmesini durdurmaz. Ayrıntı: 11.
 
 **P6 · Tezgâh bir çalışma ortamıdır, uygulama değildir.** Kullanıcı ERP'yi açarak Tezgâh'a girer ve orada CRM fırsatını da açabilir (U5). Hub'da ayrı kutucuk yoktur. **(1.1)** Tek Tezgâh vardır: ray seçili ürünündür, etkin pencereye göre değişmez; başka ürün seçilince pencereler ve iş rafı yerinde kalır (06 §9.1).
+
+**P12 · Sağ tık bir kısayoldur (1.6).** Sağ tıktaki her eylem eylem çubuğunda ya da "Daha fazla"da da vardır; dokunmatikte uzun basış aynı menüyü açar. **Onay, ret, silme, durdurma ve yetki değişikliği sağ tıkta yoktur.** Kesinleştirme, gönderme, yayımlama ve iptal sağ tıkta yer alırsa işi bitirmez, son kontrolü açar.
+
+**P13 · Eylem çubuğunun sırası her üründe aynıdır (1.6).** Birincil eylem · dönüşümler · gönder ve **Çıktı al** · Daha fazla · sağda İlgili. Birincil eylem tektir ve kaydın durumuna göre değişir; adı ne olacağını söyler.
+
+**P14 · Başlangıcın adı üç sözcükten biridir (1.6).** **Bugün**: kişinin günlük işi (CRM, HR, WORK, LMS, Servis, Lojistik, POS müdürü). **Başlangıç**: işletmenin ya da sitenin durumu ve iş hedefleri (ERP, MRP, CMS, Orbit, B2B, E-Ticaret, Pazarlama, C2C). **Genel bakış**: yönetim ve platform ekranı. Doğrudan listesiyle açılanlar (Destek Masası, Meridian) ve bağımsız paneller istisnadır.
+
+**P15 · Ortak ekranda tam ad yazar (1.6).** Ürün kendi menüsünde kısa ad kullanabilir ("Talepler", "Kararlar", "Siparişler"). İşlerim, Bildirimler, arama, Home ve Hub'da aynı kayıt türüyle birlikte yazılır: *Destek talebi · İzin talebi · Satın alma talebi · Edinme talebi*. "İş emri" hiçbir yerde yalın yazılmaz.
+
+**P16 · Telefonda Ara her ürün yüzünde bulunur (1.6).** Alt çubukta yer yoksa üst satırda, avatarın solunda simge olarak durur; AI Asistan'ın telefondaki girişi de oradadır (06 §2). İstisna: şoför, istasyon, kasa ve sınav ekranı.
+
+P12–P16, kendi şablonu olan ürünlerden (P11) **istenmez**; P15'in ortak ekranlardaki tam adı onların kayıtları için de geçerlidir.
 
 ## R · Her ürün için yazılacak yerleşimler
 

@@ -1,6 +1,6 @@
 # Çalışan ve bilgi ailesi gezinmesi · Taslak 2
 
-21 Aralık 2026 · Tur 5; ChatGPT değerlendirmesi işlendi, sonuçlar bölüm 9'da. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.4'e ve [ortak ekranlara](06-ortak-ekranlar.md) dayanır; onlarda yazılan burada yinelenmez.
+21 Aralık 2026 · Tur 5; ChatGPT değerlendirmesi işlendi, sonuçlar bölüm 9'da. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.6'ya ve [ortak ekranlara](06-ortak-ekranlar.md) dayanır; onlarda yazılan burada yinelenmez.
 
 **Kapsam:** [HR](#hr) (İK, yönetici, çalışan) · [WORK](#work) · [LMS](#lms) (koordinatör, eğitici, öğrenen) · [Meridian](#meridian). Bir ürünün ekranını yapan yalnız bölüm 1'i ve o ürünün bölümünü okur.
 
@@ -33,7 +33,7 @@ Bu ailede kullanıcı çoğu zaman iki rolle gelir: İK uzmanı da izin ister, e
 | **Pozisyon · Unvan · Rol** | Organizasyondaki görev yeri · mesleki ya da kurumsal unvan · sistem erişimi ve işlem yetkisi | Üçü ayrı alandır; birbirinin yerine yazılmaz |
 | **Karar** | Meridian'daki gerekçeli iş kararı · İşlerim'deki onay | Meridian'da **Kararlar**; onayda **Onayımda** |
 | **Toplantı** | İnsanların toplantısı (WORK) · ajanlarla tartışma (Meridian) | WORK'te **Toplantılar**; Meridian'da **Değerlendirmeler** |
-| **Süre** | Mesai (HR) · görev eforu (WORK) · iş emri işçiliği (MRP) · kasa oturumu (POS) | Hiçbiri ötekine akmaz (K). HR'da **Devam ve puantaj**, WORK'te **Efor** |
+| **Süre** | Mesai (HR) · görev eforu (WORK) · üretim iş emri işçiliği (MRP) · kasa oturumu (POS) | Hiçbiri ötekine akmaz (K). HR'da **Devam ve puantaj**, WORK'te **Efor** |
 
 ### 1.3 İşlerim ile fark
 
@@ -127,7 +127,7 @@ Hiçbiri Tezgâh değildir. DS 03 WORK'e isteğe bağlı çoklu pencere tanır; 
 
 ### 2.2 Yönetici
 
-`Ekibim | İzin takvimi | Benim`
+`Ekibim | İzin takvimi | Benim` · Ara üst satırda (P16)
 
 **Ekibim:** bugün kim var, bekleyen talepler, eksik giriş. İzin kararı karar kartındadır (06 §5) ve kart HR'da ya da İşlerim'de aynıdır: hak ve bakiye · **o gün kalanlar** · asgari kadro · geri alma koşulu (K). Kart açıkken kadro değişirse düğme kapanır, "Kadro değişti, yeniden bak" yazar (K).
 
@@ -135,7 +135,7 @@ Yönetici ekibinin **Hedefler ve değerlendirmeler**ine yetkisi varsa çalışan
 
 ### 2.3 Çalışan
 
-`Benim | Taleplerim | + | Belgelerim`
+`Benim | Taleplerim | + | Belgelerim` · Ara üst satırda (P16)
 
 | Yer | İçerik |
 |---|---|
@@ -262,7 +262,7 @@ Uygulanamayan seçenek gizlenmez: ülke kuralı tam tekrar istiyorsa "Yalnız de
 
 ### 4.3 Öğrenen
 
-`Eğitimlerim | Keşfet | Belgelerim`
+`Eğitimlerim | Keşfet | Belgelerim` · Ara üst satırda (P16); sınavda kalkar
 
 | Ekran | İçerik |
 |---|---|
@@ -360,7 +360,7 @@ Meridian'da **sayfa ağacı menünün kendisidir** (P7). Üstte dört sabit sat�
 
 ## 6. Kısa kodlar
 
-`cal` Çalışanlar · `izn` İzin takvimi · `pnt` Devam ve puantaj · `brd` Bordro dönemleri · `gor` Görevler · `prj` Projeler · `egt` Eğitimler · `atm` Atamalar · `krr` Kararlar · `syf` Yeni sayfa. Tur 8'de sınanır.
+`cal` Çalışanlar · `izn` İzin takvimi · `pnt` Devam ve puantaj · `brd` Bordro dönemleri · `gor` Görevler · `prj` Projeler · `egt` Eğitimler · `atm` Atamalar · `krr` Kararlar · `syf` Yeni sayfa. Denetim: 13 §3.
 
 ## 7. Dört kullanıcıyla sınama (R1)
 

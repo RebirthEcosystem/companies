@@ -1,6 +1,6 @@
 # Platform ekranları gezinmesi · Taslak 2
 
-22 Aralık 2026 · Tur 7; ChatGPT değerlendirmesi ve Mustafa'nın iki kararı işlendi, sonuçlar bölüm 18'de. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.5'e, [ortak ekranlara](06-ortak-ekranlar.md) ve [yönetim ailesine](07-yonetim.md) dayanır; onlarda yazılan burada yinelenmez.
+22 Aralık 2026 · Tur 7; ChatGPT değerlendirmesi ve Mustafa'nın iki kararı işlendi, sonuçlar bölüm 18'de. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.6'ya, [ortak ekranlara](06-ortak-ekranlar.md) ve [yönetim ailesine](07-yonetim.md) dayanır; onlarda yazılan burada yinelenmez.
 
 **Kapsam:** [Otomasyon](#otomasyon) · [Entegrasyon Merkezi](#entegrasyon) · [Veri Entegrasyon Stüdyosu](#studyo) · [Çıktı Merkezi](#cikti) · [İletişim Merkezi](#iletisim) · [Satış ve Yayın Noktaları](#noktalar) · [Sistem Sağlığı](#saglik) · [Node Admin](#node) · [Merkez Paneli ve Lisans Merkezi](#merkez) · [Login](#login) · [Rebirth Status](#status). Bir ekranı yapan yalnız bölüm 1–2'yi ve o ekranın bölümünü okur.
 
@@ -61,7 +61,7 @@ E-belge sağlayıcısı 14.32'de sustu, 14.55'te döndü (K örnek).
 | # | Çelişki | Bu belgede |
 |---|---|---|
 | Ç16 | Bağlantı yönetimi hem Entegrasyon Merkezi'nin hem Bağlantılarım'ın işi gibi okunuyor | Bölüm 1.1. Kurma ve izin yalnız **Bağlantılarım**'da |
-| Ç17 | Katalog **Çıktı Merkezi**, prototip "Şablon ve çıktı tasarımı"; katalog **Çıktı geçmişi**, prototip "Çıktı kayıtları"; ERP belgesi "Yazdır" (03 §6), katalog **Çıktı Al** | Katalogdaki adlar. ERP'deki "Yazdır" düğmesi **Çıktı al** olur; 03 Tur 8'de düzeltilir |
+| Ç17 | Katalog **Çıktı Merkezi**, prototip "Şablon ve çıktı tasarımı"; katalog **Çıktı geçmişi**, prototip "Çıktı kayıtları"; ERP belgesi "Yazdır" (03 §6), katalog **Çıktı Al** | Katalogdaki adlar. ERP'deki "Yazdır" düğmesi **Çıktı al** olur; 03 düzeltildi |
 | Ç18 | İletişim'in "gönderim", Lojistik'in "gönderi" ve "teslimat" sözcükleri menüde birbirine çok yakın | İletişim'de menü adı **İletiler**. "Teslimat geçmişi" yalnız iletinin içindeki bölümdür |
 | Ç19 | Sürüm kanalları katalogda Merkez Paneli'nde, canlı sistemde Lisans Merkezi'nde. Canlı ekranda KontrolSoft kanalı değiştirebiliyor; katalogda müşteri seçiyor | **Karar (Mustafa, 22 Aralık):** kanalı yetkili müşteri yöneticisi seçer (§11.3). Sürüm işi Merkez Paneli'nindir |
 | Ç20 | Canlı Lisans Merkezi "İşlerim", "Bayi", "ikinci onay" diyor; sözlük **Lisans işleri**, **Rebirth iş ortağı**, **bağımsız onay** | Sözlük. Yalnız metin değişir, menü sırası korunur |
@@ -527,7 +527,7 @@ Erişilebilirlik oranı yalnız **merkezi hizmetlerindir**; müşteri düğümle
 | `Alt N` | Otomasyon'da **Yeni akış**; Çıktı Merkezi'nde **Yeni şablon** |
 | `Ctrl Enter` | Sınama ya da son kontrolü açar; yayımlamaz, göndermez (E5) |
 
-Kısa kodlar: `otm` Akışlar · `ent` Entegrasyon Merkezi · `ice` İçe aktar · `ckt` Çıktı Merkezi (prototipteki `ŞÇ` Türkçe harf taşıdığı için değişir, E5) · `ilt` İletiler · `nok` Satış ve Yayın Noktaları. Node Admin, Merkez Paneli, Login ve Status'ün kısa kodu yoktur. Hepsi Tur 8'de sınanır.
+Kısa kodlar: `otm` Akışlar · `ent` Entegrasyon Merkezi · `ice` İçe aktar · `ckt` Çıktı Merkezi (prototipteki `ŞÇ` Türkçe harf taşıdığı için değişir, E5) · `ilt` İletiler · `nok` Satış ve Yayın Noktaları. Node Admin, Merkez Paneli, Login ve Status'ün kısa kodu yoktur. Denetim: 13 §3.
 
 ## 15. AI Asistan
 

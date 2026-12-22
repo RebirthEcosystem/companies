@@ -1,8 +1,10 @@
-# ERP gezinmesi · Taslak 2
+# ERP gezinmesi · Taslak 2.1
+
+Taslak 2.1: Tur 8 çapraz denetimi (Çıktı al, İçe aktar'ın yeri, sağ tık sınırı, ortak kısayollar, siparişten üretime geçiş).
 
 Taslak 2: ChatGPT'nin 21 Aralık değerlendirmesi işlendi (menü adları, Stok ve Depo eşiği, Bekleyen işlerim, finansal projeler, sağ panel, telefon, profil önerisi, kısayollar, en sık işlemler).
 
-21 Aralık 2026 · Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. Ortak gezinme kuralları Sürüm 1'e (`01-ortak-gezinme-kurallari.md`) dayanır; kural kodları (T0, G1, İ2, K1…) oradandır.
+21 Aralık 2026 · Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. Ortak gezinme kuralları Sürüm 1.6'ya (`01-ortak-gezinme-kurallari.md`) dayanır; kural kodları (T0, G1, İ2, K1…) oradandır.
 
 **Kaynaklar:** Companies `erp.md` (bölüm numaralarıyla, ör. ERP 14); menü v5 (Design Lab `docs/Rebirth_V2_Menu_Mimarisi_v5.md`, bölüm numaralarıyla, ör. v5 §5). **Ö** işaretli öğeler bu çalışmanın önerisidir.
 
@@ -200,7 +202,8 @@ Ray düğmesinin üzerine gelince ya da tıklayınca **alan paneli** açılır (
 | Ray | Alan paneli | Bölüm 4 (açılır panel, menü değil) |
 | Pencere başlığı | Pencere menüsü | Yan yana diz · Ayrı ekrana taşı (yoğun) · Pencereyi düzene kaydet · Kapat. Tek pencere ağırlıklı sade profilde yalnız "Yan yana aç" ve "Kapat" (Ö) |
 | Liste araç çubuğu | Görünüm | Hazır ve kayıtlı görünümler · Görünümü kaydet · Favoriye sabitle (G4) |
-| Liste araç çubuğu | Toplu eylem (seçim varsa) | Türe göre: Faturala · Onaya gönder · Yazdır · Dışa aktar. Toplu karar ekranına götürenler ayrıca işaretli |
+| Liste araç çubuğu | Toplu eylem (seçim varsa) | Türe göre: Faturala · Onaya gönder · **Çıktı al** (12 §6.1) · Dışa aktar. Toplu karar ekranına götürenler ayrıca işaretli |
+| Liste araç çubuğu | **İçe aktar** (içe aktarılabilen listelerde: ürünler, cariler, açılış bakiyesi…) | Veri Entegrasyon Stüdyosu'nu hedefi seçili açar; bitince bu listeye döner (12 §5) |
 | Kayıt eylem çubuğu | Daha fazla | Bölüm 8'deki ikincil eylemler |
 | Kayıt eylem çubuğu | Yeni (bağlamlı) | Kayıttan doğan belgeler: cari kartta "Satış faturası", "Tahsilat", "Teklif" (cari dolu gelir; v5 §7) |
 
@@ -208,7 +211,7 @@ Ray düğmesinin üzerine gelince ya da tıklayınca **alan paneli** açılır (
 
 | Nerede | Satırlar | Neden |
 |---|---|---|
-| Listede satır | Aç · Yeni pencerede aç (standart, yoğun) · Yan panelde önizle · Numarayı kopyala · Favoriye ekle · Satırın eylemleri (türe göre, eylem çubuğuyla aynı) · Göreve dönüştür (WORK, edinildiyse) · AI Asistan'a sor | Liste yoğun kullanıcının ana yüzeyi; klavye ve fareyle aynı eylemler (Ö) |
+| Listede satır | Aç · Yeni pencerede aç (standart, yoğun) · Yan panelde önizle · Numarayı kopyala · Favoriye ekle · Satırın eylemleri (türe göre; onay, ret ve silme yok, kesinleştirme ve gönderme son kontrolü açar: P12) · Göreve dönüştür (WORK, edinildiyse) · AI Asistan'a sor | Liste yoğun kullanıcının ana yüzeyi; klavye ve fareyle aynı eylemler (Ö) |
 | Belgede kalem satırı | Ürün kartını aç · Stok durumunu gör · Satırı kopyala · Satırı sil | ERP 02: teklif satırındayken ürün ve stoğa bakmak |
 | Panel satırı | Panele sabitle / kaldır · Favori · Kişisel kısa kod ver | v5 §4, §8 |
 | Ray düğmesi | Raydan gizle · Sırayı değiştir | v5 §4; gizlenen alan aramada kalır |
@@ -222,9 +225,9 @@ Eylem çubuğunun sırası her kayıtta aynıdır (Ö): **birincil eylem** · **
 
 | Kayıt | Birincil | Dönüşümler | Gönder ve çıktı | Daha fazla |
 |---|---|---|---|---|
-| Teklif | Kaydet · Onaya gönder | Siparişe çevir · Yeni sürüm | Gönder (İletişim Merkezi) · Yazdır | Kopyala · İptal · Geçmiş |
+| Teklif | Kaydet · Onaya gönder | Siparişe çevir · Yeni sürüm | Gönder (İletişim Merkezi) · **Çıktı al** | Kopyala · İptal · Geçmiş |
 | Satış siparişi | Kesinleştir | Sevk et · Faturala | Sipariş teyidi gönder | Rezervasyonları gör · Kısmi kapat · İptal |
-| Satış faturası | Kesinleştir | İade al · Kur farkı faturası (dövizliyse) | e-Belge gönder · Yazdır | Tahsil et · e-Belge geçmişi (sekme) |
+| Satış faturası | Kesinleştir | İade al · Kur farkı faturası (dövizliyse) | e-Belge gönder · **Çıktı al** | Tahsil et · e-Belge geçmişi (sekme) |
 | Alış siparişi | Kesinleştir | Mal kabul · Alış faturası | Tedarikçiye gönder | Fark denetimi (ERP 07) |
 | Cari kart | Düzenle | Satış faturası · Tahsilat · Teklif | Ekstre gönder · Mutabakat gönder | Risk istisnası iste · Kod değiştir · Birleştir |
 | Ürün kartı (ERP başlangıç görünümü, K1) | Düzenle | Fiyat değiştir · Yayına Hazırlık | Etiket bas | Varyant ekle · Arşivle |
@@ -245,6 +248,7 @@ Eylem çubuğunun sırası her kayıtta aynıdır (Ö): **birincil eylem** · **
 | `Ctrl Enter` | Birincil eylem (kesinleştir, gönder); teyit, gerekçe ya da bağımsız onay adımını atlamaz, açar (E5) | Ö |
 | `Esc` | Açılır ya da paneli kapatır; veri kaybettirmez | E1 |
 | `Alt` + `1`…`9` | İş rafındaki n'inci pencere | Ö |
+| `Alt M` · `Alt P` | AI Asistan · Çıktı al | Ortak (06 §12, 12 §14) |
 | `Alt N` | Odaktaki alanda "Yeni …" | Prototip; `Ctrl Alt N` yerine (E5). Sınanacak |
 
 Kısa kodlar komut aramasındadır, kısayol değildir: `yc` Yeni cari · `ck` Cari kartı aç · `cil` Cariler · `sf` Yeni satış faturası · `is` İşlerim · `tum` Keşfet · `ra` Raporlar ve Analiz (v5 §8). Kısayollar metin girişi sırasında çalışmaz (harfli olanlar), kullanıcı değiştirebilir; `?` kısayol listesini açar (Ö).
@@ -261,7 +265,7 @@ Kaydın **İlgili** bölümünde; yalnız kurumun edindiği ve kullanıcının e
 | Ürün kartı | Web sitesindeki sayfa | CMS | Sitede nasıl göründüğü |
 | Ürün kartı | Yayın Matrisi | Orbit | Hangi noktada yayında |
 | Ürün kartı | Reçete | MRP | Üretim bilgisi (sahibi MRP; K2) |
-| Satış siparişi | Üretim durumu | MRP | Siparişin üretim aşaması |
+| Satış siparişi | Üretim durumu | MRP | Siparişin üretim aşaması. Henüz üretim iş emri yoksa "Planlanmadı" yazar ve MRP'yi bu siparişle açar; iş emrini planlamacı açar, ERP'de "üretime gönder" düğmesi yoktur |
 | Sevkiyat | Koliler | Lojistik | Koli nerede |
 | Teklif | Fırsat | CRM | Teklifin bağlı olduğu fırsat |
 | Herhangi bir kayıt | Görev · Proje | WORK | Kayıttan ekip işi |

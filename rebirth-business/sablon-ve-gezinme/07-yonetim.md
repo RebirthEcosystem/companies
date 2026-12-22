@@ -1,10 +1,12 @@
-# Yönetim ailesi gezinmesi · Taslak 2
+# Yönetim ailesi gezinmesi · Taslak 2.1
+
+Taslak 2.1: Tur 8 çapraz denetimi (hazır rolün kapsamı, Store'un telefon adı, göndermeler).
 
 Taslak 2: ChatGPT'nin 21 Aralık değerlendirmesi işlendi (bölüm 12). Fiyatı görme yetkisi (§4.1) ve düğümler arası tahsis (§6.1) Mustafa tarafından onaylandı (21 Aralık).
 
-21 Aralık 2026 · Tur 2. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.1'e ve [ortak ekranlara](06-ortak-ekranlar.md) dayanır; onlarda yazılan burada yinelenmez.
+21 Aralık 2026 · Tur 2. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.6'ya ve [ortak ekranlara](06-ortak-ekranlar.md) dayanır; onlarda yazılan burada yinelenmez.
 
-**Kapsam:** Yönetim Merkezi · Store · Bağlantılarım · Lisans Merkezi (yalnız müşteri yetkilisi görünümü; KontrolSoft ve iş ortağı görünümü Tur 7'de Merkez Paneli ile).
+**Kapsam:** Yönetim Merkezi · Store · Bağlantılarım · Lisans Merkezi (yalnız müşteri yetkilisi görünümü; KontrolSoft ve iş ortağı görünümü 12 §11'de).
 
 **Kaynaklar:** Companies `yonetim.md`, `store.md`, `baglantilarim.md`, `lisans-sistemi.md`, `lisans-denetimi.md`, `merkez-paneli.md`, `uygulama-yasam-dongusu.md`, `sozluk.md`; Design Lab 1.2 DS 03 ve prototipin yönetim matrisi (**PR**). **K** kaynakta yazılı · **Ö** öneri · **B** belirsiz. Kaynağı yazılmamış satır **Ö**'dür.
 
@@ -188,7 +190,7 @@ On bölüm üç grupta durur; grup adları tıklanmaz.
 
 **Kurulu ama atanmamış uygulama Hub'da görünmez.** Satın alan kişi bunu "olmadı" sanmasın diye Edinildi ekranı atama adımını açıkça söyler.
 
-**Telefon:** `Keşfet | Kurum | Talepler | Ara`. Satın alma ve onay yapılabilir; paket karşılaştırma tek sütuna iner. `+` yoktur. **Sağ tık menüsü yoktur:** sık yinelenen kayıt işi değildir.
+**Telefon:** `Keşfet | Edindiklerimiz | Talepler | Ara`. Satın alma ve onay yapılabilir; paket karşılaştırma tek sütuna iner. `+` yoktur. **Sağ tık menüsü yoktur:** sık yinelenen kayıt işi değildir.
 
 ---
 
@@ -217,7 +219,7 @@ On bölüm üç grupta durur; grup adları tıklanmaz.
 
 **Kuran kişi ile sahip ayrıdır.** Şirket bağlantısı, onu kuran çalışan ayrılınca kaldırılmaz. Dış sağlayıcıdaki izin o kişinin hesabına dayanıyorsa kartta "Ece Kaya'nın hesabına bağlı" yazar ve ayrılışta **yeniden yetkilendirme** istenir. Ayrılış ekranı kişisel ve şirket bağlantılarını ayrı listeler.
 
-**Sınırlar:** Sağlayıcının teknik durumu ve hata ayrıntısı Entegrasyon Merkezi'ndedir (Tur 7). Parola kasası AI Identity'dir; bağlantıya kendiliğinden aktarılmaz (K).
+**Sınırlar:** Sağlayıcının teknik durumu ve hata ayrıntısı Entegrasyon Merkezi'ndedir (12 §4). Parola kasası AI Identity'dir; bağlantıya kendiliğinden aktarılmaz (K).
 
 ---
 
@@ -277,7 +279,7 @@ Kişi dört ekrandan hangisine gideceğini bilmek zorunda değildir: her adımı
 | `Alt N` | Yönetim'de **Kişi davet et**; Bağlantılarım'da **Bağlantı ekle** |
 | `Ctrl Enter` | Provayı ya da son kontrolü açar; atlamaz |
 
-Store ve Lisans Merkezi'nin kendine özgü kısayolu yoktur. Kısa kodlar: `ym` Yönetim Merkezi · `eg` Erişim Gezgini · `st` Store · `bg` Bağlantılarım. Hepsi Tur 8'de sınanır.
+Store ve Lisans Merkezi'nin kendine özgü kısayolu yoktur. Kısa kodlar: `ym` Yönetim Merkezi · `eg` Erişim Gezgini · `bg` Bağlantılarım. Denetim: 13 §3.
 
 ## 9. AI Asistan
 
@@ -295,7 +297,7 @@ Kâğıt üzerinde yürütüldü.
 
 | Kullanıcı | Senaryo | Sonuç |
 |---|---|---|
-| İlk kez kullanan işletme sahibi | İlk çalışanını davet etmek | Hazır rol ve bütün şirket kapsamıyla üç adım. **Risk:** boş hak yoksa Store'a geçer; dönüş çalışmazsa yarıda kalır (bölüm 7) |
+| İlk kez kullanan işletme sahibi | İlk çalışanını davet etmek | Hazır rol ve görünen kapsamla üç adım; birden çok şubesi varsa kapsam sorulur (§3.1). **Risk:** boş hak yoksa Store'a geçer; dönüş çalışmazsa yarıda kalır (bölüm 7) |
 | Deneyimli yönetici | Haftada 20 erişim sorusu | Uyarıdan Erişim Gezgini'ne kişi ve işlem seçili gelir; yeniden arama yok |
 | Kurumsal yönetici | Ayrılan çalışanın erişimini kapatıp işini devretmek | Acil durdurma ile planlı devir ayrı; bütün uygulamalar tek ayrılış ekranında |
 | Yapay zekâya iş devreden | "Muhasebeyi Finans altına taşı, ne değişir?" | Prova gelir; uygulama insanda |
