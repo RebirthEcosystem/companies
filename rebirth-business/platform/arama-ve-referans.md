@@ -16,7 +16,7 @@ Arama yalnızca [görüntüleme kapsamınızdaki](sirket-yapisi-ve-calisma-bagla
 
 ## İlişkiler Gezgini
 
-Faturadaki **İlişkili kayıtlar** bölümünden hangi siparişin faturaya dönüştüğünü, teslim belgesinin nerede olduğunu ve hangi destek talebinin faturaya atıf yaptığını izleyin. Kalıcı referans kaynağına gider. [AI Drive](../urunler/ai-drive.md) dosyasını veya faturayı başka bir uygulamaya kopyalamanız gerekmez.
+Faturadaki **İlişkili kayıtlar** bölümünden hangi siparişin faturaya dönüştüğünü, teslim belgesinin nerede olduğunu ve hangi destek talebinin faturaya atıf yaptığını izleyin. Kalıcı referans kaynağına gider. [AI Files](../urunler/ai-files.md) dosyasını veya faturayı başka bir uygulamaya kopyalamanız gerekmez.
 
 <img src="gorseller/arama-iliski.svg" width="760" alt="Fatura F-184’e bağlı sipariş, teslim belgesi, tahsilat ve destek talebi. Her bağlantı kendi kaynağında açılıyor.">
 
@@ -24,7 +24,7 @@ Açık bir kayıttaki bağlantının hedefini görmeye yetkiniz yoksa yalnızca 
 
 Arama önizlemesindeki [AI yorumları](rebirth-ai.md#bir-yanıtı-kimler-görebilir) da kaynakların güncel erişim sınırını taşır. Bir raporu bulmanız bütün bölümlerini açmaz.
 
-[AI Drive](../urunler/ai-drive.md#yardım) izinli bir çizimdeki ölçüyü bulduğunda aramadan ilgili sayfayı açabilirsiniz. Bir faturaya bağlı eki yalnızca o kayıt üzerinden görme izniniz varsa sonuç o sürümle sınırlıdır. Aynı dosyanın diğer sürümleri, kitaplıktaki komşu dosyalar veya başka şirketlerdeki kopyalar bu yolla açılmaz.
+[AI Files](../urunler/ai-files.md#yardım) izinli bir çizimdeki ölçüyü bulduğunda aramadan ilgili sayfayı açabilirsiniz. Bir faturaya bağlı eki yalnızca o kayıt üzerinden görme izniniz varsa sonuç o sürümle sınırlıdır. Aynı dosyanın diğer sürümleri, kitaplıktaki komşu dosyalar veya başka şirketlerdeki kopyalar bu yolla açılmaz.
 
 ## Geçmiş ve bulut kaynakları
 

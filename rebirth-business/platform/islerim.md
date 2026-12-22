@@ -29,7 +29,7 @@ Satın alma ekibinden fiyat araştırması istediniz. İşi kimin üstlendiğini
 
 Kritik bir uyarı ancak sizden işlem isteniyorsa görevle ilişkilendirilir. Haberi okumak görevi tamamlamaz. Açık bıraktığınız satış taslağını ise Tezgâh’ın **Açık ve yarım işler** bölümünde bulursunuz.
 
-[Dosya Talep Odası’na](../urunler/ai-drive.md#dosya-talep-odası) gelen çizimin güvenlik taraması tamamlandığında size atanan incelemeyi buradan açarsınız. Yükleme bildirimi okunsa bile belge kabul edilmiş sayılmaz. Aynı belge için Drive ve İşlerim tek inceleme kaydını gösterir.
+[Dosya Talep Odası’na](../urunler/ai-files.md#dosya-talep-odası) gelen çizimin güvenlik taraması tamamlandığında size atanan incelemeyi buradan açarsınız. Yükleme bildirimi okunsa bile belge kabul edilmiş sayılmaz. Aynı belge için AI Files ve İşlerim tek inceleme kaydını gösterir.
 
 ## Görev nerede saklanır?
 

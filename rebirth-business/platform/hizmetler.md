@@ -6,7 +6,7 @@
 
 Mobilya A.Ş. satış ekibi bir otel için İngilizce teklif hazırlıyor. İstenen iskonto satış temsilcisinin sınırını aştığı için ERP onay istiyor. Satış müdürü [İşlerim](islerim.md) üzerinden teklifi inceliyor. Onay geldiğinde ERP kararı uyguluyor. Temsilci belgeyi önizliyor, alıcıyı doğruluyor ve gönderimi başlatıyor.
 
-<img src="gorseller/hizmetler-haritasi.svg" width="760" alt="ERP iskonto kararını uygular. Otomasyon hizmeti onayı izler ve Bildirim Merkezi müdüre haber verir. Çıktı Merkezi ve Yerelleştirme teklifi hazırlar. Drive dosyayı saklar, İletişim Merkezi yetkili gönderimi yapar. Denetim bu adımları ilişkilendirir.">
+<img src="gorseller/hizmetler-haritasi.svg" width="760" alt="ERP iskonto kararını uygular. Otomasyon hizmeti onayı izler ve Bildirim Merkezi müdüre haber verir. Çıktı Merkezi ve Yerelleştirme teklifi hazırlar. Ortak dosya hizmeti dosyayı saklar, İletişim Merkezi yetkili gönderimi yapar. Denetim bu adımları ilişkilendirir.">
 
 Ortak hizmetler [çekirdeğin](cekirdek.md) doğruladığı yetkileri uygular. İskonto sınırını ERP belirler. Destek Masası aynı onay altyapısını kendi kurallarıyla kullanabilir. Tekil Destek Masası paketi gereken Ticari Çekirdek yeteneklerini ve kendi hizmet faturasını içerir.
 
@@ -44,11 +44,11 @@ Müdüre giden onay bildirimi ile müşteriye gönderilen teklif iki ayrı ileti
 
 **[Çıktı Merkezi](../urunler/cikti.md)** — Tüm uygulamalarda belge, rapor ve etiket tasarımını, önizlemeyi, baskıyı ve PDF üretimini bir araya getirir.
 
-**[Rebirth Drive Hizmeti](drive-hizmeti.md)** — Ayrıca ürün lisansı gerektirmeyen ortak dosya hizmeti. Uygulamalar dosyayı kopyalamadan kayda bağlar. Hizmet dosya kimliğini, sürümleri, erişimi ve kullanım defterini yönetir. Uygulama, kaydın hangi dayanağı istediğini ve ne zaman kesinleşeceğini belirler. Gerekli sürüm korunamıyorsa kesinleşme durur.
+**[Ortak dosya hizmeti](dosya-hizmeti.md)** — Ayrıca ürün lisansı gerektirmeyen ortak dosya hizmeti. Uygulamalar dosyayı kopyalamadan kayda bağlar. Hizmet dosya kimliğini, sürümleri, erişimi ve kullanım defterini yönetir. Uygulama, kaydın hangi dayanağı istediğini ve ne zaman kesinleşeceğini belirler. Gerekli sürüm korunamıyorsa kesinleşme durur.
 
-[Rebirth AI Drive](../urunler/ai-drive.md) kişisel ve kurumsal kitaplıkları açtığınız Rebirth uygulamasıdır. Dosya Kâhyası, Dosya Soy Ağacı ve Dosya Talep Odası bu uygulamada yer alır. Örneğin Destek Masası’na ek yüklemek için ayrıca AI Drive satın almanız gerekmez.
+[Rebirth AI Files](../urunler/ai-files.md) kişisel ve kurumsal kitaplıkları açtığınız Rebirth uygulamasıdır. Dosya Kâhyası, Dosya Soy Ağacı ve Dosya Talep Odası bu uygulamada yer alır. Örneğin Destek Masası’na ek yüklemek için ayrıca AI Files satın almanız gerekmez.
 
-[Çıktı Merkezi’nde](../urunler/cikti.md) tasarımcı işletmeye özel teslim formunu hazırlar. Operatör ERP kaydından çıktıyı alır. Drive kesinleşmiş dosyayı saklar, İletişim Merkezi alıcısına ulaştırır.
+[Çıktı Merkezi’nde](../urunler/cikti.md) tasarımcı işletmeye özel teslim formunu hazırlar. Operatör ERP kaydından çıktıyı alır. Ortak dosya hizmeti kesinleşmiş dosyayı saklar, İletişim Merkezi alıcısına ulaştırır.
 
 [Görsel tasarımcı](../urunler/gorseller/cikti-tasarim.svg) · [Operatör ekranı](../urunler/gorseller/cikti-operator.svg) · [Çıktı geçmişi](../urunler/gorseller/cikti-gecmis.svg)
 
@@ -61,9 +61,9 @@ Müdüre giden onay bildirimi ile müşteriye gönderilen teklif iki ayrı ileti
 | Kayıtlı elektronik posta kanalı | [İletişim Merkezi](../urunler/iletisim.md) |
 | İmza, kayıtlı posta ve zaman damgası sağlayıcısının bağlantısı | [Entegrasyon Merkezi](../urunler/entegrasyon.md) |
 | Sağlayıcı anahtarları ve sırları | [Gizli Anahtarlar](gizli-anahtarlar.md) |
-| Belge, sürüm ve imzalı belgenin korunması | Drive Hizmeti |
+| Belge, sürüm ve imzalı belgenin korunması | Ortak dosya hizmeti |
 | İmza talebi ve imza sırası | Kaynak uygulama ile [Karar ve Onay](karar-ve-onay.md) |
-| İmza, doğrulama ve zaman damgası | Drive Hizmeti’ndeki ortak belge kesinleştirme yeteneği |
+| İmza, doğrulama ve zaman damgası | Ortak dosya hizmetindeki ortak belge kesinleştirme yeteneği |
 | Kanıt | [Denetim](denetim.md) |
 
 ## Kayıt ve bağlantılar nasıl paylaşılır?

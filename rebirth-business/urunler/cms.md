@@ -4,7 +4,7 @@
 
 21 Aralık 2026 · [Rebirth Business](../README.md) · [Tasarım paketi](#tasarim) · [Ürün vitrini](#vitrin) · [Formlar](#formlar) · [Yayın](#yayin) · [Site taşıma](#tasima)
 
-Rebirth CMS ile şirketinizin markalarına ait web sitelerini tek yerden yönetirsiniz. Sade başlangıç temasıyla hemen içerik girebilir, markanıza özel tasarımı bir tasarımcıya veya dilediğiniz yapay zekâya hazırlatabilirsiniz. Tasarımı yıllar sonra yenilediğinizde ürünlerinizi, yazılarınızı ve çevirilerinizi yeniden girmeniz gerekmez. Ürün sergilemeyen bir site de Rebirth ortamında çalışır. [Tekil CMS paketi](../platform/lisans-sistemi.md) ile ayrıca ERP edisyonu, Orbit veya AI Drive almadan sitenizi açabilirsiniz.
+Rebirth CMS ile şirketinizin markalarına ait web sitelerini tek yerden yönetirsiniz. Sade başlangıç temasıyla hemen içerik girebilir, markanıza özel tasarımı bir tasarımcıya veya dilediğiniz yapay zekâya hazırlatabilirsiniz. Tasarımı yıllar sonra yenilediğinizde ürünlerinizi, yazılarınızı ve çevirilerinizi yeniden girmeniz gerekmez. Ürün sergilemeyen bir site de Rebirth ortamında çalışır. [Tekil CMS paketi](../platform/lisans-sistemi.md) ile ayrıca ERP edisyonu, Orbit veya AI Files almadan sitenizi açabilirsiniz.
 
 *Örneklerdeki Kuzey Güç markası, ürünler, adresler ve kontrol sonuçları temsilidir.*
 
@@ -90,7 +90,7 @@ Form bazında toplanacak alanları, bilgilendirme metnini, gerekli izinleri, sak
 
 ## Fotoğrafı yenilediğimde canlı site değişir mi?
 
-Fotoğrafın dördüncü sürümünü [Drive Hizmeti’ne](../platform/drive-hizmeti.md) eklediğinizde güncel sürümü izleyen taslak yeni görseli gösterir. Kırpımı, odak noktasını ve alternatif metni kontrol edersiniz. Ziyaretçi, yeni yayın devreye girene kadar üçüncü sürümü görür.
+Fotoğrafın dördüncü sürümünü [ortak dosya hizmetine](../platform/dosya-hizmeti.md) eklediğinizde güncel sürümü izleyen taslak yeni görseli gösterir. Kırpımı, odak noktasını ve alternatif metni kontrol edersiniz. Ziyaretçi, yeni yayın devreye girene kadar üçüncü sürümü görür.
 
 <img src="gorseller/cms-yayin.svg" width="920" alt="Taslak sürüm 4’ü kullanırken canlı sitede sürüm 3 kalır. Zamanlanmış yayın etkinleşince sürüm 4 gösterilir. Önceki paket korunur.">
 
@@ -115,4 +115,4 @@ Yıllar sonra tasarımınızı değiştirdiğinizde yeni şablonları mevcut kay
 
 **Hak sona ererse.** CMS hakkı sona erdiğinde site düzenlenemez ve yeni yayın yapılamaz. Yayındaki sitenin ne kadar açık kalacağı sözleşmede belirlenir. İçerik ve sayfalar okunabilir ve dışa aktarılabilir. Genel kural [Lisans Denetimi](../platform/lisans-denetimi.md)’ndedir.
 
-[Ürün haritası](../README.md) · [Rebirth Orbit](orbit.md) · [Rebirth AI Drive](ai-drive.md) · [Rebirth ERP](erp.md)
+[Ürün haritası](../README.md) · [Rebirth Orbit](orbit.md) · [Rebirth AI Files](ai-files.md) · [Rebirth ERP](erp.md)

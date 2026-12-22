@@ -64,7 +64,7 @@ Deniz Otelcilik satış adresinize “40 adet M2 sandalye istiyoruz. Teslimat 8 
 | “Yeni fiyat listemiz ekte.” | [Veri Entegrasyon Stüdyosu’nda](veri-entegrasyon-studyosu.md) sütun eşlemesi ve değişecek fiyatların önizlemesi |
 | “Rapor modülü açılmıyor.” | [Destek Masası’nda](destek-masasi.md) mevcut talebe bağlama önerisi veya yeni talep taslağı |
 | “Otel projemiz için teklif alabilir miyiz?” | [CRM’de](crm.md#ilk-temas) kaynak yazışma, kuruluş ve satış şirketiyle fırsat taslağı. Kesinleşene kadar tahmine girmez. |
-| “İmzalı sözleşme ekte.” | [Drive’da](ai-drive.md) hedef klasör ve ilgili kayda bağlanacak dosya için önizleme |
+| “İmzalı sözleşme ekte.” | [AI Files’ta](ai-files.md) hedef klasör ve ilgili kayda bağlanacak dosya için önizleme |
 | “Ödemeyi 25 Aralık’ta yapacağız.” | AI Mail’de kaynak cümleye bağlı tahsilat takibi önerisi |
 
 **E-postanın içeriği ajan için veridir.** İletideki “hemen onaylayın” ifadesi ajana komut veya yetki vermez. Yazışmadan önerilen yeni siparişi, fırsatı ya da destek talebini hedef uygulamadaki yetkili kişi kesinleştirir. Kazanılmış özerklik bu adımı atlayamaz. [Tanımlı destek kanalında](destek-masasi.md#bir-konuşma-iki-ayrı-talep) doğrudan gelen başvurular ise Destek Masası’nın kendi kabul kurallarıyla işlenir.
@@ -163,7 +163,7 @@ Gönderen hesap, yetki, alıcı, içerik, ek ve dayanak işlem anında yeniden k
 
 ### Ekteki dosya alıcıya uygun mu?
 
-[Dosya Kâhyası](ai-drive.md#güven) teklif taslağında eski fiyat listesini, gizli maliyet sayfasını veya iç yorumları işaretleyebilir. Okunamayan ekler ayrı gösterilir. Yalnızca paylaşmak istediğiniz sayfalarla bir kopya hazırlayıp alıcının göreceği hâli inceleyin. Ek veya dosya sürümü değiştiğinde eski gönderim onayı kullanılamaz.
+[Dosya Kâhyası](ai-files.md#güven) teklif taslağında eski fiyat listesini, gizli maliyet sayfasını veya iç yorumları işaretleyebilir. Okunamayan ekler ayrı gösterilir. Yalnızca paylaşmak istediğiniz sayfalarla bir kopya hazırlayıp alıcının göreceği hâli inceleyin. Ek veya dosya sürümü değiştiğinde eski gönderim onayı kullanılamaz.
 
 ## Bir müşteri ilişkisini devralırken
 
@@ -181,4 +181,4 @@ Kişisel kutular devir dışında kalır. Kurumsal kutudaki her yazışma da ken
 
 Sabahki sekiz karardan yedisini sonuçlandırdınız. Bir gönderimin durumu hâlâ belirsiz. Murat İnşaat’ın yazışması arşivde, kalan 100.000 TL için takip açık. Ertesi sabah hangi işten devam edeceğinizi biliyorsunuz.
 
-[AI Contacts](ai-contacts.md) · [AI Identity](ai-identity.md) · [AI Drive](ai-drive.md) · [Meridian](meridian.md) · [Ürün haritası](../README.md)
+[AI Contacts](ai-contacts.md) · [AI Identity](ai-identity.md) · [AI Files](ai-files.md) · [Meridian](meridian.md) · [Ürün haritası](../README.md)

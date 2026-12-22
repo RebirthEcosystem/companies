@@ -2,11 +2,11 @@
 
 22 Aralık 2026 · Tur 6. Çalışma belgesi; bu klasör dışında hiçbir depoya ya da tasarıma aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.4'e dayanır.
 
-**Kapsam:** [AI Mail](#mail) · [AI Contacts](#contacts) · [AI Identity](#identity) için **ekleme istekleri**; [AI Drive](#drive) için **tasarım notları**.
+**Kapsam:** [AI Mail](#mail) · [AI Contacts](#contacts) · [AI Identity](#identity) için **ekleme istekleri**; [AI Files](#drive) için **tasarım notları**.
 
-> **Bu belge ötekilerden farklıdır (Mustafa'nın yönü, kural P11).** Bu uygulamaların kendi şablonu var ve bitmek üzereler; **henüz hiçbiri bitmedi**. Baştan şablon değiştirmeleri istenmez, yalnız eklenmesini istediklerimiz yazılır. AI Drive ayrı durumdadır: Tezgâh dışında çalışacak tasarımı henüz yapılmadı, bu yüzden ona not düşülür.
+> **Bu belge ötekilerden farklıdır (Mustafa'nın yönü, kural P11).** Bu uygulamaların kendi şablonu var ve bitmek üzereler; **henüz hiçbiri bitmedi**. Baştan şablon değiştirmeleri istenmez, yalnız eklenmesini istediklerimiz yazılır. AI Files ayrı durumdadır: Tezgâh dışında çalışacak tasarımı henüz yapılmadı, bu yüzden ona not düşülür.
 
-**Taslak 4'te ne değişti?** ChatGPT'nin geçmiş kayıt incelemesi işlendi. AI Mail'in yeni tasarımının kalan ekranları da incelendi ve yetenekler **adına göre değil işlevine göre** karşılaştırıldı (§3.1). Drive Hizmeti ile AI Drive'ın, AI Identity ile komşularının sınırı yazıldı. AI Contacts bölümü ikinci tasarım görülene kadar **geçicidir**.
+**Taslak 4'te ne değişti?** ChatGPT'nin geçmiş kayıt incelemesi işlendi. AI Mail'in yeni tasarımının kalan ekranları da incelendi ve yetenekler **adına göre değil işlevine göre** karşılaştırıldı (§3.1). Ortak dosya hizmeti ile AI Files'ın, AI Identity ile komşularının sınırı yazıldı. AI Contacts bölümü ikinci tasarım görülene kadar **geçicidir**.
 
 **Taslak 3'te ne değişti?** 16–21 Aralık konuşmaları ve karşılaştırma listesi tarandı (§1.4). Orada zaten karara bağlanmış iki konu soru olmaktan çıktı, ödeme sözü ve kasa sahipliği gibi eksik istekler eklendi.
 
@@ -23,9 +23,9 @@
 | **AI Mail** | Çalışan sürüm (logosunda **Mail Command** yazıyor) eski tasarımda. [Yeni tasarım](https://claude.ai/artifact/CUdhSTFad4z27LEpRuUT5e) 25 ekran; henüz çalışan sürüme geçirilmedi | **Yalnız yeni tasarıma.** Eski arayüze ekleme yapılmaz; aynı iş iki kez çıkmasın |
 | **AI Contacts** | İki tasarım var: [Tur 3 prototipi](https://claude.ai/artifact/NwbdhirBR5SYJ21st738ti) ve ondan sonra ChatGPT'nin hazırladığı V1 nihai UI/UX çalışması ile tasarım kılavuzu. İkincisini **henüz görmedim** | Hangisinin esas olduğu karşılaştırmadan sonra yazılır. V1 kapsamı dışındakiler "Sonra" |
 | **AI Identity** | Depoda laboratuvar sürümü 0.34.0. Ayrıca 17 Aralık'ta ortak tasarım sistemine geçiş başladı: kasa ekranının UI-02.2 pilotu hazırlandı, sırada öteki ekranlar (UI-03) vardı. Pilot depoda yok, ekranlarını görmedim | Geçiş yapılan yeni ekranlara; 0.34.0 kabuğuna değil |
-| **AI Drive** | Tezgâh içinde çalışan arayüz var; Companies'teki tarife uyan bağımsız uygulama tasarlanmadı | Yapılacak tasarıma (bölüm 6) |
+| **AI Files** | Tezgâh içinde çalışan arayüz var; Companies'teki tarife uyan bağımsız uygulama tasarlanmadı | Yapılacak tasarıma (bölüm 6) |
 
-İncelenen: AI Mail'in 25 ekranından 24'ü; 19'u okundu, 5'inde (Senkron, Güvenlik merkezi, Hesap bağla, Spam radarı, Pilot kontrolü) eksik görünen yetenekler arandı. Arapça gelen kutusu açılmadı. AI Contacts'ta kaynağın kart, yeni kişi, düzen ve yönetim bölümleri. AI Identity'de ekranlar çalıştırılarak. AI Drive'da Tezgâh ekranı ve prototip kodu.
+İncelenen: AI Mail'in 25 ekranından 24'ü; 19'u okundu, 5'inde (Senkron, Güvenlik merkezi, Hesap bağla, Spam radarı, Pilot kontrolü) eksik görünen yetenekler arandı. Arapça gelen kutusu açılmadı. AI Contacts'ta kaynağın kart, yeni kişi, düzen ve yönetim bölümleri. AI Identity'de ekranlar çalıştırılarak. AI Files'ta Tezgâh ekranı ve prototip kodu.
 
 ### 1.2 Dört kural
 
@@ -46,8 +46,8 @@ Bunlar yeniden tartışılmaz; istekler bunlara dayanır.
 
 | Ürün | Karar | Nerede kayıtlı |
 |---|---|---|
-| Dördü | Üç ayrı kavram karıştırılmaz: **kendi arayüzü** (dördünde var), **kişisel kullanım** (dördünde var), **ekosistem dışında bağımsız ürün** (AI Identity, AI Mail, AI Contacts). AI Drive kişisel de kullanılır ama ekosistemin dosya uygulamasıdır | ChatGPT kaydı, 21 Aralık |
-| Dördü | Kurumsal kurulum olmadan, yalnız Rebirth Hesabı ile kullanılır. AI Drive'ın katılmasını Mustafa 21 Aralık'ta onayladı; kişisel alanı kotalıdır, ekip kitaplıkları kurumsal ortam ister | Denetim C25 |
+| Dördü | Üç ayrı kavram karıştırılmaz: **kendi arayüzü** (dördünde var), **kişisel kullanım** (dördünde var), **ekosistem dışında bağımsız ürün** (AI Identity, AI Mail, AI Contacts). AI Files kişisel de kullanılır ama ekosistemin dosya uygulamasıdır | ChatGPT kaydı, 21 Aralık |
+| Dördü | Kurumsal kurulum olmadan, yalnız Rebirth Hesabı ile kullanılır. AI Files'ın katılmasını Mustafa 21 Aralık'ta onayladı; kişisel alanı kotalıdır, ekip kitaplıkları kurumsal ortam ister | Denetim C25 |
 | AI Mail | E-postadan doğan kayıt **her zaman taslaktır**; kazanılmış özerklik bunu atlayamaz. İletideki metin ajana komut değildir. Banka bilgisi e-postadan işlenmez | `ai-mail.md` |
 | AI Mail, AI Contacts | **Kurumsal ödeme sözünün tek kaydı ERP cari kartındadır.** Bu uygulamalar sözü yalnız **aday** olarak önerir. Kişisel takip ayrı kayıttır (Söz Defteri) | Denetim C40, `sozluk.md` |
 | AI Mail | Çalışan ürün bugün tek sahiplidir; ortak kutu ve devir Yönetim Merkezi ile sonra gelir. "Gönderdikten sonra geri al" vaat edilmez, altyapısı yok | Karşılaştırma listesi 45 |
@@ -58,8 +58,8 @@ Bunlar yeniden tartışılmaz; istekler bunlara dayanır.
 | AI Identity | Rebirth Hesabı ile açılır; **oturum kasayı açmaz**, hesap kurtarma kasayı çözmez. Kapalı ağda yerel hesap | Karşılaştırma listesi 16 |
 | AI Identity | Dört kasa: kişisel, aile, proje, kurumsal; sahibi **baştan** bellidir. Kişisel kasa yalnız kişisel hesaba bağlanır | Karşılaştırma listesi 17 |
 | AI Identity | Ajan parola, kod ya da oturum çerezi görmez; oturum AI Identity'de kalır. Prova ve graf kuralla hesaplanır, yapay zekâ açıklar | Karşılaştırma listesi 19, 21 |
-| AI Drive | Amaç genel bir bulut diskine rakip olmak değil, **ekosistemi beslemektir** (Mustafa, 21 Aralık). Asıl farkı kullanım defteridir | Sohbet; `ai-drive.md` |
-| AI Drive | Kişisel dosya şirkete sessizce geçmez: devret, kurumsal kopya ya da taslakta geçici referans | Karşılaştırma listesi 48 |
+| AI Files | Amaç genel bir bulut diskine rakip olmak değil, **ekosistemi beslemektir** (Mustafa, 21 Aralık). Asıl farkı kullanım defteridir | Sohbet; `ai-files.md` |
+| AI Files | Kişisel dosya şirkete sessizce geçmez: devret, kurumsal kopya ya da taslakta geçici referans | Karşılaştırma listesi 48 |
 | Ajan yetkileri | Bütün uygulamalardaki yetkilerin **tek görünümü** Yönetim Merkezi'ndedir; uygulamadaki ekran kendi ayrıntısını gösterir | Denetim C28 |
 
 ---
@@ -96,7 +96,7 @@ Design Lab'in `mail.html` örneği O1'i üst çubukta zaten çiziyor; AI Mail ay
 | M4 | Gönderen hesabın şirketi, gelinen kaydın şirketi değilse **kritik şerit** | Var olan "Bu zincir ATL hesabına geldi" şeridinin aynısı: "Bu teklif Mobilya A.Ş.'nin" | Aynı koruma, dışarıdan gelen ileti için | Gerekli | K kural |
 | M5 | Bağlam kartında **Kişi kartını aç** ve, yetki varsa, **Faturayı aç** | Zincirdeki "Bağlam" kartının Kişi ve Fatura satırları | Bilgi orada, yolu yok | Faydalı | K |
 | M6 | **WORK görevine bağla** | Yanıt takibinde "Takibi kapat"ın yanı | Yalnız bağlanan söz İşlerim'de görünür (K) | Faydalı | K |
-| M7 | Büyük dosyada **Drive bağlantısı olarak ekle** | "48 MB · sınır aşıldı" satırında Kaldır'ın yanı | Tasarımda sınır dosya başına 2 MB; kullanıcının başka yolu kalmıyor | Faydalı | Ö |
+| M7 | Büyük dosyada **AI Files bağlantısı olarak ekle** | "48 MB · sınır aşıldı" satırında Kaldır'ın yanı | Tasarımda sınır dosya başına 2 MB; kullanıcının başka yolu kalmıyor | Faydalı | Ö |
 | M8 | Ekte **gizli sayfa ya da eski liste** uyarısı | Kontrol şeridindeki "2 ek" yazısı | Dosya Kâhyası'nın bulgusu (K) | Faydalı | K |
 | M9 | Kurumsal hesapta **kurumun belirlediği** ayar kilidi | Ayarlar'da var olan kilit simgesi; "Kurumunuz belirledi" | Tasarım "Tek sahip" modelinde: bütün ayarlar sahibin. Şirket kutusunda bazı kararlar şirketindir | Faydalı | K ilke; yer Ö |
 | M10 | **Cari karta söz öner**: ödeme sözü ERP'ye aday gider, yetkili kişi bağlar | Ödeme takvimi satırı ve Yanıt takibi satırı | Kurumsal sözün tek kaydı cari karttadır (§1.4). Bugünkü tasarımda söz yalnız AI Mail'de kalıyor | Gerekli | K |
@@ -205,13 +205,13 @@ Bir ajana işlem onayı vermek kasayı açmaz; kasayı açmak da ajana onay verm
 
 <a id="drive"></a>
 
-## 6. AI Drive · Tasarım notları
+## 6. AI Files · Tasarım notları
 
-Bağımsız AI Drive tasarlanırken kullanılacak notlardır. **Yön:** genel bir bulut diski değil, dosyanın işte nerede ve hangi sürümle kullanıldığını bilen uygulama. Bu yüzden sağ paneldeki kullanım ve sürüm bilgisi süs değil, ürünün kendisidir; daraltılsa da kaybolmaz. Tezgâh'taki **Dosyalar ve medya** penceresi kalır; iki yüz aynı dosyaları, aynı adları ve aynı sırayı kullanır.
+Bağımsız AI Files tasarlanırken kullanılacak notlardır. **Yön:** genel bir bulut diski değil, dosyanın işte nerede ve hangi sürümle kullanıldığını bilen uygulama. Bu yüzden sağ paneldeki kullanım ve sürüm bilgisi süs değil, ürünün kendisidir; daraltılsa da kaybolmaz. Tezgâh'taki **Dosyalar ve medya** penceresi kalır; iki yüz aynı dosyaları, aynı adları ve aynı sırayı kullanır.
 
 **Kim neyin sahibi? (K)**
 
-| Drive Hizmeti (ortak, ekranı yok) | AI Drive (uygulama) |
+| Ortak dosya hizmeti (ortak, ekranı yok) | AI Files (uygulama) |
 |---|---|
 | Dosya kimliği, sürüm, izin, kullanım kaydı, tarama, saklama ve imha, depolama hedefi | Gezgin, arama, Dosya Kâhyası, karşılaştırma, soy ağacı ve zaman görünümü, paylaşım ve talep odası ekranları |
 | Her uygulamanın "Dosya ekle" ve seçim kipi | Tezgâh dışındaki bütün yüz |
@@ -226,7 +226,7 @@ Bağımsız AI Drive tasarlanırken kullanılacak notlardır. **Yön:** genel bi
 | Beş görünüm, süzgeçler, "Alt klasörler" kutusu | Medya ve belge farklı bakılır |
 | Sağ panelin sırası: önizleme · kimlik · erişim · eylemler · **Sürümler** · **kullanım** · hukuki koruma | "Güvenle değiştirebilir miyim?" sorusunun yanıtı bu sırada |
 | `F2` ad değiştir · `Ctrl X/C/V` · `Alt ↑` · `Delete` · `Shift F10` · sürükle, `Ctrl` ile kopyala | Bilgisayardaki alışkanlık |
-| Seçim kipi: "Bu dosyayı kullan" | Bütün uygulamaların dosya seçicisi; Drive Hizmeti'nin parçasıdır |
+| Seçim kipi: "Bu dosyayı kullan" | Bütün uygulamaların dosya seçicisi; ortak dosya hizmetinin parçasıdır |
 
 ### 6.2 Dışarıda farklı olacaklar
 
@@ -263,7 +263,7 @@ Bağımsız AI Drive tasarlanırken kullanılacak notlardır. **Yön:** genel bi
 
 ### 6.4 Tasarımda korunacak davranışlar
 
-2 Aralık'ta kabul edilen prototipten ve 20–21 Aralık konuşmalarından; hepsi `ai-drive.md`'de de yazılı (K).
+2 Aralık'ta kabul edilen prototipten ve 20–21 Aralık konuşmalarından; hepsi `ai-files.md`'de de yazılı (K).
 
 | Konu | Ekranda |
 |---|---|
@@ -285,7 +285,7 @@ Gezgin (dolu, boş, kişisel) · Dosya ayrıntısı · Seçim kipi · Gelenler v
 
 **Kullanım defteri.** 20 Aralık konuşmasında ve katalogda bu ad kullanıldı; prototipteki "Kullanım haritası" başlığı ona uyar.
 
-**Sınır:** Saklama süresi, imha ve hukuki koruma Drive Hizmeti'nindir; AI Drive gösterir. Hiçbir uygulama dosya eklemek için AI Drive edinmeyi istemez (K).
+**Sınır:** Saklama süresi, imha ve hukuki koruma ortak dosya hizmetinindir; AI Files gösterir. Hiçbir uygulama dosya eklemek için AI Files edinmeyi istemez (K).
 
 ---
 
@@ -310,8 +310,8 @@ O2 ve O3 öteki uygulamalar çalışmaya başlayınca anlam kazanır; tasarımda
 |---|---|---|
 | E-posta yaz | AI Mail yeni ileti (M3) | İletişim Merkezi'nin gönderim penceresi; o da yoksa cihazın e-posta uygulaması |
 | Kişiyi aç | AI Contacts kartı (C1) | Ortak Kişi ve Kuruluş kartı |
-| Dosya ekle | Ortak seçim kipi | Aynısı; Drive Hizmeti'ndedir |
-| AI Drive'da aç | AI Drive, aynı klasör | Tezgâh'ta Dosyalar ve medya; o da yoksa düğme çizilmez |
+| Dosya ekle | Ortak seçim kipi | Aynısı; ortak dosya hizmetindedir |
+| AI Files'ta aç | AI Files, aynı klasör | Tezgâh'ta Dosyalar ve medya; o da yoksa düğme çizilmez |
 | Ajan bu hesabı kullansın | AI Identity izin kartı (I3) | Yalnız resmî API bağlantısı: Bağlantılarım |
 
 ## 9. Dört kullanıcıyla sınama (R1)
@@ -332,11 +332,11 @@ Kâğıt üzerinde yürütüldü.
 3. **§3 M1–M2:** "İşe dönüştür" yanıtlama düğmelerinin yanında AI Mail'in akışını bozar mı?
 4. **§3.1:** İşlev karşılaştırması mühendislik devir belgene uyuyor mu? Özellikle Taahhüt Defteri (M15) ve ajan × hesap × işlem yetkisi (M16).
 5. **§4 ve §5:** AI Contacts'ta V1 tasarımın hangi istekleri zaten karşılıyor? AI Identity'de UI-02.2 kabul edildi mi, UI-03 başladı mı?
-6. **§6:** AI Drive notlarında eksik ekran ya da yanlış yerleştirilmiş yetenek var mı?
+6. **§6:** AI Files notlarında eksik ekran ya da yanlış yerleştirilmiş yetenek var mı?
 7. "Gerekli" saydıklarımdan **ilk sürümü geciktirmeye değmeyen** var mı?
 
 ## 11. Katalog sayfalarına sonra işlenecekler
 
 - `ai-mail.md`: "Posta özeti" ile tasarımdaki "Komuta merkezi" arasında tek ad seçilmeli; Karar Masası'nın onun içindeki yeri yazılmalı (§3.1).
-- `ai-drive.md`: "Gözat düğmesi AI Drive'ı seçim için açar" cümlesi AI Drive gerekiyormuş gibi okunuyor; açılan Drive Hizmeti'nin seçim kipidir.
+- `ai-files.md`: "Gözat düğmesi AI Files'ı seçim için açar" cümlesi AI Files gerekiyormuş gibi okunuyor; açılan ortak dosya hizmetinin seçim kipidir.
 - `ai-identity.md`: ekosistem araması kasadaki adları göstermez (I2 kabul edilirse).

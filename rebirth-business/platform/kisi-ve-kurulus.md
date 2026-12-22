@@ -56,7 +56,7 @@ Her müşterinin veri alanı ayrıdır. Şirket kayıtları kendi sınırlarınd
 
 ## Kişi kendi verisini isterse
 
-Bir kişi verisinin dökümünü, düzeltilmesini veya silinmesini istediğinde talep kaydı Kişi ve Kuruluş Hizmeti’nde açılır. Tek talep, ilgili her şirkette ayrı görev olarak [İşlerim](islerim.md)’e düşer ve Otomasyon hizmetiyle yürür. Görevi yönetimde atanan **veri talebi yetkilisi** üstlenir. Kanıt [Denetim](denetim.md)’de, dosya tarafı Drive Hizmeti’nde, kişisel alan [Rebirth Hesabı](../urunler/hesap.md)’nda tutulur.
+Bir kişi verisinin dökümünü, düzeltilmesini veya silinmesini istediğinde talep kaydı Kişi ve Kuruluş Hizmeti’nde açılır. Tek talep, ilgili her şirkette ayrı görev olarak [İşlerim](islerim.md)’e düşer ve Otomasyon hizmetiyle yürür. Görevi yönetimde atanan **veri talebi yetkilisi** üstlenir. Kanıt [Denetim](denetim.md)’de, dosya tarafı ortak dosya hizmetinde, kişisel alan [Rebirth Hesabı](../urunler/hesap.md)’nda tutulur.
 
 Akış müşteriler arasında arama yapmaz. Kişi Rebirth Hesabı’ndan başvurursa yalnız bağlı üyelikleri, bir şirket üzerinden başvurursa yalnız o şirketi ve açıkça paylaşılmış alanları kapsar. Başvuruda kimlik doğrulanır.
 
@@ -78,7 +78,7 @@ Talep sessizce reddedilmez. Sürenin dolması ret ya da silme sayılmaz. Dışa 
 | Pazar üyesi | [C2C Pazaryeri](../urunler/c2c.md) | Pazarda kalır; ticari muhatap olursa bağlanır |
 | Sadakat üyesi | [Pazarlama ve Sadakat](../urunler/pazarlama-sadakat.md) | Kişi kaydına bağlıdır, izinleri ayrıdır |
 | Akademi davetlisi | [LMS](../urunler/lms.md) | Kuruluşuyla birlikte bağlanır |
-| Dosya Talep Odası bağlantısı | [AI Drive](../urunler/ai-drive.md) | Bağlanmaz; süreli bağlantıdır |
+| Dosya Talep Odası bağlantısı | [AI Files](../urunler/ai-files.md) | Bağlanmaz; süreli bağlantıdır |
 
 ## Tek karttaki bilgiler nereden gelir?
 

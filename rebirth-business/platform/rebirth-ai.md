@@ -25,7 +25,7 @@ ERP’de yapay zekâdan yararlanmak için Meridian satın almanız gerekmez. Mer
 | Rol | Ne yapar? | Örnekler |
 |---|---|---|
 | [AI Asistan](ai-asistan.md) | Etkileşim, açıklama ve yönlendirme. Sorunuzu yanıtlar, kanıta götürür, işlem önizlemesini açar. | Açık faturada “Bu hesap neden açık?” |
-| Kâhyalar | Alan uzmanlığı, analiz ve öneri. | [Dosya Kâhyası](../urunler/ai-drive.md#yardım), [Rehber Kâhyası](../urunler/ai-contacts.md), [Ticaret Kâhyası](../urunler/orbit.md#ticaret-kâhyası), [Geçiş Asistanı](../urunler/veri-entegrasyon-studyosu.md#rebirth-geçiş-asistanı) |
+| Kâhyalar | Alan uzmanlığı, analiz ve öneri. | [Dosya Kâhyası](../urunler/ai-files.md#yardım), [Rehber Kâhyası](../urunler/ai-contacts.md), [Ticaret Kâhyası](../urunler/orbit.md#ticaret-kâhyası), [Geçiş Asistanı](../urunler/veri-entegrasyon-studyosu.md#rebirth-geçiş-asistanı) |
 | Yapay zekâ ajanları | Yetkilendirilmiş hedef ve işlemleri yürütür. | [ERP akşam faturalaması](../urunler/erp.md#ajan), tahsilat ajanı |
 | [Otomasyon](hizmetler.md) | Tanımlı kuralları uygular. | Onay yönlendirme, hatırlatma |
 | [Meridian](../urunler/meridian.md) | Bağlam, değerlendirme, karar ve sonuç takibi. | Karar sayfası, toplantıdan göreve |
@@ -73,7 +73,7 @@ Dış yapay zekâ istemcileri varsayılan olarak salt okunur çalışır. Açık
 
 ## Bulgular ve kapsam
 
-[AI Drive’da](../urunler/ai-drive.md#belge-karşılaştırma) iki sözleşmeyi karşılaştırdınız. Yeni metnin 120 sayfasından 17’si okunamadı. Asistan teslim süresinin yazdığı sayfayı açar. Gecikme cezası için yalnızca okuyabildiği 103 sayfada eşleşme bulamadığını söyler.
+[AI Files’ta](../urunler/ai-files.md#belge-karşılaştırma) iki sözleşmeyi karşılaştırdınız. Yeni metnin 120 sayfasından 17’si okunamadı. Asistan teslim süresinin yazdığı sayfayı açar. Gecikme cezası için yalnızca okuyabildiği 103 sayfada eşleşme bulamadığını söyler.
 
 <img src="gorseller/drive-ortak-bulgu.svg" width="800" alt="Kaynakta doğrulanan ifade, tahmin, çelişki, bulunamayan bilgi, incelenemeyen içerik ve kapsam eksikliği ayrı gösterilir.">
 
@@ -86,7 +86,7 @@ Dış yapay zekâ istemcileri varsayılan olarak salt okunur çalışır. Açık
 | İncelenemedi | Örneğin tarama okunamadığı için değerlendirme yapılamamıştır. |
 | Kapsam eksik | Sonuç mevcut incelemeyle sınırlıdır. Erişim dışındaki kayıtların adı, sayısı veya içeriği açıklanmaz. |
 
-Aynı ayrım bir e-posta beklentisinde, bir kişinin görev değişikliğinde ve bir dosyanın kullanımında da geçerlidir. [Dosya Kâhyası](../urunler/ai-drive.md#yardım) önerilerini onaylanmış eşlemelerden geliştirir. Yeni bir eşleme için ayrıca yetki ve gerekiyorsa insan onayı aranır. Hassas içerik yalnızca izinli ortamda işlenir. Yerel işlem şartıyla uygun model bulunamazsa inceleme bekler.
+Aynı ayrım bir e-posta beklentisinde, bir kişinin görev değişikliğinde ve bir dosyanın kullanımında da geçerlidir. [Dosya Kâhyası](../urunler/ai-files.md#yardım) önerilerini onaylanmış eşlemelerden geliştirir. Yeni bir eşleme için ayrıca yetki ve gerekiyorsa insan onayı aranır. Hassas içerik yalnızca izinli ortamda işlenir. Yerel işlem şartıyla uygun model bulunamazsa inceleme bekler.
 
 ## Bir yanıtı kimler görebilir?
 
@@ -96,7 +96,7 @@ Satış ekibi satış adetlerini görebilir. Kârlılık yorumu hem satışa hem
 
 Yönetici özeti ve sonuç paragrafı varsayılan olarak raporun bütün kaynaklarına dayanır. Gizli bir tutarın çıkarılabildiği toplamlar, oranlar ve yorumlar da korunur. **Yetkili olduğum verilerle yeniden analiz et** ayrı bir sonuç üretir. Kısmi toplamın hangi kayıtları ve dönemi kapsadığı açıkça yazılır. İlk rapor değişmez.
 
-Aynı kurallar arama önizlemelerinde, Home kartlarında, bildirim özetlerinde, Drive önizlemelerinde ve [Meridian](../urunler/meridian.md) sayfalarında uygulanır. Kaynak erişimi olmayan bir okuyucuya sonuç sunmak için ayrıca yetkili yayımlama gerekir.
+Aynı kurallar arama önizlemelerinde, Home kartlarında, bildirim özetlerinde, dosya önizlemelerinde ve [Meridian](../urunler/meridian.md) sayfalarında uygulanır. Kaynak erişimi olmayan bir okuyucuya sonuç sunmak için ayrıca yetkili yayımlama gerekir.
 
 ## Kaynak ve kullanım sınırları
 

@@ -24,7 +24,7 @@ Teknik yönetim yetkisi, faturaları veya müşteri sayılarını görme hakkı 
 
 İş etkisi, ilgili uygulamanın erişiminize açtığı kayıtlardan hesaplanır. [Bildirimden](../urunler/bildirim.md) faturaya geçtiğinizde şirket ve erişim yetkiniz yeniden kontrol edilir. Yapay zekâ, görebildiğiniz bulguları açıklar ve sonraki adımı önerir. Sağlayıcıdan yanıt alınamıyorsa sebep doğrulanana kadar arızanın nerede olduğunu kesinleştirmez.
 
-Rebirth Drive Hizmeti olağandışı bir toplu değişiklik tespit ettiğinde Sistem Sağlığı düğümde yalnızca zaman aralığını ve değişiklik sayısını gösterir. Bu sayı dış sağlık özetine girmez. Bildirim Merkezi yetkili ekibe haber verir. Dosya adları ve ilgili kişiler yalnızca [AI Drive’da](../urunler/ai-drive.md#olağandışı-hareket-ve-kurtarma) inceleme yetkisiyle görülebilir. İzleme politikası çalışanlara görünür. Tekil dosya kurtarma provası Drive’da, düğüm yedeğinden dönüş sistem yönetiminde yürütülür.
+Ortak dosya hizmeti olağandışı bir toplu değişiklik tespit ettiğinde Sistem Sağlığı düğümde yalnızca zaman aralığını ve değişiklik sayısını gösterir. Bu sayı dış sağlık özetine girmez. Bildirim Merkezi yetkili ekibe haber verir. Dosya adları ve ilgili kişiler yalnızca [AI Files’ta](../urunler/ai-files.md#olağandışı-hareket-ve-kurtarma) inceleme yetkisiyle görülebilir. İzleme politikası çalışanlara görünür. Tekil dosya kurtarma provası AI Files’ta, düğüm yedeğinden dönüş sistem yönetiminde yürütülür.
 
 ## Uyarı yolu da kesilirse
 

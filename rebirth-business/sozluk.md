@@ -106,8 +106,8 @@
 
 | Kavram | Tek cümlede | Nerede | Karıştırılan komşusu |
 |---|---|---|---|
-| Drive Hizmeti | Ayrıca ürün lisansı gerektirmeyen ortak dosya hizmeti: kayda bağlama, sürüm, saklama, imha, tarama, belge kesinleştirme. | [Drive Hizmeti](platform/drive-hizmeti.md) | AI Drive |
-| AI Drive | Ekosistemin dosya uygulaması; kâhya, soy ağacı, zaman çizgisi ve Talep Odası onundur. Yalın "Drive" kullanılmaz. | [AI Drive](urunler/ai-drive.md) | Drive Hizmeti |
+| Ortak dosya hizmeti | Ayrıca ürün lisansı gerektirmeyen ortak dosya hizmeti: kayda bağlama, sürüm, saklama, imha, tarama, belge kesinleştirme. | [Ortak dosya hizmeti](platform/dosya-hizmeti.md) | AI Files |
+| AI Files | Ekosistemin dosya uygulaması; kâhya, soy ağacı, zaman çizgisi ve Talep Odası onundur. Yalın "Drive" kullanılmaz. | [AI Files](urunler/ai-files.md) | Ortak dosya hizmeti |
 
 ## Adlar ve ekranlar
 

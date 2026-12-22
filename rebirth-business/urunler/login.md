@@ -26,9 +26,9 @@ Bir uygulamayı doğrudan açtığınızda Login o uygulamada çalışmak için 
 
 ## Uygulama değiştirirken oturumunuzu koruyun
 
-Deniz, Mobilya A.Ş. için teklif hazırlarken [Hub](hub.md) üzerinden [AI Drive](ai-drive.md) uygulamasına geçer ve ürünün ölçülerini kontrol eder. Ardından Kuzey Yazılım’daki bir müşteri talebini incelemek için [Destek Masası](destek-masasi.md) uygulamasını açar. Aynı cihazdaki geçerli oturumuyla her iki şirkette de çalışabilir.
+Deniz, Mobilya A.Ş. için teklif hazırlarken [Hub](hub.md) üzerinden [AI Files](ai-files.md) uygulamasına geçer ve ürünün ölçülerini kontrol eder. Ardından Kuzey Yazılım’daki bir müşteri talebini incelemek için [Destek Masası](destek-masasi.md) uygulamasını açar. Aynı cihazdaki geçerli oturumuyla her iki şirkette de çalışabilir.
 
-<img src="gorseller/login-gecis.svg" width="720" alt="Deniz tek oturumla Mobilya A.Ş.’de ERP ve Drive’a, Kuzey Yazılım’da Destek Masası’na erişiyor.">
+<img src="gorseller/login-gecis.svg" width="720" alt="Deniz tek oturumla Mobilya A.Ş.’de ERP ve AI Files’a, Kuzey Yazılım’da Destek Masası’na erişiyor.">
 
 **Oturum ortaktır. [Her kurumsal işlem tek bir şirket adına yapılır](../platform/sirket-yapisi-ve-calisma-baglami.md).** Ortak kutuda birden fazla şirketin talepleri görünse bile bir talep açıldığında o şirketin yetkileri kontrol edilir. Deniz’in Mobilya A.Ş.’deki satış rolü Kuzey Yazılım’a taşınmaz. Destek talebini açmak Deniz’in çalışma şirketini değiştirmez. Açık teklif [Tezgâh](../platform/tezgah.md) üzerinde Mobilya A.Ş.’ye bağlı kalır.
 

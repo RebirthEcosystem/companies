@@ -74,7 +74,7 @@ Varyantlar: ceviz, yeşil, kum.
 
 | Kayıt | Tanım | Sayfa |
 |---|---|---|
-| T-826 | Deniz Otelcilik için 10 adet M2, liste 100.000 TL. Deniz %8 iskonto talep eder, Ece Kaya onaylar; teklif 92.000 TL olur. | Karar ve Onay, İşlerim, Deneyim, Home, Tezgâh, Login, Yönetim, Hub, AI Drive |
+| T-826 | Deniz Otelcilik için 10 adet M2, liste 100.000 TL. Deniz %8 iskonto talep eder, Ece Kaya onaylar; teklif 92.000 TL olur. | Karar ve Onay, İşlerim, Deneyim, Home, Tezgâh, Login, Yönetim, Hub, AI Files |
 | T-880 | Deniz Otelcilik restoran projesi. Sürüm 2: 300 adet × 7.500 TL = 2.250.000 TL. Sürüm 3: 320 adet × 7.400 TL = 2.368.000 TL. | CRM, WORK |
 | FR-204 | T-880'in bağlı olduğu CRM fırsatı. | CRM, AI Mail, Otomasyon, İletişim |
 | S-508 | FR-204 kazanıldığında oluşan satış siparişi. | CRM |

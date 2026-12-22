@@ -13,7 +13,7 @@
 | İhtiyaç | Nerede karşılanır? |
 |---|---|
 | Bugün hangi karar beni bekliyor? | [Home](../urunler/home.md) üzerinde T-826 teklifinin iskonto onayını görürsünüz. |
-| Ürünün ölçülerine nereden bakarım? | [Hub](../urunler/hub.md) üzerinden Drive’a geçip M2 sandalye belgesini açarsınız. |
+| Ürünün ölçülerine nereden bakarım? | [Hub](../urunler/hub.md) üzerinden AI Files’a geçip M2 sandalye belgesini açarsınız. |
 | Fiyatı ve stoğu nasıl karşılaştırırım? | [Tezgâh](tezgah.md) üzerinde teklifi, stok kartını ve önceki satışları birlikte incelersiniz. |
 | Satış ekibine yeni biri katılırsa? | Boş hak yoksa ticari yetkili [Store](../urunler/store.md) üzerinden ek kullanıcı hakkı alır. |
 | Yeni çalışan hangi işlemleri yapabilir? | Yetkili yönetici [Yönetim Merkezi](../urunler/yonetim.md) üzerinden kullanıcı hakkını atar, rol ve şube kapsamını belirler. |

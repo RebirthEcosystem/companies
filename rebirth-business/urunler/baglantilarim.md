@@ -22,7 +22,7 @@ Kişisel bağlantıda erişim izni size, şirket bağlantısında ilgili şirket
 
 ### Bulut depolama hesabını depolama hedefi seçerken
 
-[Rebirth AI Drive](ai-drive.md#dosyanın-nerede-tutulacağını-siz-seçin) için hesabı ve sahiplik alanını seçersiniz. Sürüm koruması, dış paylaşım, saklama, kurtarma ve imha koşullarını inceleyin. Bağlantıyı kesmeden önce etkilenecek kullanımları kontrol edin. Zorunlu korumayı sağlayamayan bir hedef, kesinleşecek dayanak için kullanılamaz. Kısıtlı ve kapalı ağdaki düğümlerde dış depolama bağlantısı açılmaz.
+[Rebirth AI Files](ai-files.md#dosyanın-nerede-tutulacağını-siz-seçin) için hesabı ve sahiplik alanını seçersiniz. Sürüm koruması, dış paylaşım, saklama, kurtarma ve imha koşullarını inceleyin. Bağlantıyı kesmeden önce etkilenecek kullanımları kontrol edin. Zorunlu korumayı sağlayamayan bir hedef, kesinleşecek dayanak için kullanılamaz. Kısıtlı ve kapalı ağdaki düğümlerde dış depolama bağlantısı açılmaz.
 
 ## Aynı hatla farklı işler
 

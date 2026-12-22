@@ -63,7 +63,7 @@ En geniş hâli; ekran 01 K8'in üç koşuluyla daralır:
 | # | Çelişki | Bu belgede |
 |---|---|---|
 | Ç6 | `servis-yonetimi.md` çoğu yerde yalın "iş emri" diyor; `sozluk.md` ve `mrp.md` niteleyici istiyor | **Servis iş emri**, **Üretim iş emri** |
-| Ç7 | `servis-yonetimi.md` fotoğrafın "AI Drive üzerinden" imha edildiğini yazıyor; `drive-hizmeti.md` imhayı Drive Hizmeti'ne veriyor, AI Drive ayrı ürün | İmha **Drive Hizmeti**'nindir; AI Drive edinmek gerekmez |
+| Ç7 | `servis-yonetimi.md` fotoğrafın "AI Files üzerinden" imha edildiğini yazıyor; `dosya-hizmeti.md` imhayı ortak dosya hizmetine veriyor, AI Files ayrı ürün | İmha **ortak dosya hizmetinindir**; AI Files edinmek gerekmez |
 | Ç8 | `destek-masasi.md` "SLA" ve "hizmet taahhüdü" diyor; `sozluk.md` **Hizmet seviyesi** | **Hizmet seviyesi** |
 | Ç9 | `mrp.md` ve `erp.md` ERP'nin **Tedarik masası**ndan söz ediyor; menü v5'te ve `03-erp.md`'de yoktu | `03-erp.md` Satın Alma › Bekleyenler'e eklendi |
 | Ç10 | `c2c.md` mutabakatın "ERP'de" izlendiğini yazıyor; tekil pakette ERP yok | Operasyonel inceleme C2C'de (08 §1.1); finansal kesinleşme ERP'de ya da harici ERP'de |
@@ -372,7 +372,7 @@ Hepsi **varsayım**.
 
 ## 10. Katalog sayfalarına sonra işlenecekler
 
-- `servis-yonetimi.md`: yalın "iş emri" → "servis iş emri" (Ç6); fotoğraf imhası Drive Hizmeti'nde (Ç7).
+- `servis-yonetimi.md`: yalın "iş emri" → "servis iş emri" (Ç6); fotoğraf imhası ortak dosya hizmetinde (Ç7).
 - `destek-masasi.md`: "SLA", "hizmet taahhüdü" → "hizmet seviyesi" (Ç8).
 - `c2c.md`: mutabakatın operasyonel ve finansal kısmı (Ç10).
 - Genel: "ERP'de açılır" cümleleri kural K8 ile gözden geçirilir.

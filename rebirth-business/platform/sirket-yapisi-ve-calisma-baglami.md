@@ -83,7 +83,7 @@ Bir kaydı görüntülerken veya rutin destek yanıtı verirken şirket farkı t
 1. **Müşteri alanı ve düğüm.** Kurum kendi müşteri alanını ve şirketlerin çalışacağı düğümü seçer.
 2. **İlk yetkililer.** İlk sistem sahibi ve ilk şirket yöneticisi davetle atanır. İkisi aynı kişi olmak zorunda değildir.
 3. **Şirket onayı.** Yeni şirket lisans kapasitesi içindeyse kural kendiliğinden onaylar. Kapasiteyi aşıyorsa ticari onay gerekir; bu sürede geçici kullanım izniyle çalışılır. Kapalı ağda onay canlı bağlantı beklemez, düğüme yüklenen çevrimdışı tahsis belgesiyle yürür.
-4. **Kişisel kayıtlar.** Kişisel AI Contacts, AI Drive ve AI Mail kayıtlarından hangilerinin kuruma aktarılacağını kişi tek tek seçer. Seçilmeyenler kişisel alanında kalır.
+4. **Kişisel kayıtlar.** Kişisel AI Contacts, AI Files ve AI Mail kayıtlarından hangilerinin kuruma aktarılacağını kişi tek tek seçer. Seçilmeyenler kişisel alanında kalır.
 
 ## Gece çalışan iş hangi şirket adına yürür?
 

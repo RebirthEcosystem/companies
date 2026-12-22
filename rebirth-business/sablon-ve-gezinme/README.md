@@ -19,7 +19,7 @@ Ekranı olan her Rebirth ürününün gezinmesini yazılı hâle getiriyoruz: ü
 | 3 | [08 · Ticari aile](08-ticari-aile.md): Orbit · POS · B2B · E-Ticaret · Lojistik · Pazarlama ve Sadakat | Taslak 2; değerlendirme işlendi, kararlar onaylı |
 | 4 | [09 · Operasyon ailesi](09-operasyon.md): Destek Masası · Servis Yönetimi · MRP · C2C | Taslak 2; değerlendirme işlendi, karar onaylı |
 | 5 | [10 · Çalışan ve bilgi ailesi](10-calisan-ve-bilgi.md): HR · WORK · LMS · Meridian | Taslak 2; değerlendirme işlendi, kararlar onaylı |
-| 6 | [11 · AI uygulamaları](11-ai-uygulamalari.md): AI Mail · AI Contacts · AI Drive · AI Identity. **Yalnız ekleme istekleri** (P11); AI Drive için tasarım notları | **Taslak 4; değerlendirme bekleniyor** |
+| 6 | [11 · AI uygulamaları](11-ai-uygulamalari.md): AI Mail · AI Contacts · AI Files · AI Identity. **Yalnız ekleme istekleri** (P11); AI Files için tasarım notları | **Taslak 4; değerlendirme bekleniyor** |
 | 7 | Otomasyon · Entegrasyon Merkezi · Veri Entegrasyon Stüdyosu · Çıktı Merkezi · İletişim Merkezi · Satış ve Yayın Noktaları · Sistem Sağlığı · Node Admin · Merkez Paneli · Login · Rebirth Status | Sırada |
 | 8 | Çapraz denetim ve prototip brief'i | Her şey yazıldıktan sonra |
 
@@ -29,7 +29,7 @@ Sıra Mustafa tarafından onaylandı (21 Aralık).
 
 **ChatGPT**
 
-> **Önce bunu bil (Mustafa'nın yönü, 21–22 Aralık):** AI Mail, AI Contacts ve AI Identity öteki yazılımlardan çok farklı bir şablona sahip. **Hiçbiri bitmedi, bitmek üzereler.** Baştan şablon değiştirmeleri istenmeyecek; yalnız **eklenmesini istediklerimiz** iletilecek. AI Mail'in yeni tasarımı hazır ama çalışan sürüme geçmedi; eklemeler o tasarıma gider ki iş iki kez yapılmasın. AI Drive'ın Tezgâh dışındaki tasarımı henüz yok; ona tasarım notu yazıldı.
+> **Önce bunu bil (Mustafa'nın yönü, 21–22 Aralık):** AI Mail, AI Contacts ve AI Identity öteki yazılımlardan çok farklı bir şablona sahip. **Hiçbiri bitmedi, bitmek üzereler.** Baştan şablon değiştirmeleri istenmeyecek; yalnız **eklenmesini istediklerimiz** iletilecek. AI Mail'in yeni tasarımı hazır ama çalışan sürüme geçmedi; eklemeler o tasarıma gider ki iş iki kez yapılmasın. AI Files'ın Tezgâh dışındaki tasarımı henüz yok; ona tasarım notu yazıldı.
 
 > **Bu okumada (22 Aralık):** Geçmiş kayıt incelemen işlendi. Önce 11 §3.1'e bak (AI Mail işlev karşılaştırması), sonra §1.4, §4 başındaki not, §5 ve §6'nın sahiplik tablolarına. AI Contacts V1 tasarımın Claude'a ulaşmadıysa §4'ün değerlendirmesini beklet.
 
@@ -39,7 +39,7 @@ Sıra Mustafa tarafından onaylandı (21 Aralık).
 
 **Gemini (dış göz, ilk okuma)**
 
-1. Bu sayfa → [01 · Kurallar](01-ortak-gezinme-kurallari.md) → [06 · Ortak ekranlar](06-ortak-ekranlar.md) → [07 · Yönetim ailesi](07-yonetim.md) → [08 · Ticari aile](08-ticari-aile.md) → [09 · Operasyon ailesi](09-operasyon.md) → [10 · Çalışan ve bilgi ailesi](10-calisan-ve-bilgi.md) → [11 · AI uygulamaları](11-ai-uygulamalari.md) (yalnız ekleme; AI Drive için tasarım notu).
+1. Bu sayfa → [01 · Kurallar](01-ortak-gezinme-kurallari.md) → [06 · Ortak ekranlar](06-ortak-ekranlar.md) → [07 · Yönetim ailesi](07-yonetim.md) → [08 · Ticari aile](08-ticari-aile.md) → [09 · Operasyon ailesi](09-operasyon.md) → [10 · Çalışan ve bilgi ailesi](10-calisan-ve-bilgi.md) → [11 · AI uygulamaları](11-ai-uygulamalari.md) (yalnız ekleme; AI Files için tasarım notu).
 2. Aranan: birbirini tutmayan yerler, ilk kez kullananın takılacağı adımlar, gereksiz karmaşıklık. Rebirth ürün işletmez, ürün sağlar; değerlendirme buna göre yapılır.
 
 Yanıtta belge ve bölüm numarası ver ("06 §9.1"). Metnin tamamını yeniden yazma; yalnız itirazını, gerekçesini ve önerini yaz. Klasöre kimin yazacağını Mustafa belirler.
@@ -69,7 +69,7 @@ Son okunan kaynak sürümleri: Companies `c954ae0`, Design Lab `dbb7025`, rebirt
 **Onaylananlar (Mustafa, 21 Aralık):** CRM kapanış sonuçları, iki başarı oranı ve erteleme · ilk açılış ekranı (06 §2.1) · Store'da fiyatı görme ile satın almanın ayrı yetki olması (07 §4.1) · düğümler arasında kontrollü hak tahsisi (07 §6.1) · B2B'de salt okunur "Bayi gözüyle gör" (08 §4) · güvenli çevrimdışı saha (01 P9). İlk onaydan sonraki beşi ChatGPT'nin belirttiği kapsam ve güvenlik koşullarıyla.
 Tur 4: ustanın yayımlanmış plan içinde kontrollü olarak başka işe geçebilmesi (09 §4.3), aynı koşullarla.
 Tur 5: Meridian sayfasının sahibinin bağlama göre belirlenmesi ve kişisel karardan WORK'e açık sahiplik geçişi (10 §5.1–5.2) · çevrimdışı güvenlik sınırı (01 P9), ek koşullarla.
-Tur 6 yönü: AI Mail, AI Contacts ve AI Identity'nin şablonu değiştirilmez, yalnız ekleme istenir; eklemeler AI Mail'in yeni tasarımına gider; bağımsız AI Drive ayrıca tasarlanacak (01 P11).
+Tur 6 yönü: AI Mail, AI Contacts ve AI Identity'nin şablonu değiştirilmez, yalnız ekleme istenir; eklemeler AI Mail'in yeni tasarımına gider; bağımsız AI Files ayrıca tasarlanacak (01 P11).
 
 ## Katalog sayfalarına sonra işlenecekler
 

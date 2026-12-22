@@ -87,7 +87,7 @@ Kaydı oluştururken hangi kasaya ait olduğunu seçin. Parolaların yanında ki
 | Proje | Projeye katılan kişilere belirli kayıtlar için süreli erişim verebilirsiniz. |
 | Kurumsal | Hesaplar ve kayıtlar şirkete aittir. Yetkili çalışanlar görevleri kapsamında erişir. |
 
-Bir proje klasörünü [AI Drive](ai-drive.md) üzerinden paylaşabilir, proje portalına giriş yetkisini AI Identity üzerinden ayrıca verebilirsiniz. Klasörü görmek portala giriş hakkı sağlamaz.
+Bir proje klasörünü [AI Files](ai-files.md) üzerinden paylaşabilir, proje portalına giriş yetkisini AI Identity üzerinden ayrıca verebilirsiniz. Klasörü görmek portala giriş hakkı sağlamaz.
 
 ## Ajanlara işlem yetkisi
 

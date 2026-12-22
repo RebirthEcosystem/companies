@@ -30,7 +30,7 @@ SMS sağlayıcısının API anahtarını [Gizli Anahtarlar](../platform/gizli-an
 
 ### Kayıtlı elektronik posta
 
-Hukuki sonuç doğuran yazışmalar için kayıtlı elektronik posta İletişim Merkezi’nin bir kanalıdır. Sağlayıcısını [Entegrasyon Merkezi](entegrasyon.md)’nden bağlarsınız, erişim bilgileri [Gizli Anahtarlar](../platform/gizli-anahtarlar.md)’da kalır. Gönderilen belgenin imzası, doğrulaması ve zaman damgası [Drive Hizmeti](../platform/drive-hizmeti.md#imza)’ndedir, kanıt [Denetim](../platform/denetim.md)’e yazılır. [Sahiplik tablosu](../platform/hizmetler.md#imza)
+Hukuki sonuç doğuran yazışmalar için kayıtlı elektronik posta İletişim Merkezi’nin bir kanalıdır. Sağlayıcısını [Entegrasyon Merkezi](entegrasyon.md)’nden bağlarsınız, erişim bilgileri [Gizli Anahtarlar](../platform/gizli-anahtarlar.md)’da kalır. Gönderilen belgenin imzası, doğrulaması ve zaman damgası [ortak dosya hizmetindedir](../platform/dosya-hizmeti.md#imza), kanıt [Denetim](../platform/denetim.md)’e yazılır. [Sahiplik tablosu](../platform/hizmetler.md#imza)
 
 ### AI Mail üzerinden kurumsal gönderim
 

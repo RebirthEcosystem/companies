@@ -29,7 +29,7 @@ Mobilya A.Ş. önce müşterilerinden gelen talepleri yönetmek istiyor. Destek 
 | CMS | Tekil paket veya ERP serisinin içinde | Fatura kesmez; teklif hazırlanabilir | Kayıtlar Entegrasyon Merkezi üzerinden ortak modele bağlanır |
 | Orbit, B2B, E-Ticaret, POS, CRM, MRP, Lojistik, Pazarlama ve Sadakat | Ayrı ürün hakkı; gereken çekirdek yetenekleriyle gelir | Tam ERP değildir: ERP edisyonu ya da harici ERP bağlantısı gerekir | Sipariş, irsaliye ve stok, fatura ve e-belge, tahsilat için entegrasyonda esas alınan kaynak sistem belge türü bazında seçilir |
 | WORK, HR, LMS, Meridian, Rebirth Otomasyon | Ayrı ürün hakkı | Ücretli eğitim ve faturalanabilir efor ERP’ye gider | Gerekirse ortak kayıtları entegrasyonla okur |
-| AI Identity, AI Mail, AI Contacts, AI Drive | Kurumsal kurulum olmadan bireysel olarak; kurumsal kullanım ayrıca | — | — |
+| AI Identity, AI Mail, AI Contacts, AI Files | Kurumsal kurulum olmadan bireysel olarak; kurumsal kullanım ayrıca | — | — |
 
 Hakkın kaynağı Lisans Merkezi’dir. [Yönetim Merkezi](../urunler/yonetim.md) düğümdeki tahsisi ve kişiye atamayı, [Store](../urunler/store.md) edinme ve talepleri gösterir.
 

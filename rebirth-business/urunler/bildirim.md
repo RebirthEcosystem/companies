@@ -6,7 +6,7 @@
 
 Rebirth Bildirim Merkezi, sizi ilgilendiren gelişmeleri tek yerde toplar. Bir olayın kimi ilgilendirdiğini, ne kadar acil olduğunu ve size hangi kanaldan ulaşacağını belirler. Uygulamalar arasında dolaşmadan bekleyen onaylarınızı, size atanan işleri, dosya paylaşımlarını ve hesap güvenliği uyarılarını takip edersiniz.
 
-<img src="gorseller/bildirim-kutu.svg" width="720" alt="Merkezi kutuda yeni cihaz uyarısı, ERP satın alma onayı, destek talebi ve Drive paylaşımı">
+<img src="gorseller/bildirim-kutu.svg" width="720" alt="Merkezi kutuda yeni cihaz uyarısı, ERP satın alma onayı, destek talebi ve AI Files paylaşımı">
 
 ## Dört uygulama, tek bakış
 
@@ -40,7 +40,7 @@ Farklı şirketlerin bildirimlerini aynı listede görebilirsiniz. İki şirketi
 
 **SA-2026-00421** numaralı siparişin bildirimini okudunuz. Sipariş hâlâ onay bekliyor. ERP’de 50 sandalyenin hangi depoya geleceğini, miktarı ve diğer koşulları incelersiniz. Siparişin durumu ancak yetkili kişi ilgili işlemi yaptığında değişir.
 
-Aynı şekilde bir [Destek Masası](destek-masasi.md) bildirimini okumak talebi çözmez. Bir [AI Drive](ai-drive.md) paylaşımını açtığınızda ise dosyaya o anki erişim haklarınızla ulaşırsınız.
+Aynı şekilde bir [Destek Masası](destek-masasi.md) bildirimini okumak talebi çözmez. Bir [AI Files](ai-files.md) paylaşımını açtığınızda ise dosyaya o anki erişim haklarınızla ulaşırsınız.
 
 AI tarafından hazırlanan bildirim özetinde [kaynak izinleri](../platform/rebirth-ai.md#bir-yanıtı-kimler-görebilir) alıcıya göre kontrol edilir. Korunan içerik konu satırına veya önizlemeye taşınmaz.
 

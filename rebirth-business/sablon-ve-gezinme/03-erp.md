@@ -186,7 +186,7 @@ Ray düğmesinin üzerine gelince ya da tıklayınca **alan paneli** açılır (
 
 | Panel | Ne zaman | İçerik | Neden burada |
 |---|---|---|---|
-| **Kayıt yan paneli** (Ö) | Listede bir satır seçilince ya da kayıtta "Bağlam" açılınca | Özet, son hareketler, ilgili kayıtlar, İlgili uygulamalar (bölüm 10), dosyalar ("AI Drive'da aç", karar 3) | Pencere açmadan bakmak; sade profilde tek pencere ağırlıklı çalışmayı destekler |
+| **Kayıt yan paneli** (Ö) | Listede bir satır seçilince ya da kayıtta "Bağlam" açılınca | Özet, son hareketler, ilgili kayıtlar, İlgili uygulamalar (bölüm 10), dosyalar ("AI Files'ta aç", karar 3) | Pencere açmadan bakmak; sade profilde tek pencere ağırlıklı çalışmayı destekler |
 | **AI Asistan paneli** | Erişim 3 ya da kayıttan "Sor" | Açık kaydın bağlamıyla soru ve işlem (bölüm 12) | DS 06; karar 1 |
 
 İki panel aynı sağ alanı paylaşır, sekmeyle geçilir; ikisinin de durumu korunur. Teklifi incelerken AI Asistan'a soru sorulduğunda teklifin ayrıntısı kaybolmaz. AI Asistan gerekirse geniş çalışma alanına açılır (kurallar P8).

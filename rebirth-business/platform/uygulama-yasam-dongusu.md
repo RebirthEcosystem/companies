@@ -22,7 +22,7 @@ Mobilya A.Ş. destek ekibini kuruyor. [Destek Masası](../urunler/destek-masasi.
 
 Destek ekibi yeni bir iş düzenine geçiyor. Uygulamayı devre dışı bırakmadan önce açık konuşmaları, bağlı akışları ve belgeleri inceliyorsunuz. İki uygulamanın kullandığı ortak bir posta bağlantısını kaldırmak, diğer ekibin gönderimlerini de etkileyebilir.
 
-<img src="gorseller/yasam-etki.svg" width="800" alt="Destek Masası için örnek etki haritası. Kullanıcılar, açık talepler, otomasyonlar, bağlantılar, Home kartları ve Drive dosyaları ayrı gösterilir.">
+<img src="gorseller/yasam-etki.svg" width="800" alt="Destek Masası için örnek etki haritası. Kullanıcılar, açık talepler, otomasyonlar, bağlantılar, Home kartları ve dosyalar ayrı gösterilir.">
 
 Etki haritasında sayılar da erişim sınırına tabidir. Teknik yönetici olmak ticari kayıtların sayısını veya içeriğini görme hakkı vermez. Gerektiğinde ilgili iş sorumlusu kendi kapsamındaki etkiyi inceler. Bir dosyaya verilen referans, o dosyayı silme yetkisi sağlamaz.
 

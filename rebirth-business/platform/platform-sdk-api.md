@@ -6,7 +6,7 @@
 
 ## Bir destek talebinin yolculuğu
 
-Bir müşteri teslim edilen sandalyenin fotoğrafını gönderiyor. [Destek Masası](../urunler/destek-masasi.md) talebin hangi ekibe gideceğini ve ne zaman yanıtlanacağını yönetir. Fotoğrafı Drive’da saklar, kayda referansını bağlar. Temsilci talebi ortak aramayla bulur. Yeni bir inceleme gerektiğinde sorumlunun İşlerim listesine aynı kaydın bağlantısı gelir.
+Bir müşteri teslim edilen sandalyenin fotoğrafını gönderiyor. [Destek Masası](../urunler/destek-masasi.md) talebin hangi ekibe gideceğini ve ne zaman yanıtlanacağını yönetir. Fotoğrafı ortak dosya hizmetinde saklar, kayda referansını bağlar. Temsilci talebi ortak aramayla bulur. Yeni bir inceleme gerektiğinde sorumlunun İşlerim listesine aynı kaydın bağlantısı gelir.
 
 <img src="gorseller/sdk-talep.svg" width="800" alt="Destek Masası talebi, ortak SDK ve API ile çalışma deneyimine, hizmetlere ve sistem çekirdeğine bağlanır.">
 

@@ -16,7 +16,7 @@ Rebirth LMS ile çalışanlarınıza, bayilerinize ve müşterilerinize eğitim 
 
 ## Ürün değişti. Kimi, hangi konuda yeniden eğitmeliyim?
 
-Mobilya A.Ş. güçlendirilmiş menteşe pimini gösteren çizimi [Drive’a](ai-drive.md) yükledi. İçerik sahibi çizimden onu kullanan derslere, o dersleri tamamlayanlara ve geçerli belgelere kadar değişikliğin etkisini izliyor.
+Mobilya A.Ş. güçlendirilmiş menteşe pimini gösteren çizimi [AI Files’a](ai-files.md) yükledi. İçerik sahibi çizimden onu kullanan derslere, o dersleri tamamlayanlara ve geçerli belgelere kadar değişikliğin etkisini izliyor.
 
 <img src="gorseller/lms-etki.svg" width="800" alt="Yeni pim çiziminden M2 kurulum dersine ve Okan’ın önceki belgesine ulaşılıyor. İçerik sahibi yeniden eğitim gerektiğine karar veriyor.">
 
@@ -56,7 +56,7 @@ Eğitici tabletinden oturumu açar. Rebirth’e hiç giriş yapmamış ustayı d
 
 <img src="gorseller/lms-kanit.svg" width="800" alt="Tamamlama belgesinden içerik sürümüne, eğitim yöntemine, katılım saatlerine, ölçme sonucuna ve imzalı tutanağa dönülebiliyor.">
 
-Uzaktan, yüz yüze ve karma eğitimlerde her tamamlamanın dayanağı saklanır. Bir hata düzeltilirken önceki olay korunur ve düzeltme ona bağlanır. Tamamlama belgesi Çıktı Merkezi’nde üretilip Drive’da saklanır. HR kullanıyorsanız çalışan belgesi özlük dosyasına bağlanır. Diğer durumlarda şirketin Drive kitaplığında kalır.
+Uzaktan, yüz yüze ve karma eğitimlerde her tamamlamanın dayanağı saklanır. Bir hata düzeltilirken önceki olay korunur ve düzeltme ona bağlanır. Tamamlama belgesi Çıktı Merkezi’nde üretilip ortak dosya hizmetinde saklanır. HR kullanıyorsanız çalışan belgesi özlük dosyasına bağlanır. Diğer durumlarda şirketin dosya kitaplığında kalır.
 
 Dışarıdan doğrulama yapan kişi yalnızca ilgili belgenin o kişi ve tarih için geçerlilik veya iptal durumunu görür. Başka eğitimlere ulaşamaz. LMS, yetkili kuruluşların verdiği resmî belgelerin geçerliliğini takip eder. Bu belgeleri kendisi düzenlemez.
 
@@ -156,4 +156,4 @@ Yerel model yoksa asistan görünmez. Eğitimler devam eder.
 - **Lisans sona erdiğinde** yeni atama ve sınav denemesi yapılamaz. Açık taslaklar korunur. Okuma, dışa aktarma ve belge doğrulama sürer.
 - **Uygulamayı kaldırmadan önce** açık atamalar, geçerli belgeler, planlı oturumlar ve bağlı dosyalar gösterilir. Teknik yöneticiye kişisel sınav sonuçları açılmaz.
 
-[Ürün haritası](../README.md) · [HR](hr.md) · [AI Drive](ai-drive.md) · [İşlerim](../platform/islerim.md)
+[Ürün haritası](../README.md) · [HR](hr.md) · [AI Files](ai-files.md) · [İşlerim](../platform/islerim.md)

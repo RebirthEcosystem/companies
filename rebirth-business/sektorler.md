@@ -68,7 +68,7 @@ Doruk Mühendislik bir hastane ek binasının mekanik ve elektrik işlerini üst
 
 **Tedarik ve onay.** Mekanik ekip 18 klima santrali için ST-3104 satın alma talebi açar. Talep şirketin onay eşiğini aştığı için [Karar ve Onay](platform/karar-ve-onay.md)’da proje müdürüne gider; talebi açan kişi kendi talebini onaylayamaz. Tedarikçi fiyatı değiştirirse eski onay yeni sürüme taşınmaz. Onaylanan talepten SA-3104 satın alma siparişi oluşur.
 
-**Dış katılımcılar ve belgeler.** Mimarlık ofisinin çalışanı [dış taraf erişimiyle](urunler/yonetim.md#dis-taraf) yalnız kendisine açılan görevleri ve çizimleri görür. Revize çizim [Drive Hizmeti](platform/drive-hizmeti.md)’nde sürümlenir; göreve bağlı eski sürüm korunur ve WORK görevi “dayanağı değişti” uyarısı verir.
+**Dış katılımcılar ve belgeler.** Mimarlık ofisinin çalışanı [dış taraf erişimiyle](urunler/yonetim.md#dis-taraf) yalnız kendisine açılan görevleri ve çizimleri görür. Revize çizim [ortak dosya hizmetinde](platform/dosya-hizmeti.md) sürümlenir; göreve bağlı eski sürüm korunur ve WORK görevi “dayanağı değişti” uyarısı verir.
 
 **Kararın izi.** Santral markasını değiştirme kararı [Meridian](urunler/meridian.md)’da alınır: maliyet, teslim süresi ve enerji tüketimi seçenekleri uzman ajanlarla karşılaştırılır, karar gerekçesiyle saklanır ve WORK görevine aktarılır. Üç ay sonra gerçekleşen maliyet aynı karar sayfasına geri bağlanır.
 
@@ -78,7 +78,7 @@ Doruk Mühendislik bir hastane ek binasının mekanik ve elektrik işlerini üst
 | Gelir, maliyet ve bütçenin tek finansal projede toplanması | [ERP](urunler/erp.md#proje) |
 | Satın alma talebi, onay eşiği, sürüme bağlı onay | [Karar ve Onay](platform/karar-ve-onay.md) |
 | Mimar ve alt yüklenicinin sınırlı erişimi | [Yönetim Merkezi](urunler/yonetim.md#dis-taraf) |
-| Çizim sürümleri | [Drive Hizmeti](platform/drive-hizmeti.md) |
+| Çizim sürümleri | [Ortak dosya hizmeti](platform/dosya-hizmeti.md) |
 | Kararın gerekçesi ve sonucu | [Meridian](urunler/meridian.md) |
 
 [Ürün haritası](README.md#ürün-haritası) · [Örnek veri](ornek-veri.md)

@@ -39,12 +39,12 @@ Her eski karar yeniden doğrulanır; doğru olan aynen kullanılır. Menü ağac
 |---|---|---|---|
 | 1 | Meridian ve AI Asistan | Ortak çubuğun üçüncü erişimi **AI Asistan**. Design Lab'deki ipucu, panel ve geniş çalışma alanı deneyimi AI Asistan'ındır; tam ekran için Meridian gerekmez. **Meridian** kendi çalışma alanı, sayfaları ve hafızası olan üründür. AI Asistan'da başlayan iş **Meridian'da devam et** komutuyla kalıcı çalışmaya dönüşebilir | Design Lab 1.2 `02-ortak-erisim`, `06-meridian`; karşılaştırma listesi 43 |
 | 2 | ERP içindeki "Opsiyonel uygulamalar" | ERP'nin ana menü ağacından kaldırılır. Üç erişim biçimi: **uygulamaya geçiş** (Hub), **bağlamsal geçiş** (ERP cari kartından CRM fırsatları), **ortak yetenek kullanımı** (CMS'ten Ticari Çekirdek ürün kartı). ERP içinde gerekirse "İlgili uygulamalar" bağlantıları olur; ana giriş kapısı olmaz. Tezgâh'ta ERP, CRM ve MRP pencerelerinin birlikte açık olması sahiplik anlamına gelmez | Menü v5 §4 (ray), §6; Atlas `navigation.paths` (crm, pos, mrp, cms, channels, marketing, service) |
-| 3 | AI Drive ve dosyalar | Üç deneyim: **Drive Hizmeti** (altyapı, ekranı yok), **AI Drive** (kendi adresi ve gezinmesi olan uygulama), **uygulama içi dosyalar** (kaydın dosyaları; ERP'deki Dosyalar deneyimi korunabilir, **AI Drive'da aç** komutuyla tam uygulamaya geçilir) | Atlas `drive` menü yolu; Design Lab `dm` çalışma alanı |
+| 3 | AI Files ve dosyalar | Üç deneyim: **Ortak dosya hizmeti** (altyapı, ekranı yok), **AI Files** (kendi adresi ve gezinmesi olan uygulama), **uygulama içi dosyalar** (kaydın dosyaları; ERP'deki Dosyalar deneyimi korunabilir, **AI Files'ta aç** komutuyla tam uygulamaya geçilir) | Atlas `drive` menü yolu; Design Lab `dm` çalışma alanı |
 | 4 | Yönetim Merkezi | Kendi adresi ve Hub erişimi olan merkezi yönetim uygulaması; Tezgâh'ta pencere olarak da açılabilir. Ayarların yeri: kişisel tercih → **Hesap**; uygulamaya özgü tercih → **Uygulama ayarları**; kurumsal yetki, kullanıcı, politika → **Yönetim Merkezi**; lisansın ticari yönetimi → **Lisans Merkezi**; teknik düğüm yönetimi → **Sistem Yönetim Paneli (Node Admin)** | Design Lab 1.2 `03` "Organizasyon ve kullanıcı yönetimi" satırı |
 | 5 | İşlerim | Dört kavram ayrılır: **İşlerim** (yapmam, değerlendirmem, takip etmem gereken işler), **iş rafı** (açık pencerelerim ve süren çalışmalarım), **Bildirimler** (bilmem gereken gelişmeler), **WORK** (ekip işleri ve projeler). Açık pencere ile bekleyen görev aynı kavram değildir. Sekizinci erişim ikiye ayrılır: İşlerim ve açık çalışmalar | Design Lab 1.2 `02` erişim 8 |
 | 6 | Design Lab'de satırı olmayanlar | Satış ve Yayın Noktaları: ortak yönetim ekranı ve uygulama içinden bağlamsal erişim. Veri Entegrasyon Stüdyosu: kendi çalışma alanı, tam ekran, uygulama içinden başlatma. Rebirth Status: herkese açık bağımsız sayfa, ortak çubuk yok. Sistem Sağlığı: yetkiye göre operasyonel ve teknik görünüm, Home'da özet. Her ekran ayrı uygulama kutucuğu olmak zorunda değildir | Design Lab 1.2 `03` |
 | 7 | Servis Yönetimi ve C2C | Geliştirme önceliği ile hedef deneyim ayrıdır; profiller şimdi tanımlanır (bölüm 3) | Design Lab 1.2 `03` ("atanmadı") |
-| 8 | Ayrı geliştirilen uygulamalar | **(21–22 Aralık, Mustafa)** AI Mail, AI Contacts ve AI Identity'den şablon değişikliği istenmez, yalnız ekleme istenir; bağımsız AI Drive için tasarım notu yazıldı (kurallar P11, belge 11). AI Identity, AI Mail ve Lisans Merkezi'nin mevcut arayüzleri incelenir; farklı geliştirilmiş olmaları ortak tasarım sistemini değiştirmek için tek başına gerekçe değildir. Lisans Merkezi'nde KontrolSoft personeli, iş ortağı ve müşteri yetkilisi deneyimleri ayrı değerlendirilir | — (inceleme işi) |
+| 8 | Ayrı geliştirilen uygulamalar | **(21–22 Aralık, Mustafa)** AI Mail, AI Contacts ve AI Identity'den şablon değişikliği istenmez, yalnız ekleme istenir; bağımsız AI Files için tasarım notu yazıldı (kurallar P11, belge 11). AI Identity, AI Mail ve Lisans Merkezi'nin mevcut arayüzleri incelenir; farklı geliştirilmiş olmaları ortak tasarım sistemini değiştirmek için tek başına gerekçe değildir. Lisans Merkezi'nde KontrolSoft personeli, iş ortağı ve müşteri yetkilisi deneyimleri ayrı değerlendirilir | — (inceleme işi) |
 
 ## 3. Ekran envanteri
 
@@ -58,7 +58,7 @@ Sütunlar (ChatGPT A listesi):
 - **Dönüş:** kapanınca kullanıcı nereye döner.
 - **Profiller:** bir ürünün birden çok kullanıcı profili ve şablonu olabilir (ChatGPT B).
 
-Kendi uygulama giriş kapısı olmayan bileşenler (Kişi ve Kuruluş, Drive Hizmeti, Otomasyon hizmeti, Gizli Anahtarlar, Olay altyapısı, Lisans Denetimi, Rebirth AI, Platform SDK, Tasarım sistemi) tabloda yoktur; görünümleri ilgili ekranın satırındadır. Bunlardan bazılarının başka uygulamalardan açılan **ortak kayıt ekranları** vardır: Kişi ve Kuruluş kartı bölüm 5'tedir (kurallar K6). Taslak 1'deki kaynak dökümü geçerlidir.
+Kendi uygulama giriş kapısı olmayan bileşenler (Kişi ve Kuruluş, ortak dosya hizmeti, Otomasyon hizmeti, Gizli Anahtarlar, Olay altyapısı, Lisans Denetimi, Rebirth AI, Platform SDK, Tasarım sistemi) tabloda yoktur; görünümleri ilgili ekranın satırındadır. Bunlardan bazılarının başka uygulamalardan açılan **ortak kayıt ekranları** vardır: Kişi ve Kuruluş kartı bölüm 5'tedir (kurallar K6). Taslak 1'deki kaynak dökümü geçerlidir.
 
 ### Çatı
 
@@ -111,7 +111,7 @@ Kendi uygulama giriş kapısı olmayan bileşenler (Kişi ve Kuruluş, Drive Hiz
 | AI Identity | Ürün | Evet (K) | Evet | Ajan izni isteyen uygulamadan (K, Companies) | Y; telefonda C (K, DS) | Kişi / kasa | — | Profesyonel; aile / proje kasası |
 | AI Mail | Ürün | Evet (K) | Evet | Kayıttan "yazışmalar" (Ö) | Y; telefonda C (K, DS) | Hesap / kutu (K, DS) | — | İşletme sahibi; kurumsal kutu kullanıcısı |
 | AI Contacts | Ürün | Evet (K) | Evet | Kayıttan kişi kartı (K, Companies) | C; masaüstünde Y (K, DS) | Alan (kişisel / kurum) | — | Saha satışçısı |
-| AI Drive | Ürün | Evet (karar 3) | Evet | Uygulama içi dosyalardan "AI Drive'da aç" (karar 3) | Y · St (K, DS) | Kitaplık | Açıldığı kayıt (Ö) | Belge sorumlusu; kişisel kullanıcı |
+| AI Files | Ürün | Evet (karar 3) | Evet | Uygulama içi dosyalardan "AI Files'ta aç" (karar 3) | Y · St (K, DS) | Kitaplık | Açıldığı kayıt (Ö) | Belge sorumlusu; kişisel kullanıcı |
 
 ### Katman 4b
 

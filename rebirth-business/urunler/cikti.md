@@ -38,7 +38,7 @@ Belge türüne ad verin, uygulamanın sunduğu veri kaynağını seçin ve alanl
 
 <img src="gorseller/cikti-profil.svg" width="720" alt="Kuzey Yazılım marka profili, şirketin standart formu, Deniz Otelcilik’e özel İmzalı teslim şablonu ve Antalya şubesinin baskı ayarları birlikte gösteriliyor.">
 
-Logo, renkler ve iletişim bilgilerini marka profilinde yönetin. Logoyu [AI Drive](ai-drive.md) üzerinden seçin. Şirketin standart formunu tüm müşterilerde kullanabilir, özel bir düzen isteyen müşteriye ayrı şablon atayabilirsiniz.
+Logo, renkler ve iletişim bilgilerini marka profilinde yönetin. Logoyu [AI Files](ai-files.md) üzerinden seçin. Şirketin standart formunu tüm müşterilerde kullanabilir, özel bir düzen isteyen müşteriye ayrı şablon atayabilirsiniz.
 
 Deniz Otelcilik için **İmzalı teslim** şablonu müşteri kartından, **Ofis 02, A4 ve iki kopya** ayarları Antalya şubesinin baskı profilinden gelir. Çıktı ekranında her seçimin kaynağını görebilirsiniz. Yetkiniz varsa yalnızca o baskı için yazıcıyı değiştirebilir veya kişisel varsayılanınızı belirleyebilirsiniz.
 
@@ -62,20 +62,20 @@ Elektronik belgelerin görünümünü aynı merkezde düzenleyin. Mevcut XSLT ş
 
 ## Belge üretildikten sonra
 
-<img src="gorseller/cikti-akis.svg" width="720" alt="ERP teslimat verisini sağlar. Otomasyon onaydan sonra formun hazırlanmasını başlatır. Çıktı Merkezi formu üretir, Drive saklar, İletişim Merkezi müşteriye gönderir ve Bildirim Merkezi ekibe haber verir.">
+<img src="gorseller/cikti-akis.svg" width="720" alt="ERP teslimat verisini sağlar. Otomasyon onaydan sonra formun hazırlanmasını başlatır. Çıktı Merkezi formu üretir, ortak dosya hizmeti saklar, İletişim Merkezi müşteriye gönderir ve Bildirim Merkezi ekibe haber verir.">
 
-Teslimat onaylandığında [Otomasyon](otomasyon.md) formun üretilmesini başlatabilir. **Çıktı Merkezi belgeyi üretir, kalıcı dosyayı [AI Drive](ai-drive.md) saklar.** Çıktı geçmişi ilgili kayıt, şablon sürümü ve Drive’daki dosya referansını bir arada tutar. [İletişim Merkezi](iletisim.md) belgeyi yetkili kanaldan müşteriye gönderir. [Bildirim Merkezi](bildirim.md) ilgili çalışana haber verir.
+Teslimat onaylandığında [Otomasyon](otomasyon.md) formun üretilmesini başlatabilir. **Çıktı Merkezi belgeyi üretir, kalıcı dosyayı [AI Files](ai-files.md) saklar.** Çıktı geçmişi ilgili kayıt, şablon sürümü ve dosya referansını bir arada tutar. [İletişim Merkezi](iletisim.md) belgeyi yetkili kanaldan müşteriye gönderir. [Bildirim Merkezi](bildirim.md) ilgili çalışana haber verir.
 
 [Yerelleştirme](../platform/yerellestirme.md) şirketin ülke paketi ve alıcının belge dili için gerekli biçimleri sunar. Ortak tercihlerin kaynağını [Yapılandırma](../platform/yapilandirma.md) gösterir. Şablon ve baskı seçimini Çıktı Merkezi uygular.
 
-Bir çalışma kitabının yalnızca teklif sayfalarını dışarı göndermek istediğinizde [AI Drive’daki paylaşım incelemesinden](ai-drive.md#güven) seçimi açarsınız. Çıktı Merkezi seçilen sayfalardan ayrı bir PDF üretir. Özgün çalışma kitabı Drive’da kalır. İçeriği ve alıcıyı kontrol ettikten sonra paylaşımı onaylarsınız.
+Bir çalışma kitabının yalnızca teklif sayfalarını dışarı göndermek istediğinizde [AI Files’taki paylaşım incelemesinden](ai-files.md#güven) seçimi açarsınız. Çıktı Merkezi seçilen sayfalardan ayrı bir PDF üretir. Özgün çalışma kitabı yerinde kalır. İçeriği ve alıcıyı kontrol ettikten sonra paylaşımı onaylarsınız.
 
 ## Şablon değişse de kesinleşmiş belge korunur
 
 <img src="gorseller/cikti-gecmis.svg" width="720" alt="12 Aralık’ta sürüm 3 ile kesinleşen TF-1048, 15 Aralık’ta sürüm 4 yayımlandıktan sonra da özgün haliyle açılıyor.">
 
-Kuzey Yazılım adresini ve logosunu 15 Aralık’ta değiştirdi. Onaylanıp yayımlanan dördüncü sürüm yeni formlarda kullanılıyor. Deniz Otelcilik 12 Aralık tarihli teslim formunu tekrar istediğinde, ekip çıktı geçmişinden **TF-1048** kaydını açıyor. Drive, güncel erişim yetkisini kontrol ediyor ve üçüncü sürümle üretilmiş özgün dosyayı getiriyor. Müşteriye ilk gün imzaladığı düzenin aynısı ulaşıyor.
+Kuzey Yazılım adresini ve logosunu 15 Aralık’ta değiştirdi. Onaylanıp yayımlanan dördüncü sürüm yeni formlarda kullanılıyor. Deniz Otelcilik 12 Aralık tarihli teslim formunu tekrar istediğinde, ekip çıktı geçmişinden **TF-1048** kaydını açıyor. Ortak dosya hizmeti güncel erişim yetkisini kontrol ediyor ve üçüncü sürümle üretilmiş özgün dosyayı getiriyor. Müşteriye ilk gün imzaladığı düzenin aynısı ulaşıyor.
 
 ---
 
-[Ürün haritası](../README.md) · [Rebirth AI Drive](ai-drive.md) · [Rebirth Otomasyon](otomasyon.md) · [İletişim Merkezi](iletisim.md)
+[Ürün haritası](../README.md) · [Rebirth AI Files](ai-files.md) · [Rebirth Otomasyon](otomasyon.md) · [İletişim Merkezi](iletisim.md)

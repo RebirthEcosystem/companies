@@ -10,7 +10,7 @@
 | [KontrolSoft Lisans Sistemi](lisans-sistemi.md) | Lisans Merkezi’nde müşteri ve Rebirth iş ortağı (bayi) taleplerini, sözleşmeleri, hak hareketlerini ve düğüm tahsislerini izlersiniz. |
 | [Rebirth Status](status.md) | Merkezi hizmetlerin durumunu, olay geçmişini ve planlı bakımları yayımlar. |
 
-Rebirth Hesabı ile bireysel uygulamalar AI Identity, AI Mail, AI Contacts ve AI Drive Çatı’nın parçası değildir; kendi ürün alanlarında kalır. Bir hizmetin durumunun Status’te yayımlanması o hizmeti Çatı’ya taşımaz.
+Rebirth Hesabı ile bireysel uygulamalar AI Identity, AI Mail, AI Contacts ve AI Files Çatı’nın parçası değildir; kendi ürün alanlarında kalır. Bir hizmetin durumunun Status’te yayımlanması o hizmeti Çatı’ya taşımaz.
 
 ## Müşterinin düğümünde kim karar verir?
 

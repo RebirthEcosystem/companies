@@ -78,7 +78,7 @@ Satıcı ödeme hesabını değiştirdiğinde yeniden doğrulama istenir, kayıt
 
 ## Ürün açıklamaya uymuyorsa ne olur?
 
-Alıcı, bir sandalyenin sırtlığında çatlak olduğunu bildirir. Açık itiraz otomatik aktarımı durdurur. Kerem ilanı sonradan değiştirse bile moderatör satış anındaki metni ve fotoğrafları görür. Dosyada ilgili yazışmalar, kargo hareketleri ve iki tarafın sunduğu kanıtlar yan yanadır. Dosyaların ilgili sürümleri Drive Hizmeti’nde korunur.
+Alıcı, bir sandalyenin sırtlığında çatlak olduğunu bildirir. Açık itiraz otomatik aktarımı durdurur. Kerem ilanı sonradan değiştirse bile moderatör satış anındaki metni ve fotoğrafları görür. Dosyada ilgili yazışmalar, kargo hareketleri ve iki tarafın sunduğu kanıtlar yan yanadır. Dosyaların ilgili sürümleri ortak dosya hizmetinde korunur.
 
 <img src="gorseller/c2c-itiraz.svg" width="800" alt="Satış anındaki fotoğrafla alıcının yakın çekimi karşılaştırılır. Moderatör, çatlağın ne zaman oluştuğu belirlenemediği için ambalaj görüntüsü ister.">
 

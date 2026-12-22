@@ -82,7 +82,7 @@ HR ortak Rebirth altyapısında çalışır. ERP’nin ticari modülleri gerekme
 
 <img src="gorseller/hr-bolme.svg" width="800" alt="Yetki modelinde Genel, Ücret, Sağlık ve Hukuki bölmelerinin okuma izinleri ayrıdır. Saklama süresi belgenin türüne göre belirlenir.">
 
-HR gerekli belgeleri, eksikleri, kesinleşme tarihlerini ve saklama kurallarını izler. Dosyalar [Drive Hizmeti’nde](../platform/drive-hizmeti.md), şablonlar [Çıktı Merkezi’nde](cikti.md) tutulur. **Yetkiniz olmayan bölmenin adı, varlığı ve belge sayısı görünmez.**
+HR gerekli belgeleri, eksikleri, kesinleşme tarihlerini ve saklama kurallarını izler. Dosyalar [ortak dosya hizmetinde](../platform/dosya-hizmeti.md), şablonlar [Çıktı Merkezi’nde](cikti.md) tutulur. **Yetkiniz olmayan bölmenin adı, varlığı ve belge sayısı görünmez.**
 
 Yönetim Merkezi’nde İK uzmanı, bordro hazırlayıcı, yönetici ve hassas veri yetkilisi için izinleri ayrı tanımlarsınız. Ekip, ERP, kullanıcı veya kitaplık yöneticiliği tek başına maaş ve sağlık kayıtlarını açmaz. Ücret ve sağlık için ayrıca yetki gerekir. Dönem değerlendirmesini insan yazar. Hedefler ve görüşme notları ücret bilgileri kadar sınırlı erişime sahiptir.
 
@@ -98,7 +98,7 @@ Her belge türünün saklama dayanağı ülke paketinden ve şirket politikasın
 
 <img src="gorseller/hr-sure.svg" width="800" alt="İşe giriş bildirimi alındı belgesiyle kapandı. Rapor bildirimi okundu, kanıt bekliyor. Çalışma izni yenilemesi açık.">
 
-İşe giriş ve ayrılış bildirimleri, raporlar, yabancı çalışan izinleri ve periyodik muayeneler için olay tarihi HR’dan, süre kuralı [ülke paketinden](../platform/yerellestirme.md) gelir. Otomasyon hizmeti sorumluya görev açar. Görevi okumak yetmez. Örneğin bildirim alındısını Drive’dan bağladığınızda görev kanıtıyla kapanır.
+İşe giriş ve ayrılış bildirimleri, raporlar, yabancı çalışan izinleri ve periyodik muayeneler için olay tarihi HR’dan, süre kuralı [ülke paketinden](../platform/yerellestirme.md) gelir. Otomasyon hizmeti sorumluya görev açar. Görevi okumak yetmez. Örneğin bildirim alındısını dosyalarınızdan bağladığınızda görev kanıtıyla kapanır.
 
 **Zorunlu eğitimlerde** işe giriş, iş değişikliği ve uzun izinden dönüş gibi olayları HR bildirir. [LMS](lms.md#saha) kişiye özel eğitim yükümlülük takvimini, yenileme tarihini ve tamamlama kanıtını yönetir. HR belgenin özlük dosyasındaki yerini ve eksik olup olmadığını izler.
 
@@ -122,7 +122,7 @@ Grup İK ekibi yetkili olduğu şirketleri birlikte izler. Grup raporları salt 
 
 ## Ayrılan çalışanın işleri nasıl kapanır?
 
-<img src="gorseller/hr-ayrilis.svg" width="800" alt="Deniz’in çıkış tarihi kesinleşti. ERP ve Drive işleri kapandı. Yönetim, Otomasyon ve HR görevleri ayrı ayrı izleniyor.">
+<img src="gorseller/hr-ayrilis.svg" width="800" alt="Deniz’in çıkış tarihi kesinleşti. ERP ve dosya işleri kapandı. Yönetim, Otomasyon ve HR görevleri ayrı ayrı izleniyor.">
 
 Deniz’in çıkış tarihini kesinleştirdiğinizde her ekip kendi kaydını tamamlar. Ayrılış ekranı tüm sonuçları bir araya getirir.
 
@@ -130,7 +130,7 @@ Deniz’in çıkış tarihini kesinleştirdiğinizde her ekip kendi kaydını ta
 |---|---|
 | Yönetim Merkezi | Erişimlerin kapatılması, açık işlerin ve yöneticiliklerin devri |
 | ERP | Zimmet iadesinin varlık kaydı, açık avans ve personel cari bakiyesi |
-| Drive Hizmeti | Kurumsal dosyaların devri |
+| Ortak dosya hizmeti | Kurumsal dosyaların devri |
 | Otomasyon | Çalışanın sorumlu olduğu akışların devri |
 | HR | Çıkış bildirimi, kullanılmayan izin verisi ve çalışma belgesi |
 

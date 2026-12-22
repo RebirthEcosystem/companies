@@ -100,7 +100,7 @@ Orbit müşterinin düğümünde veya müşterinin seçtiği yerleşimde çalı�
 | [Pazarlama ve Sadakat](pazarlama-sadakat.md) | İletişim kampanyalarını, kitleleri ve sadakat programlarını yönetir. |
 | [Entegrasyon Merkezi](entegrasyon.md) | Sağlayıcı bağlantılarını ve veri iletişimini yönetir. |
 | [Veri Entegrasyon Stüdyosu](veri-entegrasyon-studyosu.md) | Kaynak alanlarını eşler, dönüştürür ve doğrular. |
-| [AI Drive](ai-drive.md) | Ürün görsellerini, belgelerini ve sürümlerini yönetir. |
+| [AI Files](ai-files.md) | Ürün görsellerini, belgelerini ve sürümlerini yönetir. |
 | [Otomasyon](otomasyon.md) | İşletmenin tanımladığı özel iş akışlarını yürütür. |
 | [Rebirth AI](../platform/rebirth-ai.md) | Ticaret Kâhyası’nın kullandığı ortak yapay zekâ hizmetlerini sağlar. |
 

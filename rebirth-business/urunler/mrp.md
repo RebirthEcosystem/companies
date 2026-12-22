@@ -70,7 +70,7 @@ Satış temsilcisi koltuğun ölçüsünü, kumaşını ve rengini sipariş sat�
 
 İE-31 başladığında kullanılan reçete ve çizim korunur. Yeni üretim iş emri İE-32 güncel sürümle açılır. Kalan üretimi yeni sürüme geçirmek isterseniz planlamacı bu kararı ayrıca verir. Karar denetim kaydında görünür.
 
-Teknik çizimleri ve montaj talimatlarını [Drive Hizmeti](../platform/drive-hizmeti.md) üzerinden bağlarsınız. Kesinleşmiş iş emrini aylar sonra açtığınızda ustanın o gün kullandığı sürümü görürsünüz.
+Teknik çizimleri ve montaj talimatlarını [ortak dosya hizmeti](../platform/dosya-hizmeti.md) üzerinden bağlarsınız. Kesinleşmiş iş emrini aylar sonra açtığınızda ustanın o gün kullandığı sürümü görürsünüz.
 
 ### Hesaplamadan önce hangi bilgiler eksik?
 

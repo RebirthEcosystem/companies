@@ -74,8 +74,8 @@ Store üzerinden dağıtılan uygulamalar [Rebirth Platform SDK / API](../platfo
 
 <img src="gorseller/store-platform.svg" width="560" alt="Rebirth Platform SDK ve API üzerinden erişilen on iki ortak hizmet">
 
-Örneğin [Destek Masası](destek-masasi.md) bir talebi doğru ekibe atar, yanıt süresini izler ve çözümü kaydeder. Talebin eklerini Drive saklar, müşteriye giden e-postayı İletişim gönderir. Aynı hizmetleri ERP de kullanır. Ekibiniz her yeni uygulamada dosya alanını ve gönderici hesabını yeniden kurmadan çalışmaya başlar.
+Örneğin [Destek Masası](destek-masasi.md) bir talebi doğru ekibe atar, yanıt süresini izler ve çözümü kaydeder. Talebin eklerini ortak dosya hizmeti saklar, müşteriye giden e-postayı İletişim gönderir. Aynı hizmetleri ERP de kullanır. Ekibiniz her yeni uygulamada dosya alanını ve gönderici hesabını yeniden kurmadan çalışmaya başlar.
 
 ---
 
-[Rebirth Business](../README.md) · [ERP](erp.md) · [AI Drive](ai-drive.md) · [İletişim](iletisim.md)
+[Rebirth Business](../README.md) · [ERP](erp.md) · [AI Files](ai-files.md) · [İletişim](iletisim.md)

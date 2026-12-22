@@ -47,7 +47,7 @@ Yok. Sayfa editöründe alt kenarda **önizleme cihazı seçici** (masaüstü ·
 | **Sayfalar** (site ağacı · Menüler sekmesi) | Sayfayı bulmak, sırasını ve menüdeki yerini değiştirmek; editörü açmak | Komut araması; Siteyi aç'tan "Bu sayfayı düzenle" | CMS'in ana yüzeyi (DS 1.2) |
 | **Yazılar** (Yorumlar sekmesi) | Blog yazısı yazmak, yorumları incelemek | Komut | İçerik türü olarak sayfadan ayrı listelenir (`cms.md`); blog yoksa gizli (T1) · Ö |
 | **Ürün vitrini** (şablon · seçkiler · site ataması) | 180 ürünü şablonla sergilemek, ana sayfa seçkisi | ERP ürün kartından "Web sitesindeki sayfa"; Orbit Yayın Matrisi | `cms.md#vitrin`; atama, hazırlık ve yayın ayrı adımlar |
-| **Medya** | Siteye ait görselleri ve belgeleri bulmak, kırpım ve alternatif metin | Editördeki medya seçici (aynı kayıtlar); "AI Drive'da aç" | Ayrı öğe (ChatGPT ile mutabık): sitenin medya görünümü (karar 3); dosyanın fiziksel yönetimi Drive Hizmeti'nde (`cms.md#yayin`) |
+| **Medya** | Siteye ait görselleri ve belgeleri bulmak, kırpım ve alternatif metin | Editördeki medya seçici (aynı kayıtlar); "AI Files'ta aç" | Ayrı öğe (ChatGPT ile mutabık): sitenin medya görünümü (karar 3); dosyanın fiziksel yönetimi ortak dosya hizmetinde (`cms.md#yayin`) |
 | **Formlar ve yanıtlar** | Gelen başvuruyu doğru ekibe yönlendirmek; formu tanımlamak | Bildirim; İşlerim (bana atanan yanıt) | `cms.md#formlar`; yalnız yetkili olunan yanıtlar görünür |
 | **Diller** | Hangi çevirinin "Kaynak değişti" durumunda olduğunu görmek | Sayfa editöründe dil sekmesi | `cms.md#diller`; tek dilli sitede gizli (T1) |
 | **Yayın** (Yayında · Zamanlanmış · Onay bekleyen · Geçmiş paketler) | Neyin yayında olduğunu görmek, zamanlamak, önceki pakete dönmek | Editörde "Yayınla"; İşlerim › Onayımda | `cms.md#yayin`; yayın insan kararıdır |
@@ -154,7 +154,7 @@ Kapsamlı şablon tasarımı ve toplu düzenleme masaüstünde kalır.
 |---|---|---|
 | 1 | Toplu değişiklik | Gerekli; üç ayrı toplu işlem, sahibine göre (K7; bölüm 8) |
 | 2 | Sözleşme metinleri | Ayarlar'da; E-Ticaret'ten bağlamsal bağlantı; kabul edilen sürüm korunur |
-| 3 | Medya | Ayrı öğe; editördeki seçici aynı kayıtları kullanır; dosya Drive Hizmeti'nde |
+| 3 | Medya | Ayrı öğe; editördeki seçici aynı kayıtları kullanır; dosya ortak dosya hizmetinde |
 
 Deneyimli kullanıcı sınamasındaki (bölüm 12) "toplu görsel değiştirme eylemi yok" eksiği bu kararla kapandı.
 

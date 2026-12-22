@@ -27,7 +27,7 @@ Zincir kayıtları kaynağında ilişkilendirir. Denetçi kendi kapsamındaki ol
 | Düğüm hangi bakım talebini uyguladı? | Düğüm ajanı günlüğü | Node Admin · Ajan günlüğü |
 | Hizmet neden yanıt vermedi? | Teknik işletim günlüğü | Sistem Sağlığı |
 | Onay hangi aşamada bekledi? | Uygulama veya süreç geçmişi | İşlem Zinciri · Çalıştırma geçmişi |
-| Belgenin o günkü hali nasıldı? | [AI Drive](../urunler/ai-drive.md) ve uygulamanın sürüm geçmişi | AI Drive · Zaman Çizgisi |
+| Belgenin o günkü hali nasıldı? | [AI Files](../urunler/ai-files.md) ve uygulamanın sürüm geçmişi | AI Files · Zaman Çizgisi |
 
 Uygulamalardaki geçmiş ekranları (Teslimat geçmişi, Çıktı geçmişi, Çalıştırma geçmişi, Gönderim takibi) İşlem Zinciri’ne bağlı görünümlerdir; üst ad İşlem Zinciri’dir.
 

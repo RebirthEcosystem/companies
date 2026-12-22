@@ -9,7 +9,7 @@ Rebirth, bireylerin ve işletmelerin dijital yaşamlarını, iletişimlerini ve 
 
 Rebirth’ü KontrolSoft Yazılım A.Ş. geliştiriyor. Rebirth’le tanışmak için şirket sahibi olmanız gerekmez. Adını unuttuğunuz birini birlikte yaptığınız işten bulmak için AI Contacts’la başlayabilir, yazışmalarda verilen sözleri AI Mail’le takip edebilirsiniz. Şirket kurduğunuzda CMS’le web sitenizi açabilir, satışlarınızı ERP’de yönetebilir, bayi ağınız büyüdüğünde B2B’yi ekleyebilirsiniz. Bir işletme doğrudan ERP’yle ya da Destek Masası’yla da başlayabilir. Hangi uygulamayla başlarsa başlasın aynı kurulum büyür; müşteri ve ürün kayıtları yeniden açılmaz, yeni yetenekler açılır. ERP ekosistemin kendisi değil, Rebirth Ticari Çekirdek üzerinde çalışan uygulamalardan biridir.
 
-**Uygulamaları bir araya getiren şey ortak çalışma biçimidir.** Bir bayi “Teslimattan sonra ödeyeceğim” diye yazdığında AI Mail bu sözü fark eder ve cari karta aday olarak önerir. Sözün tek kaydı ERP’deki cari kartta, açık fatura ERP’de, imzalı teslim belgesi Drive Hizmeti’nde durur. Meridian’da görüşmeye hazırlanırken üçünü birlikte inceleyebilir, her bilginin kaynağını açabilirsiniz. Bu sırada ödeme geldiyse sistem güncel bakiyeyi kontrol eder ve gereksiz hatırlatmayı durdurur.
+**Uygulamaları bir araya getiren şey ortak çalışma biçimidir.** Bir bayi “Teslimattan sonra ödeyeceğim” diye yazdığında AI Mail bu sözü fark eder ve cari karta aday olarak önerir. Sözün tek kaydı ERP’deki cari kartta, açık fatura ERP’de, imzalı teslim belgesi ortak dosya hizmetinde durur. Meridian’da görüşmeye hazırlanırken üçünü birlikte inceleyebilir, her bilginin kaynağını açabilirsiniz. Bu sırada ödeme geldiyse sistem güncel bakiyeyi kontrol eder ve gereksiz hatırlatmayı durdurur.
 
 Rebirth’ün üç temel kuralı her uygulamada aynıdır: görmek işlem yetkisi vermez; ajan kendi önerisini onaylayamaz; her işlem tek bir şirket adına ve onu yapanın güncel yetkisiyle yürür.
 
@@ -37,7 +37,7 @@ Kâhyanın önerisini yetkili bir ajan uygulayabilir; bu sınırları gevşetmez
 
 Rebirth’te bir uygulamanın kendi ekranına ve lisansına sahip olması ile ortak altyapıdan bağımsız çalışması farklı şeylerdir.
 
-- **Bireysel uygulamalar:** AI Identity, AI Mail, AI Contacts ve AI Drive kurumsal bir Rebirth kurulumu gerektirmeden, yalnız Rebirth Hesabı ile kullanılır. AI Drive’ın kişisel alanı bulut kotasıyla sınırlıdır; ekip kitaplıkları kurumsal ortamda açılır.
+- **Bireysel uygulamalar:** AI Identity, AI Mail, AI Contacts ve AI Files kurumsal bir Rebirth kurulumu gerektirmeden, yalnız Rebirth Hesabı ile kullanılır. AI Files’ın kişisel alanı bulut kotasıyla sınırlıdır; ekip kitaplıkları kurumsal ortamda açılır.
 - **Kurumsal uygulamalar:** Diğer bütün uygulamalar ortak Rebirth altyapısı üzerinde çalışır. Her kurumsal kurulumda **Rebirth Ticari Çekirdek** bulunur: cari hesap, ürün, stok, fiyat, stok tahsisi, teklif ve sipariş kaydı. Ticari Çekirdek ayrı satın alınan bir ürün değildir; ERP edisyonları onun üzerine fatura, muhasebe, finans ve e-belge yeteneklerini ekler.
 - **Her yeteneğin tek bir sahibi vardır.** Kişi ve kuruluş kimlikleri Kişi ve Kuruluş Hizmeti’nde; cari hesaplar, ürünler, stoklar, fiyatlar ve siparişler Ticari Çekirdek’te yönetilir. Destek Masası’nda talep açmak cari hesap oluşturmaz; kişi, ticari ilişki doğduğunda cariye bağlanır. Kurumsal ödeme sözünün tek kaydı cari karttadır; diğer uygulamalar yalnız aday önerir.
 - **Harici sistemler ortak modele bağlanır.** Başka bir ERP kullanan işletmede bağlantı entegrasyon altyapısı üzerinden Ticari Çekirdek’e kurulur; diğer Rebirth uygulamaları harici sistemin veri yapısını bilmez. Varsayılan olarak sipariş ve satış noktası kaydı Rebirth’te, fatura, e-belge ve stok düşümü harici ERP’de tutulur; entegrasyonda esas alınan kaynak sistem belge türü bazında seçilebilir.
@@ -67,7 +67,7 @@ Rebirth Bulutu ortak çevrimiçi hizmetleri sunar. Müşteri Düğümü kurumun 
 
 Dışa açık yüzler (bayi portalı, çevrimiçi mağaza, akademi) Rebirth’ün yayın ortamında çalışır; düğüme dışarıdan bağlantı açılmaz, düğüm bekleyen istekleri kendisi çeker. Kurumsal kayıtlar düğümde kalır; yayın ortamında yalnız yayımlanan içerik ve düğümün çekmesini bekleyen istekler bulunur.
 
-Bulut hesabıyla girişte kimliği Rebirth Login doğrular. Kurumsal kayıtlarda ne yapabileceğinizi ilgili düğümdeki üyeliğiniz ve yetkileriniz belirler. Kişisel e-postanızı açarken şirket seçmeniz gerekmez. Hibrit AI Drive kullanımında dosyanın içeriği müşterinin sunucusunda kalır; hangi dosya bilgilerinin buluta iletileceğine müşteri karar verir.
+Bulut hesabıyla girişte kimliği Rebirth Login doğrular. Kurumsal kayıtlarda ne yapabileceğinizi ilgili düğümdeki üyeliğiniz ve yetkileriniz belirler. Kişisel e-postanızı açarken şirket seçmeniz gerekmez. Hibrit AI Files kullanımında dosyanın içeriği müşterinin sunucusunda kalır; hangi dosya bilgilerinin buluta iletileceğine müşteri karar verir.
 
 # Çatı — KontrolSoft Lisans Sistemi
 
@@ -94,7 +94,7 @@ Bulut hesabıyla girişte kimliği Rebirth Login doğrular. Kurumsal kayıtlarda
 |---|---|
 | Kişi ve Kuruluş | Aynı insanı farklı şirketlerdeki görevleri ve tarihleriyle tanımlar. Muhatap kaydı için AI Contacts gerekmez. Ticari hesap (cari) Ticari Çekirdek’te tutulur. Bir kişinin kendi verisine ilişkin talepleri de buradan yürür. |
 | Yönetim ve Yapılandırma | Organizasyonu, erişim kurallarını, dış taraf erişimini, ortak tanımları, numara serilerini, politikaları ve tercihleri sunar. |
-| Drive Hizmeti | Ayrıca ürün lisansı gerektirmeyen ortak dosya hizmetidir. Dosyayı kullanıldığı kayda bağlar, sürümü sabitler, saklama süresini, yasal bekletmeyi ve imhayı uygular, dışarıdan gelen dosyayı taramadan açmaz. İmza, doğrulama ve zaman damgası buradadır. |
+| Ortak dosya hizmeti | Ayrıca ürün lisansı gerektirmeyen ortak dosya hizmetidir. Dosyayı kullanıldığı kayda bağlar, sürümü sabitler, saklama süresini, yasal bekletmeyi ve imhayı uygular, dışarıdan gelen dosyayı taramadan açmaz. İmza, doğrulama ve zaman damgası buradadır. |
 | Çıktı Merkezi | Belge, rapor, etiket ve fiş tasarımını, önizlemeyi ve baskıyı bir araya getirir. |
 | Bildirim ve İletişim | Bildirim kime, ne zaman ve hangi kanaldan ulaşılacağını belirler. İletişim seçilen kanaldaki sağlayıcıyla gönderimi yapar ve teslim sonucunu izler; kayıtlı elektronik posta da bir kanaldır. |
 | Otomasyon hizmeti | Kaynak uygulamanın belirlediği kuralları çalıştırır. Onay, vekâlet, inceleme ve devir görevlerini takip eder. Standart talep yönlendirmesi ve hazır tahsilat taraması bu ortak hizmetle gelir. |
@@ -135,12 +135,12 @@ Bulut hesabıyla girişte kimliği Rebirth Login doğrular. Kurumsal kayıtlarda
 
 # Katman 4a — Temel uygulamalar
 
-AI Identity, AI Mail, AI Contacts ve AI Drive ile şirket kurmadan ve kurumsal bir Rebirth kurulumu olmadan başlayabilirsiniz. Şirketinizi kurduğunuzda hangi kişisel kayıtlarınızı kuruma taşıyacağınızı tek tek seçersiniz; kişisel kayıtlarınız ve kurum adına eriştiğiniz bilgiler ayrı yetkilerle korunur.
+AI Identity, AI Mail, AI Contacts ve AI Files ile şirket kurmadan ve kurumsal bir Rebirth kurulumu olmadan başlayabilirsiniz. Şirketinizi kurduğunuzda hangi kişisel kayıtlarınızı kuruma taşıyacağınızı tek tek seçersiniz; kişisel kayıtlarınız ve kurum adına eriştiğiniz bilgiler ayrı yetkilerle korunur.
 
 - **Rebirth AI Identity** parolalarınızı, geçiş anahtarlarınızı ve doğrulama kodlarınızı yönetir. Telefonunuzu kaybettiğinizde hangi hesaplara erişiminizin etkileneceğini gösterir. Desteklenen işlemleri sırlarınızı açıklamadan bir ajana devredebilirsiniz. Rebirth Hesabı’nı kurtarmak kişisel kasayı açmaz.
 - **Rebirth AI Mail** farklı posta kutularındaki sözleri, beklenen yanıtları, yenilemeleri ve riskleri izler. Yazışmayı arşivleseniz bile takip açık kalır. Gelen bir iletiyi sipariş, satış fırsatı veya destek talebi taslağına dönüştürebilirsiniz.
 - **Rebirth AI Contacts** kişiyi adıyla veya birlikte yaptığınız işle bulur. Aynı insanla arkadaşlık, müşterilik ve tedarik ilişkilerinizi kendi izinleriyle gösterir. Şirket adına tuttuğunuz notlar şirkette kalır. Rehber Kâhyası mükerrer kayıtları ve düzeltme önerilerini incelemenize yardımcı olur.
-- **Rebirth AI Drive** Rebirth ortamının dosya uygulamasıdır. Genel amaçlı bir bulut deposu olmaya değil, dosyanın hangi teklifte, hangi müşteriyle, hangi ürün veya sözleşmede kullanıldığını bilmeye odaklanır. Dosyaları içeriklerinden bulur, sürümleri ve kullanım yerlerini izler; Dosya Talep Odası eksik belgeleri toplar. Bulut, yerel, hibrit ve harici bulut depolama seçenekleriyle çalışır.
+- **Rebirth AI Files** Rebirth ortamının dosya uygulamasıdır. Genel amaçlı bir bulut deposu olmaya değil, dosyanın hangi teklifte, hangi müşteriyle, hangi ürün veya sözleşmede kullanıldığını bilmeye odaklanır. Dosyaları içeriklerinden bulur, sürümleri ve kullanım yerlerini izler; Dosya Talep Odası eksik belgeleri toplar. Bulut, yerel, hibrit ve harici bulut depolama seçenekleriyle çalışır.
 
 # Katman 4b — İş uygulamaları
 
