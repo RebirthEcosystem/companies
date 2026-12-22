@@ -79,7 +79,7 @@ Hiçbiri Tezgâh değildir. DS 03 WORK'e isteğe bağlı çoklu pencere tanır; 
 | # | Çelişki | Bu belgede |
 |---|---|---|
 | Ç11 | `work.md` "saha iş emrini", `hr.md` "MRP iş emrine" diyor | **Servis iş emri**, **Üretim iş emri** (09 §1.1) |
-| Ç12 | `meridian.md` fotoğrafın tek kopyasını AI Files'ta gösteriyor; `lms.md` çizimi AI Files'a bağlıyor. `work.md` ise AI Files gerekmediğini yazıyor | Dosyanın yeri **ortak dosya hizmetidir**; AI Files edinmek gerekmez |
+| Ç12 | **Çözüldü (22 Aralık).** `meridian.md`, `lms.md` ve `work.md` dosyanın yerini farklı anlatıyordu | Dosya **ortak dosya hizmetindedir**; AI Files onu gösteren uygulamadır, ayrıca edinilmez |
 | Ç13 | `hr.md` bir yerde "ERP'nin ticari modülleri gerekmez", bir yerde demirbaş, avans ve ödeme "ERP'dedir" diyor | ERP varsa oraya gider; yoksa sonuç dosya olarak alınır ya da dışarıda kapatıldığı elle işaretlenir (K8) |
 | Ç14 | `hr.md` ve `mrp.md` aynı şeye "fazla mesai", "ek mesai" ve "fazla çalışma" diyor | **Fazla çalışma** (09'da da düzeltildi) |
 | Ç15 | DS 1.2 HR için "dört bölüm" (Başlat, Kayıtlar, Bekleyenler, İzleme) öneriyor; 07'den beri tek yüzeyli ürünlerde konu adıyla menü yazıyoruz | Konu adları. Dört yuva yalnız Tezgâh panelinindir |
@@ -403,7 +403,7 @@ Hepsi **varsayım**.
 ## 10. Katalog sayfalarına sonra işlenecekler
 
 - `work.md`: "saha iş emrini" → "servis iş emrini"; `hr.md`: "MRP iş emrine" → "üretim iş emrine" (Ç11).
-- `meridian.md`, `lms.md`: dosyanın yeri ortak dosya hizmeti (Ç12). `meridian.md`: ajanlarla "toplantı" → "değerlendirme", kabul edilirse.
+- ~~`meridian.md`, `lms.md`: dosyanın yeri ortak dosya hizmeti (Ç12)~~ işlendi, 22 Aralık. `meridian.md`: ajanlarla "toplantı" → "değerlendirme", kabul edilirse.
 - `hr.md`: demirbaş, avans ve ödemenin ERP yokken nasıl kapandığı (Ç13).
 - `sozluk.md`: "Görev (pozisyon)" tanımı unvan ve rolü birlikte sayıyor; Pozisyon, Unvan ve Rol ayrılmalı.
 - `hr.md`, `mrp.md`: "fazla mesai", "ek mesai" → "fazla çalışma" (Ç14).

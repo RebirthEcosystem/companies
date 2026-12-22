@@ -34,15 +34,17 @@ Dış teslim daveti AI Files’ı açmaz. Şirkette ayrıca yetkisi olan kişi k
 
 ## Kayıt dosyayı nasıl kullanır?
 
-Uygulama, kaydın hangi dayanağı istediğini ve ne zaman kesinleşeceğini belirler. Kaydı saklarken dosyayla kurduğunuz bağ kullanım defterine yazılır. Önizlemek veya seçimden vazgeçmek iz bırakmaz. Gerekli sürüm korunamıyorsa kesinleşme durur. Dosya sonradan değişse de kesinleşmiş kayıt kendi sürümünü gösterir.
+Uygulama, kaydın hangi dayanağı istediğini ve ne zaman kesinleşeceğini belirler. Dosya kayda bağlanırken kullanım kaydı da aynı anda oluşur; biri olmadan öteki tamamlanmaz. Sonradan ekleme ve değiştirme de böyledir. Önizlemek veya seçimden vazgeçmek kullanım kaydı oluşturmaz.
 
-Bir dosyanın birden çok koruma nedeni olabilir: kesinleşmiş fiş, saklama süresi, hukuki koruma. Biri sona erdiğinde ötekiler sürer. Saklama süresinin yasal alt sınırı [ülke paketinden](yerellestirme.md) gelir, gerisini şirketin yetkilisi belirler. Uygulamanın eski bir sürüme dönebilmesi, o sürümün süresiz saklanacağı anlamına gelmez.
+Uygulamalar kendi iş bilgilerini tutar: sayfadaki yerleşim, faturadaki satır, e-postadaki ek. Dosyanın kimliği, sürümü, erişimi ve koruması için tek asıl kayıt bu hizmettedir. Gerekli sürüm korunamıyorsa kesinleşme durur. Dosya sonradan değişse de kesinleşmiş kayıt kendi sürümünü gösterir.
+
+Bir dosyanın birden çok koruma nedeni olabilir: kesinleşmiş fiş, saklama süresi, hukuki koruma. Her birinin kaynağı ve ne zaman sona ereceği bellidir; biri sona erdiğinde ötekiler sürer. Koruma, onu gerektiren işlemle birlikte başlar: fiş kesinleşirken, teklif gönderilirken, sayfa yayımlanırken. Dış sistemdeki işlemin sonucu belirsizse koruma kalır ve inceleme açılır. Saklama süresinin yasal alt sınırı [ülke paketinden](yerellestirme.md) gelir, gerisini şirketin yetkilisi belirler. Uygulamanın eski bir sürüme dönebilmesi, o sürümün süresiz saklanacağı anlamına gelmez.
 
 **Dışarıdan gelen dosya** (e-posta eki, portal yüklemesi, tedarikçi raporu) güvenlik taraması bitmeden kayda bağlanmaz ve açılmaz.
 
 **Her şirketin dosyası kendisindedir.** Bir şirketin kaydı başka şirketin dosyasına bağlanmaz. Grup içi işlemde her şirket kendi nüshasını saklar.
 
-**Kalıcı imha** ayrı yetki ve insan onayı ister. Bütün korumalar ve tarihsel kullanımlar denetlenir. Koruma durumu doğrulanamıyorsa imha başlamaz, sağlayıcı sonucu doğrulayamıyorsa tamamlanmış görünmez. İmhanın kanıtı dosya adı ve içerik olmadan [Denetim](denetim.md)’de kalır. [Silme ve imha adımları](../urunler/ai-files.md#bağlantıyı-kaldırmak-arşivlemek-ve-imha-etmek)
+**Kalıcı imha** ayrı yetki ve insan onayı ister. Bütün korumalar ve tarihsel kullanımlar denetlenir. Koruma durumu doğrulanamıyorsa imha başlamaz, sağlayıcı sonucu doğrulayamıyorsa tamamlanmış görünmez. İş kaydında imhanın durumu, tarihi ve dayandığı kural kalır; tam kanıt [Denetim](denetim.md)’dedir. İkisinde de dosya adı ve içerik bulunmaz. Kanıt, bu hizmet çalışmıyorken de okunur. [Silme ve imha adımları](../urunler/ai-files.md#bağlantıyı-kaldırmak-arşivlemek-ve-imha-etmek)
 
 <a id="imza"></a>
 

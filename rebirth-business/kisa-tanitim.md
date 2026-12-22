@@ -46,7 +46,7 @@ Rebirth’te bir uygulamanın kendi ekranına ve lisansına sahip olması ile or
 |---|---|
 | **Ürün hakkı** | ERP, CMS, Destek Masası |
 | **Yetenek hakkı** | Satış faturası düzenleme, üretim planlama, çoklu depo |
-| **Kapasite hakkı** | Kullanıcı, şirket, şube, depolama, kasa, web sitesi, etkin hizmet kimliği |
+| **Kapasite hakkı** | Kullanıcı, şirket, şube, kasa, web sitesi, etkin hizmet kimliği; Rebirth’ün barındırdığı kurulumda depolama |
 | **Tüketim hakkı** | Aylık yapay zekâ kredisi |
 
 ERP edisyonları ve ürün paketleri bu hakların sürümlenmiş bileşimleridir. Destek Masası, CMS, Servis Yönetimi ve C2C Pazaryeri tekil paket olarak, gereken Ticari Çekirdek yetenekleriyle edinilebilir. Destek Masası, Servis Yönetimi ve C2C Pazaryeri yalnız kendi işinin faturasını ortak faturalama yeteneğiyle keser; CMS satış yapmaz, fatura kesmez. Orbit, B2B, E-Ticaret, POS, CRM, MRP, Lojistik ve Pazarlama ayrı ürün hakkıyla edinilir ama tam ERP değildir: fatura, muhasebe ve e-belge için ERP edisyonu ya da harici ERP gerekir.

@@ -38,7 +38,7 @@ Belge türüne ad verin, uygulamanın sunduğu veri kaynağını seçin ve alanl
 
 <img src="gorseller/cikti-profil.svg" width="720" alt="Kuzey Yazılım marka profili, şirketin standart formu, Deniz Otelcilik’e özel İmzalı teslim şablonu ve Antalya şubesinin baskı ayarları birlikte gösteriliyor.">
 
-Logo, renkler ve iletişim bilgilerini marka profilinde yönetin. Logoyu [AI Files](ai-files.md) üzerinden seçin. Şirketin standart formunu tüm müşterilerde kullanabilir, özel bir düzen isteyen müşteriye ayrı şablon atayabilirsiniz.
+Logo, renkler ve iletişim bilgilerini marka profilinde yönetin. Logoyu [ortak dosya seçicisiyle](../platform/dosya-hizmeti.md#yuzeyler) seçin. Şirketin standart formunu tüm müşterilerde kullanabilir, özel bir düzen isteyen müşteriye ayrı şablon atayabilirsiniz.
 
 Deniz Otelcilik için **İmzalı teslim** şablonu müşteri kartından, **Ofis 02, A4 ve iki kopya** ayarları Antalya şubesinin baskı profilinden gelir. Çıktı ekranında her seçimin kaynağını görebilirsiniz. Yetkiniz varsa yalnızca o baskı için yazıcıyı değiştirebilir veya kişisel varsayılanınızı belirleyebilirsiniz.
 

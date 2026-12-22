@@ -71,7 +71,8 @@ Sözleşmenize ek kapasite aldığınızda hak defterine kaynağı belli bir har
 
 | Uygulama | Kapasite |
 |---|---|
-| Bütün uygulamalar | Adlandırılmış kullanıcı, şirket, şube, depolama |
+| Bütün uygulamalar | Adlandırılmış kullanıcı, şirket, şube |
+| Rebirth’ün barındırdığı kurulum | Depolama |
 | Destek Masası | Destek temsilcisi |
 | CMS, E-Ticaret | Web sitesi |
 | POS | Kasa |

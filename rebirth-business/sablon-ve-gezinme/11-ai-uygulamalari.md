@@ -96,7 +96,7 @@ Design Lab'in `mail.html` örneği O1'i üst çubukta zaten çiziyor; AI Mail ay
 | M4 | Gönderen hesabın şirketi, gelinen kaydın şirketi değilse **kritik şerit** | Var olan "Bu zincir ATL hesabına geldi" şeridinin aynısı: "Bu teklif Mobilya A.Ş.'nin" | Aynı koruma, dışarıdan gelen ileti için | Gerekli | K kural |
 | M5 | Bağlam kartında **Kişi kartını aç** ve, yetki varsa, **Faturayı aç** | Zincirdeki "Bağlam" kartının Kişi ve Fatura satırları | Bilgi orada, yolu yok | Faydalı | K |
 | M6 | **WORK görevine bağla** | Yanıt takibinde "Takibi kapat"ın yanı | Yalnız bağlanan söz İşlerim'de görünür (K) | Faydalı | K |
-| M7 | Büyük dosyada **AI Files bağlantısı olarak ekle** | "48 MB · sınır aşıldı" satırında Kaldır'ın yanı | Tasarımda sınır dosya başına 2 MB; kullanıcının başka yolu kalmıyor | Faydalı | Ö |
+| M7 | Büyük dosyada **Dosya bağlantısı olarak ekle** | "48 MB · sınır aşıldı" satırında Kaldır'ın yanı | Tasarımda sınır dosya başına 2 MB; kullanıcının başka yolu kalmıyor | Faydalı | Ö |
 | M8 | Ekte **gizli sayfa ya da eski liste** uyarısı | Kontrol şeridindeki "2 ek" yazısı | Dosya Kâhyası'nın bulgusu (K) | Faydalı | K |
 | M9 | Kurumsal hesapta **kurumun belirlediği** ayar kilidi | Ayarlar'da var olan kilit simgesi; "Kurumunuz belirledi" | Tasarım "Tek sahip" modelinde: bütün ayarlar sahibin. Şirket kutusunda bazı kararlar şirketindir | Faydalı | K ilke; yer Ö |
 | M10 | **Cari karta söz öner**: ödeme sözü ERP'ye aday gider, yetkili kişi bağlar | Ödeme takvimi satırı ve Yanıt takibi satırı | Kurumsal sözün tek kaydı cari karttadır (§1.4). Bugünkü tasarımda söz yalnız AI Mail'de kalıyor | Gerekli | K |
@@ -267,10 +267,10 @@ Bağımsız AI Files tasarlanırken kullanılacak notlardır. **Yön:** genel bi
 
 | Konu | Ekranda |
 |---|---|
-| Üç bağlama biçimi | Kullanım satırında yazar: **Günceli izler · Sürüme sabit · Kesinleşince sabit**. Her bağlamada kullanıcıya sorulmaz |
-| Eksik görünürlük | "Hiçbir yerde kullanılmıyor" denmez; bir uygulama bildiremiyorsa **Kapsam eksik**. Yetki dışındaki kullanımın adı ve sayısı yazmaz |
-| Yönetmek okumak değildir | Kitaplık yöneticisi kısıtlı içeriği açamaz; ekran yetkiyi "Yönetir · içeriği göremez" diye ayırır |
-| Silme kademeleri | Bağlantıyı kaldır · Arşivle · Çöpe taşı · Kalıcı imha; dördü ayrı. Kullanımdaki dosya çöpe taşınamaz, nedeni yazar |
+| Üç bağlama biçimi | Kullanım satırında yazar: **Günceli izle · Sürüme sabit · Kesinleşince sabit**. Her bağlamada kullanıcıya sorulmaz |
+| Eksik görünürlük | "Hiçbir yerde kullanılmıyor" denmez; bir uygulama bildiremiyorsa **Kapsam eksik**. Yetki dışındaki kullanımın adı, sayısı, şirketi ve türü yazmaz |
+| Yönetmek okumak değildir | Kitaplık yöneticisi kısıtlı içeriği açamaz; ekran yetkiyi "Yönetir · içeriği göremez" diye ayırır. Şirketin Gelenler'inde ad, sayı ve boyut da kitaplık kuralına bağlıdır |
+| Silme kademeleri | Bağlantıyı kaldır · Arşivle · Çöpe taşı · Kalıcı imha; dördü ayrı. Kullanımdaki veya korunan dosya çöpe taşınamaz. Neden görülebiliyorsa yazar; görülemiyorsa gizli kullanım ve hukuki koruma için aynı ileti çıkar |
 | Çöpten dönen dosya | Eski dış paylaşımları kendiliğinden açılmaz; bu söylenir |
 | Karşılaştırma dili | "Bulunamadı" der, "kaldırılmış" demez; okunamayan sayfa sayısını yazar |
 | Kâhya | Yalnız onaylanmış eşlemeden öğrenir. Mükerrer araması kullanıcının görebildiği alanla sınırlıdır |

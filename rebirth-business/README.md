@@ -13,7 +13,7 @@ Rebirth, bireylerin ve işletmelerin dijital yaşamlarını, iletişimlerini ve 
 
 Bir kişi [AI Mail](urunler/ai-mail.md) ve [AI Contacts](urunler/ai-contacts.md) ile başlayabilir. İş kurduğunda web sitesini [Rebirth CMS](urunler/cms.md) ile açar, satışlarını ERP’ye taşır ve bayi ağı büyüdüğünde B2B’yi ekler. Bir işletme doğrudan Destek Masası ile de başlayabilir. KontrolSoft Yazılım A.Ş. bu farklı giriş noktalarını aynı çalışma ortamında buluşturuyor.
 
-**Kişiselden kurumsala.** Şirketini kurduğunda kişi [kurulum adımlarında](platform/sirket-yapisi-ve-calisma-baglami.md#kurulus) hangi kişisel kayıtlarını kuruma taşıyacağını tek tek seçer. AI Contacts’taki kişiler açıkça kopyalanır, AI Files dosyaları üç seçenekli devirle şirkete geçer, kişisel posta kutusu devre girmez. Seçilmeyenler kişisel alanda kalır.
+**Kişiselden kurumsala.** Şirketini kurduğunda kişi [kurulum adımlarında](platform/sirket-yapisi-ve-calisma-baglami.md#kurulus) hangi kişisel kayıtlarını kuruma taşıyacağını tek tek seçer. AI Contacts’taki kişiler açıkça kopyalanır, AI Files dosyaları sahibinin kararıyla şirkete devredilir, kurumsal kopyası oluşturulur veya yalnız taslakta geçici olarak kullanılır, kişisel posta kutusu devre girmez. Seçilmeyenler kişisel alanda kalır.
 
 ## Ürün haritası
 
@@ -66,7 +66,7 @@ Mevcut ERP’nizi kullanmaya devam edebilirsiniz. [Entegrasyon Merkezi](urunler/
 
 **[Teyit ve bağımsız onay](platform/karar-ve-onay.md#teyit).** Kendi işleminizi teyit edebilirsiniz. Ajanın sizin adınıza açtığı bir talepte bağımsız onay gerekiyorsa karar başka bir yetkiliye gider.
 
-**Bulut ve müşteri düğümü.** Kurumsal kayıtlar kendi sunucunuzda veya Rebirth’ün sizin için barındırdığı müşteri düğümünde tutulur. ERP ve AI Files her iki kurulumda da kullanılabilir. [AI Files’ın hibrit seçeneğinde](urunler/ai-files.md#dosyanın-nerede-tutulacağını-siz-seçin) içerik müşterinin sunucusunda kalır. Buluta gidecek dosya bilgilerini müşteri onaylar. AI Mail’de bulut, AI Contacts ve AI Identity’de bulut ile cihaz birlikte öne çıkar. Düğümün bağlantı profili kullanılabilen hizmetleri belirler.
+**Bulut ve müşteri düğümü.** Kurumsal kayıtlar kendi sunucunuzda veya Rebirth’ün sizin için barındırdığı müşteri düğümünde tutulur. ERP ve AI Files her iki kurulumda da kullanılabilir. [AI Files’ın hibrit seçeneğinde](urunler/ai-files.md#dosyanın-nerede-tutulacağını-siz-seçin) içerik ile dosya kayıtlarının aslı müşterinin sunucusunda kalır. Buluta gidecek dosya bilgilerini müşteri onaylar. AI Mail’de bulut, AI Contacts ve AI Identity’de bulut ile cihaz birlikte öne çıkar. Düğümün bağlantı profili kullanılabilen hizmetleri belirler.
 
 | Profil | Bağlantı sınırı |
 |---|---|
@@ -197,7 +197,7 @@ Müşterinin [Sistem Yönetim Paneli (Node Admin)](platform/node-admin.md) kendi
 | **[Rebirth AI Identity](urunler/ai-identity.md)** | Rebirth Hesabı ile şirket üyeliği veya ticari lisans olmadan kullanılır. Parolaları, geçiş anahtarlarını ve doğrulama kodlarını yönetir. Identity Graph ile erişim kaybını prova eder, desteklenen sistemlerde ajanlara sırları vermeden işlem yetkisi tanırsınız. |
 | **[Rebirth AI Mail](urunler/ai-mail.md)** | Kişisel ve kurumsal kutulardan bekleyen yanıtları, taahhütleri ve yenilemeleri çıkarır. Güvenilirliğini sınadığınız ajanlara hesap bazında rutin işleri devredersiniz. Yazışma arşivlense de takip açık kalır. [Gelen e-postadan](urunler/ai-mail.md#gelen-e-postadan-iş-kaydına) sipariş, fırsat veya destek talebi taslağı hazırlayabilirsiniz. |
 | **[Rebirth AI Contacts](urunler/ai-contacts.md)** | Adını unuttuğunuz kişiyi birlikte yaptığınız işten bulursunuz. Aynı kartta arkadaşlık, müşteri ve tedarikçi geçmişini ayrı izinlerle görürsünüz. Rehber Kâhyası ile kayıtları düzenler, izin verdiğiniz iletişim işlerini asistana devredersiniz. |
-| **[Rebirth AI Files](urunler/ai-files.md)** | Dosyanın nerede ve hangi sürümüyle kullanıldığını görün. Dosya Kâhyası ile içeriğinden arayın, [Dosya Soy Ağacı](urunler/ai-files.md#dosya-soy-ağacı) ile ondan üretilenleri izleyin. [Dosya Talep Odası](urunler/ai-files.md#dosya-talep-odası) eksik belgeleri toplar. Bulut, hibrit, yerel ve harici bulut depolama seçeneklerinde yönetim Rebirth’te kalır. |
+| **[Rebirth AI Files](urunler/ai-files.md)** | Ayrıca satılmaz, ekosistemle birlikte gelir. Dosyanın nerede ve hangi sürümüyle kullanıldığını görün. Dosya Kâhyası ile içeriğinden arayın, [Dosya Soy Ağacı](urunler/ai-files.md#dosya-soy-ağacı) ile ondan üretilenleri izleyin. [Dosya Talep Odası](urunler/ai-files.md#dosya-talep-odası) eksik belgeleri toplar. Bulut, hibrit, yerel ve harici bulut depolama seçeneklerinde yönetim Rebirth’te kalır. |
 
 </details>
 

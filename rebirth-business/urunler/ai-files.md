@@ -24,7 +24,7 @@ Son kullanılanlara, favorilere ve sizinle paylaşılanlara doğrudan ulaşırs�
 
 ### Gelenler ve akıllı dosyalama
 
-Henüz bir kayda bağlamadığınız yüklemeleri **Gelenler** içinde toplarsınız. Kişisel alanınızın ve şirketinizin Gelenler’i ayrıdır. Şirket alanına yüklediğiniz dosya baştan şirketindir; kitaplık kuralı başkasına izin vermedikçe yalnız siz görürsünüz. Dosyanın kime ait olacağını bulunduğunuz alan belirler ve ekranda yazar. Her yüklemede ayrıca sorulmaz.
+Henüz bir kayda bağlamadığınız yüklemeleri **Gelenler** içinde toplarsınız. Kişisel alanınızın ve şirketinizin Gelenler’i ayrıdır. Şirketin Gelenler’i kurumsal alanda özel bir kitaplıktır: yüklediğiniz dosya baştan şirketindir, kitaplık kuralı başkasına izin vermedikçe yalnız siz görürsünüz. Yönetmek görmek değildir; kitaplık kuralı açmadıkça yönetici dosyaların adını, sayısını ve boyutunu da görmez. Ayrıldığınızda bu dosyalar yetkili kurtarma sürecine girer, kendiliğinden kimseye açılmaz. Dosyanın kime ait olacağını bulunduğunuz alan belirler ve ekranda yazar. Her yüklemede ayrıca sorulmaz.
 
 Dosya Kâhyası izinli içeriği ve dosya adlarını inceleyerek belge türü, yeni ad, hedef klasör ve ilgili kayıt önerir. Örneğin bir taramadaki şirket adı, fatura tarihi ve belge numarasından anlaşılır bir dosya adı üretir. Özgün ad ve kaynak geçmişte korunur.
 
@@ -56,7 +56,7 @@ Görselin hangi varyantlara aktarılacağını [ERP’deki ürün kuralları](er
 
 <img src="gorseller/drive-secici.svg" width="760" alt="Dosya seçildiğinde ERP alanına D-1048 kimliği, küçük önizleme ve dosya adı dönüyor.">
 
-**Dosya yerinde kalır.** ERP alanına dosya kimliği (`id`), küçük önizleme (`thumbnail`) ve dosya adı gelir. İş gerektiriyorsa seçtiğiniz sürüm de kaydedilir. Ürün kartını kaydettiğinizde bu bağ kullanım defterine yazılır; vazgeçerseniz iz kalmaz. Her açılışta ilgili şirket ve erişim yetkisi doğrulanır.
+**Dosya yerinde kalır.** ERP alanına dosya kimliği (`id`), küçük önizleme (`thumbnail`) ve dosya adı gelir. İş gerektiriyorsa seçtiğiniz sürüm de kaydedilir. Ürün kartını kaydettiğinizde görsel ve kullanım kaydı birlikte işlenir; biri tamamlanamazsa görsel karta bağlanmaz. Görseli sonradan eklediğinizde veya değiştirdiğinizde de böyledir. Önizleme ve vazgeçilen seçim kullanım kaydı oluşturmaz. Her açılışta ilgili şirket ve erişim yetkisi doğrulanır.
 
 [AI Mail’den](ai-mail.md#gelen-e-postadan-iş-kaydına) bir sözleşme ekini kaydederken şirketi, klasörü ve bağlanacak kaydı önizlersiniz. Onayladığınız ek seçtiğiniz alana kaydedilir. Kaydedilmemiş bir ek, kesinleşecek kaydın dayanağı olamaz. Dosyayı paylaşmak kaynak yazışmayı paylaşmaz.
 
@@ -74,11 +74,13 @@ Bağlama biçimini genellikle işin kuralı belirler. Her dosya seçiminde yenid
 | Sürüme sabit | Canlı CMS sayfası ve gönderilen T-826 | Canlı sayfa yeni yayına kadar üçüncü sürümü gösterir. Gönderilen teklif aynı sürümü korur. |
 | Kesinleşince sabit | Muhasebe fişinin dayanağı | Taslak günceli izler. Kesinleştiği anda kullanılan sürüm korunur. |
 
-[Rebirth CMS’te yayına aldığınız sayfa](cms.md#yayin) o yayında kullanılan görsel sürümüne bağlı kalır. Yeni dosyayı önce taslakta incelersiniz. CMS bu görselleri [ortak dosya hizmetinden](../platform/dosya-hizmeti.md) alır.
+Bağlama biçimi, kullanımın sürüp sürmediğini veya dosyanın korunup korunmadığını söylemez. Bunları kullanım satırında ayrıca görürsünüz. Canlı sayfadaki görsel sürüme sabittir ve kullanımı sürer; yayından kalkan sayfada aynı görselin kullanımı sona ermiştir.
+
+[Rebirth CMS’te yayına aldığınız sayfa](cms.md#yayin) o yayında kullanılan görsel sürümüne bağlı kalır. Yeni dosyayı önce taslakta incelersiniz. Taslak ile her yayın ayrı kayıttır; taslaktaki değişiklik canlı sayfaya geçmez. CMS bu görselleri [ortak dosya hizmetinden](../platform/dosya-hizmeti.md) alır.
 
 <img src="gorseller/drive-sabitle.svg" width="800" alt="Taslak fiş ikinci sürümden üçüncüye geçer. Kesinleşince üçüncü sürüme sabitlenir ve sonraki yüklemeden etkilenmez.">
 
-Dayanağın sabitlenmesiyle fişin kesinleşmesi birlikte gerçekleşir. İlgili sürüm korunamıyorsa fiş taslakta kalır. Bir uygulama dolaylı etkileri bildiremiyorsa **Kapsam eksik** uyarısı görürsünüz. Yetki dışındaki kayıtların adı ve sayısı gizlenir. Boş liste, dosyanın her yerde kullanım dışı olduğu anlamına gelmez.
+Dayanağın sabitlenmesiyle fişin kesinleşmesi birlikte gerçekleşir. İlgili sürüm korunamıyorsa fiş taslakta kalır. Bir uygulama dolaylı etkileri bildiremiyorsa **Kapsam eksik** uyarısı görürsünüz. Bozuk veya eksik bir kullanım kaydı bundan farklıdır: inceleme açılır, faturanız veya fişiniz bu yüzden geçersiz sayılmaz. Etki önizlemesinden sonra koşullar değiştiyse işlem uygulanmadan önce yeniden değerlendirilir. Yetki dışındaki kayıtların adı, sayısı, şirketi ve türü gizlenir. Boş liste, dosyanın her yerde kullanım dışı olduğu anlamına gelmez.
 
 ### Dosya Soy Ağacı
 
@@ -86,7 +88,7 @@ Fotoğraftaki rengin yanlış olduğunu fark ettiniz. **“Bu fotoğraftan üret
 
 <img src="gorseller/drive-soy.svg" width="800" alt="Özgün fotoğraftan web ve baskı görselleri türetilmiş. Gönderilen teklif özgün sürüme bağlı.">
 
-Her türevde kaynak sürümü ve uygulanan işlemi görürsünüz. Kâhyanın benzerlikten çıkardığı olası bağlar ayrıca işaretlenir. Yeni bir görsel yayımlamak gönderilmiş teklifi değiştirmez. Düzeltme gerekiyorsa yeni belge düzenlersiniz.
+Her türevde kaynak sürümü ve uygulanan işlemi görürsünüz. Yapay zekânın ürettiği özet de hangi sürümden çıktığını ve doğrulanıp doğrulanmadığını gösterir; üçüncü sürümün özeti dördüncünün özeti gibi sunulmaz. Kâhyanın benzerlikten çıkardığı olası bağlar ayrıca işaretlenir. Yeni bir görsel yayımlamak gönderilmiş teklifi değiştirmez. Düzeltme gerekiyorsa yeni belge düzenlersiniz.
 
 ### Zaman Çizgisi
 
@@ -112,7 +114,7 @@ Teklif hazırlarken kendi çektiğiniz bir fotoğrafı kullanmak istiyorsunuz. �
 
 **Şirkete devret** sahipliği değiştirir ve yükleyen bilgisini korur. **Kurumsal kopya oluştur** kişisel aslı sizde bırakır. **Geçici referans** yalnızca izinli taslak çalışmasında kullanılabilir. Kesinleşecek kaydın dayanağı için devir veya kurumsal kopya gerekir. Böylece çalışan ayrılsa da şirket kullandığı sürümü açabilir.
 
-Karar sizindir, ancak hedef şirketin kabul kuralları da uygulanır. Devirde yalnız seçtiğiniz sürüm geçer; eski kişisel sürümlerin adını ve sayısını şirket görmez. Geçici referans verdiğiniz dosyayı siler veya şirketten ayrılırsanız taslak durur, dosyanın artık kullanılamadığı yazar. Zorunlu bir dayanaksa sorumluya görev açılır ve kayıt tamamlanana kadar kesinleşmez. İsteğe bağlı bir ek kesinleşmeyi durdurmaz.
+Karar sizindir, ancak hedef şirketin kabul kuralları da uygulanır. Devirde dosya üzerindeki kişisel sahipliğiniz ve erişiminiz sona erer; şirkette ancak size verilen yetkiyle açarsınız. Dosyayı başka kişisel işlerinizde kullanıyorsanız etkisini devirden önce görürsünüz. Yalnız seçtiğiniz sürüm geçer; eski kişisel sürümlerin adını ve sayısını şirket görmez. Geçici referans verdiğiniz dosyayı siler veya şirketten ayrılırsanız taslak durur, dayanağın artık kullanılamadığı yazar. Kişisel dosyanızın adı ve içeriği kimseye açıklanmaz. Zorunlu bir dayanaksa sorumluya görev açılır ve kayıt tamamlanana kadar kesinleşmez. İsteğe bağlı bir ek kesinleşmeyi durdurmaz.
 
 ### Montaj çizimini değiştirirsem eski ders de değişir mi?
 
@@ -135,10 +137,10 @@ Klasörü bir ekiple, dosyayı seçtiğiniz kişilerle paylaşabilirsiniz. Taş�
 | Yerleşim | Nerede çalışır? |
 |---|---|
 | Bulut | Kişisel dosyalarınızı bulutta saklayabilirsiniz. Kurumsal bulut yerleşiminde şirketinize ayrılmış özel sunucu seçebilirsiniz. |
-| Hibrit | İçerik ile sürüm, kullanım ve koruma kayıtlarının aslı kendi sunucunuzda kalır. Arayüz bulutta çalışır. Dosya adları, klasörler ve etiketler gibi buluta gidecek bilgileri görerek bu seçimi onaylarsınız. |
+| Hibrit | Dosyanın içeriği, kimliği, sürümleri, kullanım ve koruma kayıtlarının aslı kendi sunucunuzda kalır. Bulut yalnız izin verdiğiniz görünümü sunar, ikinci bir asıl kayıt tutmaz. Dosya adları, klasörler ve etiketler gibi buluta gidecek bilgileri görerek bu seçimi onaylarsınız. |
 | Yerel | Dosya içeriği, bilgileri ve yönetim arayüzü kendi düğümünüzde kalır. |
 
-**Hibritte dosyayı nasıl açarsınız?** Kurum ağından veya şirket VPN’inden doğrudan kendi sunucunuzdan. Yönetici isterse sunucunuzun başlattığı şifreli aktarmayı da açar; o durumda dosya şifreli olarak Rebirth üzerinden geçer ve bu ekranda yazar. İki yol da yoksa dosya listelenir, neden açılmadığı gösterilir. Önizleme, okunan metin, özet ve arama dizini de sunucunuzda üretilir; izniniz olmadan buluta gitmez. Yapay zekâ ya sunucunuzdaki modelle çalışır ya da bulutta işlemeye siz izin verirsiniz. Sunucunuzun interneti kesildiğinde kurum içinde çalışmaya devam edersiniz.
+**Hibritte dosyayı nasıl açarsınız?** Kurum ağından veya şirket VPN’inden doğrudan kendi sunucunuzdan. Yönetici isterse sunucunuzun başlattığı şifreli aktarmayı da açar; o durumda dosya şifreli olarak Rebirth üzerinden geçer ve bu ekranda yazar. İki yol da yoksa dosya listelenir, neden açılmadığı gösterilir. Önizleme, okunan metin, özet ve arama dizini de sunucunuzda üretilir; izniniz olmadan buluta gitmez. Yapay zekâ ya sunucunuzdaki modelle çalışır ya da bulutta işlemeye siz izin verirsiniz. Sunucunuzun interneti kesildiğinde, erişim ve koruma doğrulanabildiği sürece kurum içindeki yerel arayüzde çalışmaya devam edersiniz. Bulut arayüzü sunucunuza ulaşamıyorsa uzaktan işlem tamamlanmaz.
 
 **Harici bulut depolama hesabınız** seçilebilir bir depolama hedefidir. [Store](store.md) üzerinden edindiğiniz bağlantıyı [Bağlantılarım](baglantilarim.md) içinde yetkilendirirsiniz. İçerik o hesapta tutulur. Rebirth içindeki seçim, sürüm ve erişim işlemlerini yine ortak dosya hizmeti yönetir.
 
@@ -160,13 +162,17 @@ Bağlantıya süre sınırı koyabilir ve erişimi geri çekebilirsiniz. Daha ö
 
 ### Bağlantıyı kaldırmak, arşivlemek ve imha etmek
 
-Bir kayıttan bağlantıyı kaldırdığınızda diğer kullanımlar sürer. Arşivleme dosyayı günlük çalışma alanından ayırır. Süren bir kullanımı veya koruması bulunan dosya çöpe taşınamaz. Canlı bir sayfadaki görsel, sürümü sabit olsa da süren kullanımdır. Sayfa yayından kalkınca kullanım sona erer; görsel ancak eski yayına dönme süresi de dolunca serbest kalır. Bu süreyi şirketiniz belirler. Çöpe taşınan dosyanın Rebirth üzerinden verilen dış paylaşım bağlantıları kapanır. Geri yükleme eski paylaşımları yeniden açmaz.
+Bir kayıttan bağlantıyı kaldırdığınızda diğer kullanımlar sürer. Arşivleme dosyayı günlük çalışma alanından ayırır. Süren bir kullanımı veya koruması bulunan dosya çöpe taşınamaz. Canlı bir sayfadaki görsel, sürümü sabit olsa da süren kullanımdır. Sayfa yayından kalkınca kullanım sona erer. Eski yayına dönebilmeniz için görsel bir süre veya belirli sayıda yayın boyunca korunur; sınırı şirketiniz belirler. Sınır aşılınca o yayına dönüş seçeneği ve bu koruma birlikte kalkar. Dosyanın başka kullanımı veya koruması varsa o sürer. Çöpe taşınan dosyanın Rebirth üzerinden verilen dış paylaşım bağlantıları kapanır. Geri yükleme eski paylaşımları yeniden açmaz.
 
-Engelin nedeni görme yetkiniz dışındaysa ayrıntı verilmez: **“Bu dosya korunduğu için şu anda çöpe taşınamaz. İnceleme isteyebilirsiniz.”**
+Engelin nedeni görme yetkiniz dışındaysa ayrıntı verilmez: **“Bu dosya korunduğu için şu anda çöpe taşınamaz. İnceleme isteyebilirsiniz.”** Gizli bir kullanımda da hukuki korumada da aynı iletiyi görürsünüz; imhada da böyledir. İncelemenin yanıtı gizli nedeni açıklamaz. **İncelemeye gönderildi** yalnız gerçekten bir inceleme açıldığında yazar.
 
 Kalıcı imha ayrı yetki ve insan onayı ister. Saklama süresi, hukuki koruma ve tarihsel kullanımlar denetlenir. Koruma durumu doğrulanamıyorsa imha başlamaz, sağlayıcı sonucu doğrulayamıyorsa tamamlanmış görünmez. Klasör silmek veya bağlantıyı kaldırmak bu korumayı aşmaz.
 
-Dosyayla birlikte ondan üretilen okunmuş metin, özet, önizleme ve arama bilgisi de silinir. Yedekler kendi döngüsü sonunda temizlenir. Bir karara dayanak yaptığınız özet veya ayrı kullanılan bir web görseli artık kendi dosyasıdır ve kendi kurallarına uyar. Dosyayı kullanan kesinleşmiş fiş değişmez; dayanağın ne zaman ve hangi gerekçeyle imha edildiğini gösterir.
+Dosyayla birlikte ondan üretilen ve yeniden üretilebilen okunmuş metin, özet, önizleme ve arama bilgisi de silinir. Bir karara dayanak yaptığınız özet veya ayrı kullanılan bir web görseli ise artık kendi dosyasıdır. Kaynağın erişim kısıtlarını korur, kimseye yeni erişim açmaz ve kendi koruması sürüyorsa silinmez. Hukuki koruma, kapsama alınan bu dosyaları da korur.
+
+İmha ekranı dosyanın kendisini, ayrı dosyaları, yedekleri ve dışarıya verilmiş kopyaları ayrı gösterir. Yedekler kendi döngüsü sonunda temizlenir. Rebirth’ün denetleyemediği bir kopya için “silindi” yazmaz.
+
+Dosyayı kullanan kesinleşmiş fiş değişmez. Üzerinde dayanağın imha edildiği, tarihi ve görebileceğiniz gerekçe kalır; dosyanın adı ve içeriği kalmaz.
 
 ### Olağandışı hareket ve kurtarma
 
@@ -238,7 +244,8 @@ Her iki yanıtta da hangi işlemin hangi belgenin hangi sürümüne dayandığı
 | Kişisel alandan devir, kopya veya geçici referans | Kullanılabilir | Yok; dosya bilgisayardan yüklenir | Yok; dosya bilgisayardan yüklenir |
 | Dosya Talep Odası daveti ve dış paylaşım | Kullanılabilir | Yok | Yok |
 | Hibrit yerleşim ve harici depolama | Kullanılabilir | Yok | Yok |
-| Dosya Kâhyası ve içerikten arama | İzinli model | Yerel model varsa | Yerel model varsa |
+| Ada, etikete ve okunmuş metne göre arama | Kullanılabilir | Kullanılabilir | Yerel ağda |
+| Dosya Kâhyası, görsel arama ve belge karşılaştırma | İzinli model | Yerel model varsa | Yerel model varsa |
 
 Kısıtlı profilin genel kuralı [README](../README.md#veri-yeri)’dedir.
 

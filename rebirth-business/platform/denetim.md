@@ -33,7 +33,7 @@ Uygulamalardaki geçmiş ekranları (Teslimat geçmişi, Çıktı geçmişi, Ça
 
 ## Kayıt bütünlüğü
 
-Denetim geçmişine yeni kayıt eklenir. Bir düzeltme, önceki işlemi silmeden ona bağlanır. Bütünlük kontrolü geçmişteki değişikliklerin tespit edilmesini sağlar. Parolalar, erişim belirteçleri ve gereksiz kişisel içerik kayda girmez.
+Denetim geçmişine yeni kayıt eklenir. Bir düzeltme, önceki işlemi silmeden ona bağlanır. Bütünlük kontrolü geçmişteki değişikliklerin tespit edilmesini sağlar. İmha edilen bir dosyanın kanıtı da burada kalır: ne zaman, hangi kuralla ve kimin onayıyla. Kanıtı okumak için dosyanın veya [ortak dosya hizmetinin](dosya-hizmeti.md) erişilebilir olması gerekmez. Parolalar, erişim belirteçleri ve gereksiz kişisel içerik kayda girmez.
 
 Bağlı profilde müşteri isterse doğrulama için içeriksiz bir denetim özetinin dışarıda tutulmasına ayrıca izin verir. Bu seçenek başlangıçta kapalıdır. Sağlık verisi paylaşımı veya lisans doğrulaması bu izni vermez.
 
