@@ -246,7 +246,7 @@ Bağımsız AI Files tasarlanırken kullanılacak notlardır. **Yön:** genel bi
 | Yetenek (K) | Yeri |
 |---|---|
 | Dosya Kâhyası'nın dosyalama önerileri | **Gelenler**; seçilenler birlikte incelenir |
-| Etki önizlemesi | "Yeni sürüm yükle" akışının son adımı; kullanım yoksa açılmaz |
+| Etki önizlemesi | "Yeni sürüm yükle" akışının son adımı. Yalnız hiçbir kullanım ve etki bulunmadığı güvenle doğrulanırsa ve adımın atlanması gizli kullanım bilgisi sızdırmazsa önizleme atlanabilir. Boş görünür liste yokluk kanıtı değildir; eksik kapsamda güvenli değerlendirme atlanmaz. Ekran davranışı gizli kullanımın varlığını da ele vermez. |
 | Dosya Soy Ağacı | Sağ panelde Sürümler'in altında **Türetilenler** |
 | Zaman Çizgisi | Adres çubuğunun sonunda tarih seçici: "15 Kasım'daki hâli" (salt okunur, üstte şerit) |
 | Belge karşılaştırma | İki dosya seçilince eylem çubuğunda **Karşılaştır** |
