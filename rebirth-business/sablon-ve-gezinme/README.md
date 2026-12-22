@@ -20,7 +20,7 @@ Ekranı olan her Rebirth ürününün gezinmesini yazılı hâle getiriyoruz: ü
 | 4 | [09 · Operasyon ailesi](09-operasyon.md): Destek Masası · Servis Yönetimi · MRP · C2C | Taslak 2; değerlendirme işlendi, karar onaylı |
 | 5 | [10 · Çalışan ve bilgi ailesi](10-calisan-ve-bilgi.md): HR · WORK · LMS · Meridian | Taslak 2; değerlendirme işlendi, kararlar onaylı |
 | 6 | [11 · AI uygulamaları](11-ai-uygulamalari.md): AI Mail · AI Contacts · AI Files · AI Identity. **Yalnız ekleme istekleri** (P11); AI Files için tasarım notları | Taslak 5; değerlendirme işlendi, mutabık |
-| 7 | [12 · Platform ekranları](12-platform-ekranlari.md): Otomasyon · Entegrasyon Merkezi · Veri Entegrasyon Stüdyosu · Çıktı Merkezi · İletişim Merkezi · Satış ve Yayın Noktaları · Sistem Sağlığı · Node Admin · Merkez Paneli · Login · Rebirth Status | **Taslak 1; değerlendirme bekleniyor** |
+| 7 | [12 · Platform ekranları](12-platform-ekranlari.md): Otomasyon · Entegrasyon Merkezi · Veri Entegrasyon Stüdyosu · Çıktı Merkezi · İletişim Merkezi · Satış ve Yayın Noktaları · Sistem Sağlığı · Node Admin · Merkez Paneli · Login · Rebirth Status | Taslak 2; değerlendirme işlendi, kararlar onaylı |
 | 8 | Çapraz denetim ve prototip brief'i | Her şey yazıldıktan sonra |
 
 Sıra Mustafa tarafından onaylandı (21 Aralık).
@@ -63,14 +63,13 @@ Son okunan kaynak sürümleri: Companies `5dcc3a2` (yalnız AI Files değişikli
 ## Bekleyen kararlar
 
 1. "Cari"nin İngilizce karşılığı.
-1. Sürüm kanalını kim değiştirir: müşteri mi, KontrolSoft mu (12 §11.3).
-1. Stüdyo'da aktarılan kayıtların topluca geri alınması (12 §5).
 1. `G` sonrası kısayol harfleri (kullanıcı testi) ve Tezgâh'taki sınırı (06 S3).
 
 **Onaylananlar (Mustafa, 21 Aralık):** CRM kapanış sonuçları, iki başarı oranı ve erteleme · ilk açılış ekranı (06 §2.1) · Store'da fiyatı görme ile satın almanın ayrı yetki olması (07 §4.1) · düğümler arasında kontrollü hak tahsisi (07 §6.1) · B2B'de salt okunur "Bayi gözüyle gör" (08 §4) · güvenli çevrimdışı saha (01 P9). İlk onaydan sonraki beşi ChatGPT'nin belirttiği kapsam ve güvenlik koşullarıyla.
 Tur 4: ustanın yayımlanmış plan içinde kontrollü olarak başka işe geçebilmesi (09 §4.3), aynı koşullarla.
 Tur 5: Meridian sayfasının sahibinin bağlama göre belirlenmesi ve kişisel karardan WORK'e açık sahiplik geçişi (10 §5.1–5.2) · çevrimdışı güvenlik sınırı (01 P9), ek koşullarla.
 Tur 6 yönü: AI Mail, AI Contacts ve AI Identity'nin şablonu değiştirilmez, yalnız ekleme istenir; eklemeler AI Mail'in yeni tasarımına gider; bağımsız AI Files ayrıca tasarlanacak (01 P11).
+Tur 7 (22 Aralık): sürüm kanalını yetkili müşteri yöneticisi seçer, varsayılan kararlı (12 §11.3) · kesinleşmiş aktarımlar için genel toplu geri alma yok, prova güçlendirilir (12 §5).
 
 ## Katalog sayfalarına sonra işlenecekler
 

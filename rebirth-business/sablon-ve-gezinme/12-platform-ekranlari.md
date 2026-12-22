@@ -1,6 +1,6 @@
-# Platform ekranları gezinmesi · Taslak 1
+# Platform ekranları gezinmesi · Taslak 2
 
-22 Aralık 2026 · Tur 7; ChatGPT değerlendirmesi bekleniyor. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.5'e, [ortak ekranlara](06-ortak-ekranlar.md) ve [yönetim ailesine](07-yonetim.md) dayanır; onlarda yazılan burada yinelenmez.
+22 Aralık 2026 · Tur 7; ChatGPT değerlendirmesi ve Mustafa'nın iki kararı işlendi, sonuçlar bölüm 18'de. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.5'e, [ortak ekranlara](06-ortak-ekranlar.md) ve [yönetim ailesine](07-yonetim.md) dayanır; onlarda yazılan burada yinelenmez.
 
 **Kapsam:** [Otomasyon](#otomasyon) · [Entegrasyon Merkezi](#entegrasyon) · [Veri Entegrasyon Stüdyosu](#studyo) · [Çıktı Merkezi](#cikti) · [İletişim Merkezi](#iletisim) · [Satış ve Yayın Noktaları](#noktalar) · [Sistem Sağlığı](#saglik) · [Node Admin](#node) · [Merkez Paneli ve Lisans Merkezi](#merkez) · [Login](#login) · [Rebirth Status](#status). Bir ekranı yapan yalnız bölüm 1–2'yi ve o ekranın bölümünü okur.
 
@@ -28,13 +28,15 @@ Bu ekranların çoğunu iş kullanıcısı hiç açmaz. O, işi kendi uygulamas�
 
 ### 1.1 Bir bağlantı, üç yer
 
-En çok karışacak üçlü budur; **aynı bağlantı üç kez listelenmez**.
+En çok karışacak üçlü budur. **Tek bağlantı kimliği, tek sahiplik kaydı, farklı amaca hizmet eden görünümler:** aynı bağlantı iki ekranda görünebilir, ikinci bir bağlantı kaydı ya da ikinci bir yönetim yolu oluşmaz.
 
 | | Bağlantılarım | Entegrasyon Merkezi | Gizli Anahtarlar |
 |---|---|---|---|
 | Soru | Kimin, kim kullanabilir? | Çalışıyor mu, ne taşıdı? | — |
 | Yapılan | Bağla, izin ver, yetkiyi yenile, kaldır | Aktarımı izle, hatayı çöz, esas sistemi seç | Ekranı yok; değeri kimse okuyamaz (K) |
 | Bağlantının adı tıklanınca | — | Bağlantılarım'daki **aynı kart** | — |
+
+Entegrasyon Merkezi teknik sorumluya bütün sorunlu bağlantıları **yan yana** gösterir. Bağlantıyı yönetme yetkisi olmayan teknik sorumlu kartın yalnız izinli teknik bilgilerini görür; *Yetkiyi yenile* ve *İzinleri düzenle* ona açılmaz. İş kaydının oluşması ve kesinleşmesi her zaman ilgili uygulamanındır.
 
 ### 1.2 Bir kesinti beş kişiye nasıl görünür?
 
@@ -44,7 +46,7 @@ E-belge sağlayıcısı 14.32'de sustu, 14.55'te döndü (K örnek).
 |---|---|---|
 | Muhasebe | Home: "37 fatura bekliyor" → Kesinti raporu | Belirsiz iki faturayı incelemek |
 | BT yöneticisi | Entegrasyon Merkezi: bağlantı 18 dakikadır yanıt vermiyor | Durumu sorgulamak |
-| Düğüm yöneticisi | Node Admin: kuyruk birikiyor. **Fatura sayısı yok** (K) | İzinli bakım adımı |
+| Düğüm yöneticisi | Node Admin: kuyruk birikiyor, uzunluğu yazar; bunların **fatura olduğu yazmaz** (K) | İzinli bakım adımı |
 | Akış sahibi | Otomasyon: 4 çalıştırma bekliyor | Akışı duraklatmak |
 | KontrolSoft | Yalnız düğüm izlemeye açıksa "Kısmi aksama" (K) | Müşterinin verdiği izin kadar |
 
@@ -61,7 +63,7 @@ E-belge sağlayıcısı 14.32'de sustu, 14.55'te döndü (K örnek).
 | Ç16 | Bağlantı yönetimi hem Entegrasyon Merkezi'nin hem Bağlantılarım'ın işi gibi okunuyor | Bölüm 1.1. Kurma ve izin yalnız **Bağlantılarım**'da |
 | Ç17 | Katalog **Çıktı Merkezi**, prototip "Şablon ve çıktı tasarımı"; katalog **Çıktı geçmişi**, prototip "Çıktı kayıtları"; ERP belgesi "Yazdır" (03 §6), katalog **Çıktı Al** | Katalogdaki adlar. ERP'deki "Yazdır" düğmesi **Çıktı al** olur; 03 Tur 8'de düzeltilir |
 | Ç18 | İletişim'in "gönderim", Lojistik'in "gönderi" ve "teslimat" sözcükleri menüde birbirine çok yakın | İletişim'de menü adı **İletiler**. "Teslimat geçmişi" yalnız iletinin içindeki bölümdür |
-| Ç19 | Sürüm kanalları katalogda Merkez Paneli'nde, canlı sistemde Lisans Merkezi'nde. Ayrıca canlı ekranda KontrolSoft kanalı **değiştirebiliyor**; katalogda kanalı ve kurulum zamanını **müşteri** seçiyor | Sürüm işi **Merkez Paneli**'nin; kanalı müşteri seçer (bölüm 11.3, soru 5) |
+| Ç19 | Sürüm kanalları katalogda Merkez Paneli'nde, canlı sistemde Lisans Merkezi'nde. Canlı ekranda KontrolSoft kanalı değiştirebiliyor; katalogda müşteri seçiyor | **Karar (Mustafa, 22 Aralık):** kanalı yetkili müşteri yöneticisi seçer (§11.3). Sürüm işi Merkez Paneli'nindir |
 | Ç20 | Canlı Lisans Merkezi "İşlerim", "Bayi", "ikinci onay" diyor; sözlük **Lisans işleri**, **Rebirth iş ortağı**, **bağımsız onay** | Sözlük. Yalnız metin değişir, menü sırası korunur |
 | Ç21 | Sistem Sağlığı'nın kendi ekranı var mı, yazılı değil | Ayrı uygulama değildir; iki yüzü vardır (bölüm 9) |
 | Ç22 | Stüdyo "Tümü menüsünden" açılıyor; Tümü yalnız Tezgâh'ta var | Tezgâh'ı olmayan kullanıcı listedeki **İçe aktar**'dan ve komuttan açar |
@@ -71,7 +73,7 @@ E-belge sağlayıcısı 14.32'de sustu, 14.55'te döndü (K örnek).
 | Ekran | Kip | Hub'da | Ana giriş |
 |---|---|---|---|
 | Otomasyon | Tek yüzey; tasarımcı geniş | **Uygulamalarım**'da (ayrı ürün hakkı, K) | Uygulamadaki **Akış kur** |
-| Entegrasyon Merkezi · Çıktı Merkezi · İletişim Merkezi | Tek yüzey, solda gezinme; Tezgâh'ta pencere | **Kurum**'da, yalnız o iş kendisine verilmiş kişiye | İlgili kayıttaki uyarı ya da eylem |
+| Entegrasyon Merkezi · Çıktı Merkezi · İletişim Merkezi | Tek yüzey, solda gezinme; Tezgâh'ta pencere | **Kurum**'da, üç koşulla (aşağıda) | İlgili kayıttaki uyarı ya da eylem |
 | Veri Entegrasyon Stüdyosu | Tam ekran, adımlı | Hayır | Listedeki **İçe aktar** |
 | Satış ve Yayın Noktaları | Ortak kayıt ekranı (K6) | Hayır | Kullanan uygulama |
 | Kesinti raporu | Tek sayfa | Hayır | Home kartı, bildirim |
@@ -79,7 +81,7 @@ E-belge sağlayıcısı 14.32'de sustu, 14.55'te döndü (K örnek).
 | Merkez Paneli · Lisans Merkezi | Bağımsız; müşteri Hub'ında yok (K DS) | Hayır | Kendi adresi |
 | Login · Status | Ortak çubuk yok | Hayır | Her uygulama · kendi adresi |
 
-**Hub kalabalıklaşmaz:** Üç merkez yalnız görevli kişiye çizilir. Küçük işletmede hiçbiri görünmez; sahibi bağlantıyı Bağlantılarım'dan, belge görünümünü **Çıktı al › Bu şablonu düzenle**'den yönetir (T1).
+**Hub'da görünürlük işletmenin büyüklüğüne bağlı değildir (T0).** Bir merkez üç koşul birlikte sağlanınca çizilir: yetenek kullanılabilir · kullanıcı o iş için yetkili · ekran bağlantı profiline uygun. Beş kişilik işletmenin yetkili sahibi üçünü de görür; bin kişilik şirketin satış temsilcisi hiçbirini görmeyebilir. Merkeze hiç girmeden de iş yürür: bağlantı Bağlantılarım'dan, belge görünümü **Çıktı al › Bu şablonu düzenle**'den yönetilir.
 
 ### 2.3 Üç merkezin ortak kuralları
 
@@ -87,7 +89,8 @@ E-belge sağlayıcısı 14.32'de sustu, 14.55'te döndü (K örnek).
 - **Yeniden dene her satırda yoktur.** Düğme işlemin tekrar politikasından gelir (K). Ödeme ve e-belgede sonuç belirsizse yerine **Durumu sorgula** ve **İncelemeye al** çizilir.
 - **Beş durum her yerde aynı sözcüktür:** Sırada · Kabul edildi · Tamamlandı (iletide **Teslim edildi**) · Başarısız · **Belirsiz** (K). Belirsiz, başarısız gibi kırmızı yazılmaz.
 - **Geçmişin üst adı İşlem Zinciri'dir** (K). Çalıştırma, çıktı ve teslimat geçmişi onun ürün içindeki görünümleridir; hepsinde **İşlem Zinciri'nde gör** vardır. Bu ekranlara ayrı "Denetim" satırı konmaz.
-- **Onay burada verilmez.** Akışta bekleyen karar İşlerim'de ve kaynak kayıttadır; bu ekranlar yalnız "Onay bekliyor · Ayşe Demir" yazar.
+- **Ticari iş akışının onayı burada verilmez.** Karar İşlerim'de ve kaynak kayıttaki ortak karar kartındadır; üç merkez ve Otomasyon yalnız "Onay bekliyor" yazar. Onaycının adı ancak onu görmeye yetkili kişiye çizilir.
+- **Kendi güvenlik alanında kalan onaylar:** Node Admin'in geri yükleme ve destek erişimi onayları Node Admin'de, Lisans Merkezi'nin hak değişikliği onayları Lisans Merkezi'ndedir; İşlerim'e taşınmaz.
 
 ---
 
@@ -143,6 +146,8 @@ Form ile tasarımcı **aynı akışın iki görünümüdür**; formla kurulan ta
 | Çalıştırma | Duran adımı aç | Politika izin veriyorsa **Bu adımdan sürdür** | Durdur · Kaynak kaydı aç · İşlem Zinciri'nde gör |
 
 - **Duraklat** yeni başlamayı durdurur; süren çalıştırmalar için ayrıca sorar: *Bitsinler · Onlar da dursun*.
+- **Başka şirkette kullan** tasarımı kopyalar, yetkiyi kopyalamaz. Sonuç hedef şirkette **taslaktır**; şunlar boş gelir ve yeniden seçilir: hizmet kimliği · bağlantılar · ajan izinleri · sorumlu ve onaycılar · şirkete özgü kayıtlar · gönderici hesapları. Eksikler tek listede durur, bitmeden yayımlanmaz.
+- **Sürümün sabit olması yetkinin sabit olması değildir.** Başlamış çalıştırma eski sürümle biter; izin ve iş koşulu her kritik adımda yeniden kontrol edilir.
 - Çalıştırma satırı durduğu nedeni yazar: "Onay bekliyor", "Yetki kalkmış", "Koşul değişti: ödeme geldi" (K).
 - **Sağ tık:** Aç · Çalıştırmaları gör · Kopyala. Duraklat ve Arşivle sağ tıkta yoktur.
 - **Telefon:** `Genel bakış | Akışlar | Çalıştırmalar | Ara`. Durumu görmek ve duraklatmak vardır; tasarım masaüstündedir. `+` yoktur.
@@ -193,15 +198,20 @@ Sol gezinmesi yoktur; **iş adım adım ilerler**. Açıldığı yere göre baş
 |---|---|---|
 | 1 · Dosya | Yükle ya da seç; tanınan şablon önerilir | — |
 | 2 · Eşle | Solda kaynak sütun ve örnek değer, ortada öneri ve güven, sağda hedef alan | Zorunlu alanlar eşli |
-| 3 · Önizle | Satır başına oluşacak kayıt; süzgeç: Hazır · Eksik · Olası mükerrer · Karar bekleyen | Karar bekleyen kalmadı ya da dışarıda bırakıldı |
-| 4 · Aktar | Şirket, kayıt sayısı, neyin değişeceği; düğme söyler: "182 ürünü Mobilya A.Ş.'ye aktar" | Hedefte işlem yetkisi |
-| Sonuç | Oluşan, güncellenen, atlanan; **Şablon olarak kaydet**; açıldığı listeye dön | — |
+| 3 · Prova | **Hiçbir kayıt yazılmaz.** Satır başına ne olacağı: Yeni · **Değişecek** · Aynı · Eksik · Olası mükerrer. Değişecek satırda alan alan **eski ve yeni değer**. Her satır seçilir ya da dışarıda bırakılır | Karar bekleyen satır kalmadı ya da dışarıda bırakıldı |
+| 4 · Kesinleştir | Son kontrol: şirket, seçili satır sayısı, kaçı yeni kaçı değişecek; "Kesinleşince buradan topluca geri alınamaz". Düğme: "182 ürünü Mobilya A.Ş.'ye aktar" · **Vazgeç** | Aşağıdaki yeniden doğrulama |
+| Sonuç | Oluşan, değişen, atlanan, aktarılamayan; **Kalanları sürdür** (yarım kaldıysa) · Şablon olarak kaydet · açıldığı listeye dön | — |
 
+- **Kesinleştirmeden hemen önce yeniden doğrulanır:** kaynak dosyanın sürümü · onaylanan eşleme · seçilen satırlar · hedef şirket · oluşturma ya da güncelleme yetkisi · mükerrerlik ve bağlı kayıtlar · varsa zorunlu bağımsız onay. Biri değiştiyse aktarım başlamaz, **Provayı yenile** çıkar.
+- **Eşlemeyi onaylamak kayıt oluşturmayı onaylamak değildir;** 2. adımın düğmesi yalnız "Provaya geç" der.
 - Adım şeridi geri gitmeye izin verir; girilen karar kaybolmaz. Pencere kapanırsa iş **Yarım kalanlar**'da bekler.
 - **Yalnız prova yetkisi olan** 4. adımda **Raporu paylaş** görür (K). Güven puanı yüksek diye alan kendiliğinden onaylanmaz (K).
 - **Geçiş Asistanı** aynı adımları birden çok dosya için sıralar: önce ürün ve cari, sonra fatura, sonra tahsilat; kesme tarihi ve açılış bakiyesi ayrı adımdır (K).
 - Aktarım arka planda sürer; ilerleme iş rafında ve bildirimde görünür.
-- **Aktarılanı topluca geri almak kaynakta yazmıyor (B).** Sonuç ekranı oluşan kayıtları seçili listeler; silmek ya da iptal etmek ilgili uygulamanın kurallarına tabidir (soru 3).
+- **Toplu geri alma yoktur (karar: Mustafa, 22 Aralık).** Amaç hatalı aktarımı geri almak değil, **gerçekleşmeden önlemektir**; ağırlık provadadır. Kesinleşene kadar her adımda **Vazgeç** vardır ve iz bırakmaz.
+- **Yarım kalan aktarım güvenle sürer:** hangi satırın kesinleştiği, hangisinin uygulanmadığı bilinir; aynı aktarım yeniden başlatılsa da yazılmış satır ikinci kez oluşmaz. Sonucu belirsiz satır önce sorgulanır.
+- **Aktarım geçmişi** her aktarımda kaynak dosyayı, kullanılan eşlemeyi, kimin kesinleştirdiğini ve **etkilenen kayıtları** birlikte tutar. Kaydın kendi geçmişinde de "Şu aktarımla oluştu" yazar ve oraya götürür.
+- **Düzeltme, iptal ve silme ilgili uygulamada** ve onun iş kurallarıyla yapılır. Geçmişteki **Etkilenen kayıtları aç**, o uygulamanın listesini bu kayıtlarla süzülmüş açar; burada silme düğmesi yoktur. Kesinleşmemiş teknik işlemin işlem bütünlüğü içinde geri çevrilmesi bundan ayrıdır ve kullanıcıya eylem olarak sunulmaz.
 
 **Telefon:** dosya seçme ve sonucu görme; eşleme masaüstündedir. **Sağ tık yoktur.**
 
@@ -224,7 +234,15 @@ Her üründe, kaydın eylem çubuğunda aynı düğme ve aynı pencere. **Çıkt
 | Sağ | Sorulan bilgiler ("Kurulum tamamlandı"), yazıcı, kâğıt, kopya; her seçimin **nereden geldiği** (K) |
 | Alt | **Yazdır** · PDF indir · Gönder (İletişim Merkezi) · yetkiliyse **Bu şablonu düzenle** |
 
-`Alt P` pencereyi açar; `Enter` yazdırır. Listeden çok kayıt seçilince hazır ve eksik olanlar baskıdan önce ayrılır (K). Kesinleşmiş belge **o günkü şablonla** açılır (K); "Güncel şablonla üret" ayrı seçenektir ve yeni nüsha olduğunu yazar.
+`Alt P` pencereyi açar; `Enter` yazdırır. Listeden çok kayıt seçilince hazır ve eksik olanlar baskıdan önce ayrılır (K). 
+
+**Özgün belge ile yeni nüsha ayrıdır:**
+
+| Eylem | Ne olur |
+|---|---|
+| **Özgün belgeyi aç** | Saklanan dosya ortak dosya hizmetinden **aynen** gelir. Kesinleşmiş belgede varsayılan budur |
+| Özgün dosya yoksa | O günkü şablon sürümüyle üretilir (K); "Özgün dosya bulunamadı, yeniden üretildi" yazar |
+| **Güncel şablonla üret** | Yeni nüshadır ve üstünde yazar. Özgünün üzerine yazılmaz, ilk tarihi ve imzayı taklit etmez, e-belgeyi yeniden düzenlemez ya da göndermez |
 
 ### 6.2 Tasarımcı: sol gezinme
 
@@ -236,7 +254,7 @@ Her üründe, kaydın eylem çubuğunda aynı düğme ve aynı pencere. **Çıkt
 | Tasarım | **Marka profilleri** | Logo, renk, adres | Yönetim › Organizasyon | Bir kez değişir, hepsine yansır | K, PR |
 | Çıktı | **Yazıcı ve profiller** | Şube, yazıcı, kâğıt, kopya | Çıktı al'daki "nereden geldi" | Donanım değişince | K, PR |
 | Çıktı | **Çıktı geçmişi** | Eski belgeyi aynen bulmak, hatalı baskıyı görmek | Kaydın kendisi | Hatalı sayısı yazar | K, PR |
-| — | **Ayarlar** | Çift onay, saklama | Komut | Prototipteki "Politika"nın yeri (A7) | PR |
+| — | **Ayarlar** | Bağımsız onay koşulu, saklama | Komut | Prototipteki "Politika"nın yeri (A7) | PR |
 
 Prototipteki "Denetim" satırı kalkar; İşlem Zinciri'ne bağlantıdır (2.3).
 
@@ -250,6 +268,7 @@ Solda bileşenler ve belge ağacı, ortada sayfa, sağda seçili öğe (K, PR). 
 | Çıktı | Özgün belgeyi aç | Yeniden yazdır (kopya olarak işaretlenir) | Kaynak kaydı aç · İşlem Zinciri'nde gör |
 
 - Ortak şablon değişince **kaç belge türünü ve müşteriyi etkilediği** yayımdan önce görünür (K5).
+- **Şablon yetkisi veri yetkisi değildir.** Alan listesinde yalnız kişinin görebildiği alanlar çizilir; maaş ya da maliyet gibi korunan alan belgeye bu yolla eklenemez.
 - **Yeni şablon** dört yolla başlar: Boş · Hazırdan · Çoğalt · İçe aktar (PR; XSLT içe aktarma K).
 - **Sağ tık:** listede Aç · Çoğalt · Atamalarını gör; tuvalde öğe eylemleri (kopyala, hizala, öne getir).
 - **Telefon:** Çıktı al vardır (PDF, gönder, ağ yazıcısı). Tasarım yoktur.
@@ -282,7 +301,7 @@ Solda bileşenler ve belge ağacı, ortada sayfa, sağda seçili öğe (K, PR). 
 | İleti, teslim edildi | Teslimat geçmişini gör | "Teslim edildi, okundu demek değildir" (K) |
 | Şablon | Düzenle → Önizle → Yayımla | Kullanan akış ve uygulamalar · Kopyala |
 
-Alıcı, metin ya da ek değişirse eski onay düşer ve ileti yeniden onaya gider (K). **Sağ tık:** Aç · Kaynak kaydı aç · Numarayı kopyala. **Telefon:** `Genel bakış | İletiler | Ara`.
+Alıcı, metin, ek, **gönderici hesap, dayanak ya da yetki** değişirse eski onay düşer ve ileti yeniden onaya gider (K; kapsam ChatGPT). **Sağ tık:** Aç · Kaynak kaydı aç · Numarayı kopyala. **Telefon:** `Genel bakış | İletiler | Ara`.
 
 ---
 
@@ -323,6 +342,9 @@ Kendi menüsü ve Hub kutucuğu yoktur; bilgisi **iki ayrı yüzde** görünür 
 - Rapor tek sayfadır: üstte ne oldu ve ne zaman, altta kendi kayıtlarım. Başkasının göremediğim kayıtları için **"başka kayıtlar da var" denmez** (Y).
 - İki yetkisi de olan kişi raporda **Teknik durumu aç** bağlantısını görür; Node Admin ayrı oturum ister.
 - Genel bir kesintiyse raporda ve hata ekranlarında **Rebirth Status** bağlantısı durur.
+- **Tek olay, dört kapsam:** Kesinti raporu iş kayıtlarını, Node Admin yerel teknik durumu, Merkez Paneli izinli düğüm sağlığını, Rebirth Status merkezi hizmetleri gösterir.
+- Rapor, **kişinin görmeye yetkili olduğu** kayıtların tamamı sonuçlanınca onun için kapanır.
+- Bildirim altyapısı da durduysa düğümün **bağımsız uyarı kanalı** çalışır (K); ayarı Node Admin'dedir.
 - Rapor kapandıktan sonra Home'dan çekilir; bildirimden yeniden açılır.
 
 ---
@@ -333,14 +355,14 @@ Kendi menüsü ve Hub kutucuğu yoktur; bilgisi **iki ayrı yüzde** görünür 
 
 **Soru:** İş uygulamaları açılmasa da bu düğüm sağlam mı? (K)
 
-Ayrı adres, ayrı oturum, çok adımlı doğrulama (K). **Ortak üst çubuk, Hub, `Ctrl K` ekosistem araması ve AI Asistan yoktur:** bunlar durduğunda da çalışmalıdır. Üst çubukta düğümün adı, bağlantı profili, saat ve oturum bulunur. Kendi içinde `Ctrl K` yalnız bu panelin sayfalarını bulur.
+Ayrı adres, ayrı oturum, çok adımlı doğrulama (K). **Ortak üst çubuk, Hub, `Ctrl K` ekosistem araması ve AI Asistan yoktur:** bunlar, ortak Login ve bildirim altyapısı durduğunda da çalışmalıdır; yerel kurtarma da bunlara bağlı değildir. Ortak **görsel dili** kullanır; görsel tutarlılık çalışma zamanı bağımlılığı demek değildir. Üst çubukta düğümün adı, bağlantı profili, saat ve oturum bulunur. Kendi içinde `Ctrl K` yalnız bu panelin sayfalarını bulur.
 
 | Grup | Öğe | İhtiyaç | Neden burada | Kaynak |
 |---|---|---|---|---|
 | — | **Durum** | Ne çalışmıyor; ilk ne yapmalıyım | Başlangıç | K |
 | İşletim | **Kuyruk ve işler** | Biriken, takılan iş; hata kuyruğu | Kaydın içeriği görünmez | K |
 | İşletim | **Yedekler** | Alındı mı, **geri yüklenebiliyor mu** | İki ayrı tarih: son yedek · son başarılı prova | K |
-| İşletim | **Güncelleme** | Yeni sürüm, bakım saati, kanal | Zamanı müşteri belirler | K |
+| İşletim | **Güncelleme** | Yeni sürüm, bakım saati, **kanal seçimi** (varsayılan kararlı), KontrolSoft'un kanal önerisi | Kanalı ve zamanı müşteri belirler | K, karar |
 | İşletim | **Kurulu uygulamalar** | Kurmak, kaldırmak | Etkinleştirmek Yönetim Merkezi'nde (07 §3.5) | K |
 | İşletim | **Lisans** | Belge geçerli mi, son doğrulama | Hakkın kendisi Lisans Merkezi'nde | K |
 | Erişim | **Sistem rolleri** | Sahip, operatör, denetçi | Şirket rollerinden ayrıdır | K |
@@ -351,7 +373,13 @@ Ayrı adres, ayrı oturum, çok adımlı doğrulama (K). **Ortak üst çubuk, Hu
 | Kayıt | **Sistem denetimi** · **Ajan günlüğü** | Kim ne yaptı; düğüm ne uyguladı | İkisi ayrı soruyu yanıtlar | K |
 | — | **Ayarlar** | Bağlantı profili, saat, yedek hedefi, uyarı kanalı | A5 | K |
 
-- **Sayı yok:** bekleyen fatura, müşteri ya da belge adedi yazmaz; "Uygulama işi · 37" değil "Kuyruk ilerlemiyor · 18 dk" (K).
+- **Teknik ölçüm görünür, ticari bilgiye dönüşen ayrıntı görünmez:**
+
+  | Görünür | Görünmez |
+  |---|---|
+  | Kuyruk uzunluğu · disk ve dosya sistemi kapasitesi · başarısız teknik iş sayısı · olağandışı dosya değişikliği sayısı | Bekleyen satış faturası sayısı · müşteri sayısı · tutar · dosya adı ve sahibi · değişen dosyanın içeriği |
+
+  Olağandışı dosya değişikliği sayısı yalnız yerel panelde kalır; dış sağlık özetine girmez. İş türü yazılmaz: "Bekleyen fatura · 37" değil "Kuyruk ilerlemiyor · 37 iş · 18 dk".
 - **Geri yükle** en ağır eylemdir: önce prova, sonra güvenlik yedeği; birden çok sahip varsa **iki sahibin** onayı, tek sahipse yeniden doğrulama ve yazılı onay (K). Yedek indirme kapalı başlar.
 - **Destek paketini paylaş** ile **Canlı desteğe izin ver** yan yana durmaz; biri ötekini açmaz (K). Canlı destek sürerken üstte kalan süre ve **Şimdi sonlandır** hep görünür.
 - **Rol neyi görür:** operatör rol ve izin sayfalarını, denetçi hiçbir eylem düğmesini görmez (K).
@@ -390,16 +418,19 @@ KontrolSoft'un ve Rebirth iş ortaklarının ekranlarıdır; müşteri yetkilisi
 | Sürüm kanalları (Ç19) | — | — | — | Evet | — | — |
 | Güvenlik | — | — | — | — | Evet | — |
 
-**Zaten çözülmüş:** düğümler arası aktarımda miktar, durum, bekleme nedeni ve son teyit görünüyor (07 §6.1'in istediği).
+**Arayüzde karşılığı var, davranış kabulü ayrı:** düğümler arası aktarımda miktar, durum, bekleme nedeni ve son teyit görünüyor. Bu, 07 §6.1'in çalıştığını **kanıtlamaz**. Ayrıca sınanacaklar: kaynakta hakkın gerçekten azalması · azalmanın doğrulanması · yoldaki hakkın kilitlenmesi · hedefin ancak bundan sonra artması · yetkili müşterinin tahsisi kendisinin yapabilmesi.
 
-Müşteri kartının on sekmesi (Genel · Ticari · Yetkililer · Sözleşmeler · Lisanslar · Tahsis ve düğümler · Kullanım · Bayi · Belgeler · Geçmiş) aynen kalır.
+Şablonu korumak güvenlik ya da mimari çelişkiyi korumak değildir (P11).
+
+Müşteri kartının on sekmesi (Genel · Ticari · Yetkililer · Sözleşmeler · Lisanslar · Tahsis ve düğümler · Kullanım · Bayi · Belgeler · Geçmiş) kalır; yalnız Bayi sekmesinin adı **İş ortağı** olur (Ç20).
 
 | # | Eklenecek | Neden | Öncelik |
 |---|---|---|---|
 | L1 | "İkinci onay" → **Bağımsız onay** | Sözlük; hazırlayan kendi değişikliğini onaylayamaz (K) | Faydalı |
 | L2 | Menüde grup başlıkları: Günlük · Müşteri · Katalog · Yönetim | On iki satır tek sırada; bugün tek başlık var. Sıra değişmez | Faydalı |
-| L3 | `Ctrl K` müşteri adı ve koduyla da bulsun | Bugün yalnız ekran adlarını arıyor (CL) | Faydalı |
-| L4 | Müşteri kartında **Kurum kartını aç** | Merkez Paneli kurulunca | Sonra |
+| L3 | `Ctrl K` müşteri adı ve koduyla da bulsun; sonuç, **sonuç sayısı ve otomatik tamamlama** kişinin rolü ve müşteri kapsamıyla sınırlı | Bugün yalnız ekran adlarını arıyor (CL) | Faydalı |
+| L4 | Sürüm kanallarında **Kanalı değiştir** → **Kanal öner** (§11.3). Eski düğme, yeni yol hazır olunca **kontrollü geçişle** kalkar | Kanalı müşteri seçer | Gerekli |
+| L5 | Müşteri kartında **Kurum kartını aç** | Merkez Paneli kurulunca | Sonra |
 
 ### 11.3 Merkez Paneli · sol gezinme
 
@@ -413,9 +444,27 @@ Müşteri kartının on sekmesi (Genel · Ticari · Yetkililer · Sözleşmeler 
 | **İş ortakları** | Satış, destek, işletim: üç ayrı ilişki | Kurum kartı | İzinler ayrı verilir (K) | K |
 | **Denetim** | KontrolSoft tarafında kim ne yaptı | Kayıtların geçmişi | Müşterinin iş denetimi değildir | Ö |
 
-- **Kanalı KontrolSoft değiştirmez, önerir** (Ç19). Sürümler'de eylem "Erken kanalı öner"dir; kabul müşterinin Node Admin'indedir.
+- **Dört ayrı karar (Mustafa, 22 Aralık).** Varsayılan kanal **Kararlı**'dır.
+
+  | Karar | Kimin | Nerede |
+  |---|---|---|
+  | Hangi sürüm hangi kanala sunulur | KontrolSoft | Merkez Paneli › Sürümler |
+  | Düğüm erken kanalı mı, kararlı kanalı mı kullanır | **Yetkili müşteri yöneticisi** | Node Admin › Güncelleme |
+  | Güncelleme ne zaman kurulur | Müşteri ya da yetkilendirdiği işletim sorumlusu | Node Admin › Güncelleme |
+  | Sorunlu sürümün dağıtımı durdurulur | KontrolSoft | Merkez Paneli › Sürümler |
+
+  KontrolSoft kanal **önerir**, müşteri adına değiştiremez. Ekranda iki uyarı durur: "Kanal değiştirmek güncelleme yüklemez" ve "Kararlı kanala dönmek eski sürüme döndürmez". İş ortağı yalnız müşterinin açıkça verdiği kapsamda işlem yapar. Kapalı ağda imzalı paketin elle yüklenmesi ayrı eylemdir, kanal seçimi değildir.
 - **Dağıtım kartı** ölçülmeyeni başarı saymaz: "20 düğüm: 12 başarılı · 1 sorunlu · **7 bilinmiyor**" (K). Birincil eylem soruna göre **Dağıtımı duraklat**'tır.
 - **İşlem talep et** düğümde çalıştırmaz; talep gönderir, düğüm kendi izniyle karar verir (K). Ekranda "Gönderildi · düğüm bekliyor", sonra "Uygulandı" ya da "İzin yok".
+- **Bağlantı profili sınırı:**
+
+  | Profil | İşlem talep et |
+  |---|---|
+  | Bağlı | Düğümün yerel kapsamı ve izni ölçüsünde |
+  | Kısıtlı | Talep gönderilemez; düğme yerine nedeni yazar |
+  | Kapalı ağ | Uzaktan işletim yok; bölüm çizilmez |
+
+  KontrolSoft'un kendi barındırma altyapısını işletmesi, müşteri düğümünün içine müdahale değildir; iki iş aynı eylemle yapılmaz.
 - Müşterinin faturası, çalışanı ve belgesi görünmez (K).
 - **İş ortağı** yalnız kendi müşterilerini ve kendi ilişkisinin satırlarını görür; Sürümler ve Denetim ona çizilmez.
 - **AI Asistan** özetler ve taslak hazırlar; hak, onay ve işletim izni veremez.
@@ -439,13 +488,13 @@ Menüsü ve ortak çubuğu yoktur. **Tek kart**, adım adım (K DS). Yalnız ger
 | 4 | Çalışma bilgisi | Yalnız belirsiz olan: şube, dönem, terminal, site. Tek seçenek varsa sorulmaz (K) |
 | — | Hedef | Açmak istediği kayıt; hedef yoksa 06 §2.1'deki sıra |
 
-- Kartta **nereye gidildiği** yazar: "T-826 teklifini açmak için giriş yap". Yetki yoksa kaydın adı ve varlığı **söylenmez**; "Bu bağlantıyı açamıyorsun. Gönderen kişiye danış" (Y).
+- **Hedef, kimlik ve erişim doğrulanmadan söylenmez** (Y). Önce yalnız "Devam etmek için giriş yapın" yazar. Doğrulama ve kayıt erişimi tamamsa sonraki adımlarda "T-826 teklifi açılacak" yazabilir. Yetki yoksa kaydın adı, numarası ve varlığı açıklanmaz: "Bu bağlantıyı açamıyorsunuz. Gönderen kişiye danışın".
 - **Hata hangi bilginin yanlış olduğunu söylemez;** hesabın var olup olmadığı anlaşılmaz.
 - Alt satırda her adımda: **Giriş yapamıyorum** · Dil · **Hizmet durumu** (Status).
 - **Hesabını kurtarmak AI Identity kasasını açmaz** (K); kurtarma bitince ekranda yazar.
 - **Yeniden doğrulama** aynı kartın küçük hâlidir ve çalışılan ekranın üstünde açılır; vazgeçilirse yarım iş kaybolmaz.
-- **Paylaşılan bilgisayar ve kasa:** "Bu cihaz paylaşılıyor" seçiliyse hesap hatırlanmaz; oturum kapanınca önceki kişinin pencereleri kalmaz (K).
-- **Davet bağlantısı** aynı karttan geçer: davet eden kurum ve rol görünür → hesap aç ya da gir → doğrudan işe.
+- **Paylaşılan bilgisayar ve kasa:** "Bu cihaz paylaşılıyor" seçiliyse hesap hatırlanmaz; oturum kapanınca önceki kişinin pencereleri, **önbelleği, belge önizlemeleri, aramaları ve taslakları** sonraki kişiye görünmez (K; kapsam ChatGPT). Sunucuya kaydedilmiş taslak kişinin kendi oturumunda durur.
+- **Davet bağlantısı** aynı karttan geçer: hesap aç ya da gir → davetin geçerliliği ve **bu kişiye ait olduğu** doğrulanır → davet eden kurum ve rol görünür → kabul → doğrudan işe. Doğrulanmadan kurum ve rol yazmaz.
 - **Kapalı ağda** yerel hesap; dış yöntemler çizilmez (K). POS, istasyon ve dış portallar kendi girişini korur.
 
 ---
@@ -466,7 +515,7 @@ Herkese açık sayfa; Login'den bağımsız çalışır (K). Ortak çubuk yoktur
 | **Abone ol** | Yalnız seçtiğim hizmetler | K |
 | **Benim hizmetlerim** | Oturumla: kendi düğümüm. Genel durum yeşilken benim düğümüm kesik olabilir; **iki durum yan yana**, birleşmez | K |
 
-Müşteri adı, düğüm kimliği ve belge sayısı genel bölümde yer almaz (K). Login çalışmıyorsa **Benim hizmetlerim** "Şu an açılamıyor; genel durum yukarıda" yazar. Telefonda tek sütundur.
+Erişilebilirlik oranı yalnız **merkezi hizmetlerindir**; müşteri düğümlerinin sağlığı bu orana karışmaz. **İzlenmiyor** ile **Kesinti var** ayrı durumlardır. Müşteri adı, düğüm kimliği ve belge sayısı genel bölümde yer almaz (K). Login çalışmıyorsa **Benim hizmetlerim** "Şu an açılamıyor; genel durum yukarıda" yazar. Telefonda tek sütundur.
 
 ---
 
@@ -517,15 +566,18 @@ Hepsi **varsayım**.
 | 7 | Duran akışı bulmak | Bildirim · Otomasyon › Genel bakış |
 | 8 | Yedeğin sağlam olduğunu görmek | Node Admin › Durum |
 
-## 18. Değerlendirme için sorular
+## 18. Değerlendirme sonucu (ChatGPT, 22 Aralık)
 
-1. **§1.1:** Bağlantılarım ile Entegrasyon Merkezi ayrımı kullanıcıya yeterince açık mı, yoksa tek ekranın iki sekmesi mi olmalı?
-2. **§2.2:** Üç merkezi Hub'ın Kurum bölümünde yalnız görevliye göstermek doğru mu?
-3. **§5:** Aktarımın topluca geri alınması ayrı bir yetenek olmalı mı? Olacaksa yeni ürün davranışıdır, **Mustafa'nın onayını** ister.
-4. **§9:** Sistem Sağlığı'na ayrı ekran vermeyip Kesinti raporu ve Node Admin'e bölmek yeterli mi?
-5. **§11.3:** Sürüm kanalını kim değiştirir? Katalog müşteri diyor, canlı ekran KontrolSoft'a düğme veriyor. **Karar Mustafa'nın.**
-6. **§11.2:** Lisans Merkezi'ne P11 yöntemini (yalnız ekleme) uygulamak doğru mu?
-7. **§10:** Node Admin'de AI Asistan ve ortak çubuğun hiç olmaması doğru mu?
+| Konu | Sonuç |
+|---|---|
+| Bağlantılarım ve Entegrasyon Merkezi | Ayrı ekranlar, tek bağlantı kaydı (§1.1) |
+| Üç merkezin Hub'da görünmesi | **Düzeltildi:** işletme büyüklüğü değil yetenek, yetki ve profil (§2.2) |
+| Toplu aktarımı geri alma | Yok; prova güçlendirilir (§5). **Karar** (Mustafa kararı değerlendiricilere bıraktı ve sonucu onayladı) |
+| Sistem Sağlığı | Ayrı uygulama değil; tek olay, dört kapsam (§9) |
+| Sürüm kanalı | Yetkili müşteri yöneticisi seçer (§11.3). **Onaylandı** (Mustafa) |
+| Lisans Merkezi | P11 yaklaşımı; arayüz uyumu ile davranış kabulü ayrı (§11.2) |
+| Node Admin | Bağımsız işletim paneli; ortak çubuk ve AI Asistan yok (§10) |
+| Sekiz düzeltme | Login'de hedef (§12) · akışın başka şirkete kopyalanması (§3.4) · teknik ölçüm sınırı (§10) · kesinleştirmeden önce doğrulama (§5) · özgün belge ve nüsha (§6.1) · bağlantı profili (§11.3) · onayların yeri (§2.3) · Status ve yeniden gönderim (§7, §13) |
 
 ## 19. Katalog sayfalarına sonra işlenecekler
 
@@ -533,4 +585,8 @@ Hepsi **varsayım**.
 - `merkez-paneli.md`: Lisans Merkezi'nde "İşlerim" → "Lisans işleri" (07 §13 ile aynı); "Bayi" → "Rebirth iş ortağı".
 - `iletisim.md`: listenin adı **İletiler** kabul edilirse (Ç18).
 - `sistem-sagligi.md`: Kesinti raporunun adı ve girişi (Ç21).
+- `veri-entegrasyon-studyosu.md`: provada eski ve yeni değer karşılaştırması, satır seçimi, kesinleşmeden vazgeçme, güvenli sürdürme ve aktarım geçmişi; toplu geri alma vaat edilmez (karar, 22 Aralık).
+- `node-admin.md`, `merkez-paneli.md`: kanalı müşteri seçer, varsayılan kararlı, KontrolSoft önerir ve dağıtımı durdurabilir.
 - `entegrasyon.md`: Kaynak sistemler tablosu; bugün yalnız `lisans-sistemi.md` ve `sektorler.md` anıyor.
+- `iletisim.md`: KEP sağlayıcısını bağlamak Entegrasyon Merkezi'ne değil **Bağlantılarım**'a yönlenir; eski onayı düşüren değişikliklere gönderici hesap, dayanak ve yetki eklenir.
+- `status.md`: merkezi hizmet erişilebilirliği ile düğüm sağlığı, İzlenmiyor ile Kesinti var ayrılır.
