@@ -11,7 +11,7 @@
 <text x="66" y="153" font-size="14" font-weight="400" fill="#fafafa" text-anchor="start">Lisans ve kullanım hakları</text>
 <rect x="306" y="124" width="272" height="47" rx="10" fill="#2d2d30" stroke="none"/>
 <g transform="translate(318 137) scale(0.875)" fill="none" stroke="#f4f4f5" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></g>
-<text x="350" y="153" font-size="14" font-weight="400" fill="#fafafa" text-anchor="start">Drive ve dosyalar</text>
+<text x="350" y="153" font-size="14" font-weight="400" fill="#fafafa" text-anchor="start">Ortak dosya hizmeti</text>
 <rect x="22" y="181" width="272" height="47" rx="10" fill="#2d2d30" stroke="none"/>
 <g transform="translate(34 194) scale(0.875)" fill="none" stroke="#f4f4f5" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/></g>
 <text x="66" y="210" font-size="14" font-weight="400" fill="#fafafa" text-anchor="start">Bildirimler</text>

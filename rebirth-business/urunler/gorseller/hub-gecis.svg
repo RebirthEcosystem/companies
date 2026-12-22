@@ -25,7 +25,7 @@
 <text x="292" y="245" font-size="15" font-weight="700" fill="#a5caff" text-anchor="middle">ERP</text>
 <rect x="385" y="175" width="163" height="90" rx="10" fill="#253548" stroke="none"/>
 <g transform="translate(453 189) scale(1.125)" fill="none" stroke="#ffce86" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></g>
-<text x="466" y="245" font-size="15" font-weight="700" fill="#ffce86" text-anchor="middle">AI Drive</text>
+<text x="466" y="245" font-size="15" font-weight="700" fill="#ffce86" text-anchor="middle">AI Files</text>
 <rect x="559" y="175" width="163" height="90" rx="10" fill="#1c1c1f" stroke="none"/>
 <g transform="translate(627 189) scale(1.125)" fill="none" stroke="#cfb1ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"/><path d="M21 16v2a4 4 0 0 1-4 4h-5"/></g>
 <text x="640" y="245" font-size="15" font-weight="700" fill="#cfb1ff" text-anchor="middle">Destek Masası</text>

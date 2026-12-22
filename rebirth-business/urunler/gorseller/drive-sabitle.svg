@@ -22,8 +22,8 @@
 <text x="684" y="128" font-size="16" font-weight="700" fill="#cfafff" text-anchor="middle">Sonraki yükleme</text>
 <circle cx="684" cy="181" r="32" fill="#cfafff"/>
 <text x="684" y="188" font-size="19" font-weight="700" fill="#1d1e22" text-anchor="middle">S4</text>
-<text x="684" y="244" font-size="15" font-weight="700" fill="#cfafff" text-anchor="middle">Drive güncellendi</text>
+<text x="684" y="244" font-size="15" font-weight="700" fill="#cfafff" text-anchor="middle">Dosya güncellendi</text>
 <rect x="382" y="267" width="394" height="39" rx="12" fill="#303a48"/>
-<text x="579" y="292" font-size="15" font-weight="700" fill="#86e3c4" text-anchor="middle">Drive S4’e geçse de fiş S3’ü açar</text>
+<text x="579" y="292" font-size="15" font-weight="700" fill="#86e3c4" text-anchor="middle">Dosya S4’e geçse de fiş S3’ü açar</text>
 <text x="26" y="337" font-size="16" font-weight="700" fill="#86e3c4" text-anchor="start">Sürüm korunamıyorsa fiş taslakta kalır.</text>
 </svg>

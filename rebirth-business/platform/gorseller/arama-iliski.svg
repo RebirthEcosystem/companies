@@ -13,7 +13,7 @@
 <rect x="517" y="85" width="219" height="104" rx="13" fill="#282a32"/>
 <circle cx="538" cy="114" r="5" fill="#74e2c0"/>
 <text x="554" y="120" font-size="16" fill="#74e2c0" font-weight="700" text-anchor="start">Teslim belgesi</text>
-<text x="533" y="161" font-size="16" fill="#f7f8fc" font-weight="400" text-anchor="start">Drive  ·  İmzalı form</text>
+<text x="533" y="161" font-size="16" fill="#f7f8fc" font-weight="400" text-anchor="start">Dosya  ·  İmzalı form</text>
 <path d="M134 283 H380 V210" stroke="#74e2c0" stroke-width="2" fill="none"/>
 <rect x="25" y="231" width="219" height="104" rx="13" fill="#282a32"/>
 <circle cx="46" cy="260" r="5" fill="#74e2c0"/>

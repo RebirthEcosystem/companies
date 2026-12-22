@@ -7,16 +7,16 @@
 <rect x="24" y="104" width="216" height="192" rx="12" fill="#282a30"/>
 <rect x="45" y="121" width="174" height="110" rx="12" fill="#c3d5ce"/>
 <path d="M98 210 l8 -40 -6 -36 h62 l5 36 6 40 M106 174 h60 M122 183 v33 M158 183 v33" stroke="#25353b" stroke-width="5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M101 134 h61 l4 28 h-61 Z M105 169 h60 l16 15 h-61 Z" fill="#388970" stroke="#263639" stroke-width="2"/>
-<text x="132" y="269" font-size="17" font-weight="700" fill="#86e3c4" text-anchor="middle">M2-yesil.jpg</text>
+<path d="M101 134 h61 l4 28 h-61 Z M105 169 h60 l16 15 h-61 Z" fill="#9a6a45" stroke="#263639" stroke-width="2"/>
+<text x="132" y="269" font-size="17" font-weight="700" fill="#86e3c4" text-anchor="middle">M2-aile.jpg</text>
 <rect x="278" y="108" width="497" height="57" rx="12" fill="#282a30"/>
-<text x="296" y="143" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">M2  /  Yeşil  /  45 cm</text>
-<text x="754" y="143" font-size="16" font-weight="700" fill="#86e3c4" text-anchor="end">Renkten alır</text>
+<text x="296" y="143" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">M2  /  Ceviz</text>
+<text x="754" y="143" font-size="16" font-weight="700" fill="#86e3c4" text-anchor="end">Aileden alır</text>
 <rect x="278" y="174" width="497" height="57" rx="12" fill="#282a30"/>
-<text x="296" y="209" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">M2  /  Yeşil  /  50 cm</text>
+<text x="296" y="209" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">M2  /  Yeşil</text>
 <text x="754" y="209" font-size="16" font-weight="700" fill="#91caff" text-anchor="end">Özel görseli koru</text>
 <rect x="278" y="240" width="497" height="57" rx="12" fill="#282a30"/>
-<text x="296" y="275" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">M2  /  Kum  /  45 cm</text>
+<text x="296" y="275" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">T4 masa</text>
 <text x="754" y="275" font-size="16" font-weight="700" fill="#c0cbd8" text-anchor="end">Etkilenmez</text>
 <text x="26" y="335" font-size="16" font-weight="700" fill="#86e3c4" text-anchor="start">Rengi belirsiz M2-01.jpg için eşleme durur. Ürünü siz seçersiniz.</text>
 </svg>

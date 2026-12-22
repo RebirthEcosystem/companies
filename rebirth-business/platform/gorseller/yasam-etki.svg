@@ -21,7 +21,7 @@
 <text x="296" y="297" font-size="17" font-weight="400" fill="#bbc5d0" text-anchor="start">Home kartı</text>
 <rect x="532" y="216" width="244" height="105" fill="#242931" rx="10" stroke="none"/>
 <text x="550" y="264" font-size="32" font-weight="700" fill="#86e3c4" text-anchor="start">1.245</text>
-<text x="550" y="297" font-size="17" font-weight="400" fill="#bbc5d0" text-anchor="start">Drive dosyası</text>
+<text x="550" y="297" font-size="17" font-weight="400" fill="#bbc5d0" text-anchor="start">Bağlı dosya</text>
 <path d="M24 346 L776 346" stroke="#39434f" stroke-width="2"/>
 <text x="24" y="385" font-size="16" font-weight="400" fill="#fafbfc" text-anchor="start">Yalnızca yetkili olduğunuz kapsam gösterilir.</text>
 <text x="775" y="385" font-size="15" font-weight="700" fill="#ffcd82" text-anchor="end">Temsili veriler</text>

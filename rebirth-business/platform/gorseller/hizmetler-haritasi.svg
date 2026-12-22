@@ -38,7 +38,7 @@
 <text x="145.0" y="447" font-size="18" fill="#74e2c0" font-weight="700" text-anchor="middle">Yerelleştirme ve Çıktı</text>
 <text x="145.0" y="474" font-size="15" fill="#f7f8fc" font-weight="400" text-anchor="middle">Belgeyi önizlemeye açar.</text>
 <rect x="291" y="414" width="176" height="83" rx="13" fill="#282a32"/>
-<text x="379.0" y="447" font-size="18" fill="#74e2c0" font-weight="700" text-anchor="middle">Drive</text>
+<text x="379.0" y="447" font-size="18" fill="#74e2c0" font-weight="700" text-anchor="middle">Ortak dosya</text>
 <text x="379.0" y="474" font-size="15" fill="#f7f8fc" font-weight="400" text-anchor="middle">Sürümü saklar.</text>
 <rect x="492" y="414" width="244" height="83" rx="13" fill="#282a32"/>
 <text x="614.0" y="447" font-size="18" fill="#74e2c0" font-weight="700" text-anchor="middle">İletişim Merkezi</text>

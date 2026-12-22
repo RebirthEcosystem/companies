@@ -19,7 +19,7 @@
 <rect x="456" y="277" width="280" height="92" rx="10" fill="#28282d" stroke="#404045"/>
 <g transform="translate(471 294) scale(1.0)" fill="none" stroke="#cfb1ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z"/><circle cx="12" cy="13" r="3"/></g>
 <text x="507" y="314" font-size="18" font-weight="700" fill="#fafafa" text-anchor="start">Kırık menteşe</text>
-<text x="507" y="343" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">İade fotoğrafı  ·  Drive</text>
+<text x="507" y="343" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">İade fotoğrafı  ·  Dosya</text>
 <path d="M304 138H456M449 132L456 138L449 144" fill="none" stroke="#bbbdc6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="380" y="116" font-size="13" font-weight="400" fill="#bbbdc6" text-anchor="middle">iadelerle kıyaslanır</text>
 <path d="M164 184V276" fill="none" stroke="#bbbdc6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>

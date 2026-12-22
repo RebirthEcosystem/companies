@@ -18,7 +18,7 @@
 <text x="293" y="253" font-size="15" font-weight="700" fill="#91caff" text-anchor="start">Bağımsız kayıt</text>
 <rect x="532" y="101" width="242" height="175" rx="12" fill="#282a30"/>
 <rect x="547" y="118" width="30" height="4" rx="2" fill="#ffcd82"/>
-<text x="547" y="157" font-size="19" font-weight="700" fill="#ffcd82" text-anchor="start">Geçici bağla</text>
+<text x="547" y="157" font-size="19" font-weight="700" fill="#ffcd82" text-anchor="start">Geçici referans</text>
 <text x="547" y="193" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">Kişisel alanda kalır</text>
 <text x="547" y="219" font-size="15" font-weight="400" fill="#c0cbd8" text-anchor="start">Erişim izinle sınırlı</text>
 <text x="547" y="253" font-size="15" font-weight="700" fill="#ffcd82" text-anchor="start">Yalnız taslakta</text>

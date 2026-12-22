@@ -16,7 +16,7 @@
 <text x="137" y="341" font-size="16" font-weight="700" fill="#fafafa" text-anchor="middle">Teklif hazırla</text>
 <rect x="267" y="209" width="226" height="158" rx="10" fill="#28282d" stroke="none"/>
 <g transform="translate(367 228) scale(1.0833333333333333)" fill="none" stroke="#8be0be" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></g>
-<text x="380" y="284" font-size="18" font-weight="700" fill="#8be0be" text-anchor="middle">AI Drive</text>
+<text x="380" y="284" font-size="18" font-weight="700" fill="#8be0be" text-anchor="middle">AI Files</text>
 <text x="380" y="312" font-size="15" font-weight="700" fill="#bbbdc6" text-anchor="middle">Mobilya A.Ş.</text>
 <text x="380" y="341" font-size="16" font-weight="700" fill="#fafafa" text-anchor="middle">Ürün belgesini aç</text>
 <rect x="510" y="209" width="226" height="158" rx="10" fill="#28282d" stroke="none"/>

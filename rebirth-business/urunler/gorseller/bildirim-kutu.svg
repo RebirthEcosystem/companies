@@ -37,7 +37,7 @@
 <path d="M26 403H734" fill="none" stroke="#404045" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="25" y="426" width="46" height="46" rx="10" fill="#28282d" stroke="none"/>
 <g transform="translate(36 437) scale(1.0)" fill="none" stroke="#cfb1ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></g>
-<text x="89" y="433" font-size="14" font-weight="700" fill="#cfb1ff" text-anchor="start">AI Drive</text>
+<text x="89" y="433" font-size="14" font-weight="700" fill="#cfb1ff" text-anchor="start">AI Files</text>
 <text x="89" y="459" font-size="19" font-weight="700" fill="#fafafa" text-anchor="start">Sizinle bir dosya paylaşıldı</text>
 <text x="89" y="484" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="start">2026 fiyat listesi.xlsx</text>
 <text x="700" y="455" font-size="15" font-weight="400" fill="#bbbdc6" text-anchor="end">24 dk</text>

@@ -11,7 +11,7 @@
 <text x="88" y="221" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="middle">Test başladı</text>
 <circle cx="430" cy="150" r="12" fill="#191b21" stroke="#ffd183" stroke-width="4"/>
 <text x="430" y="194" font-size="17" font-weight="700" fill="#ffd183" text-anchor="middle">Tamamlanmaya aday</text>
-<text x="430" y="221" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="middle">Drive’da rapor kabul edildi</text>
+<text x="430" y="221" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="middle">Teslim edilen rapor kabul edildi</text>
 <circle cx="763" cy="150" r="12" fill="#191b21" stroke="#b8bfcc" stroke-width="4"/>
 <text x="763" y="194" font-size="17" font-weight="700" fill="#b8bfcc" text-anchor="middle">Tamamlandı</text>
 <text x="763" y="221" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="middle">Teyit sonrası</text>

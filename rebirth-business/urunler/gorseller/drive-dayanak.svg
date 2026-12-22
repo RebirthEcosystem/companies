@@ -6,23 +6,23 @@
 <text x="25" y="76" font-size="25" font-weight="700" fill="#f7fafc" text-anchor="start">Hangi fişleri incelemek gerekiyor?</text>
 <rect x="24" y="98" width="752" height="48" rx="12" fill="#282a30"/>
 <circle cx="44" cy="122" r="6" fill="#86e3c4"/>
-<text x="60" y="128" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">F-118</text>
+<text x="60" y="128" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">M-118</text>
 <text x="257" y="128" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Fatura PDF’i  ·  Sürüm 2</text>
 <text x="758" y="128" font-size="15" font-weight="700" fill="#86e3c4" text-anchor="end">Dosya hazır</text>
 <rect x="24" y="152" width="752" height="48" rx="12" fill="#282a30"/>
 <circle cx="44" cy="176" r="6" fill="#91caff"/>
-<text x="60" y="182" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">F-119</text>
+<text x="60" y="182" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">M-119</text>
 <text x="257" y="182" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Yeni yükleme</text>
 <text x="758" y="182" font-size="15" font-weight="700" fill="#91caff" text-anchor="end">Denetim bekliyor</text>
 <rect x="24" y="206" width="752" height="48" rx="12" fill="#282a30"/>
 <circle cx="44" cy="230" r="6" fill="#ffcd82"/>
-<text x="60" y="236" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">F-120</text>
+<text x="60" y="236" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">M-120</text>
 <text x="257" y="236" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">“Aslı kargoda”</text>
 <text x="758" y="236" font-size="15" font-weight="700" fill="#ffcd82" text-anchor="end">Açıklama var</text>
 <rect x="24" y="260" width="752" height="48" rx="12" fill="#282a30"/>
 <circle cx="44" cy="284" r="6" fill="#cfafff"/>
-<text x="60" y="290" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">F-121</text>
+<text x="60" y="290" font-size="16" font-weight="700" fill="#f7fafc" text-anchor="start">M-121</text>
 <text x="257" y="290" font-size="16" font-weight="400" fill="#c0cbd8" text-anchor="start">Dayanak bekleniyor</text>
 <text x="758" y="290" font-size="15" font-weight="700" fill="#cfafff" text-anchor="end">Dosya eksik</text>
-<text x="26" y="345" font-size="16" font-weight="700" fill="#86e3c4" text-anchor="start">Belgeyi Drive gösterir. Kaydı muhasebe ekibi değerlendirir.</text>
+<text x="26" y="345" font-size="16" font-weight="700" fill="#86e3c4" text-anchor="start">Belgeyi AI Files gösterir. Kaydı muhasebe ekibi değerlendirir.</text>
 </svg>

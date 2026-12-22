@@ -21,7 +21,7 @@
 <rect x="660" y="191" width="121" height="30" fill="#213932" rx="15" stroke="none"/>
 <text x="673" y="211" font-size="14" font-weight="700" fill="#7fe3c3" text-anchor="start">Tamamlandı</text>
 <path d="M269 236H850" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<text x="269" y="274" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Drive</text>
+<text x="269" y="274" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Dosyalar</text>
 <text x="427" y="274" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Dosya devri</text>
 <rect x="660" y="253" width="121" height="30" fill="#213932" rx="15" stroke="none"/>
 <text x="673" y="273" font-size="14" font-weight="700" fill="#7fe3c3" text-anchor="start">Tamamlandı</text>
