@@ -4,7 +4,7 @@
 
 21 Aralık 2026 · [Rebirth Business](../README.md) · [Sistem çekirdeği](../platform/cekirdek.md)
 
-Rebirth Hesabı, Rebirth uygulamalarında kullandığınız ortak kimliğinizdir. Bir şirket kurmadan veya bir şirkete katılmadan [AI Mail](ai-mail.md), [AI Contacts](ai-contacts.md) ve [AI Identity](ai-identity.md) ile başlayabilirsiniz. Daha sonra bir şirket sizi davet ettiğinde aynı kişisel hesapla ekibe katılabilirsiniz.
+Rebirth Hesabı, Rebirth uygulamalarında kullandığınız ortak kimliğinizdir. Bir şirket kurmadan veya bir şirkete katılmadan [AI Mail](ai-mail.md), [AI Contacts](ai-contacts.md), [AI Identity](ai-identity.md) ve [AI Files](ai-files.md) ile başlayabilirsiniz. Daha sonra bir şirket sizi davet ettiğinde aynı kişisel hesapla ekibe katılabilirsiniz.
 
 ## Avatarınızdan kendi hesabınıza
 
