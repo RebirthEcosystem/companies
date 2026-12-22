@@ -20,7 +20,7 @@ Ekranı olan her Rebirth ürününün gezinmesini yazılı hâle getiriyoruz: ü
 | 4 | [09 · Operasyon ailesi](09-operasyon.md): Destek Masası · Servis Yönetimi · MRP · C2C | Taslak 2; değerlendirme işlendi, karar onaylı |
 | 5 | [10 · Çalışan ve bilgi ailesi](10-calisan-ve-bilgi.md): HR · WORK · LMS · Meridian | Taslak 2; değerlendirme işlendi, kararlar onaylı |
 | 6 | [11 · AI uygulamaları](11-ai-uygulamalari.md): AI Mail · AI Contacts · AI Files · AI Identity. **Yalnız ekleme istekleri** (P11); AI Files için tasarım notları | Taslak 5; değerlendirme işlendi, mutabık |
-| 7 | Otomasyon · Entegrasyon Merkezi · Veri Entegrasyon Stüdyosu · Çıktı Merkezi · İletişim Merkezi · Satış ve Yayın Noktaları · Sistem Sağlığı · Node Admin · Merkez Paneli · Login · Rebirth Status | Sırada |
+| 7 | [12 · Platform ekranları](12-platform-ekranlari.md): Otomasyon · Entegrasyon Merkezi · Veri Entegrasyon Stüdyosu · Çıktı Merkezi · İletişim Merkezi · Satış ve Yayın Noktaları · Sistem Sağlığı · Node Admin · Merkez Paneli · Login · Rebirth Status | **Taslak 1; değerlendirme bekleniyor** |
 | 8 | Çapraz denetim ve prototip brief'i | Her şey yazıldıktan sonra |
 
 Sıra Mustafa tarafından onaylandı (21 Aralık).
@@ -31,12 +31,14 @@ Sıra Mustafa tarafından onaylandı (21 Aralık).
 
 > **Önce bunu bil (Mustafa'nın yönü, 21–22 Aralık):** AI Mail, AI Contacts ve AI Identity öteki yazılımlardan çok farklı bir şablona sahip. **Hiçbiri bitmedi, bitmek üzereler.** Baştan şablon değiştirmeleri istenmeyecek; yalnız **eklenmesini istediklerimiz** iletilecek. AI Mail'in yeni tasarımı hazır ama çalışan sürüme geçmedi; eklemeler o tasarıma gider ki iş iki kez yapılmasın. AI Files'ın Tezgâh dışındaki tasarımı henüz yok; ona tasarım notu yazıldı.
 
-1. [11 · AI uygulamaları](11-ai-uygulamalari.md) (Taslak 5): yalnız değişen yerler. **§7** (üç kapıya dağılım), **§3.1** (0.10.4'te kaybolmayacaklar), **§6.5** (AI Files) ve **§10** (M12 düzeltmesi ile açık kalanlar). İtirazın yoksa "mutabıkım" demen yeter.
-2. Tur 7'nin belgesi yazılınca okuma sırası buraya eklenir.
+Tur 6 kapandı (22 Aralık, mutabık).
+
+1. [12 · Platform ekranları](12-platform-ekranlari.md) (Taslak 1): tamamı. Önce **§1** (hangi soru hangi ekran) ve **§2** (çelişkiler, ortak kurallar), sonra ekranlar; en sonda **§18** (yedi soru). Soru 3 ve 5 Mustafa'nın kararıdır; önerini yaz.
+2. Yalnız gerekirse: 07 §5–6 (Bağlantılarım, Lisans Merkezi müşteri görünümü).
 
 **Gemini (dış göz, ilk okuma)**
 
-1. Bu sayfa → [01 · Kurallar](01-ortak-gezinme-kurallari.md) → [06 · Ortak ekranlar](06-ortak-ekranlar.md) → [07 · Yönetim ailesi](07-yonetim.md) → [08 · Ticari aile](08-ticari-aile.md) → [09 · Operasyon ailesi](09-operasyon.md) → [10 · Çalışan ve bilgi ailesi](10-calisan-ve-bilgi.md) → [11 · AI uygulamaları](11-ai-uygulamalari.md) (yalnız ekleme; AI Files için tasarım notu).
+1. Bu sayfa → [01 · Kurallar](01-ortak-gezinme-kurallari.md) → [06 · Ortak ekranlar](06-ortak-ekranlar.md) → [07 · Yönetim ailesi](07-yonetim.md) → [08 · Ticari aile](08-ticari-aile.md) → [09 · Operasyon ailesi](09-operasyon.md) → [10 · Çalışan ve bilgi ailesi](10-calisan-ve-bilgi.md) → [11 · AI uygulamaları](11-ai-uygulamalari.md) (yalnız ekleme; AI Files için tasarım notu) → [12 · Platform ekranları](12-platform-ekranlari.md).
 2. Aranan: birbirini tutmayan yerler, ilk kez kullananın takılacağı adımlar, gereksiz karmaşıklık. Rebirth ürün işletmez, ürün sağlar; değerlendirme buna göre yapılır.
 
 Yanıtta belge ve bölüm numarası ver ("06 §9.1"). Metnin tamamını yeniden yazma; yalnız itirazını, gerekçesini ve önerini yaz. Klasöre kimin yazacağını Mustafa belirler.
@@ -47,7 +49,7 @@ Yanıtta belge ve bölüm numarası ver ("06 §9.1"). Metnin tamamını yeniden 
 2. Yalnız o turun ürünlerinin Companies sayfaları.
 3. 06, ortak ekranlarla kesişen yerlerde.
 
-Son okunan kaynak sürümleri: Companies `5dcc3a2` (yalnız AI Files değişikliği), rebirth-ai-apps `c7bda26`, Design Lab `dbb7025`, rebirth-identity `52a2e5c` (0.35.0), Atlas `db69929`. Dört AI ürününün güncel durumu **rebirth-ai-apps**'ten okunur; oraya yazılmaz. Kaynak o günden beri değişmediyse yeniden okunmaz; değiştiyse yalnız farkı okunur.
+Son okunan kaynak sürümleri: Companies `5dcc3a2` (yalnız AI Files değişikliği), rebirth-ai-apps `c7bda26`, Design Lab `dbb7025`, rebirth-identity `52a2e5c` (0.35.0), Atlas `db69929`, rebirth-license `c4bf648`. Dört AI ürününün güncel durumu **rebirth-ai-apps**'ten okunur; oraya yazılmaz. Kaynak o günden beri değişmediyse yeniden okunmaz; değiştiyse yalnız farkı okunur.
 
 ## Çalışma kuralları
 
@@ -61,6 +63,8 @@ Son okunan kaynak sürümleri: Companies `5dcc3a2` (yalnız AI Files değişikli
 ## Bekleyen kararlar
 
 1. "Cari"nin İngilizce karşılığı.
+1. Sürüm kanalını kim değiştirir: müşteri mi, KontrolSoft mu (12 §11.3).
+1. Stüdyo'da aktarılan kayıtların topluca geri alınması (12 §5).
 1. `G` sonrası kısayol harfleri (kullanıcı testi) ve Tezgâh'taki sınırı (06 S3).
 
 **Onaylananlar (Mustafa, 21 Aralık):** CRM kapanış sonuçları, iki başarı oranı ve erteleme · ilk açılış ekranı (06 §2.1) · Store'da fiyatı görme ile satın almanın ayrı yetki olması (07 §4.1) · düğümler arasında kontrollü hak tahsisi (07 §6.1) · B2B'de salt okunur "Bayi gözüyle gör" (08 §4) · güvenli çevrimdışı saha (01 P9). İlk onaydan sonraki beşi ChatGPT'nin belirttiği kapsam ve güvenlik koşullarıyla.
@@ -73,5 +77,5 @@ Tur 6 yönü: AI Mail, AI Contacts ve AI Identity'nin şablonu değiştirilmez, 
 - `crm.md`: "ERP’de teklif hazırla" → "Teklif hazırla". `#sonuc`: üç kapanış sonucu, iki başarı oranı, ertelenen fırsat.
 - Bekleyenler tanımı (06 S1): `sozluk.md`, `tezgah.md`, `islerim.md`, `deneyim.md`, README, `readme_for_agents.md`, `kisa-tanitim.md`.
 - `bildirim.md`: "İşlemler" sekmesi → "Onaylar".
-- Tur 2'nin notları: 07 §13. Tur 3'ün notları: 08 §12. Tur 4'ün notları: 09 §10. Tur 5'in notları: 10 §10. Tur 6'nın notları: 11 §11.
+- Tur 2'nin notları: 07 §13. Tur 3'ün notları: 08 §12. Tur 4'ün notları: 09 §10. Tur 5'in notları: 10 §10. Tur 6'nın notları: 11 §11. Tur 7'nin notları: 12 §19.
 - `ai-contacts.md`: kişisel söz İşlerim'de yalnız WORK görevine bağlıysa görünür.
