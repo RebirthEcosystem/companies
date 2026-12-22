@@ -206,7 +206,7 @@ Rayı MRP getirir (06 §9). Alan panelleri dört yuvalıdır (P2): Başlat · Ka
 | `ANA` Başlangıç | — | — | Bugün başlayacak, durmuş hat, malzeme bekleyen, geciken sipariş | Kokpit |
 | `İŞ` İşlerim · `FAV` Favoriler | — | — | Ortak (06 §5) | — |
 | `PL` **Planlama** | Yeni plan taslağı · Tarih provası | **Çizelge** · Yayımlanmış planlar | Onay bekleyen plan · Fazla çalışma talebi | Kapasite doluluğu · Plan–gerçekleşen |
-| `İE` **Üretim iş emirleri** (ne üreteceğiz, hazır mı?) | Yeni üretim iş emri | Üretim iş emirleri | **Planlanmamış siparişler** (ERP'deki "Planlanmadı" buraya gelir) · Malzeme bekleyen · Başlayabilir · Kapanışı bekleyen · Anormal fire onayı | Gecikme nedenleri |
+| `İE` **Üretim iş emirleri** (ne üreteceğiz, hazır mı?) | Yeni üretim iş emri | Üretim iş emirleri | **Planlanmamış siparişler** (ERP'deki "planlanmadı" buraya gelir; satırda sipariş miktarı değil, plana bağlanmamış miktar yazar) · Malzeme bekleyen · Başlayabilir · Kapanışı bekleyen · Anormal fire onayı | Gecikme nedenleri |
 | `RÇ` **Reçeteler** | Yeni reçete · Yeni sürüm | Reçeteler · Rotalar · İş merkezleri | Eksik bilgi (kurulum doğrulayıcısı) | Nerede kullanılıyor |
 | `AT` **Atölye** (canlı durum: şu anda ne oluyor?) | — | İstasyonlar · Bildirimler | Kalite kararı bekleyen · İncelemeye düşen bildirim | İş merkezi durumu |
 | `FS` **Fason** | Gidiş irsaliyesi hazırla | Fason partileri | Eksik dönen · Geciken | Fasoncu performansı |
@@ -245,7 +245,7 @@ ERP'de açamadığı yetkili listeler varsa raya `KY` **Ortak kayıtlar** ekleni
 
 Sade profildeki **Üretildi** bu durumları tek adımda geçirir; açık kontrol varsa geçirmez ve hangisinin eksik olduğunu yazar.
 
-**Kısayollar:** Tezgâh'ınkiler (06 §9.4) ve çizelgede `← → ↑ ↓` seçim, `Shift ←/→` bir gün kaydır (taslakta; CRM panosuyla aynı, `Alt ←` tarayıcıda geri gider), `Enter` ayrıntı.
+**Kısayollar:** Tezgâh'ınkiler (06 §9.4) ve çizelgede `← → ↑ ↓` seçim, `Shift ←/→` bir gün kaydır (yalnız çizelge odaktayken, taslakta; CRM panosuyla aynı, `Alt ←` tarayıcıda geri gider), `Enter` ayrıntı.
 **Telefon (planlamacı):** `Başlangıç | Üretim iş emirleri | Ara`. Çizelge okunur; plan masaüstünde yayımlanır.
 **AI Asistan:** "Profil üç gün gecikirse?" → etkilenen siparişler ve taslak plan. Tarihi, kapasiteyi ve maliyeti MRP hesaplar, asistan açıklar (K).
 

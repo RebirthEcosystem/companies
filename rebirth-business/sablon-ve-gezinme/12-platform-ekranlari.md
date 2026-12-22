@@ -208,8 +208,8 @@ Sol gezinmesi yoktur; **iş adım adım ilerler**. Açıldığı yere göre baş
 - **Yalnız prova yetkisi olan** 4. adımda **Raporu paylaş** görür (K). Güven puanı yüksek diye alan kendiliğinden onaylanmaz (K).
 - **Geçiş Asistanı** aynı adımları birden çok dosya için sıralar: önce ürün ve cari, sonra fatura, sonra tahsilat; kesme tarihi ve açılış bakiyesi ayrı adımdır (K).
 - Aktarım arka planda sürer; ilerleme iş rafında ve bildirimde görünür.
-- **Toplu geri alma yoktur (karar: Mustafa, 22 Aralık).** Amaç hatalı aktarımı geri almak değil, **gerçekleşmeden önlemektir**; ağırlık provadadır. Kesinleşene kadar her adımda **Vazgeç** vardır ve iz bırakmaz.
-- **Yarım kalan aktarım güvenle sürer:** hangi satırın kesinleştiği, hangisinin uygulanmadığı bilinir; aynı aktarım yeniden başlatılsa da yazılmış satır ikinci kez oluşmaz. Sonucu belirsiz satır önce sorgulanır.
+- **Toplu geri alma yoktur (karar: Mustafa, 22 Aralık).** Amaç hatalı aktarımı geri almak değil, **gerçekleşmeden önlemektir**; ağırlık provadadır. Kesinleşene kadar her adımda **Vazgeç** vardır; vazgeçilince **ticari kayıt oluşmaz ve değişmez**. Güvenlik olayı ve gerekli teknik işlem geçmişi silinmek zorunda değildir.
+- **Yarım kalan aktarım güvenle sürer:** hangi satırın kesinleştiği, hangisinin uygulanmadığı bilinir; aynı aktarım yeniden başlatılsa da yazılmış satır ikinci kez oluşmaz. Sonucu belirsiz satır önce sorgulanır. Sürdürürken **kalan satırlar için güncel yetki ve iş koşulları yeniden doğrulanır**; ilk kesinleştirme süresiz geçerli değildir.
 - **Aktarım geçmişi** her aktarımda kaynak dosyayı, kullanılan eşlemeyi, kimin kesinleştirdiğini ve **etkilenen kayıtları** birlikte tutar. Kaydın kendi geçmişinde de "Şu aktarımla oluştu" yazar ve oraya götürür.
 - **Düzeltme, iptal ve silme ilgili uygulamada** ve onun iş kurallarıyla yapılır. Geçmişteki **Etkilenen kayıtları aç**, o uygulamanın listesini bu kayıtlarla süzülmüş açar; burada silme düğmesi yoktur. Kesinleşmemiş teknik işlemin işlem bütünlüğü içinde geri çevrilmesi bundan ayrıdır ve kullanıcıya eylem olarak sunulmaz.
 
@@ -241,7 +241,8 @@ Her üründe, kaydın eylem çubuğunda aynı düğme ve aynı pencere. **Çıkt
 | Eylem | Ne olur |
 |---|---|
 | **Özgün belgeyi aç** | Saklanan dosya ortak dosya hizmetinden **aynen** gelir. Kesinleşmiş belgede varsayılan budur |
-| Özgün dosya yoksa | O günkü şablon sürümüyle üretilir (K); "Özgün dosya bulunamadı, yeniden üretildi" yazar |
+| Özgün dosya yoksa | **"Özgün belge bulunamadı"** yazar; kendiliğinden üretim yapılmaz |
+| **Yeniden üretilmiş nüsha oluştur** | Ayrı eylemdir; yetki ister ve o günkü şablon, veri ve gerekli kaynaklar duruyorsa açılır (şablonun durması verinin ve imzanın durduğunu göstermez). Nüsha hiçbir yerde özgün, imzalı ya da ilk gün teslim edilen belge diye sunulmaz |
 | **Güncel şablonla üret** | Yeni nüshadır ve üstünde yazar. Özgünün üzerine yazılmaz, ilk tarihi ve imzayı taklit etmez, e-belgeyi yeniden düzenlemez ya da göndermez |
 
 ### 6.2 Tasarımcı: sol gezinme
@@ -301,7 +302,7 @@ Solda bileşenler ve belge ağacı, ortada sayfa, sağda seçili öğe (K, PR). 
 | İleti, teslim edildi | Teslimat geçmişini gör | "Teslim edildi, okundu demek değildir" (K) |
 | Şablon | Düzenle → Önizle → Yayımla | Kullanan akış ve uygulamalar · Kopyala |
 
-Alıcı, metin, ek, **gönderici hesap, dayanak ya da yetki** değişirse eski onay düşer ve ileti yeniden onaya gider (K; kapsam ChatGPT). **Sağ tık:** Aç · Kaynak kaydı aç · Numarayı kopyala. **Telefon:** `Genel bakış | İletiler | Ara`.
+Yeniden gönderimde önce **güncel yetki ve gönderim politikası** kontrol edilir: yetki yoksa gönderim engellenir ve nedeni yazar, onaya gitmez. Yetki varsa ve alıcı, metin, ek, gönderici hesap ya da dayanak değiştiyse eski onay düşer, yeniden onay istenir (K; kapsam ChatGPT). **Sağ tık:** Aç · Kaynak kaydı aç · Numarayı kopyala. **Telefon:** `Genel bakış | İletiler | Ara`.
 
 ---
 
@@ -355,7 +356,7 @@ Kendi menüsü ve Hub kutucuğu yoktur; bilgisi **iki ayrı yüzde** görünür 
 
 **Soru:** İş uygulamaları açılmasa da bu düğüm sağlam mı? (K)
 
-Ayrı adres, ayrı oturum, çok adımlı doğrulama (K). **Ortak üst çubuk, Hub, `Ctrl K` ekosistem araması ve AI Asistan yoktur:** bunlar, ortak Login ve bildirim altyapısı durduğunda da çalışmalıdır; yerel kurtarma da bunlara bağlı değildir. Ortak **görsel dili** kullanır; görsel tutarlılık çalışma zamanı bağımlılığı demek değildir. Üst çubukta düğümün adı, bağlantı profili, saat ve oturum bulunur. Kendi içinde `Ctrl K` yalnız bu panelin sayfalarını bulur.
+Ayrı adres, ayrı oturum, çok adımlı doğrulama (K). **Ortak üst çubuk, Hub, `Ctrl K` ekosistem araması ve AI Asistan yoktur.** Node Admin; ortak Hub, Login, AI Asistan, iş uygulamaları ve bildirim altyapısı çalışmadığında da yerel sistem yönetimini ve kurtarmayı sürdürür. Ortak **görsel dili** kullanır; görsel tutarlılık çalışma zamanı bağımlılığı demek değildir. Üst çubukta düğümün adı, bağlantı profili, saat ve oturum bulunur. Kendi içinde `Ctrl K` yalnız bu panelin sayfalarını bulur.
 
 | Grup | Öğe | İhtiyaç | Neden burada | Kaynak |
 |---|---|---|---|---|
@@ -484,7 +485,7 @@ Menüsü ve ortak çubuğu yoktur. **Tek kart**, adım adım (K DS). Yalnız ger
 |---|---|---|
 | 1 | Hesap | Oturum yoksa. Cihazda bilinen hesap varsa adı ve **Başka hesap kullan** |
 | 2 | Doğrulama | Geçiş anahtarı, parola ya da kurumun istediği yöntem; gerekiyorsa ikinci adım |
-| 3 | Müşteri | Yalnız **iki ayrı kurumsal müşteride** üyeyse. Ötekinde bekleyen iş sayısı **yazmaz** (K) |
+| 3 | Müşteri | **Birden çok geçerli kurumsal müşteri üyeliği varsa** ve hedef ya da mevcut bağlam müşteriyi belirlemiyorsa. Yetkili kayıt bağlantısı müşteriyi belirliyorsa sorulmaz. Ötekinde bekleyen iş sayısı **yazmaz** (K) |
 | 4 | Çalışma bilgisi | Yalnız belirsiz olan: şube, dönem, terminal, site. Tek seçenek varsa sorulmaz (K) |
 | — | Hedef | Açmak istediği kayıt; hedef yoksa 06 §2.1'deki sıra |
 
@@ -588,5 +589,5 @@ Hepsi **varsayım**.
 - `veri-entegrasyon-studyosu.md`: provada eski ve yeni değer karşılaştırması, satır seçimi, kesinleşmeden vazgeçme, güvenli sürdürme ve aktarım geçmişi; toplu geri alma vaat edilmez (karar, 22 Aralık).
 - `node-admin.md`, `merkez-paneli.md`: kanalı müşteri seçer, varsayılan kararlı, KontrolSoft önerir ve dağıtımı durdurabilir.
 - `entegrasyon.md`: Kaynak sistemler tablosu; bugün yalnız `lisans-sistemi.md` ve `sektorler.md` anıyor.
-- `iletisim.md`: KEP sağlayıcısını bağlamak Entegrasyon Merkezi'ne değil **Bağlantılarım**'a yönlenir; eski onayı düşüren değişikliklere gönderici hesap, dayanak ve yetki eklenir.
+- `iletisim.md`: KEP sağlayıcısını bağlamak Entegrasyon Merkezi'ne değil **Bağlantılarım**'a yönlenir; eski onayı düşüren değişikliklere gönderici hesap ve dayanak eklenir; yetki yoksa gönderim engellenir.
 - `status.md`: merkezi hizmet erişilebilirliği ile düğüm sağlığı, İzlenmiyor ile Kesinti var ayrılır.

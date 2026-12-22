@@ -265,7 +265,7 @@ Kaydın **İlgili** bölümünde; yalnız kurumun edindiği ve kullanıcının e
 | Ürün kartı | Web sitesindeki sayfa | CMS | Sitede nasıl göründüğü |
 | Ürün kartı | Yayın Matrisi | Orbit | Hangi noktada yayında |
 | Ürün kartı | Reçete | MRP | Üretim bilgisi (sahibi MRP; K2) |
-| Satış siparişi | Üretim durumu | MRP | Siparişin üretim aşaması. Henüz üretim iş emri yoksa "Planlanmadı" yazar ve MRP'yi bu siparişle açar; iş emrini planlamacı açar, ERP'de "üretime gönder" düğmesi yoktur |
+| Satış siparişi | Üretim durumu | MRP | Siparişin üretim aşaması. Üretim planına bağlanmamış **miktar** varsa "20 adet planlanmadı" gibi yazar (siparişin tamamı üretilecek sayılmaz: stoktan ya da alımdan karşılanan düşülür) ve MRP'yi bu siparişle açar; iş emrini planlamacı açar, ERP'de "üretime gönder" düğmesi yoktur |
 | Sevkiyat | Koliler | Lojistik | Koli nerede |
 | Teklif | Fırsat | CRM | Teklifin bağlı olduğu fırsat |
 | Herhangi bir kayıt | Görev · Proje | WORK | Kayıttan ekip işi |

@@ -108,7 +108,7 @@ Sıra (ERP ile aynı): birincil · dönüşümler · gönder · Daha fazla · İ
 | `G` sonra `H` | Home | E4 |
 | `G` sonra `T` · `G` sonra `F` | Bugün · Fırsatlar. Harfler Türkçe ve İngilizce klavyede aynı tuş (E5); kesinleşmesi kullanıcı testine bağlı | Ö |
 | Panoda ok tuşları | Kartlar arasında gezinme | Ö |
-| `Shift` + `→` / `←` | Fırsatı sonraki / önceki aşamaya taşı (kanıt sorusu açılır) | Ö |
+| `Shift` + `→` / `←` | Fırsatı sonraki / önceki aşamaya taşı (yalnız pano odaktayken; kanıt sorusu açılır) | Ö |
 | `N` | Odaktaki fırsata not | Ö (metin girişinde çalışmaz) |
 | `Ctrl Enter` | Birincil eylem | ERP ile aynı |
 | `?` | Kısayol listesi | Ö |

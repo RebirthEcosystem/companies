@@ -123,9 +123,9 @@ Kısayol metin girişi sırasında çalışmaz; kullanıcı kapatabilir ya da de
 - **(1.1)** `Ctrl Alt` birleşimi kullanılmaz: Windows'ta `AltGr` ile aynıdır. `Alt M` AI Asistan'ındır.
 - **(1.1)** `G` sonrasında `H` (Home), `W` (İşlerim) ve `A` (ürünün başlangıcı) bütün ürünlerde ayrılmıştır.
 - **(1.6)** Tuşlar çapraz denetimden geçti ([13 §3](13-capraz-denetim.md)); gerçek klavye ve tarayıcıda **denenmedi**, kullanıcı testine kadar öneridir.
-- **(1.6)** Harfli kısayol, basılan **harfe** göre eşlenir (Türkçe F klavyede de `K` harfi `K`'dir); harf üretilmiyorsa (macOS'ta Option) tuşun yerine bakılır. `?`, `/` ve `@` her zaman karaktere göre eşlenir: Türkçe Q'da `/` `Shift 7`'dir. `I`, `İ`, `ı`, `i` kısayolda kullanılmaz.
+- **(1.6)** Kısayol **platform, klavye düzeni ve odak bağlamına göre** tanımlanır; tek çeviri kuralı ("macOS'ta `Ctrl` hep `⌘`") yoktur. Bugünkü tablo Windows ve Türkçe Q ile İngilizce klavye için **öneridir**. macOS ve Türkçe F sınanana kadar desteklenmiş gibi gösterilmez. `I İ ı i` kısayolda kullanılmaz; `?`, `/` ve `@` karaktere göre eşlenir (Türkçe Q'da `/` `Shift 7`'dir).
 - **(1.6)** Kısa kod ve arama Türkçe harfi katlar: `ı İ i I` bir, `ş s`, `ç c`, `ğ g`, `ö o`, `ü u` birdir.
-- **(1.6)** macOS'ta `Ctrl` yerine `⌘`, `Alt` yerine `Option` geçerlidir; ekranda o cihazın tuşu yazar.
+- **(1.6)** Tarayıcının bir tuşu uygulamaya bırakacağı varsayılmaz (`Ctrl K`, `Alt 1…9`, `F1`, `F6` dahil). **Her kısayolun görünen bir karşılığı vardır**; tuş çalışmasa da iş yapılır. Yazı alanında, seçim bileşeninde ve düzenlenebilir tabloda işletim sisteminin doğal davranışı korunur.
 
 ## Y · Görünürlük ve yetki
 
@@ -194,11 +194,11 @@ Alan panelindeki ayar satırı (ör. Cari panelinin sonunda "Cari ayarları") ay
 
 | Kip | Dönüş |
 |---|---|
-| Tezgâh | Kayıt pencere olarak açılır; kapatınca alttaki pencere öne gelir |
+| Tezgâh | Açılan pencere **kaynak pencereyi hatırlar**. Kapanınca kaynak hâlâ açıksa ve erişilebiliyorsa o öne gelir; arada başka pencere kullanılmış olması bunu değiştirmez |
 | Tek yüzey | Başlığın önünde kaynağın adıyla dönüş: **‹ T-826 teklifi**. Kullanıcı ürünün menüsünden başka yere giderse kalkar |
 | Cep | Üstteki geri oku; yanında kaynağın adı |
 
-Dönülecek kayda erişim kalkmışsa adı yazmaz; ürünün başlangıcına dönülür (Y).
+**Dönüş zinciri korunur:** ERP teklifi → AI Files → Bağlantılarım açıldıysa dönüş Bağlantılarım → AI Files → ERP teklifidir. Aradaki ya da ilk kayıt artık erişilebilir değilse adı yazmadan atlanır, sıradaki erişilebilir yere; o da yoksa ürünün başlangıcına dönülür (Y). Kaydedilmemiş değişiklik varsa dönüş 06 §9.2'deki soruyu sorar.
 
 **U5 · Tezgâh birden çok uygulamanın penceresini barındırabilir.** Pencere, sahibinin adını ve kapsamını taşır; birlikte açık olmaları sahiplik değiştirmez (karar 2).
 
@@ -228,6 +228,8 @@ CMS'ten açılan ürün kartında ERP menüleri yoktur; kartın üst çubuğu a�
 Kaydetmeden önce şunlar gösterilir: etkilenen kayıtlar, mevcut ve yeni değerler, istisnalar, yayın etkisi. İstisna korunabilir (ör. 180 üründen elle özelleştirilmiş 12'si). Toplu değişiklik kaydedilince kendiliğinden yayımlanmaz.
 
 **İ3 · Teyit ile bağımsız onay ayrıdır.** Bir işlemi kendi yetkisiyle sonuçlandıran kullanıcı **teyit eder**; politikanın başka bir yetkiliye bıraktığı kararda yetkili **bağımsız onay verir** (Companies `platform/karar-ve-onay.md#teyit`). Menü, kuyruk ve düğme adları bu ayrımı korur: "Onay bekleyen" yalnız bağımsız onay içindir.
+
+**İ4 · Ajanın ve otomatik kuralın sınırı (1.6).** Ajan kendi yetkisini oluşturamaz, zorunlu insan onayını veremez ve onay sınırını aşamaz. Önceden yetkilendirilmiş kural, **yürütme anında** yetki ve koşullar doğrulanarak kendiliğinden çalışabilir (ERP akşam faturalaması; alıcısı, içeriği ve zamanı kesin kuralla belli hatırlatma, K `otomasyon.md`). Ajan dış iletiyi yazıyorsa ya da alıcıyı yorumlayarak seçiyorsa insan onayı gerekir.
 
 **K8 · ERP, ortak ticari kaydın yönetim yüzlerinden biridir; o kayda ulaşmanın zorunlu kapısı değildir (1.2).** Ürünler kendi haklarıyla edinilebilir; kurumda ya da kullanıcıda ERP olmayabilir. Belgelerde "ERP'de aç" yazan her yol şu sırayla çalışır:
 
@@ -309,15 +311,15 @@ Hiçbir liste kalmazsa grup çizilmez. Ürün belgelerindeki "Ortak kayıtlar" t
 
 **P6 · Tezgâh bir çalışma ortamıdır, uygulama değildir.** Kullanıcı ERP'yi açarak Tezgâh'a girer ve orada CRM fırsatını da açabilir (U5). Hub'da ayrı kutucuk yoktur. **(1.1)** Tek Tezgâh vardır: ray seçili ürünündür, etkin pencereye göre değişmez; başka ürün seçilince pencereler ve iş rafı yerinde kalır (06 §9.1).
 
-**P12 · Sağ tık bir kısayoldur (1.6).** Sağ tıktaki her eylem eylem çubuğunda ya da "Daha fazla"da da vardır; dokunmatikte uzun basış aynı menüyü açar. **Onay, ret, silme, durdurma ve yetki değişikliği sağ tıkta yoktur.** Kesinleştirme, gönderme, yayımlama ve iptal sağ tıkta yer alırsa işi bitirmez, son kontrolü açar.
+**P12 · Sağ tık bir kısayoldur (1.6).** Sağ tıktaki her eylem eylem çubuğunda ya da "Daha fazla"da da vardır; dokunmatikte uzun basış aynı menüyü açar. **Onay, ret, silme ve durdurma sağ tıkta yoktur.** İşlemi **başlatmak** ile **kesinleştirmek** ayrıdır: kesinleştirme, gönderme, yayımlama, iptal ve uygulama ya da rol atama sağ tıkta yer alırsa işi bitirmez, son kontrolü ya da provayı açar. Yoğun kullanıcının hızı eylem çubuğu, çoklu seçim ve kısayolla korunur; sık işlem güvenlik gerekçesiyle iç içe menüye saklanmaz.
 
-**P13 · Eylem çubuğunun sırası her üründe aynıdır (1.6).** Birincil eylem · dönüşümler · gönder ve **Çıktı al** · Daha fazla · sağda İlgili. Birincil eylem tektir ve kaydın durumuna göre değişir; adı ne olacağını söyler.
+**P13 · Standart kayıt ekranında eylem çubuğunun sırası aynıdır (1.6).** Birincil eylem · dönüşümler · gönder ve **Çıktı al** · Daha fazla · sağda İlgili. Birincil eylem tektir ve kaydın durumuna göre değişir; adı ne olacağını söyler. P7'nin özel çalışma yüzleri (kasa, istasyon, saha, sınav) ve P11'in bağımsız tasarımları bu sıraya uymaz.
 
-**P14 · Başlangıcın adı üç sözcükten biridir (1.6).** **Bugün**: kişinin günlük işi (CRM, HR, WORK, LMS, Servis, Lojistik, POS müdürü). **Başlangıç**: işletmenin ya da sitenin durumu ve iş hedefleri (ERP, MRP, CMS, Orbit, B2B, E-Ticaret, Pazarlama, C2C). **Genel bakış**: yönetim ve platform ekranı. Doğrudan listesiyle açılanlar (Destek Masası, Meridian) ve bağımsız paneller istisnadır.
+**P14 · Başlangıcın adı üç sözcükten biridir (1.6).** **Bugün**: kişinin günlük işi (CRM, HR, WORK, LMS, Servis, Lojistik, POS müdürü). **Başlangıç**: işletmenin ya da sitenin durumu ve iş hedefleri (ERP, MRP, CMS, Orbit, B2B, E-Ticaret, Pazarlama, C2C). **Genel bakış**: yönetim ve platform ekranı. İstisnalar: **role bağlı başlangıçlar** (HR çalışanında Benim, HR yöneticisinde Ekibim, LMS öğreneninde Eğitimlerim, sahada bugünkü iş), doğrudan listesiyle açılanlar (Destek Masası, Meridian) ve bağımsız paneller.
 
 **P15 · Ortak ekranda tam ad yazar (1.6).** Ürün kendi menüsünde kısa ad kullanabilir ("Talepler", "Kararlar", "Siparişler"). İşlerim, Bildirimler, arama, Home ve Hub'da aynı kayıt türüyle birlikte yazılır: *Destek talebi · İzin talebi · Satın alma talebi · Edinme talebi*. "İş emri" hiçbir yerde yalın yazılmaz.
 
-**P16 · Telefonda Ara her ürün yüzünde bulunur (1.6).** Alt çubukta yer yoksa üst satırda, avatarın solunda simge olarak durur; AI Asistan'ın telefondaki girişi de oradadır (06 §2). İstisna: şoför, istasyon, kasa ve sınav ekranı.
+**P16 · Telefonda Ara'nın yeri (1.6).** Ortak Rebirth deneyimini kullanan ve aramayı destekleyen her telefon yüzünde Ara bulunur. Alt çubukta yer yoksa üst satırda, avatarın solunda simge olarak durur; AI Asistan'ın telefondaki girişi de oradadır (06 §2). Kapsam dışı: kasa, istasyon, şoför, sınav · Node Admin, Login, Status · dış portallar.
 
 P12–P16, kendi şablonu olan ürünlerden (P11) **istenmez**; P15'in ortak ekranlardaki tam adı onların kayıtları için de geçerlidir.
 

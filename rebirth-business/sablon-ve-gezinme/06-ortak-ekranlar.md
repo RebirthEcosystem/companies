@@ -412,7 +412,7 @@ Hepsi prototipte öneridir; kullanıcı testiyle kesinleşir.
 
 ### 9.5 Tek yüzeyde yarım iş
 
-İş rafı yalnız Tezgâh'tadır. Tek yüzeyli üründe yarım kalan taslak iki yerde bulunur: ürünün başlangıcında en üstteki **Yarım kalanlar** satırı ve boş komut alanı (`Ctrl K`). Yarım iş yoksa satır çizilmez. Telefonda aynı satır kullanılır. Kaydetmeden ayrılırken 9.2'deki soru sorulur.
+İş rafı yalnız Tezgâh'tadır. Tek yüzeyli üründe yarım kalan taslak iki yerde bulunur: ürünün başlangıcında en üstteki **Yarım kalanlar** satırı ve boş komut alanı (`Ctrl K`). Yalnız o kişinin **hâlâ erişebildiği** taslaklar görünür. Sunucuda duran taslak ile "yalnız bu cihazda" duran ayrı yazar (9.3). Yarım iş yoksa satır çizilmez. Telefonda aynı satır kullanılır. Kaydetmeden ayrılırken 9.2'deki soru sorulur.
 
 ---
 

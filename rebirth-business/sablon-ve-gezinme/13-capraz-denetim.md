@@ -1,6 +1,6 @@
-# Çapraz denetim · Taslak 1
+# Çapraz denetim · Taslak 2
 
-22 Aralık 2026 · Tur 8. 00, 01 ve 03–12 birlikte okundu (02 tarihseldir); birbirini tutmayan yerler ilgili belgede **düzeltildi**. Bu belge neyin değiştiğini, neyin denetlendiğini ve neyin açık kaldığını yazar. Prototip işi [14](14-prototip-briefi.md)'tedir.
+22 Aralık 2026 · Tur 8; ChatGPT değerlendirmesi işlendi, sonuçlar bölüm 9'da. 00, 01 ve 03–12 birlikte okundu (02 tarihseldir); birbirini tutmayan yerler ilgili belgede **düzeltildi**. Bu belge neyin değiştiğini, neyin denetlendiğini ve neyin açık kaldığını yazar. Prototip işi [14](14-prototip-briefi.md)'tedir.
 
 **Sınır:** Denetim kâğıt üzerindedir. Kullanıcı testi, gerçek klavye ve tarayıcı sınaması yapılmadı.
 
@@ -45,11 +45,11 @@
 | Kısayol | Kapsam | Denetim |
 |---|---|---|
 | `Ctrl K` | Bütün ürünler | Uygun. Firefox'ta arama kutusunu açar; sayfa yakalamalı |
-| `Alt M` · `Alt N` · `Alt P` | AI Asistan · Yeni · Çıktı al | Birbirleriyle çakışmıyor. Prototipte `Alt M` "Menüde süz"dür, bırakılır. macOS'ta Option özel karakter yazar; yakalanmalı |
+| `Alt M` · `Alt N` · `Alt P` | AI Asistan · Yeni · Çıktı al | Birbirleriyle çakışmıyor. Prototipte `Alt M` "Menüde süz"dür, bırakılır. macOS karşılığı **ayrıca belirlenecek**: Option özel karakter yazar |
 | `Alt O` | CMS önizleme | `Ctrl Shift O` yerine geldi (Chrome'da yer işaretleri) |
 | `Alt 1…9` | Tezgâh | **Risk:** Linux'ta Chrome ve Firefox sekme değiştirir |
 | `Alt Shift` ile oklar, `Y`, `G`, `W` | Tezgâh | **Risk:** Windows'ta `Alt Shift` klavye dilini değiştirebilir; Türkçe ve İngilizce klavye kullanan kişide önce bu sınanır |
-| `Shift ←/→` | CRM panosu, MRP çizelgesi | Eşitlendi. MRP'deki `Alt ←/→` bırakıldı: tarayıcıda geri gider, yazılan kaybolabilir |
+| `Shift ←/→` | CRM panosu, MRP çizelgesi | Eşitlendi; yalnız pano ya da çizelge odaktayken. MRP'deki `Alt ←/→` bırakıldı: tarayıcıda geri gider, yazılan kaybolabilir |
 | `Alt ↑/↓` | CMS'te bölüm taşı | Uygun; metinde `Shift ↑` seçim yaptığı için burada `Shift` kullanılmaz |
 | `F2` | ERP'de alanın rehberi · dosya gezgininde ad değiştir | Farklı odak; çakışmaz |
 | `F1` · `F6` | Tezgâh | Tarayıcı işlevi var; yakalanmalı |
@@ -57,6 +57,8 @@
 | `J` `K` `R` `N` `A` · `1` `2` `3` · `Space` | Tek yüzeyli listeler | Tezgâh listelerinde kullanılmaz; aynı ürün içinde çakışma yok |
 | `/` · `?` | Arama · kısayol listesi | Karaktere göre eşlenir. CMS ve Meridian'da `/` yalnız yazı alanında blok ekler |
 | `Ctrl Enter` | Birincil eylem | Zorunlu kararı atlamaz (E5) |
+
+Hiçbir tuşun tarayıcıda her ortamda yakalanacağı varsayılmaz; her birinin görünen karşılığı vardır (E5).
 
 **Prototipte bırakılacaklar:** `Alt Q` (komut araması tek tuştur) · `Ctrl /` (Türkçe Q'da üç tuş) · `Ctrl Shift N` (Chrome'da gizli pencere; sayfa yakalayamaz).
 
@@ -78,14 +80,23 @@ Her yol ekran ekran yürütüldü. "Boşluk" bulunanlar düzeltildi.
 | # | Yol | Geçen ürünler | Sonuç |
 |---|---|---|---|
 | Yol 1 | Teklif T-826 → iskonto onayı → sipariş → sevk → koli → fatura → tahsilat | ERP, İşlerim, Lojistik | Kapanıyor |
-| Yol 2 | Sipariş S-100 → üretim planı → atölye → stok → sevk | ERP, MRP, istasyon | D13 düzeltildi |
+| Yol 2 | Ekin Bayi'nin 120 M2 siparişi → plan → İE-41, İE-42 → istasyon → stok → sevk | ERP, MRP, istasyon | D13 düzeltildi |
 | Yol 3 | Web formu → fırsat → teklif → kazanıldı → sipariş | CMS, CRM, Ticari Çekirdek | Kapanıyor; ERP olmadan da (K8) |
 | Yol 4 | Arıza #2184 → SE-36 → onarım → talebin kapanması → üretime inceleme | Destek, Servis, saha, MRP | Kapanıyor (09 §1.2) |
 | Yol 5 | İşe giriş → davet → boş hak yok → Store → atama → zorunlu eğitim → ilk görev | HR, Yönetim, Store, LMS, WORK | Kapanıyor; dönüş D9 ile görünür |
 | Yol 6 | Ayrılış → erişimi durdur → devir → kişisel olanın kişide kalması | HR, Yönetim, Bağlantılarım, Meridian, AI uygulamaları | Kapanıyor; ayrılanın Gelenler'inin kurtarma yöntemi açık |
 | Yol 7 | E-belge sağlayıcısı sustu → 37 fatura bekliyor → 2'si belirsiz → rapor kapandı | Home, Entegrasyon, Node Admin, ERP | Kapanıyor (12 §1.2) |
 | Yol 8 | Excel'den ürün aktar → kesinti → sürdür → etkilenen kaydı düzelt | ERP, Stüdyo | Kapanıyor (12 §5) |
-| Yol 9 | Ajan akşam faturalaması yapar → sınırı aşan onaya düşer → insan onaylar | AI Asistan, İşlerim, ERP | Kapanıyor; ajan kendi önerisini onaylayamaz |
+| Yol 9 | Yetkilendirilmiş akşam faturalaması çalışır → sınırı aşan onaya düşer → insan onaylar | AI Asistan, İşlerim, ERP | Kapanıyor; ajan kendi önerisini onaylayamaz |
+| Yol 10 | ERP'siz Destek Masası → ortak kişi kaydı → yetkili ortak kayıt ekranı | Destek, Kişi ve Kuruluş, Ticari Çekirdek | Kapanıyor (K8, 09 §1.4) |
+| Yol 11 | Şirketsiz kişi → Kişisel alanım → dosya paylaşımı | AI Files | Kapanıyor (11 §6.2) |
+| Yol 12 | Bir şirkette kayıt aç → başka şirketin bildirimi → işlem → ilk kayda dön | ERP, Bildirimler | Kapanıyor (06 §4, U4) |
+| Yol 13 | Bağlantı kesilir → yerel kayıt → eşitleme durumu | POS, şoför, istasyon | Kapanıyor. **POS farklıdır:** P9'a değil 08 §3.1'e uyar; nakit ve cihaz onaylı kart satışı sürer, iade ve puan harcama durur (K `pos.md`) |
+| Yol 14 | Bayi gözüyle gör → salt okunur önizleme → yönetim ekranı | B2B | Kapanıyor (08 §4) |
+| Yol 15 | Kişisel Meridian kararı → sahiplik önizlemesi → şirketin WORK görevi | Meridian, WORK | Kapanıyor (10 §5.2) |
+| Yol 16 | Düğümde hak yok → kurumda boş hak var → düğümler arası tahsis | Yönetim, Lisans Merkezi | Kapanıyor (07 §0.1, §6.1) |
+| Yol 17 | Geçerli oturum → erişimi kaldırılmış kaydın bağlantısı → bilgi sızdırmayan ret | Login, ortak kabuk | Kapanıyor (12 §12, Y) |
+| Yol 18 | Zorunlu eğitim → sınav → AI Asistan ve dış yardım yolları kapalı | LMS | Kapanıyor (10 §4.3) |
 
 ## 5. Yetki ve şirket sınırları
 
@@ -95,7 +106,7 @@ Her yol ekran ekran yürütüldü. "Boşluk" bulunanlar düzeltildi.
 | Kayda uygulanan işlem kaydın şirketinde yapılır | Evet (06 §4) |
 | Uygulama değiştirmek çalışma şirketini değiştirmez | Evet |
 | Toplu işlem tek şirkette | Evet (06, 08, 09) |
-| Ajan yetki veremez, kendi önerisini onaylayamaz, dışarı kendiliğinden göndermez | Evet. Tek açık kapı ERP'deki yetkilendirilmiş akşam faturalamasıdır; sınırı onu tanımlayan insan koyar |
+| Ajan yetki veremez, kendi önerisini onaylayamaz, dışarı kendiliğinden göndermez | Evet; ortak kural oldu (**İ4**). Önceden yetkilendirilmiş kural otomatik çalışabilir; ajanın yazdığı ya da alıcısını seçtiği dış ileti insan onayı bekler |
 | Yönetmek okumak değildir | Evet (07, 11 §6.4, 12 §2.3) |
 | Fiyatı görmek ayrı yetkidir | Evet (07 §4.1); Pazarlama ve POS'taki fiyat bundan farklıdır, satış fiyatıdır |
 
@@ -151,9 +162,21 @@ Hiçbiri prototipi durdurmaz; brief'te geçici karşılıkları yazar.
 
 Metinler ilgili belgededir, burada yinelenmez: README · 06 §16 · 07 §13 · 08 §12 · 09 §10 · 10 §10 · 11 §11 · 12 §19. **Bu tur yeni bir katalog düzeltmesi eklemedi.**
 
-## 9. Değerlendirme için sorular
+## 9. Değerlendirme sonucu (ChatGPT, 22 Aralık)
 
-1. **D8, D9, D13:** Boşluğu doldurmak için eklenen üç görünüm uygun mu?
-2. **P12:** Onay, ret, silme, durdurma ve yetkiyi sağ tıktan tamamen çıkarmak yoğun ERP kullanıcısını yavaşlatır mı?
-3. **§3:** `st` kodunun kaldırılması ve `Shift ←/→` eşitlemesi uygun mu?
-4. **§4:** Eksik kalan uçtan uca yol var mı?
+Mimariye itiraz yok; brief'e verilen koşullu onayın beş koşulu 14 Taslak 2'de karşılandı.
+
+| Konu | Sonuç |
+|---|---|
+| D8 · Yarım kalanlar | Kabul; yalnız erişilebilen taslaklar, yerel ve sunucu ayrı (06 §9.5) |
+| D9 · Adıyla dönüş | Kabul; dönüş zinciri ve kaynak pencere eklendi (01 U4) |
+| D13 · Planlanmamış siparişler | Kabul; siparişin tamamı değil, plana bağlanmamış miktar (03 §10, 09 §4.1) |
+| Sağ tık | Kabul; başlatmak ile kesinleştirmek ayrıldı (P12, 07 §3.5) |
+| Kısayollar | Kabul; platforma göre tanım, görünen karşılık, odak sınırı (E5) |
+| Eksik yollar | Dokuz yol eklendi (Yol 10–18) |
+| P13, P14, P16 | Özel yüzler ve role bağlı başlangıçlar istisna |
+| Ajan sınırı | Ortak kural oldu (İ4) |
+| 12'nin beş düzeltmesi | §5, §6.1, §7, §10, §12 |
+| 14 · Brief | Kaynak sırası, ERP'nin korunması, girişler, eksik ekranlar, senaryo derinliği, bütünleşik kabul, test kişileri, örnek veri, kritik durumlar, karar sınırı, kabul tablosu |
+
+**Claude'un iki eki:** POS'un çevrimdışı davranışı P9'dan ayrı yazıldı (Yol 13). Yol 2 için yeni sipariş uydurulmadı: `mrp.md` zaten Ekin Bayi'nin **120 adetlik** ayrı siparişini anlatıyor.

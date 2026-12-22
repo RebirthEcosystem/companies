@@ -9,7 +9,7 @@ Ekranı olan her Rebirth ürününün gezinmesini yazılı hâle getiriyoruz: ü
 | Tur | Belge | Durum |
 |---|---|---|
 | — | [00 · Ekran ve şablon haritası](00-ekran-ve-sablon-haritasi.md) | Taslak 3; ürün belgeleriyle eşitlendi |
-| — | [01 · Ortak gezinme kuralları](01-ortak-gezinme-kurallari.md) | **Sürüm 1.6**; 1.5 mutabık, 1.6 değerlendirme bekliyor |
+| — | [01 · Ortak gezinme kuralları](01-ortak-gezinme-kurallari.md) | **Sürüm 1.6, mutabık** |
 | — | [02 · İlk deneme](02-deneme-erp-crm-cms.md) | Tarihsel; okumak gerekmez |
 | — | [03 · ERP](03-erp.md) | Taslak 2.1 |
 | — | [04 · CRM](04-crm.md) | Taslak 2.2; kapanış ve erteleme kararları onaylı |
@@ -21,7 +21,7 @@ Ekranı olan her Rebirth ürününün gezinmesini yazılı hâle getiriyoruz: ü
 | 5 | [10 · Çalışan ve bilgi ailesi](10-calisan-ve-bilgi.md): HR · WORK · LMS · Meridian | Taslak 2; değerlendirme işlendi, kararlar onaylı |
 | 6 | [11 · AI uygulamaları](11-ai-uygulamalari.md): AI Mail · AI Contacts · AI Files · AI Identity. **Yalnız ekleme istekleri** (P11); AI Files için tasarım notları | Taslak 5; değerlendirme işlendi, mutabık |
 | 7 | [12 · Platform ekranları](12-platform-ekranlari.md): Otomasyon · Entegrasyon Merkezi · Veri Entegrasyon Stüdyosu · Çıktı Merkezi · İletişim Merkezi · Satış ve Yayın Noktaları · Sistem Sağlığı · Node Admin · Merkez Paneli · Login · Rebirth Status | Taslak 2; değerlendirme işlendi, kararlar onaylı |
-| 8 | [13 · Çapraz denetim](13-capraz-denetim.md) · [14 · Claude Fable prototip brief'i](14-prototip-briefi.md) | **Taslak 1; değerlendirme bekleniyor** |
+| 8 | [13 · Çapraz denetim](13-capraz-denetim.md) · [14 · Claude Fable prototip brief'i](14-prototip-briefi.md) | Taslak 2; değerlendirme işlendi. **Fable'ın başlaması Mustafa'nın onayını bekliyor** |
 
 Sıra Mustafa tarafından onaylandı (21 Aralık).
 
@@ -31,12 +31,9 @@ Sıra Mustafa tarafından onaylandı (21 Aralık).
 
 > **Önce bunu bil (Mustafa'nın yönü, 21–22 Aralık):** AI Mail, AI Contacts ve AI Identity öteki yazılımlardan çok farklı bir şablona sahip. **Hiçbiri bitmedi, bitmek üzereler.** Baştan şablon değiştirmeleri istenmeyecek; yalnız **eklenmesini istediklerimiz** iletilecek. AI Mail'in yeni tasarımı hazır ama çalışan sürüme geçmedi; eklemeler o tasarıma gider ki iş iki kez yapılmasın. AI Files'ın Tezgâh dışındaki tasarımı henüz yok; ona tasarım notu yazıldı.
 
-Tur 7 kapandı (22 Aralık). Bütün ürün belgeleri yazıldı.
+Sekiz tur da tamamlandı (22 Aralık). Okunacak yeni belge yok. İstenirse yalnız [14 · Prototip brief'i](14-prototip-briefi.md) Taslak 2'nin beş koşulu karşıladığı kontrol edilir: §3.1, §4, §5, §6, §7, §8, §9.
 
-1. [13 · Çapraz denetim](13-capraz-denetim.md): tamamı; en sonda **§9** (dört soru).
-2. [01 · Kurallar](01-ortak-gezinme-kurallari.md): yalnız **(1.6)** işaretli yerler (E5, U4, P12–P16).
-3. [14 · Prototip brief'i](14-prototip-briefi.md): tamamı. Aranan: Claude Fable'ın tahmin etmek zorunda kalacağı bir yer, eksik ya da fazla ekran, yanlış aşama sırası.
-4. Yalnız gerekirse: 12'nin düzeltilen bölümleri (§2.2–2.3, §3.4, §5, §6.1, §10, §11.2–11.3, §12).
+**Claude Fable:** başlangıç noktan [14](14-prototip-briefi.md)'tür.
 
 **Gemini (dış göz, ilk okuma)**
 

@@ -143,7 +143,7 @@ On bölüm üç grupta durur; grup adları tıklanmaz.
 - Devre dışı bırak, Kaldır, Aboneliği iptal et ve Verileri sil dört ayrı karardır (K); aynı menüde yan yana durmaz. Kaldırma Node Admin'e, abonelik Store'a götürür.
 - Yönetici kendi yetkisini genişletemez (PR); eylem kapalıdır ve kimin yapabileceği yazar.
 
-**Sağ tık:** Kişi satırında Aç · Erişim Gezgini'nde aç · Uygulama ata · Rolü kopyala. Ayrılış, durdurma ve silme sağ tıkta yoktur.
+**Sağ tık:** Kişi satırında Aç · Erişim Gezgini'nde aç · Uygulama ata (atamaz; kapsam ve etki **provasını** açar) · Rolü kopyala (taslak rol açar). Ayrılış, durdurma ve silme sağ tıkta yoktur.
 
 ### 3.6 Telefon
 
