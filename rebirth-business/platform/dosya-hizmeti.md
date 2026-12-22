@@ -38,7 +38,7 @@ Uygulama, kaydın hangi dayanağı istediğini ve ne zaman kesinleşeceğini bel
 
 Uygulamalar kendi iş bilgilerini tutar: sayfadaki yerleşim, faturadaki satır, e-postadaki ek. Dosyanın kimliği, sürümü, erişimi ve koruması için tek asıl kayıt bu hizmettedir. Gerekli sürüm korunamıyorsa kesinleşme durur. Dosya sonradan değişse de kesinleşmiş kayıt kendi sürümünü gösterir.
 
-Bir dosyanın birden çok koruma nedeni olabilir: kesinleşmiş fiş, saklama süresi, hukuki koruma. Her birinin kaynağı ve ne zaman sona ereceği bellidir; biri sona erdiğinde ötekiler sürer. Koruma, onu gerektiren işlemle birlikte başlar: fiş kesinleşirken, teklif gönderilirken, sayfa yayımlanırken. Dış sistemdeki işlemin sonucu belirsizse koruma kalır ve inceleme açılır. Saklama süresinin yasal alt sınırı [ülke paketinden](yerellestirme.md) gelir, gerisini şirketin yetkilisi belirler. Uygulamanın eski bir sürüme dönebilmesi, o sürümün süresiz saklanacağı anlamına gelmez.
+Bir dosyanın birden çok koruma nedeni olabilir: kesinleşmiş fiş, saklama süresi, hukuki koruma. Her birinin kaynağı ve denetlenebilir bir sona erme koşulu vardır; biri sona erdiğinde ötekiler sürer. Koruma, onu gerektiren işlemle birlikte başlar: fiş kesinleşirken, teklif gönderilirken, sayfa yayımlanırken. Dış sistemdeki işlemin sonucu belirsizse koruma kalır ve inceleme açılır. Saklama süresinin yasal alt sınırı [ülke paketinden](yerellestirme.md) gelir, gerisini şirketin yetkilisi belirler. Uygulamanın eski bir sürüme dönebilmesi, o sürümün süresiz saklanacağı anlamına gelmez.
 
 **Dışarıdan gelen dosya** (e-posta eki, portal yüklemesi, tedarikçi raporu) güvenlik taraması bitmeden kayda bağlanmaz ve açılmaz.
 

@@ -168,7 +168,7 @@ Engelin nedeni görme yetkiniz dışındaysa ayrıntı verilmez: **“Bu dosya k
 
 Kalıcı imha ayrı yetki ve insan onayı ister. Saklama süresi, hukuki koruma ve tarihsel kullanımlar denetlenir. Koruma durumu doğrulanamıyorsa imha başlamaz, sağlayıcı sonucu doğrulayamıyorsa tamamlanmış görünmez. Klasör silmek veya bağlantıyı kaldırmak bu korumayı aşmaz.
 
-Dosyayla birlikte ondan üretilen ve yeniden üretilebilen okunmuş metin, özet, önizleme ve arama bilgisi de silinir. Bir karara dayanak yaptığınız özet veya ayrı kullanılan bir web görseli ise artık kendi dosyasıdır. Kaynağın erişim kısıtlarını korur, kimseye yeni erişim açmaz ve kendi koruması sürüyorsa silinmez. Hukuki koruma, kapsama alınan bu dosyaları da korur.
+Dosyayla birlikte ondan üretilen ve henüz bağımsız dosya niteliği kazanmamış okunmuş metin, özet, önizleme ve arama bilgisi de silinir. Bir karara dayanak yaptığınız özet veya ayrı kullanılan bir web görseli ise artık kendi dosyasıdır. Kaynağın erişim kısıtlarını korur, kimseye yeni erişim açmaz ve kendi koruması sürüyorsa silinmez. Hukuki koruma, kapsama alınan bu dosyaları da korur.
 
 İmha ekranı dosyanın kendisini, ayrı dosyaları, yedekleri ve dışarıya verilmiş kopyaları ayrı gösterir. Yedekler kendi döngüsü sonunda temizlenir. Rebirth’ün denetleyemediği bir kopya için “silindi” yazmaz.
 
