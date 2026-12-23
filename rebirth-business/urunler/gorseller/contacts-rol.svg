@@ -9,11 +9,11 @@
 <circle cx="139" cy="159" r="10" fill="#c0cbd8"/>
 <text x="139" y="205" font-size="21" font-weight="700" fill="#c0cbd8" text-anchor="middle">Ahmet</text>
 <text x="139" y="233" font-size="15" font-weight="700" fill="#c0cbd8" text-anchor="middle">Eski görev</text>
-<text x="399" y="128" font-size="16" font-weight="700" fill="#c0cbd8" text-anchor="middle">Mayıs – Eylül</text>
+<text x="399" y="128" font-size="16" font-weight="700" fill="#c0cbd8" text-anchor="middle">Mayıs – 17 Aralık</text>
 <circle cx="399" cy="159" r="10" fill="#c0cbd8"/>
 <text x="399" y="205" font-size="21" font-weight="700" fill="#c0cbd8" text-anchor="middle">Mehmet</text>
 <text x="399" y="233" font-size="15" font-weight="700" fill="#c0cbd8" text-anchor="middle">Eski görev</text>
-<text x="659" y="128" font-size="16" font-weight="700" fill="#86e3c4" text-anchor="middle">Ekimden beri</text>
+<text x="659" y="128" font-size="16" font-weight="700" fill="#86e3c4" text-anchor="middle">18 Aralık’tan beri</text>
 <circle cx="659" cy="159" r="10" fill="#86e3c4"/>
 <text x="659" y="205" font-size="21" font-weight="700" fill="#86e3c4" text-anchor="middle">Selin</text>
 <text x="659" y="233" font-size="15" font-weight="700" fill="#86e3c4" text-anchor="middle">Güncel muhatap</text>

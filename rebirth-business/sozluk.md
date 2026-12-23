@@ -147,6 +147,7 @@
 | `FR-` | CRM fırsatı | FR-204 |
 | `ST-` | Satın alma talebi | ST-218 |
 | `SA-` | Satın alma siparişi | SA-2026-00421 |
+| `MK-` | Mal kabulü | MK-0187 |
 | `İE-` | Üretim iş emri | İE-41 |
 | `SE-` | Servis iş emri | SE-36 |
 | `#` | Destek talebi | #2184 |
