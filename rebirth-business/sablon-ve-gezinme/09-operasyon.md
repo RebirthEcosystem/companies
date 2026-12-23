@@ -2,7 +2,7 @@
 
 Taslak 3 (23 Aralık): dış inceleme ve Mustafa'nın onayları işlendi. **M** 23 Aralık'ta onaylanan yeni davranıştır. **Raporlar** ortak ekranı ürüne süzülü açar (15 §2).
 
-21 Aralık 2026 · Tur 4; ChatGPT değerlendirmesi işlendi, sonuçlar bölüm 9'da. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.7'ye ve [ortak ekranlara](06-ortak-ekranlar.md) dayanır; onlarda yazılan burada yinelenmez.
+23 Aralık 2026 · Tur 4; ChatGPT değerlendirmesi işlendi, sonuçlar bölüm 9'da. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.7'ye ve [ortak ekranlara](06-ortak-ekranlar.md) dayanır; onlarda yazılan burada yinelenmez.
 
 **Kapsam:** [Destek Masası](#destek) · [Servis Yönetimi](#servis) (planlama, saha, atölye) · [MRP](#mrp) (planlama, istasyon) · [C2C Pazaryeri](#c2c) (operatör, moderatör). Bir ürünün ekranını yapan yalnız bölüm 1'i ve o ürünün bölümünü okur.
 
@@ -156,7 +156,7 @@ Ayrım davranışta da vardır:
 | **Servis ağı** | Yetkili servisler, belge tarihleri, geri ödeme | Yönetim › Dış taraflar | Yalnız dış servisi olan kurumda (T1) | K |
 | **Arıza analizi** | Hangi arıza tekrarlıyor; lot ya da seri izleniyorsa hangi lotta | Cihaz kartı | Üretime dönen bilgi | K |
 | **Raporlar** | Çözüm süresi, tekrar ziyaret, garanti yükü | Hub | 15 §2 | M |
-| **Ayarlar** | Beceri ve bölgeler · şikâyet ve çözüm listeleri · **iş türleri** (tahmini süre, beceri, form; M) · formlar · **müşteri iletileri** (randevu hatırlatma, yola çıkış; tek gönderim, Destek Masası varsa oradan) · fotoğraf saklama süresi | Komut | A7 | K |
+| **Ayarlar** | Beceri ve bölgeler · şikâyet ve çözüm listeleri · **iş türleri** (tahmini süre, beceri, form; M) · formlar · **müşteri iletileri** (randevu hatırlatma, yola çıkış; tek gönderim, Destek Masası varsa oradan) · fotoğraf saklama süresi (Yapılandırma'ya kısayol) | Komut | A7 | K |
 
 **Sade:** Bugün · Servis iş emirleri · Cihazlar · Ayarlar.
 

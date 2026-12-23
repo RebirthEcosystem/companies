@@ -2,7 +2,7 @@
 <rect x="0" y="0" width="880" height="399" fill="#191b21" rx="19" stroke="none"/>
 <rect x="26" y="23" width="5" height="17" fill="#ffd183" rx="2" stroke="none"/>
 <text x="42" y="37" font-size="15" font-weight="700" fill="#ffd183" text-anchor="start">FR-204   /   DENİZ OTELCİLİK</text>
-<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">T-880   ·   ERP teklifi</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">T-880   ·   Teklif</text>
 <text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Teklif gönderildi. Peki ulaştı mı?</text>
 <path d="M117 150H748" fill="none" stroke="#3b404b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
 <path d="M117 150H326" fill="none" stroke="#7fe3c3" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>

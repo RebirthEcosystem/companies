@@ -2,7 +2,7 @@
 
 Taslak 3 (23 Aralık): dış inceleme ve Mustafa'nın onayları işlendi. **M** 23 Aralık'ta onaylanan yeni davranıştır.
 
-22 Aralık 2026 · Tur 7; ChatGPT değerlendirmesi ve Mustafa'nın iki kararı işlendi, sonuçlar bölüm 18'de. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.7'ye, [ortak ekranlara](06-ortak-ekranlar.md) ve [yönetim ailesine](07-yonetim.md) dayanır; onlarda yazılan burada yinelenmez.
+23 Aralık 2026 · Tur 7; ChatGPT değerlendirmesi ve Mustafa'nın iki kararı işlendi, sonuçlar bölüm 18'de. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.7'ye, [ortak ekranlara](06-ortak-ekranlar.md) ve [yönetim ailesine](07-yonetim.md) dayanır; onlarda yazılan burada yinelenmez.
 
 **Kapsam:** [Otomasyon](#otomasyon) · [Entegrasyon Merkezi](#entegrasyon) · [Veri Entegrasyon Stüdyosu](#studyo) · [Çıktı Merkezi](#cikti) · [İletişim Merkezi](#iletisim) · [Satış ve Yayın Noktaları](#noktalar) · [Sistem Sağlığı](#saglik) · [Node Admin](#node) · [Merkez Paneli ve Lisans Merkezi](#merkez) · [Login](#login) · [Rebirth Status](#status). Bir ekranı yapan yalnız bölüm 1–2'yi ve o ekranın bölümünü okur.
 
@@ -185,7 +185,7 @@ Form ile tasarımcı **aynı akışın iki görünümüdür**; formla kurulan ta
 | Bağlantı (M) | **Şimdi eşitle** | **Duraklat · Sürdür** (izin kalır, akış bekler) · **Baştan eşitle** (önce etkisi; kesinleşmiş kaydı yinelemez) · Denetim'de gör |
 
 **Toplu yeniden dene (M)** yalnız güvenle denenebilen satırları alır; ödeme, e-belge ve sonucu belirsizler seçime girmez.
-**Kısıtlı ağda** yalnız lisans, güncelleme ve yayın trafiği vardır; kapanan bağlantı nedeniyle yazar (K). **Gelen webhook** bir bağlantıdır, Bağlantılarım'da kurulur; akışı tetiklemesi Otomasyon'dadır (M).
+**Kısıtlı ağda** yalnız lisans, güncelleme, yayın ve müşterinin açtığı e-belge trafiği vardır; kapanan bağlantı nedeniyle yazar (K). **Gelen webhook** bir bağlantıdır, Bağlantılarım'da kurulur; akışı tetiklemesi Otomasyon'dadır (M).
 **Sonraya bırakılanlar:** eğilim ve hacim · uyarı kuralları · ortam ayrımı.
 **Sağ tık:** Aç · Bağlantıyı aç · Numarayı kopyala. **Telefon:** yalnız Genel bakış ve aktarım ayrıntısı. **Kapalı ağda** çizilmez; yerel dosya işi Stüdyo'dadır (K).
 

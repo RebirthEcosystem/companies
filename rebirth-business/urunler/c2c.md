@@ -30,7 +30,7 @@ Pazarınız şirketinize ait bir [Satış ve Yayın Noktasıdır](../platform/sa
 
 ## Markadan aldığım sandalyeyi nasıl satarım?
 
-Kerem, eski alışverişinden M2’yi seçer. Ölçü ve malzeme [ERP](erp.md) ürün kartından gelir. Kerem güncel fotoğrafları ekler, kullanım izlerini anlatır. Marka, satış kaydıyla eşleşmeyi doğrular. Alıcı alım dönemini ve garanti durumunu görür. Marka bir iade nedeniyle doğrulamayı geri çekerse işaret kalkar. Kerem ve açık işlemin alıcısı haberdar edilir.
+Kerem, eski alışverişinden M2’yi seçer. Ölçü ve malzeme [ürün kartından](erp.md) gelir. Kerem güncel fotoğrafları ekler, kullanım izlerini anlatır. Marka, satış kaydıyla eşleşmeyi doğrular. Alıcı alım dönemini ve garanti durumunu görür. Marka bir iade nedeniyle doğrulamayı geri çekerse işaret kalkar. Kerem ve açık işlemin alıcısı haberdar edilir.
 
 Kurumsal satıcı başka bir Rebirth kurulumundan Orbit ile yayın yaptığında da ikinci bir ürün kartı açılmaz. Satış anındaki ilan ayrıca korunur.
 
@@ -56,7 +56,7 @@ Kerem ilanı açarken eline geçecek tutarı, alıcı ödemeden önce kargo dahi
 
 <img src="gorseller/c2c-hesap.svg" width="800" alt="12.000 TL satışta alıcı 240 TL koruma bedeli ve 300 TL kargoyla 12.540 TL öder. Kerem 960 TL komisyon sonrası 11.040 TL alır.">
 
-**Mobilya A.Ş. bu işlemde ne kazanır?** Komisyon ve koruma bedeli toplamı 1.200 TL’dir. Dört sandalyenin satışı Kerem’e aittir. Operatörün kayıtlarında yalnız kendi hizmet ücretleri, ortak faturalama yeteneğiyle kesilen komisyon faturası ve bunların muhasebe kayıtları oluşur. Finans ekibi ödeme kuruluşunun hesap özetini pazardaki işlemle C2C Pazaryeri’nde eşleştirir. ERP edisyonu veya harici ERP kullanıyorsanız muhasebe kaydı orada kesinleşir.
+**Mobilya A.Ş. bu işlemde ne kazanır?** Komisyon ve koruma bedeli toplamı 1.200 TL’dir. Dört sandalyenin satışı Kerem’e aittir. Operatörün kayıtlarında yalnız kendi hizmet ücretleri, ERP’nin faturalama yeteneğiyle kesilen komisyon faturası ve bunların muhasebe kayıtları oluşur. Finans ekibi ödeme kuruluşunun hesap özetini pazardaki işlemle C2C Pazaryeri’nde eşleştirir. ERP edisyonu veya harici ERP kullanıyorsanız muhasebe kaydı orada kesinleşir.
 
 Marka sandalyeleri kendisi satın alırsa ERP’de veya harici ERP’de alış belgesi açar. Daha sonra kendi stoğundan [POS](pos.md) veya E-Ticaret ile satış yapabilir.
 
@@ -64,7 +64,7 @@ Marka sandalyeleri kendisi satın alırsa ERP’de veya harici ERP’de alış b
 
 ## Param nerede bekliyor, ne zaman satıcıya geçer?
 
-Ödeme, işletmenizin sözleşme yaptığı lisanslı ödeme kuruluşunda bekler. Rebirth ve işletmeniz parayı tutmaz. Pazar işlem referansını, durumu ve talimatları kaydeder. Ödeme ve kargo bağlantılarını Entegrasyon Merkezi’nde yönetirsiniz. Erişim bilgileri [Gizli Anahtarlar’da](../platform/gizli-anahtarlar.md) saklanır.
+Ödeme, işletmenizin sözleşme yaptığı lisanslı ödeme kuruluşunda bekler. Rebirth ve işletmeniz parayı tutmaz. Pazar işlem referansını, durumu ve talimatları kaydeder. Ödeme ve kargo hesaplarını [Bağlantılarım’da](baglantilarim.md) bağlarsınız, aktarımları Entegrasyon Merkezi izler. Erişim bilgileri [Gizli Anahtarlar’da](../platform/gizli-anahtarlar.md) saklanır.
 
 Sonuç belirsizse yeniden tahsilat yapılmaz. Pazar önce kuruluşun işlem kaydını sorgular. Belirsizlik sürerse finans sorumlusuna inceleme görevi açılır. Ödeme doğrulandığında Kerem kargo kodunu alır. İki taraf da teslimi izler.
 

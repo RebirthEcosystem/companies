@@ -9,7 +9,7 @@ Rebirth, bireylerin ve işletmelerin dijital yaşamlarını, iletişimlerini ve 
 
 Rebirth’ü KontrolSoft Yazılım A.Ş. geliştiriyor. Rebirth’le tanışmak için şirket sahibi olmanız gerekmez. Adını unuttuğunuz birini birlikte yaptığınız işten bulmak için AI Contacts’la başlayabilir, yazışmalarda verilen sözleri AI Mail’le takip edebilirsiniz. Şirket kurduğunuzda CMS’le web sitenizi açabilir, satışlarınızı ERP’de yönetebilir, bayi ağınız büyüdüğünde B2B’yi ekleyebilirsiniz. Bir işletme doğrudan ERP’yle ya da Destek Masası’yla da başlayabilir. Hangi uygulamayla başlarsa başlasın aynı kurulum büyür; müşteri ve ürün kayıtları yeniden açılmaz, yeni yetenekler açılır. ERP ekosistemin kendisi değil, Rebirth Ticari Çekirdek üzerinde çalışan uygulamalardan biridir.
 
-**Uygulamaları bir araya getiren şey ortak çalışma biçimidir.** Bir bayi “Teslimattan sonra ödeyeceğim” diye yazdığında AI Mail bu sözü fark eder ve cari karta aday olarak önerir. Sözün tek kaydı ERP’deki cari kartta, açık fatura ERP’de, imzalı teslim belgesi ortak dosya hizmetinde durur. Meridian’da görüşmeye hazırlanırken üçünü birlikte inceleyebilir, her bilginin kaynağını açabilirsiniz. Bu sırada ödeme geldiyse sistem güncel bakiyeyi kontrol eder ve gereksiz hatırlatmayı durdurur.
+**Uygulamaları bir araya getiren şey ortak çalışma biçimidir.** Bir bayi “Teslimattan sonra ödeyeceğim” diye yazdığında AI Mail bu sözü fark eder ve cari karta aday olarak önerir. Sözün tek kaydı cari kartta, açık fatura ERP’de, imzalı teslim belgesi ortak dosya hizmetinde durur. Meridian’da görüşmeye hazırlanırken üçünü birlikte inceleyebilir, her bilginin kaynağını açabilirsiniz. Bu sırada ödeme geldiyse sistem güncel bakiyeyi kontrol eder ve gereksiz hatırlatmayı durdurur.
 
 Rebirth’ün üç temel kuralı her uygulamada aynıdır: görmek işlem yetkisi vermez; ajan kendi önerisini onaylayamaz; her işlem tek bir şirket adına ve onu yapanın güncel yetkisiyle yürür.
 
@@ -35,7 +35,7 @@ Kâhyanın önerisini yetkili bir ajan uygulayabilir; bu sınırları gevşetmez
 
 ## Bağımsızlık ve ortak altyapı
 
-Rebirth’te bir uygulamanın kendi ekranına ve lisansına sahip olması ile ortak altyapıdan bağımsız çalışması farklı şeylerdir.
+Bir Rebirth uygulamasını tek başına satın alıp kendi ekranında kullanabilirsiniz. Müşteri, ürün ve fatura gibi kayıtları ise bütün uygulamalar ortak altyapıdan kullanır. **Bir yetenek bir kez geliştirilir, her uygulama onu kullanır.**
 
 - **Bireysel uygulamalar:** AI Identity, AI Mail, AI Contacts, AI Files ve AI Calendar kurumsal bir Rebirth kurulumu gerektirmeden, yalnız Rebirth Hesabı ile kullanılır. AI Files’ın kişisel alanı bulut kotasıyla sınırlıdır; ekip kitaplıkları ve şirket takvimi kurumsal ortamda açılır.
 - **Kurumsal uygulamalar:** Diğer bütün uygulamalar ortak Rebirth altyapısı üzerinde çalışır. Her kurumsal kurulumda **Rebirth Ticari Çekirdek** bulunur: cari hesap, ürün, stok, fiyat, stok tahsisi, teklif ve sipariş kaydı. Ticari Çekirdek ayrı satın alınan bir ürün değildir; ERP edisyonları onun üzerine fatura, muhasebe, finans ve e-belge yeteneklerini ekler.
@@ -45,11 +45,11 @@ Rebirth’te bir uygulamanın kendi ekranına ve lisansına sahip olması ile or
 | Hak türü | Örnek |
 |---|---|
 | **Ürün hakkı** | ERP, CMS, Destek Masası |
-| **Yetenek hakkı** | Satış faturası düzenleme, üretim planlama, çoklu depo |
+| **Yetenek hakkı** | Satış faturası düzenleme, çoklu depo, dövizli cari |
 | **Kapasite hakkı** | Kullanıcı, şirket, şube, kasa, web sitesi, etkin hizmet kimliği; Rebirth’ün barındırdığı kurulumda depolama |
 | **Tüketim hakkı** | Aylık yapay zekâ kredisi |
 
-ERP edisyonları ve ürün paketleri bu hakların sürümlenmiş bileşimleridir. Destek Masası, CMS, Servis Yönetimi ve C2C Pazaryeri tekil paket olarak, gereken Ticari Çekirdek yetenekleriyle edinilebilir. Destek Masası, Servis Yönetimi ve C2C Pazaryeri yalnız kendi işinin faturasını ortak faturalama yeteneğiyle keser; CMS satış yapmaz, fatura kesmez. Orbit, B2B, E-Ticaret, POS, CRM, MRP, Lojistik ve Pazarlama ayrı ürün hakkıyla edinilir ama tam ERP değildir: fatura, muhasebe ve e-belge için ERP edisyonu ya da harici ERP gerekir.
+ERP edisyonları ve ürün paketleri bu hakların sürümlenmiş bileşimleridir. Destek Masası, CMS, Servis Yönetimi ve C2C Pazaryeri tekil paket olarak, gereken Ticari Çekirdek yetenekleriyle edinilebilir. Destek Masası, Servis Yönetimi ve C2C Pazaryeri yalnız kendi işinin faturasını, ERP’nin faturalama yeteneğiyle keser; CMS satış yapmaz, fatura kesmez. Orbit, B2B, E-Ticaret, POS, CRM, MRP, Lojistik ve Pazarlama ayrı ürün hakkıyla edinilir ama tam ERP değildir: fatura, muhasebe ve e-belge için ERP edisyonu ya da harici ERP gerekir.
 
 Lisans denetimi menüde değil, sunucuda işlem anında uygulanır; insanlar, yapay zekâ ajanları, entegrasyonlar ve arka plan işleri aynı kurallara tabidir. Bir kişinin adına çalışan ajan ek kullanıcı hakkı tüketmez; şirket adına çalışan hizmet kimliği kapasiteden sayılır. Bir yeteneği satın almak kullanıcıya o işlemi yapma yetkisini kendiliğinden vermez. Paket kapsamı daralsa da kurum kendi kayıtlarını okuyabilir ve dışa aktarabilir. Bağlantı uzun süre kesilirse düğüm **lisans süreklilik modu**na geçer: satış, iade, mali belge, mal kabulü ve sevkiyat sürer; yeni kullanıcı, şirket ve yapılandırma değişikliği bağlantı dönene kadar bekler.
 
@@ -62,8 +62,8 @@ Rebirth Bulutu ortak çevrimiçi hizmetleri sunar. Müşteri Düğümü kurumun 
 | Düğüm profili | Bağlantı biçimi |
 |---|---|
 | **Bağlı** | Kurumun açtığı entegrasyonlar ve çevrimiçi hizmetler kullanılabilir. |
-| **Kısıtlı** | Yalnız üç akış vardır: lisans, güncelleme ve kurumun açtığı herkese açık yayın noktası yayını (örneğin vitrin). Gelen başvuru, sipariş veya stok çekme, dış ileti, dış yapay zekâ modeli ve uzaktan işletim yoktur. |
-| **Kapalı ağ** | Dış bağlantı kurulmaz. Yerel hesapla giriş yapılır. Lisans ve güncellemeler çevrimdışı taşınır. |
+| **Kısıtlı** | Yalnız dört akış vardır: lisans, güncelleme ve kurumun ayrıca açtığı herkese açık yayın (örneğin vitrin) ile e-belge alışverişi. Gelen başvuru, sipariş veya stok çekme, dış ileti, dış yapay zekâ modeli ve uzaktan işletim yoktur. |
+| **Kapalı ağ** | Dış bağlantı kurulmaz. Yerel hesapla giriş yapılır. Lisans ve güncellemeler çevrimdışı taşınır. İşi dış dünyayla olan özellikler sunulmaz. |
 
 Dışa açık yüzler (bayi portalı, çevrimiçi mağaza, akademi) Rebirth’ün yayın ortamında çalışır; düğüme dışarıdan bağlantı açılmaz, düğüm bekleyen istekleri kendisi çeker. Kurumsal kayıtlar düğümde kalır; yayın ortamında yalnız yayımlanan içerik ve düğümün çekmesini bekleyen istekler bulunur.
 
@@ -82,7 +82,7 @@ Bulut hesabıyla girişte kimliği Rebirth Login doğrular. Kurumsal kayıtlarda
 # Katman 1 — Sistem çekirdeği
 
 - **Rebirth Hesabı ve Rebirth Login** kişiyi tanımlar, kimliği doğrular ve oturumu yönetir. Kişisel hesabı kişi, yönetilen hesabı kurum yönetir. Kapalı ağda yerel hesap kullanılır.
-- **Üyelik ve yetki** kişinin hangi şirkette hangi rolle, hangi kayıt üzerinde ne yapabileceğini belirler. Lisans edinmek kullanıcıya kendiliğinden işlem yetkisi vermez. Çalışan ayrılırken tek işlemle bütün oturumlar kapatılır, erişim askıya alınır ve sorumlusuz kalan işler devir kuyruğuna düşer.
+- **Üyelik ve yetki** kişinin hangi şirkette hangi rolle, hangi kayıt üzerinde ne yapabileceğini belirler. Lisans edinmek kullanıcıya kendiliğinden işlem yetkisi vermez. Çalışanın ayrılış tarihi kesinleşince erişimi kapatma ve iş devri görevi açılır. Acil durumda yetkili kişi tek işlemle bütün oturumları kapatır ve erişimi askıya alır. Sorumlusuz kalan işler devir kuyruğuna düşer.
 - **Şirket yapısı ve çalışma bağlamı** müşteriyi, şirketi, işletmeyi, şubeyi ve ekibi ayırır. ERP’de mali dönem, POS’ta terminal, kasa ve vardiya, CMS’te site ve ortam dikkate alınır.
 - **Olay ve İşleme Altyapısı** olayları ilgili hizmetlere ulaştırır. İş kuyruğu ve zamanlayıcı arka plan işlerini kendi kapsamlarında yürütür. Aynı istek ekrandan, API’den, ajandan veya otomasyondan tekrar gelse de tek ticari sonuç doğar. Sonucu belirsiz ödemede önce işlem sorgulanır; belirsizlik sürerse ikinci kez ödeme gönderilmez.
 - **Gizli Anahtarlar** teknik bağlantı bilgilerini çalıştıkları ortamda korur. Entegrasyonlar kayıtlı sırra referans verir. Kişisel ve kurumsal parola kasaları AI Identity’de yönetilir.

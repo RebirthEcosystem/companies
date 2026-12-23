@@ -20,13 +20,13 @@ Rebirth Lojistik’te sipariş satırından kolinin içine, taşıyıcının son
 
 [ERP’de siparişi](erp.md#belge-akisi) açtığınızda henüz sevk edilmeyen 50 sandalyeyi görürsünüz. Bayinin sorduğu 20 sandalye ise **ilk sevkiyatın** içinde. İki miktarı ayrı izlediğiniz için depoya kalan siparişi sorarken taşıyıcıya doğrudan K2’nin takip numarasını verebilirsiniz.
 
-Sipariş için üretim gerekiyorsa [MRP’deki tarih önerisini](mrp.md#plan) satış ekibi değerlendirir. Lojistik’te ERP sevkiyatına bağlı kolileri ve taşıyıcının teslim tahminini izlersiniz.
+Sipariş için üretim gerekiyorsa [MRP’deki tarih önerisini](mrp.md#plan) satış ekibi değerlendirir. Lojistik’te sevkiyata bağlı kolileri ve taşıyıcının teslim tahminini izlersiniz.
 
-Depo çalışanı ERP’nin Stok ve Depo alanında ürünleri toplar, paketlerken K1 ve K2’yi okutur. Lojistik her kolinin içeriğini ilgili sevkiyat satırıyla eşleştirir.
+Depo çalışanı Stok ve Depo ekranında ürünleri toplar, paketlerken K1 ve K2’yi okutur. Lojistik her kolinin içeriğini ilgili sevkiyat satırıyla eşleştirir.
 
 <img src="gorseller/lojistik-sevk.svg" width="800" alt="İlk sevkiyat SV-01 ve irsaliye İR-01 aynı 50 adetle bağlantılı. K1’de 30, K2’de 20 adet var. Stoktan yalnızca 50 adet düşüyor.">
 
-ERP’de **Sevk et** dediğinizde sevkiyat ve irsaliye ayrı kayıtlar olarak birbirine bağlanır. Stoktan 50 adet düşer. Etiket alırken veya kolileri araca yüklerken ikinci bir çıkış oluşmaz. Lokasyon, lot, seri, rezervasyon ve e-İrsaliye işlemleri ERP’de kalır.
+Siparişte **Sevk et** dediğinizde sevkiyat ve irsaliye ayrı kayıtlar olarak birbirine bağlanır. Stoktan 50 adet düşer. Etiket alırken veya kolileri araca yüklerken ikinci bir çıkış oluşmaz. Lokasyon, lot, seri ve rezervasyon Ticari Çekirdek’te kalır. e-İrsaliyeyi ERP ya da harici ERP’niz düzenler.
 
 ### Daha ucuz teklif varken neden B?
 
@@ -62,9 +62,9 @@ Her olayın kaynağı ve güncelleme zamanı görünür. Yinelenen bildirim yeni
 
 Saat 16.25’te bayi K2’yi açıyor. On sandalyeyi kabul ediyor, hasarlı onunu geri çeviriyor. Artık ilk sevkiyatta **40 adet kabul edilmiş, 10 adet karar bekliyor**. Depoda sevk bekleyen diğer 50 adet hâlâ ayrı.
 
-<img src="gorseller/lojistik-ret.svg" width="800" alt="K2’nin hasar fotoğrafı ve kabul edilen 10 adetle reddedilen 10 adet aynı tutanakta. ERP’de yeniden sevk, iade ve kalanı kapatma seçenekleri var.">
+<img src="gorseller/lojistik-ret.svg" width="800" alt="K2’nin hasar fotoğrafı ve kabul edilen 10 adetle reddedilen 10 adet aynı tutanakta. Satışta yeniden sevk, iade ve kalanı kapatma seçenekleri var.">
 
-Ret kaydı siparişi veya stoku değiştirmez. Yetkili kişi ERP’de yeniden sevk, iade veya kalanı kapatma kararı verir. Reddedilen miktar faturalanmışsa ERP iade faturasını ve e-belge düzeltmesini önerir. Lojistik teslim fotoğrafını ERP’ye kanıt olarak sunar. Yetkili kişi veya bu işlem için yetkilendirilmiş ajan kanıtı kabul edince ERP teslim olayını kaydeder. Faturalama süresini ilgili ülke paketine göre hesaplar.
+Ret kaydı siparişi veya stoku değiştirmez. Yetkili kişi siparişte yeniden sevk, iade veya kalanı kapatma kararı verir; bekleyen kararlar satış ekibinin **Bekleyenler** listesinde durur. Reddedilen miktar faturalanmışsa ERP iade faturasını ve e-belge düzeltmesini önerir. Lojistik teslim fotoğrafını siparişe kanıt olarak bağlar. Yetkili kişi veya bu işlem için yetkilendirilmiş ajan kanıtı kabul edince teslim olayı kaydedilir. Faturalama süresi ilgili ülke paketine göre hesaplanır.
 
 ### Şoförün telefonunda bugünkü duraklar
 
@@ -72,15 +72,15 @@ Kendi aracınızla dağıtım yapıyorsanız aracı, şoförü ve bayileri aynı
 
 <img src="gorseller/lojistik-sefer.svg" width="800" alt="Şematik güzergâh ve şoförün telefonunda üç durak. İlkinde kurulum tamamlandı, ikincisinde kısmi teslim var, üçüncüsü sırada.">
 
-Her durakta kabul ve ret miktarları ayrı kaydedilir. Seferin plaka ve şoför bilgileri ERP’deki irsaliyeye önerilir. İlgili ülke paketinin gerektirdiği taşıma bildirimleri sefer bilgilerinden hazırlanır.
+Her durakta kabul ve ret miktarları ayrı kaydedilir. Seferin plaka ve şoför bilgileri irsaliyeye önerilir. İlgili ülke paketinin gerektirdiği taşıma bildirimleri sefer bilgilerinden hazırlanır.
 
 ### İade kolisi depoda. Ürün satışa hazır mı?
 
 Müşteri iade istediğinde satış noktasında beyan edilen taşıyıcıyı ve ilgili ülke paketine göre masrafı kimin üstleneceğini görürsünüz. İade kodunu üretir, kolinin alınmasından depoya ulaşmasına kadar aynı kodla izlersiniz.
 
-<img src="gorseller/lojistik-iade.svg" width="800" alt="Taşıyıcı B koliyi 14.10’da depoya teslim etti. ERP’de mal kabulü bekleniyor, ürün henüz satışa açılmadı.">
+<img src="gorseller/lojistik-iade.svg" width="800" alt="Taşıyıcı B koliyi 14.10’da depoya teslim etti. Depoda mal kabulü bekleniyor, ürün henüz satışa açılmadı.">
 
-Dönüş gönderisini ERP’deki mal kabulüne bağlarsınız. Taşıyıcının teslim kaydıyla depo kontrolü ayrı izlenir. İade belgesini, mal kabulünü ve gerekiyorsa karantinayı ERP’de yönetirsiniz.
+Dönüş gönderisini deponun mal kabulüne bağlarsınız. Beklenen iadeler depo ekibinin **Bekleyenler** listesinde görünür. Taşıyıcının teslim kaydıyla depo kontrolü ayrı izlenir. Mal kabulü ve karantina Ticari Çekirdek’te, iade faturası ERP’de ya da harici ERP’dedir.
 
 ### Onarım için gönderilen cihaz nerede?
 
@@ -100,15 +100,15 @@ Beyan ettiğiniz desiyi taşıyıcının fatura satırıyla karşılaştırın. 
 
 <img src="gorseller/lojistik-fatura.svg" width="800" alt="K-041, K-053 ve K-078 için beklenen maliyetin üzerindeki 40, 60 ve 50 TL’lik farklar. İtiraz henüz gönderilmedi.">
 
-Taslağı inceleyip göndermeye siz karar verirsiniz. Lojistik gönderi ve koli başına beklenen taşıma maliyetini hesaplar. Alış faturası, taşıyıcı cari hesabı ve ödeme ERP’de izlenir.
+Taslağı inceleyip göndermeye siz karar verirsiniz. Lojistik gönderi ve koli başına beklenen taşıma maliyetini hesaplar. Alış faturası, ödeme ve muhasebe kaydı ERP’de ya da harici ERP’de izlenir.
 
-**Müşteriye ücretsiz kargo sunduğunuzda da** taşımanın şirketinize ne kadara mal olduğunu görürsünüz. Müşterinin ödeyeceği tutarı ERP fiyat kuralları belirler. [Pazarlama ve Sadakat](pazarlama-sadakat.md) avantajı bu kurala bağlayarak duyurur.
+**Müşteriye ücretsiz kargo sunduğunuzda da** taşımanın şirketinize ne kadara mal olduğunu görürsünüz. Müşterinin ödeyeceği tutarı Ticari Çekirdek’in fiyat kuralları belirler. [Pazarlama ve Sadakat](pazarlama-sadakat.md) avantajı bu kurala bağlayarak duyurur.
 
 ### Kapıda tahsil edilen paranın tamamı geldi mi?
 
 <img src="gorseller/lojistik-tahsilat.svg" width="800" alt="20 gönderide beklenen 40.000 TL’nin 39.200 TL’si aktarıldı. 800 TL incelemede.">
 
-**Farkı oluşturan gönderileri aç** dediğinizde taşıyıcının dökümündeki her tutarı beklenen tahsilatla eşleştirirsiniz. Açıklanamayan 800 TL incelemede kalır. Sistem bu tutarı gider yazmaz. Tahsilatı ve ilgili açık kalemi ERP’de banka kanıtıyla kapatırsınız.
+**Farkı oluşturan gönderileri aç** dediğinizde taşıyıcının dökümündeki her tutarı beklenen tahsilatla eşleştirirsiniz. Açıklanamayan 800 TL incelemede kalır. Sistem bu tutarı gider yazmaz. Tahsilatı ve ilgili açık kalemi ERP’de ya da harici ERP’nizde banka kanıtıyla kapatırsınız.
 
 ### Müşteriye verdiğimiz sözü ne kadar tuttuk?
 

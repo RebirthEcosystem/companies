@@ -50,7 +50,7 @@ Bayi “Ödemeyi teslimattan sonra yapacağım” yazdı. [AI Mail](urunler/ai-m
 
 **Her kurumsal kurulumda** sistem çekirdeği kimliği, şirketi ve yetkiyi doğrular. **Rebirth Ticari Çekirdek** cari hesap, ürün, stok, fiyat, stok tahsisi, teklif ve sipariş için ortak kayıtları ve iş kurallarını sağlar. Ticari Çekirdek ayrı satın alınan bir ürün değildir; ERP edisyonları ve iş uygulamaları onun üzerinde çalışır. Edisyonlar ve ürün paketleri kullanabileceğiniz işlemleri belirler. Bir paketi ayrı edinebilir, ilgili uygulamayı kendi ekranından açabilirsiniz.
 
-- [Destek Masası](urunler/destek-masasi.md), [CMS](urunler/cms.md), [Servis Yönetimi](urunler/servis-yonetimi.md) ve [C2C Pazaryeri](urunler/c2c.md) ihtiyaç duydukları çekirdek yetenekleriyle tekil paket olarak edinilebilir. Destek Masası, Servis Yönetimi ve C2C Pazaryeri yalnız kendi işinin faturasını ortak faturalama yeteneğiyle keser. CMS satış yapmaz, fatura kesmez. Ayrıca ERP edisyonu satın almak gerekmez.
+- [Destek Masası](urunler/destek-masasi.md), [CMS](urunler/cms.md), [Servis Yönetimi](urunler/servis-yonetimi.md) ve [C2C Pazaryeri](urunler/c2c.md) ihtiyaç duydukları çekirdek yetenekleriyle tekil paket olarak edinilebilir. Destek Masası, Servis Yönetimi ve C2C Pazaryeri yalnız kendi işinin faturasını, ERP’nin faturalama yeteneğiyle keser. CMS satış yapmaz, fatura kesmez. Ayrıca ERP edisyonu satın almak gerekmez.
 - [Orbit](urunler/orbit.md), [Meridian](urunler/meridian.md), [WORK](urunler/work.md), [CRM](urunler/crm.md), [HR](urunler/hr.md) ve [LMS](urunler/lms.md) kendi işlerine odaklanır ve yetkileri ölçüsünde ortak kayıtları kullanır.
 - [MRP / Üretim](urunler/mrp.md), [POS](urunler/pos.md), [B2B](urunler/b2b.md), [B2C / E-Ticaret](urunler/e-ticaret.md), [Lojistik](urunler/lojistik.md) ve [Pazarlama ve Sadakat](urunler/pazarlama-sadakat.md) Ticari Çekirdek üzerinde çalışır ve gereken çekirdek yetenekleriyle edinilir. Tam ERP değildir: genel satış faturası, muhasebe ve e-belge için ERP edisyonu ya da harici ERP bağlantısı gerekir. [Edinim yolları tablosu](platform/lisans-sistemi.md#edinim)
 
@@ -71,8 +71,10 @@ Mevcut ERP’nizi kullanmaya devam edebilirsiniz. [Entegrasyon Merkezi](urunler/
 | Profil | Bağlantı sınırı |
 |---|---|
 | Bağlı | Yetkili entegrasyonlar ve çevrimiçi hizmetler kullanılabilir. |
-| Kısıtlı | Yalnız üç akış vardır: lisans, güncelleme ve müşterinin açtığı **herkese açık yayın noktası yayını**. Gelen başvuru, form, sipariş veya stok çekme, dış ileti, dış yapay zekâ modeli ve uzaktan işletim yoktur. Bu profil kurumun dijital satış yapmadığı durum içindir. |
-| Kapalı ağ | Yerel hesapla çalışılır. Lisans ve güncelleme çevrimdışı taşınır. |
+| Kısıtlı | Yalnız dört akış vardır: lisans, güncelleme ve müşterinin ayrıca açtığı iki akış, **herkese açık yayın noktası yayını** ile **e-belge alışverişi**. Gelen başvuru, form, sipariş veya stok çekme, dış ileti, dış yapay zekâ modeli ve uzaktan işletim yoktur. Bu profil kurumun dijital satış yapmadığı durum içindir. |
+| Kapalı ağ | İnternete hiç çıkılmaz. Yerel hesapla çalışılır. Lisans ve güncelleme çevrimdışı taşınır. İşi dış dünyayla olan özellikler (e-belge, dış posta, pazaryeri, kargo ve ödeme bağlantıları) sunulmaz. |
+
+**Kendi sunucunuzda çalışmak kapalı ağ demek değildir.** Verinizi kendi sunucunuzda tutup e-posta, pazaryeri ve e-belge kullanmak istiyorsanız Bağlı profili seçersiniz.
 
 Bu liste bütün ürünler için tek kaynaktır; ürün sayfalarındaki profil tabloları buna bağlıdır. Nokta türlerine göre ayrıntı [Satış ve Yayın Noktaları](platform/satis-ve-yayin-noktalari.md#profil)’nda.
 
@@ -144,7 +146,7 @@ Müşterinin [Sistem Yönetim Paneli (Node Admin)](platform/node-admin.md) kendi
 | **[İletişim Merkezi](urunler/iletisim.md)** | E-posta, SMS ve mobil bildirimleri seçilen sağlayıcı üzerinden gönderir. Aynı kanalda izinli yedek sağlayıcıya geçebilir. Teslim durumunu, başarısız denemeleri ve kullanımı izler. |
 | **[Otomasyon hizmeti](platform/hizmetler.md)** | İnsanlar ve ajanlar için ortak kuralları yürütür. Sistemin oluşturduğu görevleri, vekâleti ve onayları izler. İskonto sınırı gibi standart kuralları ilgili uygulama belirler. |
 | **[Rebirth Otomasyon](urunler/otomasyon.md)** | Görsel tasarımcıda işletmenize özel akışlar kurar, uygulama işlemlerini, ajanları ve insan onaylarını birleştirirsiniz. Akışlar olayla veya belirlenen saatte başlar. Standart uygulama onayları için bu ürünü ayrıca satın almanız gerekmez. |
-| **[Entegrasyon Merkezi](urunler/entegrasyon.md)** | Dış sistemlerle şirket bazında bağlantı kurar ve yetkili uygulamaların aynı bağlantıyı kullanmasını sağlar. Bağlantı kaydında [teknik sırrın](platform/gizli-anahtarlar.md) referansı tutulur. |
+| **[Entegrasyon Merkezi](urunler/entegrasyon.md)** | Bağlantılarım’da kurduğunuz şirket bağlantılarının veri alışverişini yönetir, yetkili uygulamaların aynı bağlantıyı kullanmasını sağlar. Bağlantı kaydında [teknik sırrın](platform/gizli-anahtarlar.md) referansı tutulur. |
 | ↳ [Veri Entegrasyon Stüdyosu](urunler/veri-entegrasyon-studyosu.md) | Dosya alanlarını yapay zekâ desteğiyle eşleştirmeniz için öneri sunar. Güven puanı kayıt oluşturma yetkisi vermez. Geçiş Asistanı ile kayıtları değiştirmeden aktarım provası yaparsınız. |
 | **[Satış ve Yayın Noktaları](platform/satis-ve-yayin-noktalari.md)** | Mağaza, site, portal ve pazaryeri mağazalarını şirket bazında tanımlar. ERP, CMS, [POS](urunler/pos.md) ve [Rebirth Orbit](urunler/orbit.md) aynı kaydı kullanır. |
 | **[Arama ve Referans](platform/arama-ve-referans.md)** | Yetkili kayıtları, belgeleri ve komutları bulur. İlişkiler Gezgini ile kayıttan kayda geçersiniz. |

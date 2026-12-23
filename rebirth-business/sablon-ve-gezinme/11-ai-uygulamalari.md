@@ -1,6 +1,6 @@
 # AI uygulamaları · Ekleme istekleri ve tasarım notları · Taslak 5
 
-22 Aralık 2026 · Tur 6. Çalışma belgesi; bu klasör dışında hiçbir depoya ya da tasarıma aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.7'ye dayanır.
+23 Aralık 2026 · Tur 6. Çalışma belgesi; bu klasör dışında hiçbir depoya ya da tasarıma aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.7'ye dayanır.
 
 **Kapsam:** [AI Mail](#mail) · [AI Contacts](#contacts) · [AI Identity](#identity) için **ekleme istekleri**; [AI Files](#drive) için **tasarım notları**.
 
@@ -56,7 +56,7 @@ Bunlar yeniden tartışılmaz; istekler bunlara dayanır.
 
 | Ürün | Karar | Nerede kayıtlı |
 |---|---|---|
-| Dördü | Ayrı ayrı konuşulur: **kendi arayüzü** (dördünde var) · **kişisel kullanım** (dördünde var) · **bağımsız geliştirme ve yayın** (dördünde var) · **satış biçimi**. AI Files ayrıca satılmaz, ekosistemle gelir; öteki üçünün fiyatı ve paketi kesinleşmedi | `rebirth-ai-apps` C22, D-024, AF-02 |
+| Dördü (AI Calendar ayrıca: 15 §1) | Ayrı ayrı konuşulur: **kendi arayüzü** (dördünde var) · **kişisel kullanım** (dördünde var) · **bağımsız geliştirme ve yayın** (dördünde var) · **satış biçimi**. AI Files ayrıca satılmaz, ekosistemle gelir; öteki üçünün fiyatı ve paketi kesinleşmedi | `rebirth-ai-apps` C22, D-024, AF-02 |
 | Dördü | Kurumsal kurulum olmadan, yalnız Rebirth Hesabı ile kullanılır. AI Files'ın katılmasını Mustafa 21 Aralık'ta onayladı; kişisel alanı kotalıdır, ekip kitaplıkları kurumsal ortam ister | Denetim C25 |
 | AI Mail | E-postadan doğan kayıt **her zaman taslaktır**; kazanılmış özerklik bunu atlayamaz. İletideki metin ajana komut değildir. Banka bilgisi e-postadan işlenmez | `ai-mail.md` |
 | AI Mail, AI Contacts | **Kurumsal ödeme sözünün tek kaydı ERP cari kartındadır.** Bu uygulamalar sözü yalnız **aday** olarak önerir. Tahsilatı, kalan tutarı, yeni tarihi ve "karşılandı" durumunu **ERP** belirler. Kişisel takip ayrı kayıttır (Söz Defteri) | Denetim C40, `sozluk.md`; M25, C23 |

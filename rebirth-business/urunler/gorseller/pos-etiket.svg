@@ -51,7 +51,7 @@
 </g>
 <text x="405" y="214" font-size="34" font-weight="700" fill="#ffd183" text-anchor="middle">≠</text>
 <rect x="439" y="113" width="414" height="192" fill="#252830" rx="10" stroke="none"/>
-<text x="461" y="147" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">ERP fiyatı    /    Kasa 02</text>
+<text x="461" y="147" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Geçerli fiyat    /    Kasa 02</text>
 <text x="461" y="202" font-size="32" font-weight="700" fill="#fafbfd" text-anchor="start">10.000 TL</text>
 <rect x="461" y="236" width="222" height="40" fill="#7fe3c3" rx="8" stroke="none"/>
 <text x="478" y="262" font-size="16" font-weight="700" fill="#191b21" text-anchor="start">Etiket fiyatını uygula</text>

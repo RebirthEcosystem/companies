@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="424" viewBox="0 0 840 424" font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="ttl dsc"><title id="ttl">K–14  /  Dengeli fiş, yanlış hesap</title><desc id="dsc">96.000 TL satışın 72.000 TL maliyeti yanlış sınıflanmış. Düzeltme sonrası brüt kâr 24.000 TL. Satış değişmez.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="424" viewBox="0 0 840 424" font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="ttl dsc"><title id="ttl">K-14  /  Dengeli fiş, yanlış hesap</title><desc id="dsc">96.000 TL satışın 72.000 TL maliyeti yanlış sınıflanmış. Düzeltme sonrası brüt kâr 24.000 TL. Satış değişmez.</desc>
 <rect x="0" y="0" width="840" height="424" rx="18" fill="#101925"/>
 <rect x="24" y="21" width="44" height="35" rx="10" fill="#194339"/>
 <text x="46" y="45" fill="#63e4c2" font-size="17" font-weight="700" text-anchor="middle">09</text>
-<text x="83" y="46" fill="#f3f6fc" font-size="22" font-weight="700" text-anchor="start">K–14  /  Dengeli fiş, yanlış hesap</text>
+<text x="83" y="46" fill="#f3f6fc" font-size="22" font-weight="700" text-anchor="start">K-14  /  Dengeli fiş, yanlış hesap</text>
 <text x="812" y="44" fill="#b1bfd1" font-size="13" font-weight="700" text-anchor="end">REBIRTH ERP   /   ÖRNEK</text>
 <text x="28" y="94" fill="#f3f6fc" font-size="19" font-weight="700" text-anchor="start">12 adet M2    ×    8.000 TL    =    96.000 TL net satış</text>
 <rect x="26" y="116" width="388" height="164" rx="10" fill="#1b2b3e"/>
@@ -19,7 +19,7 @@
 <rect x="443" y="205" width="350" height="13" rx="5" fill="#35475e"/>
 <rect x="443" y="205" width="87.5" height="13" rx="5" fill="#63e4c2"/>
 <text x="443" y="253" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">Satış maliyetine yansıyan tutar  72.000 TL</text>
-<text x="28" y="320" fill="#87bcff" font-size="17" font-weight="700" text-anchor="start">K–14’ü düzelt    →    Etkilenen fişleri incele    →    Düzeltmeleri onaya sun</text>
+<text x="28" y="320" fill="#87bcff" font-size="17" font-weight="700" text-anchor="start">K-14’ü düzelt    →    Etkilenen fişleri incele    →    Düzeltmeleri onaya sun</text>
 <rect x="26" y="371" width="788" height="1" rx="0.5" fill="#35475e"/>
 <text x="28" y="403" fill="#63e4c2" font-size="16" font-weight="700" text-anchor="start">Satış belgesi korunur. Düzeltme kaydından ilk fişe dönebilirsiniz.</text>
 </svg>

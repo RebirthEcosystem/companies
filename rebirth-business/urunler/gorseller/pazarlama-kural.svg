@@ -18,10 +18,10 @@
 <text x="155" y="152" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">KMP-01   /   M2 sandalye</text>
 <text x="155" y="187" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Önceki fiyat</text>
 <text x="419" y="187" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="end">10.000 TL</text>
-<text x="155" y="223" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">ERP indirimi</text>
+<text x="155" y="223" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Kural indirimi</text>
 <rect x="338" y="201" width="64" height="30" fill="#213932" rx="15" stroke="none"/>
 <text x="351" y="221" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="start">%10</text>
-<text x="47" y="313" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="start">Kaynak   /   ERP fiyat geçmişi</text>
+<text x="47" y="313" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="start">Kaynak   /   Fiyat geçmişi</text>
 <text x="47" y="363" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Kitle</text>
 <text x="153" y="363" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">M2’ye geri dönüş</text>
 <text x="47" y="402" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Şablon</text>

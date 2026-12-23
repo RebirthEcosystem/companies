@@ -59,7 +59,7 @@ Müdüre giden onay bildirimi ile müşteriye gönderilen teklif iki ayrı ileti
 | İş | Nerede? |
 |---|---|
 | Kayıtlı elektronik posta kanalı | [İletişim Merkezi](../urunler/iletisim.md) |
-| İmza, kayıtlı posta ve zaman damgası sağlayıcısının bağlantısı | [Entegrasyon Merkezi](../urunler/entegrasyon.md) |
+| İmza, kayıtlı posta ve zaman damgası sağlayıcısının bağlantısı | [Bağlantılarım](../urunler/baglantilarim.md) |
 | Sağlayıcı anahtarları ve sırları | [Gizli Anahtarlar](gizli-anahtarlar.md) |
 | Belge, sürüm ve imzalı belgenin korunması | Ortak dosya hizmeti |
 | İmza talebi ve imza sırası | Kaynak uygulama ile [Karar ve Onay](karar-ve-onay.md) |
@@ -70,7 +70,7 @@ Müdüre giden onay bildirimi ile müşteriye gönderilen teklif iki ayrı ileti
 
 **[Kişi ve Kuruluş Hizmeti](kisi-ve-kurulus.md)** — Teklifin alıcısını, satış fırsatındaki muhatabı ve destek talebini açan kişiyi kuruluş ve görev geçmişiyle bağlar. Uygulamalar temel kişi kaydını bağımsız kullanır. [AI Contacts](../urunler/ai-contacts.md) her ilişkinin geçmişini kendi izinleriyle cihazınızda bir araya getirir. Kurumsal kayıtlar şirketin veri alanında kalır.
 
-**[Entegrasyon Merkezi](../urunler/entegrasyon.md)** — Dış sistemlerle şirket bazında bağlantı kurar ve yetkili uygulamaların aynı bağlantıyı kullanmasını sağlar. İzinleri [Bağlantılarım](../urunler/baglantilarim.md) ekranından yönetirsiniz.
+**[Entegrasyon Merkezi](../urunler/entegrasyon.md)** — Şirketin dış sistemlerle veri alışverişini yönetir ve yetkili uygulamaların aynı bağlantıyı kullanmasını sağlar. Bağlantıyı ve izinleri [Bağlantılarım](../urunler/baglantilarim.md) ekranında kurarsınız.
 
 **[Veri Entegrasyon Stüdyosu](../urunler/veri-entegrasyon-studyosu.md)** — Dosya alanlarını yapay zekâ desteğiyle eşleştirir. Geçiş Asistanı ile kayıtları değiştirmeden aktarım provası yaparsınız.
 

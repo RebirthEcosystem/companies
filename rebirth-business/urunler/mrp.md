@@ -16,7 +16,7 @@ Rebirth MRP ile neyi, ne kadar, hangi malzemeyle ve hangi hatta üreteceğinizi 
 
 ## Bayiye sözü vermeden önce
 
-Satış veya [bayi siparişi](b2b.md) taslağındaki **23 Aralık** tarihinin yanında **Tahmin** yazar. Dayanakları açtığınızda malzemenin beklenen girişini, fason süresini ve montaj için ayrılabilecek ilk boşluğu görürsünüz. Teslim sözünü satış temsilcisi [ERP’de](erp.md#belge-akisi) verir.
+Satış veya [bayi siparişi](b2b.md) taslağındaki **23 Aralık** tarihinin yanında **Tahmin** yazar. Dayanakları açtığınızda malzemenin beklenen girişini, fason süresini ve montaj için ayrılabilecek ilk boşluğu görürsünüz. Teslim sözünü satış temsilcisi [siparişte](erp.md#belge-akisi) verir.
 
 ### Ayak profili üç gün gecikirse
 
@@ -36,7 +36,7 @@ Her üretim iş emrinde ve sipariş satırında tek bir hazırlık durumu görü
 
 Eksik miktarın ne kadarının yolda olduğunu inceleyin. Reçetedeki alternatif bileşene geçebilir, işi bölebilir veya karşılanmayan miktar için satın alma talebi hazırlayabilirsiniz.
 
-Gece çalışan hesap, reçeteyi [ERP’nin kullanılabilir stoğu ve beklenen hareketleriyle](erp.md#stok) karşılaştırır. Ekin Bayi için iki iş emri ve bir satın alma ihtiyacı önerir. ERP’nin **Tedarik masasında** ihtiyacın kaynağı **Üretim ihtiyacı** olarak görünür. Satın almacı ilgili iş emrini buradan açar. Satın alma onayını yetkili kişi verir. Hesabı gün içinde kendiniz de çalıştırabilirsiniz; sonuç yine öneridir.
+Gece çalışan hesap, reçeteyi [kullanılabilir stok ve beklenen hareketlerle](erp.md#stok) karşılaştırır. Ekin Bayi için iki iş emri ve bir satın alma ihtiyacı önerir. **Tedarik masasında** ihtiyacın kaynağı **Üretim ihtiyacı** olarak görünür. ERP edisyonunuz yoksa aynı liste Ticari Çekirdek ekranında açılır. Satın almacı ilgili iş emrini buradan açar. Satın alma onayını yetkili kişi verir. Hesabı gün içinde kendiniz de çalıştırabilirsiniz; sonuç yine öneridir.
 
 ### Hat durduğunda iki planı yan yana açın
 
@@ -90,7 +90,7 @@ Kurulum doğrulayıcısı, teslim süresi tanımlanmamış ürünleri, reçetesi
 
 Usta sırasıyla 4, 5 ve 3 adet bildirdi. Ekrandaki 84 adede bu 12 sandalye de dahil. Bağlantı dönünce bekleyen üç kayıt birer kez işlenir. Usta miktarları tekrar girmez. Yanlış bildirim varsa eski kayıt silinmeden düzeltme eklenir.
 
-Operasyonda **Kabul**, **Ret** veya **Yeniden işleme** sonucunu kaydedersiniz. Reddedilen mamul ERP’de [karantina](erp.md#stok) durumuna geçer ve kullanılabilir stoktan düşer; hurda kararında maliyet iş emrine yansır. MRP malzeme rezervasyonunu ERP’den ister. Tüketim, fire ve üretim girişi ortak stok defterine işlenir. Reçetedeki miktar **öneri** olarak gelir; kullanılan malzemeyi bildirmeden gerçek tüketim sayılmaz. Lot izliyorsanız hangi hammadde lotunun hangi mamule girdiğini iki yönde de bulursunuz. Lot ve seri numaraları üretim girişinde ERP’de atanır. İş emri föyünü, mamul ve yarı mamul etiketlerini [Çıktı Merkezi’nden](cikti.md) basarsınız.
+Operasyonda **Kabul**, **Ret** veya **Yeniden işleme** sonucunu kaydedersiniz. Reddedilen mamul [karantina](erp.md#stok) durumuna geçer ve kullanılabilir stoktan düşer; hurda kararında maliyet iş emrine yansır. MRP malzeme rezervasyonunu Ticari Çekirdek’ten ister. Tüketim, fire ve üretim girişi ortak stok defterine işlenir. Reçetedeki miktar **öneri** olarak gelir; kullanılan malzemeyi bildirmeden gerçek tüketim sayılmaz. Lot izliyorsanız hangi hammadde lotunun hangi mamule girdiğini iki yönde de bulursunuz. Lot ve seri numaraları üretim girişinde ortak stok kaydında atanır. İş emri föyünü, mamul ve yarı mamul etiketlerini [Çıktı Merkezi’nden](cikti.md) basarsınız.
 
 ### Paylaşılan tablet, kişiye ait işlem
 
@@ -100,11 +100,11 @@ Süre ve fireyi varsayılan olarak üretim iş emri ve operasyon üzerinden ince
 
 ### Boyaya 100 gövde gitti. İkisi nerede?
 
-Fason boya, üretim iş emrindeki bir operasyondur. B-17 partisinde ERP’nin gidiş irsaliyesi 100 gövde gösteriyor. Dönüşte 98 adet teslim alınmış. İki gövdenin başına ne geldiği henüz bilinmiyor.
+Fason boya, üretim iş emrindeki bir operasyondur. B-17 partisinin gidiş irsaliyesi 100 gövde gösteriyor. Dönüşte 98 adet teslim alınmış. İki gövdenin başına ne geldiği henüz bilinmiyor.
 
 <img src="gorseller/mrp-fason.svg" width="800" alt="Antalya tesisinden fasoncuya 100 gövde gönderildi, 98 gövde geri geldi. İki adet için inceleme görevi açıldı.">
 
-İş emrinden ERP’de gidiş irsaliyesi taslağını açarsınız. Mülkiyet değişmez. Mal, ERP’de şirketinizin fasoncu deposunda izlenir. Dönüş irsaliyesini ve fason işçilik alış faturasını aynı iş emrine bağlarsınız. İki adetlik fark [İşlerim’e](../platform/islerim.md) inceleme görevi olarak düşer. Sonuç netleşmeden fark fireye yazılmaz. Gönderim sonucu belirsiz bir e-belge tekrar gönderilmez.
+İş emrinden gidiş irsaliyesi taslağını açarsınız. Mülkiyet değişmez. Mal, şirketinizin fasoncu deposunda izlenir. e-İrsaliyeyi ERP ya da harici ERP’niz düzenler. Dönüş irsaliyesini ve fason işçilik alış faturasını aynı iş emrine bağlarsınız. İki adetlik fark [İşlerim’e](../platform/islerim.md) inceleme görevi olarak düşer. Sonuç netleşmeden fark fireye yazılmaz. Gönderim sonucu belirsiz bir e-belge tekrar gönderilmez.
 
 <a id="maliyet"></a>
 
@@ -116,7 +116,7 @@ Fason boya, üretim iş emrindeki bir operasyondur. B-17 partisinde ERP’nin gi
 
 Genel üretim giderlerini şirketin seçtiği dağıtım anahtarına göre paylaştırırsınız. Örnekte üretim iş emrinin profil kesiminde şirketin normal kabul ettiği fire 4 metre. Gerçekleşen 6 metrenin sınırı aşan 2 metresi anormal fire olarak onaya gider.
 
-**Maliyet ayrı yetki ister.** Operatörün adet bildirmesi veya planlamacının çizelgeyi değiştirmesi maliyet kartını açmaz. Yetkisi olmayan kullanıcıya yapay zekâ da kârlılık yorumu göstermez. MRP maliyet unsurlarını sağlar. Resmî stok değerlemesi ve muhasebe kaydı ERP’de yapılır.
+**Maliyet ayrı yetki ister.** Operatörün adet bildirmesi veya planlamacının çizelgeyi değiştirmesi maliyet kartını açmaz. Yetkisi olmayan kullanıcıya yapay zekâ da kârlılık yorumu göstermez. MRP maliyet unsurlarını sağlar. Resmî stok değerlemesi ve muhasebe kaydı ERP’de ya da harici ERP’de yapılır.
 
 <a id="sirket"></a>
 
@@ -134,7 +134,7 @@ Tasarım A.Ş.’nin 20 ayağı diğer şirket adına rezerve edilemez veya tük
 |---|---|---|---|
 | Reçete, rota, üretim iş emri, plan, teslim tarihi provası ve maliyet | Var | Var | Var |
 | Atölye bildirimi | Yerel ağda, kopmada kuyruk | Yerel ağda, kopmada kuyruk | Yerel ağda, kopmada kuyruk |
-| Fason irsaliyesi | ERP’nin e-belge bağlantısı | ERP’nin profile uygun e-belge yolu | ERP’nin profile uygun e-belge yolu |
+| Fason e-İrsaliyesi | ERP’nin e-belge bağlantısı | Müşteri e-belge akışını açtıysa | Yok |
 | Bayiye veya fasoncuya dış ileti | İletişim Merkezi, insan onayıyla | Yok | Yok |
 | Yapay zekâ | İzinli model | Yerel model varsa | Yerel model varsa |
 

@@ -70,7 +70,7 @@ Bordro hazırlayan Mert, çalışan bazında çalışılan ve eksik günleri, ek
 
 <img src="gorseller/hr-bordro.svg" width="800" alt="Aralık girdileri karşılaştırılıp mühürlendi. Hesap ülke paketinde veya dış bordro sisteminde yapılıyor. Sonradan gelen rapor ocak döneminde fark satırına dönüşüyor.">
 
-**HR bordro girdisini doğrular, kilitler ve mühürler.** Hesabı ülke paketinin bordro motoru veya şirketinizin kullandığı dış sistem yapar. Dışarıdaki mali müşavire süreli erişim verdiğinizde yalnız ilgili dönemin paketini görür. Sonucu HR’a alıp gönderdiğiniz girdiyle karşılaştırırsınız. Çalışan kendi ekranında ücret pusulasını açar.
+**HR bordro girdisini doğrular, kilitler ve mühürler.** Hesabı ülke paketinin bordro motoru veya şirketinizin kullandığı dış sistem yapar. Dışarıdaki mali müşavire [dış taraf erişimi](yonetim.md#dis-taraf) verdiğinizde yalnız ilgili dönemin paketini görür. Sonucu HR’a alıp gönderdiğiniz girdiyle karşılaştırırsınız. Çalışan kendi ekranında ücret pusulasını açar.
 
 Aralık kapandıktan sonra bir rapor gelirse veya kaynak sistemde prim düzeltilirse ocak döneminde fark satırı açılır. Aralık paketinin içeriği korunur.
 
@@ -126,7 +126,7 @@ Grup İK ekibi yetkili olduğu şirketleri birlikte izler. Grup raporları salt 
 
 <img src="gorseller/hr-ayrilis.svg" width="800" alt="Deniz’in çıkış tarihi kesinleşti. ERP ve dosya işleri kapandı. Yönetim, Otomasyon ve HR görevleri ayrı ayrı izleniyor.">
 
-Deniz’in çıkış tarihini kesinleştirdiğinizde her ekip kendi kaydını tamamlar. Ayrılış ekranı tüm sonuçları bir araya getirir.
+Deniz’in çıkış tarihini kesinleştirdiğinizde Yönetim Merkezi’nde erişim ve iş devri için tarihi dolu bir görev açılır, her ekip kendi kaydını tamamlar. Erişimin planlandığını veya durdurulduğunu bu ekranda görürsünüz. Ayrılış ekranı tüm sonuçları bir araya getirir.
 
 | Sorumlu | Ne tamamlanır? |
 |---|---|

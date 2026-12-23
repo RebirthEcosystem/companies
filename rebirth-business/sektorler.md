@@ -1,6 +1,6 @@
 # Farklı sektörlerde Rebirth
 
-21 Aralık 2026 · [Rebirth Business](README.md) · [Örnek veri](ornek-veri.md) · [Sözlük](sozluk.md)
+23 Aralık 2026 · [Rebirth Business](README.md) · [Örnek veri](ornek-veri.md) · [Sözlük](sozluk.md)
 
 **Aynı ürünler farklı işlerde nasıl bir araya gelir?** Katalogdaki ürün sayfaları tek bir örnek üzerinden anlatılır: sandalye ve masa üreten Mobilya A.Ş. Bu sayfa dört farklı sektörde aynı ürünlerin hangi sırayla ve hangi sınırlarla kullanıldığını kısa senaryolarla gösterir. Ayrıntı için her satırdan ilgili ürün sayfasına geçersiniz.
 
@@ -42,15 +42,15 @@ Bereket Gıda kooperatiflerden ve üreticilerden aldığı zeytinyağı, kuru me
 | Mağaza kasası ve kesinti davranışı | [POS](urunler/pos.md) |
 | Site ve pazaryerlerine stok tahsisi, mutabakat | [Orbit](urunler/orbit.md) |
 
-## İthalat, dağıtım ve çok kanallı e-ticaret · Liman Dış Ticaret A.Ş.
+## İthalat, dağıtım ve çok noktalı e-ticaret · Liman Dış Ticaret A.Ş.
 
 Liman Dış Ticaret Uzak Doğu’dan küçük ev aletleri ithal eder, kendi markasıyla sitede ve pazaryerlerinde satar. Muhasebesini ve faturasını yıllardır kullandığı başka bir ERP’de tutar; Rebirth’e satış noktalarını ve ekibin günlük işini taşır.
 
-**Harici ERP ile.** [Entegrasyon Merkezi](urunler/entegrasyon.md)’nde bağlantıyı kurarken varsayılan kaynak sistem ayarını kabul eder: sipariş ve satış noktası kaydı Rebirth’te, fatura, e-belge ve stok düşümü kendi ERP’sinde. Ürün kodları ve fiyatlar eşlenir; iki sistem çelişirse yetkili kişi farkı inceler. Rebirth uygulamaları harici ERP’nin veri yapısını bilmez.
+**Harici ERP ile.** [Bağlantılarım](urunler/baglantilarim.md)’da bağlantıyı kurar, [Entegrasyon Merkezi](urunler/entegrasyon.md)’nde varsayılan kaynak sistem ayarını kabul eder: sipariş ve satış noktası kaydı Rebirth’te, fatura, e-belge ve stok düşümü kendi ERP’sinde. Ürün kodları ve fiyatlar eşlenir; iki sistem çelişirse yetkili kişi farkı inceler. Rebirth uygulamaları harici ERP’nin veri yapısını bilmez.
 
 **Tedarikçi takibi.** Tedarikçi proforma faturayı ve yükleme tarihini e-postayla gönderir. [AI Mail](urunler/ai-mail.md)’de yükleme belgesi için bir beklenti tanımlanır; belge tarihinde gelmezse hatırlatma düşer. Döviz cinsinden fiyat listesi eki [Veri Entegrasyon Stüdyosu](urunler/veri-entegrasyon-studyosu.md)’nda para birimiyle birlikte eşlenir. Ürünlerin dolar fiyatı korunur; Türk lirası satışta belge kuru ve kur politikası [ERP](urunler/erp.md#doviz)’de anlatıldığı gibi uygulanır.
 
-**Kanallar ve kota.** 600 adetlik blender stoğunun 200’ü kendi sitesine, 300’ü iki pazaryeri mağazasına, 100’ü yedeğe ayrılır. Sitedeki satış kotası yayın ortamında durur: sepetteki rezervasyon kotadan anında düşer, düğüm siparişi çektikçe Ticari Çekirdek’teki rezervasyona dönüşür. Vitrin [CMS](urunler/cms.md)’te Türkçe ve İngilizce hazırlanır; ürünün temel çevirisi Ticari Çekirdek’teki ürün kartındadır, CMS yalnız sitedeki metni ekler.
+**Satış noktaları ve kota.** 600 adetlik blender stoğunun 200’ü kendi sitesine, 300’ü iki pazaryeri mağazasına, 100’ü yedeğe ayrılır. Sitedeki satış kotası yayın ortamında durur: sepetteki rezervasyon kotadan anında düşer, düğüm siparişi çektikçe Ticari Çekirdek’teki rezervasyona dönüşür. Vitrin [CMS](urunler/cms.md)’te Türkçe ve İngilizce hazırlanır; ürünün temel çevirisi Ticari Çekirdek’teki ürün kartındadır, CMS yalnız sitedeki metni ekler.
 
 | İhtiyaç | Ürün |
 |---|---|
@@ -64,7 +64,7 @@ Liman Dış Ticaret Uzak Doğu’dan küçük ev aletleri ithal eder, kendi mark
 
 Doruk Mühendislik bir hastane ek binasının mekanik ve elektrik işlerini üstlenmiştir. İşi üç ekip yürütür: tasarım, mekanik montaj, elektrik montaj.
 
-**Üç operasyonel proje, bir finansal proje.** Her ekip kendi [WORK](urunler/work.md) projesinde görevleri, toplantı sözlerini ve teslimleri izler. Üç proje ERP’deki tek **finansal proje boyutuna** bağlıdır: gelir, maliyet ve bütçe orada toplanır. Ekip içi koordinasyon toplantısı gibi finansal karşılığı olmayan bir WORK projesi de açılabilir. Rebirth ayrı bir hakediş hesabı tutmaz; müşteriye kesilecek faturayı ERP düzenler.
+**Üç operasyonel proje, bir finansal proje.** Her ekip kendi [WORK](urunler/work.md) projesinde görevleri, toplantı sözlerini ve teslimleri izler. Üçünün geliri, maliyeti ve bütçesi ERP’de tek bir **finansal projede** toplanır. Ekip içi koordinasyon toplantısı gibi finansal karşılığı olmayan bir WORK projesi de açılabilir. Rebirth ayrı bir hakediş hesabı tutmaz; müşteriye kesilecek faturayı ERP düzenler.
 
 **Tedarik ve onay.** Mekanik ekip 18 klima santrali için ST-3104 satın alma talebi açar. Talep şirketin onay eşiğini aştığı için [Karar ve Onay](platform/karar-ve-onay.md)’da proje müdürüne gider; talebi açan kişi kendi talebini onaylayamaz. Tedarikçi fiyatı değiştirirse eski onay yeni sürüme taşınmaz. Onaylanan talepten SA-3104 satın alma siparişi oluşur.
 

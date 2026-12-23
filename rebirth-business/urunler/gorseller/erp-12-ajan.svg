@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="428" viewBox="0 0 840 428" font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="ttl dsc"><title id="ttl">Aynı ajan, iki ayrı görev</title><desc id="dsc">S–100 için kullanıcı yalnız taslak ister. Akşam görevinde ajan teslimi, miktarı, fiyatı ve cari risk sınırını kontrol eder. Limit aşımı İşlerim’de onay bekler.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="428" viewBox="0 0 840 428" font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="ttl dsc"><title id="ttl">Aynı ajan, iki ayrı görev</title><desc id="dsc">S-100 için kullanıcı yalnız taslak ister. Akşam görevinde ajan teslimi, miktarı, fiyatı ve cari risk sınırını kontrol eder. Limit aşımı İşlerim’de onay bekler.</desc>
 <rect x="0" y="0" width="840" height="428" rx="18" fill="#101925"/>
 <rect x="24" y="21" width="44" height="35" rx="10" fill="#194339"/>
 <text x="46" y="45" fill="#63e4c2" font-size="17" font-weight="700" text-anchor="middle">12</text>
 <text x="83" y="46" fill="#f3f6fc" font-size="22" font-weight="700" text-anchor="start">Aynı ajan, iki ayrı görev</text>
 <text x="812" y="44" fill="#b1bfd1" font-size="13" font-weight="700" text-anchor="end">REBIRTH ERP   /   ÖRNEK</text>
 <rect x="26" y="80" width="387" height="267" rx="10" fill="#1b2b3e"/>
-<text x="44" y="116" fill="#87bcff" font-size="18" font-weight="700" text-anchor="start">S–100  /  Kullanıcı talimatı</text>
+<text x="44" y="116" fill="#87bcff" font-size="18" font-weight="700" text-anchor="start">S-100  /  Kullanıcı talimatı</text>
 <path d="M56 159v145" stroke="#35475e" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="56" cy="159" r="7" fill="#87bcff"/>
 <text x="77" y="164" fill="#f3f6fc" font-size="16" font-weight="400" text-anchor="start">“Yalnızca taslak hazırla.”</text>

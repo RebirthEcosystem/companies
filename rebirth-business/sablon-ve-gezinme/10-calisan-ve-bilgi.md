@@ -2,7 +2,7 @@
 
 Taslak 3 (23 Aralık): dış inceleme ve Mustafa'nın onayları işlendi. **M** 23 Aralık'ta onaylanan yeni davranıştır. **Raporlar** ortak ekranı ürüne süzülü açar; toplantı, izin, vardiya ve oturum **ortak takvimde** birleşir (15 §1–2).
 
-21 Aralık 2026 · Tur 5; ChatGPT değerlendirmesi işlendi, sonuçlar bölüm 9'da. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.7'ye ve [ortak ekranlara](06-ortak-ekranlar.md) dayanır; onlarda yazılan burada yinelenmez.
+23 Aralık 2026 · Tur 5; ChatGPT değerlendirmesi işlendi, sonuçlar bölüm 9'da. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.7'ye ve [ortak ekranlara](06-ortak-ekranlar.md) dayanır; onlarda yazılan burada yinelenmez.
 
 **Kapsam:** [HR](#hr) (İK, yönetici, çalışan) · [WORK](#work) · [LMS](#lms) (koordinatör, eğitici, öğrenen) · [Meridian](#meridian). Bir ürünün ekranını yapan yalnız bölüm 1'i ve o ürünün bölümünü okur.
 
@@ -109,7 +109,7 @@ Hiçbiri Tezgâh değildir. DS 03 WORK'e isteğe bağlı çoklu pencere tanır; 
 | **Hedefler ve değerlendirmeler** (yalnız yetkilide) | Dönemi başlatmak, yazmayanı görmek | Çalışan kartı | Puan ve sıralama yoktur | M |
 | **Raporlar** | Kadro, giriş ve çıkış, izin yükü, fazla çalışma | Hub | 15 §2; ücret ve sağlık ayrı yetki, dolaylı çıkarım korunur | M |
 | **Benim** | Kendi iznim, pusulam | Hesap menüsü | §1.1 | Ö |
-| **Ayarlar** | İzin ve kadro kuralları · çalışma düzenleri ve vardiyalar · giriş noktaları (kart, PIN, QR; K) · belge türleri ve saklama · dış müşavir erişimi | Komut | A7 | K |
+| **Ayarlar** | İzin ve kadro kuralları · çalışma düzenleri ve vardiyalar · giriş noktaları (kart, PIN, QR; K) · belge türleri · saklama kuralları (Yapılandırma'ya kısayol) · dış müşavir (Yönetim › Dış taraflar'a kısayol) | Komut | A7 | K |
 
 **Sade (tek kişi İK'ya da bakıyorsa):** Bugün · Çalışanlar · Talepler · Bordro dönemleri · Benim · Ayarlar. Hedefler (T2a): *İlk çalışanımı ekle · İzin kuralımı seç · İlk bordro girdimi hazırla*.
 **İK uzmanının telefonu:** `Bugün | Talepler | Çalışanlar | Benim` · Ara üst satırda (Ö). Organizasyon şeması çalışan kartının İlgili bölümünden salt okunur açılır (07).
@@ -122,9 +122,9 @@ Hiçbiri Tezgâh değildir. DS 03 WORK'e isteğe bağlı çoklu pencere tanır; 
 | Kayıt | Birincil | Daha fazla |
 |---|---|---|
 | Çalışan | **Değişiklik yap** (terfi, nakil, sözleşme, düzen) → etkisi: bordro, izin, onay rotası, önerilen erişim | Şirket değiştir · Ayrılış başlat · Zimmet ver · **Zimmeti geri al** (ikisi de tutanaklı, K) · Belge iste · Erişimini gör (Yönetim) |
-| İşe giriş | Kesinleştir → açılacak işler listesi | Var olan kişiyle eşleştir (insan teyidi, K) |
+| İşe giriş | Kesinleştir → açılan üç iş: **Hesap aç** (Yönetim) · **Zorunlu eğitim** (LMS varsa) · **Zimmet ver** | Var olan kişiyle eşleştir (insan teyidi, K) |
 | Bordro dönemi | **Mühürle** (farklar incelendiyse) | Müşavire süreli erişim · Sonucu al ve karşılaştır · Fark satırı aç |
-| Ayrılış | Tarihi kesinleştir | Beş sorumlunun durumu (K). "Erişimi durdur" Yönetim'dedir |
+| Ayrılış | Tarihi kesinleştir | Beş sorumlunun durumu (K): Yönetim · ERP · ortak dosya hizmeti · Otomasyon · HR. Kesinleşince Yönetim'de görev açılır; burada "Erişim: planlandı / durduruldu" yazar. "Erişimi durdur" Yönetim'dedir |
 | Süre | Kanıtı bağla | Okumak kapatmaz (K) |
 
 **Şirket değişikliği** adım adımdır: hiçbir kutu işaretli gelmez; taşınacakları kişi tek tek seçer (K).
@@ -175,7 +175,7 @@ Yönetici ekibinin **Hedefler ve değerlendirmeler**ine yetkisi varsa çalışan
 | **Ekip yükü** (yetkiyle) | Kime iş verebilirim | Atama alanındaki müsaitlik | Yalnız toplu yük; kişi ayrıntısı yetkili yöneticide (K) | K |
 | **Efor** (kullanılıyorsa) | Onay bekleyen süre, faturaya aday | Görev | İsteğe bağlı (K) | K |
 | **Raporlar** | Projeler arası gecikme ve tamamlanma | Hub | 15 §2; gizli proje sayıya da girmez | M |
-| **Ayarlar** | Proje ve görev şablonları · tekrarlayan görevler · kabul kuralı · dış katılımcılar | Komut | A7 | K |
+| **Ayarlar** | Proje ve görev şablonları · tekrarlayan görevler · kabul kuralı · dış katılımcılar (Yönetim › Dış taraflar'a kısayol) | Komut | A7 | K |
 
 **Sade:** Bugün · Görevler · Projeler · Ayarlar. Hedefler: *İlk görevimi yaz · Birine iş ver · İlk projemi aç*.
 **Gizli proje** üye olmayana, WORK yöneticisi de olsa, görünmez; sayısı da yansımaz (K, Y).

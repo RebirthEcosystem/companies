@@ -18,7 +18,7 @@
 <text x="121" y="163" font-size="21" font-weight="700" fill="#fafbfd" text-anchor="start">M2</text>
 <text x="121" y="190" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">50 adet</text>
 <path d="M42 226H234" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<text x="43" y="261" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="start">ERP   /   SV-01</text>
+<text x="43" y="261" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="start">Sevkiyat   /   SV-01</text>
 <path d="M252 200H292V152H335M292 200V258H335" fill="none" stroke="#90c5ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
 <circle cx="292" cy="200" r="5" fill="#90c5ff" stroke="none" stroke-width="1"/>
 <rect x="336" y="112" width="205" height="84" fill="#252830" rx="10" stroke="none"/>

@@ -4,7 +4,7 @@ Taslak 3 (23 Aralık): dış inceleme ve Mustafa'nın onayları işlendi. **M** 
 
 Taslak 2: ChatGPT'nin 21 Aralık değerlendirmesi işlendi (bölüm 11). "Bayi gözüyle gör" ve şoförün çevrimdışı çalışması Mustafa tarafından onaylandı.
 
-21 Aralık 2026 · Tur 3. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.7'ye ve [ortak ekranlara](06-ortak-ekranlar.md) dayanır; üst çubuk, İşlerim, Hub, AI Asistan paneli ve ortak kısayollar burada yinelenmez.
+23 Aralık 2026 · Tur 3. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.7'ye ve [ortak ekranlara](06-ortak-ekranlar.md) dayanır; üst çubuk, İşlerim, Hub, AI Asistan paneli ve ortak kısayollar burada yinelenmez.
 
 **Kapsam:** [Orbit](#orbit) · [POS](#pos) (kasa ve müdür) · [B2B](#b2b) (yönetim) · [E-Ticaret](#e-ticaret) (yönetim) · [Lojistik](#lojistik) (ofis ve şoför) · [Pazarlama ve Sadakat](#pazarlama). Bir ürünün ekranını yapan yalnız bölüm 1'i ve o ürünün bölümünü okur.
 
@@ -322,7 +322,7 @@ Girişten sonra tam ekran tek adım (K `pos.md`): mağaza · kasa · vardiya do�
 | Taşıyıcıya teslim listesi (M) | **Listeyi yazdır** | Kurye çağır (bağlantı destekliyorsa). "Liste hazır" ile **"Taşıyıcı teslim aldı"** ayrı durumdur; teyit gelmeden alınmış yazmaz |
 | Sefer | **Şoföre gönder** | Araç ya da şoför değiştir · Durak ekle · Sırayı düzenle |
 | İstisna | Çözümü kaydet | Sorumlu ata · Taşıyıcıya sor · Talebi aç |
-| Kısmi ret | **ERP'de karara gönder** (yeniden sevk, iade, kalanı kapat) | Tutanak ve fotoğraf. Lojistik stoku değiştirmez (K) |
+| Kısmi ret | **Karara gönder** (Satış › Karar bekleyen retler: yeniden sevk, iade, kalanı kapat) | Tutanak ve fotoğraf. Lojistik stoku değiştirmez (K) |
 | Fatura farkı | İtiraz taslağına ekle | Kolileri aç · Gönder |
 
 **Şoförün kaydı** üç yerdedir: kişi Kişi ve Kuruluş'ta, görevlendirme burada, istihdam HR'da.

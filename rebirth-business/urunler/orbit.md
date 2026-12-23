@@ -35,7 +35,7 @@ Hayır. Mağazanızı bağladığınızda Orbit oradaki ilanları ürün kartlar
 
 <img src="gorseller/kanal-vitrin.svg" width="760" alt="M2 sandalye mağazada 10.000 TL, e-ticarette 9.500 TL, bayi portalında 8.000 TL. CMS fiyat göstermiyor. Pazaryeri A kategori bekliyor.">
 
-Ölçüleri ve malzemeyi ana karttan alır, bayi portalına koli bilgisini, kurumsal siteye tasarım hikâyesini eklersiniz. Orbit’te ürünlerin başlığını, açıklamasını, dilini, görsellerini, belgelerini, kategori eşlemesini ve satılabilir varyantlarını seçersiniz. Bayinin fiyatını ERP kendi ticari koşullarına göre hesaplar. Ana karttan gelen alanlarla yalnızca o noktaya özgü düzenlemeleri ayırt edersiniz.
+Ölçüleri ve malzemeyi ana karttan alır, bayi portalına koli bilgisini, kurumsal siteye tasarım hikâyesini eklersiniz. Orbit’te ürünlerin başlığını, açıklamasını, dilini, görsellerini, belgelerini, kategori eşlemesini ve satılabilir varyantlarını seçersiniz. Bayinin fiyatını Ticari Çekirdek kendi ticari koşullarına göre hesaplar. Ana karttan gelen alanlarla yalnızca o noktaya özgü düzenlemeleri ayırt edersiniz.
 
 <img src="gorseller/kanal-kontrol.svg" width="760" alt="A mağazasında açıklama, görseller ve fiyat hazır. Eksik kategori eşlemesi diğer yayınları durdurmuyor.">
 
@@ -51,7 +51,7 @@ Orbit fiziksel stok, rezervasyon ve stok hareketlerini Rebirth Ticari Çekirdek�
 
 <img src="gorseller/orbit-stok.svg" width="800" alt="100 sandalyenin 20’si mağazaya, 50’si pazaryeri A’ya, 15’i siteye ve 10’u bayilere ayrıldı. 5 adet yayın dışında.">
 
-M2 için kategori eşlemesi tamamlandıktan sonra bu dağılımı uygularsınız. Bayilere ayrılan 10 adet, ERP’nin portal için bildirdiği miktardır. Bayiye ne kadar ayrıntı gösterileceğini B2B’de seçersiniz. Dağılımı değiştirmek depolar arasında mal taşımaz. Stok ve fiyat eşitlemesinde son güncelleme zamanını ve bekleyen değişiklikleri görürsünüz. Bağlantı güncelliğini kaybettiğinde son bilinen miktar tarih bilgisiyle gösterilir.
+M2 için kategori eşlemesi tamamlandıktan sonra bu dağılımı uygularsınız. Bayilere ayrılan 10 adet, portal için ayrılan ortak stok miktarıdır. Bayiye ne kadar ayrıntı gösterileceğini B2B’de seçersiniz. Dağılımı değiştirmek depolar arasında mal taşımaz. Stok ve fiyat eşitlemesinde son güncelleme zamanını ve bekleyen değişiklikleri görürsünüz. Bağlantı güncelliğini kaybettiğinde son bilinen miktar tarih bilgisiyle gösterilir.
 
 ## Pazaryeri siparişleri ve iadeleri
 
@@ -75,7 +75,7 @@ Satışlar ile iadeleri, komisyonları, kargoyu ve diğer kesintileri pazaryerin
 
 <img src="gorseller/orbit-mutabakat.svg" width="800" alt="Bir milyon TL satıştan 218 bin TL kesinti sonrası beklenen 782 bin TL. Gelen 780 bin TL. İki bin TL fark incelemede.">
 
-Farkın kaynağı doğrulanıncaya kadar inceleme açık kalır. Orbit farkı kendiliğinden gider yazmaz. Mutabakat tamamlanınca Orbit, ERP Finans’a pazaryeri hakediş belgesini gönderir. Komisyon, kargo ve diğer kesintiler alış veya gider belgesi olarak işlenir; kalan fark incelemesi ERP’de kapanır.
+Farkın kaynağı doğrulanıncaya kadar inceleme açık kalır. Orbit farkı kendiliğinden gider yazmaz. Mutabakat tamamlanınca Orbit, finansa pazaryeri hakediş belgesini gönderir. Komisyon, kargo ve diğer kesintiler alış veya gider belgesi olarak işlenir; kalan fark ERP’de ya da harici ERP’nizde kapanır.
 
 **Satış noktası kârlılığı.** Finans yetkinizle ürün maliyetini ve noktaya özgü giderleri düşerek satışın ne kadar katkı bıraktığını karşılaştırırsınız. Eksik maliyet sıfır sayılmaz. Tahmini giderler doğrulanan tutarlardan ayrı görünür.
 

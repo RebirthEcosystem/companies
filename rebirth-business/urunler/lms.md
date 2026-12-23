@@ -119,7 +119,7 @@ Akademinizi şirketinize ait bir [Satış ve Yayın Noktası](../platform/satis-
 
 <img src="gorseller/lms-akademi.svg" width="800" alt="ERP’de ücretli hizmet siparişi kesinleşince LMS erişim açıyor. Ayşe Rebirth yayın ortamında Mobilya A.Ş. markalı akademiden kurulum atölyesine giriyor.">
 
-**Ücretli eğitim** ERP’de dijital teslimli bir hizmet ürünüdür. [E-Ticaret](e-ticaret.md), [B2B](b2b.md) veya doğrudan [ERP satış siparişi](erp.md#belge-akisi) üzerinden satılır. Sipariş kesinleşince LMS kursa erişim açar. Fiyat, tahsilat ve fatura ticari kayıtlarda kalır. İadede erişim politikaya göre kapanabilir. Tamamlama kaydı ve verilmiş belge silinmez. Belge iptali ayrı bir karardır.
+**Ücretli eğitim** Ticari Çekirdek’te dijital teslimli bir hizmet ürünüdür. [E-Ticaret](e-ticaret.md), [B2B](b2b.md) veya doğrudan [satış siparişi](erp.md#belge-akisi) üzerinden satılır. Sipariş kesinleşince LMS kursa erişim açar. Fiyat, tahsilat ve fatura ticari kayıtlarda kalır. İadede erişim politikaya göre kapanabilir. Tamamlama kaydı ve verilmiş belge silinmez. Belge iptali ayrı bir karardır.
 
 ### Bayi çalışanı başka bir kuruluşa geçtiğinde
 

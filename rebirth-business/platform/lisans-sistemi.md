@@ -12,7 +12,7 @@ Mobilya A.Ş. önce müşterilerinden gelen talepleri yönetmek istiyor. Destek 
 
 <img src="gorseller/lisans-seri.svg" width="880" alt="ERP serisi Oxygen’den Tritium’a genişler. Destek Masası, CMS, Servis Yönetimi ve C2C Pazaryeri için tekil paketler de vardır.">
 
-**Tekil paketler.** Destek Masası, CMS, [Servis Yönetimi](../urunler/servis-yonetimi.md) ve [C2C Pazaryeri](../urunler/c2c.md) ayrı ayrı edinilebilir. Her biri Rebirth ortamında, ihtiyaç duyduğu Ticari Çekirdek yetenekleriyle çalışır. Ayrıca Oxygen almanız gerekmez. Fatura kesen paketler yalnız kendi işinin faturasını keser: Destek Masası hizmet faturasını, Servis Yönetimi servis işinin faturasını, C2C Pazaryeri komisyon faturasını. CMS satış yapmaz, fatura kesmez. Bu faturalar ortak faturalama yeteneğiyle düzenlenir; her ürün ayrı faturalama yapmaz. Genel satış faturası, muhasebe ve e-belge ERP edisyonundadır.
+**Tekil paketler.** Destek Masası, CMS, [Servis Yönetimi](../urunler/servis-yonetimi.md) ve [C2C Pazaryeri](../urunler/c2c.md) ayrı ayrı edinilebilir. Her biri Rebirth ortamında, ihtiyaç duyduğu Ticari Çekirdek yetenekleriyle çalışır. Ayrıca Oxygen almanız gerekmez. Fatura kesen paketler yalnız kendi işinin faturasını keser: Destek Masası hizmet faturasını, Servis Yönetimi servis işinin faturasını, C2C Pazaryeri komisyon faturasını. CMS satış yapmaz, fatura kesmez. Bu ürünlerin kendi fatura modülü yoktur. Fatura ve e-belge ERP’nin faturalama yeteneğiyle düzenlenir; pakette bu yeteneğin yalnız o işe ait bölümü açılır. Genel satış faturası ve muhasebe ERP edisyonundadır.
 
 **Özel paketler.** KontrolSoft, kurumunuza özel bir bileşim hazırlayabilir ve farklı ürün aileleri için yeni paket serileri tanımlayabilir. Bir edisyon, açtığı yetenekler ve kapasitelerle birlikte sürümlenir. Yeni bir katalog sürümü yayımlanması mevcut sözleşmeden doğan hakları kendiliğinden değiştirmez.
 
@@ -25,7 +25,7 @@ Mobilya A.Ş. önce müşterilerinden gelen talepleri yönetmek istiyor. Destek 
 | Uygulama | Nasıl edinilir? | Fatura, muhasebe ve e-belge | Harici ERP ile |
 |---|---|---|---|
 | ERP | Standart seri veya özel paket | ERP edisyonunda | Harici ERP yerine ya da yanında kullanılır |
-| Destek Masası, Servis Yönetimi, C2C Pazaryeri | Tekil paket veya ERP serisinin içinde | Yalnız kendi işinin faturası, ortak faturalama yeteneğiyle | Kayıtlar Entegrasyon Merkezi üzerinden ortak modele bağlanır |
+| Destek Masası, Servis Yönetimi, C2C Pazaryeri | Tekil paket veya ERP serisinin içinde | Yalnız kendi işinin faturası ve e-belgesi, ERP’nin faturalama yeteneğiyle; muhasebe ERP edisyonunda | Kayıtlar Entegrasyon Merkezi üzerinden ortak modele bağlanır |
 | CMS | Tekil paket veya ERP serisinin içinde | Fatura kesmez; teklif hazırlanabilir | Kayıtlar Entegrasyon Merkezi üzerinden ortak modele bağlanır |
 | Orbit, B2B, E-Ticaret, POS, CRM, MRP, Lojistik, Pazarlama ve Sadakat | Ayrı ürün hakkı; gereken çekirdek yetenekleriyle gelir | Tam ERP değildir: ERP edisyonu ya da harici ERP bağlantısı gerekir | Sipariş, irsaliye ve stok, fatura ve e-belge, tahsilat için entegrasyonda esas alınan kaynak sistem belge türü bazında seçilir |
 | WORK, HR, LMS, Meridian, Rebirth Otomasyon | Ayrı ürün hakkı | Ücretli eğitim ve faturalanabilir efor ERP’ye gider | Gerekirse ortak kayıtları entegrasyonla okur |

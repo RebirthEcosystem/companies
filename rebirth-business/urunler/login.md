@@ -59,8 +59,6 @@ Buluta bağlı kullanımda Rebirth Bulutu kimliğinizi doğrular. Şirketin eri�
 
 [Rebirth AI Identity](ai-identity.md) için de ortak Login kullanılır. Oturum açmanız veya hesabınızı kurtarmanız kasanın kilidini açmaz. Kasa erişimi ve kurtarma adımları AI Identity tarafından ayrıca yönetilir.
 
-Rebirth Finance kendi giriş sistemini kullanır ve bu ortak oturumun dışında kalır.
-
 ---
 
 [Rebirth Hesabı](hesap.md) · [Yönetim Merkezi](yonetim.md) · [Hub](hub.md) · [Home](home.md)

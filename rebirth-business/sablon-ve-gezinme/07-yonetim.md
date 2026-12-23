@@ -6,7 +6,7 @@ Taslak 2.1: Tur 8 çapraz denetimi (hazır rolün kapsamı, Store'un telefon ad�
 
 Taslak 2: ChatGPT'nin 21 Aralık değerlendirmesi işlendi (bölüm 12). Fiyatı görme yetkisi (§4.1) ve düğümler arası tahsis (§6.1) Mustafa tarafından onaylandı (21 Aralık).
 
-21 Aralık 2026 · Tur 2. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.7'ye ve [ortak ekranlara](06-ortak-ekranlar.md) dayanır; onlarda yazılan burada yinelenmez.
+23 Aralık 2026 · Tur 2. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.7'ye ve [ortak ekranlara](06-ortak-ekranlar.md) dayanır; onlarda yazılan burada yinelenmez.
 
 **Kapsam:** Yönetim Merkezi · Store · Bağlantılarım · Lisans Merkezi (yalnız müşteri yetkilisi görünümü; KontrolSoft ve iş ortağı görünümü 12 §11'de).
 
@@ -100,7 +100,7 @@ On bölüm üç grupta durur; grup adları tıklanmaz.
 | — | **Genel bakış** | Bugün ilgilenmem gerekenler: davet, biten vekâlet, boş hak, incelenecek erişim, bekleyen erişim istekleri, doğrulaması eksik kişi sayısı | Merkez logosu; İşlerim (bana atanan incelemeler) | Başlangıç (P5) | K |
 | Kişi ve yetki | **Organizasyon** | Şirket, işletme, şube, birim, depo, tesis, mali dönem, **çalışma saatleri ve tatil günleri** (tek kayıt, Ö; ortak takvim ve Destek Masası buradan okur). Görünüm: **Şema** (M) | HR'da nakil; Yapılandırma | Yetkinin kapsamı buradan gelir | K |
 | Kişi ve yetki | **Kullanıcılar ve Yetkiler** | Davet, rol, kapsam, ayrılış | Kişi kartı; uyarıdaki bağlantı; komut | Merkezin asıl işi | K |
-| Kişi ve yetki | **Yapay zekâ ve Ajanlar** | Hangi ajan neyi okur, neyi önerir, nerede durur; hizmet kimlikleri; **Dış istemciler** (K `rebirth-ai.md`): Rebirth'e erişen dış asistan ve uygulamalar, API anahtarları; izin, son erişim, geri al. Varsayılan salt okunurdur | AI Asistan'daki "kimin adına" satırı | Ajan da yetkilidir; insanın yanında durur | K |
+| Kişi ve yetki | **Yapay zekâ ve Ajanlar** | Hangi ajan neyi okur, neyi önerir, nerede durur; hizmet kimlikleri; **Dış istemciler** (K `rebirth-ai.md`): Rebirth'e erişen dış asistan ve uygulamalar, API anahtarları; izin, son erişim, geri al. Varsayılan salt okunurdur. **Modeller ve kullanım**: açık modeller, bütçe, harcanan kredi | AI Asistan'daki "kimin adına" satırı | Ajan da yetkilidir; insanın yanında durur | K |
 | Uygulama ve hak | **Uygulamalar** | Şirkette hangisi etkin, kim kullanıyor; devre dışı bırakmak | Store › Edindiklerimiz | Kullanımı yönetmek; edinmek Store'da | K |
 | Uygulama ve hak | **Lisanslar ve Abonelikler** | Kaç boş hak var, kime atandı, ne zaman yenilenir | Kişi kartı; Store | Atama buradadır | K |
 | Uygulama ve hak | **Bağlantılar** | Şirketin bağlı hesapları | Komut; uygulamadaki kesik bağlantı uyarısı | Bağlantılarım'ı **şirket kapsamında** açar; ikinci liste değildir | K |
@@ -115,11 +115,11 @@ On bölüm üç grupta durur; grup adları tıklanmaz.
 | **Kullanıcılar** (görünümler: etkin · davet bekleyen · askıda · ayrılan · **doğrulaması eksik** · **uzun süredir girmeyen** (M)) | Kişiyi bulmak | Görünüm satır değildir (G4). Hesap kendiliğinden kapanmaz, kişi puanlanmaz |
 | **Roller ve gruplar** | İzin paketini düzenlemek | Kaydetmeden önce prova (K) |
 | **Vekâletler** | İzinli yöneticinin yerine geçeni belirlemek | Kapsam ve bitiş tarihi zorunlu (K). Kişinin **Yokluğumda** ile seçtiği vekil de buradadır (06 §5.2) |
-| **Dış taraflar** | Bayi çalışanı, dış teknisyen, müşavir | B2B, WORK, Servis, LMS ve C2C'nin **tek** dış erişim ekranı (K) |
+| **Dış taraflar** | Bayi çalışanı, dış teknisyen, mali müşavir | B2B, WORK, Servis, LMS, C2C ve HR'ın **tek** dış erişim ekranı (K) |
 | **Erişim Gezgini** | "Bu kişi neyi yapabilir?" ve "Bunu kim yapabilir?" | İki yön, üstte iki düğme (K). Uyarıdan gelen kişi ve işlem seçili açılır |
-| **Devirler** | Ayrılanın sorumlusuz kalan işleri | Bana atananlar İşlerim'e düşer (K) |
+| **Devirler** | Ayrılanın sorumlusuz kalan işleri. HR'da çıkış tarihi kesinleşince **Ayrılışı başlat** görevi tarihi dolu olarak buraya düşer | Bana atananlar İşlerim'e düşer (K) |
 
-**Veri talebi yetkilisi** bu sekmeleri görmez; işi Kişi ve Kuruluş'tadır, İşlerim'den açılır (K).
+**Veri talebi yetkilisi** bu sekmeleri görmez; işi Kişi ve kuruluşlar'daki **Veri talepleri** görünümündedir, İşlerim'den de açılır (K).
 
 #### 3.3.1 Güvenlik'in bölümleri
 

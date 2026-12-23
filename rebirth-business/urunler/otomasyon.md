@@ -150,7 +150,7 @@ Akışın her adımı [kendi tekrar politikasını](../platform/olay-ve-isleme-a
 
 ### Onaydan sonra ödeme gelirse
 
-F-2048 için finans sorumlusu saat 10.16’da onay verdi. Bir dakika sonra ödeme ERP’ye işlendi. Otomasyon gönderim öncesi kaydı yeniden okuduğunda bakiyenin kapandığını gördü. Önceki onay geçerliliğini yitirdi ve müşteri gereksiz bir ödeme hatırlatması almadı.
+F-2051 için finans sorumlusu saat 10.16’da onay verdi. Bir dakika sonra ödeme ERP’ye işlendi. Otomasyon gönderim öncesi kaydı yeniden okuduğunda bakiyenin kapandığını gördü. Önceki onay geçerliliğini yitirdi ve müşteri gereksiz bir ödeme hatırlatması almadı.
 
 **Kontrol sizde kalır.** Akışı duraklatabilir, hangi şirket adına ve hangi kimlikle çalıştığını görebilirsiniz. Bir adım ilerlemediğinde çalıştırma geçmişi eksik yetkiyi, bekleyen onayı veya değişen koşulu gösterir.
 

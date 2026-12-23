@@ -2,7 +2,7 @@
 
 **Teklifin eki, çalışanın özlük belgesi, iş emrinin çizimi: dosya nerede durur, hangi sürümü kullanılır, ne zaman imha edilir?**
 
-22 Aralık 2026 · [Ortak hizmetler](hizmetler.md) · [Rebirth AI Files](../urunler/ai-files.md) · [Rebirth Business](../README.md)
+23 Aralık 2026 · [Ortak hizmetler](hizmetler.md) · [Rebirth AI Files](../urunler/ai-files.md) · [Rebirth Business](../README.md)
 
 Katman 2’deki bu hizmeti bütün uygulamalar kullanır. **Ayrı bir ürün değildir, her kurulumda bulunur.** Yalnız HR kullanan bir şirket özlük belgelerinde saklama süresi ve imha uygular; Destek Masası talebe ek alır; MRP üretim iş emrine çizim bağlar. Yapay zekâ kapalıyken de çalışır. [Depolama kapasitesi](lisans-sistemi.md#kapasite) kurulumun nerede barındırıldığına bağlıdır.
 
@@ -38,7 +38,7 @@ Uygulama, kaydın hangi dayanağı istediğini ve ne zaman kesinleşeceğini bel
 
 Uygulamalar kendi iş bilgilerini tutar: sayfadaki yerleşim, faturadaki satır, e-postadaki ek. Dosyanın kimliği, sürümü, erişimi ve koruması için tek asıl kayıt bu hizmettedir. Gerekli sürüm korunamıyorsa kesinleşme durur. Dosya sonradan değişse de kesinleşmiş kayıt kendi sürümünü gösterir.
 
-Bir dosyanın birden çok koruma nedeni olabilir: kesinleşmiş fiş, saklama süresi, hukuki koruma. Her birinin kaynağı ve denetlenebilir bir sona erme koşulu vardır; biri sona erdiğinde ötekiler sürer. Koruma, onu gerektiren işlemle birlikte başlar: fiş kesinleşirken, teklif gönderilirken, sayfa yayımlanırken. Dış sistemdeki işlemin sonucu belirsizse koruma kalır ve inceleme açılır. Saklama süresinin yasal alt sınırı [ülke paketinden](yerellestirme.md) gelir, gerisini şirketin yetkilisi belirler. Uygulamanın eski bir sürüme dönebilmesi, o sürümün süresiz saklanacağı anlamına gelmez.
+Bir dosyanın birden çok koruma nedeni olabilir: kesinleşmiş fiş, saklama süresi, hukuki koruma. Her birinin kaynağı ve denetlenebilir bir sona erme koşulu vardır; biri sona erdiğinde ötekiler sürer. Koruma, onu gerektiren işlemle birlikte başlar: fiş kesinleşirken, teklif gönderilirken, sayfa yayımlanırken. Dış sistemdeki işlemin sonucu belirsizse koruma kalır ve inceleme açılır. Saklama süresinin yasal alt sınırı [ülke paketinden](yerellestirme.md) gelir, gerisini şirketin yetkilisi belirler. Bu kural [Yapılandırma’da](yapilandirma.md) belge türü başına bir kez tanımlanır; HR ve Servis Yönetimi gibi uygulamalar aynı kuralı kullanır. Uygulamanın eski bir sürüme dönebilmesi, o sürümün süresiz saklanacağı anlamına gelmez.
 
 **Dışarıdan gelen dosya** (e-posta eki, portal yüklemesi, tedarikçi raporu) güvenlik taraması bitmeden kayda bağlanmaz ve açılmaz.
 

@@ -1,6 +1,6 @@
 # Prototip brief'i · Claude Fable · Taslak 3
 
-22 Aralık 2026 · Tur 8. **Yapacak olan: Claude Fable.** ChatGPT değerlendirmesi işlendi; Taslak 3 (23 Aralık) yeni ortak ekranları, görünme koşullarını ve dört yolu ekler. İş, Mustafa'nın "başla" demesiyle başlar.
+23 Aralık 2026 · Tur 8. **Yapacak olan: Claude Fable.** ChatGPT değerlendirmesi işlendi; Taslak 3 (23 Aralık) yeni ortak ekranları, görünme koşullarını ve dört yolu ekler. İş, Mustafa'nın "başla" demesiyle başlar.
 
 ## 1. Görev
 
@@ -43,7 +43,7 @@ Rebirth'in bütün ürünlerinin gezinmesini tek bir çalışan prototipte gör�
 - Raydan opsiyonel uygulama düğmeleri kalkar (03 §0); `TÜM` içeriği 03 §4.10'daki gibidir.
 - `Alt M` AI Asistan'a geçer. `Alt Q`, `Ctrl /`, `Ctrl Shift N` ve `şç` kodu bırakılır (13 §3).
 - "Yazdır" düğmesi **Çıktı al** olur; "Şablon ve çıktı tasarımı" ayrı **Çıktı Merkezi**'ne taşınır.
-- **Rapor merkezi ERP'den çıkar:** aynı kabuk Hub'dan da açılır, `RP` ona ERP süzgeciyle gider (15 §2).
+- **Rapor ekranı ERP'den çıkar:** aynı kabuk Hub'dan da açılır, `RP` ona ERP süzgeciyle gider (15 §2).
 - **Kabul edilmiş ERP ekranları korunur:** cari kartı, belge editörü, finans, muhasebe, stok ve dosya gezgininin işlevsel iç düzeni, alanları ve görsel yapısı değişmez. Yalnız bu belgelerde açıkça kararlaştırılmış menü, ortak erişim, eylem adı ve geçiş değişiklikleri uygulanır. Yeni ERP tasarımı üretilmez.
 
 ## 3. Dokunulmayacaklar
@@ -78,7 +78,7 @@ Her ekranı aynı ayrıntıda çizmek gerekmez.
 | **Ç · Çekirdek** | Bütün menü açılır; başlangıç, ana liste ve bir kayıt çalışır; öteki satırlar başlığı ve tek cümlelik amacı olan boş ekran açar |
 | **G · Giriş** | Açıldığı yer, ilk ekran ve dönüş |
 
-**Senaryo derinliği yener.** Ürünün düzeyi Ç ya da G olsa bile §6'daki bir yolda kullanılan ekran, o yolu tamamlayacak kadar çalışır. Node Admin'in tamamı çizilmez; ama kesinti durumu ve kanal seçimi çalışır.
+**Senaryo, ürünün çizim düzeyinden önce gelir.** Ürünün düzeyi Ç ya da G olsa bile §6'daki bir yolda kullanılan ekran, o yolu tamamlayacak kadar çalışır. Node Admin'in tamamı çizilmez; ama kesinti durumu ve kanal seçimi çalışır.
 
 Boş ekran da dürüsttür: "Bu ekran prototipte çizilmedi" yazar, sahte veri göstermez.
 

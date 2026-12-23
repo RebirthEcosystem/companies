@@ -40,7 +40,7 @@
 <circle cx="361" cy="151" r="12" fill="#7fe3c3" stroke="none" stroke-width="1"/>
 <text x="361" y="156" font-size="15" font-weight="700" fill="#191b21" text-anchor="middle">✓</text>
 <text x="390" y="157" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Parça rezervi</text>
-<text x="841" y="157" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="end">ERP’de ayrıldı</text>
+<text x="841" y="157" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="end">Depoda ayrıldı</text>
 <path d="M346 180H847" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
 <circle cx="361" cy="217" r="12" fill="#7fe3c3" stroke="none" stroke-width="1"/>
 <text x="361" y="222" font-size="15" font-weight="700" fill="#191b21" text-anchor="middle">✓</text>

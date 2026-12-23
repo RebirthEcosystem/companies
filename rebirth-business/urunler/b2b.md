@@ -63,7 +63,7 @@ Atlas Yapı’nın portal yöneticisi, satın alma sorumlusu için bir tutar eş
 
 <img src="gorseller/b2b-risk.svg" width="800" alt="Ekin Bayi S-100 için onay bekliyor durumunu görüyor. Satıcı tarafında istisna finans sorumlusuna yönlendirildi.">
 
-Ekin Bayi’nin siparişi ERP Cari’deki risk sınırını aşınca [Otomasyon](otomasyon.md) kararı satıcının yetkili finans sorumlusuna iletir. **Talep sahibi de plasiyer de bu istisnayı onaylayamaz.** Onaylanan istisna [tutar tavanı ve süresiyle](erp.md#03--bayiye-yeni-bir-vadeli-satış-yapabilir-miyim) kaydedilir; kapsamı içindeki kısmi sevkler yeniden onay istemez. Bayi “Onay bekliyor” durumunu görür. Limit ayrıntılarını satıcının politikası belirler. Ülke paketinin desteklediği doğrudan borçlandırma gibi banka limitleri risk ekranında yer alır.
+Ekin Bayi’nin siparişi cari hesabındaki risk sınırını aşınca [Otomasyon](otomasyon.md) kararı satıcının yetkili finans sorumlusuna iletir. **Talep sahibi de plasiyer de bu istisnayı onaylayamaz.** Onaylanan istisna [tutar tavanı ve süresiyle](erp.md#03--bayiye-yeni-bir-vadeli-satış-yapabilir-miyim) kaydedilir; kapsamı içindeki kısmi sevkler yeniden onay istemez. Bayi “Onay bekliyor” durumunu görür. Limit ayrıntılarını satıcının politikası belirler. Ülke paketinin desteklediği doğrudan borçlandırma gibi banka limitleri risk ekranında yer alır.
 
 [AI Asistan](../platform/ai-asistan.md) alışılmışın çok üzerinde bir siparişi veya uzun aradan sonra dönen bir bayiyi kaynak kayıtlarıyla satış ekibine gösterir. Kararı yetkili kişi verir.
 
@@ -79,7 +79,7 @@ Finans onayından sonra hazır 80 sandalye iki sevkle çıkar. Aylin siparişten
 
 <img src="gorseller/b2b-ekstre.svg" width="800" alt="Bayi ekstresinde İ-84 iade faturası için itiraz açıldı. Diğer iki satır uyuşuyor.">
 
-Ekin Bayi’nin muhasebecisi kendi kayıtlarında bulamadığı iade faturasını seçip **İtiraz** der. İlgili satır ERP Cari’de mutabakat incelemesine gider. Diğer satırları “Uyuşuyor” diye işaretleyebilir. AI Asistan olası nedeni ilgili belgelerle açıklar. Mutabakatı kendiliğinden kapatmaz.
+Ekin Bayi’nin muhasebecisi kendi kayıtlarında bulamadığı iade faturasını seçip **İtiraz** der. İlgili satır cari hesabın mutabakat incelemesine gider. Diğer satırları “Uyuşuyor” diye işaretleyebilir. AI Asistan olası nedeni ilgili belgelerle açıklar. Mutabakatı kendiliğinden kapatmaz.
 
 ### Dört sandalye kusurlu çıktı. Portaldan iade isteyebilir miyim?
 
@@ -89,7 +89,7 @@ Aylin siparişi açar, dört sandalyeyi seçer, nedenini ve fotoğrafını ekley
 
 <img src="gorseller/b2b-dekont.svg" width="800" alt="30.000 TL’lik dekont alındığında F-201 hâlâ açık. Banka hareketi doğrulanıp tahsilat dağıtıldığında kalan tutar sıfırlanıyor.">
 
-Dekont bir **ödeme beyanıdır**. “Kanıt bekliyor” aşamasında fatura açık kalır. Banka hareketi doğrulanınca ERP Finans tahsilatı açık kalemlere dağıtır. Bayi hangi faturanın kapandığını görür.
+Dekont bir **ödeme beyanıdır**. “Kanıt bekliyor” aşamasında fatura açık kalır. Banka hareketi doğrulanınca ERP ya da harici ERP’niz tahsilatı açık kalemlere dağıtır. Bayi hangi faturanın kapandığını görür.
 
 Kartla öderken taksit ve komisyonun toplamı nasıl etkilediğini görürsünüz. Kart bilgilerinizi sağlayıcının güvenli adımında girersiniz. Rebirth bu bilgileri saklamaz. Hangi bayinin kartla ödeyebileceğini, hangisinin dekont göndereceğini satıcı belirler. [Entegrasyon Merkezi](entegrasyon.md) üzerinden kesin sonuç alınamazsa ekranda **Ödeme sonucu doğrulanıyor** yazar. Yeniden çekim yapılmadan durum sorgulanır. Sonuç hâlâ belirsizse inceleme görevi açılır.
 

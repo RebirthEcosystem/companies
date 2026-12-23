@@ -2,7 +2,7 @@
 
 **Açık faturada bir soru sorun. Yanıtın hangi kayıtlara dayandığını görün ve bir sonraki adımı siz seçin.**
 
-21 Aralık 2026 · [Ortak hizmetler](hizmetler.md) · [Rebirth Business](../README.md)
+23 Aralık 2026 · [Ortak hizmetler](hizmetler.md) · [Rebirth Business](../README.md)
 
 “Bu hesap neden hâlâ açık?” diye sorduğunuzda Rebirth AI Asistan erişebildiğiniz faturayı, tahsilatı ve iadeyi birlikte inceler. Örneğin 120.000 TL’lik faturadan 80.000 TL ödeme ve 10.000 TL iade düşüldüğünde 30.000 TL kalır. Yanıttaki her tutardan ilgili kayda dönebilirsiniz.
 
@@ -102,7 +102,7 @@ Aynı kurallar arama önizlemelerinde, Home kartlarında, bildirim özetlerinde,
 
 [Arama ve Referans](arama-ve-referans.md) erişebildiğiniz kayıtları bulur. Ajan yalnızca görev için izin verilen kaynakları kullanır. Eksik veriyi veya doğrulanamayan sonucu açıkça belirtir. Bir model seçmek, şirket verisini dışarı aktarma izni vermez.
 
-Kuruluşlar kullanıma açık modelleri, sağlayıcıları ve bütçeleri yönetir. Kullanım hakkı ve maliyet seçilen hizmete bağlıdır. Ortak hizmetin uygulamalardan erişilebilir olması sınırsız model kullanımı sağlamaz.
+Kuruluşlar kullanıma açık modelleri, sağlayıcıları ve bütçeleri [Yönetim Merkezi’nde](../urunler/yonetim.md) yönetir. Kullanım hakkı ve maliyet seçilen hizmete bağlıdır. Ortak hizmetin uygulamalardan erişilebilir olması sınırsız model kullanımı sağlamaz.
 
 [AI Contacts](../urunler/ai-contacts.md) içinde belirli bir kişiyi yapay zekâ kullanımından çıkarabilir veya dış asistanlara kapatabilirsiniz. [Kişi ve Kuruluş Hizmeti](kisi-ve-kurulus.md) üzerinden bir muhatabı bulabilmek bu sınırı değiştirmez. Aynı kişiyle birkaç ilişkiniz varsa asistan belirsiz bir istekte hangi ilişkiyi kastettiğinizi sorar. Yalnızca erişebildiğiniz seçenekleri sunar. Kişisel hitabınız, kurumsal yazışma üslubunuz ve projeye özel notlarınız ayrı kalır.
 

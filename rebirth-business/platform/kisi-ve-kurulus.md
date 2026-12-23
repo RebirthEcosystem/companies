@@ -64,7 +64,7 @@ Her müşterinin veri alanı ayrıdır. Şirket kayıtları kendi sınırlarınd
 
 ## Kişi kendi verisini isterse
 
-Bir kişi verisinin dökümünü, düzeltilmesini veya silinmesini istediğinde talep kaydı Kişi ve Kuruluş Hizmeti’nde açılır. Tek talep, ilgili her şirkette ayrı görev olarak [İşlerim](islerim.md)’e düşer ve Otomasyon hizmetiyle yürür. Görevi yönetimde atanan **veri talebi yetkilisi** üstlenir. Kanıt [Denetim](denetim.md)’de, dosya tarafı ortak dosya hizmetinde, kişisel alan [Rebirth Hesabı](../urunler/hesap.md)’nda tutulur.
+Bir kişi verisinin dökümünü, düzeltilmesini veya silinmesini istediğinde talep kaydı Kişi ve Kuruluş Hizmeti’nde açılır. Tek talep, ilgili her şirkette ayrı görev olarak [İşlerim](islerim.md)’e düşer ve Otomasyon hizmetiyle yürür. Görevi yönetimde atanan **veri talebi yetkilisi** üstlenir. Yetkili, açık ve kapanan bütün talepleri [Kişi ve kuruluşlar](#liste) ekranındaki **Veri talepleri** görünümünde son tarihleriyle izler; bu görünümü başkası görmez. Kanıt [Denetim](denetim.md)’de, dosya tarafı ortak dosya hizmetinde, kişisel alan [Rebirth Hesabı](../urunler/hesap.md)’nda tutulur.
 
 Akış müşteriler arasında arama yapmaz. Kişi Rebirth Hesabı’ndan başvurursa yalnız bağlı üyelikleri, bir şirket üzerinden başvurursa yalnız o şirketi ve açıkça paylaşılmış alanları kapsar. Başvuruda kimlik doğrulanır.
 

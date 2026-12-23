@@ -1,6 +1,6 @@
 # Ortak takvim, raporlar, kişi listesi ve telefon · Taslak 1
 
-23 Aralık 2026 · Mustafa'nın onayladığı ortak kararlar. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.7'ye ve [ortak ekranlara](06-ortak-ekranlar.md) dayanır.
+23 Aralık 2026 · Mustafa'nın onayladığı ortak kararlar. Müşteriye dönük karşılığı `ai-calendar.md`, `raporlar-ve-analiz.md`, `deneyim.md` ve `kisi-ve-kurulus.md` sayfalarındadır. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.7'ye ve [ortak ekranlara](06-ortak-ekranlar.md) dayanır.
 
 **Kapsam:** [Rebirth AI Calendar](#takvim) · [Raporlar ve Analiz](#rapor) · [Kişi ve kuruluşlar](#kisi) · [Telefonda tek Rebirth uygulaması](#telefon).
 
@@ -84,7 +84,7 @@ Servis › Takvim · HR › İzin takvimi ve Vardiyalar · LMS › Oturumlar · 
 
 **Soru:** İşim nasıl gidiyor?
 
-Ortak hizmettir, ayrıca satılmaz ve **ERP lisansı gerektirmez** (M). ERP'deki kabul edilmiş rapor merkezinin kabuğu buraya çıkar, yenisi çizilmez.
+Ortak hizmettir, ayrıca satılmaz ve **ERP lisansı gerektirmez** (M). ERP'deki kabul edilmiş rapor ekranının kabuğu buraya çıkar, yenisi çizilmez.
 
 | Giriş | Ne açar |
 |---|---|
@@ -131,7 +131,7 @@ Kişi ve Kuruluş kartının listesidir (M). Hub'da kutucuğu yoktur (K6); CRM d
 | Yer | İçerik |
 |---|---|
 | Liste | Ad · tür (kişi, kuruluş) · bağlı kuruluş · ilişkiler (müşteri, tedarikçi, bayi, çalışan; yalnız görebildiğim) |
-| Görünüm | Kişiler · Kuruluşlar · Olası mükerrer |
+| Görünüm | Kişiler · Kuruluşlar · Olası mükerrer · **Veri talepleri** (yalnız veri talebi yetkilisinde) |
 | Yeni | Kişi · Kuruluş. **Cari açmaz** |
 | Kart | Ortak kart (K4): iletişim, izin ve ret, İlgili |
 
@@ -164,7 +164,7 @@ Kâğıt üzerinde yürütüldü.
 
 | Kullanıcı | Senaryo | Sonuç |
 |---|---|---|
-| İlk kez kullanan işletme sahibi | Yalnız CRM'i var, "bu ay ne kadar teklif verdim?" | CRM › Raporlar; ERP istenmez |
+| İlk kez kullanan işletme sahibi | Yalnız CRM'i var, "bu ay ne kadar teklif verdim?" | Hub › Raporlar ve Analiz (sade profilde ürün menüsünde Raporlar yoktur); ERP istenmez |
 | Deneyimli operasyon çalışanı | Servis takviminde randevu kaydırmak | Servis › Takvim'de taslak taşır, kesinleştirir; teknisyenin öteki işi çakışırsa nedensiz görünür |
 | Kurumsal yönetici | Ekibin haftasını görmek | Ekip katmanı yetkiyle; izin nedeni yazmaz |
 | Yapay zekâya iş devreden | "Yarın öğleden sonra ekiple toplantı ayarla" | Taslak davet; gönderim insanda |

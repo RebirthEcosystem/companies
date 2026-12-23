@@ -18,7 +18,7 @@ Mobilya A.Ş. yeni sandalyeyi kendi mağazasında sattığında sipariş kendi T
 
 ## Vitrinimden satışa nasıl geçerim?
 
-[CMS](cms.md#vitrin) ile kurduğunuz siteye E-Ticaret eklediğinizde sayfalarınız, eski bağlantılarınız ve [satış noktası kaydınız](../platform/satis-ve-yayin-noktalari.md) korunur. ERP’de ürünü siteye atar, eksiklerini tamamlar, yayını doğrular ve satışa açarsınız. Böylece bir koleksiyonun satışına başlarken diğerinde teklif toplamaya devam edebilirsiniz.
+[CMS](cms.md#vitrin) ile kurduğunuz siteye E-Ticaret eklediğinizde sayfalarınız, eski bağlantılarınız ve [satış noktası kaydınız](../platform/satis-ve-yayin-noktalari.md) korunur. Ürün kartında ürünü siteye atar, eksiklerini tamamlar, yayını doğrular ve satışa açarsınız. Böylece bir koleksiyonun satışına başlarken diğerinde teklif toplamaya devam edebilirsiniz.
 
 Doğrudan E-Ticaret ile de başlayabilirsiniz. **CMS veya Orbit gerekmez.** Mağazanız için sayfa yönetimi, tema ve kendi tasarım paketinizi kullanma imkânı dahildir. Sepeti ve ödeme sayfalarını da tasarlayabilirsiniz. Zorunlu bilgiler ve ödeme güvenliği adımları tasarımla kaldırılamaz. CMS bağladığınızda sayfaların, temanın ve metinlerin tek yeri CMS olur.
 
@@ -38,7 +38,7 @@ Siteye ayrılan miktar [Ticari Çekirdek’teki](erp.md#stok) stok tahsisinden g
 
 Düğüm şirketin belirlediği süreden uzun sessiz kalırsa kota sıfırlanır ve yeni ödeme başlamaz. O anda ödeme adımındaki müşteri ödemesini tamamlarsa sipariş korunur ve incelemeye düşer.
 
-Renk, beden, kumaş ve ölçü seçenekleri ERP’deki ürün kartından gelir. Siparişten rezervasyona, irsaliyeden kargo kolisine kadar aynı varyant kimliği izlenir. E-Ticaret ayrı stok tutmaz veya stok düşmez.
+Renk, beden, kumaş ve ölçü seçenekleri ürün kartından gelir. Siparişten rezervasyona, irsaliyeden kargo kolisine kadar aynı varyant kimliği izlenir. E-Ticaret ayrı stok tutmaz veya stok düşmez.
 
 <a id="fiyat"></a>
 
@@ -46,7 +46,7 @@ Renk, beden, kumaş ve ölçü seçenekleri ERP’deki ürün kartından gelir. 
 
 <img src="gorseller/eticaret-indirim.svg" width="800" alt="Sitenin ilgili dönemdeki en düşük fiyatı 9.200 TL. Kampanyada 8.900 TL’nin yanında bu fiyatın üzeri çiziliyor. Fiziksel mağazanın 10.000 TL’lik fiyatı hesaba katılmıyor.">
 
-Üstü çizili tutarı elle girmezsiniz. ERP, ülke paketinin belirlediği dönem içinde **bu sitede** uygulanan en düşük fiyatı sitenin fiyat geçmişinden bulur. Ani fiyat artışlarında sizi uyarır. Kampanya fiyatını ERP hesaplar. [Pazarlama ve Sadakat](pazarlama-sadakat.md#puan) kupon dağıtımını ve puan bakiyesini yönetir. Müşteri kuponunu veya puanını ödeme adımında kullanır.
+Üstü çizili tutarı elle girmezsiniz. Ticari Çekirdek, ülke paketinin belirlediği dönem içinde **bu sitede** uygulanan en düşük fiyatı sitenin fiyat geçmişinden bulur. Ani fiyat artışlarında sizi uyarır. Kampanya fiyatını da Ticari Çekirdek hesaplar. [Pazarlama ve Sadakat](pazarlama-sadakat.md#puan) kupon dağıtımını ve puan bakiyesini yönetir. Müşteri kuponunu veya puanını ödeme adımında kullanır.
 
 ### Sepetteki fiyat değişirse
 
@@ -76,7 +76,7 @@ Uygulanan ülke kuralının kaynağını ve geçerlilik tarihini görürsünüz.
 - **Ödeme alındığında** tek satış siparişi Ticari Çekirdek’te oluşur. E-Ticaret, ödeme sonucu ve müşteri onayını bu kayda bağlar. Sipariş teyidi sitede ve ülke paketine göre en az bir iletişim kanalında, reklamsız olarak verilir.
 - **Ödeme kesinleşene kadar son sandalye mağazada satılmışsa** sipariş korunur. Yetkili kişi şirket politikasına göre yeni tedarikten ayırma veya iptal ve geri ödeme seçeneklerini değerlendirir. Müşteriye otomatik iptal bildirimi gitmez.
 
-İşletme kendi sanal POS’unu veya ödeme kuruluşu hesabını bağlar. [B2B](b2b.md#ekstre) ile aynı ödeme bağlantısını kullanabilir. Fiziksel kasanın kart cihazı ayrı bağlanır. **Rebirth müşteri parasını tutmaz ve ödemeye aracılık etmez.** POS hesabı, kart aileleri, taksit oranları, tahsilat, komisyon ve mutabakat ERP Finans’ta yönetilir.
+İşletme kendi sanal POS’unu veya ödeme kuruluşu hesabını bağlar. [B2B](b2b.md#ekstre) ile aynı ödeme bağlantısını kullanabilir. Fiziksel kasanın kart cihazı ayrı bağlanır. **Rebirth müşteri parasını tutmaz ve ödemeye aracılık etmez.** POS hesabı, kart aileleri, taksit oranları, tahsilat, komisyon ve mutabakat ERP’de ya da harici ERP’de yönetilir.
 
 ### Müşteri telefonla sipariş vermek istiyor
 
@@ -90,13 +90,13 @@ S-240 siparişinde müşteri dört sandalye için 38.000 TL ödedi. İlk kolide 
 
 <img src="gorseller/eticaret-iade.svg" width="800" alt="Müşteride iki sandalye kaldı. Teslim edilip dönen sandalye için 9.500 TL iade, henüz gönderilmeyen için 9.500 TL iptal kaydı var. Toplam 19.000 TL tek seferde geri ödeniyor.">
 
-Müşteri cayma bildirimini sipariş sayfasından iletir. ERP’de iade ve iptal ayrı satırlarda izlenir. Bu örnekte iade kargo bedeli düşülmeden **19.000 TL tek geri ödeme** olarak ERP Finans’a iletilir.
+Müşteri cayma bildirimini sipariş sayfasından iletir. İade ve iptal siparişte ayrı satırlarda izlenir. Bu örnekte iade kargo bedeli düşülmeden **19.000 TL tek geri ödeme** olarak finansa iletilir, kesinleşene kadar finansın bekleyen işlerinde görünür.
 
 <img src="gorseller/eticaret-sayac.svg" width="800" alt="Örnekte son kolinin müşteriye teslimi cayma süresini, iade ürününün belirlenen taşıyıcıya verilmesi geri ödeme süresini başlatıyor. Son günden önce görev açılıyor.">
 
 Bu siparişte uygulanan ülke kuralına göre son kolinin teslimi cayma süresini başlatır. Müşterinin sandalyeyi satıcının belirlediği taşıyıcıya verdiği gün geri ödeme süresi başlar. Sayacı açan [Lojistik kaydına](lojistik.md#teslimat) ulaşabilirsiniz. Son günden önce [İşlerim](../platform/islerim.md) görevi gelir. Geri ödeme sonucu belirsizse talimat otomatik tekrarlanmaz.
 
-**Mağazadan teslimi** seçen müşterinin siparişini mağaza deposu hazırlar. Çalışan [POS’ta](pos.md#teslim) sipariş numarasını açarak teslimi kaydeder. İnternetten alınan ürün [mağazaya iade edilirse](pos.md#iade) özgün satış satırı açılır. ERP iade edilebilir miktarı doğrular. Ürün mağaza deposuna kabul edilir ve geri ödeme özgün yönteme yapılır.
+**Mağazadan teslimi** seçen müşterinin siparişini mağaza deposu hazırlar. Çalışan [POS’ta](pos.md#teslim) sipariş numarasını açarak teslimi kaydeder. İnternetten alınan ürün [mağazaya iade edilirse](pos.md#iade) özgün satış satırı açılır. Ticari Çekirdek iade edilebilir miktarı doğrular. Ürün mağaza deposuna kabul edilir ve geri ödeme özgün yönteme yapılır.
 
 <a id="izin"></a>
 
@@ -134,7 +134,7 @@ Her site tek şirkete bağlıdır. Mobilya A.Ş.’nin sitesinde Tasarım A.Ş.�
 
 ## Eğitim satın alan müşteri derse nasıl ulaşır?
 
-ERP’de hizmet ürünü olarak tanımladığınız eğitimi dijital teslimle satabilirsiniz. Sipariş kesinleşince [LMS](lms.md#akademi) kursa erişimi açar. Mağaza hesabı akademi erişiminden ayrıdır. İade durumunda erişim şirket politikasına göre kapanabilir. Tamamlama kaydı ve belge korunur.
+Hizmet ürünü olarak tanımladığınız eğitimi dijital teslimle satabilirsiniz. Sipariş kesinleşince [LMS](lms.md#akademi) kursa erişimi açar. Mağaza hesabı akademi erişiminden ayrıdır. İade durumunda erişim şirket politikasına göre kapanabilir. Tamamlama kaydı ve belge korunur.
 
 <a id="yayin"></a>
 
@@ -144,7 +144,7 @@ ERP’de hizmet ürünü olarak tanımladığınız eğitimi dijital teslimle sa
 
 Bağlı profilde işletmenin açık onayıyla vitrin, sepet ve ödeme dönüşü Rebirth’ün yayın ortamında çalışır. Düğümden çıkan pakete maliyet, kârlılık ve iç notlar girmez. Düğüme dışarıdan bağlantı açılmaz.
 
-Müşteri ödeme kuruluşunun güvenli sayfasına geçer. **Kart bilgisi Rebirth’e uğramaz.** [Entegrasyon Merkezi](entegrasyon.md#sanal-pos) bağlantıyı yönetir, [Gizli Anahtarlar](../platform/gizli-anahtarlar.md) erişim bilgilerini korur. Ödeme sonucu yayın ortamında kuyruğa alınır. Düğüm siparişi çeker, Ticari Çekirdek rezervasyonu bağlar ve Finans tahsilatı ödeme referansıyla eşleştirir. Sipariş düğüme ulaştığında siparişe ait kişisel veriler yayın ortamından silinir. Kargo, iade ve geri ödeme durumları müşterinin sipariş sayfasına aynı yoldan yansır.
+Müşteri ödeme kuruluşunun güvenli sayfasına geçer. **Kart bilgisi Rebirth’e uğramaz.** Ödeme hesabınızı [Bağlantılarım’da](baglantilarim.md) bağlarsınız, [Entegrasyon Merkezi](entegrasyon.md#sanal-pos) aktarımı izler, [Gizli Anahtarlar](../platform/gizli-anahtarlar.md) erişim bilgilerini korur. Ödeme sonucu yayın ortamında kuyruğa alınır. Düğüm siparişi çeker, Ticari Çekirdek rezervasyonu bağlar ve Finans tahsilatı ödeme referansıyla eşleştirir. Sipariş düğüme ulaştığında siparişe ait kişisel veriler yayın ortamından silinir. Kargo, iade ve geri ödeme durumları müşterinin sipariş sayfasına aynı yoldan yansır.
 
 | Profil | Müşteri ne görür? | Sipariş ve ödeme |
 |---|---|---|

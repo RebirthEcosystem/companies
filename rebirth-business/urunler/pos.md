@@ -24,7 +24,7 @@ M2’nin ceviz ve yeşil modelleri yan yana duruyor. Ceviz modelinin barkodunu o
 
 <img src="gorseller/pos-barkod.svg" width="800" alt="Tek ürün barkodu bir adet M2 ceviz, ambalaj barkodu dört adet içeren bir koli getiriyor. İki farklı okuma örneği.">
 
-Barkod alanı bir sonraki ürün için hazır kalır. Ürünü dokunarak da seçebilir, müşteri başka bir modele bakmaya döndüğünde sepeti bekletip sıradaki satışa geçebilirsiniz. Ürün, varyant, barkod ve fiyat bilgileri ERP’den gelir.
+Barkod alanı bir sonraki ürün için hazır kalır. Ürünü dokunarak da seçebilir, müşteri başka bir modele bakmaya döndüğünde sepeti bekletip sıradaki satışa geçebilirsiniz. Ürün, varyant, barkod ve fiyat bilgileri Ticari Çekirdek’ten gelir.
 
 ### Dört sandalye şimdi, masa sonra
 
@@ -32,7 +32,7 @@ Barkod alanı bir sonraki ürün için hazır kalır. Ürünü dokunarak da seç
 
 <img src="gorseller/pos-teslim.svg" width="800" alt="Aynı sepette dört M2 sandalye müşteriye veriliyor. T4 masa S-184 satış siparişine dönüştü. 2.000 TL kapora bu siparişe bağlı. 24 Aralık tahmini teslim tarihi.">
 
-24 Aralık’ın yanındaki **Tahmin** etiketi müşteriye henüz söz vermediğinizi gösterir. Teslim sözünü ve sevkiyatı ERP’de, paketleri ve teslim kanıtını [Lojistik’te](lojistik.md) izlersiniz.
+24 Aralık’ın yanındaki **Tahmin** etiketi müşteriye henüz söz vermediğinizi gösterir. Teslim sözünü ve sevkiyatı siparişte, paketleri ve teslim kanıtını [Lojistik’te](lojistik.md) izlersiniz.
 
 ### Müdür %8 indirimi neye verdi?
 
@@ -42,7 +42,7 @@ Zeynep’in indirim sınırı %5. Müşteri dört sandalye için %8 istiyor. Mü
 
 Onay yalnızca gösterilen dört sandalye ve o oran için geçerlidir. Masaya uygulanmaz. Müşteri bir sandalye daha isterse değişen satır yeniden onaya gider. Kasiyer kendi indirimini onaylayamaz.
 
-İndirim ve kampanya fiyatını [ERP fiyat kuralları](erp.md#fiyat) hesaplar. Kuponu, kademeyi, kazanılan puanı ve harcanabilir bakiyeyi [Pazarlama ve Sadakat](pazarlama-sadakat.md#puan) yönetir. Kasiyer bu bilgileri satış ekranında görür. Müşteri üye değilse adı ve telefonuyla kasada üye olabilir. Pazarlama izni ayrı sorulur, kutu boş gelir.
+İndirim ve kampanya fiyatını [Ticari Çekirdek’in fiyat kuralları](erp.md#fiyat) hesaplar. Kuponu, kademeyi, kazanılan puanı ve harcanabilir bakiyeyi [Pazarlama ve Sadakat](pazarlama-sadakat.md#puan) yönetir. Kasiyer bu bilgileri satış ekranında görür. Müşteri üye değilse adı ve telefonuyla kasada üye olabilir. Pazarlama izni ayrı sorulur, kutu boş gelir.
 
 **Sepetin tamamına indirim** istendiğinde aynı onay kuralı işler. İndirim uygun ürünlere tutarlarıyla orantılı dağılır, böylece sonraki iade doğru fiyattan yapılır.
 
@@ -50,7 +50,7 @@ Onay yalnızca gösterilen dört sandalye ve o oran için geçerlidir. Masaya uy
 
 Başka bir satışta müşteri kum rengi M2’nin etiketini gösteriyor. Etikette 9.400 TL, ekranda liste fiyatı 10.000 TL yazıyor. Kasiyer düşük etiket fiyatını bu satışa uygulayabilir. Aradaki 600 TL merkezin fiyat farkı raporuna girer.
 
-<img src="gorseller/pos-etiket.svg" width="800" alt="Satış 196’da kum rengi sandalyenin raf etiketi ve ERP fiyatı yan yana. Kasiyer etiket fiyatını uygulayabilir.">
+<img src="gorseller/pos-etiket.svg" width="800" alt="Satış 196’da kum rengi sandalyenin raf etiketi ve geçerli fiyatı yan yana. Kasiyer etiket fiyatını uygulayabilir.">
 
 Mağaza müdürü yeni fiyatlar yürürlüğe girmeden önce [Çıktı Merkezi’nde](cikti.md) yeniden basılması gereken raf etiketlerini açabilir. Böylece hangi mağazada hangi etiketin değişeceğini takip eder.
 
@@ -66,7 +66,7 @@ Dört sandalyenin liste tutarı 40.000 TL, indirimli tutarı 36.800 TL. Masanın
 
 Sonuç alınamazsa kayıt müdürün ve Finans’ın [İşlerim](../platform/islerim.md) listesine düşer. Şirket politikasına göre müdür kanıtı inceleyerek karar verir veya müşteri başka yöntemle ödeme yapar. İlk işlemin belirsizliği korunur ve ertesi gün banka mutabakatında çözülür.
 
-Müşteri ödemeyi nakit, kart, puan ve mağaza kredisi arasında bölebilir. Mağaza kredisi ERP Finans’taki müşteri bakiyesidir. Ürün grubuna uygun taksit seçenekleri ülke paketinden gelir.
+Müşteri ödemeyi nakit, kart, puan ve mağaza kredisi arasında bölebilir. Mağaza kredisi cari hesapta izlenen müşteri bakiyesidir. Ürün grubuna uygun taksit seçenekleri ülke paketinden gelir.
 
 ### Kart onayı geldi. Satış tamamlandı mı?
 
@@ -90,7 +90,7 @@ Müşteri [E-Ticaret’te](e-ticaret.md#iade) mağazadan teslimi seçti. Mağaza
 
 ## Öğleden sonra · İnternetten alınan sandalye mağazaya geldi
 
-Müşteri web sitesinden aldığı dört yeşil sandalyenin birini iade ediyor. Zeynep [E-Ticaret](e-ticaret.md) siparişinin ikinci satırını açıyor. ERP’nin satır defterinde daha önce kaç adet iade edildiğini ve bugün kaç adet kabul edilebileceğini görüyor.
+Müşteri web sitesinden aldığı dört yeşil sandalyenin birini iade ediyor. Zeynep [E-Ticaret](e-ticaret.md) siparişinin ikinci satırını açıyor. Siparişin satırında daha önce kaç adet iade edildiğini ve bugün kaç adet kabul edilebileceğini görüyor.
 
 <img src="gorseller/pos-iade.svg" width="800" alt="S-763 siparişinden bir yeşil sandalye iade edildi. 9.500 TL özgün karta döndü, bir sandalye Antalya mağazası deposuna girdi. Üç adet daha iade edilebilir.">
 
@@ -132,7 +132,7 @@ Başka bir gün mağazaya gelen kargo için kasadan 300 TL verildi, öğleden so
 
 Sabah kum rengi sandalyede uygulanan etiket farkı da 600 TL’ydi. Aynı tutar, aynı neden anlamına gelmez. Etiket indirimi zaten satış fiyatına yansımıştır. Nakit farkının kaynağını ayrıca araştırırsınız.
 
-**Nedeni incele** ile vardiya kayıtlarına, mali cihaz raporuna, banka cihazı gün sonuna ve iade belgelerine dönersiniz. Belirsiz ödemeleri, çevrimdışı satışları, iptal edilmiş fişleri ve fişsiz iadeleri tek tek kontrol edebilirsiniz. Farkı açıklamasıyla kaydedersiniz. Vardiyayı kapatmak farkı gider yazmaz. Farkı kapatma kararını ERP Finans verir.
+**Nedeni incele** ile vardiya kayıtlarına, mali cihaz raporuna, banka cihazı gün sonuna ve iade belgelerine dönersiniz. Belirsiz ödemeleri, çevrimdışı satışları, iptal edilmiş fişleri ve fişsiz iadeleri tek tek kontrol edebilirsiniz. Farkı açıklamasıyla kaydedersiniz. Vardiyayı kapatmak farkı gider yazmaz. Farkı ERP’de ya da harici ERP’nizde finans yetkilisi kapatır.
 
 Ertesi gün bankaya yatan net tutarı Finans’taki kart tahsilatlarıyla eşleştirirsiniz. POS’taki **kasa** mağazanın satış terminalidir. Finans’taki **nakit kasası** para hareketlerini tutar. Finans ekranındaki **POS tahsilatları** ise bankanın kart cihazından geçen ödemelerdir.
 
@@ -150,7 +150,7 @@ Antalya mağazasını [Satış ve Yayın Noktaları’nda](../platform/satis-ve-
 
 Dağıtım merkezindeki 100 sandalyenin 80’i Mobilya A.Ş.’ye, 20’si Tasarım A.Ş.’ye aitse Mobilya A.Ş. terminalinde en fazla 80 adet kullanılabilir görünür. Satış belgesi, stok ve rezervasyon [satışın ait olduğu şirketle](../platform/sirket-yapisi-ve-calisma-baglami.md) sınırlıdır.
 
-İnşaat A.Ş. kendi adına alım yaptığında kasiyer onu ortak kuruluş kayıtlarından alıcı olarak seçer. Satıcı hâlâ Mobilya A.Ş.’dir. Veresiye istenirse cari hesabı ve riski ERP değerlendirir.
+İnşaat A.Ş. kendi adına alım yaptığında kasiyer onu ortak kuruluş kayıtlarından alıcı olarak seçer. Satıcı hâlâ Mobilya A.Ş.’dir. Veresiye istenirse cari hesabı ve riski Ticari Çekirdek değerlendirir.
 
 <a id="baglanti"></a>
 

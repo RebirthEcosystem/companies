@@ -64,7 +64,7 @@
 <circle cx="414" cy="251" r="15" fill="#90c5ff" stroke="#191b21" stroke-width="3"/>
 <text x="414" y="256" font-size="14" font-weight="700" fill="#191b21" text-anchor="middle">2</text>
 <text x="450" y="256" font-size="19" font-weight="700" fill="#90c5ff" text-anchor="start">Banka hareketi doğrulandı</text>
-<text x="450" y="287" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">ERP Finans tahsilatı F-201’e dağıttı.</text>
+<text x="450" y="287" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Finans tahsilatı F-201’e dağıttı.</text>
 <circle cx="414" cy="354" r="15" fill="#7fe3c3" stroke="#191b21" stroke-width="3"/>
 <text x="414" y="359" font-size="14" font-weight="700" fill="#191b21" text-anchor="middle">3</text>
 <text x="450" y="359" font-size="19" font-weight="700" fill="#7fe3c3" text-anchor="start">Fatura kapandı</text>

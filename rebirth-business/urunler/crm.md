@@ -28,7 +28,7 @@ Adayları ekip, bölge ve şirket kurallarına göre dağıtırsınız. Akdeniz 
 
 Fırsattan **Teklif hazırla** komutunu seçersiniz. Ticari ilişki başladığında cari hesap gerekiyorsa Rebirth aday kuruluş üzerinden hesap açmayı önerir. Fiyatı ve riski Ticari Çekirdek hesaplar, ERP edisyonu gerekmez. Yetkiniz kapsamındaki sonucu ve bağlı teklifi CRM’de görürsünüz.
 
-Rebirth CRM’in kendi fırsat panosu, hesap planı ve tahmin defteri vardır. Hangi paketle edinirseniz edinin, teklif hazırlama işlemi [Ticari Çekirdek’te](erp.md#belge-akisi) yapılır. Bu hak fatura düzenleme yetkisi vermez. ERP’de cari karttan da fırsatlara ve görüşmelere dönebilirsiniz.
+Rebirth CRM’in kendi fırsat panosu, hesap planı ve tahmin defteri vardır. Hangi paketle edinirseniz edinin, teklif hazırlama işlemi [Ticari Çekirdek’te](erp.md#belge-akisi) yapılır. Bu hak fatura düzenleme yetkisi vermez. Cari karttan da fırsatlara ve görüşmelere dönebilirsiniz.
 
 <img src="gorseller/crm-kanit.svg" width="800" alt="FR-204’te ilk temasın e-postası ve görüşme notu var. T-880’in teslim kaydı eksik olduğu için Teklif verildi aşaması gerekçesiyle kanıtsız görünüyor.">
 
@@ -80,7 +80,7 @@ Yeni karar vereni belirlerken önceki görüşmelerin kimle yapıldığını kay
 
 Sistem ağırlıklı tutarı hesaplarken fırsatın tutarını ve kazanma olasılığını kullanır. Örneğin 2.250.000 TL’lik fırsatın %60 olasılıkla aralık hesabındaki payı 1.350.000 TL’dir. Olasılığı yapay zekâ önerdiyse **Tahmin** etiketi ve dayandığı örnek sayısı görünür. Temsilci taahhüdünü ayrıca verir.
 
-Her gönderim ayrı sürüm olarak saklanır. Dönem kapandığında o günkü görünüm sabit kalır. Ekip ve temsilci hedeflerini CRM’de belirlersiniz. Gerçekleşen satış [ERP’den](erp.md#analiz) gelir. Prim hesabı CRM’in kapsamı dışındadır.
+Her gönderim ayrı sürüm olarak saklanır. Dönem kapandığında o günkü görünüm sabit kalır. Ekip ve temsilci hedeflerini CRM’de belirlersiniz. Gerçekleşen satış sipariş ve fatura kayıtlarından gelir. Prim hesabı CRM’in kapsamı dışındadır.
 
 <a id="bayi"></a>
 
@@ -96,11 +96,11 @@ Tescili kanal yöneticisi onaylar. Koruma süresini şirket politikası belirler
 
 ## “Kazandık” dediğimiz işin sonu ne oldu?
 
-Ocak ayında Deniz Otelcilik siparişi telefonla bildiriyor. Temsilci kazanımı elle işaretlediğinde fırsat **Belge bekleniyor** olarak görünür. ERP’de bağlı sipariş kesinleştiği anda durum **Kazanıldı** olur.
+Ocak ayında Deniz Otelcilik siparişi telefonla bildiriyor. Temsilci kazanımı elle işaretlediğinde fırsat **Belge bekleniyor** olarak görünür. Bağlı sipariş Ticari Çekirdek’te kesinleştiği anda durum **Kazanıldı** olur.
 
 <img src="gorseller/crm-sonuc.svg" width="800" alt="FR-204, S-508 kesinleşince kazanıldı. 300 sandalye teslim edildi, 12’si iade edildi, tahsilat kısmi. Maliyet yetkisi olmayan kullanıcı brüt kârı göremiyor.">
 
-Siparişin ardından 300 sandalyenin teslim edildiğini, 12’sinin geri geldiğini ve tahsilatın henüz tamamlanmadığını ERP kayıtlarından görürsünüz. Maliyet görme yetkiniz varsa brüt kârı da inceleyebilirsiniz. Sipariş iptal edilirse fırsatın nasıl devam edeceğini şirket politikası belirler. Geçmişi korunur.
+Siparişin ardından 300 sandalyenin teslim edildiğini, 12’sinin geri geldiğini ve tahsilatın henüz tamamlanmadığını bağlı kayıtlardan görürsünüz. Fatura ve tahsilat bilgisi ERP’den ya da harici ERP’nizden gelir. Maliyet görme yetkiniz varsa brüt kârı da inceleyebilirsiniz. Sipariş iptal edilirse fırsatın nasıl devam edeceğini şirket politikası belirler. Geçmişi korunur.
 
 ### Liman Ofis’i neden kaybettik?
 
@@ -108,7 +108,7 @@ Aralıkta kaybedilen 12 fırsatın yedisi teklif aşamasında kapanmış. Bunlar
 
 <img src="gorseller/crm-kayip.svg" width="800" alt="Aşama ve kayıp nedeni tablosunda teklif aşamasındaki dört teslim süresi kaybından Liman Ofis kaydına geçiş.">
 
-ERP’de teklifin reddedilme nedeni fırsatın kapanışında öneri olarak gelir. Müşteri bir teklifi reddedip başka koşullarla görüşmeyi sürdürebilir. Satışın neden kaybedildiğini, rakibi ve kaybedilen aşamayı temsilci fırsatta kaydeder. Sonuç nedeni CRM’de tek kayıttır. Ajan fırsatı **Kaybedildi** olarak kapatamaz. Yalnız önerebilir.
+Teklifin reddedilme nedeni fırsatın kapanışında öneri olarak gelir. Müşteri bir teklifi reddedip başka koşullarla görüşmeyi sürdürebilir. Satışın neden kaybedildiğini, rakibi ve kaybedilen aşamayı temsilci fırsatta kaydeder. Sonuç nedeni CRM’de tek kayıttır. Ajan fırsatı **Kaybedildi** olarak kapatamaz. Yalnız önerebilir.
 
 **Vazgeçen müşteri kayıp sayılır mı?** Müşterinin ihtiyacı ortadan kalktıysa fırsatı **İptal edildi** olarak kapatırsınız. Bütün fırsatların sonucu ile rekabete giren fırsatlarda kazanma oranı ayrı gösterilir; iptaller başarıyı olduğundan yüksek ya da düşük göstermez. Karar yalnız ileri tarihe kaldıysa fırsatı **ertelersiniz**: açık kalır, dönem tahmininden çıkar ve seçtiğiniz tarihte yeniden önünüze gelir.
 
@@ -149,6 +149,6 @@ Yöneticinin açıkça verdiği yetkiyle iki şirketin aynı müşteriye açtı�
 
 **Nasıl edinilir?** Ayrı ürün hakkıyla edinilir ve gereken [Ticari Çekirdek](../platform/lisans-sistemi.md#edinim) yetenekleriyle gelir. Tam ERP değildir: fatura, muhasebe ve e-belge için ERP edisyonu ya da harici ERP bağlantısı gerekir.
 
-**Hak sona ererse.** CRM hakkı sona erdiğinde yeni fırsat açılmaz. Fırsatlar ve görüşmeler okunabilir ve dışa aktarılabilir; ERP’deki teklif ve siparişler etkilenmez. Genel kural [Lisans Denetimi](../platform/lisans-denetimi.md)’ndedir.
+**Hak sona ererse.** CRM hakkı sona erdiğinde yeni fırsat açılmaz. Fırsatlar ve görüşmeler okunabilir ve dışa aktarılabilir; Ticari Çekirdek’teki teklif ve siparişler etkilenmez. Genel kural [Lisans Denetimi](../platform/lisans-denetimi.md)’ndedir.
 
 [Ürün haritası](../README.md) · [Rebirth ERP](erp.md) · [Rebirth AI Mail](ai-mail.md) · [Rebirth Pazarlama ve Sadakat](pazarlama-sadakat.md)

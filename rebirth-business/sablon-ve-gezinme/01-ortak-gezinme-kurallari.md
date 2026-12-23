@@ -1,6 +1,6 @@
 # Ortak gezinme kuralları · Sürüm 1.7
 
-21 Aralık 2026 · Proje belgesi. Bu klasör dışında hiçbir depoya aktarılmaz; kalıcı yeri sonra belirlenir (Mustafa, 21 Aralık). Bütün ürünlerin menüleri bu kurallarla yazılır.
+23 Aralık 2026 · Proje belgesi. Bu klasör dışında hiçbir depoya aktarılmaz; kalıcı yeri sonra belirlenir (Mustafa, 21 Aralık). Bütün ürünlerin menüleri bu kurallarla yazılır.
 
 **Sürüm 1.7 (23 Aralık, 33 ekranın dış incelemesi; Mustafa onayladı):** yeni kurallar **G5** (menüye eklemeden önce), **Y2** (dokuz ekran durumu), **A8** (kurallar ve hatırlatmalar), **P17** (liste araçları), **P18** (Yeni), **P19** (favoriler), **P20** (geri dönüş), **P21** (tek telefon uygulaması); K6, P9 ve İ4 genişledi. Yeni yerler **(1.7)** ile işaretlidir. Ortak takvim, raporlar, kişi listesi ve telefon [15](15-ortak-takvim-rapor-telefon.md)'te, satırların görünme koşulları [16](16-gorunme-kosullari.md)'dadır.
 
@@ -250,6 +250,8 @@ Kaydetmeden önce şunlar gösterilir: etkilenen kayıtlar, mevcut ve yeni değe
 **İ3 · Teyit ile bağımsız onay ayrıdır.** Bir işlemi kendi yetkisiyle sonuçlandıran kullanıcı **teyit eder**; politikanın başka bir yetkiliye bıraktığı kararda yetkili **bağımsız onay verir** (Companies `platform/karar-ve-onay.md#teyit`). Menü, kuyruk ve düğme adları bu ayrımı korur: "Onay bekleyen" yalnız bağımsız onay içindir.
 
 **İ4 · Ajanın ve otomatik kuralın sınırı (1.6).** Ajan kendi yetkisini oluşturamaz, zorunlu insan onayını veremez ve onay sınırını aşamaz. Önceden yetkilendirilmiş kural, **yürütme anında** yetki ve koşullar doğrulanarak kendiliğinden çalışabilir (ERP akşam faturalaması; alıcısı, içeriği ve zamanı kesin kuralla belli hatırlatma, K `otomasyon.md`). Ajan dış iletiyi yazıyorsa ya da alıcıyı yorumlayarak seçiyorsa insan onayı gerekir. **(1.7)** Kişinin ya da kaydın bir ajana iş vermesi ajanın yetkisini genişletmez.
+
+**K8a · Bir yetenek bir kez yazılır (Mustafa, 23 Aralık).** Ürün kendi işine uygun ekranı sunar; yeteneğin ve kaydın ikinci kopyasını kurmaz. Destek Masası, Servis ve C2C faturayı ERP'nin faturalama yeteneğiyle keser. İşi dış dünyayla olan özellik kapalı ağda sunulmaz, dolambaçlı yol üretilmez.
 
 **K8 · ERP, ortak ticari kaydın yönetim yüzlerinden biridir; o kayda ulaşmanın zorunlu kapısı değildir (1.2).** Ürünler kendi haklarıyla edinilebilir; kurumda ya da kullanıcıda ERP olmayabilir. Belgelerde "ERP'de aç" yazan her yol şu sırayla çalışır:
 

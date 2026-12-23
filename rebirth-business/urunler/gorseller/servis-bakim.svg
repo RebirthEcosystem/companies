@@ -2,7 +2,7 @@
 <rect x="0" y="0" width="880" height="439" fill="#191b21" rx="19" stroke="none"/>
 <rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
 <text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">KUZEY GÜÇ    /    JENERATÖR</text>
-<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">ERP   ·   Yıllık bakım sözleşmesi</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Yıllık bakım sözleşmesi</text>
 <text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Hangi iş için ek fatura gerekir?</text>
 <rect x="24" y="115" width="262" height="287" fill="#253449" rx="10" stroke="none"/>
 <text x="155" y="162" font-size="19" font-weight="700" fill="#90c5ff" text-anchor="middle">Ziyaret hakkı</text>

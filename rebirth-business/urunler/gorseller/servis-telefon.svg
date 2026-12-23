@@ -43,7 +43,7 @@
 <rect x="352" y="306" width="490" height="9" fill="#323641" rx="4" stroke="none"/>
 <rect x="352" y="306" width="226" height="9" fill="#90c5ff" rx="4" stroke="none"/>
 <text x="352" y="371" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Parça sarfı</text>
-<text x="843" y="371" font-size="16" font-weight="700" fill="#ffd183" text-anchor="end">ERP teyidi bekliyor</text>
+<text x="843" y="371" font-size="16" font-weight="700" fill="#ffd183" text-anchor="end">Stok teyidi bekliyor</text>
 <rect x="352" y="388" width="490" height="9" fill="#323641" rx="4" stroke="none"/>
 <text x="352" y="457" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Her kayıt kendi sonucuyla izlenir.</text>
 </svg>

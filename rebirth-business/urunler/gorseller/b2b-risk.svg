@@ -10,7 +10,7 @@
 <text x="90" y="197" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="middle">Alındı</text>
 <text x="90" y="225" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="middle">Doğrulanıyor</text>
 <circle cx="322" cy="153" r="10" fill="#191b21" stroke="#7fe3c3" stroke-width="3"/>
-<text x="322" y="197" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="middle">ERP kaydı</text>
+<text x="322" y="197" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="middle">Cari kaydı</text>
 <text x="322" y="225" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="middle">S-100</text>
 <circle cx="554" cy="153" r="10" fill="#191b21" stroke="#ffd183" stroke-width="3"/>
 <text x="554" y="197" font-size="16" font-weight="700" fill="#ffd183" text-anchor="middle">Onay bekliyor</text>

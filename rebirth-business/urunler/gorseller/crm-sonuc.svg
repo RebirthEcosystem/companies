@@ -6,7 +6,7 @@
 <text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Sipariş kesinleşti. Sonra ne oldu?</text>
 <rect x="26" y="108" width="98" height="30" fill="#213932" rx="15" stroke="none"/>
 <text x="39" y="128" font-size="14" font-weight="700" fill="#7fe3c3" text-anchor="start">Kazanıldı</text>
-<text x="190" y="130" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">ERP    /    S-508    ·    300 adet M2</text>
+<text x="190" y="130" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">Sipariş    /    S-508    ·    300 adet M2</text>
 <path d="M74 186H806" fill="none" stroke="#3b404b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
 <circle cx="74" cy="186" r="10" fill="#191b21" stroke="#d0afff" stroke-width="4"/>
 <text x="74" y="227" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="middle">Fırsat</text>
@@ -29,5 +29,5 @@
 <circle cx="59" cy="346" r="2" fill="#191b21" stroke="none" stroke-width="1"/>
 <text x="93" y="332" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="start">Brüt kâr</text>
 <text x="93" y="365" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Bu görünümde maliyet yetkisi yok.</text>
-<text x="832" y="349" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="end">ERP belge akışı  →</text>
+<text x="832" y="349" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="end">Belge akışı  →</text>
 </svg>

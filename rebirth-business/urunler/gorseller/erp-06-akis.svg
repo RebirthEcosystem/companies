@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="430" viewBox="0 0 840 430" font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="ttl dsc"><title id="ttl">S–100  /  Sevk, fatura ve tahsilat</title><desc id="dsc">100 sipariş, 80 sevk, 65 fatura, 5 iade. İkinci sevkte 15 adet fatura, siparişte 20 adet sevk bekliyor. İlk faturada kısmi tahsilat var.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="430" viewBox="0 0 840 430" font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="ttl dsc"><title id="ttl">S-100  /  Sevk, fatura ve tahsilat</title><desc id="dsc">100 sipariş, 80 sevk, 65 fatura, 5 iade. İkinci sevkte 15 adet fatura, siparişte 20 adet sevk bekliyor. İlk faturada kısmi tahsilat var.</desc>
 <rect x="0" y="0" width="840" height="430" rx="18" fill="#101925"/>
 <rect x="24" y="21" width="44" height="35" rx="10" fill="#194339"/>
 <text x="46" y="45" fill="#63e4c2" font-size="17" font-weight="700" text-anchor="middle">06</text>
-<text x="83" y="46" fill="#f3f6fc" font-size="22" font-weight="700" text-anchor="start">S–100  /  Sevk, fatura ve tahsilat</text>
+<text x="83" y="46" fill="#f3f6fc" font-size="22" font-weight="700" text-anchor="start">S-100  /  Sevk, fatura ve tahsilat</text>
 <text x="812" y="44" fill="#b1bfd1" font-size="13" font-weight="700" text-anchor="end">REBIRTH ERP   /   ÖRNEK</text>
 <text x="28" y="94" fill="#b1bfd1" font-size="14" font-weight="700" text-anchor="start">TEKLİF → SİPARİŞ</text>
 <text x="229" y="94" fill="#b1bfd1" font-size="14" font-weight="700" text-anchor="start">İRSALİYE</text>
@@ -10,7 +10,7 @@
 <text x="631" y="94" fill="#b1bfd1" font-size="14" font-weight="700" text-anchor="start">SON DURUM</text>
 <path d="M175 189H199V143H230 M199 189V235H230 M199 235V318H230 M374 143H628 M374 235H628 M399 235V318H433" stroke="#87bcff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="26" y="151" width="149" height="68" rx="10" fill="#1b2b3e"/>
-<text x="38" y="174" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">S–100</text>
+<text x="38" y="174" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">S-100</text>
 <text x="38" y="201" fill="#f3f6fc" font-size="18" font-weight="700" text-anchor="start">100 adet</text>
 <rect x="226" y="110" width="150" height="68" rx="10" fill="#1b2b3e"/>
 <text x="238" y="133" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">1. sevk</text>

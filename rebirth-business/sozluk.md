@@ -54,7 +54,7 @@
 | Kanal | Yalnız iletişim yolu: e-posta, SMS, mesajlaşma hattı. | [Bildirim](urunler/bildirim.md), [İletişim](urunler/iletisim.md) | Satış ve yayın noktası |
 | Satış kotası | Bir noktaya ayrılan ve rezervasyonun anında düştüğü miktar. Sahibi Ticari Çekirdek; Orbit yönetim arayüzlerinden biridir. | [Satış ve Yayın Noktaları](platform/satis-ve-yayin-noktalari.md) | Kullanılabilir stok |
 | Koşul künyesi | Sipariş satırına bağlanan o günkü liste, iskonto, kampanya, geçerlilik, kur ve kur tarihi. | [B2B](urunler/b2b.md) | Fiyat listesi |
-| Ödeme sözü | Karşı tarafın ödeme beyanı. Kurumsal kaydı ERP carisindedir; tahsilat değildir. | [ERP](urunler/erp.md) | Dekont, tahsilat |
+| Ödeme sözü | Karşı tarafın ödeme beyanı. Kurumsal kaydı cari karttadır; tahsilat değildir. | [ERP](urunler/erp.md) | Dekont, tahsilat |
 | Dekont | Ödeme yapıldığına dair beyan belgesi; banka hareketi doğrulanana kadar tahsilat sayılmaz. | [B2B](urunler/b2b.md), [ERP](urunler/erp.md) | Tahsilat |
 | Tahsilat | Doğrulanmış banka hareketiyle açık kalemi kapatan kayıt. Tek gerçek budur. | [ERP](urunler/erp.md) | Ödeme sözü |
 | Söz Defteri | AI Mail'de size verilen ve sizin verdiğiniz sözlerin kişisel takibi. | [AI Mail](urunler/ai-mail.md) | CRM taahhüdü |

@@ -42,7 +42,7 @@ Mobilya A.Ş. 500 sandalye ithal etmeyi değerlendiriyor. Önceki modelde mente�
 
 <img src="gorseller/work-plan.svg" width="800" alt="Meridian kararına bağlı WORK planı numune testiyle başlıyor. Test olumluysa 50 adetlik deneme siparişi açılıyor. 90 gün sonra satışlar ve iadeler değerlendiriliyor.">
 
-**WORK planına aktar** dediğinizde adımlara sorumlu, tarih ve tamamlanma koşulu verirsiniz. Deneme siparişini [ERP’de](erp.md) yetkili kişi açar. WORK ilgili siparişin durumunu izler. Meridian kararı revize edilirse planın hangi sürüme dayandığını ve hangi adımları yeniden değerlendirmeniz gerektiğini görürsünüz.
+**WORK planına aktar** dediğinizde adımlara sorumlu, tarih ve tamamlanma koşulu verirsiniz. Deneme siparişini yetkili kişi [Ticari Çekirdek’te](erp.md) açar. WORK ilgili siparişin durumunu izler. Meridian kararı revize edilirse planın hangi sürüme dayandığını ve hangi adımları yeniden değerlendirmeniz gerektiğini görürsünüz.
 
 Projede görevleri ve kilometre taşlarını liste, pano, zaman çizelgesi veya takvimde izleyebilirsiniz. Menteşe testi aynı şirketin hem kalite hem ithalat projesinde yer alabilir. Ece sonucu bir kez kaydeder, iki proje de aynı görevi gösterir. Sorumlusu olmadığınız ama sonucunu merak ettiğiniz görevi **Takip et** ile izlersiniz.
 

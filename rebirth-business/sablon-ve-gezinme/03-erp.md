@@ -6,7 +6,7 @@ Taslak 2.1: Tur 8 çapraz denetimi (Çıktı al, İçe aktar'ın yeri, sağ tık
 
 Taslak 2: ChatGPT'nin 21 Aralık değerlendirmesi işlendi (menü adları, Stok ve Depo eşiği, Bekleyen işlerim, finansal projeler, sağ panel, telefon, profil önerisi, kısayollar, en sık işlemler).
 
-21 Aralık 2026 · Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. Ortak gezinme kuralları Sürüm 1.7'ye (`01-ortak-gezinme-kurallari.md`) dayanır; kural kodları (T0, G1, İ2, K1…) oradandır.
+23 Aralık 2026 · Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. Ortak gezinme kuralları Sürüm 1.7'ye (`01-ortak-gezinme-kurallari.md`) dayanır; kural kodları (T0, G1, İ2, K1…) oradandır.
 
 **Kaynaklar:** Companies `erp.md` (bölüm numaralarıyla, ör. ERP 14); menü v5 (Design Lab `docs/Rebirth_V2_Menu_Mimarisi_v5.md`, bölüm numaralarıyla, ör. v5 §5). **Ö** işaretli öğeler bu çalışmanın önerisidir.
 
@@ -96,7 +96,7 @@ Ray düğmesinin üzerine gelince ya da tıklayınca **alan paneli** açılır (
 | Başlat · Yeni satış irsaliyesi · Satış iadesi | Sevk ve iade | Siparişte "Sevk et"; faturada "İade al" | v5 §5 |
 | **Kayıtlar** · Teklifler · Siparişler · İrsaliyeler · Satış faturaları · Satış sözleşmeleri | Belgeyi bulmak | Belgeler listesinin görünümleri | Satışçı kendi alanından arar |
 | **Bekleyenler** · Vadesi geçen tahsilatlar | Tahsilata başlamak | Cari ve Finans'ta aynı kuyruk (İ2) | v5 §4: tek kuyruk, üç giriş. Sade profilde bu satır Cari'dedir; Cari'ye giremeyen satış personelinde Satış'ta kalır (M) |
-| Bekleyenler · Onay bekleyen teklifler · Sevk bekleyen siparişler · Faturalanacak irsaliyeler | Belge akışında takılanı görmek | İşlerim (bana atanmış olanlar) | Satışın operasyonel kuyrukları |
+| Bekleyenler · Onay bekleyen teklifler · Sevk bekleyen siparişler · Faturalanacak irsaliyeler · **Karar bekleyen retler** (kısmi teslim: yeniden sevk, iade, kalanı kapat) | Belge akışında takılanı görmek | İşlerim (bana atanmış olanlar) | Satışın operasyonel kuyrukları |
 | Bekleyenler · **Dönem faturası gelenler** | Bakım ya da hizmet sözleşmesinin bu dönemki faturası | Satış sözleşmesi › "Dönem faturası hazırla" | K `erp.md`; yalnız sözleşme varsa. Aynı sözleşme ve dönem için ikinci taslak açılmaz |
 | Bekleyenler · **Tekrarlayan taslaklar** | Kira, aidat gibi yinelenen fatura | Faturada "Tekrarla" | M; yalnız tarihli tekrar kurulduysa. Taslaktır, kendiliğinden kesinleşmez ve gönderilmez. Satın Alma'da gider faturası için aynı satır |
 | Bekleyenler · Eşleşmeyen grup içi belgeler | Grup içi satışta karşı kaydın tutmadığını görmek | Satın Alma'da aynı kuyruk | ERP 13; yalnız çok şirketli kurumda (T1) · Ö |
@@ -120,7 +120,7 @@ Ray düğmesinin üzerine gelince ya da tıklayınca **alan paneli** açılır (
 | **Başlat** · Yeni cari | Ticari ilişki başlatmak | CRM'de kazanılan fırsattan; Kişi ve Kuruluş kartından "Ticari hesap aç" (K4); `yc` | Her kişi cari değildir; cari ticari ilişkiyle açılır |
 | Başlat · Cari kartı aç · Mutabakat gönder | Cariyi açmak; bakiye mutabakatı | Komut `ck`; belgedeki cari alanından | v5 §5, §7 |
 | **Kayıtlar** · Cariler (görünümler: müşteriler, tedarikçiler, borçlular, riskli, arşiv) · **Mutabakatlar** (PR) · Cari hareketler · Cari ekstre · Açık kalemler | Cariyi ve hareketini bulmak | Komut; kayıt bağlantıları | Görünümler satır değildir (G4). "İlgili kişiler" satırı kaldırıldı: kişiler Kişi ve Kuruluş kartındadır, cari kartında sekme olarak görünür (K4) · Ö |
-| **Bekleyenler** · Vadesi geçen alacaklar | Tahsilat | Satış ve Finans'ta aynı kuyruk; İşlerim'de yalnız bana atananlar · toplu eylem **Ödeme hatırlat** | İ, İ2 |
+| **Bekleyenler** · Vadesi geçen alacaklar · **Ödeme sözü adayları** (AI Mail, AI Contacts, Destek Masası ve B2B önerir; yetkili kişi cariye bağlar) | Tahsilat | Satış ve Finans'ta aynı kuyruk; İşlerim'de yalnız bana atananlar · toplu eylem **Ödeme hatırlat** | İ, İ2 |
 | Bekleyenler · Limit aşanlar · Risk istisnası talepleri | Vadeli satış yapabilir miyim? (ERP 03) | İşlerim › Onayımda | Risk istisnası belge, tavan ve süre taşır (ERP 03) |
 | Bekleyenler · Kur farkları | Dövizli carilerde kur farkı faturası | Finans › Bekleyenler (ikinci giriş); cari kartın kur farkları; İşlerim | **Ana giriş Cari** (ERP 15; İ2). Yalnız dövizli işlem varsa (T1) |
 | Bekleyenler · Yanıt bekleyen mutabakatlar | Mutabakatı kapatmak | — | v5 §5 |
@@ -144,7 +144,7 @@ Ray düğmesinin üzerine gelince ya da tıklayınca **alan paneli** açılır (
 | **Başlat** · Depolar arası transfer · Sayım başlat · Stok düzeltme · Barkod listesinden sayım | Stok hareketi | Ürün kartında "Stok"; komut | v5 §5 |
 | **Kayıtlar** · Stok durumu · Stok hareketleri · Transferler · Sayımlar · Sevkiyatlar | Neyin nerede olduğunu görmek | Ürün kartının stok sekmesi | Stok durumu kullanılabilir ve ayrılmış miktarı ayrı gösterir (ERP 05); depo içi lokasyon da burada yazar (PR) |
 | Kayıtlar · Lotlar ve son kullanma | Hangi lot ne zaman bitiyor | Ürün kartı; sevkte lot seçimi (FEFO) | ERP 05; yalnız lot izlemede (T1) |
-| **Bekleyenler** · Hazırlanacak sevkiyatlar · Yoldaki transferler · Onay bekleyen sayım farkları · Kritik stok · Negatif stok ve tutarsızlık · Son kullanma tarihi yaklaşanlar | Depo iş yükü | İşlerim; Lojistik (koliler) | v5 §5; son satır ERP 05 lot · Ö |
+| **Bekleyenler** · Hazırlanacak sevkiyatlar · Yoldaki transferler · Onay bekleyen sayım farkları · **Beklenen iadeler** · Kritik stok · Negatif stok ve tutarsızlık · Son kullanma tarihi yaklaşanlar | Depo iş yükü | İşlerim; Lojistik (koliler) | v5 §5; son satır ERP 05 lot · Ö |
 | **İzleme ve analiz** · Stok değerleme · Hareketsiz ve yavaş dönen stok · Sayım farkları | Stoktaki para ve israf | Raporlar ve Analiz | v5 §5 |
 
 ### 4.7 `FN` Finans
@@ -154,7 +154,7 @@ Ray düğmesinin üzerine gelince ya da tıklayınca **alan paneli** açılır (
 | **Başlat** · Tahsilat · Ödeme · Havale, EFT, virman · Çek ya da senet girişi · **Gün sonu** (PR) · Günlük kur girişi | Para hareketi | Cari kartında "Tahsilat al"; faturada "Tahsil et"; kuyruk satırı eylemi (v5 §7) | Para işlemlerinin tek alanı |
 | **Kayıtlar** · **Tahsilat ve ödemeler** (PR) · Kasalar · Banka hesapları · Çek ve senet portföyü · Kart ve POS tahsilatları · Krediler ve vadeli hesaplar · Kurlar | Para nerede | Sade başlangıçtaki para özeti | v5 §5. Çek ve senet işlemleri kaydın durum geçişidir, satır değildir. Portföyde toplu çıkış (tahsile ver, ciro et): her evrakın uygunluğu ayrı bakılır, belirsiz olan yeniden işlenmez |
 | Kayıtlar · Finansal projeler | Proje bazında gelir, maliyet, bütçe | WORK projesinden | ERP 11 (proje boyutu); yalnız kullanılıyorsa (T1). **Ana giriş Finans**, Muhasebe'den ikinci giriş, WORK projesinden bağlamsal geçiş; finansal proje tek yerde oluşturulur (ChatGPT) |
-| **Bekleyenler** · Vadesi geçen tahsilatlar · Eşleşmemiş banka hareketleri · Muhasebeleşmemiş kart işlemleri · Vadesi yaklaşan çekler · Ödenecekler | Mutabakat ve ödeme | Cari, Satın Alma (aynı kuyruklar) | ERP 08: "Para geldi mi?" eşleşmemiş banka hareketinde cevaplanır |
+| **Bekleyenler** · Vadesi geçen tahsilatlar · Eşleşmemiş banka hareketleri · Muhasebeleşmemiş kart işlemleri · Vadesi yaklaşan çekler · Ödenecekler · **Finansal kesinleşme bekleyenler** (kasa farkı, pazaryeri hakedişi, taşıyıcı farkı, geri ödeme; kaynağa göre süzülür) | Mutabakat ve ödeme | Cari, Satın Alma (aynı kuyruklar) | ERP 08: "Para geldi mi?" eşleşmemiş banka hareketinde cevaplanır |
 | Eşleşmemiş banka hareketleri › **Ekstre al** | Bankadan dosyayla gelen hareketi yüklemek | Banka hesabı kartı | PR. Kuyruğun görünür düğmesidir, menü satırı değildir; banka bağlantısı Bağlantılarım'da kurulur |
 | Ödenecekler › **Talimat paketine al** · görünüm **Çalışanlar** | Bankaya toplu ödeme talimatı; onaylı avans ve masrafı ödemek | Komut "Ödeme talimat paketleri" | PR; talep HR'da onaylanır, ödeme buradadır (K `hr.md`). Talimat paketleri menü satırı değildir |
 | Bekleyenler · Kur farkları | Finans ekibinin kur farkına doğrudan erişimi | Cari › Bekleyenler (ana giriş) | İ2: ikinci giriş, aynı kayıtlar |
@@ -164,7 +164,7 @@ Ray düğmesinin üzerine gelince ya da tıklayınca **alan paneli** açılır (
 
 | Yuva · satır | İhtiyaç | Diğer yollar | Neden burada |
 |---|---|---|---|
-| **Başlat** · Muhasebe fişi · Dönem kapat · Dönem sonu döviz değerlemesi | Muhasebe işlemi | Komut | Değerleme ayrı Muhasebe işlemidir, kur farkı kuyruğu değildir (İ2) |
+| **Başlat** · Muhasebe fişi · Dönem kapat (**yeniden aç** gerekçe ve yetkiyle; düzeltme açık döneme fark kaydıdır) · Dönem sonu döviz değerlemesi | Muhasebe işlemi | Komut | Değerleme ayrı Muhasebe işlemidir, kur farkı kuyruğu değildir (İ2) |
 | **Kayıtlar** · Hesap planı · Fişler · **Hesap belirleme kuralları** (PR) · **Demirbaşlar** (M) · Vergi ve beyan dönemleri · e-Defter dönemleri | Muhasebe kaydı | `ED` (e-Defter) | v5 §5; e-Defter ülke paketine bağlı. Demirbaşlar yalnız kullanılıyorsa çıkar: varlık kartı ve kime zimmetli; amortisman sonraya bırakıldı. ERP yoksa HR zimmeti kendisi yürütür |
 | **Bekleyenler** · Muhasebeleşmeyi bekleyen belgeler · Hatalı kayıtlar · **Sınıflama denetimi** · **Alt defter mutabakatı** (PR) · Kapanmamış dönemler | Kapanışa hazırlık | İşlerim | v5 §5 |
 | **Kayıtlar** · Finansal projeler (ikinci giriş) | Proje hareketlerinin kayıt ve rapor tarafı | Finans (ana giriş) | Aynı kayıt; ayrı oluşturma yok (İ2'nin kayıt karşılığı) |
@@ -184,7 +184,7 @@ Ray düğmesinin üzerine gelince ya da tıklayınca **alan paneli** açılır (
 |---|---|---|---|
 | Keşfet | Bütün işlemler, kayıtlar, araçlar | Seyrek kullanılanı bulmak | v5 §4 |
 | Çalışma düzenim | Profil (sade, standart, yoğun) · Ray düzeni · Kayıtlı pencere düzenleri | Menüyü kendime göre ayarlamak | Kişisel ama ERP'ye özgü (A2) · Ö |
-| **ERP Ayarları** | Bölümler: Satış · Satın Alma · Cari (kur politikası dahil) · Ürünler · Stok ve Depo · Finans · Muhasebe (**masraf merkezleri** dahil, M; kırılımı raporlardadır) · **Kurallar ve hatırlatmalar** (01 A8) · Belge numaraları · e-Dönüşüm | Uygulama tanımları | A7: Tezgâh'ta ayarların yeri. Panel sonlarındaki ayar satırları buraya kısayoldur |
+| **ERP Ayarları** | Bölümler: Satış · Satın Alma · Cari (kur politikası dahil) · Ürünler · Stok ve Depo · Finans · Muhasebe (**masraf merkezleri** dahil, M; kırılımı raporlardadır) · **Kurallar ve hatırlatmalar** (01 A8) · Belge numaraları (Yapılandırma’ya kısayol) · e-Dönüşüm (yalnız belge tercihleri; entegratör Bağlantılarım’da) | Uygulama tanımları | A7: Tezgâh'ta ayarların yeri. Panel sonlarındaki ayar satırları buraya kısayoldur |
 | Ortak araçlar | İçe aktar (Veri Entegrasyon Stüdyosu) · Çıktı şablonları (Çıktı Merkezi) · Otomasyonlar (Rebirth Otomasyon) | Toplu veri, çıktı, akış | Ortak yeteneklerin ERP içinden başlatılması; ekranı kendi sahibinde açılır (karar 6) |
 | Yönetim bağlantıları | Kullanıcılar ve yetkiler · Ajan yetkileri · Bağlantılar | Kim neyi yapabilir; ajanın sınırı (ERP 12) | Bağlantıdır; ekranlar Yönetim Merkezi ve Bağlantılarım'da (A3, A6). Yalnız yetkiliye görünür (Y) |
 
@@ -233,13 +233,13 @@ Eylem çubuğunun sırası her kayıtta aynıdır (Ö): **birincil eylem** · **
 |---|---|---|---|---|
 | Teklif | Kaydet · Onaya gönder | Siparişe çevir · Yeni sürüm | Gönder (İletişim Merkezi) · **Çıktı al** | Kopyala · İptal · Geçmiş |
 | Satış siparişi | Kesinleştir | Sevk et · Faturala | Sipariş teyidi gönder | Rezervasyonları gör · Kısmi kapat · İptal |
-| Satış faturası | Kesinleştir | İade al · Kur farkı faturası (dövizliyse) · **Fiyat farkı faturası** · **Vade farkı faturası** (M; ayrı işlemlerdir, hesap ülke paketinden) | e-Belge gönder · **Çıktı al** | Tahsil et · **Tekrarla** (bir kez ya da tarihli taslak, M) · e-Belge geçmişi (sekme) |
+| Satış faturası | Kesinleştir | İade al · **İptal ya da düzeltme** (ülke paketinin izin verdiği yolla) · Kur farkı faturası (dövizliyse) · **Fiyat farkı faturası** · **Vade farkı faturası** (M; ayrı işlemlerdir, hesap ülke paketinden) | e-Belge gönder · **Çıktı al** | Tahsil et · **Tekrarla** (bir kez ya da tarihli taslak, M) · e-Belge geçmişi (sekme) |
 | Alış siparişi | Kesinleştir | Mal kabul · Alış faturası | Tedarikçiye gönder | Fark denetimi (ERP 07) |
 | Satın alma talebi | Onaya gönder | **Teklif iste** · Siparişe çevir | Tedarikçiye gönder | Kaynağını gör |
 | Tedarikçi teklifi | **Karşılaştır** (aynı talebin teklifleri yan yana) | Siparişe çevir | — | Reddet (nedenli) |
 | Mal kabul · Alış faturası | Kesinleştir | **İade et** | Çıktı al | Kabulü düzelt (yanlış girişin düzeltmesidir, iade değildir) |
 | Satış sözleşmesi | Kaydet | **Dönem faturası hazırla** | Gönder | Dönemler |
-| Cari kart | Düzenle | Satış faturası · Tahsilat · Teklif | Ekstre gönder · Mutabakat gönder · **Ödeme hatırlat** | Risk istisnası iste · Kod değiştir · Birleştir |
+| Cari kart | Düzenle | Satış faturası · Tahsilat · Teklif | Ekstre gönder · Mutabakat gönder · **Ödeme hatırlat** | **Ödeme sözleri** (sekme) · Risk istisnası iste · Kod değiştir · Birleştir |
 | Ürün kartı (ERP başlangıç görünümü, K1) | Düzenle | Fiyat değiştir · Yayına Hazırlık | Etiket bas | Varyant ekle · Arşivle |
 | Tahsilat | Kaydet | Faturayla eşleştir | Makbuz | İptal |
 
@@ -305,7 +305,7 @@ Alan panelleri telefonda Ara'nın altında "Bütün işlemler" listesiyle açıl
 | Profil | AI Asistan'ın rolü | Örnek |
 |---|---|---|
 | Sade | Rehber, kurulum danışmanı, ilk destek (T2) | "Fatura kesmek istiyorum" → zorunluluğu (e-belge) açıklar, kurulumu adım adım yaptırır, sonra faturayı açar · "Cari ne demek?" |
-| Standart | İşlem desteği | "Ekin Bayi'nin vadesi geçen faturalarını göster" · "S–100'de sevk edilmiş ama faturalanmamış satırları bul, yalnız taslak hazırla" (ERP 12) · "Bu stok ne zamandır bekliyor?" |
+| Standart | İşlem desteği | "Ekin Bayi'nin vadesi geçen faturalarını göster" · "S-100'de sevk edilmiş ama faturalanmamış satırları bul, yalnız taslak hazırla" (ERP 12) · "Bu stok ne zamandır bekliyor?" |
 | Yoğun | Görev devri ve otomasyon | Akşam faturalaması: yetkili yöneticinin verdiği yetkiyle koşulları kontrol eden ajan; farklar İşlerim'de, risk aşımı bağımsız onayda (ERP 12) |
 
 **Tahmin içeren yanıtlar** "Tahmin" etiketiyle gelir (ERP 12: kasa, teslim tarihi). Her yanıt kaynak kayda bağlantı verir. Asistanın başlattığı işlem, aynı komut kaydından açılan ekrandır (E2); kullanıcı onu menüden açsaydı göreceği ekranın aynısıdır.

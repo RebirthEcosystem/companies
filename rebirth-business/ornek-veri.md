@@ -17,7 +17,7 @@
 | Tasarım A.Ş. | Aynı depoda stoku olan grup şirketi | MRP, POS, Pazarlama |
 | İnşaat A.Ş. | Mobilya A.Ş.'den grup içi alım yapan şirket | B2B, POS, CRM |
 | Yazılım A.Ş. | Cihaz iadeleri ve destek hattı olan grup şirketi | Lojistik, Destek Masası |
-| Kuzey Yazılım | Ayrı bir kurumsal müşteri (ayrı veritabanı) | Hesap, Login, Şirket Yapısı |
+| Kuzey Yazılım | Ayrı bir kurumsal müşteri (ayrı veritabanı). Deniz Otelcilik onun da müşterisidir; iki işletmenin kayıtları birbirini görmez. | Hesap, Login, Şirket Yapısı, Çıktı Merkezi |
 | Ekin Bayi | Mobilya A.Ş.'nin bayisi | B2B, Lojistik, Destek, Servis, MRP |
 | Atlas Yapı | Mobilya A.Ş.'nin kurumsal müşterisi, kendi onay eşiği var | B2B, Kişi ve Kuruluş |
 | Deniz Otelcilik | Otel müşterisi; restoran, lobi ve teras projeleri | CRM, Karar ve Onay, Tezgâh, WORK |
@@ -42,7 +42,7 @@ Ana kadro bütün sayfalarda aynı rolde kalır. Başka sayfalarda geçen kişil
 | Kişi | Rol |
 |---|---|
 | Ece Kaya | Mobilya A.Ş. satış müdürü; iskonto ve risk onaylarını verir |
-| Deniz | Mobilya A.Ş. Antalya satış temsilcisi; teklifleri hazırlar, iskonto talep eder |
+| Deniz | Mobilya A.Ş. Antalya satış temsilcisi; teklifleri hazırlar, iskonto talep eder. Hesap ve Login örneklerinde Kuzey Yazılım’a da üyedir; Derya aynı durumdaki ikinci çalışandır. |
 | Selin Akın | Deniz Otelcilik satın alma sorumlusu; görevi 15 Aralık'ta biter, 18 Aralık'ta Atlas Yapı'da başlar |
 
 ## Ürünler ve fiyat türleri
@@ -86,7 +86,9 @@ Varyantlar: ceviz, yeşil, kum.
 | F-201 | Ekin Bayi'nin açık faturası. | B2B, ERP |
 | F-3050 | Atlas Yapı’ya Türk lirası fatura: 4 M2 (40.000 TL) + 20 H-20 (1.000 USD) + 10 m K-7 (300 EUR); örnek kurlar 40 ve 45; toplam 93.500 TL = 2.337,50 USD. Cari dolar takipli; ödeme kuru 42 → 4.675 TL kur farkı. | ERP |
 | F-1048 | 28 Aralık'ta kesilip 15 Ocak'ta tahsil edilen fatura. | ERP |
-| F-2048 | Murat İnşaat'ın ödeme sözüne bağlı fatura. | AI Mail, Otomasyon |
+| F-2048 | Murat İnşaat'ın ödeme sözüne bağlı fatura; 125.000 TL, 25.000 TL tahsilattan sonra 100.000 TL açık. | AI Mail, Otomasyon |
+| F-2051 | Onaydan sonra tamamı ödenen, bu yüzden hatırlatması durdurulan fatura. | Otomasyon |
+| TF-1048 | Kuzey Yazılım'ın Deniz Otelcilik'e teslim formu. | Çıktı Merkezi |
 | #2184 | Ekin Bayi'nin menteşe arızası destek talebi. #2185 aynı mesajdaki fatura kopyası isteği. | Destek Masası, Servis |
 | SE-36 | #2184'ten açılan servis iş emri. | Servis, Destek |
 | 24 Aralık, Ece'nin günü | 09.30 M2 menteşe değerlendirmesi (WORK), 11.00 Deniz Otelcilik görüşmesi (CRM), 14.00 eğitim (LMS), 18.30 kişisel etkinlik. | AI Calendar |

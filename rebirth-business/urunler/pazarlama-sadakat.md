@@ -24,7 +24,7 @@ Antalya mağazasını ve e-ticaret sitenizi seçin. Daha önce M2 sandalye alanl
 
 Dışarıda kalan 500 kişiden birini açtığınızda nedenini kaynağıyla görürsünüz. Örneğin telefon numarası kayıtlı bir müşteri SMS’i reddetmiş olabilir. E-postayı seçtiğinizde kitle o kanaldaki tercihlere göre yeniden hesaplanır.
 
-Kitleyi tarihli bir sorgu olarak saklarsınız. Ürün grubu, kanal, satış, iade ve kişi koşullarını değiştirip sorguyu tekrar çalıştırabilirsiniz. [POS](pos.md), [E-Ticaret](e-ticaret.md) ve [Orbit](orbit.md) işlemleri ERP’nin ortak ticari kayıtlarında buluşur. Harici ERP’den gelen veriler de [Entegrasyon Merkezi](entegrasyon.md) üzerinden bu kayıtlara bağlanır.
+Kitleyi tarihli bir sorgu olarak saklarsınız. Ürün grubu, kanal, satış, iade ve kişi koşullarını değiştirip sorguyu tekrar çalıştırabilirsiniz. [POS](pos.md), [E-Ticaret](e-ticaret.md) ve [Orbit](orbit.md) işlemleri Ticari Çekirdek’in ortak kayıtlarında buluşur. Harici ERP’den gelen veriler de [Entegrasyon Merkezi](entegrasyon.md) üzerinden bu kayıtlara bağlanır.
 
 ### Asistanın önerdiği bir müşteriyi açın
 
@@ -36,13 +36,13 @@ Yeterli veri yoksa yeniden alışveriş zamanı veya müşteri kaybı riski gös
 
 ### Mesajdaki %10 nereden geliyor?
 
-Fiyat sorumlusu ERP’de **KMP-01 · M2’de %10 indirim** kuralını tanımlar. Siz kampanyaya bu kuralı bağladığınızda önceki fiyat ve indirim oranı SMS önizlemesine gelir. Müşterinin telefonunda nasıl görüneceğini gönderimden önce okuyabilirsiniz.
+Fiyat sorumlusu fiyat kurallarında **KMP-01 · M2’de %10 indirim** kuralını tanımlar. Siz kampanyaya bu kuralı bağladığınızda önceki fiyat ve indirim oranı SMS önizlemesine gelir. Müşterinin telefonunda nasıl görüneceğini gönderimden önce okuyabilirsiniz.
 
-<img src="gorseller/pazarlama-kural.svg" width="800" alt="ERP’deki 10.000 TL önceki fiyat ve yüzde 10 indirim SMS’e yansıyor. Yeni fiyat 9.000 TL. Mesaj henüz gönderilmedi.">
+<img src="gorseller/pazarlama-kural.svg" width="800" alt="Fiyat geçmişindeki 10.000 TL önceki fiyat ve yüzde 10 indirim SMS’e yansıyor. Yeni fiyat 9.000 TL. Mesaj henüz gönderilmedi.">
 
-**Kasada hangi fiyatın uygulanacağını** [ERP’nin fiyat kuralları](erp.md#fiyat) belirler. Önceki fiyat ERP’nin fiyat geçmişinden gelir. **Duyuruyu kimin, ne zaman alacağını** Pazarlama ve Sadakat’te belirlersiniz. [İletişim Merkezi’ndeki](iletisim.md) şablonu seçer, metni hazırlayıp kanal, sıklık sınırı ve sessiz saatleri ayarlarsınız.
+**Kasada hangi fiyatın uygulanacağını** [Ticari Çekirdek’in fiyat kuralları](erp.md#fiyat) belirler. Önceki fiyat aynı kaydın geçmişinden gelir. **Duyuruyu kimin, ne zaman alacağını** Pazarlama ve Sadakat’te belirlersiniz. [İletişim Merkezi’ndeki](iletisim.md) şablonu seçer, metni hazırlayıp kanal, sıklık sınırı ve sessiz saatleri ayarlarsınız.
 
-Kişiye özel veya tek kullanımlık bir kupon dağıtırsanız kodun hangi satışta kullanıldığını izlersiniz. İndirimi ERP uygular. Satış satırından hem fiyat kuralına hem iletişim kampanyasına dönebilirsiniz.
+Kişiye özel veya tek kullanımlık bir kupon dağıtırsanız kodun hangi satışta kullanıldığını izlersiniz. İndirimi Ticari Çekirdek uygular. Satış satırından hem fiyat kuralına hem iletişim kampanyasına dönebilirsiniz.
 
 <a id="izin"></a>
 
@@ -98,7 +98,7 @@ S-104’teki 10.000 TL’lik satışın 4.000 TL’lik bölümü geri geldi. Mü
 
 Defterde satış satırını, iadeyi, puan süresinin dolmasını veya elle yapılan düzeltmeyi kaynağına kadar izleyebilirsiniz. Hiçbir hareket silinmez. Düzeltme yeni bir hareket olarak eklenir.
 
-Puan önceden harcanmışsa şirket politikanıza göre bakiye eksiye düşebilir veya karşılığı iade tutarından düşülebilir. Programı açarken bu politikayı seçmek zorunlu adımdır; seçim yapılmadan program yayına alınmaz. Kısmi iadede puan, ödemedeki payı oranında geri döner. Satış belgesinde puan kullanımını ERP gösterir. Dağıtılan, harcanan ve süresi dolan puanların tutarları ERP muhasebesine aktarılır.
+Puan önceden harcanmışsa şirket politikanıza göre bakiye eksiye düşebilir veya karşılığı iade tutarından düşülebilir. Programı açarken bu politikayı seçmek zorunlu adımdır; seçim yapılmadan program yayına alınmaz. Kısmi iadede puan, ödemedeki payı oranında geri döner. Satış belgesinde puan kullanımı görünür. Dağıtılan, harcanan ve süresi dolan puanların tutarları ERP muhasebesine aktarılır.
 
 <a id="olcum"></a>
 
@@ -142,4 +142,4 @@ Kasada mağaza içi kampanya bilgisini açar, puan kazandırır, kullandırır v
 
 **Hak sona ererse.** Pazarlama ve Sadakat hakkı sona erdiğinde yeni kampanya başlamaz. Müşterilerin kazandığı puanlar program koşullarına göre korunur; kayıtlar okunabilir ve dışa aktarılabilir. Genel kural [Lisans Denetimi](../platform/lisans-denetimi.md)’ndedir.
 
-[Ürün haritası](../README.md) · [ERP fiyat kuralları](erp.md#fiyat) · [İletişim Merkezi](iletisim.md) · [Rebirth Otomasyon](otomasyon.md)
+[Ürün haritası](../README.md) · [Fiyat kuralları](erp.md#fiyat) · [İletişim Merkezi](iletisim.md) · [Rebirth Otomasyon](otomasyon.md)

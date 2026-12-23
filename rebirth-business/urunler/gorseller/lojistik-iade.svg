@@ -72,6 +72,6 @@
 <text x="387" y="288" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="start">Depoya teslim edildi</text>
 <text x="387" y="313" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Taşıyıcı B   ·   14.10</text>
 <circle cx="359" cy="356" r="8" fill="#191b21" stroke="#ffd183" stroke-width="3"/>
-<text x="387" y="360" font-size="18" font-weight="700" fill="#ffd183" text-anchor="start">ERP mal kabulü bekleniyor</text>
+<text x="387" y="360" font-size="18" font-weight="700" fill="#ffd183" text-anchor="start">Mal kabulü bekleniyor</text>
 <text x="387" y="385" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Satışa açılmadı</text>
 </svg>

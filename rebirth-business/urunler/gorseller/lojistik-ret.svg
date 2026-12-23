@@ -47,13 +47,13 @@
 <rect x="822.5" y="155" width="23" height="37" fill="#ff9993" rx="4" stroke="none"/>
 <text x="300" y="228" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Ret nedeni</text>
 <text x="474" y="228" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Taşıma sırasında hasar</text>
-<text x="300" y="266" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">ERP durumu</text>
+<text x="300" y="266" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Sipariş durumu</text>
 <rect x="474" y="245" width="202" height="30" fill="#382e24" rx="15" stroke="none"/>
 <text x="487" y="265" font-size="14" font-weight="700" fill="#ffd183" text-anchor="start">10 adet karar bekliyor</text>
 <text x="300" y="306" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">İlk sevkte kabul</text>
 <text x="474" y="306" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">30 + 10 = 40 adet</text>
 <path d="M26 357H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<text x="26" y="402" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">ERP’de karar ver</text>
+<text x="26" y="402" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">Satışta karar ver</text>
 <rect x="240" y="381" width="145" height="30" fill="#253449" rx="15" stroke="none"/>
 <text x="253" y="401" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="start">Yeniden sevk</text>
 <rect x="477" y="381" width="65" height="30" fill="#253449" rx="15" stroke="none"/>

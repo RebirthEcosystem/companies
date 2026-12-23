@@ -120,9 +120,9 @@ Satın alma talebinden tedarikçi tekliflerine geçer, fiyat ve teslim koşullar
 
 Bayi, vadesi geçen F-201 için 30.000 TL’lik dekont gönderiyor. Ödeme sözünü, dekontu ve doğrulanmış banka hareketini ayrı görürsünüz. **Kurumsal ödeme sözünün tek kaydı cari karttadır.** [AI Mail](ai-mail.md), [AI Contacts](ai-contacts.md), [Destek Masası](destek-masasi.md) ve [B2B](b2b.md) yazışmalarda bulduğu sözü aday olarak önerir, yetkili kişi cariye bağlar. Tahsilat ajanı yalnız bu kaydı okur. Kısmi tahsilatta sözün kalan tutarı açık kalır. Müşteri yeni tarih verirse söz yeniden yapılandırılır, önceki hâli geçmişte kalır. Tahsilat geri alınırsa söz yeniden açılır. Tahsilat açık kalemi kapattığında söz **Karşılandı** olur ve ondan türeyen sistem görevleri kapanır.
 
-**Banka hesabı korumalı alandır.** Cari karttaki banka hesabını değiştirmek için [bağımsız onay](../platform/karar-ve-onay.md#teyit) gerekir. Değişiklik, önceden doğrulanmış ayrı bir kanaldan teyit edilir ve yeni hesaba ödeme şirketin belirlediği süre boyunca bekletilir. Bekleyen ödeme talimatlarının hedefi kendiliğinden değişmez; her talimat yeniden değerlendirilir. [AI Mail](ai-mail.md), [Destek Masası](destek-masasi.md) ve [B2B](b2b.md) yazışmada gördükleri hesap değişikliği isteği için yalnız uyarı üretir. Varsayılan olarak ajan, banka kanıtı bekleyen bir tahsilatla açık kalemi kapatamaz. Hareket doğrulandığında tahsilatı ilgili açık kaleme dağıtır, F–201’in kapandığını görürsünüz. M–318 numaralı muhasebe fişinden aynı banka hareketine geri dönebilirsiniz. Hatalı eşleşmeyi geri alıp doğru faturaya bağlayabilirsiniz. Nakit görünümünde beklenen girişlerle gerçekleşen hareketleri, kasa ve banka hesaplarını, çek ve senetleri birlikte izlersiniz.
+**Banka hesabı korumalı alandır.** Cari karttaki banka hesabını değiştirmek için [bağımsız onay](../platform/karar-ve-onay.md#teyit) gerekir. Değişiklik, önceden doğrulanmış ayrı bir kanaldan teyit edilir ve yeni hesaba ödeme şirketin belirlediği süre boyunca bekletilir. Bekleyen ödeme talimatlarının hedefi kendiliğinden değişmez; her talimat yeniden değerlendirilir. [AI Mail](ai-mail.md), [Destek Masası](destek-masasi.md) ve [B2B](b2b.md) yazışmada gördükleri hesap değişikliği isteği için yalnız uyarı üretir. Varsayılan olarak ajan, banka kanıtı bekleyen bir tahsilatla açık kalemi kapatamaz. Hareket doğrulandığında tahsilatı ilgili açık kaleme dağıtır, F-201’in kapandığını görürsünüz. M-318 numaralı muhasebe fişinden aynı banka hareketine geri dönebilirsiniz. Hatalı eşleşmeyi geri alıp doğru faturaya bağlayabilirsiniz. Nakit görünümünde beklenen girişlerle gerçekleşen hareketleri, kasa ve banka hesaplarını, çek ve senetleri birlikte izlersiniz.
 
-<img src="gorseller/erp-08-finans.svg" width="840" alt="Bayi 30.000 TL gönderdiğini bildirir. Banka hareketi doğrulanınca ödeme F–201 ile eşleştirilir ve muhasebe izi açılır.">
+<img src="gorseller/erp-08-finans.svg" width="840" alt="Bayi 30.000 TL gönderdiğini bildirir. Banka hareketi doğrulanınca ödeme F-201 ile eşleştirilir ve muhasebe izi açılır.">
 
 Mağazanın [Rebirth POS gün sonu kayıtlarından](pos.md#gun-sonu) ERP Finans’a geçer, nakit kasasındaki farkı inceler ve kart cihazı tahsilatlarını bankaya yatan net tutarla eşleştirirsiniz.
 
@@ -130,11 +130,11 @@ Mağazanın [Rebirth POS gün sonu kayıtlarından](pos.md#gun-sonu) ERP Finans�
 
 ## 09 · Fiş dengedeyken brüt kâr nasıl yanlış görünebilir?
 
-Kasımda 12 adet M2’yi birim başına 8.000 TL’den sattınız. Net satış 96.000 TL, birim maliyet 6.000 TL. K–14 kuralı 72.000 TL’yi satış maliyeti yerine makine ve ekipman hesabına kaydetti. Fişte borç ve alacak eşit olsa da bu satışın brüt kârı **24.000 TL yerine 96.000 TL** görünüyor.
+Kasımda 12 adet M2’yi birim başına 8.000 TL’den sattınız. Net satış 96.000 TL, birim maliyet 6.000 TL. K-14 kuralı 72.000 TL’yi satış maliyeti yerine makine ve ekipman hesabına kaydetti. Fişte borç ve alacak eşit olsa da bu satışın brüt kârı **24.000 TL yerine 96.000 TL** görünüyor.
 
 <img src="gorseller/erp-09-muhasebe.svg" width="840" alt="96.000 TL satışın 72.000 TL maliyeti yanlış sınıflanmış. Düzeltme sonrası brüt kâr 24.000 TL. Satış değişmez.">
 
-Fişten K–14’e geçip 15 Kasım’dan beri aynı kuralla işlenen kayıtları inceleyin. Kuralı düzeltin, geçmiş fişler için düzeltme etkisini ayrı ayrı önizleyin. Yetkili onayından sonra dönem kurallarına uygun düzeltme kayıtları oluşur. **Satış belgesi değişmez.** Ticari işlemin kendisi hatalıysa düzeltmeyi kaynağında yaparsınız.
+Fişten K-14’e geçip 15 Kasım’dan beri aynı kuralla işlenen kayıtları inceleyin. Kuralı düzeltin, geçmiş fişler için düzeltme etkisini ayrı ayrı önizleyin. Yetkili onayından sonra dönem kurallarına uygun düzeltme kayıtları oluşur. **Satış belgesi değişmez.** Ticari işlemin kendisi hatalıysa düzeltmeyi kaynağında yaparsınız.
 
 Defterinizi Rebirth’te tutabilir veya kayıtları mali müşavirinize aktarabilirsiniz.
 
@@ -176,7 +176,7 @@ Satış hedefiyle gerçekleşeni karşılaştırırken ekip ve temsilci hedefler
 
 ## 12 · Yapay zekâya hangi işi devredebilirim?
 
-**ERP hesaplar, [AI Asistan](../platform/ai-asistan.md) açıklar.** “S–100’de sevk edilmiş ama faturalanmamış satırları bul. Yalnızca taslak hazırla.” dediğinizde asistan ikinci irsaliyedeki 30 adetten faturalanan 15’i gösterir. Kalan 15 adet için fatura taslağı hazırlar ve orada durur. Daha geniş yetkisi olsa da bu talimatı aşamaz.
+**ERP hesaplar, [AI Asistan](../platform/ai-asistan.md) açıklar.** “S-100’de sevk edilmiş ama faturalanmamış satırları bul. Yalnızca taslak hazırla.” dediğinizde asistan ikinci irsaliyedeki 30 adetten faturalanan 15’i gösterir. Kalan 15 adet için fatura taslağı hazırlar ve orada durur. Daha geniş yetkisi olsa da bu talimatı aşamaz.
 
 | Sorunuz | Yanıtta gördüğünüz |
 | --- | --- |
@@ -184,7 +184,7 @@ Satış hedefiyle gerçekleşeni karşılaştırırken ekip ve temsilci hedefler
 | Cuma günü kasada ne kadar olabilir? | **Tahmin** · Mevcut bakiye, beklenen tahsilatlar ve ödemeler ayrı gösterilir. |
 | Kalan 20 sandalyeyi ne zaman gönderebiliriz? | **Tahmin** · Beklenen mal kabulüne bağlı tarih ve gecikirse etkilenecek siparişler |
 
-<img src="gorseller/erp-12-ajan.svg" width="840" alt="S–100 için kullanıcı yalnız taslak ister. Akşam görevinde ajan teslimi, miktarı, fiyatı ve cari risk sınırını kontrol eder. Limit aşımı İşlerim’de onay bekler.">
+<img src="gorseller/erp-12-ajan.svg" width="840" alt="S-100 için kullanıcı yalnız taslak ister. Akşam görevinde ajan teslimi, miktarı, fiyatı ve cari risk sınırını kontrol eder. Limit aşımı İşlerim’de onay bekler.">
 
 **Akşam faturalaması.** Mobilya A.Ş.’nin yetkili yöneticisi, ajana akşamları şirket adına sevkleri faturalama yetkisi verir. Ajan işlem anında teslimin doğrulandığını, miktar ve fiyatın siparişle uyuştuğunu ve bayinin risk sınırının aşılmadığını kontrol eder. Tüm koşullar sağlanıyorsa ve ek onay gerekmiyorsa faturayı kesinleştirir. Miktar veya fiyat farkı olan satırları [İşlerim’de](../platform/islerim.md) incelemeye açar. Cari risk sınırı aşılmışsa ilgili satırı bekletir ve istisnayı bağımsız onay için yetkili kişiye iletir.
 
@@ -202,7 +202,7 @@ Sevk, faturalama, tahsilat ve iptal için izinler ayrı tanımlanır. Ajanın ye
 
 ### Aralıkta kesilen fatura, ocakta gelen ödeme
 
-Mobilya A.Ş.’nin 28 Aralık’ta Deniz Otelcilik’e kestiği [100.000 TL’lik F–1048](../platform/gorseller/baglam-donem.svg) yıl sonu raporunda açıktır. 15 Ocak’taki tahsilatı aynı faturayla eşleştirirsiniz. Ödeme ocakta kaydedilir, aralık kayıtları korunur. Yeni mali yıl için veritabanı değiştirmeniz veya cari ve stok geçmişini kopyalamanız gerekmez. Muhasebe kapanış ve açılış işlemleri ayrıca yürür.
+Mobilya A.Ş.’nin 28 Aralık’ta Deniz Otelcilik’e kestiği [100.000 TL’lik F-1048](../platform/gorseller/baglam-donem.svg) yıl sonu raporunda açıktır. 15 Ocak’taki tahsilatı aynı faturayla eşleştirirsiniz. Ödeme ocakta kaydedilir, aralık kayıtları korunur. Yeni mali yıl için veritabanı değiştirmeniz veya cari ve stok geçmişini kopyalamanız gerekmez. Muhasebe kapanış ve açılış işlemleri ayrıca yürür. Kapanmış döneme ait bir düzeltme eski kaydı değiştirmez, açık döneme fark kaydı olarak girer. Dönemi yalnız yetkili kişi gerekçesini yazarak yeniden açabilir.
 
 <a id="noktalar"></a>
 

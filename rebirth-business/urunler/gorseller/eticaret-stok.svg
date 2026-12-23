@@ -105,7 +105,7 @@
 <rect x="293" y="371" width="26" height="22" fill="#323641" rx="4" stroke="none"/>
 <rect x="325" y="371" width="26" height="22" fill="#323641" rx="4" stroke="none"/>
 <circle cx="406" cy="138" r="6" fill="#fafbfd" stroke="none" stroke-width="1"/>
-<text x="426" y="144" font-size="17" font-weight="400" fill="#fafbfd" text-anchor="start">ERP  ·  Depo mevcudu</text>
+<text x="426" y="144" font-size="17" font-weight="400" fill="#fafbfd" text-anchor="start">Stok  ·  Depo mevcudu</text>
 <text x="822" y="144" font-size="24" font-weight="700" fill="#fafbfd" text-anchor="end">100</text>
 <path d="M400 161H830" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
 <circle cx="406" cy="195" r="6" fill="#90c5ff" stroke="none" stroke-width="1"/>
@@ -113,7 +113,7 @@
 <text x="822" y="201" font-size="24" font-weight="700" fill="#90c5ff" text-anchor="end">15</text>
 <path d="M400 218H830" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
 <circle cx="406" cy="252" r="6" fill="#ffd183" stroke="none" stroke-width="1"/>
-<text x="426" y="258" font-size="17" font-weight="400" fill="#ffd183" text-anchor="start">ERP  ·  Ödeme için tutulan</text>
+<text x="426" y="258" font-size="17" font-weight="400" fill="#ffd183" text-anchor="start">Stok  ·  Ödeme için tutulan</text>
 <text x="822" y="258" font-size="24" font-weight="700" fill="#ffd183" text-anchor="end">−3</text>
 <path d="M400 275H830" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
 <circle cx="406" cy="309" r="6" fill="#7fe3c3" stroke="none" stroke-width="1"/>

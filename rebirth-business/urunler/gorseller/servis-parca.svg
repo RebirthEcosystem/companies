@@ -2,7 +2,7 @@
 <rect x="0" y="0" width="880" height="468" fill="#191b21" rx="19" stroke="none"/>
 <rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
 <text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">ARAÇ 04    /    GÜN SONU</text>
-<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">ERP   ·   Kesinleşen hareketler</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Stok   ·   Kesinleşen hareketler</text>
 <text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Araca iki menteşe yükledik. İkisi de kullanıldı mı?</text>
 <g transform="translate(56 168) scale(1.06)">
 <rect x="0" y="0" width="162" height="98" fill="#d7e9ef" rx="10" stroke="none"/>

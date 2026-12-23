@@ -51,7 +51,7 @@ Mesajı alan müşteriler [kontrol grubuna kıyasla](../urunler/pazarlama-sadaka
 
 ## Görmemem gereken bir sayı rapordan çıkarılabilir mi?
 
-Rapor yeni bir yetki vermez. Göremediğiniz sütun kapalı gelir ve nedenini yazar. [Gizli bir tutarın](rebirth-ai.md#bir-yanıtı-kimler-görebilir) iki raporu karşılaştırarak ya da toplamdan çıkararak bulunabildiği durumda sonuç bütünüyle kapanır. Aynı kural kayıtlı görünümde ve dışa aktarmada da geçerlidir. Dışa aktarmak ayrı izin ister.
+Rapor yeni bir yetki vermez. Göremediğiniz sütun kapalı gelir ve nedenini yazar. [Gizli bir tutarın](rebirth-ai.md#bir-yanıtı-kimler-görebilir) iki raporu karşılaştırarak ya da toplamdan çıkararak bulunması mümkünse o rapor size hiç gösterilmez. Aynı kural kayıtlı görünümde ve dışa aktarmada da geçerlidir. Dışa aktarmak ayrı izin ister.
 
 Kurumsal veriler müşterinin düğümünde kalır. Rapor hazırlamak için kayıtlar KontrolSoft’ta veya başka bir düğümde toplanmaz. Kişisel AI Mail, AI Contacts, AI Identity, AI Files ve AI Calendar verileriniz şirket raporlarına girmez.
 

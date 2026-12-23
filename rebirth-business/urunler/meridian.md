@@ -38,7 +38,7 @@ Farklı klasörlerden sayfalar seçin ve bu seçime bir ad verin. **Kaydedilmiş
 
 <img src="gorseller/meridian-baglam.svg" width="720" alt="İki ayrı daldan 2, 3 ve 4 numaralı sayfalar M2 incelemesine alınıyor. Fuar notları dışarıda kalıyor.">
 
-**M2 incelemesi** için yeni teklifi, M1 satışlarını ve iadeleri seçin. Fuarın tamamına ait notları dışarıda bırakın. Ajan, tedarikçinin ne söylediğini yazışmadan, kaç ürün satıldığını [ERP](erp.md) üzerinden, arızanın ne olduğunu servis kayıtlarından gösterir. Test raporu henüz gelmediyse eksik kanıtı belirtir.
+**M2 incelemesi** için yeni teklifi, M1 satışlarını ve iadeleri seçin. Fuarın tamamına ait notları dışarıda bırakın. Ajan, tedarikçinin ne söylediğini yazışmadan, kaç ürün satıldığını [satış kayıtlarından](erp.md), arızanın ne olduğunu servis kayıtlarından gösterir. Test raporu henüz gelmediyse eksik kanıtı belirtir.
 
 ### Güncel bilgiye kaynağından ulaşın
 
@@ -80,7 +80,7 @@ Son sözü siz söylersiniz. Meridian, seçtiğiniz yolu, dayanaklarını ve aç
 
 ## Kararı işe, sonucu hafızaya aktarın
 
-Onayladığınız kararı [WORK](work.md) planına aktarın. Plan kararın o günkü sürümüne bağlanır. Kararı revize ettiğinizde ilk bağ korunur ve planda [“Dayanağı değişti”](work.md#plan) uyarısı görünür. Her adıma bir sorumlu, tarih ve tamamlanma koşulu ekleyin. Kalite ekibi numuneyi test eder. Test olumlu sonuçlandığında satın alma ekibinden yetkili kişi 50 adetlik deneme siparişini ERP’de açar. WORK siparişin durumunu izler. Satış ekibi 90 gün sonra sonuçları değerlendirir.
+Onayladığınız kararı [WORK](work.md) planına aktarın. Plan kararın o günkü sürümüne bağlanır. Kararı revize ettiğinizde ilk bağ korunur ve planda [“Dayanağı değişti”](work.md#plan) uyarısı görünür. Her adıma bir sorumlu, tarih ve tamamlanma koşulu ekleyin. Kalite ekibi numuneyi test eder. Test olumlu sonuçlandığında satın alma ekibinden yetkili kişi 50 adetlik deneme siparişini Ticari Çekirdek’te açar. WORK siparişin durumunu izler. Satış ekibi 90 gün sonra sonuçları değerlendirir.
 
 <img src="gorseller/meridian-sonuc.svg" width="720" alt="Örnek denemede 50 sandalyeden 44’ü satıldı. İki iadenin hiçbiri menteşe arızasından kaynaklanmadı.">
 

@@ -23,7 +23,7 @@
 <rect x="45" y="380" width="171" height="40" fill="#7fe3c3" rx="8" stroke="none"/>
 <text x="62" y="406" font-size="16" font-weight="700" fill="#191b21" text-anchor="start">Sepete ekle   +</text>
 <rect x="456" y="112" width="398" height="326" fill="#253449" rx="10" stroke="none"/>
-<text x="477" y="146" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="start">Satış ekibi   /   ERP</text>
+<text x="477" y="146" font-size="16" font-weight="700" fill="#90c5ff" text-anchor="start">Satış ekibi   /   Teklif</text>
 <text x="477" y="188" font-size="21" font-weight="700" fill="#fafbfd" text-anchor="start">Koşul künyesi</text>
 <path d="M476 206H834" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
 <text x="477" y="233" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Liste</text>

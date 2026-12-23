@@ -44,12 +44,12 @@ Bileşenin sürümünü, istediği veri alanlarını ve bağlantıları yayında
 
 ## 180 ürüne tek tek sayfa açmam gerekir mi?
 
-Bir ürün detay şablonu hazırlayın. Yayına aldığınız 180 modelin her biri kendi adresinde, kendi fotoğrafı, teknik özellikleri, belgeleri ve **Teklif iste** düğmesiyle görünür. Ziyaretçi KG–100 sayfasından form gönderdiğinde hangi modeli sorduğu başvuruda yer alır.
+Bir ürün detay şablonu hazırlayın. Yayına aldığınız 180 modelin her biri kendi adresinde, kendi fotoğrafı, teknik özellikleri, belgeleri ve **Teklif iste** düğmesiyle görünür. Ziyaretçi KG-100 sayfasından form gönderdiğinde hangi modeli sorduğu başvuruda yer alır.
 
 | Çalışma biçiminiz | Ürün ve site ilişkisini nereden yönetirsiniz? |
 | --- | --- |
 | Tekil CMS paketi | CMS içinden ortak ürün kartına ad, açıklama, fotoğraf ve isteğe bağlı fiyat girer, siteyi seçersiniz. Girdiğiniz fiyat Ticari Çekirdek’teki tek fiyat listesine yazılır ve onay eşiğinden geçer; siteye özel ikinci bir fiyat oluşmaz. Ürün tanımlama hakkı fatura kesme hakkı vermez. |
-| [Rebirth ERP](erp.md#noktalar) ekranından | Yayına Hazırlık’ta seçtiğiniz ürünlerin ortak bilgileri ERP’den gelir. Siteye özel tanıtımınızı korursunuz. |
+| [Rebirth ERP](erp.md#noktalar) ekranından | Yayına Hazırlık’ta seçtiğiniz ürünlerin ortak bilgileri ürün kartından gelir. Siteye özel tanıtımınızı korursunuz. |
 | [Rebirth Orbit](orbit.md) bağlı | Yayın Matrisi aynı ürün–nokta kaydını kullanır. Orbit’in kategori sırasını gösterebilir veya ana sayfa için ayrı bir seçki yapabilirsiniz. |
 
 <img src="gorseller/cms-vitrin.svg" width="920" alt="Üç modelin siteye atanma, Türkçe içerik hazırlığı ve yayın durumları ayrı. Yalnızca yayındaki model ana sayfada ziyaretçiye gösteriliyor.">
@@ -66,7 +66,7 @@ Tasarım paketi sepeti ve ödeme sayfalarını da kapsar. Tema zorunlu bilgileri
 
 Türkçe açıklamayı yenilediğinizde İngilizce açıklama **Kaynak değişti** durumuna geçer. Önceki İngilizce yayın açık kalır. Yalnızca değişen alanları süzüp kaynak metinle yan yana inceleyebilirsiniz. Yapay zekâ çevirileri siz kabul edene kadar öneri olarak kalır. Onayladığınız terimler çeviride korunur.
 
-<img src="gorseller/cms-diller.svg" width="920" alt="KG–100 için Türkçe açıklama güncel, İngilizce kaynağı değişmiş ve Arapça çeviri öneri durumunda. Önceki İngilizce yayın korunuyor.">
+<img src="gorseller/cms-diller.svg" width="920" alt="KG-100 için Türkçe açıklama güncel, İngilizce kaynağı değişmiş ve Arapça çeviri öneri durumunda. Önceki İngilizce yayın korunuyor.">
 
 Ürün adını, sayfa metnini, adresin son bölümünü, SEO açıklamasını ve görsel alternatif metnini alan bazında yönetirsiniz. Ticari Çekirdek’ten gelen temel çevirileri yeniden yazmazsınız; site için yazdığınız metin üst katman olarak saklanır. Her dil için hazırlık ve yayın zamanı ayrıdır. Türkçe, İngilizce ve sağdan sola okunan Arapça sayfalar aynı site içinde, dil yollarında veya ayrı alan adlarında sunulabilir.
 
@@ -76,7 +76,7 @@ Türkçe açıklamayı yenilediğinizde İngilizce açıklama **Kaynak değişti
 
 **Form Yanıtları** içinde yalnızca yetkili olduğunuz başvuruları görür, filtreler ve yanıtlarsınız. Başvurunun durumunu CMS’te takip edebilirsiniz. Formun sitesinden şirket belli olduğu için ziyaretçiye yeniden şirket sorulmaz. Her yanıtın bir kişi kartı, görev veya satış fırsatı oluşturması gerekmez.
 
-<img src="gorseller/cms-formlar.svg" width="920" alt="Kuzey Güç sitesinde genel soru CMS’te kalır, KG–100 teklif isteği satışa, servis arızası bağlı Destek Masası’na gider.">
+<img src="gorseller/cms-formlar.svg" width="920" alt="Kuzey Güç sitesinde genel soru CMS’te kalır, KG-100 teklif isteği satışa, servis arızası bağlı Destek Masası’na gider.">
 
 - **Teklif iste** formunu satış ekibine yönlendirin. [CRM’de](crm.md#ilk-temas) ilgili ürün ve kaynak başvuruyla bir fırsat taslağı hazırlayabilirsiniz. Satış sorumlusu fırsatı kesinleştirir. Teklifi Ticari Çekirdek’te hazırlar.
 - **Servis talebi** için [Destek Masası](destek-masasi.md) bağlıysa mevcut taleple eşleştirme veya yeni talep açma kuralını kullanın.

@@ -44,7 +44,7 @@ Beceri, bölge ve araç profili Servis Yönetimi’nde, rol [Yönetim Merkezi’
 
 <img src="gorseller/servis-garanti.svg" width="800" alt="Teslim kaydından başlayan çizgide önceki tamir süresinin garanti bitişine etkisi görülüyor. Seri numarası bilinmiyorsa durum incelemede kalıyor.">
 
-[ERP’deki kurulu cihaz kaydı](erp.md#kurulu-cihaz) ürünün seri numarasını, satışını, teslimini ve garanti başlangıcını bir araya getirir. Servis Yönetimi önceki onarımda geçen süreyi [ülke paketinin](../platform/yerellestirme.md) ilgili kuralına göre garanti süresine ekler. Değerlendirme kullanılan kayıt ve kuralla birlikte saklanır.
+[Kurulu cihaz kaydı](erp.md#kurulu-cihaz) ürünün seri numarasını, satışını, teslimini ve garanti başlangıcını bir araya getirir. Servis Yönetimi önceki onarımda geçen süreyi [ülke paketinin](../platform/yerellestirme.md) ilgili kuralına göre garanti süresine ekler. Değerlendirme kullanılan kayıt ve kuralla birlikte saklanır.
 
 Seri numarası okunamıyorsa geçici cihaz kaydıyla işe başlayabilirsiniz. Eşleşme doğrulanana kadar durum **İncelemede** kalır. Bayiye garanti sözü verilmez.
 
@@ -58,15 +58,15 @@ Teknisyen arızayı belirler, ofis **Teklif hazırla** ile bedeli müşteriye su
 
 Teknisyenin telefonuna yalnız o gün, o şirket ve kendisine verilen işler için gereken bilgiler iner. Formu doldurur, fotoğraf çeker, kullanılan parçayı kaydeder ve imza alır. Uygulamayı kapatıp açtığında taslağı kaldığı yerden sürdürür. Aynı adreste başka bir cihazın da arızalı olduğunu görürse **Yeni arıza bildir** der; planlamacıya taslak düşer.
 
-<img src="gorseller/servis-telefon.svg" width="800" alt="SE-36 formu eşitlendi. Fotoğraf hâlâ yükleniyor. Takılan menteşenin stok hareketi ERP teyidini bekliyor.">
+<img src="gorseller/servis-telefon.svg" width="800" alt="SE-36 formu eşitlendi. Fotoğraf hâlâ yükleniyor. Takılan menteşenin stok hareketi teyit bekliyor.">
 
-Bağlantı geri geldiğinde formun, fotoğrafın ve parça kaydının durumunu ayrı ayrı görürsünüz. Aynı seri numaralı parçayı iki teknisyen çevrimdışı kullanılmış gösterirse ERP en fazla bir hareketi kesinleştirir. Çakışan kayıt incelemeye gider.
+Bağlantı geri geldiğinde formun, fotoğrafın ve parça kaydının durumunu ayrı ayrı görürsünüz. Aynı seri numaralı parçayı iki teknisyen çevrimdışı kullanılmış gösterirse Ticari Çekirdek en fazla bir hareketi kesinleştirir. Çakışan kayıt incelemeye gider.
 
 ### Araçtaki parçalar nereye gitti?
 
 <img src="gorseller/servis-parca.svg" width="800" alt="İki yeni menteşe yüklendi. Biri takıldı, biri depoya döndü. Müşteriden sökülen arızalı menteşe garanti iadesine ayrıldı. Araçta yeni menteşe kalmadı.">
 
-Araç deposuna yüklenen iki yeni menteşeden biri M2’ye takıldı, diğeri kullanılmadan depoya döndü. Müşterinin sandalyesinden sökülen arızalı menteşe ayrı izlenir. Teknisyen parçayı emanet, garanti iadesi veya hurda olarak işaretler. **Çevrimdışı sarf geçicidir.** Rezervi ve kesin stok hareketini ERP yönetir.
+Araç deposuna yüklenen iki yeni menteşeden biri M2’ye takıldı, diğeri kullanılmadan depoya döndü. Müşterinin sandalyesinden sökülen arızalı menteşe ayrı izlenir. Teknisyen parçayı emanet, garanti iadesi veya hurda olarak işaretler. **Çevrimdışı sarf geçicidir.** Rezervi ve kesin stok hareketini Ticari Çekirdek yönetir.
 
 <a id="imza"></a>
 
@@ -90,7 +90,7 @@ Asistan parça önerebilir ve önceki onarımlardan kaynaklarıyla birlikte adı
 
 <img src="gorseller/servis-kapanis.svg" width="800" alt="SE-36 teknik olarak tamamlandı. Bayi son raporu kabul etti. ERP’de garanti kapsamında sıfır tutarlı fatura var, tahsilat yok. Destek talebi çözüm doğrulaması bekliyor.">
 
-SE-36’da teknik işlem bitti ve bayi ek satırı da kabul etti. Bu örnekte ERP garanti kapsamında sıfır tutarlı fatura düzenledi. Tahsil edilecek tutar yok. Ücretli bir işte Servis Yönetimi faturaya aday satırları iletir. ERP edisyonunuz varsa kesin faturayı, e-belgeyi ve tahsilatı ERP yönetir. Tekil Servis Yönetimi paketinde servis işinin faturası ortak faturalama yeteneğiyle düzenlenir. Cari hesap her iki durumda Ticari Çekirdek’tedir.
+SE-36’da teknik işlem bitti ve bayi ek satırı da kabul etti. Bu örnekte ERP garanti kapsamında sıfır tutarlı fatura düzenledi. Tahsil edilecek tutar yok. Ücretli bir işte Servis Yönetimi faturaya aday satırları iletir. Servis Yönetimi’nin ayrı bir fatura modülü yoktur; faturayı ve e-belgeyi ERP’nin faturalama yeteneği düzenler. Tekil pakette bu yeteneğin yalnız servis işine ait bölümü açılır. Cari hesap her iki durumda Ticari Çekirdek’tedir.
 
 Tahsilat yetkisi olan teknisyen ücretli işin bedelini kapıda alabilir ve yöntemini seçer. Bağlantı yokken doğrulanmamış kart ödemesi “alındı” görünmez.
 
@@ -116,11 +116,11 @@ Atölye cihazı teslim aldığında belge düzenler. [Lojistik](lojistik.md) gid
 
 ## Bakım sözleşmesindeki ziyaretlerle ek işleri nasıl ayırırım?
 
-Kuzey Güç’ün jeneratör bakım sözleşmesinde hangi ziyaretlerin ve parçaların fiyata dahil olduğu ERP’de kayıtlıdır. Servis Yönetimi bu kapsamı okur, periyodik plandan servis iş emirlerini üretir ve kullanılan hakları sayar.
+Kuzey Güç’ün jeneratör bakım sözleşmesinde hangi ziyaretlerin ve parçaların fiyata dahil olduğu satış sözleşmesinde kayıtlıdır. Servis Yönetimi bu kapsamı okur, periyodik plandan servis iş emirlerini üretir ve kullanılan hakları sayar.
 
 <img src="gorseller/servis-bakim.svg" width="800" alt="Kuzey Güç dört ziyaret hakkından üçünü kullandı. Filtre değişimi dahil. Ek akü değişimi ayrı bir fatura adayı olarak ERP’ye gidiyor.">
 
-Dönemsel faturayı ERP, tekil pakette ortak faturalama yeteneği düzenler. Kapsama dahil bakım için ikinci bir bedel oluşmaz. Gerekiyorsa sıfır tutarlı satır gösterilir. Müşterinin istediği ek akü değişimi ayrı bir satırda değerlendirilir.
+Dönemsel fatura da aynı faturalama yeteneğiyle düzenlenir. Kapsama dahil bakım için ikinci bir bedel oluşmaz. Gerekiyorsa sıfır tutarlı satır gösterilir. Müşterinin istediği ek akü değişimi ayrı bir satırda değerlendirilir.
 
 <a id="ag"></a>
 

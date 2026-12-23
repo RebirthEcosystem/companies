@@ -10,17 +10,17 @@
 <text x="426" y="85" fill="#bfceda" font-size="14" font-weight="700" text-anchor="start">HAZIRLIK  ·  TR</text>
 <text x="678" y="85" fill="#bfceda" font-size="14" font-weight="700" text-anchor="start">YAYIN</text>
 <rect x="23" y="101" width="874" height="40" rx="6" fill="#1b2c3d"/>
-<text x="42" y="127.0" fill="#f3f6fc" font-size="16" font-weight="700" text-anchor="start">KG–100</text>
+<text x="42" y="127.0" fill="#f3f6fc" font-size="16" font-weight="700" text-anchor="start">KG-100</text>
 <text x="228" y="127.0" fill="#bfceda" font-size="16" font-weight="400" text-anchor="start">Atandı</text>
 <text x="426" y="127.0" fill="#83e7cc" font-size="16" font-weight="700" text-anchor="start">Hazır</text>
 <text x="678" y="127.0" fill="#83e7cc" font-size="16" font-weight="700" text-anchor="start">Yayında</text>
 <rect x="23" y="145" width="874" height="40" rx="6" fill="#152538"/>
-<text x="42" y="171.0" fill="#f3f6fc" font-size="16" font-weight="700" text-anchor="start">KG–150</text>
+<text x="42" y="171.0" fill="#f3f6fc" font-size="16" font-weight="700" text-anchor="start">KG-150</text>
 <text x="228" y="171.0" fill="#bfceda" font-size="16" font-weight="400" text-anchor="start">Atandı</text>
 <text x="426" y="171.0" fill="#83e7cc" font-size="16" font-weight="700" text-anchor="start">Hazır</text>
 <text x="678" y="171.0" fill="#87bcff" font-size="16" font-weight="700" text-anchor="start">Zamanlandı</text>
 <rect x="23" y="189" width="874" height="40" rx="6" fill="#1b2c3d"/>
-<text x="42" y="215.0" fill="#f3f6fc" font-size="16" font-weight="700" text-anchor="start">KG–200</text>
+<text x="42" y="215.0" fill="#f3f6fc" font-size="16" font-weight="700" text-anchor="start">KG-200</text>
 <text x="228" y="215.0" fill="#bfceda" font-size="16" font-weight="400" text-anchor="start">Atandı</text>
 <text x="426" y="215.0" fill="#ffcd82" font-size="16" font-weight="700" text-anchor="start">Fotoğraf eksik</text>
 <text x="678" y="215.0" fill="#bfceda" font-size="16" font-weight="400" text-anchor="start">Taslak</text>
@@ -67,7 +67,7 @@
 <rect x="38" y="113" width="13" height="5" rx="1" fill="#617686"/>
 <rect x="139" y="125" width="13" height="5" rx="1" fill="#617686"/>
 </g>
-<text x="221" y="286" fill="#142635" font-size="19" font-weight="700" text-anchor="start">KG–100    /    Ürün detayı</text>
+<text x="221" y="286" fill="#142635" font-size="19" font-weight="700" text-anchor="start">KG-100    /    Ürün detayı</text>
 <text x="221" y="321" fill="#485e6f" font-size="16" font-weight="400" text-anchor="start">/tr/jeneratorler/kg-100</text>
 <rect x="689" y="287" width="174" height="42" rx="6" fill="#142635"/>
 <text x="776.0" y="313.0" fill="#f3f6fc" font-size="15" font-weight="700" text-anchor="middle">Teklif iste   →</text>

@@ -109,7 +109,7 @@ Sizin adınıza çalışan bir ajanın yetki kaydında kendi işlem hakkınızı
 
 ### Dış taraf erişimi verin
 
-Başka bir kuruluşun çalışanı kendi [Rebirth Hesabı](hesap.md) ile, kuruluşu adına tarihli görevle ve sınırlı erişimle çalışır. Bu, Yönetim Merkezi’nin yeteneğidir. [B2B](b2b.md#erisim) bayi çalışanları, [WORK](work.md) dış katılımcıları, [Servis Yönetimi](servis-yonetimi.md) yetkili servisleri, [C2C Pazaryeri](c2c.md) kurumsal satıcıları ve [LMS](lms.md) dış öğrenenleri aynı kuralı kullanır. Görev bitince ilgili erişim kapanır.
+Başka bir kuruluşun çalışanı kendi [Rebirth Hesabı](hesap.md) ile, kuruluşu adına tarihli görevle ve sınırlı erişimle çalışır. Bu, Yönetim Merkezi’nin yeteneğidir. [B2B](b2b.md#erisim) bayi çalışanları, [WORK](work.md) dış katılımcıları, [Servis Yönetimi](servis-yonetimi.md) yetkili servisleri, [C2C Pazaryeri](c2c.md) kurumsal satıcıları [LMS](lms.md) dış öğrenenleri ve [HR](hr.md#bordro) bordro paketini açan dış mali müşavir aynı kuralı kullanır. Daveti ürünün içinden başlatsanız da erişim burada verilir ve burada görünür. Görev bitince ilgili erişim kapanır.
 
 [B2B portalında](b2b.md#erisim) dış taraf erişimini satıcı şirket, portal ve bayi kuruluşuyla sınırlarsınız. Çalışan kendi [Rebirth Hesabı](hesap.md) ile girer ve geçerli görevi olan kuruluşu seçer. Bayinin portal yöneticisi bu sınırlar içinde sipariş, onay ve ekstre rollerini ayrı ayrı verir. Görev bitince ilgili erişim kapanır. Satıcının portal ayarlarını yönetme yetkisi bayi bakiyelerini veya siparişlerini okuma hakkı vermez.
 
@@ -128,7 +128,7 @@ Kurumunuzun kullandığı kimlik sağlayıcısını **Kurumsal giriş** ile bağ
 | Uygulamalar | Şirkette etkin uygulamaları ve bunlara kimlerin eriştiğini incelersiniz. |
 | [Lisanslar ve Abonelikler](../platform/lisans-denetimi.md) | Kullanıcı kapasitesini, atamaları ve yenileme tarihlerini izlersiniz. Satın alma ve yenileme için Store’a geçersiniz. Lisans Merkezi hakkın kaynağıdır; Yönetim Merkezi düğümdeki tahsisi ve kişiye atamayı, Store edinme ve talepleri gösterir. |
 | Güvenlik | Şirketin doğrulama koşullarını, [kurumsal girişi](#kurumsal-giris), alan adlarını, erişim risklerini ve yönetici erişimini kurtarma seçeneklerini kontrol edersiniz. |
-| [Yapay zekâ ve Ajanlar](../platform/rebirth-ai.md) | Hangi ajanın hangi şirket verisini okuyabileceğini, ne önerebileceğini ve hangi işlemler için onay isteyeceğini belirlersiniz. |
+| [Yapay zekâ ve Ajanlar](../platform/rebirth-ai.md) | Hangi ajanın hangi şirket verisini okuyabileceğini, ne önerebileceğini ve hangi işlemler için onay isteyeceğini belirlersiniz. **Modeller ve kullanım** bölümünde açık modelleri, kullanım bütçesini ve harcanan krediyi görürsünüz. |
 | Bağlantılar | [Bağlantılarım](baglantilarim.md) üzerinden şirket hesaplarını, kullanım izinlerini ve bir bağlantıyı kaldırmanın etkisini incelersiniz. |
 | [Yapılandırma](../platform/yapilandirma.md) | Şirketin ortak tanımlarını, varsayılanlarını ve uygulamaların kullandığı politikaları düzenlersiniz. |
 | [Denetim](../platform/denetim.md) | Bir yetkiyi kimin, ne zaman ve hangi kapsamda değiştirdiğini, başarısız girişleri ve yeni cihazları izlersiniz. |

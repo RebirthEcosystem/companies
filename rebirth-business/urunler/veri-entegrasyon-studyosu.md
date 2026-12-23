@@ -52,7 +52,7 @@ Eski ticari yazılımınızdan topluca geçerken Stüdyo’nun içindeki **Geçi
 
 Asistan, fatura satırlarının hangi stoklara, belgelerin hangi carilere bağlı olduğunu inceler. Örneğin bu dosyalarda stoklarla cariler birbirinden bağımsız hazırlanabilir. Faturalar her ikisine, tahsilat eşlemeleri de faturalara ihtiyaç duyar. Asistan bu ilişkilerden bir aktarım sırası çıkarır.
 
-**Açılış bakiyeleri.** Asistan aktarım sırasına bir kesme tarihi koyar. Bu tarihteki açılış stok miktarlarını ve değerlerini, açık cari kalemleri ve açılış fişini ayrı adım olarak hazırlar. Kesme tarihinden önceki hareketler geçmiş kayıt olarak okunur, açılış bakiyesini ikinci kez oluşturmaz.
+**Açılış bakiyeleri.** Asistan aktarım sırasına bir kesme tarihi koyar. Bu tarihteki açılış stok miktarlarını ve değerlerini, açık cari kalemleri ve açılış fişini ayrı adım olarak hazırlar. Kesme tarihinden önceki hareketler geçmiş kayıt olarak okunur, açılış bakiyesini ikinci kez oluşturmaz. Geçmiş faturalar e-belge olarak yeniden gönderilmez, stoktan ikinci kez düşmez.
 
 ### Önce prova, sonra yetkili aktarım
 

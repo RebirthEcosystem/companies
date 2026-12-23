@@ -10,7 +10,7 @@
 <rect x="400" y="80" width="414" height="80" rx="10" fill="#1b2b3e"/>
 <text x="416" y="106" fill="#b1bfd1" font-size="15" font-weight="400" text-anchor="start">Sipariş 1824  /  Şirketi teyit edin</text>
 <text x="416" y="144" fill="#ffcd82" font-size="21" font-weight="700" text-anchor="start">İnşaat A.Ş.</text>
-<text x="28" y="197" fill="#f3f6fc" font-size="15" font-weight="700" text-anchor="start">Mobilya A.Ş.    /    F–1048    /    100.000 TL</text>
+<text x="28" y="197" fill="#f3f6fc" font-size="15" font-weight="700" text-anchor="start">Mobilya A.Ş.    /    F-1048    /    100.000 TL</text>
 <path d="M60 226 H778" stroke="#35475e" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="113" y="219" width="14" height="14" rx="7" fill="#87bcff"/>
 <text x="120" y="268" fill="#87bcff" font-size="15" font-weight="700" text-anchor="middle">28 Ara 2026  ·  Fatura</text>

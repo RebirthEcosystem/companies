@@ -2,7 +2,7 @@
 <rect x="0" y="0" width="880" height="395" fill="#191b21" rx="19" stroke="none"/>
 <rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
 <text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">BARKOD OKUMA    /    M2</text>
-<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">ERP ürün kartı    ·    Varyantlar</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Ürün kartı    ·    Varyantlar</text>
 <text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Aynı sandalye, iki farklı barkod</text>
 <rect x="25" y="112" width="186" height="96" fill="#efecdf" rx="6" stroke="none"/>
 <rect x="45" y="127" width="2" height="37" fill="#191b21" rx="0" stroke="none"/>

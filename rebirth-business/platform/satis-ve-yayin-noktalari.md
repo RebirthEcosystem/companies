@@ -57,6 +57,6 @@ M2 sandalyeyi pazaryerindeki A mağazasına atar, B mağazasını kapsam dışı
 
 [Rebirth CMS’te ortak ürün kartından](../urunler/cms.md#vitrin) siteyi seçtiğinizde CMS aynı ortak kayda atamayı yazar ve site için gerekli alanları kontrol eder. Ürünü ana sayfadaki bir seçkiye eklemek ikinci bir atama oluşturmaz.
 
-Bayi portalında fiyat ve uygunluk ERP’den gelir. Diğer noktalarda Orbit bağlıysa noktaya özel başlığı, görseli, kategori eşlemesini ve satışa sunulan miktarı orada yönetirsiniz. ERP’de [Satış Noktası Performansı](../urunler/erp.md#noktalar) satış belgesindeki noktayı esas alır. Bir satış noktasını tanımlamak için Orbit satın almanız gerekmez.
+Bayi portalında fiyat ve uygunluk Ticari Çekirdek’ten gelir. Diğer noktalarda Orbit bağlıysa noktaya özel başlığı, görseli, kategori eşlemesini ve satışa sunulan miktarı orada yönetirsiniz. ERP’de [Satış Noktası Performansı](../urunler/erp.md#noktalar) satış belgesindeki noktayı esas alır. Bir satış noktasını tanımlamak için Orbit satın almanız gerekmez.
 
 [Entegrasyon Merkezi](../urunler/entegrasyon.md) · [Ürün haritası](../README.md)

@@ -1,6 +1,6 @@
 # Rebirth Lisans Denetimi
 
-21 Aralık 2026 · [Lisans Merkezi](lisans-sistemi.md) · [Store](../urunler/store.md) · [Yönetim Merkezi](../urunler/yonetim.md)
+23 Aralık 2026 · [Lisans Merkezi](lisans-sistemi.md) · [Store](../urunler/store.md) · [Yönetim Merkezi](../urunler/yonetim.md)
 
 **Bir işlem durduğunda eksik olan hakkı, atamayı veya yetkiyi ve kimin ne yapabileceğini görün.** Kurumun bir uygulamayı satın alması, çalışanların o uygulamadaki her işlemi yapabileceği anlamına gelmez.
 
@@ -45,7 +45,7 @@ Daraltmadan önce önizleme, yeni sınırı aşan kaynakları gösterir. Kurumun
 | Profil | Belge düğüme nasıl ulaşır? |
 |---|---|
 | Bağlı | Düğüm lisans hizmetiyle çevrimiçi belge alışverişi yapar. |
-| Kısıtlı | Lisans ve güncelleme bağlantısı kullanılabilir. Müşterinin ayrıca açtığı herkese açık yayın noktası yayını sipariş veya stok çekme yetkisi vermez. |
+| Kısıtlı | Lisans ve güncelleme bağlantısı kullanılabilir. Müşterinin ayrıca açtığı herkese açık yayın ve e-belge alışverişi sipariş veya stok çekme yetkisi vermez. |
 | Kapalı ağ | Yetkili kişi düğümün istek dosyasını taşır ve düğüme özel imzalı yanıtı yükler. Elle belge yükleme yalnızca bu profilde açıktır. |
 
 Bağlantı koptuğunda çevrimdışı tolerans devreye girer. Bağlantı geri gelmeden tolerans biterse düğüm **Lisans süreklilik modu**na geçer. Satış, iade, mali belge, mal kabulü, açık siparişin sevkiyatı ve irsaliyesi, atölye bildirimi, okuma ve dışa aktarma sürer. Yeni kullanıcı, yeni şirket, yapılandırma değişikliği, yeni kampanya ve yeni otomasyon akışı durur. Bağlantı dönünce lisans belgesi yenilenir ve sınırlama kalkar. Kapalı ağda acil uzatma kodu ilgili düğüme ve belge sürümüne bağlıdır, tek kullanımlıktır ve süreyle sınırlıdır.
