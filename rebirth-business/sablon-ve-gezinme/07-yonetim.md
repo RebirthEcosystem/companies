@@ -1,10 +1,12 @@
-# Yönetim ailesi gezinmesi · Taslak 2.1
+# Yönetim ailesi gezinmesi · Taslak 3
+
+Taslak 3 (23 Aralık): Güvenlik'in içi yazıldı; Store'da faturalar ve deneme isteği, bağlantıda hesap değiştirme, lisans dökümü ve bildirimleri işlendi. **M** 23 Aralık'ta onaylanan yeni davranıştır.
 
 Taslak 2.1: Tur 8 çapraz denetimi (hazır rolün kapsamı, Store'un telefon adı, göndermeler).
 
 Taslak 2: ChatGPT'nin 21 Aralık değerlendirmesi işlendi (bölüm 12). Fiyatı görme yetkisi (§4.1) ve düğümler arası tahsis (§6.1) Mustafa tarafından onaylandı (21 Aralık).
 
-21 Aralık 2026 · Tur 2. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.6'ya ve [ortak ekranlara](06-ortak-ekranlar.md) dayanır; onlarda yazılan burada yinelenmez.
+21 Aralık 2026 · Tur 2. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.7'ye ve [ortak ekranlara](06-ortak-ekranlar.md) dayanır; onlarda yazılan burada yinelenmez.
 
 **Kapsam:** Yönetim Merkezi · Store · Bağlantılarım · Lisans Merkezi (yalnız müşteri yetkilisi görünümü; KontrolSoft ve iş ortağı görünümü 12 §11'de).
 
@@ -95,43 +97,54 @@ On bölüm üç grupta durur; grup adları tıklanmaz.
 
 | Grup | Öğe | İhtiyaç | Diğer yollar | Neden burada | Kaynak |
 |---|---|---|---|---|---|
-| — | **Genel bakış** | Bugün ilgilenmem gerekenler: davet, biten vekâlet, boş hak, incelenecek erişim | Merkez logosu; İşlerim (bana atanan incelemeler) | Başlangıç (P5) | K |
-| Kişi ve yetki | **Organizasyon** | Şirket, işletme, şube, birim, depo, tesis, mali dönem | HR'da nakil; Yapılandırma | Yetkinin kapsamı buradan gelir | K |
+| — | **Genel bakış** | Bugün ilgilenmem gerekenler: davet, biten vekâlet, boş hak, incelenecek erişim, bekleyen erişim istekleri, doğrulaması eksik kişi sayısı | Merkez logosu; İşlerim (bana atanan incelemeler) | Başlangıç (P5) | K |
+| Kişi ve yetki | **Organizasyon** | Şirket, işletme, şube, birim, depo, tesis, mali dönem, **çalışma saatleri ve tatil günleri** (tek kayıt, Ö; ortak takvim ve Destek Masası buradan okur). Görünüm: **Şema** (M) | HR'da nakil; Yapılandırma | Yetkinin kapsamı buradan gelir | K |
 | Kişi ve yetki | **Kullanıcılar ve Yetkiler** | Davet, rol, kapsam, ayrılış | Kişi kartı; uyarıdaki bağlantı; komut | Merkezin asıl işi | K |
-| Kişi ve yetki | **Yapay zekâ ve Ajanlar** | Hangi ajan neyi okur, neyi önerir, nerede durur; hizmet kimlikleri | AI Asistan'daki "kimin adına" satırı | Ajan da yetkilidir; insanın yanında durur | K |
+| Kişi ve yetki | **Yapay zekâ ve Ajanlar** | Hangi ajan neyi okur, neyi önerir, nerede durur; hizmet kimlikleri; **Dış istemciler** (K `rebirth-ai.md`): Rebirth'e erişen dış asistan ve uygulamalar, API anahtarları; izin, son erişim, geri al. Varsayılan salt okunurdur | AI Asistan'daki "kimin adına" satırı | Ajan da yetkilidir; insanın yanında durur | K |
 | Uygulama ve hak | **Uygulamalar** | Şirkette hangisi etkin, kim kullanıyor; devre dışı bırakmak | Store › Edindiklerimiz | Kullanımı yönetmek; edinmek Store'da | K |
 | Uygulama ve hak | **Lisanslar ve Abonelikler** | Kaç boş hak var, kime atandı, ne zaman yenilenir | Kişi kartı; Store | Atama buradadır | K |
 | Uygulama ve hak | **Bağlantılar** | Şirketin bağlı hesapları | Komut; uygulamadaki kesik bağlantı uyarısı | Bağlantılarım'ı **şirket kapsamında** açar; ikinci liste değildir | K |
-| Kural ve kayıt | **Güvenlik** | Doğrulama koşulu, riskler, yönetici erişimini kurtarma | Genel bakıştaki uyarı | Şirketin kuralı; kişinin güvenliği Hesap'ta | K |
-| Kural ve kayıt | **Yapılandırma** | Ortak tanımlar, varsayılanlar, politikalar | Uygulama ayarlarındaki bağlantı | Birden çok uygulamanın paylaştığı tanım | K |
-| Kural ve kayıt | **Denetim** | Kim, ne zaman, neyi değiştirdi | Kişi ve rol kartındaki Geçmiş | Kanıt; salt okunur | K |
+| Kural ve kayıt | **Güvenlik** (§3.3.1) | Doğrulama koşulu, riskler, alan adları, yönetici erişimini kurtarma | Genel bakıştaki uyarı | Şirketin kuralı; kişinin güvenliği Hesap'ta | K |
+| Kural ve kayıt | **Yapılandırma** | Ortak tanımlar, varsayılanlar, politikalar; **Dış bağlantı izinleri** (ikisi de kapalı gelir, K): bulut uygulamalarını aramaya katmak · denetim özetini dışarıda tutmak | Uygulama ayarlarındaki bağlantı | Birden çok uygulamanın paylaştığı tanım | K |
+| Kural ve kayıt | **Denetim** | Kim, ne zaman, neyi değiştirdi. Görünüm: **Girişler** (M): başarısız giriş, yeni cihaz, kilitlenme; kişisel hesapta yalnız bu şirketin kapsamı | Kişi ve rol kartındaki Geçmiş | Kanıt; salt okunur | K |
 
 ### 3.3 Kullanıcılar ve Yetkiler'in sekmeleri
 
 | Sekme | İhtiyaç | Not |
 |---|---|---|
-| **Kullanıcılar** (görünümler: etkin · davet bekleyen · askıda · ayrılan) | Kişiyi bulmak | Görünüm satır değildir (G4) |
+| **Kullanıcılar** (görünümler: etkin · davet bekleyen · askıda · ayrılan · **doğrulaması eksik** · **uzun süredir girmeyen** (M)) | Kişiyi bulmak | Görünüm satır değildir (G4). Hesap kendiliğinden kapanmaz, kişi puanlanmaz |
 | **Roller ve gruplar** | İzin paketini düzenlemek | Kaydetmeden önce prova (K) |
-| **Vekâletler** | İzinli yöneticinin yerine geçeni belirlemek | Kapsam ve bitiş tarihi zorunlu (K) |
+| **Vekâletler** | İzinli yöneticinin yerine geçeni belirlemek | Kapsam ve bitiş tarihi zorunlu (K). Kişinin **Yokluğumda** ile seçtiği vekil de buradadır (06 §5.2) |
 | **Dış taraflar** | Bayi çalışanı, dış teknisyen, müşavir | B2B, WORK, Servis, LMS ve C2C'nin **tek** dış erişim ekranı (K) |
 | **Erişim Gezgini** | "Bu kişi neyi yapabilir?" ve "Bunu kim yapabilir?" | İki yön, üstte iki düğme (K). Uyarıdan gelen kişi ve işlem seçili açılır |
 | **Devirler** | Ayrılanın sorumlusuz kalan işleri | Bana atananlar İşlerim'e düşer (K) |
 
 **Veri talebi yetkilisi** bu sekmeleri görmez; işi Kişi ve Kuruluş'tadır, İşlerim'den açılır (K).
 
+#### 3.3.1 Güvenlik'in bölümleri
+
+| Bölüm | İçerik | Kaynak |
+|---|---|---|
+| **Doğrulama koşulları** | Kimden hangi doğrulama istenir. Güvenli oturum süresi ve erişimi hemen durdurma her kurulumda vardır | K |
+| **Riskler** | İncelenecek erişimler | K |
+| **Alan adları** | Şirketin alan adını doğrulamak, yönetilen hesapları görmek. O adresle açılmış kişisel hesap kendiliğinden yönetilen olmaz; kişiye sorulur (06 §10.2) | K `cekirdek.md` |
+| **Kurumsal giriş** (yalnız kullanan kurumda) | Kurumun kendi kimlik sağlayıcısı (Microsoft, Google…). Sağlayıcı erişilemezse **yerel kurtarma girişi** açık kalır | M |
+| **İzin verilen sağlayıcılar** | Şirket bağlantılarında kullanılabilecek sağlayıcılar; varsayılan serbest, kişisel alana uygulanmaz | M |
+| **Yönetici kurtarma** | Yönetici kilitlenirse | K |
+
 ### 3.4 Sağ panel ve açılırlar
 
 | Yer | İçerik |
 |---|---|
 | Sağ panel | Seçili kişi: roller, kapsam, uygulamalar, oturumlar, son değişiklik. İkinci sekme AI Asistan (P8) |
-| Listede **Yeni ▾** | Kişi davet et · Dış taraf ekle · Rol · Grup · Vekâlet |
+| Listede **Yeni ▾** | Kişi davet et · **Hesapsız çalışan** (K; istasyonda çalışan usta) · Dış taraf ekle · Rol · Grup · Vekâlet |
 | Organizasyon › **Ekle ▾** | Şirket (kapasite aşılırsa ticari onay, K) · İşletme · Şube · Birim · Depo · Tesis |
 
 ### 3.5 Kayıt eylemleri
 
 | Kayıt | Birincil | Dönüşümler | Daha fazla |
 |---|---|---|---|
-| Kişi | **Yetkileri düzenle** → Prova → Uygula | Uygulama ata · Vekâlet ver | Erişim Gezgini'nde aç · **Ayrılışı başlat** · **Erişimi hemen durdur** · Geçmiş |
+| Kişi | **Yetkileri düzenle** → Prova → Uygula | Uygulama ata · Vekâlet ver | Erişim Gezgini'nde aç · **Kart ve PIN** (hesapsız çalışanda birincil) · **Ayrılışı başlat** · **Erişimi hemen durdur** · Geçmiş |
 | Davet | Yeniden gönder | Rolü değiştir | İptal et |
 | Rol, grup | Düzenle → Prova → Uygula | Kopyala | Kullananları gör · Arşivle |
 | Birim | Taşı → Prova → Uygula | Yönetici ata (tarihli) | Geçmiş |
@@ -150,6 +163,8 @@ On bölüm üç grupta durur; grup adları tıklanmaz.
 `Genel bakış | Kullanıcılar | + | Ara`
 
 `+`: Kişi davet et · Vekâlet ver. Kişi kartında **Erişimi hemen durdur** vardır: güvenlik olayı masa başını beklemez. Ekran sırayla kişiyi ve şirketi, durdurulacak kapsamı (oturumlar, roller, belirteçler) gösterir, yöneticiden yeniden kimlik doğrulaması ister ve sonucu Denetim'e yazar. Bağlantısız cihazda kesintinin ne zaman gerçekleşeceği ayrıca yazar (K). Rol tasarımı, birim taşıma, politika ve denetim masaüstündedir.
+
+**Sonraya bırakılanlar:** ağ ve konum koşulu · dizin eşitleme · dönemsel erişim incelemesi · kurala göre atama · cihaz envanteri.
 
 ---
 
@@ -173,8 +188,9 @@ On bölüm üç grupta durur; grup adları tıklanmaz.
 |---|---|---|---|---|
 | **Keşfet** | Uygulama, eklenti, bağlantı, paket ya da hizmet bulmak | Aramadaki Edinilebilir; lisans engeli | Başlangıç; türler sayfada süzgeçtir, menü satırı değildir (G4) | K |
 | **Edindiklerimiz** (Y2) | Edindiklerimizi görmek, kurulumu tamamlamak | Yönetim › Uygulamalar | "Zaten var mı?" sorusu satın almadan önce gelir | K |
-| **Lisanslarım** | Satın almadan önce boş hak var mı | Yönetim › Lisanslar ve Abonelikler | Gereksiz alımı önler. Salt okunur; atama Yönetim'de, dayanak Lisans Merkezi'nde | K |
-| **Aboneliklerim** | Yenileme tarihi, yenilemek, iptal | Yenileme bildirimi | Ticari dönem Store'un işidir | K |
+| **Lisanslarım** | Satın almadan önce boş hak var mı. Bölümler: **Haklar · Kapasite · Bakiyeler** (yapay zekâ kredisi, SMS; düşükse "Ek paket al"; K) | Yönetim › Lisanslar ve Abonelikler | Gereksiz alımı önler. Salt okunur; atama Yönetim'de, dayanak Lisans Merkezi'nde | K |
+| **Aboneliklerim** | Yenileme tarihi, yenilemek, iptal. **Ödeme gecikmesi** aşamasıyla yazar: ne zaman ne kapanacak (K; yalnız ticari yetkiliye). Varsa **Rebirth iş ortağının** adı ve iletişimi (M) | Yenileme bildirimi | Ticari dönem Store'un işidir | K |
+| **Faturalar ve ödeme** | Rebirth faturaları · ödeme yöntemi · fatura bilgileri | Yenileme bildirimi | Dört ayrı yetki: fiyatı görmek, satın almak, faturayı görmek, ödeme bilgisini değiştirmek | M |
 | **Talepler** | İstediğim ne oldu; bekleyen talepler | İşlerim (Beklediklerim, Onayımda) | Talebin geçmişi; karar kartı İşlerim'dekiyle aynıdır | K akış, Ö satır |
 
 ### 4.3 Yol ve eylemler
@@ -183,14 +199,16 @@ On bölüm üç grupta durur; grup adları tıklanmaz.
 
 | Yer | Eylem |
 |---|---|
-| Ürün sayfası | Satın al ya da İste · Paketleri karşılaştır · Neyle çalışır · Zaten sahipsek **Aç** |
+| Ürün sayfası | Satın al ya da İste · Paketleri karşılaştır · Neyle çalışır · **Deneme iste** (M; yalnız deneme verilen üründe) · Zaten sahipsek **Aç** |
 | Sipariş özeti | Kurum, ürün, kapasite, dönem ve toplam birlikte; düğme ne olacağını söyler: "5 kullanıcı hakkı satın al". `Ctrl Enter` yalnız son kontrolü açar (E5) |
 | Edinildi | **Sıradaki adım tek düğmedir**, türe göre: uygulama → *Kişilere ata* (Yönetim) · bağlantı → *Hesabı bağla* (Bağlantılarım) · şablon → *Çıktı seçeneklerinde gör* · kapasite → *Atamaya dön* |
 | Abonelik | Yenile · Kapasite değiştir → sınırı aşacak kaynakların önizlemesi (K) · Aboneliği iptal et (kayıtların okunur ve dışa aktarılır kaldığı yazar, K) |
 
+**Deneme (M) kendiliğinden açılmaz:** talep KontrolSoft'a gider, incelenir, uygun bulunursa açılır (12 §11.3). Durumu Talepler'dedir; açılınca Edindiklerimiz'de "Denemede" ve bitiş tarihi yazar. Bitince habersiz ücret alınmaz.
+
 **Kurulu ama atanmamış uygulama Hub'da görünmez.** Satın alan kişi bunu "olmadı" sanmasın diye Edinildi ekranı atama adımını açıkça söyler.
 
-**Telefon:** `Keşfet | Edindiklerimiz | Talepler | Ara`. Satın alma ve onay yapılabilir; paket karşılaştırma tek sütuna iner. `+` yoktur. **Sağ tık menüsü yoktur:** sık yinelenen kayıt işi değildir.
+**Telefon:** `Keşfet | Edindiklerimiz | Talepler | Ara`. Satın alma ve onay yapılabilir; paket karşılaştırma tek sütuna iner. `+` yoktur. **Sağ tık menüsü yoktur:** sık yinelenen kayıt işi değildir. **Sonraya bırakılanlar:** teklif isteme ve indirim kodu · yayıncı paneli · değerlendirme.
 
 ---
 
@@ -203,17 +221,21 @@ On bölüm üç grupta durur; grup adları tıklanmaz.
 | Öğe | İhtiyaç | Diğer yollar | Neden burada |
 |---|---|---|---|
 | **Şirket bağlantıları** · **Kişisel bağlantılarım** sekmeleri | Hesabın sahibini karıştırmamak | Hesap; Yönetim Merkezi | Sahiplik ilk ayrımdır (K). Şirket sekmesi yalnız yetkiliye çizilir |
-| Süzgeç: Sorunlu · Uygulama | Yetkisi biten hesabı bulmak | Bildirim | Sorunlu olan üstte |
+| Arama · süzgeç: Sorunlu · **Yetkisi yakında bitecek** · Uygulama · Sahip · Kullanılmayan (M) | Yetkisi biten hesabı bulmak | Bildirim | Sorunlu olan üstte; yetkisi bitmeden sorumluya haber gider |
 | **Bağlantı ekle** | Yeni hesap bağlamak | Store'da bağlayıcı kurulunca "Hesabı bağla" | Bağlayıcı kurulu değilse Store'daki sayfasını açar |
+| Şirket sekmesinde **Kişisel bağlantı kullanan işler** (M) | Ayrılınca duracak akışı önceden görmek | Ayrılış ekranı | Yalnız hangi akışın kime bağlı olduğu yazar; kişisel hesabın adresi ve içeriği yazmaz. Yönetici akışı durdurabilir, bağlantıyı kesemez |
 
-**Bağlantı kartı** (sağda, ayrıntı): sahibi ve bağlayan kişi · kullanan uygulama, ajan ve akışlar, her birinin izni · sağlık · tüketim · son işlemler (K).
+**Bağlantı kartı** (sağda, ayrıntı): sahibi ve bağlayan kişi · kullanan uygulama, ajan ve akışlar, her birinin izni · sağlık · tüketim · son işlemler (K) · **dış hesabın verdiği yetkiler** (M; gerçek erişim, bununla Rebirth izninin kesişimidir). Sır gösterilmez.
 
 | Eylem | Davranış |
 |---|---|
 | **Yetkiyi yenile** (sorunluyken birincil) | Hesabı yeniden doğrular; bekleyen gönderimleri yinelemez (K) |
 | İzinleri düzenle | Uygulama, ajan ya da akış bazında daralt, kaldır |
 | Sına | Sonucu yazar; kayıtlı değeri göstermez (K) |
-| **Kaldır** | Önce etki listesi: hangi işlem duracak. Yalnız bir uygulamanın iznini kaldırmak seçenek olarak önce sunulur (K) |
+| **Sorumluyu değiştir** (M) | Bağlı hesaba dokunmaz |
+| **Başka hesaba geç** (M) | Yeni hesap bağlanır → verdiği kapsam ve etkilenen akışlar görünür → yetkili kişi bağları **yeniden onaylar** → sonra eski bağlantı durur. **Eski izinler yeni hesaba kendiliğinden geçmez** |
+| **Durdur · Sürdür** | Bütün kullanımı durdurur, kaydı ve izinleri korur (K) |
+| **Kaldır** | Önce etki listesi: hangi işlem duracak. Listedeki uygulama **Başka bağlantıya geçir** ile önce taşınabilir (K). Yalnız bir uygulamanın iznini kaldırmak seçenek olarak önce sunulur (K) |
 
 **Sağ tık:** Aç · Sına · Yetkiyi yenile. Kaldır yoktur. **Telefon:** Hesap'tan açılır; durum görmek ve yetki yenilemek vardır.
 
@@ -232,10 +254,14 @@ Günlük ekran değildir; sözleşme, denetim ve düğüm değişikliğinde aç�
 | Öğe | İhtiyaç | Diğer yollar | Neden burada | Kaynak |
 |---|---|---|---|---|
 | **Genel bakış** | Geçerli haklar, yaklaşan tarihler | Store › Aboneliklerim | Rol seçimine göre açılır | K |
-| **Haklar** | Ürün, yetenek, kapasite, tüketim ve her birinin dayanağı (hak defteri) | "Hakkın kaynağını gör" | Değiştirilemez kayıt | K |
-| **Düğümler** | Hangi hak hangi düğümde; belge güncel mi | Node Admin (teknik yüz) | Tahsis burada, işletim Node Admin'de | K |
+| **Haklar** | Ürün, yetenek, kapasite, tüketim ve her birinin dayanağı (hak defteri); **hak · tahsis · kullanılan · kalan · son ölçüm** (canlıda var). Ölçülmeyen sıfır yazılmaz. **Döküm al** (M; tarihli) | "Hakkın kaynağını gör" | Değiştirilemez kayıt | K |
+| **Düğümler** | Hangi hak hangi düğümde; belge güncel mi · **Yeni düğüm kaydet** (kayıt kodu) · **Çevrimdışı belge**: kapalı ağ düğümünün istek dosyası işlenir, imzalı belge iner (ikisi canlıda var) · kapalı ağda **Güncelleme paketini indir** (M) | Node Admin (teknik yüz) | Tahsis burada, işletim Node Admin'de | K |
 | **Sözleşmeler** | Taraflar, dönem, destek seviyesi | — | Destek seviyesi yalnız sözleşmededir | K |
 | **Lisans işleri** (Y4) | İş ortağının açtığı talep ne durumda | Store › Talepler | İşlerim'le karışmaz | K |
+
+Belgeye, koda ya da pakete ulaşmak kurmak, kanal değiştirmek ya da hak imzalamak demek değildir; dosya internete bağlı başka cihazdan taşınabilir.
+
+**Bildirimler (M):** hak bitişi, kapasite sınırı, yarım kalan aktarım ve bekleyen talep için e-posta; kişi türleri seçer, hak bitişi kapatılamaz. Rebirth'ün çalışmasına bağlı değildir.
 
 Birincil eylem **Ek hak iste**'dir ve Store'a ya da iş ortağına götürür (K). Birden çok görevi olan kişi hangi kurum ve rolle çalıştığını girişte seçer (K); üst çubukta rolü yazar. Telefonda okunur; alt çubuğu yoktur, bölümler tek sayfada açılır.
 

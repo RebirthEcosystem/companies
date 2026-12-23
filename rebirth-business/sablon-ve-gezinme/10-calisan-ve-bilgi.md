@@ -1,6 +1,8 @@
-# Çalışan ve bilgi ailesi gezinmesi · Taslak 2
+# Çalışan ve bilgi ailesi gezinmesi · Taslak 3
 
-21 Aralık 2026 · Tur 5; ChatGPT değerlendirmesi işlendi, sonuçlar bölüm 9'da. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.6'ya ve [ortak ekranlara](06-ortak-ekranlar.md) dayanır; onlarda yazılan burada yinelenmez.
+Taslak 3 (23 Aralık): dış inceleme ve Mustafa'nın onayları işlendi. **M** 23 Aralık'ta onaylanan yeni davranıştır. **Raporlar** ortak ekranı ürüne süzülü açar; toplantı, izin, vardiya ve oturum **ortak takvimde** birleşir (15 §1–2).
+
+21 Aralık 2026 · Tur 5; ChatGPT değerlendirmesi işlendi, sonuçlar bölüm 9'da. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.7'ye ve [ortak ekranlara](06-ortak-ekranlar.md) dayanır; onlarda yazılan burada yinelenmez.
 
 **Kapsam:** [HR](#hr) (İK, yönetici, çalışan) · [WORK](#work) · [LMS](#lms) (koordinatör, eğitici, öğrenen) · [Meridian](#meridian). Bir ürünün ekranını yapan yalnız bölüm 1'i ve o ürünün bölümünü okur.
 
@@ -97,17 +99,20 @@ Hiçbiri Tezgâh değildir. DS 03 WORK'e isteğe bağlı çoklu pencere tanır; 
 | Öğe | İhtiyaç | Diğer yollar | Neden burada | Kaynak |
 |---|---|---|---|---|
 | **Bugün** | Süresi dolan bildirim, bekleyen talep, bugün başlayan ve ayrılan | Home kartı | Başlangıç | K içerik |
-| **Çalışanlar** (görünümler: Aktif · Başlayacak · Ayrılan) | Kişinin istihdamı | Kişi kartı; komut | Ana kayıt; bayi ve taşeron çalışanı burada **görünmez** (K) | K |
-| **Talepler** (İzin · Avans · Masraf · Belge) | Bekleyen talebi izlemek, onaycısız kalanı yönlendirmek | İşlerim (yalnız bana düşen) | Kararı yönetici verir; İK akışı görür | K |
+| **Çalışanlar** (görünümler: Aktif · Başlayacak · Ayrılan · **Zimmetler** (M; ERP olmadan da çalışır)) | Kişinin istihdamı | Kişi kartı; komut | Ana kayıt; bayi ve taşeron çalışanı burada **görünmez** (K) | K |
+| **Talepler** (İzin · Avans · Masraf · Belge · **Fazla çalışma** (K; MRP ister, HR onaylar) · **Bilgi değişikliği** (M)) | Bekleyen talebi izlemek, onaycısız kalanı yönlendirmek | İşlerim (yalnız bana düşen) | Kararı yönetici verir; İK akışı görür | K |
 | **İzin takvimi** | Şube bazında kim yok | Talepteki kadro şeridi | Zaman eksenli iştir | K |
-| **Devam ve puantaj** | Eksik giriş, fazla çalışma, vardiya | Çalışan kartı | Bordronun girdisi | K |
+| **Devam ve puantaj** (Günler · **Vardiyalar**: haftalık tablo, atama; K) | Eksik giriş, fazla çalışma, vardiya | Çalışan kartı | Bordronun girdisi. **Elle giriş ve düzeltme** yönetici onaylıdır; özgün kayıt ve gerekçe korunur (K) | K |
 | **Bordro dönemleri** | Farkı incelemek, mühürlemek, sonucu almak | Bugün | Dönemlik iş; ayrı yetki | K |
-| **Süreler** | Bildirim, izin yenileme, muayene | İşlerim | Kanıtla kapanan yükümlülükler | K |
+| **Süreler** | Bildirim, izin yenileme, muayene | İşlerim | Kanıtla kapanan yükümlülükler. **Kural değişikliği** görünümü yeni kural sürümü gelince çıkar: etkilenen talepler ve çalışanlar (K) | K |
 | **Özlük belgeleri** (Eksik · Süresi dolan · İmha önerisi) | Belge tamlığı | Çalışan kartı | Bütün çalışanlar için kuyruk | K |
+| **Hedefler ve değerlendirmeler** (yalnız yetkilide) | Dönemi başlatmak, yazmayanı görmek | Çalışan kartı | Puan ve sıralama yoktur | M |
+| **Raporlar** | Kadro, giriş ve çıkış, izin yükü, fazla çalışma | Hub | 15 §2; ücret ve sağlık ayrı yetki, dolaylı çıkarım korunur | M |
 | **Benim** | Kendi iznim, pusulam | Hesap menüsü | §1.1 | Ö |
-| **Ayarlar** | İzin ve kadro kuralları · çalışma düzenleri · belge türleri ve saklama · dış müşavir erişimi | Komut | A7 | K |
+| **Ayarlar** | İzin ve kadro kuralları · çalışma düzenleri ve vardiyalar · giriş noktaları (kart, PIN, QR; K) · belge türleri ve saklama · dış müşavir erişimi | Komut | A7 | K |
 
 **Sade (tek kişi İK'ya da bakıyorsa):** Bugün · Çalışanlar · Talepler · Bordro dönemleri · Benim · Ayarlar. Hedefler (T2a): *İlk çalışanımı ekle · İzin kuralımı seç · İlk bordro girdimi hazırla*.
+**İK uzmanının telefonu:** `Bugün | Talepler | Çalışanlar | Benim` · Ara üst satırda (Ö). Organizasyon şeması çalışan kartının İlgili bölümünden salt okunur açılır (07).
 **Ücret, Sağlık ve Hukuki** için menüde satır yoktur; çalışan kartında bölmedir. Yetkisi olmayana bölmenin adı da sayısı da çizilmez (K).
 
 **Çalışan kartı sekmeleri:** Özet · İstihdam · İzin · Devam · Belgeler · Zimmet · (ayrı yetkiyle) **Hedefler ve değerlendirmeler** · Ücret · Sağlık · Hukuki · Geçmiş.
@@ -116,7 +121,7 @@ Hiçbiri Tezgâh değildir. DS 03 WORK'e isteğe bağlı çoklu pencere tanır; 
 
 | Kayıt | Birincil | Daha fazla |
 |---|---|---|
-| Çalışan | **Değişiklik yap** (terfi, nakil, sözleşme, düzen) → etkisi: bordro, izin, onay rotası, önerilen erişim | Şirket değiştir · Ayrılış başlat · Zimmet ver · Belge iste · Erişimini gör (Yönetim) |
+| Çalışan | **Değişiklik yap** (terfi, nakil, sözleşme, düzen) → etkisi: bordro, izin, onay rotası, önerilen erişim | Şirket değiştir · Ayrılış başlat · Zimmet ver · **Zimmeti geri al** (ikisi de tutanaklı, K) · Belge iste · Erişimini gör (Yönetim) |
 | İşe giriş | Kesinleştir → açılacak işler listesi | Var olan kişiyle eşleştir (insan teyidi, K) |
 | Bordro dönemi | **Mühürle** (farklar incelendiyse) | Müşavire süreli erişim · Sonucu al ve karşılaştır · Fark satırı aç |
 | Ayrılış | Tarihi kesinleştir | Beş sorumlunun durumu (K). "Erişimi durdur" Yönetim'dedir |
@@ -140,7 +145,7 @@ Yönetici ekibinin **Hedefler ve değerlendirmeler**ine yetkisi varsa çalışan
 | Yer | İçerik |
 |---|---|
 | Benim | Kalan izin (dokununca **"Neden bu kadar?"**: kıdem, kullanılan, kuralın sürümü, K) · yaklaşan izin · bekleyen talep |
-| `+` | İzin iste · Avans iste · Masraf gir · Belge iste |
+| `+` | İzin iste · Avans iste · Masraf gir · Belge iste · **Bilgimi güncelle** (M; İK teyit eder. Banka hesabı ayrı doğrulama ister, doğrulanmadan ödemeye yansımaz) |
 | Belgelerim | Ücret pusulası (şirket açtıysa, K) · sözleşme · çalışma belgesi · **Kişisel verilerim** |
 | Taleplerim | Her talep: kimde bekliyor, ne zaman gönderildi, geri çek |
 
@@ -149,6 +154,7 @@ Yönetici ekibinin **Hedefler ve değerlendirmeler**ine yetkisi varsa çalışan
 - **Ortak terminal:** her işlemden sonra oturum kapanır; ekranda önceki kişinin hiçbir bilgisi kalmaz (Ö).
 
 **AI Asistan (HR):** hesabı ve bordro farkını açıklar, eksik belgeyi işaretler. Ücret, sağlık ve hukuki bölmeler özetlere girmez. Kişi puanlamaz, ayrılma riski tahmin etmez (K).
+**Sonraya bırakılanlar:** çalışan anketi · yan haklar. İşe alım ayrı ürün konusudur.
 
 ---
 
@@ -163,11 +169,12 @@ Yönetici ekibinin **Hedefler ve değerlendirmeler**ine yetkisi varsa çalışan
 | Öğe | İhtiyaç | Diğer yollar | Neden burada | Kaynak |
 |---|---|---|---|---|
 | **Bugün** | Bugünkü ve geciken görevlerim, **kabulümü bekleyenler**, dayanağı değişenler, bugünkü toplantı | İşlerim; Home | Başlangıç | K içerik |
-| **Görevler** (görünümler: Bana atanan · Benim açtıklarım · Kabulümü bekleyen · Dayanağı değişen · Kişisel) | Projeden bağımsız bütün görevlerim | İşlerim (yalnız bana atananlar) | Verdiğim işi takip ettiğim yer | K |
-| **Toplantılar** | Gündem, not, sözler | Bildirim; dış takvim | Görevin doğduğu yer | K |
-| **Projeler** · altında sabitlediğim projeler | Projeyi açmak | Komut; ERP finansal proje | Ana kayıt; bilinçli G4 istisnası: açık projeler gün boyu kullanılır | K |
+| **Görevler** (görünümler: Bana atanan · Benim açtıklarım · Kabulümü bekleyen · Dayanağı değişen · Kişisel · **Takip ettiklerim** (M)) | Projeden bağımsız bütün görevlerim | İşlerim (yalnız bana atananlar) | Verdiğim işi takip ettiğim yer. `Liste · Pano · Takvim` seçicisi burada da vardır (Ö) | K |
+| **Toplantılar** | Gündem, not, sözler | Bildirim; AI Calendar | Görevin doğduğu yer. Zamanı ve katılımcısı ortak takvimde, gündemi ve notu WORK'tedir (15 §1) | K |
+| **Projeler** · altında sabitlediğim projeler · görünüm: **Kapalı** (K) | Projeyi açmak | Komut; ERP finansal proje | Ana kayıt; bilinçli G4 istisnası: açık projeler gün boyu kullanılır | K |
 | **Ekip yükü** (yetkiyle) | Kime iş verebilirim | Atama alanındaki müsaitlik | Yalnız toplu yük; kişi ayrıntısı yetkili yöneticide (K) | K |
 | **Efor** (kullanılıyorsa) | Onay bekleyen süre, faturaya aday | Görev | İsteğe bağlı (K) | K |
+| **Raporlar** | Projeler arası gecikme ve tamamlanma | Hub | 15 §2; gizli proje sayıya da girmez | M |
 | **Ayarlar** | Proje ve görev şablonları · tekrarlayan görevler · kabul kuralı · dış katılımcılar | Komut | A7 | K |
 
 **Sade:** Bugün · Görevler · Projeler · Ayarlar. Hedefler: *İlk görevimi yaz · Birine iş ver · İlk projemi aç*.
@@ -179,6 +186,7 @@ Sekmeler: **Genel bakış · Görevler · Toplantılar · Dosyalar · Kişiler**
 Görevler sekmesinde görünüm seçici: `Liste | Pano | Zaman çizelgesi | Takvim`. Seçim kişiye özeldir; dört görünüm de aynı süzgeci korur.
 
 - Bir görev **aynı şirketin** birden çok projesinde görünebilir (K). Farklı şirketlerin projeleri tek kayıtta birleşmez; **ilişkili proje** ve **ilişkili görev** bağıyla yürür, her biri kendi şirketinin yetkisiyle açılır (K).
+- **Genel bakış**'ta **kilometre taşları** (K; zaman çizelgesinde işaretli) ve **Son değişenler** (M) bölümü durur.
 - Projenin **şirketi** başlıkta her zaman yazar; menüden açılan yeni proje çalışma şirketindedir (K).
 - Panoda sütuna taşımak durumu değiştirir; **Tamamlandı'ya sürüklenemez**, çünkü tamamlanma koşula ve kabule bağlıdır. Sürüklenirse "Teslim et" açılır.
 - Zaman çizelgesinde bağımlı görev kayınca etkilenen tarihler taslak görünür, onaylanınca işlenir.
@@ -187,7 +195,7 @@ Görevler sekmesinde görünüm seçici: `Liste | Pano | Zaman çizelgesi | Takv
 
 | Bölge | İçerik |
 |---|---|
-| Üst | Ne · **sorumlu** (tek kişi) · tarih · **Ne olunca biter?** |
+| Üst | Ne · **sorumlu** (tek kişi ya da yetkili **ajan**; ajanda "kimin adına" yazar, teslimi kanıtıyla bağlar, **kabulü insan verir**; K) · tarih · **Ne olunca biter?** |
 | Orta | Açıklama · kontrol listesi · teslimler · yorumlar (**iç** ve dış katılımcıya açık olan ayrı) |
 | Sağ (P8) | **Bu iş neden var?** Toplantı cümlesi, karar, teklif; sürümüyle · bağlı kayıtlar · AI Asistan |
 
@@ -206,15 +214,16 @@ Hangi satırın geçerli olduğunu **görev türü ya da proje politikası** bel
 
 | Kayıt | Birincil | Daha fazla |
 |---|---|---|
-| Görev | Tabloya göre | Alt görev · Aynı şirketin başka projesinde de göster · İlişkili görev bağla · Başkasına ver · Efor gir · Dış yükleme iste · Kopyala |
+| Görev | Tabloya göre | **Takip et** (M; dosyalara yetki vermez) · Alt görev · Aynı şirketin başka projesinde de göster · İlişkili görev bağla · Başkasına ver · Efor gir · Dış yükleme iste · Kopyala |
 | Toplantı | **Cümleyi göreve dönüştür** | Sözleri öner (AI taslak) · Meridian'da tartış · Sonraki toplantıyı aç |
-| Proje | Görev ekle | Şablon yap · Bağlı finansal proje · Dış katılımcı davet et · Kapat |
+| Proje | Görev ekle | Şablon yap · Bağlı finansal proje · Dış katılımcı davet et · **Gizlilik** (yeni projede de sorulur, K) · Kapat · **Yeniden aç** (bağlı işler kontrol edilir) |
 
 **Kısayollar:** `Alt N` yeni görev (yalnız adıyla açılır, `Enter` kaydeder) · `J` / `K` · `Enter` aç.
 **Sağ tık:** Aç · Yeni pencerede aç · Tarihi değiştir › · Başkasına ver · Bağlantıyı kopyala.
 **Telefon:** `Bugün | Projeler | + | Toplantılar | Ara`; `+`: Görev · Kişisel not · Fotoğraftan görev.
 **Dış katılımcı** ortak çubuk görmez; yalnız `Bana açılan işler` ve o işin ekleri (K). İç yorumun varlığı da belli edilmez.
 **AI Asistan:** alt görev ve tarih taslağı, haftalık özet, neden gecikti (**Tahmin**). Atama yapmaz, söz vermez, teslim kabul etmez (K).
+**Sonraya bırakılanlar:** projelere toplu bakış · hedefler · iş isteme formu · etiket ve özel alan. Ekip sohbeti ve sprint aracı yoktur (bilinçli sınır).
 
 ---
 
@@ -230,24 +239,28 @@ Hangi satırın geçerli olduğunu **görev türü ya da proje politikası** bel
 |---|---|---|---|---|
 | **Bugün** | Süresi yaklaşan zorunlu eğitim, kapsamı eksik kişi, incelemedeki kayıt, bugünkü oturum | Home kartı | Başlangıç | K içerik |
 | **Eğitimler** (Ders · Program · Sınav · Soru bankası) | İçeriği hazırlamak, sürüm yayımlamak | Komut | İçerik sahibinin ekranı | K |
-| **Atamalar** | Kime ne atandı, ilerleme | Eğitim kartı | Kural ve kişi birlikte görünür | K |
-| **Yükümlülükler** (Mevzuat · Şirket kuralı · Öneri) | Kimin neyi, ne zamana kadar alması gerektiği | HR çalışan kartı; İşlerim | Takvimi LMS yönetir (K) | K |
-| **Oturumlar** | Yüz yüze eğitimin yeri, katılımı, tutanağı | Yükümlülük kartı | Zaman eksenli iştir | K |
+| **Atamalar** (görünüm: **Kişiye göre**) | Kime ne atandı, ilerleme | Eğitim kartı | Kural ve kişi birlikte görünür | K |
+| **Yükümlülükler** (Mevzuat · Şirket kuralı · Öneri · **Belgeler**: geçerli, süresi dolan, iptal edilen, **dışarıdan gelen** (K)) | Kimin neyi, ne zamana kadar alması gerektiği | HR çalışan kartı; İşlerim | Takvimi LMS yönetir (K) | K |
+| **Oturumlar** | Yüz yüze eğitimin yeri, katılımı, tutanağı | Yükümlülük kartı | Zaman eksenli iştir; takvim görünümü vardır. **Çevrim içi** türünde dış aracın bağlantısı eklenir, katılım LMS'te tutulur (M); yüz yüze zorunlu konu böyle tamamlanmış sayılmaz | K |
 | **Değerlendirme** (yetkiyle) | Açık uçlu yanıt, itiraz, saat sapması | İşlerim | Sınav cevabı ayrı izindir (K) | K |
 | **Değişiklik etkisi** | Çizim değişti: hangi ders, kimler | Bugün'deki uyarı doğrudan buraya gelir; eğitim kartı | Ürünün ayırt edici işi; bir kayda değil birçok derse bakar | K |
-| **Akademi** (varsa) | Dışa açık programlar, ücretli eğitim, konu önerileri | Satış ve Yayın Noktaları | Dış öğrenenin gördüğü yer | K |
+| **Akademi** (varsa) | Dışa açık programlar, ücretli eğitim, konu önerileri; görünüm: **Kuruluşlar** (bayi bazında ilerleme, K) | Satış ve Yayın Noktaları | Dış öğrenenin gördüğü yer | K |
+| **Raporlar** | Uyum dökümü (denetçiye), tamamlanma | Hub | 15 §2; döküm yalnız yetkili kanıtı taşır | M |
 | **Eğitimlerim** | Kendi eğitimim | İşlerim (zorunlu) | §1.1 | Ö |
-| **Ayarlar** | Kitle kuralları · geçme ve deneme · sapma eşiği · tutanak şablonu | Komut | A7 | K |
+| **Ayarlar** | Kitle kuralları · geçme ve deneme · sapma eşiği · tutanak şablonu · **kurallar ve hatırlatmalar** (hatırlatma, süre dolunca kime gideceği; K) | Komut | A7 | K |
 
 **Sade:** Bugün · Eğitimler · Atamalar · Oturumlar · Eğitimlerim · Ayarlar. Hedefler: *İlk dersimi hazırla · Birine ata · İlk oturumumu aç*.
-**Ekip yöneticisi** LMS'te yalnız `Ekibimin eğitimleri` ve `Eğitimlerim`i görür: kim tamam, kim eksik; sınav yanıtı görünmez (K).
+**Ekip yöneticisi** LMS'te yalnız `Ekibimin eğitimleri` ve `Eğitimlerim`i görür: kim tamam, kim eksik; sınav yanıtı görünmez (K). **Bayi yöneticisi** aynı ekranı dış yüzde, yalnız kendi kuruluşu için görür (K).
+**Koordinatörün telefonu:** `Bugün | Atamalar | Oturumlar | Eğitimlerim` · Ara üst satırda (Ö).
 
 | Kayıt | Birincil | Daha fazla |
 |---|---|---|
-| Ders | **Yayımla** (sabitlenen kaynak sürümleriyle; sabitlenemiyorsa nedeni, K) | Ata · Ne değişti? modülü hazırla · Öğrenen gözüyle gör · Arşivle |
+| Ders | **Yayımla** (sabitlenen kaynak sürümleriyle; sabitlenemiyorsa nedeni, K) | Ata · Ne değişti? modülü hazırla · Öğrenen gözüyle gör · **Sorulan sorular** (içerik sahibine iyileştirme önerisi, K) · **Dil sürümleri** (M; kaynak değişince çeviri "güncel değil" yazar, eski sürümün kanıtı değişmez) · Arşivle |
 | Atama | **Önizle ve ata**; kitle o anda yeniden hesaplanır, değiştiyse fark gösterilir (K) | Hatırlat · Son tarihi değiştir |
 | Değişiklik | **Kararını ver:** Yeniden eğitim gerekmez · Yalnız değişen bölüm · Tamamı | Etkilenen kişiler ve belgeler |
 | Tamamlama | Kanıtı gör | Düzeltme ekle (önceki korunur, K) · Belgeyi iptal et (ayrı karar, K) |
+| Kişi kartı | Hatırlat | Tamamlamalar (sürümüyle) · yükümlülükler · belgeler · kanıt. Ayrı kişi listesi tutulmaz (K) |
+| Eğitimler › Yeni ▾ | Ders · Program · Sınav | **Paketten al** (K): kanıt koşulunu karşılamıyorsa yayından önce söylenir |
 
 Uygulanamayan seçenek gizlenmez: ülke kuralı tam tekrar istiyorsa "Yalnız değişen bölüm" kapalıdır ve nedenini yazar (K).
 **Sağ tık (kişi satırı):** Kartını aç · Hatırlat · Oturuma ekle.
@@ -272,9 +285,10 @@ Uygulanamayan seçenek gizlenmez: ülke kuralı tam tekrar istiyorsa "Yalnız de
 | **Sınav** | Ortak çubuk, bildirim, arama ve AI Asistan **kalkar** (K: asistan kapalı). Kalan süre, soru, `Sonraki`, `Bitir`. Kısıt düğme gizlemekten ibaret değildir: oturum sürerken asistan, arama, kısayol yolları ve cevap anahtarı **yetki düzeyinde** kapalıdır. Çevrimdışı bitirince "Cihazda kaydedildi" yazar; belge ancak merkez doğrulayınca oluşur |
 | Belgelerim | Belge, hangi sürüm, geçerlilik; `Doğrulama bağlantısı` |
 
-`+` yoktur: öğrenen bir şey başlatmaz. **Dış öğrenen** aynı üç ekranı işletmenin markasıyla görür; Rebirth ortak çubuğu yoktur.
+`+` yoktur. Keşfet'te **Eğitim iste** vardır (M): koordinatörün Bugün'üne düşer; atama ya da satın alma oluşturmaz. **Dış öğrenen** aynı üç ekranı işletmenin markasıyla görür; Rebirth ortak çubuğu yoktur.
 
 **AI Asistan (LMS):** taslak ders ve soru hazırlar, dayanağı olmayan cümleyi ayırır. Yayımlamaz, puan vermez, tamamlama oluşturmaz (K).
+**Sonraya bırakılanlar:** yöneticinin ataması · eğitim sonu anketi.
 
 ---
 
@@ -294,7 +308,7 @@ Meridian'da **sayfa ağacı menünün kendisidir** (P7). Üstte dört sabit sat�
 | **Kararlar** (Açık · Uygulanıyor · Sonucu beklenen) | Neye karar verdik, sonucu ne oldu | Sayfa; WORK planı | Karar sayfaların içinde kaybolmaz | K |
 | **Değerlendirmeler** | Ajanlarla yapılan tartışmalar; zamanlanmış incelemeler | Sayfadaki "Tartış" | Süren ve düzenli işler | K |
 | **Bağlamlar** | "M2 incelemesi": birlikte okunacak kaynaklar | Sayfa üstü seçici | Birçok sayfada kullanılır | K |
-| — *Kişisel* — | Yalnız benim sayfalarım | — | **Ayrı başlık, her zaman görünür** | K |
+| — *Kişisel* — | Yalnız benim sayfalarım; görünüm: **Zaman çizgim** (K; şirkete gösterilmez) | — | **Ayrı başlık, her zaman görünür** | K |
 | — *Şirket ya da ekip adı* — | Kurumsal sayfalar | — | Her alanın şirketi yazar | K |
 | **Benimle paylaşılanlar** | Bana açılan sayfa ve raporlar | Bildirim | Ağaçta yeri olmayanlar | K |
 | **Ayarlar** | Ajan ekibi · bağlı kaynaklar · yayımlama · bütçe | Komut | A7 | K |
@@ -315,8 +329,8 @@ Meridian'da **sayfa ağacı menünün kendisidir** (P7). Üstte dört sabit sat�
 | Bölge | İçerik |
 |---|---|
 | Üst | Kapsam · bağlam seçici · **Paylaş** · `Sayfa / İlişkiler` geçişi (K) |
-| Orta | Bloklar. `/` blok ekler, `@` kişi ya da kayıt bağlar |
-| Sağ (P8) | Kaynaklar · Bağlananlar (bu sayfa nerede, hangi gerekçeyle) · AI Asistan |
+| Orta | Bloklar (metin, görsel, dosya, alıntı, kontrol listesi, **düz tablo** (M)). `/` blok ekler, `@` kişi ya da kayıt bağlar |
+| Sağ (P8) | Kaynaklar · Bağlananlar (bu sayfa nerede, hangi gerekçeyle) · **Yorumlar** (M; yalnız kurumsal ve paylaşılan sayfada, çözüldü işaretiyle) · AI Asistan |
 
 - Kişisel sayfaya bağlanan kurumsal kaynak **kişisel olmaz**. Bu, canlı referans kadar ondan üretilen özet, analiz, grafik ve anlık görüntü için de geçerlidir. Çalışan ayrılınca kendi notları kalır; kurumsal kaynaktan üretilmiş, aktarılmasına izin verilmemiş içerik kapanır.
 - Bağlanan kaydın nasıl duracağı eklerken seçilir: **Canlı** ya da **Bugünkü hâli** (tarihiyle) (K).
@@ -325,10 +339,13 @@ Meridian'da **sayfa ağacı menünün kendisidir** (P7). Üstte dört sabit sat�
 
 | Kayıt | Birincil | Daha fazla |
 |---|---|---|
-| Sayfa | — (yazmak) | **Tartış** · Karar yaz · Alt sayfa · Paylaş · **Rapor yayımla** · Taşı |
+| Sayfa | — (yazmak) | **Tartış** · Karar yaz · Alt sayfa · Paylaş · **Rapor yayımla** · Taşı · **Çoğalt** (M; başka alana kopyada sahiplik önizlemesi açılır, kaynağın yetkisi değişmez) · **Sürümler** (K; 01 P20) · Sil |
 | Değerlendirme | **Kararımı yaz** (seçilen yol, dayanak, açık itirazlar) | Bilgi ekle · Yeniden değerlendir · Ajan değiştir |
 | Karar | **WORK planına aktar** (WORK yoksa edinme bağlantısı; karar yine saklanır) | Revize et · Sonucu yaz · Sonuç tarihini değiştir |
 | Yayımlanan rapor | Yeni sürüm yayımla | Erişimi geri çek ("indirilmiş kopyaları geri almaz", K) · Kimler gördü (yetkiyle) |
+
+**Güncellik (M).** Kurumsal sayfada sahip ve gözden geçirme tarihi vardır. Süresi geçen sayfa işaretlenir; ajan yanıtında da "gözden geçirme tarihi geçti" yazar. Eskimiş kaynak uyarıyla görünür, yetkisi kalkan kaynak hiç görünmez.
+**Kaynak yetkisi değişince** eski analiz bloğu kapanır; **Yetkili olduğum verilerle yeniden analiz et** ayrı sonuç üretir (K).
 
 **Paylaş ile Rapor yayımla ayrıdır** ve aynı pencerede sunulmaz: ilki sayfayı kaynak yetkileriyle açar, ikincisi veriyi **dışa çıkarır** ve bunu söyler (K).
 
@@ -357,6 +374,8 @@ Meridian'da **sayfa ağacı menünün kendisidir** (P7). Üstte dört sabit sat�
 **Ayrılan çalışan:** kişisel sayfaları onundur, kurumsal referansları kapanır (K). Bu yüzden Kişisel ağacın en altında kısa bir açıklama durur.
 
 ---
+
+**Sonraya bırakılanlar:** sayfa şablonları · veritabanı ve beyaz tahta · ekip alanı dizini · okunma istatistiği.
 
 ## 6. Kısa kodlar
 
@@ -403,6 +422,8 @@ Hepsi **varsayım**.
 ## 10. Katalog sayfalarına sonra işlenecekler
 
 - `work.md`: "saha iş emrini" → "servis iş emrini"; `hr.md`: "MRP iş emrine" → "üretim iş emrine" (Ç11).
+- `work.md`: toplantının zamanı ve katılımcısı Rebirth AI Calendar'a geçer; gündem, not ve kararlar WORK'te kalır (23 Aralık).
+- `hr.md`: demirbaş kartı ERP yokken HR'ın kendi zimmet kaydıdır (Ç13 ile).
 - ~~`meridian.md`, `lms.md`: dosyanın yeri ortak dosya hizmeti (Ç12)~~ işlendi, 22 Aralık. `meridian.md`: ajanlarla "toplantı" → "değerlendirme", kabul edilirse.
 - `hr.md`: demirbaş, avans ve ödemenin ERP yokken nasıl kapandığı (Ç13).
 - `sozluk.md`: "Görev (pozisyon)" tanımı unvan ve rolü birlikte sayıyor; Pozisyon, Unvan ve Rol ayrılmalı.

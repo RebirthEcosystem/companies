@@ -1,10 +1,12 @@
-# CMS gezinmesi · Taslak 2.1
+# CMS gezinmesi · Taslak 3
+
+Taslak 3 (23 Aralık): katalogda olup burada yazılmamış olanlar (içerik türleri, siteler, dışa aktarma) ve onaylanan yeni davranışlar (**M**) işlendi.
 
 Taslak 2.1: Tur 8 çapraz denetimi (önizleme tuşu, sayfa arşivleme).
 
 Taslak 2: ChatGPT'nin 21 Aralık değerlendirmesi işlendi (toplu değişiklik, sözleşme metinleri, medya, telefon, teyit ve bağımsız onay, en sık işlemler).
 
-21 Aralık 2026 · Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. Ortak gezinme kuralları Sürüm 1.6'ya dayanır; kural kodları oradandır.
+21 Aralık 2026 · Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. Ortak gezinme kuralları Sürüm 1.7'ye dayanır; kural kodları oradandır.
 
 **Kaynaklar:** Companies `cms.md` (çapalarıyla: tasarim, vitrin, diller, formlar, yayin, tasima); Design Lab 1.2 (CMS: Y · St; site ağacı ve sayfa editörü). **Ö** işaretli öğeler öneridir.
 
@@ -21,8 +23,8 @@ Taslak 2: ChatGPT'nin 21 Aralık değerlendirmesi işlendi (toplu değişiklik, 
 | | Sade | Standart | Yoğun |
 |---|---|---|---|
 | Kim | Sitesini kendisi açan işletme sahibi | Editör, form yanıtlayan, çeviri sorumlusu | Site sahibi ve tasarımcı, çok markalı kurumun web ekibi |
-| Sol gezinme | Başlangıç · Sayfalar · Formlar · Yayın · Tasarım · Ayarlar | + Yazılar · Ürün vitrini · Medya · Diller | + İstatistikler · Taşıma ve yönlendirmeler |
-| Başlangıç | İş hedefleri (bölüm 1.1) | Site özeti: yayında olan, taslak, onay bekleyen, yanıtsız form | Site ve dil bazında yayın durumu |
+| Sol gezinme | Başlangıç · Sayfalar · Formlar · Yayın · Tasarım · Ayarlar | + Yazılar · İçerikler · Ürün vitrini · Medya · Diller | + İstatistikler · Taşıma ve yönlendirmeler |
+| Başlangıç | İş hedefleri (bölüm 1.1) | Site özeti: yayında olan, taslak, onay bekleyen, yanıtsız form, **ziyaret özeti** (ölçüm açıksa) | Site ve dil bazında yayın durumu |
 | AI Asistan | İlk site taslağı, metin önerisi | Çeviri, SEO önerisi | Tasarım paketi denetimi, toplu değişiklik etkisi |
 
 ### 1.1 Sade profilin başlangıcı (T2)
@@ -34,7 +36,7 @@ Taslak 2: ChatGPT'nin 21 Aralık değerlendirmesi işlendi (toplu değişiklik, 
 | Öğe | İhtiyaç | Diğer yollar | Neden burada |
 |---|---|---|---|
 | Ürün kimliği "CMS" | CMS başlangıcı | Sol gezinmede Başlangıç | P5 |
-| Çalışma bağlamı: **şirket · site · ortam** | Hangi markanın sitesinde ve taslakta mı yayında mı olduğumu bilmek | Komut: "Siteyi değiştir" | Her site tek şirkete bağlı satış ve yayın noktasıdır; editör yetkisi siteye göredir (`cms.md`). Login'de CMS için site ve ortam seçilir (Companies `login.md`) |
+| Çalışma bağlamı: **şirket · site · ortam** | Hangi markanın sitesinde ve taslakta mı yayında mı olduğumu bilmek | Komut: "Siteyi değiştir". Listenin altında **Siteler · Yeni site** (ortak Satış ve Yayın Noktaları ekranı, 12 §8) | Her site tek şirkete bağlı satış ve yayın noktasıdır; editör yetkisi siteye göredir (`cms.md`). Login'de CMS için site ve ortam seçilir (Companies `login.md`) |
 | **Siteyi aç** (Ö) | Ziyaretçinin gördüğünü görmek | Yayın › paket satırı | Yayındaki siteye tek tık; ürün araç çubuğunda, ortak erişimlerin solunda |
 
 ## 3. Alt çubuk (masaüstü)
@@ -46,17 +48,18 @@ Yok. Sayfa editöründe alt kenarda **önizleme cihazı seçici** (masaüstü ·
 | Öğe | İhtiyaç | Diğer yollar | Neden burada |
 |---|---|---|---|
 | **Başlangıç** | İş hedefleri ya da site özeti | CMS logosu | P5 |
-| **Sayfalar** (site ağacı · Menüler sekmesi) | Sayfayı bulmak, sırasını ve menüdeki yerini değiştirmek; editörü açmak | Komut araması; Siteyi aç'tan "Bu sayfayı düzenle" | CMS'in ana yüzeyi (DS 1.2) |
-| **Yazılar** (Yorumlar sekmesi) | Blog yazısı yazmak, yorumları incelemek | Komut | İçerik türü olarak sayfadan ayrı listelenir (`cms.md`); blog yoksa gizli (T1) · Ö |
+| **Sayfalar** (site ağacı · Menüler · **Ortak bölümler** (M) sekmeleri; görünüm: **Arşivlenenler**) | Sayfayı bulmak, sırasını ve menüdeki yerini değiştirmek; editörü açmak | Komut araması; Siteyi aç'tan "Bu sayfayı düzenle" | CMS'in ana yüzeyi (DS 1.2). Ortak bölüm: üst ve alt bilgi, duyuru şeridi. Değişince etkilenen sayfa ve taslaklar gösterilir, canlı site kendiliğinden değişmez (K5). Arşivden dönen sayfa taslaktır |
+| **Yazılar** (Yorumlar, sayısıyla · **Kategoriler ve etiketler** (M) sekmeleri; görünüm: Arşivlenenler) | Blog yazısı yazmak, yorumları incelemek | Komut | İçerik türü olarak sayfadan ayrı listelenir (`cms.md`); blog yoksa gizli (T1) · Ö |
+| **İçerikler** (referans, ekip, şube…) | Aynı alanları taşıyan içerikleri doldurmak | Sayfadaki liste bölümü | K `cms.md`: alanlar bir kez tanımlanır (Tasarım › İçerik türleri), editör doldurur. En az bir tür varsa görünür |
 | **Ürün vitrini** (şablon · seçkiler · site ataması) | 180 ürünü şablonla sergilemek, ana sayfa seçkisi | ERP ürün kartından "Web sitesindeki sayfa"; Orbit Yayın Matrisi | `cms.md#vitrin`; atama, hazırlık ve yayın ayrı adımlar |
 | **Medya** | Siteye ait görselleri ve belgeleri bulmak, kırpım ve alternatif metin | Editördeki medya seçici (aynı kayıtlar); "AI Files'ta aç" | Ayrı öğe (ChatGPT ile mutabık): sitenin medya görünümü (karar 3); dosyanın fiziksel yönetimi ortak dosya hizmetinde (`cms.md#yayin`) |
 | **Formlar ve yanıtlar** | Gelen başvuruyu doğru ekibe yönlendirmek; formu tanımlamak | Bildirim; İşlerim (bana atanan yanıt) | `cms.md#formlar`; yalnız yetkili olunan yanıtlar görünür |
 | **Diller** | Hangi çevirinin "Kaynak değişti" durumunda olduğunu görmek | Sayfa editöründe dil sekmesi | `cms.md#diller`; tek dilli sitede gizli (T1) |
 | **Yayın** (Yayında · Zamanlanmış · Onay bekleyen · Geçmiş paketler) | Neyin yayında olduğunu görmek, zamanlamak, önceki pakete dönmek | Editörde "Yayınla"; İşlerim › Onayımda | `cms.md#yayin`; yayın insan kararıdır |
-| **Tasarım** (Tema · Tasarım paketi · Özel bileşenler) | Temayı değiştirmek, paket hazırlamak ve göndermek, gelen paketi denetlemek | Sayfa editörü: "Bu sayfanın şablonunu düzenle" · Site önizlemesi: "Tasarımı düzenle" · Ürün vitrini: "Ürün sayfası şablonunu düzenle" · Komut: "Tasarım" | `cms.md#tasarim`; ikinci yollar ChatGPT ile mutabık (S4). Ortak şablon değişikliği etkiyi önceden gösterir (K5) |
+| **Tasarım** (Tema · Tasarım paketi · Özel bileşenler · **İçerik türleri**) | Temayı değiştirmek, paket hazırlamak ve göndermek, gelen paketi denetlemek | Sayfa editörü: "Bu sayfanın şablonunu düzenle" · Site önizlemesi: "Tasarımı düzenle" · Ürün vitrini: "Ürün sayfası şablonunu düzenle" · Komut: "Tasarım" | `cms.md#tasarim`; ikinci yollar ChatGPT ile mutabık (S4). Ortak şablon değişikliği etkiyi önceden gösterir (K5) |
 | **İstatistikler** | Temel ziyaret sayıları | Başlangıç özeti | Ölçüm ve izin ayarlarına bağlı (`cms.md`) |
-| **Taşıma ve yönlendirmeler** | Eski adreslerin yeni sayfaya gitmesi | Veri Entegrasyon Stüdyosu (içe aktarma) | `cms.md#tasima`; seyrek ama kritik |
-| **Ayarlar** (en altta) | Site adresi ve alan adı · sözleşme metinleri ve sürümleri · sosyal ağ bağlantıları · ölçüm ve izin · yayın onay politikası | Komut araması; sözleşme metinlerine E-Ticaret'in satış ve ödeme adımlarından bağlamsal bağlantı | A7. Sözleşme metinleri Ayarlar'da kalır (ChatGPT ile mutabık); metnin sürümü ve müşterinin kabul ettiği sürüm korunur (`cms.md#vitrin`) |
+| **Taşıma ve yönlendirmeler** | Eski adreslerin yeni sayfaya gitmesi · **İçeriği dışa aktar** (K) | Veri Entegrasyon Stüdyosu (içe aktarma) | `cms.md#tasima`; seyrek ama kritik |
+| **Ayarlar** (en altta) | Site adresi ve alan adı · sözleşme metinleri ve sürümleri · sosyal ağ bağlantıları · ölçüm ve izin · yayın onay politikası · kurallar ve hatırlatmalar | Komut araması; sözleşme metinlerine E-Ticaret'in satış ve ödeme adımlarından bağlamsal bağlantı | A7. Sözleşme metinleri Ayarlar'da kalır (ChatGPT ile mutabık); metnin sürümü ve müşterinin kabul ettiği sürüm korunur (`cms.md#vitrin`) |
 
 ## 5. Sağ panel
 
@@ -73,6 +76,7 @@ Yok. Sayfa editöründe alt kenarda **önizleme cihazı seçici** (masaüstü ·
 | Sayfalar araç çubuğu | Yeni | Sayfa · Şablondan sayfa · Klasör · Yönlendirme |
 | Sayfa editörü | Bölüm ekle | Tasarımın izin verdiği bölümler (`cms.md`: editör izin verilen bölümleri ekler, sıralar, gizler) |
 | Sayfa editörü | Yayınla ▾ | Şimdi yayınla · Zamanla · Onaya gönder (politikaya göre) |
+| Yayınla ▾ | Yayından önce son kontrol | Zorunlu alan, eksik alternatif metin ve boş bağlantı listelenir; zorunlu olan yayını durdurur (site geneli tarama yoktur) |
 | Tasarım | Paket ▾ | Tasarım paketi oluştur · Talimatı kopyala · ZIP olarak dışa aktar · Gelen paketi yükle ve denetle |
 | Formlar ve yanıtlar | Yönlendir ▾ | CRM fırsat taslağı · Destek Masası talebi · Sorumluya ata |
 
@@ -158,6 +162,8 @@ Kapsamlı şablon tasarımı ve toplu düzenleme masaüstünde kalır.
 | 2 | Sözleşme metinleri | Ayarlar'da; E-Ticaret'ten bağlamsal bağlantı; kabul edilen sürüm korunur |
 | 3 | Medya | Ayrı öğe; editördeki seçici aynı kayıtları kullanır; dosya ortak dosya hizmetinde |
 
+
+**Sonraya bırakılanlar:** site genelinde eksik listesi · otomatik site haritası · süreli önizleme bağlantısı · üyelere özel sayfa, A/B testi, randevu.
 
 ## 14. En sık işlemler (R2)
 

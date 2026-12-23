@@ -1,4 +1,6 @@
-# Ekran ve gezinme şablon haritası · Taslak 3
+# Ekran ve gezinme şablon haritası · Taslak 4
+
+Taslak 4 (23 Aralık): Raporlar ve Analiz, Kişi ve kuruluşlar ve Rebirth AI Calendar eklendi (15).
 
 22 Aralık 2026 · Taslak 3: Tur 8'de bölüm 3 ve 6, ürün belgelerindeki kesin kararlarla eşitlendi. **Ayrıntıda ürün belgesi (03–12) geçerlidir.** Taslak 1'in üzerine ChatGPT ile Claude'un mutabakatı ve Mustafa'nın yönü işlendi. 2.1: ChatGPT'nin taslak değerlendirmesi (Home, Tezgâh, Meridian, ortak kart, Kişi ve Kuruluş kartı). Proje belgesidir.
 
@@ -89,6 +91,8 @@ Kendi uygulama giriş kapısı olmayan bileşenler (Kişi ve Kuruluş, ortak dos
 | Entegrasyon Merkezi | Katman 2 | Evet | Kurum'da, yetkiliye | Kayıttaki bağlantı uyarısı; Bağlantılarım kartı | Tek yüzey | Şirket | Açıldığı ekran | BT yöneticisi |
 | Veri Entegrasyon Stüdyosu | Katman 2 | Evet (karar 6) | Hayır | Listedeki **İçe aktar**; komut `ice`; Tezgâh'ta Tümü | Tam ekran, adımlı | Hedef şirket (K) | Açıldığı liste | Geçiş ya da veri sorumlusu |
 | Rebirth Otomasyon | Ürün (Katman 2 listesinde) | Evet (Ö) | Evet (Ö) | Uygulamadan "Akış kur" (Ö) | Y · St; akış kurucu özgü (K, DS 03) | Şirket | — | Süreç sahibi |
+| Raporlar ve Analiz | Katman 2, ortak rapor hizmeti | Evet | Rapor görmeye yetkili kişide | Üründeki **Raporlar** satırı; ERP `RP`; komut `ra` (15 §2) | Tek yüzey; Tezgâh'ta pencere | Süzgeç açan üründen gelir | Açıldığı ürün | Yönetici, ürün uzmanı |
+| Kişi ve kuruluşlar | Kişi ve Kuruluş Hizmeti | Kaydın adresi | Hayır (K6) | Destek Masası, B2B, Servis; komut `kis` (15 §3) | Ortak liste ve kart | Görüntüleme kapsamı | Açıldığı uygulama | Temsilci, satış ve servis |
 
 ### Katman 3
 
@@ -112,6 +116,7 @@ Kendi uygulama giriş kapısı olmayan bileşenler (Kişi ve Kuruluş, ortak dos
 | AI Mail | Ürün | Evet (K) | Evet | Kayıttan "yazışmalar" (Ö) | Y; telefonda C (K, DS) | Hesap / kutu (K, DS) | — | İşletme sahibi; kurumsal kutu kullanıcısı |
 | AI Contacts | Ürün | Evet (K) | Evet | Kayıttan kişi kartı (K, Companies) | C; masaüstünde Y (K, DS) | Alan (kişisel / kurum) | — | Saha satışçısı |
 | AI Files | Uygulama (ayrıca satılmaz) | Evet (karar 3) | Evet | Uygulama içi dosyalardan "AI Files'ta aç" (karar 3) | Y · St (K, DS) | Kitaplık | Açıldığı kayıt (Ö) | Belge sorumlusu; kişisel kullanıcı |
+| AI Calendar | Uygulama, ortak takvim hizmetinin üzerinde (ayrıca satılmaz) | Evet | Evet | Servis, HR, LMS, WORK ve CRM'in takvim ekranları; Home'un Bugün kartı; komut `tkm` (15 §1) | Y; telefonda C | Kişisel / şirket | Açıldığı ekran | Herkes; ekip görünümü yetkiyle |
 
 ### Katman 4b
 
@@ -178,4 +183,4 @@ Kartın üst çubuğu açan uygulamanınkidir; "Bu kaydı ERP'de aç" yalnız ER
 
 ## 6. Açık kalanlar
 
-Bu belgenin açık soruları kapandı: canlı Lisans Merkezi okundu (12 §11.2) · AI Identity ve AI Mail incelendi (11) · POS müdürü tek yüzey, telefonda Cep (08 §3.2) · Tezgâh Hub'da kutucuk değil (P6) · ERP her profilde Tezgâh (T3) · Arapça ikinci aşama (T4). Kalan **B** hücreleri donanım ve telefon uygulaması kararlarını bekler; toplu liste [13 §7](13-capraz-denetim.md)'dedir.
+Bu belgenin açık soruları kapandı: canlı Lisans Merkezi okundu (12 §11.2) · AI Identity ve AI Mail incelendi (11) · POS müdürü tek yüzey, telefonda Cep (08 §3.2) · Tezgâh Hub'da kutucuk değil (P6) · ERP her profilde Tezgâh (T3) · Arapça ikinci aşama (T4). Telefonda tek Rebirth uygulaması kararlaştı (15 §4). Kalan **B** hücreleri donanım kararını bekler; toplu liste [13 §7](13-capraz-denetim.md)'dedir.

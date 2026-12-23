@@ -1,4 +1,6 @@
-# CRM gezinmesi · Taslak 2.2
+# CRM gezinmesi · Taslak 3
+
+Taslak 3 (23 Aralık): dış incelemede onaylananlar işlendi (**M** yeni davranış): taslağı eleme, görüşme görünümleri, rakip, Raporlar satırı.
 
 Taslak 2.2: Tur 8 çapraz denetimi (yarım iş, E-posta yaz).
 
@@ -6,7 +8,7 @@ Taslak 2.1: Mustafa'nın 21 Aralık onayı işlendi (İptal edildi, iki başarı
 
 Taslak 2: ChatGPT'nin 21 Aralık değerlendirmesi işlendi (kapanış sonuçları, ekip süzgeci, ilk kullanım hedefleri, kısayollar, en sık işlemler).
 
-21 Aralık 2026 · Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. Ortak gezinme kuralları Sürüm 1.6'ya dayanır; kural kodları oradandır.
+21 Aralık 2026 · Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. Ortak gezinme kuralları Sürüm 1.7'ye dayanır; kural kodları oradandır.
 
 **Kaynaklar:** Companies `crm.md` (bölüm çapalarıyla: ilk-temas, hesap, tahmin, bayi, sonuc, devir); Design Lab 1.2 (CRM: Y, telefonda C). **Ö** işaretli öğeler öneridir.
 
@@ -23,7 +25,7 @@ Taslak 2: ChatGPT'nin 21 Aralık değerlendirmesi işlendi (kapanış sonuçlar�
 | | Sade | Standart | Yoğun |
 |---|---|---|---|
 | Kim | Satışı kendisi yapan işletme sahibi | Satış temsilcisi (masa ve saha) | Satış müdürü, kanal yöneticisi |
-| Sol gezinme | Bugün · Fırsatlar · Hesaplar · Kişiler · Ayarlar | + Sonuçlar | + Tahmin · Bayi tescilleri · Grup görünümü (yetkiyle) |
+| Sol gezinme | Bugün · Fırsatlar · Hesaplar · Kişiler · Ayarlar | + Sonuçlar · Raporlar | + Tahmin · Bayi tescilleri · Grup görünümü (yetkiyle) |
 | Bugün | Sıradaki adımlar ve yanıt bekleyen teklifler | + hareketsiz fırsatlar, sözler, hedef | Ekip görünümü: temsilci bazında sinyaller |
 | AI Asistan | Rehberlik: "Fırsat nedir, ne zaman açarım?" | Not ve e-postadan öneri | Tahmin farkını açıklama, ekip riskleri |
 
@@ -45,16 +47,17 @@ Tek yüzeyde iş rafı yoktur; yarım kalanlar (taslak fırsat, bitmemiş not) B
 
 | Öğe | İhtiyaç | Diğer yollar | Neden burada |
 |---|---|---|---|
-| **Bugün** | Bugünkü görüşmeler, aranacak müşteriler, dün yanıt gelmeyen teklifler, hareketsiz fırsatlar, verilmiş sözler, hedefin durumu, AI Asistan'ın önerdiği öncelikli görüşmeler | Home kartı; İşlerim'de yalnız bana atanmış CRM görevleri | Satış gününün tek ekranı; sinyalden görev yalnız kullanıcı ya da yetkili otomasyonla doğar (İ1) |
+| **Bugün** | Bugünkü görüşmeler, aranacak müşteriler, dün yanıt gelmeyen teklifler, hareketsiz fırsatlar, verilmiş sözler, hedefin durumu, AI Asistan'ın önerdiği öncelikli görüşmeler | Home kartı; İşlerim'de yalnız bana atanmış CRM görevleri | Satış gününün tek ekranı. Görünümler: **Geciken · Bugün · Bu hafta · Tamamlanan** (M): görüşme ve sıradaki adımların tam listesi; saatli olanlar ortak takvimde de görünür (15 §1); sinyalden görev yalnız kullanıcı ya da yetkili otomasyonla doğar (İ1) |
 | **Fırsatlar** (pano · liste) | Fırsatı aşamasında ilerletmek | Cari karttan "Fırsatlar" (ERP); AI Mail'den "Fırsat taslağı oluştur"; CMS teklif formundan taslak (`crm.md#ilk-temas`) | CRM'in ana nesnesi |
-| Fırsatlar › görünümler: Benim · Ekibim · **Taslaklar** · **Dağıtılacak taslaklar** (lider) · Kanıtsız · Belge bekleniyor · **Ertelenenler** (Ö; yeniden değerlendirme tarihine göre sıralı) | Taslağı kesinleştirmek, adayı dağıtmak, kanıtı eksik olanı görmek | Bugün'deki sinyaller | Görünümdür, satır değildir (G4). Taslaklar tahmine girmez; "Kanıtsız" tahminde ayrı görünür (`crm.md#ilk-temas`). Ertelenen fırsat açık kalır, ilgili dönem tahmininden çıkar (Mustafa); tarihi gelince Bugün'de sinyal olur (Ö, İ1) |
+| Fırsatlar › görünümler: Benim · Ekibim · **Taslaklar** · **Dağıtılacak taslaklar** (lider) · **Elenenler** (M) · Kanıtsız · Belge bekleniyor · **Ertelenenler** (Ö; yeniden değerlendirme tarihine göre sıralı) | Taslağı kesinleştirmek, adayı dağıtmak, kanıtı eksik olanı görmek | Bugün'deki sinyaller | Görünümdür, satır değildir (G4). Ekibim ve Dağıtılacak taslaklar yalnız ekip varsa çıkar (M). Taslaklar tahmine girmez; "Kanıtsız" tahminde ayrı görünür (`crm.md#ilk-temas`). Ertelenen fırsat açık kalır, ilgili dönem tahmininden çıkar (Mustafa); tarihi gelince Bugün'de sinyal olur (Ö, İ1) |
 | **Hesaplar** | Bir müşteride bütün ilişki ve karar masası | Kişi ve Kuruluş kartı; cari kart | Kurumsal satışta karar hesap düzeyinde; boş rol (Kullanıcı) burada görünür (`crm.md#hesap`) |
 | **Kişiler** | Karar verici, etkileyen, kullanıcı kim | AI Contacts; Kişi ve Kuruluş | Liste CRM rolünü gösterir; kişinin kaydı Kişi ve Kuruluş'ta (K4, K6) |
 | **Tahmin** | Dönem tahmini, temsilci taahhüdü, müdür düzeltmesi; geçen haftadan beri ne değişti | Bugün'de hedef durumu; Raporlar | Cuma toplantısının tek ekranı (`crm.md#tahmin`). Ekip ve hedef tanımlıysa (T1) |
 | **Bayi tescilleri** | Çakışan bayi başvurusunu karşılaştırmak ve karara bağlamak | İşlerim › Onayımda (kanal yöneticisi); B2B portalı (bayinin girişi) | Tescil kaydı ve kararı CRM'de (`crm.md#bayi`). B2B bağlıysa (T1) |
-| **Sonuçlar** (kazanılan · kaybedilen · iptal edilen · nedenler) | Neden kaybettik; kazandığımız işin sonu | Fırsatın kapanış bölümü; Raporlar | Sonuç nedeni CRM'de tek kayıt (`crm.md#sonuc`). İki oran ayrı gösterilir: bütün fırsatların sonucu ve **rekabete giren fırsatlarda kazanma oranı** (iptaller oranı yapay biçimde yükseltmesin). Birincisi kazanılan / (kazanılan + kaybedilen + iptal edilen), ikincisi kazanılan / (kazanılan + kaybedilen). Ertelenen fırsat açık olduğu için ikisine de girmez |
+| **Sonuçlar** (kazanılan · kaybedilen · iptal edilen · nedenler) | Neden kaybettik; kazandığımız işin sonu | Fırsatın kapanış bölümü; Raporlar. Görünüm: **Rakibe göre** (K) | Sonuç nedeni CRM'de tek kayıt (`crm.md#sonuc`). İki oran ayrı gösterilir: bütün fırsatların sonucu ve **rekabete giren fırsatlarda kazanma oranı** (iptaller oranı yapay biçimde yükseltmesin). Birincisi kazanılan / (kazanılan + kaybedilen + iptal edilen), ikincisi kazanılan / (kazanılan + kaybedilen). Ertelenen fırsat açık olduğu için ikisine de girmez. Elenen taslak kaybedilmiş fırsat değildir, bu oranlara girmez; adaydan fırsata dönüşüm raporda ayrı ölçüdür |
 | **Grup görünümü** | İnşaat A.Ş. de aynı müşteriye satıyor mu | — (yalnız açıkça verilmiş yetkiyle) | Salt okunur; işlem için ilgili şirkete geçilir (`crm.md#devir`). Çok şirketli kurum (T1) |
-| **Ayarlar** (en altta) | Aşamalar ve aşama kanıtları · kayıp nedenleri · ekip ve hedefler · aday dağıtım kuralları · bayi tescil koruma süresi | Komut araması | A7; ayar ekranı ana çalışma ekranı değil (G2) |
+| **Raporlar** | Huni dönüşümü, görüşme sayısı, kaynağın getirisi | Sonuçlar; Hub | Ortak rapor ekranını CRM'e süzülü açar (15 §2) · M |
+| **Ayarlar** (en altta) | Aşamalar ve aşama kanıtları · kayıp nedenleri · ekip ve hedefler · aday dağıtım kuralları (ekip, **bölge**, şirket; K) · eleme nedenleri · kurallar ve hatırlatmalar · bayi tescil koruma süresi | Komut araması | A7; ayar ekranı ana çalışma ekranı değil (G2) |
 
 **CRM'de olmayanlar:** teklif belgesi (Ticari Çekirdek; fırsattan açılır), segment ve kampanya (Pazarlama ve Sadakat), prim (kapsam dışı), kişisel rehber ve özel notlar (AI Contacts; satış ekibine açılmaz, `crm.md#devir`).
 
@@ -73,7 +76,7 @@ Tek yüzeyde iş rafı yoktur; yarım kalanlar (taslak fırsat, bitmemiş not) B
 | Liste araç çubuğu | Görünüm · Ekip süzgeci · Dönem | Bölüm 4'teki görünümler; dönem tahmin ve sonuçlar için |
 | Pano sütunu | Aşama menüsü | Sütunu daralt · Bu aşamanın kanıt kuralını gör (Ayarlar'a kısayol) |
 | Fırsat eylem çubuğu | Daha fazla | Bölüm 8 |
-| Fırsat eylem çubuğu | Kapat | **Kazanıldı** (satış gerçekleşti; sipariş kesinleşene kadar geçici durum "Belge bekleniyor") · **Kaybedildi** (müşteri başka çözüm seçti ya da teklifi reddetti) · **İptal edildi** (satın alma ihtiyacı ortadan kalktı). Her kapanışta neden zorunlu. **Onaylandı** (Mustafa, 21 Aralık). Ertelenen iş burada kapatılmaz: **Ertele** ayrı eylemdir, fırsat açık kalır (bölüm 8) |
+| Fırsat eylem çubuğu | Kapat | **Kazanıldı** (satış gerçekleşti; sipariş kesinleşene kadar geçici durum "Belge bekleniyor") · **Kaybedildi** (müşteri başka çözüm seçti ya da teklifi reddetti) · **İptal edildi** (satın alma ihtiyacı ortadan kalktı). Her kapanışta neden zorunlu; Kaybedildi'de **rakip** alanı (K). **Onaylandı** (Mustafa, 21 Aralık). Ertelenen iş burada kapatılmaz: **Ertele** ayrı eylemdir, fırsat açık kalır (bölüm 8) |
 
 ## 7. Sağ tık menüleri
 
@@ -91,7 +94,7 @@ Sıra (ERP ile aynı): birincil · dönüşümler · gönder · Daha fazla · İ
 
 | Kayıt | Birincil | Dönüşümler | Gönder | Daha fazla |
 |---|---|---|---|---|
-| Fırsat taslağı | Kesinleştir (tutar aralığı, aşama, kapanış dönemi) | Mevcut fırsatla birleştir | — | Kaynak yazışmayı aç · Sil |
+| Fırsat taslağı | Kesinleştir (tutar aralığı, aşama, kapanış dönemi) | Mevcut fırsatla birleştir · **Ele** (neden zorunlu, M) | — | Kaynak yazışmayı aç · Sil |
 | Fırsat | Aşamayı ilerlet (kanıt ister; kanıtsızsa gerekçe) | **Teklif hazırla** (Ticari Çekirdek teklifi; cari gerekiyorsa açılmasını önerir) · Kapat | Teklifi gönder (İletişim Merkezi; ajan yazdıysa insan onayı) | **Ertele** (yeniden değerlendirme tarihi zorunlu; fırsat açık kalır, ilgili dönem tahmininden çıkar) · Ekip ekle · Sahibini değiştir · Görüşme kaydet · Göreve dönüştür (WORK) · Geçmiş |
 | Hesap | Hesap planını düzenle (roller, tarihli) | Fırsat aç | — | Cari kartı (Y1) · Talepler (Destek Masası, yetkiyle) · Kişi ve Kuruluş kartı |
 | Tahmin (temsilci) | Taahhüdü gönder | — | — | Önceki sürümle karşılaştır |
@@ -157,6 +160,8 @@ Telefonda fırsat kartının eylemleri: Ara · E-posta · Not · Aşama. Tahmin 
 | 1b | Ajanın kapatma sınırı | **Onaylandı** (Mustafa, 21 Aralık): insan kararı olmadan Kaybedildi ya da İptal edildi yok |
 | 2 | Ekip süzgeci | Liste araç çubuğunda; kaydedilebilir görünüm |
 | 3 | İlk kullanım hedefleri | CRM tanımlar, Home ortak görünüm sunar, ilerleme tek kayıt (T2a) |
+
+**Sonraya bırakılanlar:** birden çok satış hunisi · satış e-posta dizisi · santral bağlantısı · aşama rehberi. Basit toplantı daveti ortak takvimdedir (15 §1).
 
 ## 14. En sık işlemler (R2)
 

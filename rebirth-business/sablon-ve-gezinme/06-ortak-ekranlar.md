@@ -1,10 +1,12 @@
-# Ortak ekranlar gezinmesi · Taslak 2.1
+# Ortak ekranlar gezinmesi · Taslak 3
+
+Taslak 3 (23 Aralık): dış inceleme ve Mustafa'nın onayları işlendi (karar kartının içi, devret, bilgi iste, yokluğumda, bahsedilenler, duyuru, yardım, gizlilik ve verilerim, Home kartları). **M** işareti: Mustafa'nın 23 Aralık'ta onayladığı yeni davranış.
 
 Taslak 2.1: Tur 8 çapraz denetimi (Hub'da üç merkez, tek yüzeyde yarım iş, kısayol tablosu).
 
 Taslak 2: ChatGPT'nin 21 Aralık değerlendirmesi işlendi (bölüm 15). Claude ve ChatGPT mutabık; **S2** (açılış ekranı) Mustafa tarafından onaylandı.
 
-21 Aralık 2026 · Tur 1. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. Ortak gezinme kuralları Sürüm 1.6'ya (`01-ortak-gezinme-kurallari.md`) dayanır; kural kodları (T0, G1, İ2, P5…) oradandır.
+21 Aralık 2026 · Tur 1. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. Ortak gezinme kuralları Sürüm 1.7'ye (`01-ortak-gezinme-kurallari.md`) dayanır; kural kodları (T0, G1, İ2, P5…) oradandır.
 
 **Kapsam:** Home · Hub · İşlerim (toplu karar ekranıyla) · Bildirimler · Hesap · AI Asistan · Tezgâh (çalışma ortamı). Turların hiçbirinde yeri olmayan iki ortak erişim de buraya alındı: **Arama ve komut** (erişim 2) ile **Çalışma bağlamı** (erişim 7).
 
@@ -18,7 +20,7 @@ Taslak 2: ChatGPT'nin 21 Aralık değerlendirmesi işlendi (bölüm 15). Claude 
 
 ## 0. Kaynaklardaki çelişkiler ve sonuçları
 
-Kaynakları okurken birbirini tutmayan yerler çıktı. **S2** onaylandı (Mustafa, 21 Aralık). S10 bilerek açık bırakıldı. Ötekilerde Claude ve ChatGPT mutabık. Metnin geri kalanı son sütuna göre yazıldı.
+Kaynakları okurken birbirini tutmayan yerler çıktı. **S2** onaylandı (Mustafa, 21 Aralık). S10 23 Aralık'ta karara bağlandı. Ötekilerde Claude ve ChatGPT mutabık. Metnin geri kalanı son sütuna göre yazıldı.
 
 | # | Konu | Çelişki ya da boşluk | Bu belgede geçerli olan |
 |---|---|---|---|
@@ -31,7 +33,7 @@ Kaynakları okurken birbirini tutmayan yerler çıktı. **S2** onaylandı (Musta
 | S7 | Bildirim sekmesi | `sozluk.md` ve kutu görseli "Onaylar"; `bildirim.md` metni "İşlemler" | **Onaylar** (sözlük esastır) |
 | S8 | Başka şirketin bildirimi | DS Notification: "tek kapsamlı uygulamada kapsam değişimi açıkça sorulur". Companies: kayıt açılır, çalışma şirketi değişmez | **Companies.** İşlem türü ne olursa olsun **daima kaydın şirketine** bağlıdır; ayrıca teyit isteyen durumlar bölüm 4'te |
 | S9 | Yetkisiz ya da kullanılamayan erişim | DS 02: "gizlenmez, pasif durur". Companies: kullanılabilir model yoksa AI Asistan **görünmez** | **Companies ve kurallar Y.** AI Asistan düğmesi hiç çizilmez |
-| S10 | Telefon uygulaması | Companies telefonda Home, İşlerim, Bildirim ve şirket değişimi var diyor; bunların tek bir "Rebirth" uygulamasında mı, her ürünün içinde mi durduğu yazılı değil | **B.** Gezinme iki duruma da uyacak biçimde yazıldı (bölüm 2) |
+| S10 | Telefon uygulaması | Companies telefonda Home, İşlerim, Bildirim ve şirket değişimi var diyor; bunların tek bir "Rebirth" uygulamasında mı, her ürünün içinde mi durduğu yazılı değil | **Karar (Mustafa, 23 Aralık):** tek Rebirth uygulaması (01 P21, 15 §4) |
 
 ---
 
@@ -122,13 +124,15 @@ Boş grup yazılmaz. Bulunduğum ürünün komutları önce gelir; öteki uygula
 
 | Konu | Davranış |
 |---|---|
-| Boş alan | Son açtığım kayıtlar ve son kullandığım komutlar. **Açık pencereler** Tezgâh'ta en üsttedir |
+| Boş alan | Son açtığım kayıtlar ve son kullandığım komutlar. **Açık pencereler** Tezgâh'ta en üsttedir. Favoriler ayrı grupta (01 P19). Tür süzgeci **Komutlar** iken boş alan, uygulama uygulama bütün açabildiğim ekranları listeler; edinilebilir olanlar ayrı yazar (M) |
 | Süzgeç | Alanın altında tür (Tümü · Kayıtlar · Belgeler · Komutlar) ve şirket (K) |
 | Kapsam | Yalnız görüntüleme kapsamım; dışarıda kalan kayıt için ipucu verilmez (K) |
-| Satır eylemleri | `Enter` aç · Tek yüzeyde `Ctrl` ile tıklama yeni sekmede açar (`Ctrl Enter` birincil eylemindir, E5) · sağ tık: Aç · Yeni sekmede aç · Numarayı kopyala · Favoriye ekle |
+| Satır eylemleri | `Enter` aç · Tek yüzeyde `Ctrl` ile tıklama yeni sekmede açar (`Ctrl Enter` birincil eylemindir, E5) · sağ tık: Aç · Yeni sekmede aç · Numarayı kopyala · Favoriye ekle · Bütün ilişkileri gör |
 | Geçmiş | Kişiseldir; kapatılabilir, silinebilir (K). Yeri Hesap › Tercihler |
 
-**Ortak kısa kodlar:** `is` İşlerim (K v5) · `ho` Home · `bi` Bildirimler · `cs` Çalışma şirketini değiştir. Ürünün kendi kodlarıyla çakışma her ürün turunda denetlenir; `ho`, `bi` ve `cs` prototipin bugünkü kod listesinde boştur.
+**İlişkiler Gezgini (K `arama-ve-referans.md`).** Her kaydın **İlgili** bölümünde **Bütün ilişkileri gör** vardır: sipariş, teslim belgesi, fatura ve talep zinciri tek ekranda izlenir. Göremediğim kaydın adı, sayısı **ve orada bir ilişki olduğu** yazmaz (Y).
+
+**Ortak kısa kodlar:** `is` İşlerim (K v5) · `ho` Home · `bi` Bildirimler · `cs` Çalışma şirketini değiştir · `tkm` Rebirth AI Calendar · `ra` Raporlar ve Analiz · `kis` Kişi ve kuruluşlar. Ürünün kendi kodlarıyla çakışma her ürün turunda denetlenir; `ho`, `bi` ve `cs` prototipin bugünkü kod listesinde boştur.
 
 ---
 
@@ -180,7 +184,7 @@ Sol gezinme yoktur; üç sekme yeter (K).
 | Sekme | İhtiyaç | Diğer yollar | Neden burada |
 |---|---|---|---|
 | **Onayımda** | Kararımı bekleyen bağımsız onaylar | Home kartı; kaynak kayıttaki aynı kart | İlk sekme: başkasını bekleten iş |
-| **Bana atanan** | Yapacağım ve inceleyeceğim işler; eksik bilgi, sonucu belirsiz işlem | Ürün içindeki süzülmüş görünüm (ERP `İŞ`, Destek "Bana atanan talepler") | Kendi işim |
+| **Bana atanan** | Yapacağım ve inceleyeceğim işler; eksik bilgi, sonucu belirsiz işlem | Ürün içindeki süzülmüş görünüm (ERP `İŞ`, Destek "Bana atanan talepler") | Kendi işim. Kaynak yeniden açılırsa iş yeniden açılır ve **önceki sorumluya** döner (K) |
 | **Beklediklerim** | Başkasından ya da ajandan beklediğim | Kaydın kendisi | Takip; sayıya girmez |
 
 Her sekmede sıra **Bugün**, **Gecikenler** (K), sonra **Daha sonra** (Ö). Boş grup yazılmaz.
@@ -189,6 +193,7 @@ Her sekmede sıra **Bugün**, **Gecikenler** (K), sonra **Daha sonra** (Ö). Bo�
 |---|---|
 | Uygulama süzgeci | Tümü · ERP · WORK · … Ürünün içinden açıldıysa o ürün seçili gelir; çip görünür ve **kaldırılabilir** (İ) |
 | Şirket süzgeci | Yalnız birden çok şirket görüyorsam (T1) |
+| Arama | İş adı, kayıt numarası, kişi (M) |
 | Tür süzgeci | Onay · İnceleme · Devir · Görev · Eğitim … |
 | Vekâlet | Yalnız vekâletim varsa: "Ali Demir adına". Satırda da yazar (K: kimin adına hareket ettiğim görünür) |
 | Tamamlananlar | Sonuçlanan işler; **Kaynakta tamamlandı** ayrı durumdur (K) |
@@ -210,6 +215,18 @@ Satırda: iş · kaynak kayıt · uygulama · şirket · son tarih · (varsa) ki
 
 Karardan sonra aynı listede **sıradaki iş** seçilir; kullanıcı listeye dönmez. Kaynak kayda gidildiyse dönüşte liste aynı süzgeç ve sıradadır (U4). Başkası karar verdiyse satır sonucu gösterir, eylem sunmaz (K).
 
+**Karar kartının içi** (K `karar-ve-onay.md`; bütün ürünlerde aynı kart): **ne** isteniyor · **neden** · **kanıt** · **etki** · **geri alma koşulu**; altında işlem künyesi (kim istedi, kimin adına, hangi kural) ve **adım geçmişi**. Onaycının kendine yazdığı gerekçe talep sahibine kendiliğinden açılmaz (K).
+
+| Eylem | Kural (M) |
+|---|---|
+| **Bilgi iste** | Onayla ve Reddet'in yanında üçüncü düğme. İş talep sahibinin Bana atanan'ına düşer; yanıtlayınca **aynı onaycıya** döner. Dayanak değiştiyse önceki onay geçmez, yeni sürümle gelir |
+| **Devret** | Neden zorunlu; yalnız o işe ve şirkete yetkisi olana. Talep sahibine devredilemez, onayın bağımsızlığını bozamaz. İlk sahibi Beklediklerim'de izler |
+| **Üzerime al · Bırak** | Yalnız birden çok kişiye düşen işte; aynı işi iki kişi alamaz |
+| **Ertele** | Yalnız Bana atanan'da, tarihli. **Onayda yoktur**, çünkü başkasını bekletir. Son tarih değişmez; gecikirse yine görünür |
+| **Geri çek** | Beklediklerim'deki kendi talebimde; kaynak ürünün eylemini açar |
+
+**Yokluğumda (M).** Hesap menüsündedir: tarih, şirket, iş türü ve vekil seçilir; kurum politikası isterse yönetici onaylar. Kayıt Yönetim Merkezi › Vekâletler'dedir (07 §3.3), ikinci liste tutulmaz.
+
 ### 5.3 Toplu karar ekranı
 
 | Konu | Davranış | Kaynak |
@@ -227,7 +244,7 @@ Karardan sonra aynı listede **sıradaki iş** seçilir; kullanıcı listeye dö
 - **Kısayol:** `↑ ↓` satır · `Enter` aç · `1` `2` `3` sekmeler · `Space` seç · `Ctrl Enter` karar kartının son kontrolünü açar, atlamaz (E5).
 - **Telefon:** Sekmeler üstte; satıra dokununca kart tam ekran; Onayla ve Reddet altta, başparmak bölgesinde. Kaydırarak onaylama **yoktur**.
 
-**Bilinçli olarak konmayanlar:** Yeni görev (WORK'ün işi; İşlerim görev üretmez, K) · AI Mail kişisel takipleri ve Söz Defteri (K) · açık taslaklar (iş rafı) · "Ertele" ve "Devret" (kaynakta yok, yeni ürün davranışı olur; **B**).
+**Bilinçli olarak konmayanlar:** Yeni görev (WORK'ün işi; İşlerim görev üretmez, K) · AI Mail kişisel takipleri ve Söz Defteri (K) · açık taslaklar (iş rafı).
 
 ---
 
@@ -239,7 +256,7 @@ Karardan sonra aynı listede **sıradaki iş** seçilir; kullanıcı listeye dö
 
 | Öğe | İhtiyaç | Diğer yollar | Neden burada | Kaynak |
 |---|---|---|---|---|
-| **Tümü** · **Güvenlik** · **Onaylar** · **Sistem** sekmeleri | Türe göre bakmak | — | Güvenlik uyarısı kalabalıkta kaybolmasın | K (görsel, sözlük; S7) |
+| **Tümü** · **Bahsedilenler** (M) · **Güvenlik** · **Onaylar** · **Sistem** sekmeleri | Türe göre bakmak | — | Güvenlik uyarısı kalabalıkta kaybolmasın | K (görsel, sözlük; S7) |
 | Satır | Olay, uygulama, şirket, zaman; önizleme varsayılan gizli | — | İçerik ekrana sızmaz | K DS |
 | Tümünü okundu say | Kutuyu temizlemek | — | İşleri kapatmaz | Ö |
 | Bildirim tercihleri | Hangi olay, ne zaman, hangi kanaldan; sessiz saatler | Hesap › Bildirimler (asıl yer, A1) | Rahatsız eden bildirimden ayara tek adım | K / Ö |
@@ -255,6 +272,12 @@ Karardan sonra aynı listede **sıradaki iş** seçilir; kullanıcı listeye dö
 
 **Sağ tık ya da satır menüsü:** Aç · Okundu / okunmadı yap · Bu tür için ayarı aç. **Kısayol:** varsayılan yok (K DS); komutta `bi`.
 
+**Bahsedilenler** yalnız adımla (`@`) doğrudan muhatap alındığım yorumları toplar: WORK, Destek Masası, Meridian ve yorum taşıyan bütün ürünler. Genel yorum ve takip bildirimi Tümü'nde kalır.
+
+### 6.1 Şirket duyurusu (M)
+
+Ayrı uygulama değildir, bildirimin bir türüdür. Yetkili kişi Bildirimler'den **Duyuru yaz** der: metin · hedef (şirket ya da şube) · **bitiş tarihi**. Bildirim gider, Home'da kart olarak durur, süresi dolunca Home'dan kalkar; denetim geçmişi silinmez. "Okudum" onayı, yorum, anket ve takvime düşürme **yoktur**. Kanıt isteyen bilgilendirme (iş güvenliği) LMS'in işidir.
+
 ---
 
 ## 7. Hub
@@ -265,7 +288,7 @@ Karardan sonra aynı listede **sıradaki iş** seçilir; kullanıcı listeye dö
 |---|---|---|---|---|
 | 1 | **Home** | Tek satır | Günümün tamamına dönmek | Kurallar E, 5 |
 | 2 | **Çalışma alanına dön** | Yalnız Tezgâh'ta açık pencere varsa: "4 pencere" | Yarım işe dönmek | Tezgâh uygulama değildir (P6) |
-| 3 | **Uygulamalarım** | Edinilmiş **ve** yetkili olduğum uygulamalar: simge, ad, tek gerçek durum ("9 talep açık") | Geçmek | Hub'ın asıl işi |
+| 3 | **Uygulamalarım** | Edinilmiş **ve** yetkili olduğum uygulamalar: simge, ad, tek gerçek durum ("9 talep açık"). **Rebirth AI Calendar** herkeste, **Raporlar ve Analiz** rapor görmeye yetkili kişide buradadır (15) | Geçmek | Hub'ın asıl işi |
 | 4 | **Kurum** | Store · Yönetim Merkezi · Entegrasyon Merkezi · Çıktı Merkezi · İletişim Merkezi; düğüm yöneticisine **Sistem Yönetim Paneli** (dış bağlantı işaretiyle) | Edinmek, yönetmek, bakmak | Seyrek. Her satır yalnız yetkili olana çizilir; işletme büyüklüğüne bakılmaz (12 §2.2) |
 | 5 | **Edinilebilir** | Kurumda olmayanlar, tek satır "Store'da gör" | Var olduğunu bilmek | Yalnız ticari kapsamı görmeye yetkili kişiye (Y); reklam dili yok (K DS) |
 
@@ -428,10 +451,10 @@ Yalnız kişisel olan burada durur (A1). Sıra her üründe aynıdır.
 | 2 | **Çalışma şirketini değiştir** | Başka şirkete geçmek | Üst çubuk çipi; `cs` | K. Birden çok şirket varsa |
 | 3 | **Müşteri değiştir** | Öteki kurumsal müşterime geçmek | — | Yalnız iki müşteride üyeyse; Login'e götürür (bölüm 4) |
 | 4 | **Rebirth Hesabı** | Güvenlik, cihaz, izin, üyelik | Komut | K; sayfayı açar |
-| 5 | Görünüm: tema · yoğunluk · dil | Ekranı kendime göre ayarlamak | Komut | K DS. Tema hesapta ve uygulamada; yoğunluk uygulama ve cihaz türüne göre |
-| 6 | Bildirimler | Ne zaman, nereden haber alacağım | Bildirim katmanı | A1 |
+| 5 | Görünüm: tema · yoğunluk · dil · **yazı boyutu · hareketi azalt · yüksek kontrast** (M; işletim sisteminin ayarı kendiliğinden uygulanır) | Ekranı kendime göre ayarlamak | Komut | K DS. Tema hesapta ve uygulamada; yoğunluk uygulama ve cihaz türüne göre |
+| 6 | Bildirimler · **Yokluğumda** | Ne zaman, nereden haber alacağım; ben yokken kim bakacak | Bildirim katmanı | A1 · M (5.2) |
 | 7 | Kısayollar | Tuşları görmek, değiştirmek | `?`; Tezgâh'ta `F1` (K PR) | K DS |
-| 8 | Yardım ve destek | Şimdi nasıl yaparım? | AI Asistan | K DS |
+| 8 | **Yardım ve destek:** Bu ekran için yardım · Yenilikler · Destek iste · Geri bildirim (M) | Şimdi nasıl yaparım? | AI Asistan | K DS. Yönetici kurumun açık destek taleplerini de burada izler. Destek isteği ekran görüntüsü, iş kaydı ya da günlük **kendiliğinden göndermez** |
 | 9 | Oturumu kapat | Paylaşılan bilgisayardan çıkmak | Hesap › Cihazlar | K. Yarım iş varsa önce söyler |
 
 Uygulama ayarı burada **yoktur** (A2). Kullanım profili (sade, standart, yoğun) ürüne özgüdür ve ürününde kalır (ERP: Tümü › Çalışma düzenim).
@@ -444,17 +467,19 @@ Tek yüzey, solda gezinme. Kendi adresi vardır.
 |---|---|---|---|
 | **Genel bakış** | Hesabım güvende mi; bekleyen davet var mı | — | Ö |
 | **Profil** | Ad, fotoğraf, iletişim | — | K; alanlar Ö |
-| **Güvenlik** | Giriş yöntemleri, kurtarma, ek doğrulama | Güvenlik bildirimi | K |
-| **Cihazlar ve oturumlar** | Ofiste açık kalan oturumu kapatmak | Güvenlik bildirimi doğrudan ilgili oturuma açılır | K |
-| **Şirketlerim** | Üyelikler, davetler; yöneticisi olduğum şirketin Yönetim Merkezi bağlantısı | Davet e-postası | K |
+| **Güvenlik** | Giriş yöntemleri, kurtarma, ek doğrulama · **Son etkinlik** (M): girişler ve yöntem değişiklikleri; satırda **Bunu ben yapmadım** yalnız ilgili oturumu kapatır ve doğrulamayı yeniler | Güvenlik bildirimi | K |
+| **Cihazlar ve oturumlar** | Ofiste açık kalan oturumu kapatmak. Kurumun **neyi gördüğü** burada yazar: yönetilen hesapta bütün oturumlar, kişisel hesapta yalnız kendi kapsamı | Güvenlik bildirimi doğrudan ilgili oturuma açılır | K |
+| **Şirketlerim** | Üyelikler, davetler; yöneticisi olduğum şirketin Yönetim Merkezi bağlantısı. **Üyelikten ayrıl** (M; yalnız kişisel hesapta): açık işler devir akışına düşer, son yönetici ayrılamaz, şirket verisi kişiye geçmez | Davet e-postası | K |
 | **Kişisel izinler** | Uygulamalara ve ajanlara kendi adıma verdiğim izinler; geri almak | AI Asistan'da kimin adına satırı | K `hub.md` |
 | **Kişisel bağlantılarım** | Kendi bulut depolama, posta hesabım | — | K; Bağlantılarım'ın kişisel bölümünü açar |
 | **Bağlı hesaplar** | İki hesabımı bağlamak, bağı kaldırmak | — | K |
-| **Tercihler** (en altta) | Açılış ekranı (S2) · tema, dil, saat dilimi · kısayollar · bildirimler · arama geçmişi | Hesap menüsü | A1 |
+| **Gizlilik ve verilerim** | Kişisel verimin dökümünü, düzeltilmesini ya da silinmesini istemek · **Hesabımı askıya al · Kapat** (M) | Ayrılırken; bildirim | K `kisi-ve-kurulus.md`; yalnız bağlı üyeliklerimi kapsar. Kurumun yönettiği hesapta kapatma kapalıdır ve nedeni yazar; **veri talebi hakkı yine açıktır** |
+| **Tercihler** (en altta) | Açılış ekranı (S2) · tema, dil, saat dilimi · kısayollar · bildirimler (**KontrolSoft tanıtım iletileri** ayrı ve kapalı gelir, M) · arama geçmişi | Hesap menüsü | A1 |
 
 | Durum | Fark (K) |
 |---|---|
 | Kurumun yönettiği hesap | Kurumun belirlediği alanlar kilitli görünür, kimin yönettiği yazar |
+| Şirket, adresimin alan adını doğruladı (M) | Kişiye sorulur: **Kurum yönetimini kabul et · Adresimi değiştir**. Seçene kadar hesap kişiseldir; hiçbir hesap habersiz yönetilen olmaz, kişisel veri şirkete geçmez |
 | Kapalı ağ | Yerel hesap; bulut hesabı, bağlı hesap ve dış bağlantı bölümleri çizilmez |
 | AI Identity | Ayrı uygulamadır; Güvenlik'te yalnız bağlantı. Hesaba girmek kasayı açmaz |
 
@@ -476,8 +501,12 @@ Tek yüzey, solda gezinme. Kendi adresi vardır.
 | 2 | **Kesinti etkisi** (yalnız varsa) | Bekleyen faturalarım hangileri | Bildirim | Zorunlu sistem uyarısıdır; kart değildir, kaldırılamaz ve taşınamaz | K / Ö |
 | 3 | **İş hedefleri** (yalnız tamamlanmamışsa) | İlk ne yapacağım | Ürünün başlangıcı | Ürünlerin hedefleri; ilerleme tek kayıt (T2a) | Kural |
 | 4 | **Bekleyen işlerim** | Benden ne bekleniyor | Üst çubuk İşlerim | Onayımda ve Bana atanan; ilk beş, sonra "Tümü". Hazır gelir, **kaldırılabilir**; İşlerim üst çubukta zaten vardır | K |
+| 4a | **Kaldığım yerler** (M) | Yarım işim ve son açtığım kayıtlar | Boş komut alanı; iş rafı | Önce yarım işler. Hazır gelir, kaldırılabilir; sade profilde dört kart sınırına sayılır | M |
+| 4b | **Bugün** (M) | Toplantı ve randevularım | Rebirth AI Calendar | Ortak takvimi okur (15 §1) | M |
+| 4c | **Duyuru** (yalnız varsa) | Şirketim ne duyurdu | Bildirimler | Süresi dolunca kalkar (6.1) | M |
+| 4d | **Favoriler** (favori varsa, isteğe bağlı) | Sık baktığım kayıt | Arama | 01 P19 | M |
 | 5 | **Uygulama kartları** | Satış, kritik talep, bugünkü görev, tahsilat hatırlatmaları, son dosyalar | Uygulamanın kendisi | Kullanıcının seçimi | K |
-| 6 | **Uygulamalarım** | Sık açtığım uygulama | Hub | Kart; sabitlediğim uygulamalar | K |
+| 6 | **Uygulamalarım** | Sık açtığım uygulama | Hub | Hazır gelmez, isteyen ekler: Hub zaten bunu yapar | K |
 
 **Home karar verdirmez** (K): "Onayla" düğmesi yoktur; satır karar kartını açar. Benim talebim "Bekleyen işlerim"de değil, **Onay beklediklerim** kartındadır (K görsel).
 
@@ -485,7 +514,7 @@ Tek yüzey, solda gezinme. Kendi adresi vardır.
 
 | | Sade | Standart | Yoğun |
 |---|---|---|---|
-| Hazır gelen | İş hedefleri · Bekleyen işlerim · para özeti (ERP varsa) | Role göre kartlar | Çok şirketli özet · sistem etkisi |
+| Hazır gelen | İş hedefleri · Bekleyen işlerim · Kaldığım yerler · para özeti (ERP varsa). Hedefler bitince yerine Bugün gelir | Role göre kartlar | Çok şirketli özet · sistem etkisi |
 | Kart sayısı | En çok dört | Kullanıcının seçimi | Kullanıcının seçimi |
 
 ### 11.3 Kart
@@ -493,10 +522,12 @@ Tek yüzey, solda gezinme. Kendi adresi vardır.
 | Yer | Davranış |
 |---|---|
 | Karta dokunmak | Uygulama **aynı süzgeçle** açılır: üç talep görüyorsam o üç talep (K) |
-| Çok şirketli kart | Toplam ve şirket payı; şirket satırı o şirketin kayıtlarını açar, çalışma şirketi değişmez (K) |
+| Çok şirketli kart | Toplam ve şirket payı; şirket satırı o şirketin kayıtlarını açar, çalışma şirketi değişmez (K). Toplam kısmiyse **hangi şirketleri ve dönemi kapsadığı** yazar (K); göremediğim kaydın sayısı ya da tutarı bundan çıkarılamaz |
 | Kart menüsü (`⋯` ve sağ tık) | Aç · Kapsamı ve süzgeci değiştir · Boyut · Kaldır |
 | Erişim kalktıysa | Kart adını ve içeriğini göstermez: "Bu kart artık kullanılamıyor · Kaldır" (Y) |
 | Düzenle | Kart kataloğu; sürükle ya da klavyeyle taşı; "Hazır düzene dön" |
+| Listeden kart (M) | Kayıtlı görünümde **Home'a ekle**: sayı ya da ilk beş satır. Kart erişim vermez; yetki değişince içeriği de değişir |
+| Telefon | Kartlar tek sütunda, aynı sırada |
 
 Kart kataloğu yalnız erişebildiğim uygulamaların kartlarını gösterir; kart eklemek erişim vermez (K).
 
@@ -568,7 +599,7 @@ Hepsi **varsayım**; kullanım verisiyle doğrulanacak.
 | Erişimi kalkan bildirim | **Düzeltildi:** satır kalkar. Aynı ilke Home kartına da uygulandı |
 | Şirket bağlamı | **Düzeltildi:** her işlem kaydın şirketinde (bölüm 4) |
 | Kısayollar | Kâğıt denetimi bitti (13 §3); gerçek cihaz sınaması prototipte |
-| Telefon uygulaması (S10) | Açık kalabilir |
+| Telefon uygulaması (S10) | Tek uygulama (Mustafa, 23 Aralık) |
 
 ## 16. Bu belgenin başka belgelere etkisi
 

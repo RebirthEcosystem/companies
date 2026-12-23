@@ -1,6 +1,8 @@
-# Platform ekranları gezinmesi · Taslak 2
+# Platform ekranları gezinmesi · Taslak 3
 
-22 Aralık 2026 · Tur 7; ChatGPT değerlendirmesi ve Mustafa'nın iki kararı işlendi, sonuçlar bölüm 18'de. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.6'ya, [ortak ekranlara](06-ortak-ekranlar.md) ve [yönetim ailesine](07-yonetim.md) dayanır; onlarda yazılan burada yinelenmez.
+Taslak 3 (23 Aralık): dış inceleme ve Mustafa'nın onayları işlendi. **M** 23 Aralık'ta onaylanan yeni davranıştır.
+
+22 Aralık 2026 · Tur 7; ChatGPT değerlendirmesi ve Mustafa'nın iki kararı işlendi, sonuçlar bölüm 18'de. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.7'ye, [ortak ekranlara](06-ortak-ekranlar.md) ve [yönetim ailesine](07-yonetim.md) dayanır; onlarda yazılan burada yinelenmez.
 
 **Kapsam:** [Otomasyon](#otomasyon) · [Entegrasyon Merkezi](#entegrasyon) · [Veri Entegrasyon Stüdyosu](#studyo) · [Çıktı Merkezi](#cikti) · [İletişim Merkezi](#iletisim) · [Satış ve Yayın Noktaları](#noktalar) · [Sistem Sağlığı](#saglik) · [Node Admin](#node) · [Merkez Paneli ve Lisans Merkezi](#merkez) · [Login](#login) · [Rebirth Status](#status). Bir ekranı yapan yalnız bölüm 1–2'yi ve o ekranın bölümünü okur.
 
@@ -114,9 +116,9 @@ Form ile tasarımcı **aynı akışın iki görünümüdür**; formla kurulan ta
 
 | Öğe | İhtiyaç | Diğer yollar | Neden burada | Kaynak |
 |---|---|---|---|---|
-| **Genel bakış** | Duran akış, sorumlusuz akış, bugün çalışanlar | Ürün logosu; bildirim | Başlangıç (P5): önce bozulan görünür | Ö |
-| **Akışlar** | Kurmak, düzenlemek, duraklatmak | Uygulamadaki "Akış kur"; komut | Asıl kayıt. Etkin, taslak, duraklatılmış ve arşiv görünümdür (G4) | K |
-| **Çalıştırmalar** | "Dün neden çalışmadı?" | Kaydın geçmişi; akışın kendisi | Bütün akışların tek geçmişi | K |
+| **Genel bakış** | Duran akış, sorumlusuz akış, bugün çalışanlar, başarı oranı ve tüketim (M) | Ürün logosu; bildirim | Başlangıç (P5): önce bozulan görünür | Ö |
+| **Akışlar** | Kurmak, düzenlemek, duraklatmak | Uygulamadaki "Akış kur"; komut | Asıl kayıt. Etkin, taslak, duraklatılmış ve arşiv görünümdür (G4); **etiketle** gruplanır (M) | K |
+| **Çalıştırmalar** | "Dün neden çalışmadı?" | Kaydın geçmişi; akışın kendisi | Bütün akışların tek geçmişi. Görünüm: **Duranlar**; toplu sürdürme yalnız güvenle denenebilen satırlarda | K |
 | **Hazır akışlar** | Boş sayfadan başlamamak | Akışlar › Yeni; Store | Şablonlar; seçilince taslak açılır | Ö |
 | **Ayarlar** | Çalışma saatleri, uyarı alıcıları | Komut | A7 | Ö |
 
@@ -127,7 +129,7 @@ Form ile tasarımcı **aynı akışın iki görünümüdür**; formla kurulan ta
 | Yer | İçerik |
 |---|---|
 | Üst şerit | Akışın adı · **şirket** · **kimin adına** · taslak ya da yayındaki sürüm · **Sına** · **Yayına al** |
-| Sol | Adım kataloğu: Başlatan · Uygulama işlemleri · Koşul · Ajan · İnsan onayı · Bildirim. Arama üstte; kullanamadığım uygulamanın adımı çizilmez |
+| Sol | Adım kataloğu: Başlatan · Uygulama işlemleri · Koşul · **Her kayıt için** (K) · **Bekle** · **Olmazsa** (M) · Ajan · İnsan onayı · Bildirim. Arama üstte; kullanamadığım uygulamanın adımı çizilmez |
 | Orta | Akış; soldan sağa, birleşen yollar (K) |
 | Sağ | Seçili adımın ayarı; ikinci sekme AI Asistan (P8) |
 | Alt | Sınama sonucu; hangi adım, neden |
@@ -136,18 +138,22 @@ Form ile tasarımcı **aynı akışın iki görünümüdür**; formla kurulan ta
 - **Standart kural varsa söyler:** "İskonto sınırı ERP Ayarları'nda tanımlı. Burada yalnız ek adım kurabilirsin."
 - **Sına** gerçek kayıt oluşturmaz, ileti göndermez.
 - **Yayındaki akış düzenlenince taslak sürüm açılır.** Başlamış çalıştırma başladığı sürümle biter.
+- **Onay adımının** süresi ve vekili ayarındadır; süre dolması **onay sayılmaz** (K).
+- **Bekle** bitince koşullar yeniden kontrol edilir. **Olmazsa** yalnız kesin başarısızlıkta çalışır; yanıt gelmemesi başarısızlık değildir, **Belirsiz** ayrı yazar ve ödeme ile e-belgede yeniden denenmez.
+- Adımın **tekrar politikası** ayarında okunur; onu işlemin sahibi uygulama belirler, akışı kuran gevşetemez (K).
 - Dış gönderim adımında üç soru kutusu durur: ne, kime, ne zaman. Ajan alıcı seçiyor ya da metin yazıyorsa **insan onayı adımı kaldırılamaz** (K).
 
 ### 3.4 Kayıt eylemleri
 
 | Kayıt | Birincil | İkincil | Daha fazla |
 |---|---|---|---|
-| Akış | Düzenle | **Duraklat** ya da Sürdür · Çalıştırmaları gör | Kopyala · Başka şirkette kullan · Sorumluyu değiştir · Arşivle |
+| Akış | Düzenle | **Duraklat** ya da Sürdür · Çalıştırmaları gör · **Şimdi çalıştır** (M; önizleme gösterir) | Kopyala · Başka şirkette kullan · Sorumluyu değiştir · **Sürümler** (01 P20) · Arşivle |
 | Çalıştırma | Duran adımı aç | Politika izin veriyorsa **Bu adımdan sürdür** | Durdur · Kaynak kaydı aç · İşlem Zinciri'nde gör |
 
 - **Duraklat** yeni başlamayı durdurur; süren çalıştırmalar için ayrıca sorar: *Bitsinler · Onlar da dursun*.
 - **Başka şirkette kullan** tasarımı kopyalar, yetkiyi kopyalamaz. Sonuç hedef şirkette **taslaktır**; şunlar boş gelir ve yeniden seçilir: hizmet kimliği · bağlantılar · ajan izinleri · sorumlu ve onaycılar · şirkete özgü kayıtlar · gönderici hesapları. Eksikler tek listede durur, bitmeden yayımlanmaz.
 - **Sürümün sabit olması yetkinin sabit olması değildir.** Başlamış çalıştırma eski sürümle biter; izin ve iş koşulu her kritik adımda yeniden kontrol edilir.
+- Kayıttaki Daha fazla › **Akış çalıştır** (M) aynı akışı o kayıtla başlatır; onay ve kimlik kuralları değişmez, ikinci kez başlatılmaz.
 - Çalıştırma satırı durduğu nedeni yazar: "Onay bekliyor", "Yetki kalkmış", "Koşul değişti: ödeme geldi" (K).
 - **Sağ tık:** Aç · Çalıştırmaları gör · Kopyala. Duraklat ve Arşivle sağ tıkta yoktur.
 - **Telefon:** `Genel bakış | Akışlar | Çalıştırmalar | Ara`. Durumu görmek ve duraklatmak vardır; tasarım masaüstündedir. `+` yoktur.
@@ -162,8 +168,8 @@ Form ile tasarımcı **aynı akışın iki görünümüdür**; formla kurulan ta
 
 | Öğe | İhtiyaç | Diğer yollar | Neden burada | Kaynak |
 |---|---|---|---|---|
-| **Genel bakış** | Hangi bağlantı aksıyor, kaç iş bekliyor | Bildirim; kayıttaki "Bağlantı kesik" | Başlangıç; sorunlu üstte | K içerik |
-| **Aktarımlar** | Gelen ve giden her alışverişin sonucu | Kaydın geçmişi; Bağlantılarım'daki kart | Hatayı kayıt bazında çözmek | K |
+| **Genel bakış** | Hangi bağlantı aksıyor, kaç iş bekliyor | Bildirim; kayıttaki "Bağlantı kesik" | Başlangıç; sorunlu üstte. Satır açılınca bağlantının **işletim sayfası** (M): Durum · Aktarımlar · Eşlemeler · sıradaki eşitleme | K içerik |
+| **Aktarımlar** | Gelen ve giden her alışverişin sonucu | Kaydın geçmişi; Bağlantılarım'daki kart | Hatayı kayıt bazında çözmek. Görünüm: **Kapatılanlar** (M) | K |
 | **Kaynak sistemler** | Harici ERP varsa hangi belge türünün esası nerede | Kayıttaki "Esas kaynak: … ERP" satırı | Yalnız harici sistem bağlıysa çizilir (T1) | K |
 | **Eşlemeler** | Karşı sistemin kodu bizde neye karşılık | Hatalı aktarımdaki "Eşlemeyi düzelt" | Sık onarım | Ö |
 | **Ayarlar** | Uyarı, eşitleme aralığı | Komut | A7 | Ö |
@@ -175,7 +181,12 @@ Form ile tasarımcı **aynı akışın iki görünümüdür**; formla kurulan ta
 | Kayıt | Birincil | İkincil |
 |---|---|---|
 | Aktarım | Nedeni gör | Yeniden dene (yalnız güvenliyse) · Durumu sorgula · Eşlemeyi düzelt · Kaynak kaydı aç |
+| Aktarım (ek, M) | — | **Kapat** (nedenli; "Çözüldü" ile "Çözülmeden kapatıldı" ayrı) · **İçeriği gör** (ayrı yetki; sırlar örtülü, okuma Denetim'e yazılır, düğüm operatörüne açılmaz) |
+| Bağlantı (M) | **Şimdi eşitle** | **Duraklat · Sürdür** (izin kalır, akış bekler) · **Baştan eşitle** (önce etkisi; kesinleşmiş kaydı yinelemez) · Denetim'de gör |
 
+**Toplu yeniden dene (M)** yalnız güvenle denenebilen satırları alır; ödeme, e-belge ve sonucu belirsizler seçime girmez.
+**Kısıtlı ağda** yalnız lisans, güncelleme ve yayın trafiği vardır; kapanan bağlantı nedeniyle yazar (K). **Gelen webhook** bir bağlantıdır, Bağlantılarım'da kurulur; akışı tetiklemesi Otomasyon'dadır (M).
+**Sonraya bırakılanlar:** eğilim ve hacim · uyarı kuralları · ortam ayrımı.
 **Sağ tık:** Aç · Bağlantıyı aç · Numarayı kopyala. **Telefon:** yalnız Genel bakış ve aktarım ayrıntısı. **Kapalı ağda** çizilmez; yerel dosya işi Stüdyo'dadır (K).
 
 ---
@@ -196,17 +207,19 @@ Sol gezinmesi yoktur; **iş adım adım ilerler**. Açıldığı yere göre baş
 
 | Adım | Ekranda | Geçiş koşulu |
 |---|---|---|
-| 1 · Dosya | Yükle ya da seç; tanınan şablon önerilir | — |
-| 2 · Eşle | Solda kaynak sütun ve örnek değer, ortada öneri ve güven, sağda hedef alan | Zorunlu alanlar eşli |
-| 3 · Prova | **Hiçbir kayıt yazılmaz.** Satır başına ne olacağı: Yeni · **Değişecek** · Aynı · Eksik · Olası mükerrer. Değişecek satırda alan alan **eski ve yeni değer**. Her satır seçilir ya da dışarıda bırakılır | Karar bekleyen satır kalmadı ya da dışarıda bırakıldı |
+| 1 · Dosya | Yükle ya da seç; tanınan şablon önerilir. **Örnek dosya indir** (M) · **Dosya ayarları** (K): sayfa, başlık satırı, kodlama, ayırıcı, tarih ve sayı biçimi, birim; kendiliğinden tanınır, düzeltilir. Şablonun beklediği sütun değişmişse fark gösterilir (K) | — |
+| 2 · Eşle | Solda kaynak sütun ve örnek değer, ortada öneri ve güven, sağda hedef alan. **Başta üç seçim** (M): ekle, güncelle ya da ikisi · hangi alana göre eşleşsin (şirket ve kayıt türünde tekil olmalı) · boş hücre ne yapsın (varsayılan: **mevcut bilgiyi silmez**). Sütun altında **değer eşleme** ("TL → TRY") ve sabit değer (M) | Zorunlu alanlar eşli |
+| 3 · Prova | **Hiçbir kayıt yazılmaz.** Satır başına ne olacağı: Yeni · **Değişecek** · Aynı · Eksik · Olası mükerrer · **Seçim gerekli** (birden çok aday; yeni kart açmak ayrı yetkidir, K). Duruma göre süzülür; eksik bilgi **burada tamamlanır**, kaynak dosya değişmez (K). Boş hücre bilgi silecekse kırmızı yazar. Değişecek satırda alan alan **eski ve yeni değer**. Her satır seçilir ya da dışarıda bırakılır | Karar bekleyen satır kalmadı ya da dışarıda bırakıldı |
 | 4 · Kesinleştir | Son kontrol: şirket, seçili satır sayısı, kaçı yeni kaçı değişecek; "Kesinleşince buradan topluca geri alınamaz". Düğme: "182 ürünü Mobilya A.Ş.'ye aktar" · **Vazgeç** | Aşağıdaki yeniden doğrulama |
-| Sonuç | Oluşan, değişen, atlanan, aktarılamayan; **Kalanları sürdür** (yarım kaldıysa) · Şablon olarak kaydet · açıldığı listeye dön | — |
+| Sonuç | Oluşan, değişen, atlanan, aktarılamayan; **Kalanları sürdür** (yarım kaldıysa) · **Aktarılamayanları indir** (nedeniyle; düzeltilince aynı aktarıma döner, yazılmış satır yinelenmez; M) · Şablon olarak kaydet · açıldığı listeye dön | — |
 
 - **Kesinleştirmeden hemen önce yeniden doğrulanır:** kaynak dosyanın sürümü · onaylanan eşleme · seçilen satırlar · hedef şirket · oluşturma ya da güncelleme yetkisi · mükerrerlik ve bağlı kayıtlar · varsa zorunlu bağımsız onay. Biri değiştiyse aktarım başlamaz, **Provayı yenile** çıkar.
 - **Eşlemeyi onaylamak kayıt oluşturmayı onaylamak değildir;** 2. adımın düğmesi yalnız "Provaya geç" der.
 - Adım şeridi geri gitmeye izin verir; girilen karar kaybolmaz. Pencere kapanırsa iş **Yarım kalanlar**'da bekler.
 - **Yalnız prova yetkisi olan** 4. adımda **Raporu paylaş** görür (K). Güven puanı yüksek diye alan kendiliğinden onaylanmaz (K).
 - **Geçiş Asistanı** aynı adımları birden çok dosya için sıralar: önce ürün ve cari, sonra fatura, sonra tahsilat; kesme tarihi ve açılış bakiyesi ayrı adımdır (K).
+- **Durdur (M):** yazılmış satırlar kalır, kalan sonra sürdürülür; geri alma değildir ve bunu söyler.
+- **Şablonlar (M):** düzenle · kopyala · ekiple paylaş (dosyayı ya da örnek kaydı paylaşmaz) · sil. Geçmişte **Aynı eşlemeyle yeni aktarım**.
 - Aktarım arka planda sürer; ilerleme iş rafında ve bildirimde görünür.
 - **Toplu geri alma yoktur (karar: Mustafa, 22 Aralık).** Amaç hatalı aktarımı geri almak değil, **gerçekleşmeden önlemektir**; ağırlık provadadır. Kesinleşene kadar her adımda **Vazgeç** vardır; vazgeçilince **ticari kayıt oluşmaz ve değişmez**. Güvenlik olayı ve gerekli teknik işlem geçmişi silinmek zorunda değildir.
 - **Yarım kalan aktarım güvenle sürer:** hangi satırın kesinleştiği, hangisinin uygulanmadığı bilinir; aynı aktarım yeniden başlatılsa da yazılmış satır ikinci kez oluşmaz. Sonucu belirsiz satır önce sorgulanır. Sürdürürken **kalan satırlar için güncel yetki ve iş koşulları yeniden doğrulanır**; ilk kesinleştirme süresiz geçerli değildir.
@@ -229,12 +242,12 @@ Her üründe, kaydın eylem çubuğunda aynı düğme ve aynı pencere. **Çıkt
 
 | Yer | İçerik |
 |---|---|
-| Sol | Belge türü ve şablon (varsayılan seçili); **Bu kayıt için diğer belgeler** (PR) |
+| Sol | Belge türü ve şablon (varsayılan seçili) · **belge dili**; **Bu kayıt için diğer belgeler** (PR) |
 | Orta | Önizleme |
-| Sağ | Sorulan bilgiler ("Kurulum tamamlandı"), yazıcı, kâğıt, kopya; her seçimin **nereden geldiği** (K) |
+| Sağ | Sorulan bilgiler ("Kurulum tamamlandı"), yazıcı, kâğıt, kopya; her seçimin **nereden geldiği** (K; dil dahil). Yazıcı ile kâğıt ya da etiket ölçüsü uymuyorsa baskıdan önce uyarır (K) |
 | Alt | **Yazdır** · PDF indir · Gönder (İletişim Merkezi) · yetkiliyse **Bu şablonu düzenle** |
 
-`Alt P` pencereyi açar; `Enter` yazdırır. Listeden çok kayıt seçilince hazır ve eksik olanlar baskıdan önce ayrılır (K). 
+`Alt P` pencereyi açar; `Enter` yazdırır. Listeden çok kayıt seçilince hazır ve eksik olanlar baskıdan önce ayrılır (K); uzun baskının ilerlemesi iş rafındadır, yarım kalan güvenle sürer.
 
 **Özgün belge ile yeni nüsha ayrıdır:**
 
@@ -249,13 +262,16 @@ Her üründe, kaydın eylem çubuğunda aynı düğme ve aynı pencere. **Çıkt
 
 | Grup | Öğe | İhtiyaç | Diğer yollar | Neden burada | Kaynak |
 |---|---|---|---|---|---|
-| Tasarım | **Şablonlar** | Belgenin görünümünü değiştirmek | Çıktı al › Bu şablonu düzenle | Başlangıç; onay bekleyen sayısı yazar | K, PR |
+| Tasarım | **Şablonlar** | Belgenin görünümünü değiştirmek | Çıktı al › Bu şablonu düzenle | Başlangıç; onay bekleyen sayısı yazar. Şablonun **dil sürümleri** vardır (K). Görünüm: **Ortak parçalar** (M): başlık, alt bilgi, koşul metni; değişince etkisi gösterilir, kesinleşmiş belge değişmez | K, PR |
 | Tasarım | **Belge türleri** | Yeni bir form tanımlamak | Şablonlar › Yeni | Hangi veri, hangi soru, nerede görünür | K, PR |
-| Tasarım | **Atamalar** | Hangi müşteriye, şubeye hangi şablon | Müşteri kartı | "Neden bu şablon geldi?" | K, PR |
+| Tasarım | **Atamalar** | Hangi müşteriye, şubeye, **dile** hangi şablon | Müşteri kartı | "Neden bu şablon geldi?" | K, PR |
 | Tasarım | **Marka profilleri** | Logo, renk, adres | Yönetim › Organizasyon | Bir kez değişir, hepsine yansır | K, PR |
-| Çıktı | **Yazıcı ve profiller** | Şube, yazıcı, kâğıt, kopya | Çıktı al'daki "nereden geldi" | Donanım değişince | K, PR |
-| Çıktı | **Çıktı geçmişi** | Eski belgeyi aynen bulmak, hatalı baskıyı görmek | Kaydın kendisi | Hatalı sayısı yazar | K, PR |
+| Çıktı | **Yazıcı ve profiller** | Şube, yazıcı, kâğıt, kopya | Çıktı al'daki "nereden geldi" | Donanım değişince. Yazıcının **durumu** yazar (M) | K, PR |
+| Çıktı | **Çıktı geçmişi** | Eski belgeyi aynen bulmak, hatalı baskıyı görmek | Kaydın kendisi | Hatalı sayısı yazar. Görünüm: **Bekleyen** (M): iptal et · başka yazıcıya gönder (sonuç belirsizse iki kopya çıkabileceği yazar) | K, PR |
 | — | **Ayarlar** | Bağımsız onay koşulu, saklama | Komut | Prototipteki "Politika"nın yeri (A7) | PR |
+
+**Sade (M):** Şablonlar · Yazıcı ve profiller · Çıktı geçmişi · Ayarlar. Ötekiler standart profilde gelir.
+**Sonraya bırakılanlar:** kayıtsız genel etiket (yalnız raf ve koli; elle ürün, fiyat, stok ya da barkod yazılamaz) · yazıcının teknik ayarları.
 
 Prototipteki "Denetim" satırı kalkar; İşlem Zinciri'ne bağlantıdır (2.3).
 
@@ -265,7 +281,7 @@ Solda bileşenler ve belge ağacı, ortada sayfa, sağda seçili öğe (K, PR). 
 
 | Kayıt | Birincil | İkincil | Daha fazla |
 |---|---|---|---|
-| Şablon | Düzenle (yayındaysa yeni taslak) | Sına → **Onaya gönder** ya da Yayımla | Kopyala · Atamalarını gör · Sürümler · Arşivle |
+| Şablon | Düzenle (yayındaysa yeni taslak) | Sına (**örnek kayıt seç**: uzun ad, boş liste; kaydı görme yetkisi gerekir, K) → **Onaya gönder** ya da Yayımla | Kopyala · Atamalarını gör · Sürümler · Arşivle |
 | Çıktı | Özgün belgeyi aç | Yeniden yazdır (kopya olarak işaretlenir) | Kaynak kaydı aç · İşlem Zinciri'nde gör |
 
 - Ortak şablon değişince **kaç belge türünü ve müşteriyi etkilediği** yayımdan önce görünür (K5).
@@ -284,11 +300,12 @@ Solda bileşenler ve belge ağacı, ortada sayfa, sağda seçili öğe (K, PR). 
 
 | Öğe | İhtiyaç | Diğer yollar | Neden burada | Kaynak |
 |---|---|---|---|---|
-| **Genel bakış** | Başarısız ve belirsizler, kalan paket, kesik sağlayıcı | Bildirim | Başlangıç | K içerik |
-| **İletiler** (Ç18) | "Fatura ulaştı mı?": belge numarasıyla bulmak | Kayıttaki gönderim durumu; komut | Bütün uygulamaların tek listesi. Kanal (e-posta, SMS, mobil, kayıtlı e-posta) süzgeçtir | K |
-| **Şablonlar** | Metni ve **ticari / bilgilendirme** niteliğini belirlemek | Otomasyon ve kampanya adımındaki seçim | İleti metni; belge görünümü Çıktı Merkezi'nde | K |
-| **Gönderen kimlikleri** | Hangi şirket hangi adresten gönderir | Kayıttaki "Gönderen" | Yanlış şirketten gönderimi önler | K |
-| **Paket ve kota** | Kaç SMS kaldı | Genel bakış; Store | Satın alma Store'da | K |
+| **Genel bakış** | Başarısız ve belirsizler, kalan paket, kesik sağlayıcı; **hiçbir kanaldan ulaşılamayan kritik uyarı** ayrı durur (K) | Bildirim | Başlangıç | K içerik |
+| **İletiler** (Ç18) | "Fatura ulaştı mı?": belge numarasıyla bulmak | Kayıttaki gönderim durumu; komut | Bütün uygulamaların tek listesi. Kanal (e-posta, SMS, mobil, kayıtlı e-posta) süzgeçtir. Durumlar 2.3'teki beştir; "Kabul edildi" teslim değildir (K). Görünüm: **Ulaşılamayan adresler** (M) | K |
+| **Şablonlar** | Metni ve **ticari / bilgilendirme** niteliğini belirlemek | Otomasyon ve kampanya adımındaki seçim | İleti metni; belge görünümü Çıktı Merkezi'nde. Şablonun **dili** yazar (K), dil sürümleri burada tutulur (M) | K |
+| **Gönderen kimlikleri** | Hangi şirket hangi adresten gönderir | Kayıttaki "Gönderen" | Yanlış şirketten gönderimi önler. Durumu yazar (M): **Doğrulandı · Bekliyor · Bozuldu** ve yapılacak adım; doğrulanmamış kimlikle gönderim başlamaz | K |
+| **Paket ve kota** | Kaç SMS kaldı; hangi uygulama ne kadar kullandı; kendi sağlayıcımın durumu (K) | Genel bakış; Store | Satın alma Store'da | K |
+| **Raporlar** | Teslim raporu: kanal, şablon, gönderen, neden | Hub | 15 §2 | M |
 | **Ayarlar** | Yedek sağlayıcı, tekrar sınırı | Komut | A7. Yedek **kanal** Bildirim Merkezi'nin kararıdır (K) | K |
 
 - **"Yeni ileti" düğmesi yoktur.** İleti kayıttan, akıştan ya da kampanyadan doğar; serbest yazışma AI Mail'dedir.
@@ -301,6 +318,10 @@ Solda bileşenler ve belge ağacı, ortada sayfa, sağda seçili öğe (K, PR). 
 | İleti, belirsiz | **Durumu sorgula** | Politika izin veriyorsa bir kez daha gönder: "Alıcı iki kopya görebilir" (K) |
 | İleti, teslim edildi | Teslimat geçmişini gör | "Teslim edildi, okundu demek değildir" (K) |
 | Şablon | Düzenle → Önizle → Yayımla | Kullanan akış ve uygulamalar · Kopyala |
+| Şablon ya da gönderen kimliği (M) | — | **Kendime gönder** (örnek veri; deneme olduğu yazar, paketten düşer) · **Duraklat** (nedenli; bekleyen sırada kalır) |
+| Ulaşılamayan adres (M) | Adresi düzelt | Bağlı kişiyi aç · Yeniden aç (yetkiyle). İzin ve retten ayrıdır; şikâyet eden kendiliğinden açılmaz |
+
+**Durdurulan gönderenden kritik uyarı da gitmez;** Bildirim Merkezi izinli yedek kanalı seçer (K). **Toplu yeniden gönder (M)** yalnız kesin başarısızları alır.
 
 Yeniden gönderimde önce **güncel yetki ve gönderim politikası** kontrol edilir: yetki yoksa gönderim engellenir ve nedeni yazar, onaya gitmez. Yetki varsa ve alıcı, metin, ek, gönderici hesap ya da dayanak değiştiyse eski onay düşer, yeniden onay istenir (K; kapsam ChatGPT). **Sağ tık:** Aç · Kaynak kaydı aç · Numarayı kopyala. **Telefon:** `Genel bakış | İletiler | Ara`.
 
@@ -312,18 +333,18 @@ Yeniden gönderimde önce **güncel yetki ve gönderim politikası** kontrol edi
 
 **Soru:** Bu şirket nerede satıyor, nerede yayımlıyor?
 
-Kendi uygulaması yoktur (K6). Aynı liste ve kart şuralardan açılır: POS ilk kurulum ve kasa ekleme · ERP Yayına Hazırlık · Orbit Yayın Matrisi · CMS site ayarı · B2B portal · LMS akademi · komut `nok`. Açan uygulama yalnız **başlangıç süzgecini** seçer (POS'ta "Mağaza"); çalışma şirketinin yetkili olduğum bütün noktaları aynı listededir.
+Kendi uygulaması yoktur (K6). Aynı liste ve kart şuralardan açılır: POS ilk kurulum ve kasa ekleme · ERP Yayına Hazırlık · Orbit Yayın Matrisi · CMS site ayarı · E-Ticaret · C2C (pazarın kendisi) · B2B portal · LMS akademi · komut `nok`. Açan uygulama yalnız **başlangıç süzgecini** seçer (POS'ta "Mağaza"); çalışma şirketinin yetkili olduğum bütün noktaları aynı listededir.
 
 | Yer | İçerik |
 |---|---|
-| Liste | Ad · tür (mağaza, site, portal, pazaryeri mağazası, akademi, pazaryeri) · şirket · açık ya da kapalı, nedeni |
-| **Yeni nokta** | Tür → şirket → ad → türün istediği tek ek bilgi. Aynı mağazaya ikinci kasa eklerken **yeni nokta önerilmez** (K) |
-| Kart · Genel | Şirket (sonradan değişmez), adres ya da alan adı, sorumlu |
-| Kart · Bağlantı | Pazaryerinde sağlayıcı bağlantısı; Bağlantılarım'daki aynı kart |
-| Kart · Kullananlar | Kasalar, site, portal, atanan ürün sayısı; her biri kendi ekranına götürür |
+| Liste | **Kod** (N-01, kendiliğinden önerilir; K) · ad · tür (mağaza, site, portal, pazaryeri mağazası, akademi, pazaryeri) · şirket · açık · kapalı (nedeni) · **hazırlanıyor** (M; kartta eksikler, her biri kendi ekranını açar) |
+| **Yeni nokta** | Tür → şirket → ad → türün istediği tek ek bilgi. Kapasite doluysa nedeni yazar: önce kurumdaki boş hak, o da yoksa Store (07 §0.1). Aynı mağazaya ikinci kasa eklerken **yeni nokta önerilmez** (K) |
+| Kart · Genel | Şirket (sonradan değişmez), adres ya da alan adı, sorumlu · mağazada **depo** (K; satışın yeri ile çıktığı depo ayrıdır) · **şube** (M; birden çok şube varsa seçilir, tek şubede bağ yine görünür) · fiziksel noktada **saat dilimi** (M; belge tarihi şirketin kuralında kalır) · mağazada **çalışma saatleri, konum, "mağazadan teslim verir"** (M) |
+| Kart · Bağlantı | Pazaryerinde sağlayıcı bağlantısı; Bağlantılarım'daki aynı kart · **dağıtım yöntemi**: bağlantı ya da XML beslemesi (M) |
+| Kart · Kullananlar | Kasalar, site, portal, atanan ürün sayısı; her biri kendi ekranına götürür; satış özeti Raporlar ve Analiz'e bağlanır |
 | Kart · Profil | Bağlı, kısıtlı ve kapalı ağda ne açık (K tablo) |
 
-**Kapat** önce etkiyi gösterir: açık vardiya, bekleyen sipariş, yayındaki ürün. Nokta silinmez; geçmiş satışlar ona bağlıdır. **Noktayı tanımlamak ürünü yayımlamaz** (K) ve bu, yeni nokta ekranında yazar. **Telefon:** listeyi ve kartı görmek.
+**Kapat** önce etkiyi gösterir: açık vardiya, bekleyen sipariş, yayındaki ürün; her satır kendi ekranını açar. **Yeniden aç (M):** kapasite, bağlantı ve yayın yeniden kontrol edilir, eski ürünler kendiliğinden yayımlanmaz. Nokta silinmez; geçmiş satışlar ona bağlıdır. **Noktayı tanımlamak ürünü yayımlamaz** (K) ve bu, yeni nokta ekranında yazar. **Telefon:** listeyi ve kartı görmek.
 
 ---
 
@@ -360,19 +381,20 @@ Ayrı adres, ayrı oturum, çok adımlı doğrulama (K). **Ortak üst çubuk, Hu
 
 | Grup | Öğe | İhtiyaç | Neden burada | Kaynak |
 |---|---|---|---|---|
-| — | **Durum** | Ne çalışmıyor; ilk ne yapmalıyım | Başlangıç | K |
+| — | **Durum** | Ne çalışmıyor; ilk ne yapmalıyım. Hizmet listesi ve izin sınırında yeniden başlatma, otomatik müdahalenin geçmişi (K) · **bu düğümü kim işletiyor** (K) · disk, bellek, işlemci geçmişi ve "yaklaşık dolma tarihi" (**Tahmin**, M) · **Süren işlemler** (M) | Başlangıç | K |
 | İşletim | **Kuyruk ve işler** | Biriken, takılan iş; hata kuyruğu | Kaydın içeriği görünmez | K |
-| İşletim | **Yedekler** | Alındı mı, **geri yüklenebiliyor mu** | İki ayrı tarih: son yedek · son başarılı prova | K |
-| İşletim | **Güncelleme** | Yeni sürüm, bakım saati, **kanal seçimi** (varsayılan kararlı), KontrolSoft'un kanal önerisi | Kanalı ve zamanı müşteri belirler | K, karar |
+| İşletim | **Yedekler** | Alındı mı, **geri yüklenebiliyor mu** | İki ayrı tarih: son yedek · son başarılı prova. Yedek listesi, saklama süresi, ikinci hedef (M); son doğrulanmış yedek kural gereği silinmez | K |
+| İşletim | **Güncelleme** | Yeni sürüm, bakım saati, **kanal seçimi** (varsayılan kararlı), KontrolSoft'un kanal önerisi, geçmiş, **Planlı bakımı başlat** (K; kullanıcıya önceden haber ve bitiş saati), sürümün destek bitişi (M) | Kanalı ve zamanı müşteri belirler | K, karar |
 | İşletim | **Kurulu uygulamalar** | Kurmak, kaldırmak | Etkinleştirmek Yönetim Merkezi'nde (07 §3.5) | K |
+| İşletim | **Uyarılar** (Açık · Geçmiş · Eşikler) | Neyi, hangi sınırda haber verir | Hazır eşikle gelir; sertifika ve yedek uyarısı kapatılamaz | M |
 | İşletim | **Lisans** | Belge geçerli mi, son doğrulama | Hakkın kendisi Lisans Merkezi'nde | K |
 | Erişim | **Sistem rolleri** | Sahip, operatör, denetçi | Şirket rollerinden ayrıdır | K |
 | Erişim | **İşletim izinleri** | İş ortağı ya da KontrolSoft neyi, ne zaman yapabilir | İzni müşteri verir ve çeker | K |
 | Erişim | **Destek erişimi** | Süreli canlı destek, destek paketi | İkisi ayrı onaydır | K |
 | Erişim | **Kurtarma** | Yönetici kilitlendi | Yalnız acil işlemler | K |
 | Kayıt | **Paylaşılan bilgiler** | KontrolSoft'a ne gitti | Son gönderilen özetin **kendisi** açılır | K |
-| Kayıt | **Sistem denetimi** · **Ajan günlüğü** | Kim ne yaptı; düğüm ne uyguladı | İkisi ayrı soruyu yanıtlar | K |
-| — | **Ayarlar** | Bağlantı profili, saat, yedek hedefi, uyarı kanalı | A5 | K |
+| Kayıt | **Sistem denetimi** · **Ajan günlüğü** · **Teknik günlükler** (M; kişisel bilgi ve sırlar maskeli) | Kim ne yaptı; düğüm ne uyguladı | İkisi ayrı soruyu yanıtlar | K |
+| — | **Ayarlar** | Bağlantı profili, saat, yedek hedefi, uyarı kanalı, **dış izleme ve sağlık paylaşımı** (K; ikisi ayrıdır, kapalı gelir), **sertifika** (yükle, yenile; "doğrulamadan devam et" yolu yoktur, M), vekil sunucu (M) | A5 | K |
 
 - **Teknik ölçüm görünür, ticari bilgiye dönüşen ayrıntı görünmez:**
 
@@ -382,9 +404,12 @@ Ayrı adres, ayrı oturum, çok adımlı doğrulama (K). **Ortak üst çubuk, Hu
 
   Olağandışı dosya değişikliği sayısı yalnız yerel panelde kalır; dış sağlık özetine girmez. İş türü yazılmaz: "Bekleyen fatura · 37" değil "Kuyruk ilerlemiyor · 37 iş · 18 dk".
 - **Geri yükle** en ağır eylemdir: önce prova, sonra güvenlik yedeği; birden çok sahip varsa **iki sahibin** onayı, tek sahipse yeniden doğrulama ve yazılı onay (K). Yedek indirme kapalı başlar.
+- **Güncelleme adımları (M):** ön kontrol → yedek → kurulum → sonuç. **Eski sürüme dön** yalnız o sürümün doğrulanmış kurtarma planı varsa çizilir. Kapalı ağda imzalı paket dosyayla yüklenir (K).
+- **Sağlık raporunu indir** yerelde kalır; dışarı göndermek destek paketinin işidir.
 - **Destek paketini paylaş** ile **Canlı desteğe izin ver** yan yana durmaz; biri ötekini açmaz (K). Canlı destek sürerken üstte kalan süre ve **Şimdi sonlandır** hep görünür.
 - **Rol neyi görür:** operatör rol ve izin sayfalarını, denetçi hiçbir eylem düğmesini görmez (K).
 - **İlk kurulum** sihirbazdır: etkinleştir → sistem sahibi → profil → yedek ve bakım saati → iki isteğe bağlı paylaşım (**ikisi de kapalı** gelir, K) → **kurtarma anahtarı** (kaydettiğini doğrulamadan bitmez).
+- **Yedekten kur (M):** sihirbazın ilk adımında ikinci yol. Kurtarma **provası** ile **canlı kurtarma** ayrı seçilir. Canlıda sıra görünür: yedek doğrulanır → yeni düğüm yetkilendirilir → eskisi durdurulur → hak ve kimlik geçer → müşteri onaylar. İki düğüm aynı anda işlem yapamaz. Eskisinin durduğu doğrulanamıyorsa (kapalı ağ) ne olacağı **mimari karar bekliyor**; prototipte yalnız bu yer gösterilir.
 - **Telefon:** Durum · Destek erişimini sonlandır · İşletim iznini çek. Geri yükleme ve rol yönetimi yoktur.
 
 ---
@@ -438,11 +463,11 @@ Müşteri kartının on sekmesi (Genel · Ticari · Yetkililer · Sözleşmeler 
 | Öğe | İhtiyaç | Diğer yollar | Neden burada | Kaynak |
 |---|---|---|---|---|
 | **Genel bakış** | Bugün hangi müşteri ilgilenmemi bekliyor | Logo | Başlangıç; role göre | Ö |
-| **Kurumlar** | Sözleşme, düğüm, sürüm, destek bir arada | Destek talebi; Lisans Merkezi | Asıl kayıt | K |
+| **Kurumlar** | Sözleşme, düğüm, sürüm, destek bir arada | Destek talebi; Lisans Merkezi | Asıl kayıt. Görünümler: **Bitişi yaklaşanlar** (dışa aktarılır) · **Deneme istekleri** (M): uygun bul · reddet | K |
 | **Düğümler** | Beş ayrı durum bilgisi | Kurum kartı | Kurumlar arası teknik bakış. İzleme kapalıysa **İzlenmiyor** yazar; lisans hareketinden sağlık çıkarılmaz (K) | K |
-| **Sürümler** | Kademeli dağıtım: iç kullanım → erken → kararlı | Düğüm kartı | Duraklatma buradadır | K |
-| **Destek talepleri** | Bana atanan, kurumun geçmişi | Kurum kartı | Talep açmak erişim vermez (K) | K |
-| **İş ortakları** | Satış, destek, işletim: üç ayrı ilişki | Kurum kartı | İzinler ayrı verilir (K) | K |
+| **Sürümler** | Kademeli dağıtım: iç kullanım → erken → kararlı | Düğüm kartı | Duraklatma buradadır. Her sürümün **destek bitiş tarihi** (M): güncel sürüm ve önceki belirli bir pencere desteklenir, etkin güvenlik açığında istisna; süresi ticari karardır | K |
+| **Destek talepleri** | Bana atanan, kurumun geçmişi | Kurum kartı | Talep açmak erişim vermez (K). **Canlı tanılama iste**: kapsam ve süre yazılır, onayı müşteri Node Admin'de verir (K) | K |
+| **İş ortakları** | Satış, destek, işletim: üç ayrı ilişki | Kurum kartı | İzinler ayrı verilir (K). İş ortağı değişince eski yetki **hemen kalkar ya da süreli sürer**; ilişki kaydında seçilir (K) | K |
 | **Denetim** | KontrolSoft tarafında kim ne yaptı | Kayıtların geçmişi | Müşterinin iş denetimi değildir | Ö |
 
 - **Dört ayrı karar (Mustafa, 22 Aralık).** Varsayılan kanal **Kararlı**'dır.
@@ -467,6 +492,7 @@ Müşteri kartının on sekmesi (Genel · Ticari · Yetkililer · Sözleşmeler 
 
   KontrolSoft'un kendi barındırma altyapısını işletmesi, müşteri düğümünün içine müdahale değildir; iki iş aynı eylemle yapılmaz.
 - Müşterinin faturası, çalışanı ve belgesi görünmez (K).
+- **Arama (M):** kurum, düğüm, talep; rol ve kapsamla sınırlı.
 - **İş ortağı** yalnız kendi müşterilerini ve kendi ilişkisinin satırlarını görür; Sürümler ve Denetim ona çizilmez.
 - **AI Asistan** özetler ve taslak hazırlar; hak, onay ve işletim izni veremez.
 - **Telefon:** kurum kartı ve destek talebi okunur; dağıtım yalnız duraklatılabilir.
@@ -483,7 +509,7 @@ Menüsü ve ortak çubuğu yoktur. **Tek kart**, adım adım (K DS). Yalnız ger
 
 | Sıra | Adım | Ne zaman görünür |
 |---|---|---|
-| 1 | Hesap | Oturum yoksa. Cihazda bilinen hesap varsa adı ve **Başka hesap kullan** |
+| 1 | Hesap | Oturum yoksa. **Hesap oluştur** da buradadır (K `hesap.md`: şirketsiz kişi AI uygulamalarıyla başlar); kapalı ağda çizilmez. Cihazda bilinen hesap varsa adı ve **Başka hesap kullan** |
 | 2 | Doğrulama | Geçiş anahtarı, parola ya da kurumun istediği yöntem; gerekiyorsa ikinci adım |
 | 3 | Müşteri | **Birden çok geçerli kurumsal müşteri üyeliği varsa** ve hedef ya da mevcut bağlam müşteriyi belirlemiyorsa. Yetkili kayıt bağlantısı müşteriyi belirliyorsa sorulmaz. Ötekinde bekleyen iş sayısı **yazmaz** (K) |
 | 4 | Çalışma bilgisi | Yalnız belirsiz olan: şube, dönem, terminal, site. Tek seçenek varsa sorulmaz (K) |
@@ -512,9 +538,12 @@ Herkese açık sayfa; Login'den bağımsız çalışır (K). Ortak çubuk yoktur
 |---|---|---|
 | **Şu an** | Hizmet hizmet durum; süren olayda son açıklama ve **sonraki bilgilendirme saati** | K |
 | **Planlı bakım** | Ne zaman, ne kadar, ne etkilenir; takvime ekle | K |
-| **Geçmiş** | Olaylar ve erişilebilirlik; ölçülemeyen süre ayrı | K |
-| **Abone ol** | Yalnız seçtiğim hizmetler | K |
+| **Geçmiş** | Olaylar ve erişilebilirlik; ölçülemeyen süre ayrı. Hizmet satırı **kendi son 30 gününü** açar: ölçüm yöntemi ve aralığı | K |
+| **Abone ol** | Yalnız seçtiğim hizmetler **ve duyuru türü** (kesinti ve iyileşme · planlı bakım). Oturum istemez (M): her iletide **Aboneliğimi yönet**, yalnız o aboneliği açar | K |
 | **Benim hizmetlerim** | Oturumla: kendi düğümüm. Genel durum yeşilken benim düğümüm kesik olabilir; **iki durum yan yana**, birleşmez | K |
+
+**Olay sayfası (K):** kalıcı bağlantısı olan tek sayfa; ilk bildirim, müdahale, doğrulama ve kapanış zaman çizgisinde. Şu an ve Geçmiş aynı sayfayı açar. Büyük olayda sonradan **Ne oldu, ne değiştirdik** bölümü eklenir (M); müşteri verisi ve hassas teknik bilgi içermez.
+**Saat ve dil (M):** olay saati yetkili kayıttan gelir, cihazın diliminde ve dilimin adıyla yazar, UTC seçilebilir; Türkçe ve İngilizce. Altta Login'e bağlı olmayan **destek yolu** (M).
 
 Erişilebilirlik oranı yalnız **merkezi hizmetlerindir**; müşteri düğümlerinin sağlığı bu orana karışmaz. **İzlenmiyor** ile **Kesinti var** ayrı durumlardır. Müşteri adı, düğüm kimliği ve belge sayısı genel bölümde yer almaz (K). Login çalışmıyorsa **Benim hizmetlerim** "Şu an açılamıyor; genel durum yukarıda" yazar. Telefonda tek sütundur.
 
@@ -591,3 +620,4 @@ Hepsi **varsayım**.
 - `entegrasyon.md`: Kaynak sistemler tablosu; bugün yalnız `lisans-sistemi.md` ve `sektorler.md` anıyor.
 - `iletisim.md`: KEP sağlayıcısını bağlamak Entegrasyon Merkezi'ne değil **Bağlantılarım**'a yönlenir; eski onayı düşüren değişikliklere gönderici hesap ve dayanak eklenir; yetki yoksa gönderim engellenir.
 - `status.md`: merkezi hizmet erişilebilirliği ile düğüm sağlığı, İzlenmiyor ile Kesinti var ayrılır.
+- `iletisim.md`: şablonun dili, ulaşılamayan adresler, gönderenin doğrulanma durumu · `satis-ve-yayin-noktalari.md`: hazırlanıyor durumu, depo ve şube bağı · `node-admin.md`: uyarılar, sertifika, yedekten kurulum (23 Aralık).

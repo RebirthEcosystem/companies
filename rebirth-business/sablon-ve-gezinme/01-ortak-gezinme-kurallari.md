@@ -1,6 +1,8 @@
-# Ortak gezinme kuralları · Sürüm 1.6
+# Ortak gezinme kuralları · Sürüm 1.7
 
 21 Aralık 2026 · Proje belgesi. Bu klasör dışında hiçbir depoya aktarılmaz; kalıcı yeri sonra belirlenir (Mustafa, 21 Aralık). Bütün ürünlerin menüleri bu kurallarla yazılır.
+
+**Sürüm 1.7 (23 Aralık, 33 ekranın dış incelemesi; Mustafa onayladı):** yeni kurallar **G5** (menüye eklemeden önce), **Y2** (dokuz ekran durumu), **A8** (kurallar ve hatırlatmalar), **P17** (liste araçları), **P18** (Yeni), **P19** (favoriler), **P20** (geri dönüş), **P21** (tek telefon uygulaması); K6, P9 ve İ4 genişledi. Yeni yerler **(1.7)** ile işaretlidir. Ortak takvim, raporlar, kişi listesi ve telefon [15](15-ortak-takvim-rapor-telefon.md)'te, satırların görünme koşulları [16](16-gorunme-kosullari.md)'dadır.
 
 **Sürüm 1.6 (22 Aralık, Tur 8 çapraz denetimi):** yeni ürün davranışı yok; belgelerde zaten uygulanan ama yazılmamış ortak düzen kurala bağlandı: **P12–P16**, U4'ün tek yüzeydeki karşılığı, E5'in klavye eşlemesi. Yeni yerler **(1.6)** ile işaretlidir. Dayanak: [13](13-capraz-denetim.md).
 
@@ -27,7 +29,7 @@ Müşteri dağılımı ve pazar planı iç bağlamdır, bu klasöre yazılmaz. G
 
 | # | Kural | Neden |
 |---|---|---|
-| T1 | **Derinlik katmanlıdır, gizli değil.** Çok şirket, ayrıntılı yetki, denetim ve düğüm öğeleri yalnız onları kullanan kuruma görünür; küçük işletmenin menüsünde boş yer kaplamaz | Küçük işletme yorulmamalı; büyük kurum aynı üründe derinliği bulmalı |
+| T1 | **Derinlik katmanlıdır, gizli değil.** Çok şirket, ayrıntılı yetki, denetim ve düğüm öğeleri yalnız onları kullanan kuruma görünür; küçük işletmenin menüsünde boş yer kaplamaz. Hangi satırın hangi profilde ve koşulda göründüğü tek yerde yazar: [16](16-gorunme-kosullari.md) **(1.7)** | Küçük işletme yorulmamalı; büyük kurum aynı üründe derinliği bulmalı |
 | T2 | **İlk kullanım bir iş hedefiyle başlar, kurulum listesiyle değil.** Başlangıçta doğrudan hedefler sunulur (ör. ilk müşterimi ekle, ürünlerimi içeri aktar, ilk teklifimi hazırla, ilk satışımı yap, banka hesabımı bağla). Bir zorunluluk (depo düzeni, banka bağlantısı, e-belge) yalnız onu gerektiren işlemden hemen önce istenir: yalnız teklif hazırlamak isteyen kullanıcı e-belge kurulumunu beklemez. Hedefler menü öğesi değildir; tamamlandıkça çekilir. AI Asistan burada kurulum danışmanı, kullanım eğitmeni ve ilk destek temsilcisidir | Kendi başına edinme, kurma ve kullanma; amaç bütün ayarları doldurmak değil, ilk gerçek işi bitirmek |
 | T3 | **Çalışma ortamı ile karmaşıklık ayrıdır.** Ürünün kipi değişmez; değişen kullanım profilidir (aşağıdaki tablo). ERP'nin çalışma ortamı her profilde Tezgâh'tır. Kullanıcıya ilk girişte "Tezgâh mı, tek yüzey mi?", "yoğunluk" gibi tasarım terimleriyle seçim sorulmaz. Profil şirket büyüklüğünden çok kullanıcının rolü, işi ve alışkanlığıyla belirlenir: küçük işletmenin deneyimli muhasebecisi yoğun profili, büyük şirketin seyrek kullanıcısı sade profili kullanabilir | Tek ürün, düşük bakım maliyeti; kullanıcı büyüdükçe yeniden öğrenmez |
 | T4 | **Yön ve dil değişikliğine hazır mimari.** Şimdilik sağdan sola ekran ve prototip hazırlanmaz; Arapça için ayrı tasarım ve test turu ikinci aşamada yapılır. Ama bugünden: arayüz metinleri çok dilli altyapıdan gelir; bileşenler yön değişikliğine elverişli kurulur (yerleşim "sol / sağ" yerine "başlangıç / bitiş" kenarıyla tanımlanır); arayüz dili, belge dili, ülke paketi ve para birimi birbirinden bağımsız seçilir | Arapça bugünkü geliştirmeyi uzatmamalı; sonradan eklenmesini zorlaştıracak karar da alınmamalı |
@@ -84,6 +86,8 @@ Yanıtı olmayan öğe menüye girmez. Menü ağacı özellik envanteri değildi
 
 **G4 · Görünüm satır değildir.** "Borçlu müşteriler" bir listenin görünümüdür; listede sekme ya da açılır olur, istenirse favoriye sabitlenir (menü v5 §3).
 
+**G5 · Menüye eklemeden önce altı soru (1.7).** Sırayla sorulur, ilk "evet"te durulur: mevcut ekran yetiyor mu → kaydın bir eylemi olur mu → hazır görünüm ya da süzgeç olur mu → ortak bir ekran karşılar mı → ancak o zaman menü satırı → gerçekten bağımsız iş alanıysa yeni ekran.
+
 ## E · Ortak erişim (sekiz nokta)
 
 | # | Erişim | Yer | 1.2'den farkı |
@@ -138,6 +142,20 @@ Kısayol metin girişi sırasında çalışmaz; kullanıcı kapatabilir ya da de
 
 **Y1 · Ortak kayıtta görünürlüğü yetenek ve yetki belirler, edisyon değil.** Bir ortak kaydın (cari, ürün, teklif) hangi bölüm ve işlemlerinin görüneceğini kurumun edindiği Ticari Çekirdek yeteneği ile kullanıcının alan ve işlem yetkisi belirler. Bir uygulamanın edisyonunu (ör. ERP) edinmiş olmak tek başına belirleyici değildir.
 
+**Y2 · Dokuz ekran durumu (1.7).** Boş, yetkisiz ve kesik ekran aynı şey değildir. Metin ve davranış ortaktır; ürün yalnız örneğini yazar.
+
+| Durum | Ekranda |
+|---|---|
+| Henüz kayıt yok | Bir cümle ve ilk işi başlatan düğme |
+| Aramaya uyan yok | "Sonuç yok" · Süzgeci temizle |
+| Görebildiğim kayıt yok | "Gösterilecek kayıt yok". Başkasının kaydı olduğu **ima edilmez** |
+| Yetenek edinilmemiş | Yetkiliye edinme ya da hak isteme yolu (07 §0.1); ötekine çizilmez |
+| Bana atanmamış | "Şirket yöneticisinden iste" |
+| Bağlantı kesik | Son bilinen durum ve saati; kapanan iş nedenini yazar |
+| Veri eski | "Son güncelleme 14.32" |
+| İşlem sürüyor | İlerleme; ayrılınca iş sürer |
+| Sonuç belirsiz | **Durumu sorgula · İncelemeye al.** Başarılı ya da başarısız sayılmaz |
+
 ## İ · İşlerim, kuyruk ve ürün günü
 
 | Kavram | Ne gösterir | Örnek |
@@ -175,6 +193,8 @@ Bir ayar iki yerde düzenlenmez; diğer yerden bağlantıyla gidilir.
 | İstasyon ve kasa | Yetkili yönetici erişimi |
 
 Alan panelindeki ayar satırı (ör. Cari panelinin sonunda "Cari ayarları") ayrı ayar ekranı değildir; ürün ayarlarının ilgili bölümüne kısayoldur.
+
+**A8 · Kurallar ve hatırlatmalar (1.7).** Ürünün basit kuralları (uyarı, hatırlatma, yönlendirme, süre dolunca haber verme) kendi Ayarlar'ında aynı adlı bölümdedir ve ek ürün gerektirmez. Her kural açılıp kapatılır; ne zaman, kime ve hangi iletiyle çalıştığı tek satırda yazar. Birden çok adımlı ya da birden çok uygulamaya yayılan akış Rebirth Otomasyon'dadır (K `otomasyon.md`). Aynı olay için ikinci ileti gitmez.
 
 ## U · Uygulamalar arası geçiş
 
@@ -215,7 +235,7 @@ CMS'ten açılan ürün kartında ERP menüleri yoktur; kartın üst çubuğu a�
 
 **K5 · Ortak şablona dokunan değişiklik etki alanını önceden gösterir.** Bir sayfa ya da kayıttan ortak bir şablon düzenlenirken seçenekler ayrı sunulur (ör. "Yalnız bu sayfayı düzenle" · "Bu şablonu kullanan 180 ürün sayfasını düzenle"). Ortak seçenek şablon düzenleme yetkisine bağlıdır. Tasarımı değiştirmek kendiliğinden yayına almak değildir.
 
-**K6 · Kendi uygulama giriş kapısı olmayan ortak hizmetin, başka uygulamalardan açılan ortak kayıt ekranları olabilir.** Hub'da kutucuğu yoktur; kaydı ilgili uygulamadan açılır (Kişi ve Kuruluş, Satış ve Yayın Noktaları, Çıktı Merkezi'nin operatör ekranı).
+**K6 · Kendi uygulama giriş kapısı olmayan ortak hizmetin, başka uygulamalardan açılan ortak kayıt ekranları olabilir.** Hub'da kutucuğu yoktur; kaydı ilgili uygulamadan açılır (Kişi ve Kuruluş, Satış ve Yayın Noktaları, Çıktı Merkezi'nin operatör ekranı). **(1.7)** İki istisna Hub'da durur, çünkü kullanıcı oraya doğrudan iş için gider: **Rebirth AI Calendar** ve, rapor görmeye yetkili kişide, **Raporlar ve Analiz** (15 §1–2).
 
 **K7 · Toplu değişiklik.** Toplu değişiklik, verinin sahibinde yapılır. Örnek, ürünler:
 
@@ -229,7 +249,7 @@ Kaydetmeden önce şunlar gösterilir: etkilenen kayıtlar, mevcut ve yeni değe
 
 **İ3 · Teyit ile bağımsız onay ayrıdır.** Bir işlemi kendi yetkisiyle sonuçlandıran kullanıcı **teyit eder**; politikanın başka bir yetkiliye bıraktığı kararda yetkili **bağımsız onay verir** (Companies `platform/karar-ve-onay.md#teyit`). Menü, kuyruk ve düğme adları bu ayrımı korur: "Onay bekleyen" yalnız bağımsız onay içindir.
 
-**İ4 · Ajanın ve otomatik kuralın sınırı (1.6).** Ajan kendi yetkisini oluşturamaz, zorunlu insan onayını veremez ve onay sınırını aşamaz. Önceden yetkilendirilmiş kural, **yürütme anında** yetki ve koşullar doğrulanarak kendiliğinden çalışabilir (ERP akşam faturalaması; alıcısı, içeriği ve zamanı kesin kuralla belli hatırlatma, K `otomasyon.md`). Ajan dış iletiyi yazıyorsa ya da alıcıyı yorumlayarak seçiyorsa insan onayı gerekir.
+**İ4 · Ajanın ve otomatik kuralın sınırı (1.6).** Ajan kendi yetkisini oluşturamaz, zorunlu insan onayını veremez ve onay sınırını aşamaz. Önceden yetkilendirilmiş kural, **yürütme anında** yetki ve koşullar doğrulanarak kendiliğinden çalışabilir (ERP akşam faturalaması; alıcısı, içeriği ve zamanı kesin kuralla belli hatırlatma, K `otomasyon.md`). Ajan dış iletiyi yazıyorsa ya da alıcıyı yorumlayarak seçiyorsa insan onayı gerekir. **(1.7)** Kişinin ya da kaydın bir ajana iş vermesi ajanın yetkisini genişletmez.
 
 **K8 · ERP, ortak ticari kaydın yönetim yüzlerinden biridir; o kayda ulaşmanın zorunlu kapısı değildir (1.2).** Ürünler kendi haklarıyla edinilebilir; kurumda ya da kullanıcıda ERP olmayabilir. Belgelerde "ERP'de aç" yazan her yol şu sırayla çalışır:
 
@@ -282,7 +302,7 @@ Hiçbir liste kalmazsa grup çizilmez. Ürün belgelerindeki "Ortak kayıtlar" t
 
 **P8 · Sağ panel paylaşılır, durum korunur.** Kayıt yan paneli ile AI Asistan paneli aynı sağ alanı paylaşır; aralarında sekmeyle geçilir. Teklifin ayrıntısını incelerken AI Asistan'a soru sorulduğunda ayrıntı kaybolmaz; iki panelin de durumu korunur. AI Asistan gerektiğinde geniş çalışma alanına açılır (DS 06).
 
-**P9 · Çevrimdışı saha (1.2; Mustafa onayladı, 21 Aralık).** Şoför, servis teknisyeni ve atölye istasyonu bağlantı olmadan işini bitirebilir.
+**P9 · Çevrimdışı saha (1.2; Mustafa onayladı, 21 Aralık).** Şoför, servis teknisyeni, plasiyer ve atölye istasyonu bağlantı olmadan işini bitirebilir.
 
 | Durum | Kullanıcıya yazan | Anlamı |
 |---|---|---|
@@ -293,6 +313,8 @@ Hiçbir liste kalmazsa grup çizilmez. Ürün belgelerindeki "Ortak kayıtlar" t
 - Cihazda yalnız atanmış işin verisi, şifreli durur. Kayıt zamanı ile ulaşma zamanı ayrı tutulur.
 - Yeniden aktarım ikinci kayıt oluşturmaz. Çakışan ya da artık geçerli olmayan iş **incelemeye** düşer, sessizce silinmez.
 - Bekleyen kayıt sayısı ekranda sürekli görünür; oturum kapatılırken söylenir.
+- **(1.7)** Sahada girilen kayıt **kaybolmaz**: form sonradan değiştiyse kayıt alınır, eksik alan sonra sorulur.
+- **(1.7)** Süren sefer ya da ziyaret normal güncelleme için kesilmez. Etkin bir güvenlik açığında eski sürüm durdurulabilir; girilmiş kayıt yine korunur.
 
 **Güvenlik sınırı (1.3; Mustafa ek koşullarla onayladı, 21 Aralık, 1.4).** Sahada işi bitirmek ile merkezdeki kaydı kesinleştirmek ayrı şeylerdir. Çevrimdışı cihaz yeni yetki veremez; önceden doğrulanmış yetkinin içinde çalışır.
 
@@ -315,13 +337,32 @@ Hiçbir liste kalmazsa grup çizilmez. Ürün belgelerindeki "Ortak kayıtlar" t
 
 **P13 · Standart kayıt ekranında eylem çubuğunun sırası aynıdır (1.6).** Birincil eylem · dönüşümler · gönder ve **Çıktı al** · Daha fazla · sağda İlgili. Birincil eylem tektir ve kaydın durumuna göre değişir; adı ne olacağını söyler. P7'nin özel çalışma yüzleri (kasa, istasyon, saha, sınav) ve P11'in bağımsız tasarımları bu sıraya uymaz.
 
-**P14 · Başlangıcın adı üç sözcükten biridir (1.6).** **Bugün**: kişinin günlük işi (CRM, HR, WORK, LMS, Servis, Lojistik, POS müdürü). **Başlangıç**: işletmenin ya da sitenin durumu ve iş hedefleri (ERP, MRP, CMS, Orbit, B2B, E-Ticaret, Pazarlama, C2C). **Genel bakış**: yönetim ve platform ekranı. İstisnalar: **role bağlı başlangıçlar** (HR çalışanında Benim, HR yöneticisinde Ekibim, LMS öğreneninde Eğitimlerim, sahada bugünkü iş), doğrudan listesiyle açılanlar (Destek Masası, Meridian) ve bağımsız paneller.
+**P14 · Başlangıcın adı üç sözcükten biridir (1.6).** **Bugün**: kişinin günlük işi (CRM, HR, WORK, LMS, Servis, Lojistik, POS müdürü). **Başlangıç**: işletmenin ya da sitenin durumu ve iş hedefleri (ERP, MRP, CMS, Orbit, B2B, E-Ticaret, Pazarlama, C2C). **Genel bakış**: yönetim ve platform ekranı. İstisnalar: **AI Calendar** (kendi günüm) ve **Raporlar ve Analiz** (Rolüm için) **(1.7)**; **role bağlı başlangıçlar** (HR çalışanında Benim, HR yöneticisinde Ekibim, LMS öğreneninde Eğitimlerim, sahada bugünkü iş), doğrudan listesiyle açılanlar (Destek Masası, Meridian) ve bağımsız paneller.
 
 **P15 · Ortak ekranda tam ad yazar (1.6).** Ürün kendi menüsünde kısa ad kullanabilir ("Talepler", "Kararlar", "Siparişler"). İşlerim, Bildirimler, arama, Home ve Hub'da aynı kayıt türüyle birlikte yazılır: *Destek talebi · İzin talebi · Satın alma talebi · Edinme talebi*. "İş emri" hiçbir yerde yalın yazılmaz.
 
 **P16 · Telefonda Ara'nın yeri (1.6).** Ortak Rebirth deneyimini kullanan ve aramayı destekleyen her telefon yüzünde Ara bulunur. Alt çubukta yer yoksa üst satırda, avatarın solunda simge olarak durur; AI Asistan'ın telefondaki girişi de oradadır (06 §2). Kapsam dışı: kasa, istasyon, şoför, sınav · Node Admin, Login, Status · dış portallar.
 
-P12–P16, kendi şablonu olan ürünlerden (P11) **istenmez**; P15'in ortak ekranlardaki tam adı onların kayıtları için de geçerlidir.
+**P17 · Liste araçları tek bileşendir (1.7).** Sırası her üründe aynıdır: arama · süzgeç · **Görünüm ▾** (hazır, kayıtlı, kaydet) · seçim varsa toplu eylem · **⋯** (dışa aktar, içe aktar). Hangi aracın çıkacağını ekran belirler: toplu işi olmayan listede toplu eylem, dışa çıkamayan kayıtta dışa aktarma, birkaç satırlık ayar listesinde görünüm yöneticisi **çizilmez**. Kasa, istasyon ve saha ekranında hiçbiri yoktur. Dışa aktarma ayrı yetkidir. Ürün belgesi yalnız farkını yazar.
+
+**P18 · "Yeni" görünür durur (1.7).** Yeni kayıt açmanın o ekranın doğal ve kişinin yetkili işi olduğu yerde (ürünün başlangıcı, ana listesi) adı ne açtığını söyleyen bir düğme bulunur: "Yeni fırsat", "Talep aç". Üst çubuğa düğme eklenmez. Home, Rebirth Status, raporlar, salt okunur listeler ve kasada yoktur.
+
+**P19 · Favoriler (1.7).** Kayıt başlığındaki yıldız ve listedeki "Favoriye ekle" aynı yere yazar. İki yerde görünür: ürünün sol gezinmesinde, **yalnız favori varsa** çıkan grup (Tezgâh'ta `FAV`) ve aramanın boş hâlinde bütün uygulamaların favorileri. Kişiye özeldir. Erişimi kalkan kaydın favorisi adıyla birlikte kalkar (Y).
+
+**P20 · Geri dönüş yolu (1.7).** Davranış ortaktır; **izin veren kaydın kendi kuralıdır**.
+
+| İhtiyaç | Davranış |
+|---|---|
+| Eski sürüme bakmak ya da dönmek (şablon, akış, sayfa) | **Sürümler** › Karşılaştır · **Bu sürümden yeni taslak**. Eski sürüm yerinde değişmez |
+| Yanlışlıkla sildim | Taslak ve kesinleşmemiş kayıt belirli süre **Silinenler** görünümünden geri alınır |
+| Kapattığım iş bitmemiş | **Yeniden aç**; bağlı işler ve koşullar yeniden kontrol edilir |
+| Bu işi ben yapmamalıyım | **Devret** (06 §5.2) |
+| Kesinleşmiş mali kayıt | Geri alınmaz; kaynağında düzeltme ya da iptal işlemi |
+| Toplu aktarım · kalıcı dosya imhası | Geri alma **yoktur** (12 §5) |
+
+**P21 · Telefonda tek Rebirth uygulaması (1.7).** İş ürünleri tek uygulamadadır; ekran role göre gelir. Bireysel AI uygulamaları ayrı kalır, kasa ve istasyon telefon uygulaması değildir. Kurallar 15 §4'tedir.
+
+P12–P20, kendi şablonu olan ürünlerden (P11) **istenmez**; P15'in ortak ekranlardaki tam adı onların kayıtları için de geçerlidir.
 
 ## R · Her ürün için yazılacak yerleşimler
 
@@ -357,4 +398,4 @@ P12–P16, kendi şablonu olan ürünlerden (P11) **istenmez**; P15'in ortak ekr
 4. CMS Tasarım'ın ikinci yolu: sayfa, önizleme ve vitrinden şablon düzenleme (K5; CMS gezinme belgesi).
 5. Sade profilde menü adları: her profilde aynı; tam metin ray, açıklama ve eşanlamlı (T5).
 
-**Açık:** "Cari"nin İngilizce karşılığı ve sunumu (T5).
+**Açık:** "Cari"nin İngilizce karşılığı ve sunumu (T5). Tek başına "Account" diye kesinleştirilmez; bağlama göre "Customer account" ve "Supplier account" değerlendirilir.

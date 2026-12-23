@@ -1,4 +1,6 @@
-# Çapraz denetim · Taslak 2
+# Çapraz denetim · Taslak 3
+
+Taslak 3 (23 Aralık): telefon tablosu, kısa kodlar, yollar ve açık kalanlar yeni kararlarla eşitlendi. Bölüm 1 ve 9 22 Aralık'ın kaydıdır, değiştirilmedi.
 
 22 Aralık 2026 · Tur 8; ChatGPT değerlendirmesi işlendi, sonuçlar bölüm 9'da. 00, 01 ve 03–12 birlikte okundu (02 tarihseldir); birbirini tutmayan yerler ilgili belgede **düzeltildi**. Bu belge neyin değiştiğini, neyin denetlendiğini ve neyin açık kaldığını yazar. Prototip işi [14](14-prototip-briefi.md)'tedir.
 
@@ -71,7 +73,7 @@ Türkçe harf katlandıktan sonra bu belgelerdeki ve prototipteki kodlar arasın
 - `ym`/`ymx` ve `is`/`ist` birbirinin başlangıcıdır; **tam eşleşen kod** her zaman öne geçer.
 - Bulunduğum ürünün kodu önce gelir. Yeni kod bu listeyle denetlenmeden verilmez. Bir kod ilk yayımlanan sürümden sonra değişmez.
 
-Ortak: `is ho bi cs`. Yönetim: `ym eg bg`. ERP (prototipteki öteki kodlar da geçerli): `yc ck cil sf tum ra`. Ticari: `ymx gsn gnd ist kmp`. Operasyon: `gk sie tkv uie czl mod`. Çalışan ve bilgi: `cal izn pnt brd gor prj egt atm krr syf`. Platform: `otm ent ice ckt ilt nok`.
+Ortak: `is ho bi cs tkm ra kis`. Yönetim: `ym eg bg`. ERP (prototipteki öteki kodlar da geçerli): `yc ck cil sf tum`. Ticari: `ymx gsn gnd ist kmp`. Operasyon: `gk sie tkv uie czl mod`. Çalışan ve bilgi: `cal izn pnt brd gor prj egt atm krr syf`. Platform: `otm ent ice ckt ilt nok`.
 
 ## 4. Uçtan uca yollar
 
@@ -97,6 +99,10 @@ Her yol ekran ekran yürütüldü. "Boşluk" bulunanlar düzeltildi.
 | Yol 16 | Düğümde hak yok → kurumda boş hak var → düğümler arası tahsis | Yönetim, Lisans Merkezi | Kapanıyor (07 §0.1, §6.1) |
 | Yol 17 | Geçerli oturum → erişimi kaldırılmış kaydın bağlantısı → bilgi sızdırmayan ret | Login, ortak kabuk | Kapanıyor (12 §12, Y) |
 | Yol 18 | Zorunlu eğitim → sınav → AI Asistan ve dış yardım yolları kapalı | LMS | Kapanıyor (10 §4.3) |
+| Yol 19 | Yalnız CRM'i olan kurum → CRM › Raporlar → kapalı sütun ve nedeni → Home'a ekle | CRM, Raporlar ve Analiz | Yazıldı (15 §2) |
+| Yol 20 | Kişisel randevu ve şirket toplantısı aynı günde → iş arkadaşı yalnız "Meşgul" görür → toplantının gündemi WORK'te | AI Calendar, WORK | Yazıldı (15 §1) |
+| Yol 21 | Servis randevusunu takvimden sürükle → öneri → planlamacı kabul eder ya da nedenini yazar | AI Calendar, Servis | Yazıldı (15 §1.3) |
+| Yol 22 | Çalışanın posta bağlantısını başka hesaba geçir → etkilenen akışlar → yeniden onay → eskisi durur | Bağlantılarım, Otomasyon | Yazıldı (07 §5) |
 
 ## 5. Yetki ve şirket sınırları
 
@@ -124,6 +130,7 @@ Her yol ekran ekran yürütüldü. "Boşluk" bulunanlar düzeltildi.
 | Store | Keşfet · Edindiklerimiz · Talepler · Ara |
 | Orbit | Başlangıç · Siparişler · Mutabakat · Ara |
 | POS müdürü | Bugün · Onayımda · Vardiyalar · Ara |
+| B2B yönetimi | Başlangıç · Siparişler · **+** · Bayiler · Ara |
 | B2B plasiyeri | Bayiler · Siparişler · **+** · Ara |
 | E-Ticaret | Başlangıç · Siparişler · İadeler · Ara |
 | Lojistik ofisi | Bugün · Gönderiler · İstisnalar · Ara |
@@ -133,16 +140,19 @@ Her yol ekran ekran yürütüldü. "Boşluk" bulunanlar düzeltildi.
 | Saha teknisyeni | Bugün · Araçtaki parçalar · Ara |
 | MRP planlamacısı | Başlangıç · Üretim iş emirleri · Ara |
 | C2C operatörü | Başlangıç · Moderasyon · Uyuşmazlıklar · Ara |
+| HR uzmanı | Bugün · Talepler · Çalışanlar · Benim |
 | HR yöneticisi | Ekibim · İzin takvimi · Benim |
 | HR çalışanı | Benim · Taleplerim · **+** · Belgelerim |
 | WORK | Bugün · Projeler · **+** · Toplantılar · Ara |
+| LMS koordinatörü | Bugün · Atamalar · Oturumlar · Eğitimlerim |
 | LMS öğreneni | Eğitimlerim · Keşfet · Belgelerim |
 | Meridian | Son açılanlar · Sayfalar · **+** · Kararlar · Ara |
 | Otomasyon | Genel bakış · Akışlar · Çalıştırmalar · Ara |
 | İletişim Merkezi | Genel bakış · İletiler · Ara |
 | AI Files | Son kullanılan · Dosyalar · **+** · Paylaşılan · Ara |
+| AI Calendar | Gün · Hafta · **+** · Ara |
 
-Alt çubuğu olmayanlar: şoför (tek akış) · Lisans Merkezi, Entegrasyon Merkezi, Node Admin, Merkez Paneli (tek sayfa). Üç HR ve LMS yüzünde Ara üst satırdadır. **Bana atanan** Destek'te talepleri gösterir; İşlerim'deki sekmeyle aynı ad, aynı anlam, dar kapsamdır.
+Alt çubuğu olmayanlar: şoför (tek akış) · Lisans Merkezi, Entegrasyon Merkezi, Node Admin, Merkez Paneli (tek sayfa). HR ve LMS'in beş yüzünde Ara üst satırdadır. **Bana atanan** Destek'te talepleri gösterir; İşlerim'deki sekmeyle aynı ad, aynı anlam, dar kapsamdır.
 
 ## 7. Açık kalanlar
 
@@ -152,15 +162,15 @@ Hiçbiri prototipi durdurmaz; brief'te geçici karşılıkları yazar.
 |---|---|
 | "Cari"nin İngilizcesi | Mustafa |
 | `G` sonrası harfler ve bütün kısayollar | Kullanıcı testi |
-| Telefonda tek Rebirth uygulaması mı, ürün başına uygulama mı (06 S10) | Mustafa |
 | AI Asistan konuşmasının saklanma süresi | Ürün ve hukuk kararı |
-| POS, istasyon ve saha cihazlarının donanımı | Mustafa |
-| İşlerim'de "Ertele" ve "Devret" | Yeni davranış; istenirse Mustafa |
+| POS, istasyon ve saha cihazlarının donanımı | Mustafa. Prototip varsayımı: dokunmatik kasa, Android el terminali, dokunmatik istasyon; marka ya da alım kararı değildir |
+| Eski sürümün destek süresi (12 §11.3, 15 §4) | Ticari karar |
+| Yedekten kurulumda eski düğümün durduğu kapalı ağda nasıl doğrulanır (12 §10) | Mimari karar |
 | AI Contacts'ta esas tasarım · AI Identity UI-03 kapsamı · doğrulama kodunun yeri · ayrılanın Gelenler'i | 11 §10 |
 
 ## 8. Katalog sayfalarına sonra işlenecekler: toplu dizin
 
-Metinler ilgili belgededir, burada yinelenmez: README · 06 §16 · 07 §13 · 08 §12 · 09 §10 · 10 §10 · 11 §11 · 12 §19. **Bu tur yeni bir katalog düzeltmesi eklemedi.**
+Metinler ilgili belgededir, burada yinelenmez: README · 06 §16 · 07 §13 · 08 §12 · 09 §10 · 10 §10 · 11 §11 · 12 §19 · 15 §6. **Tur 8 yeni bir katalog düzeltmesi eklemedi.**
 
 ## 9. Değerlendirme sonucu (ChatGPT, 22 Aralık)
 
