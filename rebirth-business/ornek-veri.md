@@ -103,11 +103,14 @@ Ekranların günü 23 Aralık 2026 Çarşamba’dır; 23 Aralık’tan önceki v
 | FR-204 | T-880'in bağlı olduğu CRM fırsatı. | CRM, AI Mail, Otomasyon, İletişim |
 | S-508 | FR-204 kazanıldığında oluşan satış siparişi. | CRM |
 | S-100 | Ekin Bayi'nin 100 adet M2 siparişi, bayi net 8.000 TL; 80 adet hazır, 20 adet mal kabulüne bağlı. | B2B, Lojistik |
+| S-091, S-094 | M2'nin dağıtım merkezinde ayrılmış 35 adedi: S-091 Atlas Yapı 20 adet (18 Aralık), S-094 İnşaat A.Ş. 15 adet (21 Aralık). | ERP |
+| SA-2026-00398 | Onaylı satın alma; dağıtım merkezinin beklenen 50 adet M2'si, tahmini mal kabulü 28 Aralık. Onay bekleyen SA-2026-00421 ayrı kayıttır ve beklenen stoka girmez. | ERP |
 | S-184 | Antalya mağazasında satılan T4 masa siparişi, 2.000 TL kaporayla. | POS |
 | Satış 184 | Kasa 02'de dört M2 ceviz: 40.000 TL, %8 indirimle 36.800 TL. Masa kaporasıyla müşteri bugün 38.800 TL öder. | POS |
 | S-240 | Sitede dört M2 ceviz: 4 × 9.500 = 38.000 TL. | E-Ticaret |
 | S-104 | Mağazada 10.000 TL'lik satış; 100 puan kazandırır. | Pazarlama ve Sadakat |
 | F-201 | Ekin Bayi'nin vadesi geçmiş açık faturası; 30.000 TL, vadesi 14 Aralık. Bayi aynı tutarda dekont gönderir, banka hareketi doğrulanana kadar açık kalır. | B2B, ERP |
+| Ekin Bayi cari bakiyesi | 120.000 TL açık: 30.000 TL vadesi geçmiş (F-201), 90.000 TL vadesi gelmemiş. | ERP |
 | F-3050 | Atlas Yapı’ya Türk lirası fatura: 4 M2 (40.000 TL) + 20 H-20 (1.000 USD) + 10 m K-7 (300 EUR); örnek kurlar 40 ve 45; toplam 93.500 TL = 2.337,50 USD. Cari dolar takipli; ödeme kuru 42 → 4.675 TL kur farkı. | ERP |
 | F-1048 | 28 Aralık'ta kesilip 15 Ocak'ta tahsil edilen fatura. | ERP |
 | F-2048 | Murat İnşaat'ın ödeme sözüne bağlı fatura; 125.000 TL, 25.000 TL tahsilattan sonra 100.000 TL açık; vadesi 9 Aralık. | AI Mail, Otomasyon |
@@ -118,7 +121,8 @@ Ekranların günü 23 Aralık 2026 Çarşamba’dır; 23 Aralık’tan önceki v
 | TF-1048 | Kuzey Yazılım'ın Deniz Otelcilik'e teslim formu. | Çıktı Merkezi |
 | #2184 | Ekin Bayi'nin menteşe arızası destek talebi. #2185 aynı mesajdaki fatura kopyası isteği. | Destek Masası, Servis |
 | SE-36 | #2184'ten açılan servis iş emri. | Servis, Destek |
-| 24 Aralık, Ece'nin günü | 09.30 M2 menteşe değerlendirmesi (WORK), 11.00 Deniz Otelcilik görüşmesi (CRM), 14.00 eğitim (LMS), 18.30 kişisel etkinlik. | AI Calendar |
+| 24 Aralık, Ece'nin günü | 09.30–10.30 M2 menteşe değerlendirmesi (WORK), 11.00–12.00 Deniz Otelcilik görüşmesi (CRM), 14.00–16.00 eğitim (LMS), 18.30–19.30 kişisel etkinlik. | AI Calendar |
+| 24 Aralık, ortak boşluk | Mert 09.00–11.00, 14.00–15.00, 16.00–17.00; Deniz 09.00–10.00, 11.00–13.00, 16.00–18.00 dolu. Üçünün ortak boşluğu 13.00–14.00; öneri 13.00. | AI Calendar |
 | M2 SMS kampanyası sonucu | 20 sandalye ek satış × 9.000 TL = 180.000 TL; birim maliyet 6.000 TL ile brüt kâr 60.000 TL; 5.000 TL gönderim gideriyle katkı 55.000 TL. | Raporlar ve Analiz, Pazarlama ve Sadakat |
 | S-120 | Ekin Bayi'nin 120 adetlik M2 üretim siparişi. 100 adetlik S-100'den ayrı kayıttır. | MRP |
 | İE-41, İE-42 | S-120'ye bağlı kesim ve montaj üretim iş emirleri. | MRP |
