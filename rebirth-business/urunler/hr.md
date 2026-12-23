@@ -131,10 +131,10 @@ Deniz’in çıkış tarihini kesinleştirdiğinizde Yönetim Merkezi’nde eri�
 | Sorumlu | Ne tamamlanır? |
 |---|---|
 | Yönetim Merkezi | Erişimlerin kapatılması, açık işlerin ve yöneticiliklerin devri |
-| ERP | Zimmet iadesinin varlık kaydı, açık avans ve personel cari bakiyesi. ERP yoksa zimmet iadesi varlık kartında tamamlanır, avansın dışarıda kapandığını yetkili kişi işaretler. |
+| ERP ya da harici ERP | Açık avans ve personel cari bakiyesi. ERP yoksa avansın dışarıda kapandığını yetkili kişi işaretler. |
 | Ortak dosya hizmeti | Kurumsal dosyaların devri |
 | Otomasyon | Çalışanın sorumlu olduğu akışların devri |
-| HR | Çıkış bildirimi, kullanılmayan izin verisi ve çalışma belgesi |
+| HR | Zimmetin [varlık kartında](../platform/ortak-yetenekler.md#varlik) geri alınması, çıkış bildirimi, kullanılmayan izin verisi ve çalışma belgesi |
 
 Acil durumda erişim, çıkış kesinleşmeden [Yönetim Merkezi’nde tek işlemle durdurulur](yonetim.md#ayrılış-ve-iş-devri). HR çıkışı tek başına erişimi kapatmaz veya teklifleri devretmez. Tersi de geçerlidir. Örneğin uzun ücretsiz izinde hesabın erişimini kapatmak işten çıkış oluşturmaz.
 

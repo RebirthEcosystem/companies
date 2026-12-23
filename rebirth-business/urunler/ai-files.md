@@ -6,7 +6,7 @@ Rebirth AI Files, kişisel dosyalarınızı ve ekibinizin belgelerini yönettiğ
 
 AI Files ayrı bir ürün olarak satılmaz, ekosistemle birlikte gelir. Yapay zekâyı kapattığınızda klasörler, dosya seçimi, sürümler ve kullanım defteri çalışmayı sürdürür.
 
-22 Aralık 2026 · [Rebirth Business](../README.md) · Katman 4a · Temel uygulamalar
+23 Aralık 2026 · [Rebirth Business](../README.md) · Katman 4a · Temel uygulamalar
 
 [Düzen](#düzen) · [Bağ](#bağ) · [Güven](#güven) · [Yardım](#yardım) · [Bağlantı profilleri](#profil)
 
@@ -46,7 +46,7 @@ Mükerrer incelemesi seçili şirketin izinli alanlarıyla sınırlıdır. Başk
 
 <img src="gorseller/drive-esleme.svg" width="800" alt="M2 aile fotoğrafı ceviz modele geçer, yeşil model kendi fotoğrafını korur, T4 masa etkilenmez. Belirsiz dosya seçim bekliyor.">
 
-Görselin hangi varyantlara aktarılacağını [ERP’deki ürün kuralları](erp.md) belirler. Birden fazla ürüne uyan dosya otomatik atanmaz. Eşleşmeyen görseller için inceleme görevi [İşlerim](../platform/islerim.md) üzerinden açılır. Kırpma veya döndürme sonucunu yeni sürüm ya da bağımsız kopya olarak saklayabilirsiniz. Kaynak korunur, kopyanın erişimi ayrıca kontrol edilir.
+Görselin hangi varyantlara aktarılacağını [ürün kartındaki kurallar](erp.md) belirler. Birden fazla ürüne uyan dosya otomatik atanmaz. Eşleşmeyen görseller için inceleme görevi [İşlerim](../platform/islerim.md) üzerinden açılır. Kırpma veya döndürme sonucunu yeni sürüm ya da bağımsız kopya olarak saklayabilirsiniz. Kaynak korunur, kopyanın erişimi ayrıca kontrol edilir.
 
 ## Bağ
 

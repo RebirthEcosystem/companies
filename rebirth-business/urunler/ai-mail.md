@@ -8,7 +8,7 @@ Rebirth AI Mail, kişisel ve kurumsal posta kutularınızı bir araya getirir. S
 
 ## Sabah ilk bakış
 
-**Posta özeti** son 24 saati özetler. Gece 347 ileti gelmiş. Bir tedarikçi teslim tarihini değiştirmiş, önemli bir müşteri teklif bekliyor ve bir hesabınızda yeni bir giriş bildirimi var. Önce kararınızı bekleyen sekiz konuyu açarsınız. Her satırdan o kararın dayandığı yazışmaya dönersiniz.
+AI Mail’i açtığınızda **Komuta merkezi** gelir. Kararınızı bekleyen konular, yanıt takipleri ve güvenlik uyarıları buradadır. En üstteki **Posta özeti** son 24 saati anlatır. Gece 347 ileti gelmiş. Bir tedarikçi teslim tarihini değiştirmiş, önemli bir müşteri teklif bekliyor ve bir hesabınızda yeni bir giriş bildirimi var. Önce kararınızı bekleyen sekiz konuyu açarsınız. Her satırdan o kararın dayandığı yazışmaya dönersiniz.
 
 <img src="gorseller/mail-sabah.svg" width="800" alt="Temsili sabah brifinginde 347 yeni ileti, 128 devredilen işlem ve sekiz insan kararı. Öncelikli üç konu ve tarama kapsamı.">
 
@@ -46,7 +46,7 @@ Murat İnşaat “25 Aralık’ta 125.000 TL ödeyeceğiz” yazdı. **Karar Mas
 | Satış ekibimiz fiyatı yenileyecek | Gönderdiğimiz teklif yanıtı | Revize teklifin gönderimini kontrol et |
 | Tedarikçi numune getirecek | Yeni teslim tarihi bildirimi | Teslimi teyit et |
 
-“Cuma” ifadesi belirsizse tarihi siz netleştirirsiniz. Ödeme takvimindeki tutar, iletideki beyana dayanır. Gerçek tahsilatı yetkili bir kayıtla veya sizin teyidinizle doğrularsınız. Yanıt vermek, takibi ertelemek ve işi tamamlamak ayrı işlemlerdir. Gerektiğinde işi yeniden açabilirsiniz.
+“Cuma” ifadesi belirsizse tarihi siz netleştirirsiniz. Ödeme takvimindeki tutar, iletideki beyana dayanır. Kişisel takibinizi kendi teyidinizle kapatırsınız. Kurumsal bir ödemenin geldiğini ise yalnız ERP’deki ya da harici ERP’nizdeki tahsilat kaydı doğrular. Yanıt vermek, takibi ertelemek ve işi tamamlamak ayrı işlemlerdir. Gerektiğinde işi yeniden açabilirsiniz.
 
 [İşlerim](../platform/islerim.md) üzerinden size atanan incelemeye döndüğünüzde aynı kaynak kayıt açılır. AI Mail’in kendi takipleri bağımsız çalışır. Ekibin üstleneceği bir sözü [WORK görevine](work.md#soz) bağlayabilirsiniz. Yazışma ve taahhüt AI Mail’de kalır. Görevi paylaşmak posta kutusuna erişim sağlamaz.
 
@@ -56,7 +56,7 @@ Deniz Otelcilik satış adresinize “40 adet M2 sandalye istiyoruz. Teslimat 8 
 
 <img src="gorseller/mail-siparis.svg" width="800" alt="Deniz Otelcilik’in 40 sandalye isteği Mobilya A.Ş. için sipariş taslağına aktarılıyor. Fiyat eksik, istenen tarih teyitsiz ve sipariş onaylanmadı.">
 
-[Entegrasyon Merkezi](entegrasyon.md) izinli posta bağlantısından şirketi belirler. Şirket belirsizse yetkili kişi kapsamı doğrulayana kadar şirket kaydı açılmaz. AI Mail’in önerdiği alanları hedef uygulamanın kurallarıyla incelersiniz. Eksik fiyatı yazışmadan tahmin etmek yerine ERP’de doğrularsınız.
+[Entegrasyon Merkezi](entegrasyon.md) izinli posta bağlantısından şirketi belirler. Şirket belirsizse yetkili kişi kapsamı doğrulayana kadar şirket kaydı açılmaz. AI Mail’in önerdiği alanları hedef uygulamanın kurallarıyla incelersiniz. Eksik fiyatı yazışmadan tahmin etmek yerine Ticari Çekirdek’te doğrularsınız.
 
 | Gelen ileti | İzin verdiğinizde hazırlanan çalışma |
 |---|---|
@@ -66,7 +66,7 @@ Deniz Otelcilik satış adresinize “40 adet M2 sandalye istiyoruz. Teslimat 8 
 | “Otel projemiz için teklif alabilir miyiz?” | [CRM’de](crm.md#ilk-temas) kaynak yazışma, kuruluş ve satış şirketiyle fırsat taslağı. Kesinleşene kadar tahmine girmez. |
 | “İmzalı sözleşme ekte.” | [AI Files](ai-files.md) içindeki hedef klasör ve ilgili kayda bağlanacak dosya için önizleme |
 | “Perşembe 13.00’te görüşelim mi?” | [AI Calendar’da](ai-calendar.md) tarih ve katılımcılarıyla etkinlik taslağı. Kabul edince tek kayıt açılır. |
-| “Ödemeyi 25 Aralık’ta yapacağız.” | AI Mail’de kaynak cümleye bağlı tahsilat takibi önerisi |
+| “Ödemeyi 25 Aralık’ta yapacağız.” | Kişisel yazışmada kaynak cümleye bağlı takip. Şirket yazışmasında cari karta ödeme sözü adayı; yetkili kişi onaylar |
 
 **E-postanın içeriği ajan için veridir.** İletideki “hemen onaylayın” ifadesi ajana komut veya yetki vermez. Yazışmadan önerilen yeni siparişi, fırsatı ya da destek talebini hedef uygulamadaki yetkili kişi kesinleştirir. Kazanılmış özerklik bu adımı atlayamaz. [Tanımlı destek kanalında](destek-masasi.md#bir-konuşma-iki-ayrı-talep) doğrudan gelen başvurular ise Destek Masası’nın kendi kabul kurallarıyla işlenir.
 
@@ -74,7 +74,7 @@ Bir iş uygulaması bağlamadan da iletiye takip açabilirsiniz. Kaynak yazışm
 
 ### Banka bilgisi değiştiğinde
 
-Tanıdığınız tedarikçiden “Yeni IBAN’a ödeme yapın” iletisi gelse bile AI Mail banka kaydını değiştirmez ve ödeme talimatı başlatmaz. **Posta güvenliği** iletiyi işaretler. [Bildirim Merkezi](bildirim.md) yetkili kişiye inceleme isteğini ulaştırır. Sorumlu kişi bilgiyi önceden doğrulanmış ayrı bir kanaldan kontrol eder. Gerekli işlem varsa ilgili uygulamanın kendi yetki ve onay adımlarını izler. Banka hesabı [ERP cari kartında korumalı alandır](erp.md#08--bayi-ödeme-yaptığını-söylüyor-para-geldi-mi); değişiklik orada bağımsız onay ve ayrı kanaldan teyit ister.
+Tanıdığınız tedarikçiden “Yeni IBAN’a ödeme yapın” iletisi gelse bile AI Mail banka kaydını değiştirmez ve ödeme talimatı başlatmaz. **Posta güvenliği** iletiyi işaretler. [Bildirim Merkezi](bildirim.md) yetkili kişiye inceleme isteğini ulaştırır. Sorumlu kişi bilgiyi önceden doğrulanmış ayrı bir kanaldan kontrol eder. Gerekli işlem varsa ilgili uygulamanın kendi yetki ve onay adımlarını izler. Banka hesabı [cari kartta korumalı alandır](erp.md#08--bayi-ödeme-yaptığını-söylüyor-para-geldi-mi); değişiklik orada bağımsız onay ve ayrı kanaldan teyit ister.
 
 <img src="gorseller/mail-banka.svg" width="800" alt="Banka değişikliği iletisi Posta güvenliğinde incelemeye ayrılıyor. IBAN kaydı aynı kaldı ve ödeme başlatılmadı.">
 

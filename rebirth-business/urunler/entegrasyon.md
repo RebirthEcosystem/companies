@@ -16,7 +16,7 @@ Müşteri “Rapor modülü hata veriyor” yazdığında Entegrasyon Merkezi, m
 
 Holdingin genel hattında şirket doğrulanamıyorsa mesaj ön kabulde bekler. Konu bir yönlendirme önerisine yardımcı olur. Şirket kayıtlarına erişim için hedef şirketin doğrulanması ve kullanıcının yetkisi gerekir.
 
-[AI Mail’deki](ai-mail.md#gelen-e-postadan-iş-kaydına) bir sipariş isteğini ERP’ye taşırken bağlayıcı yetkili posta hesabını şirketle eşleştirir. Gönderenin metinde başka bir şirket adı yazması bağlantının kapsamını değiştirmez. Taslağın kesinleşmesini ERP’nin işlem yetkileri belirler.
+[AI Mail’deki](ai-mail.md#gelen-e-postadan-iş-kaydına) bir sipariş isteğini Ticari Çekirdek’e taşırken bağlayıcı yetkili posta hesabını şirketle eşleştirir. Gönderenin metinde başka bir şirket adı yazması bağlantının kapsamını değiştirmez. Taslağın kesinleşmesini sipariş yetkileri ve Ticari Çekirdek’in kuralları belirler.
 
 <a id="web-formlari"></a>
 
@@ -48,7 +48,7 @@ Müşteri kart bilgilerini ödeme sağlayıcısının sayfasında girer. E-Ticar
 
 ## Harici ERP’m varken hangi bilgi nereden gelir?
 
-Bağlantıyı kurarken **Kaynak sistemler** tablosunda her belge türü için esas alınacak sistemi seçersiniz. Varsayılan olarak sipariş ve satış noktası kaydı Rebirth’te, fatura, e-belge ve stok düşümü harici ERP’dedir. Seçim yapılmadan nokta satışa açılmaz. Sonradan yaptığınız değişiklik devam eden kayıtları geriye dönük etkilemez.
+Bağlantıyı kurarken **Kaynak sistemler** tablosunda her belge türü için esas alınacak sistemi seçersiniz. Varsayılan olarak sipariş ve satış noktası kaydı Rebirth’te, fatura, e-belge ve stok düşümü harici ERP’dedir. Seçim yapılmadan nokta satışa açılmaz. Rebirth uygulamaları stoku her durumda Ticari Çekirdek’ten okur. Düşümü harici ERP yapıyorsa sonuç oradan gelir; aynı hareket iki sistemde ayrı ayrı kesinleşmez. Sonradan yaptığınız değişiklik devam eden kayıtları geriye dönük etkilemez.
 
 ## Aktarım durduğunda ne yaparım?
 

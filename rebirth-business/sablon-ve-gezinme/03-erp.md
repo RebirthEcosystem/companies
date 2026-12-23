@@ -165,7 +165,7 @@ Ray düğmesinin üzerine gelince ya da tıklayınca **alan paneli** açılır (
 | Yuva · satır | İhtiyaç | Diğer yollar | Neden burada |
 |---|---|---|---|
 | **Başlat** · Muhasebe fişi · Dönem kapat (**yeniden aç** gerekçe ve yetkiyle; düzeltme açık döneme fark kaydıdır) · Dönem sonu döviz değerlemesi | Muhasebe işlemi | Komut | Değerleme ayrı Muhasebe işlemidir, kur farkı kuyruğu değildir (İ2) |
-| **Kayıtlar** · Hesap planı · Fişler · **Hesap belirleme kuralları** (PR) · **Demirbaşlar** (M; ortak varlık kartının muhasebe yüzü, 17 §3) · Vergi ve beyan dönemleri · e-Defter dönemleri | Muhasebe kaydı | `ED` (e-Defter) | v5 §5; e-Defter ülke paketine bağlı. Demirbaşlar yalnız kullanılıyorsa çıkar: amortisman sonraya bırakıldı. Kart ERP olmadan da ortak kayıtlardadır |
+| **Kayıtlar** · Hesap planı · Fişler · **Hesap belirleme kuralları** (PR) · **Demirbaşlar** (M; ortak varlık kartının muhasebe yüzü, [17 §3](17-ortak-yetenekler.md#y3)) · Vergi ve beyan dönemleri · e-Defter dönemleri | Muhasebe kaydı | `ED` (e-Defter) | v5 §5; e-Defter ülke paketine bağlı. Demirbaşlar yalnız kullanılıyorsa çıkar: amortisman sonraya bırakıldı. Kart ERP olmadan da ortak kayıtlardadır |
 | **Bekleyenler** · Muhasebeleşmeyi bekleyen belgeler · Hatalı kayıtlar · **Sınıflama denetimi** · **Alt defter mutabakatı** (PR) · Kapanmamış dönemler | Kapanışa hazırlık | İşlerim | v5 §5 |
 | **Kayıtlar** · Finansal projeler (ikinci giriş) | Proje hareketlerinin kayıt ve rapor tarafı | Finans (ana giriş) | Aynı kayıt; ayrı oluşturma yok (İ2'nin kayıt karşılığı) |
 | **İzleme ve analiz** · Mizan · Muavin, kebir, yevmiye · **Mali tablolar** (bilanço, gelir tablosu; PR) · KDV icmali · Denetim izi | Defter ve beyan | Raporlar ve Analiz | Kebir ve mizan rapordur (v5 §5) |
@@ -233,7 +233,7 @@ Eylem çubuğunun sırası her kayıtta aynıdır (Ö): **birincil eylem** · **
 |---|---|---|---|---|
 | Teklif | Kaydet · Onaya gönder | Siparişe çevir · Yeni sürüm | Gönder (İletişim Merkezi) · **Çıktı al** | Kopyala · İptal · Geçmiş |
 | Satış siparişi | Kesinleştir | Sevk et · Faturala | Sipariş teyidi gönder | Rezervasyonları gör · Kısmi kapat · İptal |
-| Satış faturası | Kesinleştir | İade al · **İptal ya da düzeltme** (ülke paketinin izin verdiği yolla) · Kur farkı faturası (dövizliyse) · **Fiyat farkı faturası** · **Vade farkı faturası** (M; ayrı işlemlerdir, hesap ülke paketinden) | e-Belge gönder · **Çıktı al** | Tahsil et · **Ödeme bağlantısı gönder** (17 §2) · **Tekrarla** (bir kez ya da tarihli taslak, M) · e-Belge geçmişi (sekme) |
+| Satış faturası | Kesinleştir | İade al · **İptal ya da düzeltme** (ülke paketinin izin verdiği yolla) · Kur farkı faturası (dövizliyse) · **Fiyat farkı faturası** · **Vade farkı faturası** (M; ayrı işlemlerdir, hesap ülke paketinden) | e-Belge gönder · **Çıktı al** | Tahsil et · **Ödeme bağlantısı gönder** ([17 §2](17-ortak-yetenekler.md#y2)) · **Tekrarla** (bir kez ya da tarihli taslak, M) · e-Belge geçmişi (sekme) |
 | Alış siparişi | Kesinleştir | Mal kabul · Alış faturası | Tedarikçiye gönder | Fark denetimi (ERP 07) |
 | Satın alma talebi | Onaya gönder | **Teklif iste** · Siparişe çevir | Tedarikçiye gönder | Kaynağını gör |
 | Tedarikçi teklifi | **Karşılaştır** (aynı talebin teklifleri yan yana) | Siparişe çevir | — | Reddet (nedenli) |

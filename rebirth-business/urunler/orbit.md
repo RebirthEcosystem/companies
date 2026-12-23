@@ -106,7 +106,8 @@ Orbit müşterinin düğümünde veya müşterinin seçtiği yerleşimde çalı�
 | Ürün veya hizmet | Sorumluluk |
 |---|---|
 | [Satış ve Yayın Noktaları](../platform/satis-ve-yayin-noktalari.md) | Mağaza, site, portal ve pazaryeri mağazasının şirketini, kimliğini ve ürün atamasını tutar. |
-| [Rebirth ERP](erp.md) | Ürün kartı, hazırlık hesabı, ticari kayıtlar, stok, maliyet, fiyat ve finansı yönetir. Satış Noktası Performansı satışları karşılaştırır. |
+| Ticari Çekirdek | Ürün kartını, hazırlık hesabını, stoku, fiyatı ve siparişi yönetir. |
+| [Rebirth ERP](erp.md) ya da harici ERP | Faturayı, maliyeti ve finansal kesinleşmeyi yürütür. |
 | **Rebirth Orbit** | Noktaya özel sunumu, yayını, vitrin sırasını, stok ve fiyat eşitlemesini, pazaryeri siparişlerini, iadelerini ve mutabakatını yönetir. |
 | [CMS](cms.md) | Web sitesinin sayfalarını, içeriğini ve düzenini yönetir. |
 | [E-Ticaret](e-ticaret.md) | Sepeti ve ödemeyi yönetir. Site siparişi doğrudan Ticari Çekirdek’te oluşur. Orbit siteye ayrılan miktarı ve sunumu düzenler, bütün noktaların siparişlerini birlikte izlemenizi sağlar. |

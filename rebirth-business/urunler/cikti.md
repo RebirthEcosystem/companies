@@ -56,7 +56,7 @@ Raf etiketinde ürün adı, fiyat ve barkodu etiket ölçüsüne göre yerleşti
 
 ### Atölyede üretim iş emri föyü ve etiket
 
-[MRP’deki üretim iş emrinden](mrp.md#atolye) operasyon föyünü açar, mamul ve yarı mamul etiketlerini yazdırırsınız. Üretim girişinde ERP’nin atadığı lot ve seri bilgileri etikete gelir.
+[MRP’deki üretim iş emrinden](mrp.md#atolye) operasyon föyünü açar, mamul ve yarı mamul etiketlerini yazdırırsınız. Üretim girişinde stok kaydının atadığı lot ve seri bilgileri etikete gelir.
 
 ## e-Fatura, e-Arşiv ve e-İrsaliye görünümü
 

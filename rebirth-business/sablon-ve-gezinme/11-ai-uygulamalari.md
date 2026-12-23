@@ -59,7 +59,7 @@ Bunlar yeniden tartışılmaz; istekler bunlara dayanır.
 | Dördü (AI Calendar ayrıca: 15 §1) | Ayrı ayrı konuşulur: **kendi arayüzü** (dördünde var) · **kişisel kullanım** (dördünde var) · **bağımsız geliştirme ve yayın** (dördünde var) · **satış biçimi**. AI Files ayrıca satılmaz, ekosistemle gelir; öteki üçünün fiyatı ve paketi kesinleşmedi | `rebirth-ai-apps` C22, D-024, AF-02 |
 | Dördü | Kurumsal kurulum olmadan, yalnız Rebirth Hesabı ile kullanılır. AI Files'ın katılmasını Mustafa 21 Aralık'ta onayladı; kişisel alanı kotalıdır, ekip kitaplıkları kurumsal ortam ister | Denetim C25 |
 | AI Mail | E-postadan doğan kayıt **her zaman taslaktır**; kazanılmış özerklik bunu atlayamaz. İletideki metin ajana komut değildir. Banka bilgisi e-postadan işlenmez | `ai-mail.md` |
-| AI Mail, AI Contacts | **Kurumsal ödeme sözünün tek kaydı ERP cari kartındadır.** Bu uygulamalar sözü yalnız **aday** olarak önerir. Tahsilatı, kalan tutarı, yeni tarihi ve "karşılandı" durumunu **ERP** belirler. Kişisel takip ayrı kayıttır (Söz Defteri) | Denetim C40, `sozluk.md`; M25, C23 |
+| AI Mail, AI Contacts | **Kurumsal ödeme sözünün tek kaydı Ticari Çekirdek'teki cari karttadır.** Bu uygulamalar sözü yalnız **aday** olarak önerir. Yeni tarihi ve kalanı cari karttaki söz kaydı tutar; tahsilatı ve "karşılandı"yı **ERP ya da harici ERP**'nin kaydı belirler. Kişisel takip ayrı kayıttır (Söz Defteri) | Denetim C40, `sozluk.md`; M25, C23 |
 | AI Mail | Çalışan ürün bugün tek sahiplidir; ortak kutu ve devir Yönetim Merkezi ile sonra gelir. "Gönderdikten sonra geri al" vaat edilmez, altyapısı yok | Karşılaştırma listesi 45 |
 | AI Contacts | **Tek insan, birden çok ilişki hafızası.** Her ilişkinin sahibi, gizliliği ve yapay zekâ izni ayrıdır. Bilgiler cihazda birleşir, yetki kaynakta denetlenir | `ai-contacts.md` |
 | AI Contacts | Not hangi bağlamda yazıldıysa onundur; şirket notu sonradan kişisele çevrilemez. Bir ilişki ötekinin varlığını belli etmez | `ai-contacts.md` |
@@ -152,7 +152,7 @@ Bunlar ad farkı değil, ayrı işlevlerdir. Tek ekranda birleşebilirler; anlam
 
 | Yetenek (katalogdaki adı) | İşlevi | Yeni tasarımda | Sonuç |
 |---|---|---|---|
-| Komuta Merkezi (Posta özeti) | Genel görünüm | Komuta merkezi | Var |
+| Komuta merkezi | Genel görünüm; Posta özeti içindedir | Komuta merkezi | Var |
 | Karar Masası | İnsan kararı bekleyen konular, kanıtıyla | Komuta merkezinde "Senin kararın" | Var; söz kartı eksik (M15) |
 | Taahhüt Defteri (**Söz Defteri**) | Verilen ve alınan sözün kalıcı takibi | Yanıt takibi söz verilen tarihte de takip açıyor; sorumlu, kontrol tarihi, erteleme ve tamamlama yok | **Kısmen** (M15, M10) |
 | Yanıt takibi | Beklenen yanıtlar | "Sizden beklenen · Sizin beklediğiniz" | Var |
@@ -165,7 +165,7 @@ Bunlar ad farkı değil, ayrı işlevlerdir. Tek ekranda birleşebilirler; anlam
 | Yerel karar motoru | Önce yerel, gerekirse model | Karar motoru: katman 0–3 | Var |
 | Görünür arka plan işleri | Öneri, karar, işlem, kaynak sonucu | İşlem merkezi, Gönderimler, Senkron | Var |
 
-**Adlar.** Katalog 21 Aralık'ta bilerek değiştirildi: "Taahhüt Defteri" → **Söz Defteri** (CRM taahhüdüyle karışmasın), "Güvenlik Merkezi" → **Posta güvenliği**, "Komuta Merkezi" → **Posta özeti**, "Operasyon Merkezi" → **Gönderim takibi**. Yeni tasarımdaki ekran adları değişmez; yalnız eklenecek parça **Söz Defteri** adını kullanır. Komuta merkezinin katalogdaki adı ayrıca kararlaştırılır (§10).
+**Adlar.** Katalog 21 Aralık'ta bilerek değiştirildi: "Taahhüt Defteri" → **Söz Defteri** (CRM taahhüdüyle karışmasın), "Güvenlik Merkezi" → **Posta güvenliği**, "Komuta Merkezi" → **Posta özeti**, "Operasyon Merkezi" → **Gönderim takibi**. Yeni tasarımdaki ekran adları değişmez; yalnız eklenecek parça **Söz Defteri** adını kullanır. 23 Aralık: ana ekranın katalogdaki adı da **Komuta merkezi** oldu; Posta özeti onun bir bölümüdür.
 
 ---
 
@@ -395,12 +395,12 @@ ChatGPT yedi soruyu yanıtladı; yaklaşım mutabık, yeni şablon istenmiyor.
 | AI Identity UI-02.2'nin nihai kabulü, UI-03'ün kapsamı | Mustafa ve ürünün geliştiricisi |
 | Doğrulama kodunun varsayılan yeri (I10) | Ürün kararı |
 | Ayrılan çalışanın Gelenler'inin kurtarma yöntemi | Ürün kararı |
-| Posta özeti ile Komuta merkezi adı | Katalog düzeltmesi; mevcut tasarım değişmez |
+| Posta özeti ile Komuta merkezi adı | Kapandı: ana ekran **Komuta merkezi**, içindeki son 24 saat bölümü **Posta özeti**; mevcut tasarım değişmez |
 
 ## 11. Katalog sayfalarına sonra işlenecekler
 
-**İşlendi (23 Aralık).** Bu listedeki maddeler katalog sayfalarına aktarıldı. Açık kalan: AI Mail'de "Posta özeti" ile "Komuta merkezi" adı.
+**İşlendi (23 Aralık).** Bu listedeki maddeler katalog sayfalarına aktarıldı. Ana ekranın adı **Komuta merkezi**, içindeki bölüm **Posta özeti** (23 Aralık).
 
-- `ai-mail.md`: "Posta özeti" ile tasarımdaki "Komuta merkezi" arasında tek ad seçilmeli; Karar Masası'nın onun içindeki yeri yazılmalı (§3.2).
+- `ai-mail.md`: ana ekran **Komuta merkezi**, içinde **Posta özeti** ve Karar Masası (§3.2). İşlendi, 23 Aralık.
 - ~~`ai-files.md`: "Gözat" düğmesinin açtığı ekranın sahibi.~~ 22 Aralık'ta düzeltildi: ortak seçici.
 - `ai-identity.md`: ekosistem araması kasadaki adları göstermez (I2 kabul edilirse).

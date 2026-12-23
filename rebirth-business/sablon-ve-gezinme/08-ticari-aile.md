@@ -66,7 +66,7 @@ Altısı da Ticari Çekirdek'in kayıtlarını kullanır. Menülerde aynı sözc
 - **Orbit ve Lojistik ofisi Tezgâh değil tek yüzeydir.** DS ikisinde "T ya da Y" diyor. Gerekçe çalışma alışkanlığıdır: matris, gönderi listesi ve sefer bütün genişliği ister; kullanıcı aynı anda dört belgeyle değil tek listeyle çalışır. Kayıtları Tezgâh'ta pencere olarak açılır (U5).
 - **Çalışma bağlamı:** şirket ve gerektiğinde nokta. Liste çok şirketli olabilir; toplu işlem tek şirkette yapılır (K).
 - **Ayarlar** her ürünün sol gezinmesinin en altındadır (A7).
-- **Bağlantı profili:** Kısıtlı ve kapalı ağda kapanan iş menüden silinmez; nedeni yazar (Y, "geçici olarak engelli"). Yalnız kurulumda hiç açılmayan bölüm çizilmez.
+- **Bağlantı profili:** Kurulumun profilinde sunulmayan iş **çizilmez**. Sunulan işin bağlantısı **geçici** kesildiyse menü kalır, işlem kapanır ve nedeni yazar (Y, "geçici olarak engelli"). Yetki eksikliğinde Y kuralları geçerlidir.
 
 ### 1.4 Kaynaklardaki çelişkiler
 
@@ -151,7 +151,7 @@ Girişten sonra tam ekran tek adım (K `pos.md`): mağaza · kasa · vardiya do�
 
 | Bölge | İçerik | Kural |
 |---|---|---|
-| Müşteri alanı | **Üye bul** · seçili üye ve puanı. Bulunamazsa **Yeni üye** (M): yalnız ad ve telefon; pazarlama izni ayrı ve boş kutu. Üyelik satış için şart değildir | Satış listesinin üstünde, hep görünür |
+| Müşteri bilgileri | **Üye bul** · seçili üye ve puanı. Bulunamazsa **Yeni üye** (M): yalnız ad ve telefon; pazarlama izni ayrı ve boş kutu. Üyelik satış için şart değildir | Satış listesinin üstünde, hep görünür |
 | Üst | Kasa adı · mağaza · bağlantı durumu · kasiyer ve vardiya · Kilitle | Hub, bildirim ve AI Asistan **yok** (K) |
 | Sol / orta | Tek satış listesi; altında **her zaman odakta** barkod alanı | Okutma için dokunmak gerekmez. Kasiyer adet, telefon ya da başka bir alan yazarken odak **zorla alınmaz**; alan kapanınca barkoda döner |
 | Sağ | Dokunmatik ürünler ve arama; seçili satırda tuş takımı | Arama sonucunda fiyat ve (yetkiyle) öteki mağazanın stoğu yazar. Dokunmatik düzeni müdür kurar (3.2) |
@@ -164,7 +164,7 @@ Girişten sonra tam ekran tek adım (K `pos.md`): mağaza · kasa · vardiya do�
 | Sepet | Sepeti devral · Sepeti iptal et · **Sepete indirim** (M) | Devralmak açık bir eylemdir (K). Sepet indirimi satırdakiyle aynı onaya gider; yalnız uygun ürünlere orantılı dağıtılır |
 | Müşteri | Alıcı seç (fatura) · Teslim edilecek sipariş | Mağazadan teslim yeni satış açmaz (K) |
 | İade | Fişle iade · Fişi yok · **Değiştir** (M) | Fişsiz iade politikaya ve müdür onayına bağlı (K). **Değiştir** kasiyere tek akış, kayıtta iki harekettir: iade özgün satışa bağlıdır, fark ödenir ya da geri verilir. İade olup yeni satış olmazsa ya da ödeme belirsiz kalırsa ikisi ayrı durum yazar |
-| Vardiya | Sayım · Kasayı devret · Vardiyayı kapat · Satışsız çekmece aç · **Kasaya para koy · Kasadan para al · Ara teslim** (M) · **Vardiya raporu** | Hepsi ayrı kayıt olur (K). Para hareketi kaynak, hedef ve neden ister; sınırı aşan müdüre gider; mali karşılığı Finans'tadır (ERP yoksa 01 K8), ikinci kasa defteri tutulmaz |
+| Vardiya | Sayım · Kasayı devret · Vardiyayı kapat · Satışsız çekmece aç · **Kasaya para koy · Kasadan para al · Ara teslim** (M) · **Vardiya raporu** | Hepsi ayrı kayıt olur (K). Para hareketi kaynak, hedef ve neden ister; sınırı aşan müdüre gider; mali karşılığı ERP Finans'ta ya da harici ERP'dedir, ikinci kasa defteri tutulmaz |
 | **Son satışlar** (M) | Fişi yeniden yazdır | Üstünde "nüsha" yazar; mali belgenin nüshası ülke paketinin kuralına uyar. Hediye fişi ayrı karardır |
 
 **Öde ekranı** (K `pos.md`). Üstte kalan tutar hep büyük yazar.

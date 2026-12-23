@@ -78,7 +78,7 @@ ERP Ürünler fiyat geçmişini satış noktası bazında tutar. [E-Ticaret](e-t
 
 ERP, satış ve teslimle birlikte seri numarasını **kurulu cihaz** kaydına bağlar. Ürün, satış belgesi, teslim ve garanti başlangıcı bu kayıttan izlenir. [Servis Yönetimi](servis-yonetimi.md#garanti) garanti değerlendirmesini bu dayanakla yapar. Destek Masası ve Orbit aynı cihaz kaydını yetkileri kapsamında okur.
 
-**Araç deposu** ERP’de ilgili şirkete bağlıdır. Araca yükleme, parçayı takma, kullanılmayan parçanın dönüşü ve sökülen parçanın kabulü ayrı izlenir. Çevrimdışı sarf ERP teyidiyle kesinleşir.
+**Araç deposu** Ticari Çekirdek’teki stok yerlerinden biridir ve ilgili şirkete bağlıdır. Araca yükleme, parçayı takma, kullanılmayan parçanın dönüşü ve sökülen parçanın kabulü ayrı izlenir. Çevrimdışı sarf stok ve yetki kontrolünden geçince kesinleşir.
 
 **Bakım sözleşmesinde** ticari koşulları, dahil ziyaretleri, parçaları ve dönemsel faturayı ERP yönetir. [Servis Yönetimi](servis-yonetimi.md#bakim) planı ve kullanılan hakları izler. Sözleşmeye dahil iş ikinci kez ücretlendirilmez. Ek işleri ERP’de inceleyip faturalandırırsınız.
 

@@ -7,7 +7,7 @@
 - **Profil** satırın hazır geldiği en sade profildir. Profil yetki, lisans ya da güvenlik **değildir**: gizli satır aramada yine çıkar (01 T3).
 - **Koşul** sağlanmazsa satır hiçbir profilde çizilmez. Koşul bir yetenek, yetki, kapsam, bağlantı profili ya da kullanımdır.
 - "Kullanınca" yazan satır ilk kullanımda belirir ve bir kez bildirilir.
-- Burada olmayan satır her profilde, yalnız yetkiye bağlı görünür (Y).
+- Burada olmayan satır her kullanım profilinde görünür; yeteneğin edinilmiş, **bağlantı profilinin uygun** ve yetkinin var olması yine şarttır (Y, 01 K8a).
 - Profil, ürün belgesindeki Sade, Standart ve Yoğun listelerinden gelir; belgede yazmayan satırın profili **Ö**'dür.
 - Ürün belgesiyle çelişirse **bu tablo geçerlidir**; fark teslim notuna yazılır.
 
@@ -16,7 +16,7 @@
 | Satır | Profil | Koşul |
 |---|---|---|
 | Favoriler grubu | Sade | En az bir favori |
-| Ortak kayıtlar grubu | Sade | 01 K8'in üç koşulu |
+| Ortak kayıtlar grubu | Sade | 01 K8'in üç koşulu; Varlıklar için aşağıdaki satır geçerlidir |
 | Raporlar | Standart | O ürünün hazır raporu ve rapor yetkisi |
 | Görüntüleme kapsamı, şirket süzgeci | Sade | Birden çok şirket |
 | Hub › Raporlar ve Analiz | Sade | En az bir rapora yetki |
@@ -25,7 +25,7 @@
 | İşlerim › Vekâlet, Üzerime al | Sade | Vekâlet · birden çok kişiye düşen iş |
 | Hesap › Müşteri değiştir | Sade | İki kurumsal müşteride üyelik |
 | AI Calendar › Ekip | Standart | Yönetici ya da planlamacı yetkisi |
-| Ortak kayıtlar › Varlıklar | Standart | HR, Lojistik, Servis, takvimde kaynak ayırma ya da ERP demirbaş kullanımı |
+| Ortak kayıtlar › Varlıklar | Standart | HR, Lojistik, Servis, takvimde kaynak ayırma ya da ERP demirbaş kullanımı. ERP'de Demirbaşlar ekranının bulunması bu listeyi kaldırmaz: o yalnız mali görünümdür |
 | Yapılandırma › Formlar · Ek alanlar · Etiketler | Standart | Tanımlama yetkisi |
 | Ödeme bağlantısı gönder | Sade | Ödeme hesabı bağlı ve Bağlı profil |
 | Müşteri alanı ayarları | Standart | Müşteriye açılan en az bir uygulama ve Bağlı profil |
@@ -74,19 +74,20 @@
 
 | Satır | Profil | Koşul |
 |---|---|---|
-| Orbit · Tahsis ve eşitleme, Vitrin sıralaması, Mutabakat | Standart | Mutabakat için pazaryeri |
+| Orbit · Tahsis ve eşitleme, Vitrin sıralaması, Mutabakat | Standart | Eşitleme ve mutabakat için pazaryeri ve Bağlı profil |
 | Orbit · Kârlılık | Yoğun | Finans yetkisi |
 | POS müdürü · Hazırlanacak siparişler | Sade | Mağazadan teslim var |
 | POS kasa · seri no | Sade | Ürün seri izleniyor |
 | POS müdürü · Fiyat ve etiketler | Standart | — |
-| B2B · Teklif istekleri, İtirazlar ve dekontlar | Standart | — |
+| B2B · Teklif istekleri, İtirazlar ve dekontlar | Standart | Bağlı profil |
 | B2B · Gruplar | Standart | Birden çok bayi grubu |
 | B2B · Dosyadan al | Sade | Kısıtlı profil |
 | E-Ticaret · Müşteriler | Standart | Sadede hesap siparişten açılır. Site yöneticisine çizilmez |
-| E-Ticaret · Ödemeler, Bırakılan sepetler, Yorumlar | Standart | Sonuç belirsiz ödeme sadede Başlangıç'ta görünür |
+| E-Ticaret · Ödemeler, Bırakılan sepetler, Yorumlar | Standart | Bağlı profil. Sonuç belirsiz ödeme sadede Başlangıç'ta görünür |
 | E-Ticaret · alan adı, adres yönlendirme | Sade | CMS bağlı değil |
 | Lojistik · Seferler | Sade | Kendi aracıyla dağıtım |
-| Lojistik · Taşıyıcı hesabı, Teslimat performansı | Standart | — |
+| Lojistik · Taşıyıcı hesabı | Standart | — (dökümü dosyadan da alınır) |
+| Lojistik · Teslimat performansı | Standart | — |
 | Pazarlama · Kitleler, Hazır akışlar, Kuponlar, Sonuçlar | Standart | Sadede kampanyanın içinden |
 
 ## Operasyon
@@ -108,7 +109,7 @@
 | MRP · `FS` Fason | Standart | Kullanınca |
 | MRP · `ML` Maliyet | Yoğun | Maliyet yetkisi |
 | MRP · Seçenek kuralları · Kullanılan lotlar | Standart | Seçenekli ürün · lot izleme |
-| C2C · İşlemler, Uyuşmazlıklar, Mutabakat | Sade | Ödemeli pazar; kapalı ağda yok |
+| C2C · İşlemler, Uyuşmazlıklar, Mutabakat | Sade | Ödemeli pazar ve Bağlı profil |
 
 ## Çalışan ve bilgi
 

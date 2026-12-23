@@ -127,7 +127,7 @@ Düğüm bekleyen istekleri kendisi çeker, gönderim koşullarını güncel kay
 |---|---|---|
 | Bağlı | Rebirth yayın ortamında satıcının açtığı alanlara | Düğüm isteği çeker, sipariş Ticari Çekirdek’te oluşur. |
 | Kısıtlı | İmzalı fiyat ve katalog dosyasına. Portal yayımlanmaz. | İmzalı sipariş dosyası içe alınır, koşullar yeniden doğrulanır. |
-| Kapalı ağ | Yalnız kurum ağındaki plasiyer ve şube kullanıcıları yerel hesapla çalışır. | Sipariş doğrudan kurum ağında alınır. Veri dışarı çıkmaz. |
+| Kapalı ağ | Bayi portalı yayımlanmaz. Yalnız kurum ağındaki plasiyer ve şube kullanıcıları yerel hesapla sipariş alır. | Sipariş doğrudan kurum ağında alınır. Veri dışarı çıkmaz. |
 
 ### Portalın diğer uygulamalarla ilişkisi
 
@@ -143,5 +143,5 @@ Portal [Satış ve Yayın Noktaları](../platform/satis-ve-yayin-noktalari.md) i
 
 **Nasıl edinilir?** Ayrı ürün hakkıyla edinilir ve gereken [Ticari Çekirdek](../platform/lisans-sistemi.md#edinim) yetenekleriyle gelir. Tam ERP değildir: fatura, muhasebe ve e-belge için ERP edisyonu ya da harici ERP bağlantısı gerekir.
 
-**Hak sona ererse.** B2B hakkı sona erdiğinde portal yeni sipariş almaz. Açık siparişlerin sevki, faturası ve tahsilatı ERP’de sürer; bayi geçmiş siparişlerini ve ekstresini sözleşmedeki süre boyunca görür. Genel kural [Lisans Denetimi](../platform/lisans-denetimi.md)’ndedir.
+**Hak sona ererse.** B2B hakkı sona erdiğinde portal yeni sipariş almaz. Açık siparişlerin sevki Ticari Çekirdek’te, faturası ve tahsilatı ERP’de ya da harici ERP’de sürer; bayi geçmiş siparişlerini ve ekstresini sözleşmedeki süre boyunca görür. Genel kural [Lisans Denetimi](../platform/lisans-denetimi.md)’ndedir.
 

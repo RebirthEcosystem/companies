@@ -105,7 +105,7 @@ On bölüm üç grupta durur; grup adları tıklanmaz.
 | Uygulama ve hak | **Lisanslar ve Abonelikler** | Kaç boş hak var, kime atandı, ne zaman yenilenir | Kişi kartı; Store | Atama buradadır | K |
 | Uygulama ve hak | **Bağlantılar** | Şirketin bağlı hesapları | Komut; uygulamadaki kesik bağlantı uyarısı | Bağlantılarım'ı **şirket kapsamında** açar; ikinci liste değildir | K |
 | Kural ve kayıt | **Güvenlik** (§3.3.1) | Doğrulama koşulu, riskler, alan adları, yönetici erişimini kurtarma | Genel bakıştaki uyarı | Şirketin kuralı; kişinin güvenliği Hesap'ta | K |
-| Kural ve kayıt | **Yapılandırma** | Ortak tanımlar, varsayılanlar, politikalar; **Dış bağlantı izinleri** (ikisi de kapalı gelir, K): bulut uygulamalarını aramaya katmak · denetim özetini dışarıda tutmak | Uygulama ayarlarındaki bağlantı | Birden çok uygulamanın paylaştığı tanım | K |
+| Kural ve kayıt | **Yapılandırma** | Ortak tanımlar, varsayılanlar, politikalar; **Formlar · Ek alanlar · Etiketler** (17); saklama kuralları; **Dış bağlantı izinleri** (ikisi de kapalı gelir, K): bulut uygulamalarını aramaya katmak · denetim özetini dışarıda tutmak | Uygulama ayarlarındaki bağlantı | Birden çok uygulamanın paylaştığı tanım | K |
 | Kural ve kayıt | **Denetim** | Kim, ne zaman, neyi değiştirdi. Görünüm: **Girişler** (M): başarısız giriş, yeni cihaz, kilitlenme; kişisel hesapta yalnız bu şirketin kapsamı | Kişi ve rol kartındaki Geçmiş | Kanıt; salt okunur | K |
 
 ### 3.3 Kullanıcılar ve Yetkiler'in sekmeleri
@@ -255,7 +255,7 @@ Günlük ekran değildir; sözleşme, denetim ve düğüm değişikliğinde aç�
 |---|---|---|---|---|
 | **Genel bakış** | Geçerli haklar, yaklaşan tarihler | Store › Aboneliklerim | Rol seçimine göre açılır | K |
 | **Haklar** | Ürün, yetenek, kapasite, tüketim ve her birinin dayanağı (hak defteri); **hak · tahsis · kullanılan · kalan · son ölçüm** (canlıda var). Ölçülmeyen sıfır yazılmaz. **Döküm al** (M; tarihli) | "Hakkın kaynağını gör" | Değiştirilemez kayıt | K |
-| **Düğümler** | Hangi hak hangi düğümde; belge güncel mi · **Yeni düğüm kaydet** (kayıt kodu) · **Çevrimdışı belge**: kapalı ağ düğümünün istek dosyası işlenir, imzalı belge iner (ikisi canlıda var) · kapalı ağda **Güncelleme paketini indir** (M) | Node Admin (teknik yüz) | Tahsis burada, işletim Node Admin'de | K |
+| **Düğümler** | (Kapalı ağ düğümünün işlemleri de burada, yetkilinin internete bağlı başka cihazından yürür; düğümün kendisinde bu ekran açılmaz.) Hangi hak hangi düğümde; belge güncel mi · **Yeni düğüm kaydet** (kayıt kodu) · **Çevrimdışı belge**: kapalı ağ düğümünün istek dosyası işlenir, imzalı belge iner (ikisi canlıda var) · kapalı ağda **Güncelleme paketini indir** (M) | Node Admin (teknik yüz) | Tahsis burada, işletim Node Admin'de | K |
 | **Sözleşmeler** | Taraflar, dönem, destek seviyesi | — | Destek seviyesi yalnız sözleşmededir | K |
 | **Lisans işleri** (Y4) | İş ortağının açtığı talep ne durumda | Store › Talepler | İşlerim'le karışmaz | K |
 

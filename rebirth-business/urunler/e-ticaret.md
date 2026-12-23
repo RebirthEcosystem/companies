@@ -76,7 +76,7 @@ Uygulanan ülke kuralının kaynağını ve geçerlilik tarihini görürsünüz.
 - **Ödeme alındığında** tek satış siparişi Ticari Çekirdek’te oluşur. E-Ticaret, ödeme sonucu ve müşteri onayını bu kayda bağlar. Sipariş teyidi sitede ve ülke paketine göre en az bir iletişim kanalında, reklamsız olarak verilir.
 - **Ödeme kesinleşene kadar son sandalye mağazada satılmışsa** sipariş korunur. Yetkili kişi şirket politikasına göre yeni tedarikten ayırma veya iptal ve geri ödeme seçeneklerini değerlendirir. Müşteriye otomatik iptal bildirimi gitmez.
 
-İşletme kendi sanal POS’unu veya ödeme kuruluşu hesabını bağlar. [B2B](b2b.md#ekstre) ile aynı ödeme hesabını kullanabilir. Ödemenin durumunu [ortak ödeme kaydı](../platform/ortak-yetenekler.md#odeme) tutar. Fiziksel kasanın kart cihazı ayrı bağlanır. **Rebirth müşteri parasını tutmaz ve ödemeye aracılık etmez.** POS hesabı, kart aileleri, taksit oranları, tahsilat, komisyon ve mutabakat ERP’de ya da harici ERP’de yönetilir.
+İşletme kendi sanal POS’unu veya ödeme kuruluşu hesabını bağlar. [B2B](b2b.md#ekstre) ile aynı ödeme hesabını kullanabilir. Ödemenin durumunu [ortak ödeme kaydı](../platform/ortak-yetenekler.md#odeme) tutar. Fiziksel kasanın kart cihazı ayrı bağlanır. **Rebirth müşteri parasını tutmaz ve ödemeye aracılık etmez.** Hangi ödeme yönteminin ve taksidin sunulacağını mağaza ayarında seçersiniz. Tahsilat, komisyon ve mutabakat ERP’de ya da harici ERP’de yönetilir.
 
 ### Müşteri telefonla sipariş vermek istiyor
 
@@ -160,6 +160,6 @@ Müşteri ödeme kuruluşunun güvenli sayfasına geçer. **Kart bilgisi Rebirth
 
 **Nasıl edinilir?** Ayrı ürün hakkıyla edinilir ve gereken [Ticari Çekirdek](../platform/lisans-sistemi.md#edinim) yetenekleriyle gelir. Tam ERP değildir: fatura, muhasebe ve e-belge için ERP edisyonu ya da harici ERP bağlantısı gerekir.
 
-**E-Ticaret lisansı bittiğinde** site vitrine döner ve yeni sepet açılmaz. Açık siparişlerin sevki, iadesi ve geri ödemesi ERP’de sürer. Müşterinin sipariş ve iade sayfası haklarını kullanabileceği süre boyunca açık kalır. Uygulama kaldırılsa da sözleşme onayları ve sipariş kayıtları zorunlu saklama süresince korunur.
+**E-Ticaret lisansı bittiğinde** site vitrine döner ve yeni sepet açılmaz. Açık siparişlerin sevki ve iadesi Ticari Çekirdek’te, müşteriye geri ödeme [ortak ödeme yeteneğiyle](../platform/ortak-yetenekler.md#odeme), mali kaydı ERP’de ya da harici ERP’de tamamlanır. Müşterinin sipariş ve iade sayfası haklarını kullanabileceği süre boyunca açık kalır. Uygulama kaldırılsa da sözleşme onayları ve sipariş kayıtları zorunlu saklama süresince korunur.
 
 [Ürün haritası](../README.md) · [CMS](cms.md) · [ERP](erp.md) · [Orbit](orbit.md) · [Lojistik](lojistik.md)

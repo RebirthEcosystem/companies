@@ -66,17 +66,17 @@ Görüntüleme takibi varsa alıcı raporu açmadan önce bilgilendirilir. Kimle
 
 ## Ajanlarla aynı masada karar alın
 
-Uzmanlıklarını, bakış açılarını ve kullanacakları yapay zekâ modellerini seçerek bir ekip kurun. Ajanlar ilk değerlendirmelerini birbirlerinin yanıtını görmeden hazırlar. Toplantıda itirazları dinler, yeni bilgi ekler ve seçenekleri yeniden değerlendirmelerini isteyebilirsiniz.
+Uzmanlıklarını, bakış açılarını ve kullanacakları yapay zekâ modellerini seçerek bir ekip kurun. Ajanlar ilk değerlendirmelerini birbirlerinin yanıtını görmeden hazırlar. **Değerlendirme** sırasında birbirlerine itiraz ederler. İtirazları inceler, yeni bilgi ekler ve seçeneklere yeniden bakmalarını istersiniz.
 
 <img src="gorseller/meridian-toplanti.svg" width="720" alt="İtirazcı, gerçekçi ve kurucunun bakışını taşıyan ajan, şirket sahibiyle 500 adetlik ithalat kararını tartışıyor">
 
-**“Ön siparişimiz var.”** Toplantıya eklediğiniz bu bilgi hesabı değiştirir. Gerçekçi ajan, müşterinin taahhüt ettiği miktara göre nakit ihtiyacını yeniden hesaplar. İtirazcı ajan siparişin hangi koşullarda iptal edilebileceğini sorar. Kurucunun bakışını taşıyan ajan, daha önce stok devrine neden öncelik verdiğinizi hatırlatır.
+**“Ön siparişimiz var.”** Değerlendirmeye eklediğiniz bu bilgi hesabı değiştirir. Gerçekçi ajan, müşterinin taahhüt ettiği miktara göre nakit ihtiyacını yeniden hesaplar. İtirazcı ajan siparişin hangi koşullarda iptal edilebileceğini sorar. Kurucunun bakışını taşıyan ajan, daha önce stok devrine neden öncelik verdiğinizi hatırlatır.
 
 Son sözü siz söylersiniz. Meridian, seçtiğiniz yolu, dayanaklarını ve açık kalan itirazları aynı kararda saklar.
 
 ### Şimdi sormak ve düzenli çalıştırmak
 
-“Ödeme sözü veren müşterileri göster” dediğinizde ajan sizin yetkileriniz içinde çalışır ve önerisinin dayandığı yazışmayı gösterir. “Her pazartesi bu incelemeyi tekrarla” dediğinizde Meridian’ın kendi zamanlanmış işi olarak şirketi, çalıştıran kimliği ve onay koşullarını tanımlarsınız; ayrı ürün gerekmez. Akış siz çevrimdışıyken de çalışabilir. Ajanın seçtiği alıcılara dış ileti gönderilmesi insan onayı bekler.
+“Ödeme sözü veren müşterileri göster” dediğinizde ajan sizin yetkileriniz içinde çalışır ve önerisinin dayandığı yazışmayı gösterir. “Her pazartesi bu incelemeyi tekrarla” dediğinizde şirketi, çalıştıran kimliği ve onay koşullarını Meridian’da tanımlarsınız. İşi ortak zamanlayıcı çalıştırır; Rebirth Otomasyon ürününü almanız gerekmez. Akış siz çevrimdışıyken de çalışabilir. Ajanın seçtiği alıcılara dış ileti gönderilmesi insan onayı bekler.
 
 ## Kararı işe, sonucu hafızaya aktarın
 
@@ -84,7 +84,7 @@ Onayladığınız kararı [WORK](work.md) planına aktarın. Plan kararın o gü
 
 <img src="gorseller/meridian-sonuc.svg" width="720" alt="Örnek denemede 50 sandalyeden 44’ü satıldı. İki iadenin hiçbiri menteşe arızasından kaynaklanmadı.">
 
-**90 gün sonra** aynı sayfayı açtığınızda karar günündeki beklentiyi gerçekleşen satış ve iadelerle karşılaştırırsınız. Örnekte 50 sandalyeden 44’ü satıldı. İki müşteri ürünü iade etti. İkisinde de menteşe sorunu görülmedi. Yeni siparişi tartışırken ekip, geçen toplantıyı baştan anlatmadan iki iadenin nedenlerini inceleyerek devam eder.
+**90 gün sonra** aynı sayfayı açtığınızda karar günündeki beklentiyi gerçekleşen satış ve iadelerle karşılaştırırsınız. Örnekte 50 sandalyeden 44’ü satıldı. İki müşteri ürünü iade etti. İkisinde de menteşe sorunu görülmedi. Yeni siparişi tartışırken ekip, geçen değerlendirmeyi baştan anlatmadan iki iadenin nedenlerini inceleyerek devam eder.
 
 ### Bir sonraki sorunuz
 
@@ -92,7 +92,7 @@ Onayladığınız kararı [WORK](work.md) planına aktarın. Plan kararın o gü
 
 ## Aynı dosya, iki soru
 
-“15 Kasım’da hangi proje çizimi kullanılıyordu?” sorusuyla [AI Files’ın Zaman Çizgisi’ni](ai-files.md#zaman-çizgisi) açın. “Pencere ölçüsünü neden değiştirdik?” sorusu için Meridian’da o sürüme bağlı toplantı notlarını ve onaylanan kararı inceleyin. Her okuyucu yalnızca yetkili olduğu içeriği görür.
+“15 Kasım’da hangi proje çizimi kullanılıyordu?” sorusuyla [AI Files’ın Zaman Çizgisi’ni](ai-files.md#zaman-çizgisi) açın. “Pencere ölçüsünü neden değiştirdik?” sorusu için Meridian’da o sürüme bağlı değerlendirmeyi ve onaylanan kararı inceleyin. Her okuyucu yalnızca yetkili olduğu içeriği görür.
 
 ## Görüşmeden proje sayfasına
 

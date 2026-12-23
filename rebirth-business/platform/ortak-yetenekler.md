@@ -32,7 +32,7 @@ Sınav form değildir, soruları ve değerlendirmesi [LMS’tedir](../urunler/lm
 
 ## Müşteriden ödemeyi nasıl alırım?
 
-Bayi portalda, müşteri sitede, servis müşterisi kapıda ödeyebilir. Vadesi gelen faturayı bir **ödeme bağlantısıyla** da gönderirsiniz. Hepsi aynı ödeme kaydını kullanır.
+Bayi portalda, müşteri sitede, servis müşterisi kapıda ödeyebilir. Vadesi gelen faturayı bir **ödeme bağlantısıyla** da gönderirsiniz. Hepsi aynı ödeme kaydını kullanır. Bu kayıt ödemenin yöntemini, tutarını, sağlayıcı referansını ve sonucunu tutar.
 
 | Durum | Anlamı |
 |---|---|
@@ -44,7 +44,7 @@ Bayi portalda, müşteri sitede, servis müşterisi kapıda ödeyebilir. Vadesi 
 
 **Ödeme bağlantısı** tutarı kaynak belgeden alır. Fatura bu arada ödendiyse bağlantı kapanır, aynı borç iki kez ödenmez. **Kart bilgisi Rebirth’e uğramaz**, müşteri onu ödeme kuruluşunun sayfasına yazar.
 
-Ödeme kuruluşu ve sanal POS hesabınızı [Bağlantılarım’da](../urunler/baglantilarim.md) bir kez bağlarsınız, yetki verdiğiniz uygulamalar aynı bağlantıyı kullanır. Mağazadaki kart cihazı ve mali cihaz [POS’un](../urunler/pos.md) kendi bağlantısıyla çalışır, sonucu aynı ödeme kaydına düşer. Alacağı kapatmak ve muhasebeleştirmek ERP’nin ya da harici ERP’nizin işidir.
+Ödeme kuruluşu ve sanal POS hesabınızı [Bağlantılarım’da](../urunler/baglantilarim.md) bir kez bağlarsınız, yetki verdiğiniz uygulamalar aynı bağlantıyı kullanır. Mağazadaki kart cihazı ve mali cihaz [POS’un](../urunler/pos.md) kendi bağlantısıyla çalışır, sonucu aynı ödeme kaydına düşer. Alacağı kapatmak, komisyonu işlemek ve paranın bankaya geçtiğini doğrulamak ERP’nin ya da harici ERP’nizin işidir. **Ödemenin onaylanması ile paranın hesaba geçmesi ayrı durumlardır.**
 
 <a id="varlik"></a>
 
@@ -99,7 +99,9 @@ Müşteri alanı şirketin [satış ve yayın noktalarıyla](satis-ve-yayin-nokt
 
 ## Bu notu müşteri de görecek mi?
 
-Teklife, talebe, göreve, servis iş emrine veya sayfaya aynı biçimde yorum yazarsınız. **İç not** varsayılandır ve yalnız ekibinize açıktır. Müşteriye veya dış katılımcıya açık yanıt ayrı düğmedir, rengi ve alıcısı farklı görünür. Bir iç not sonradan müşteriye açılmaz.
+Teklife, talebe, göreve, servis iş emrine veya sayfaya aynı biçimde yorum yazarsınız. Yorum, bağlı olduğu kayıttan daha geniş bir kitleye açılmaz; kişisel sayfanızdaki yorum yalnız sizin ve paylaştığınız kişilerindir.
+
+Müşteriye açık yüzü olan kayıtlarda **iç not** varsayılandır ve yalnız ekibinize açıktır. Müşteriye veya dış katılımcıya açık yanıt ayrı düğmedir, rengi ve alıcısı farklı görünür. Bir iç not sonradan müşteriye açılmaz.
 
 Bir iş arkadaşınızdan `@` ile bahsettiğinizde haberi [Bildirimler’in](../urunler/bildirim.md) **Bahsedilenler** sekmesine düşer. Bahsetmek o kişiye kaydı görme yetkisi vermez; yetkisi yoksa bunu yazarken görürsünüz. Kaydın altında yorumlar, durum değişiklikleri ve gönderilen iletiler tek zaman çizgisinde sıralanır. Yorum sohbet odası değildir, her zaman bir kayda bağlıdır.
 
@@ -112,6 +114,20 @@ Kayda kendi alanınızı eklersiniz. [Yapılandırma’da](yapilandirma.md) adı
 **Etiketler** kayıtları gruplamak içindir: “Fuar 2026”, “Öncelikli bayi”. Etiket listesi şirketin ortak listesidir, aynı etiket cari kartta, fırsatta ve talepte aynı anlama gelir. AI Mail ve AI Contacts’taki kişisel etiketleriniz size kalır.
 
 Ek alan ve etiket fiyatı, stoku, vergiyi veya muhasebe kaydını değiştirmez. Alanı kaldırdığınızda yeni kayıtlarda görünmez, eski kayıtlardaki değeri korunur.
+
+## Kapalı ağda hangileri çalışır?
+
+| Yetenek | Kapalı ağda |
+|---|---|
+| Formlar | Kurum içinde çalışır; dışarıdan yanıt alınmaz |
+| Ödeme alma | Ödeme bağlantısı ve sanal POS sunulmaz |
+| Araç ve ekipman | Çalışır |
+| Adres ve harita | Adresler çalışır; harita ve yol süresi sunulmaz |
+| Müşteri alanı | Sunulmaz |
+| Yorumlar | Kurum içinde çalışır |
+| Ek alan ve etiket | Çalışır |
+
+Kısıtlı profilde de dışarıdan yanıt, ödeme ve müşteri alanı kapalıdır.
 
 ## Hangi işin sahibi zaten belli?
 

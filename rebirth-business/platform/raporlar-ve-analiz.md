@@ -47,7 +47,7 @@ Her raporun başında **Nasıl hesaplandı?** satırı bulunur. Hangi tarihin es
 
 <img src="gorseller/rapor-olcu.svg" width="800" alt="Aynı kampanyada 180.000 TL ek satış, 60.000 TL brüt kâr ve 55.000 TL gider düşülmüş katkı ayrı gösteriliyor. Altta hesaplama dayanağı var.">
 
-Mesajı alan müşteriler [kontrol grubuna kıyasla](../urunler/pazarlama-sadakat.md#olcum) 20 sandalye fazla aldı. Ek satışı Pazarlama ve Sadakat ölçer, kârı ERP hesaplar. Ek satış, brüt kâr ve kampanya gideri düşülmüş katkı üç ayrı tutardır. Maliyet bilgisi yoksa kâr gösterilmez, eksik tutar sıfır yazılmaz.
+Mesajı alan müşteriler [kontrol grubuna kıyasla](../urunler/pazarlama-sadakat.md#olcum) 20 sandalye fazla aldı. Ek satışı Pazarlama ve Sadakat ölçer, kârı maliyet kaydını tutan ERP ya da harici ERP belirler. Ek satış, brüt kâr ve kampanya gideri düşülmüş katkı üç ayrı tutardır. Maliyet bilgisi yoksa kâr gösterilmez, eksik tutar sıfır yazılmaz.
 
 ## Görmemem gereken bir sayı rapordan çıkarılabilir mi?
 

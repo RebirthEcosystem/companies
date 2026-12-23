@@ -3,7 +3,7 @@
 **[Kısa tanıtım](kisa-tanitim.md) · 23 Aralık 2026**  
 [Kurumsal kimlik](kurumsal-kimlik/README.md) · [Pazarlama](pazarlama/README.md) · [Fikirden brief’e](rehber.md) · [Şirketler](../README.md) · [Katalog çalışma rehberi](readme_for_agents.md) · [Sözlük](sozluk.md) · [Örnek veri](ornek-veri.md) · [Farklı sektörlerde Rebirth](sektorler.md)
 
-Rebirth, bireylerin ve işletmelerin dijital yaşamlarını, iletişimlerini ve ticari faaliyetlerini ortak bir platformda buluşturan, yapay zekâyla birlikte çalışmak üzere tasarlanmış modüler bir yazılım ekosistemidir. Görmek işlem yetkisi vermez; ajan kendi önerisini onaylayamaz; her işlem tek bir şirket adına ve onu yapanın güncel yetkisiyle yürür.
+Rebirth, bireylerin ve işletmelerin dijital yaşamlarını, iletişimlerini ve ticari faaliyetlerini ortak bir platformda buluşturan, yapay zekâyla birlikte çalışmak üzere tasarlanmış modüler bir yazılım ekosistemidir. Görmek işlem yetkisi vermez; ajan kendi önerisini onaylayamaz; her kurumsal işlem tek bir şirket adına ve onu yapanın güncel yetkisiyle yürür. Kişisel işleriniz kişisel alanınızda kalır.
 
 [![Rebirth ekosistemine kuş bakışı. Üstte temel uygulamalar ve iş uygulamaları, ortada ortak deneyim ve Rebirth AI, altta sistem çekirdeği ve Çatı.](platform/ekosistem.svg)](platform/ekosistem.svg)
 
@@ -31,7 +31,7 @@ Bir kişi [AI Mail](urunler/ai-mail.md) ve [AI Contacts](urunler/ai-contacts.md)
 
 ## Bir müşterinin hikâyesi
 
-Bayi “Ödemeyi teslimattan sonra yapacağım” yazdı. [AI Mail](urunler/ai-mail.md) sözü fark edip cari karta aday olarak önerir. [ERP](urunler/erp.md) sözün tek kaydını ve açık faturayı, [ortak dosya hizmeti](platform/dosya-hizmeti.md) teslim belgesini tutar. [Meridian](urunler/meridian.md) görüşme öncesinde kaynakları bir araya getirir. Teslimat gerçekleştiğinde [Bildirim](urunler/bildirim.md) finans sorumlusuna hatırlatma gönderir. Ajan bir yanıt önerirse yetkili kişi alıcıyı, metni ve güncel bakiyeyi inceler. [İletişim](urunler/iletisim.md) onaylanan iletiyi şirketin yetkili hesabından gönderir. Ödeme bu sırada geldiyse [Otomasyon](urunler/otomasyon.md#onaydan-sonra-ödeme-gelirse) hatırlatmayı durdurur.
+Bayi “Ödemeyi teslimattan sonra yapacağım” yazdı. [AI Mail](urunler/ai-mail.md) sözü fark edip cari karta aday olarak önerir. Sözün tek kaydı Ticari Çekirdek’teki cari karttadır, açık faturayı [ERP](urunler/erp.md), [ortak dosya hizmeti](platform/dosya-hizmeti.md) teslim belgesini tutar. [Meridian](urunler/meridian.md) görüşme öncesinde kaynakları bir araya getirir. Teslimat gerçekleştiğinde [Bildirim](urunler/bildirim.md) finans sorumlusuna hatırlatma gönderir. Ajan bir yanıt önerirse yetkili kişi alıcıyı, metni ve güncel bakiyeyi inceler. [İletişim](urunler/iletisim.md) onaylanan iletiyi şirketin yetkili hesabından gönderir. Ödeme bu sırada geldiyse [Otomasyon](urunler/otomasyon.md#onaydan-sonra-ödeme-gelirse) hatırlatmayı durdurur.
 
 ### İki katman birlikte nasıl çalışır?
 
@@ -48,7 +48,7 @@ Bayi “Ödemeyi teslimattan sonra yapacağım” yazdı. [AI Mail](urunler/ai-m
 
 **Kurumsal Rebirth ortamı olmadan** [AI Identity](urunler/ai-identity.md), [AI Mail](urunler/ai-mail.md), [AI Contacts](urunler/ai-contacts.md), [AI Files](urunler/ai-files.md) ve [AI Calendar](urunler/ai-calendar.md) ile başlayabilirsiniz. AI Files’taki kişisel alanınız bulut kotasıyla sınırlıdır, ekip kitaplıkları ve şirket takvimi kurumsal ortamda açılır. Diğer uygulamalar ortak Rebirth ortamında çalışır.
 
-**Her kurumsal kurulumda** sistem çekirdeği kimliği, şirketi ve yetkiyi doğrular. **Rebirth Ticari Çekirdek** cari hesap, ürün, stok, fiyat, stok tahsisi, teklif ve sipariş için ortak kayıtları ve iş kurallarını sağlar. Ticari Çekirdek ayrı satın alınan bir ürün değildir; ERP edisyonları ve iş uygulamaları onun üzerinde çalışır. Edisyonlar ve ürün paketleri kullanabileceğiniz işlemleri belirler. Bir paketi ayrı edinebilir, ilgili uygulamayı kendi ekranından açabilirsiniz.
+**Her kurumsal kurulumda** sistem çekirdeği kimliği, şirketi ve yetkiyi doğrular. **Rebirth Ticari Çekirdek** cari hesap, ürün, stok, fiyat, stok tahsisi, teklif, sipariş ve [varlık kartı](platform/ortak-yetenekler.md#varlik) için ortak kayıtları ve iş kurallarını sağlar. Ticari Çekirdek ayrı satın alınan bir ürün değildir; ERP edisyonları ve iş uygulamaları onun üzerinde çalışır. Edisyonlar ve ürün paketleri kullanabileceğiniz işlemleri belirler. Bir paketi ayrı edinebilir, ilgili uygulamayı kendi ekranından açabilirsiniz.
 
 - [Destek Masası](urunler/destek-masasi.md), [CMS](urunler/cms.md), [Servis Yönetimi](urunler/servis-yonetimi.md) ve [C2C Pazaryeri](urunler/c2c.md) ihtiyaç duydukları çekirdek yetenekleriyle tekil paket olarak edinilebilir. Destek Masası, Servis Yönetimi ve C2C Pazaryeri yalnız kendi işinin faturasını, ERP’nin faturalama yeteneğiyle keser. CMS satış yapmaz, fatura kesmez. Ayrıca ERP edisyonu satın almak gerekmez.
 - [Orbit](urunler/orbit.md), [Meridian](urunler/meridian.md), [WORK](urunler/work.md), [CRM](urunler/crm.md), [HR](urunler/hr.md) ve [LMS](urunler/lms.md) kendi işlerine odaklanır ve yetkileri ölçüsünde ortak kayıtları kullanır.

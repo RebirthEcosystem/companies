@@ -124,7 +124,7 @@ Mimar [kendi Rebirth Hesabı](hesap.md) ile kuruluşu adına girer. [Yönetim Me
 
 <img src="gorseller/work-efor.svg" width="800" alt="Hazırlık iki, kurulum üç, test bir saat sürdü. Altı saatlik onaylı efor ERP’ye hizmet teslimi olarak önerilebilir. HR puantajı ayrı tutulur.">
 
-Göreve süre girmek isteğe bağlıdır. Faturalanabilir işlerde WORK, onaylanmış eforu ERP satış siparişindeki hizmet satırına **teslim edilen hizmet** olarak önerir. Faturayı ERP düzenler. Bütçe, gelir ve maliyet ERP’deki [finansal proje boyutunda](erp.md#proje) izlenir; birden fazla WORK projesi aynı finansal projeye bağlanabilir, finansal karşılığı olmayan WORK projesi de açılabilir.
+Göreve süre girmek isteğe bağlıdır. Faturalanabilir işlerde WORK, onaylanmış eforu satış siparişindeki hizmet satırına **teslim edilen hizmet** olarak önerir. Faturayı ERP ya da harici ERP düzenler. Bütçe, gelir ve maliyet ERP’deki [finansal proje boyutunda](erp.md#proje) izlenir; birden fazla WORK projesi aynı finansal projeye bağlanabilir, finansal karşılığı olmayan WORK projesi de açılabilir.
 
 Görev eforu mesai belgesi sayılmaz. [Puantaj, mesai, fazla çalışma onayı ve özlük kayıtları](hr.md#puantaj) HR’da kalır. Görev eforu puantaja aktarılmaz. WORK biyometrik giriş istemez, ekran veya klavye hareketi izlemez, kişilere verimlilik puanı vermez.
 

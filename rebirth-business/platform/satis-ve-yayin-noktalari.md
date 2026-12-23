@@ -42,7 +42,7 @@ SMS veya e-posta [iletişim kanalıdır](../urunler/iletisim.md). Mağazaya gele
 |---|---|---|---|
 | CMS sitesi | Yayın ve formlar | Yalnız yayın; form ve başvuru alınmaz | Dosyayla taşınan statik yayın |
 | E-Ticaret vitrini | Canlı satış | Yalnız vitrin; sipariş, ödeme ve teklif başvurusu yok | Dosyayla taşınan statik vitrin |
-| B2B portalı | Sipariş ve ekstre | Kapalı | Yerel ağda |
+| B2B portalı | Sipariş ve ekstre | Kapalı | Bayiye kapalı; kurum içi sipariş ekranı yerel ağda |
 | LMS akademisi | Dış katılımcılara açık | Dış katılımcılara kapalı | Dış katılımcılara kapalı |
 | C2C Pazaryeri | Açık | Kapalı | Kapalı |
 | WORK dış katılımcı görünümü | Açık | Kapalı | Kapalı |

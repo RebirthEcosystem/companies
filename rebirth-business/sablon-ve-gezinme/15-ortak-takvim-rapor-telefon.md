@@ -38,7 +38,7 @@ WORK sonradan kurulunca toplantı **kopyalanmaz**; gündem ve not aynı etkinli�
 | **Geçici** | Henüz kabul edilmemiş davet |
 | **Yalnız bilgi** (kimseyi meşgul etmez) | Görevin son tarihi, fatura vadesi, kampanya ve yayın tarihi, bakım penceresi |
 
-Zemin çalışma saatidir: vardiya varsa HR'dan, yoksa şirketin çalışma saatlerinden (07 §3.2). Yol ve hazırlık payını randevunun sahibi ürün ekler. Kapsam insan, araç, oda ve ekipmandır (varlık kartı, 17 §3); makine kapasitesi MRP'dedir.
+Zemin çalışma saatidir: vardiya varsa HR'dan, yoksa şirketin çalışma saatlerinden (07 §3.2). Yol ve hazırlık payını randevunun sahibi ürün ekler. Kapsam insan, araç, oda ve ekipmandır (varlık kartı, [17 §3](17-ortak-yetenekler.md#y3)); makine kapasitesi MRP'dedir.
 
 ### 1.3 Gezinme
 
@@ -68,7 +68,7 @@ Servis › Takvim · HR › İzin takvimi ve Vardiyalar · LMS › Oturumlar · 
 
 ### 1.5 Sınırlar
 
-- Şirket kişisel etkinliğin yalnız "Meşgul" olduğunu görür. Bir şirketin toplantısı, kişinin öteki şirketinde görünmez.
+- Şirket, kişinin izin verdiği takvimde kişisel etkinliğin yalnız "Meşgul" olduğunu görür; kapalı ağdaki kurum kişisel takvime ulaşmaz. Bir şirketin toplantısı, kişinin öteki şirketinde görünmez.
 - **Dış takvim** (Bağlantılarım; kişisel ve kurumsal hesap ayrı): düğüm yazar, dışarıya varsayılan olarak saat ve "Meşgul" gider. Müşteri adı, tutar ve izin gitmez. Daveti Rebirth gönderir, çift davet oluşmaz.
 - Dışarıdaki değişiklik **hiçbir kaydı kendiliğinden değiştirmez**: fark gösterilir, sahibine sorulur. Dış kopyayı silmek ret sayılmaz.
 - Eşitlemede tekrarın tek örneği, saat dilimi ve yaz saati, iptal ve çift kayıt korunur. Bağlantı kesilince son eşitleme saati yazar. Kısıtlı ve kapalı ağda dış takvim yoktur (K).

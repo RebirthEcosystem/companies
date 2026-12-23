@@ -70,7 +70,7 @@ Boş saatler çalışma saatlerinizden hesaplanır. Vardiyanız varsa [HR’dan]
 
 ## Şirketim kişisel takvimimi görür mü?
 
-Hayır. Şirket kişisel etkinliğinizin yalnız **Meşgul** olduğunu görür. Adını, yerini ve katılımcılarını görmez. İki şirkette çalışıyorsanız birindeki toplantı ötekinde görünmez.
+Hayır. Şirket kişisel etkinliğinizin yalnız **Meşgul** olduğunu görür. Adını, yerini ve katılımcılarını görmez. Bunu yalnız takviminizi o şirketle kullanmaya izin verdiyseniz görür; kapalı ağdaki bir kurum kişisel takviminize hiç ulaşmaz. İki şirkette çalışıyorsanız birindeki toplantı ötekinde görünmez.
 
 Yeni etkinlik açarken kişisel mi, hangi şirketin mi olduğunu seçersiniz. Belirsizse kişisel açılır. Ekibin haftasını yalnız yetkili yönetici ve planlamacı açar; izin türü ve nedeni onlara da yazmaz.
 

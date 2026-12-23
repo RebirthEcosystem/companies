@@ -33,7 +33,7 @@ Mobilya A.Ş. önce müşterilerinden gelen talepleri yönetmek istiyor. Destek 
 | AI Files, AI Calendar | Ayrıca satılmaz. Kişisel alan Rebirth Hesabı ile, şirket alanı kurumsal kurulumla birlikte gelir | — | — |
 | Raporlar ve Analiz | Ayrıca satılmaz. Her kurulumda bulunur, kullandığınız uygulamaların raporlarını gösterir | — | — |
 
-Hakkın kaynağı Lisans Merkezi’dir. [Yönetim Merkezi](../urunler/yonetim.md) düğümdeki tahsisi ve kişiye atamayı, [Store](../urunler/store.md) edinme ve talepleri gösterir.
+Hakkın kaynağı Lisans Merkezi’dir. Hakkın düğümler arasındaki dağılımı da oradadır. [Yönetim Merkezi](../urunler/yonetim.md) düğüme düşen payı ve kişiye atamayı, [Store](../urunler/store.md) edinme ve talepleri gösterir.
 
 ## Destek hizmetini ayrıca seçin
 
@@ -130,7 +130,7 @@ KontrolSoft personeli, Rebirth iş ortağı (bayi) çalışanları ve müşteri 
 
 - **Rebirth iş ortağı (bayi)** yetkilendirildiği müşteri için talep açar. Tanımlı sınırlar içindeki talepleri kural onaylar. Sınırın dışındakileri KontrolSoft değerlendirir. Hak, talep onaylandığında doğar.
 - **KontrolSoft lisans sorumlusu** değişikliğin mevcut kullanıma ve düğümlere etkisini yayımdan önce inceler. Büyük elle artışlar ve elle azaltmalar için başka bir yetkili [bağımsız onay](karar-ve-onay.md#teyit) verir. Hazırlayanın kendi işlemini teyit etmesi bu onayı karşılamaz. Dayanak değişirse önizleme ve gerekli onay yenilenir.
-- **Müşteri yetkilisi** kendi kurumunun sözleşmesini, haklarını ve düğüm tahsislerini rolü kapsamında izler. Ek hak için Store’a veya iş ortağına başvurur.
+- **Müşteri yetkilisi** kendi kurumunun sözleşmesini, haklarını ve düğüm tahsislerini rolü kapsamında izler. Ayrı tahsis yetkisi olan kişi mevcut hakkı düğümler arasında taşır; toplam hakkı artıramaz, lisans belgesi imzalayamaz. Ek hak için Store’a veya iş ortağına başvurur.
 - **Yapay zekâ ajanı** hak değişikliği taslağı hazırlayabilir. Onay veremez, hak hareketi oluşturamaz ve hak yayımlayamaz.
 
 [Kurum kartına dönün](merkez-paneli.md) · [Düğümde hakların nasıl uygulandığını inceleyin](lisans-denetimi.md)

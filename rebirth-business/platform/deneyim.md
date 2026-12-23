@@ -18,7 +18,7 @@
 | Satış ekibine yeni biri katılırsa? | Boş hak yoksa satın alma yetkilisi [Store](../urunler/store.md) üzerinden ek kullanıcı hakkı alır. |
 | Yeni çalışan hangi işlemleri yapabilir? | Yetkili yönetici [Yönetim Merkezi](../urunler/yonetim.md) üzerinden kullanıcı hakkını atar, rol ve şube kapsamını belirler. |
 
-Doğrudan ERP’deki teklifi açabilirsiniz. Home’a uğramak gerekmez. Hangi yoldan gelirseniz gelin teklif kendi şirketinde kalır ve her işlem için yetkiniz kontrol edilir.
+Teklifi doğrudan da açabilirsiniz. Home’a uğramak gerekmez. Hangi yoldan gelirseniz gelin teklif kendi şirketinde kalır ve her işlem için yetkiniz kontrol edilir.
 
 <img src="gorseller/deneyim-teklif.svg" width="800" alt="Teklif T-826 için Home’dan başlayan inceleme, Tezgâh’ta karşılaştırma ve İşlerim’den verilen kararla ERP’ye döner.">
 

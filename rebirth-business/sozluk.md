@@ -53,16 +53,16 @@
 | Ek alan | Şirketin kayda eklediği kendi bilgi alanı. | [Ortak yetenekler](platform/ortak-yetenekler.md#ek-alan) | Etiket |
 | Raporlar ve Analiz | Bütün uygulamaların raporlarını gösteren ortak ekran ve hizmet; ayrıca satılmaz. | [Raporlar ve Analiz](platform/raporlar-ve-analiz.md) | Çıktı Merkezi |
 | Ek satış, brüt kâr, kampanya katkısı | Kampanyada üç ayrı ölçü: kontrol grubuna göre fazladan satış, onun kârı ve gider düşülmüş hâli. | [Raporlar ve Analiz](platform/raporlar-ve-analiz.md#olcu) | — |
-| Rebirth Ticari Çekirdek | Her kurumsal kurulumda bulunan ortak ticari temel: kişi ve cari bağı, ürün, stok, fiyat, ticari kurallar, teklif ve sipariş kaydı, stok tahsisi ve rezervasyon. Ayrı satın alınan bir ürün değildir. | [ERP](urunler/erp.md), [Lisans Sistemi](platform/lisans-sistemi.md) | ERP edisyonu |
+| Rebirth Ticari Çekirdek | Her kurumsal kurulumda bulunan ortak ticari temel: kişi ve cari bağı, ürün, stok, fiyat, ticari kurallar, teklif, sipariş ve varlık kaydı, stok tahsisi ve rezervasyon. Ayrı satın alınan bir ürün değildir. | [ERP](urunler/erp.md), [Lisans Sistemi](platform/lisans-sistemi.md) | ERP edisyonu |
 | ERP edisyonu | Ticari Çekirdek üzerinde fatura, muhasebe, finans ve e-belge gibi yetenekleri açan sürümlenmiş bileşim. | [Lisans Sistemi](platform/lisans-sistemi.md) | Ticari Çekirdek |
 | Tekil paket | Destek Masası, CMS, Servis Yönetimi veya C2C Pazaryeri'ni gereken çekirdek yetenekleriyle getiren paket. Destek Masası, Servis Yönetimi ve C2C Pazaryeri yalnız kendi işinin faturasını keser; CMS fatura kesmez. | [Lisans Sistemi](platform/lisans-sistemi.md) | ERP edisyonu |
 | Satış ve yayın noktası | Mağaza, site, portal, pazaryeri mağazası gibi satış yapılan veya ürün yayımlanan her yer. "Satış kanalı" yerine bu ad kullanılır. | [Satış ve Yayın Noktaları](platform/satis-ve-yayin-noktalari.md) | Kanal |
 | Kanal | Yalnız iletişim yolu: e-posta, SMS, mesajlaşma hattı. | [Bildirim](urunler/bildirim.md), [İletişim](urunler/iletisim.md) | Satış ve yayın noktası |
 | Satış kotası | Bir noktaya ayrılan ve rezervasyonun anında düştüğü miktar. Sahibi Ticari Çekirdek; Orbit yönetim arayüzlerinden biridir. | [Satış ve Yayın Noktaları](platform/satis-ve-yayin-noktalari.md) | Kullanılabilir stok |
 | Koşul künyesi | Sipariş satırına bağlanan o günkü liste, iskonto, kampanya, geçerlilik, kur ve kur tarihi. | [B2B](urunler/b2b.md) | Fiyat listesi |
-| Ödeme sözü | Karşı tarafın ödeme beyanı. Kurumsal kaydı cari karttadır; tahsilat değildir. | [ERP](urunler/erp.md) | Dekont, tahsilat |
+| Ödeme sözü | Karşı tarafın ödeme beyanı. Kurumsal kaydı Ticari Çekirdek’teki cari karttadır; tahsilat değildir. | [Cari kart](urunler/erp.md) | Dekont, tahsilat |
 | Dekont | Ödeme yapıldığına dair beyan belgesi; banka hareketi doğrulanana kadar tahsilat sayılmaz. | [B2B](urunler/b2b.md), [ERP](urunler/erp.md) | Tahsilat |
-| Tahsilat | Doğrulanmış banka hareketiyle açık kalemi kapatan kayıt. Tek gerçek budur. | [ERP](urunler/erp.md) | Ödeme sözü |
+| Tahsilat | ERP’de ya da harici ERP’de alacağı kapatan mali kayıt. Nakitte kasa hareketine, karta ve havalede doğrulanmış ödemeye dayanır. Ödeme onayı ile paranın bankaya geçtiğinin mutabakatı ayrı durumlardır. | [ERP](urunler/erp.md) | Ödeme sözü |
 | Söz Defteri | AI Mail'de size verilen ve sizin verdiğiniz sözlerin kişisel takibi. | [AI Mail](urunler/ai-mail.md) | CRM taahhüdü |
 | Taahhüt (CRM) | Temsilcinin dönem için verdiği satış öngörüsü. | [CRM](urunler/crm.md#tahmin) | Söz Defteri |
 | Hizmet seviyesi | Destek talebinde yanıt ve çözüm süresi hedefi. | [Destek Masası](urunler/destek-masasi.md) | Taahhüt |
@@ -83,7 +83,7 @@
 | Nakit kasası | ERP Finans'ta para hareketlerini tutan hesap. | [ERP](urunler/erp.md) | Kasa (terminal) |
 | Kart cihazı tahsilatı | Bankanın mağazadaki kart cihazından geçen ödeme. | [POS](urunler/pos.md#gun-sonu) | Sanal POS bağlantısı |
 | Sanal POS bağlantısı | İnternetten kartla ödeme için Entegrasyon Merkezi'ndeki ödeme sağlayıcısı bağlantısı. | [Entegrasyon](urunler/entegrasyon.md) | Rebirth POS |
-| Sonuç belirsiz | Dış işlemin sonucunun bilinmediği iç durum; otomatik tekrarlanmaz. Müşteriye görünen adı **Ödeme sonucu doğrulanıyor**. | [Olay ve İşleme Altyapısı](platform/olay-ve-isleme-altyapisi.md) | Kural eşleşmedi |
+| Sonuç belirsiz | Dış işlemin sonucunun bilinmediği iç durum; otomatik tekrarlanmaz. e-Belge, kargo ve ödeme gibi her dış işlemde görülebilir. Ödemede müşteri bunu **Ödeme sonucu doğrulanıyor** diye görür. | [Olay ve İşleme Altyapısı](platform/olay-ve-isleme-altyapisi.md) | Kural eşleşmedi |
 
 ## Lisans ve bağlantı
 

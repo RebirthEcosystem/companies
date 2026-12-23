@@ -17,13 +17,13 @@ Rebirth'in bütün ürünlerinin gezinmesini tek bir çalışan prototipte gör�
 1. Mustafa'nın onaylanmış kararları
 2. [01 Ortak kurallar](01-ortak-gezinme-kurallari.md) ve **açıkça tanımlanmış istisnaları** (P7 özel yüzler, P11 bağımsız tasarımlar, belgede "istisna" diye yazılanlar)
 3. [16 Görünme koşulları](16-gorunme-kosullari.md): hangi satır, hangi profilde ve koşulda
-4. Ürün belgeleri 03–12 ve [15 Ortak takvim, raporlar, telefon](15-ortak-takvim-rapor-telefon.md)
+4. Ürün belgeleri 03–12, [15 Ortak takvim, raporlar, telefon](15-ortak-takvim-rapor-telefon.md) ve [17 Ortak yetenekler](17-ortak-yetenekler.md)
 5. [Tasarım sistemi 1.2](https://github.com/RebirthEcosystem/rebirth-design-lab/tree/dbb7025/design-system/1.2): renk, yazı, bileşen, yoğunluk, simge. **Görünüşün tek kaynağıdır**
 6. Önceki prototip ve tarihsel kaynaklar (Tezgâh prototipi, menü v5)
 
 **Sürüm sabittir.** Design Lab `dbb7025`. Bu klasörün commit'ini Mustafa başlarken verir; iş boyunca o commit okunur, `main` değil. Teslim notunun başında iki commit de yazar.
 
-**Okuma sırası:** önce 01, 06 ve [00 §3 ile §5](00-ekran-ve-sablon-haritasi.md) (bütün ekranların adresi, geçişi ve ortak kartlar), 15 ve 16, sonra yalnız çizilen ürünün bölümü ve tasarım sistemindeki satırı.
+**Okuma sırası:** önce 01, 06 ve [00 §3 ile §5](00-ekran-ve-sablon-haritasi.md) (bütün ekranların adresi, geçişi ve ortak kartlar), 15, 16 ve 17, sonra yalnız çizilen ürünün bölümü ve tasarım sistemindeki satırı.
 
 ### 2.1 Tasarım sistemi 1.2'den bilinen farklar
 
@@ -177,7 +177,7 @@ Prototipin **denetim aracıdır**, Rebirth arayüzünün parçası değildir: ek
 - **Telefon:** 390 px genişlikte 13 §6'daki alt çubuk. Tablet 820 px.
 - **Dil:** Metinler tek dosyada, Türkçe. İngilizce için yer hazır; yerleşim başlangıç ve bitiş kenarıyla yazılır (T4). "Cari" İngilizcede geçici olarak "Customer account" ya da "Supplier account" yazılır ve işaretlenir.
 - **Tema:** Ürünün 1.2'deki teması; koyu ve açık ikisi de çalışır.
-- **Tarih:** Prototipin bugünü **22 Aralık 2026**'dır.
+- **Tarih:** Prototipin bugünü **23 Aralık 2026**'dır.
 - **Düğme sonucu söyler:** "Onayla" değil "%8 iskontoyu onayla".
 
 ## 8. Yapılmayacaklar
@@ -207,6 +207,7 @@ Hepsi "evet" olmalıdır:
 5. R1'in dört kullanıcısı o aşamanın bir işini ekranda bitirebiliyor.
 6. Kritik durumlar (§7) görünüyor.
 7. Menü adları belgeyle **harfi harfine** aynı; fark varsa teslim notunda nedeni var.
+8. Ortak yetenekler (17) her üründe aynı ekranı ve aynı kaydı açıyor; ikinci bir form, ödeme ya da varlık ekranı yok.
 
 **Her aşamayla iki şey verilir.**
 

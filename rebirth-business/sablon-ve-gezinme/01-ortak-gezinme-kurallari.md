@@ -251,7 +251,7 @@ Kaydetmeden önce şunlar gösterilir: etkilenen kayıtlar, mevcut ve yeni değe
 
 **İ4 · Ajanın ve otomatik kuralın sınırı (1.6).** Ajan kendi yetkisini oluşturamaz, zorunlu insan onayını veremez ve onay sınırını aşamaz. Önceden yetkilendirilmiş kural, **yürütme anında** yetki ve koşullar doğrulanarak kendiliğinden çalışabilir (ERP akşam faturalaması; alıcısı, içeriği ve zamanı kesin kuralla belli hatırlatma, K `otomasyon.md`). Ajan dış iletiyi yazıyorsa ya da alıcıyı yorumlayarak seçiyorsa insan onayı gerekir. **(1.7)** Kişinin ya da kaydın bir ajana iş vermesi ajanın yetkisini genişletmez.
 
-**K8a · Bir yetenek bir kez yazılır (Mustafa, 23 Aralık).** Ürün kendi işine uygun ekranı sunar; yeteneğin ve kaydın ikinci kopyasını kurmaz. Destek Masası, Servis ve C2C faturayı ERP'nin faturalama yeteneğiyle keser. İşi dış dünyayla olan özellik kapalı ağda sunulmaz, dolambaçlı yol üretilmez. Ortak yeteneklerin yeri ve eylemleri 17'dedir.
+**K8a · Bir yetenek bir kez yazılır (Mustafa, 23 Aralık).** Ürün kendi işine uygun ekranı sunar; yeteneğin ve kaydın ikinci kopyasını kurmaz. Destek Masası, Servis ve C2C faturayı ERP'nin faturalama yeteneğiyle keser. İşi dış dünyayla olan özellik kapalı ağda sunulmaz, dolambaçlı yol üretilmez: menüsü **çizilmez**. Bağlantı geçici kesildiyse menü kalır, işlem kapanır ve nedeni yazar. Ortak yeteneklerin yeri ve eylemleri 17'dedir.
 
 **K8 · ERP, ortak ticari kaydın yönetim yüzlerinden biridir; o kayda ulaşmanın zorunlu kapısı değildir (1.2).** Ürünler kendi haklarıyla edinilebilir; kurumda ya da kullanıcıda ERP olmayabilir. Belgelerde "ERP'de aç" yazan her yol şu sırayla çalışır:
 
@@ -264,6 +264,7 @@ Kaydetmeden önce şunlar gösterilir: etkilenen kayıtlar, mevcut ve yeni değe
 | ERP var, bu kaydın ekranı kullanıcıya açık değil | Ortak kayıt yetkisi varsa ortak ekran, yalnız yetkili olduğu alanlarla |
 | Yetenek yok | Hak talebi ya da edinim yolu (07 §0.1) |
 | Kayıt yetkisi yok | **Kayıt, adı ve sayısı gösterilmez** (Y) |
+| Kayıt mali (fatura, tahsilat, muhasebe) | Bu tablo uygulanmaz: K8 yalnız Ticari Çekirdek kayıtları içindir. Mali kayıt ERP'den, tekil paketin faturalama bölümünden ya da harici ERP'den açılır; yoksa Ticari Çekirdek ikinci mali kayıt üretmez |
 | Esas kaynak harici ERP | Kayıt okunur; değişikliğin hangi sistemde yapılacağı yazar |
 
 **Ortak kayıtlar grubu.** Kullanıcı, işi için gereken listeye yalnız bir kaydın içinden değil, listeden de ulaşabilmelidir. Sol gezinmede Ayarlar'ın hemen üstünde durur. Bir liste ancak üç koşulda bu grupta görünür **(1.3)**:

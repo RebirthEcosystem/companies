@@ -9,9 +9,9 @@ Rebirth, bireylerin ve işletmelerin dijital yaşamlarını, iletişimlerini ve 
 
 Rebirth’ü KontrolSoft Yazılım A.Ş. geliştiriyor. Rebirth’le tanışmak için şirket sahibi olmanız gerekmez. Adını unuttuğunuz birini birlikte yaptığınız işten bulmak için AI Contacts’la başlayabilir, yazışmalarda verilen sözleri AI Mail’le takip edebilirsiniz. Şirket kurduğunuzda CMS’le web sitenizi açabilir, satışlarınızı ERP’de yönetebilir, bayi ağınız büyüdüğünde B2B’yi ekleyebilirsiniz. Bir işletme doğrudan ERP’yle ya da Destek Masası’yla da başlayabilir. Hangi uygulamayla başlarsa başlasın aynı kurulum büyür; müşteri ve ürün kayıtları yeniden açılmaz, yeni yetenekler açılır. ERP ekosistemin kendisi değil, Rebirth Ticari Çekirdek üzerinde çalışan uygulamalardan biridir.
 
-**Uygulamaları bir araya getiren şey ortak çalışma biçimidir.** Bir bayi “Teslimattan sonra ödeyeceğim” diye yazdığında AI Mail bu sözü fark eder ve cari karta aday olarak önerir. Sözün tek kaydı cari kartta, açık fatura ERP’de, imzalı teslim belgesi ortak dosya hizmetinde durur. Meridian’da görüşmeye hazırlanırken üçünü birlikte inceleyebilir, her bilginin kaynağını açabilirsiniz. Bu sırada ödeme geldiyse sistem güncel bakiyeyi kontrol eder ve gereksiz hatırlatmayı durdurur.
+**Uygulamaları bir araya getiren şey ortak çalışma biçimidir.** Bir bayi “Teslimattan sonra ödeyeceğim” diye yazdığında AI Mail bu sözü fark eder ve cari karta aday olarak önerir. Sözün tek kaydı Ticari Çekirdek’teki cari kartta, açık fatura ERP’de, imzalı teslim belgesi ortak dosya hizmetinde durur. Meridian’da görüşmeye hazırlanırken üçünü birlikte inceleyebilir, her bilginin kaynağını açabilirsiniz. Bu sırada ödeme geldiyse sistem güncel bakiyeyi kontrol eder ve gereksiz hatırlatmayı durdurur.
 
-Rebirth’ün üç temel kuralı her uygulamada aynıdır: görmek işlem yetkisi vermez; ajan kendi önerisini onaylayamaz; her işlem tek bir şirket adına ve onu yapanın güncel yetkisiyle yürür.
+Rebirth’ün üç temel kuralı her uygulamada aynıdır: görmek işlem yetkisi vermez; ajan kendi önerisini onaylayamaz; her kurumsal işlem tek bir şirket adına ve onu yapanın güncel yetkisiyle yürür. Kişisel işleriniz kişisel alanınızda kalır.
 
 ## Yapay zekâ vizyonu
 
@@ -35,10 +35,10 @@ Kâhyanın önerisini yetkili bir ajan uygulayabilir; bu sınırları gevşetmez
 
 ## Bağımsızlık ve ortak altyapı
 
-Bir Rebirth uygulamasını tek başına satın alıp kendi ekranında kullanabilirsiniz. Müşteri, ürün ve fatura gibi kayıtları ise bütün uygulamalar ortak altyapıdan kullanır. **Bir yetenek bir kez geliştirilir, her uygulama onu kullanır.**
+Ayrı satılan bir Rebirth uygulamasını tek başına alıp kendi ekranında kullanabilirsiniz. AI Files ve AI Calendar gibi ayrıca satılmayan uygulamalar ekosistemle birlikte gelir. Müşteri, ürün ve fatura gibi kayıtları ise bütün uygulamalar ortak altyapıdan kullanır. **Bir yetenek bir kez geliştirilir, her uygulama onu kullanır.**
 
 - **Bireysel uygulamalar:** AI Identity, AI Mail, AI Contacts, AI Files ve AI Calendar kurumsal bir Rebirth kurulumu gerektirmeden, yalnız Rebirth Hesabı ile kullanılır. AI Files’ın kişisel alanı bulut kotasıyla sınırlıdır; ekip kitaplıkları ve şirket takvimi kurumsal ortamda açılır.
-- **Kurumsal uygulamalar:** Diğer bütün uygulamalar ortak Rebirth altyapısı üzerinde çalışır. Her kurumsal kurulumda **Rebirth Ticari Çekirdek** bulunur: cari hesap, ürün, stok, fiyat, stok tahsisi, teklif ve sipariş kaydı. Ticari Çekirdek ayrı satın alınan bir ürün değildir; ERP edisyonları onun üzerine fatura, muhasebe, finans ve e-belge yeteneklerini ekler.
+- **Kurumsal uygulamalar:** Diğer bütün uygulamalar ortak Rebirth altyapısı üzerinde çalışır. Her kurumsal kurulumda **Rebirth Ticari Çekirdek** bulunur: cari hesap, ürün, stok, fiyat, stok tahsisi, teklif, sipariş ve varlık kaydı. Ticari Çekirdek ayrı satın alınan bir ürün değildir; ERP edisyonları onun üzerine fatura, muhasebe, finans ve e-belge yeteneklerini ekler.
 - **Her yeteneğin tek bir sahibi vardır.** Kişi ve kuruluş kimlikleri Kişi ve Kuruluş Hizmeti’nde; cari hesaplar, ürünler, stoklar, fiyatlar ve siparişler Ticari Çekirdek’te yönetilir. Destek Masası’nda talep açmak cari hesap oluşturmaz; kişi, ticari ilişki doğduğunda cariye bağlanır. Kurumsal ödeme sözünün tek kaydı cari karttadır; diğer uygulamalar yalnız aday önerir.
 - **Harici sistemler ortak modele bağlanır.** Başka bir ERP kullanan işletmede bağlantı entegrasyon altyapısı üzerinden Ticari Çekirdek’e kurulur; diğer Rebirth uygulamaları harici sistemin veri yapısını bilmez. Varsayılan olarak sipariş ve satış noktası kaydı Rebirth’te, fatura, e-belge ve stok düşümü harici ERP’de tutulur; entegrasyonda esas alınan kaynak sistem belge türü bazında seçilebilir.
 
