@@ -132,7 +132,7 @@ Ayrım davranışta da vardır:
 **Sağ tık:** Aç · Üstlen · Devret · Öncelik › · Numarayı kopyala.
 **Telefon:** `Bana atanan | Gelen kutusu | Ara`. `+` yoktur: talebi müşteri başlatır; telefonla gelen için "Talep aç" Gelen kutusu'nun başındadır.
 **AI Asistan:** özet, benzer talep, taslak. Gönderim temsilcidedir (K); yapay zekâ müşteriye kendi başına yanıt vermez (bilinçli sınır).
-**Sonraya bırakılanlar:** temsilci müsaitliği (ortak takvim oturunca) · etiket ve süre · toplu olay, talep türü, makro · makalenin dil sürümleri.
+**Sonraya bırakılanlar:** temsilci müsaitliği (ortak takvim oturunca) · toplu olay, talep türü, makro · makalenin dil sürümleri.
 
 ---
 

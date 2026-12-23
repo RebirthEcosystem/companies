@@ -97,6 +97,7 @@ Bulut hesabıyla girişte kimliği Rebirth Login doğrular. Kurumsal kayıtlarda
 | Ortak dosya hizmeti | Her kurulumda bulunur, ayrı bir ürün değildir. Dosyayı kullanıldığı kayda bağlar, sürümü sabitler, saklama süresini, yasal bekletmeyi ve imhayı uygular, dışarıdan gelen dosyayı taramadan açmaz. İmza, doğrulama ve zaman damgası buradadır. |
 | Ortak takvim | Toplantı, randevu, eğitim, görüşme ve seferlerin zamanını ve kişilerin müsaitliğini uygulamalara sunar. İznin türü ve nedeni paylaşılmaz. |
 | Raporlar ve Analiz | Bütün uygulamaların raporlarını tek ekranda toplar. Bir ölçünün tek tanımı vardır, aynı sayı her yerde aynı çıkar. ERP edisyonu gerektirmez. |
+| Ortak yetenekler | Formlar, ödeme alma, araç ve ekipman kaydı, adres ve harita, müşteri alanı, yorumlar, ek alan ve etiketler. Bir kez kurulur, her uygulama kendi ekranında kullanır; ayrıca satılmaz. |
 | Çıktı Merkezi | Belge, rapor, etiket ve fiş tasarımını, önizlemeyi ve baskıyı bir araya getirir. |
 | Bildirim ve İletişim | Bildirim kime, ne zaman ve hangi kanaldan ulaşılacağını belirler. İletişim seçilen kanaldaki sağlayıcıyla gönderimi yapar ve teslim sonucunu izler; kayıtlı elektronik posta da bir kanaldır. |
 | Otomasyon hizmeti | Kaynak uygulamanın belirlediği kuralları çalıştırır. Onay, vekâlet, inceleme ve devir görevlerini takip eder. Standart talep yönlendirmesi ve hazır tahsilat taraması bu ortak hizmetle gelir. |

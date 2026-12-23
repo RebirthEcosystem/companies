@@ -26,7 +26,7 @@ Hasan, 6 Mayıs’ta Mobilya A.Ş.’nin Antalya üretim hattında işe başlad�
 
 ### İlk günden yönetici değişikliğine
 
-İşe giriş kesinleştiğinde erişim işi Yönetim Merkezi’ne, zorunlu eğitim [LMS’e](lms.md), bildirim ve belge işleri İK’ya gider. HR bilgisayarı kime, ne zaman verdiğinizi ve geri aldığınızı tutanakla izler. ERP kullanıyorsanız kayıt [demirbaş kartına](erp.md) bağlanır, kullanmıyorsanız zimmet kaydı HR’da tutulur. Bütün zimmetleri tek listede görürsünüz.
+İşe giriş kesinleştiğinde erişim işi Yönetim Merkezi’ne, zorunlu eğitim [LMS’e](lms.md), bildirim ve belge işleri İK’ya gider. HR bilgisayarı kime, ne zaman verdiğinizi ve geri aldığınızı tutanakla izler. Zimmet ortak [varlık kartına](../platform/ortak-yetenekler.md#varlik) işlenir; ERP kullanıyorsanız muhasebe kaydı da aynı karta bağlıdır. Bütün zimmetleri tek listede görürsünüz.
 
 Terfi, nakil, sözleşme veya çalışma düzeni değişikliğini kaydetmeden önce bordroya, izin hakkına, onay rotasına ve önerilen erişimlere etkisini görürsünüz. Yeni yönetici 1 Ocak’ta göreve başlayacaksa bekleyen talepleri ona devredebilir veya mevcut atamada bırakabilirsiniz. Aynı talep iki kişide birden açık kalmaz.
 
@@ -86,7 +86,7 @@ HR ortak Rebirth altyapısında çalışır. ERP’nin ticari modülleri gerekme
 
 HR gerekli belgeleri, eksikleri, kesinleşme tarihlerini ve saklama kurallarını izler. Dosyalar [ortak dosya hizmetinde](../platform/dosya-hizmeti.md), şablonlar [Çıktı Merkezi’nde](cikti.md) tutulur. **Yetkiniz olmayan bölmenin adı, varlığı ve belge sayısı görünmez.**
 
-Yönetim Merkezi’nde İK uzmanı, bordro hazırlayıcı, yönetici ve hassas veri yetkilisi için izinleri ayrı tanımlarsınız. Ekip, ERP, kullanıcı veya kitaplık yöneticiliği tek başına maaş ve sağlık kayıtlarını açmaz. Ücret ve sağlık için ayrıca yetki gerekir. Dönem değerlendirmesini insan yazar. İK dönemi başlatır ve kimin değerlendirmesinin eksik olduğunu görür. Puan veya sıralama üretilmez. Hedefler ve görüşme notları ücret bilgileri kadar sınırlı erişime sahiptir.
+Yönetim Merkezi’nde İK uzmanı, bordro hazırlayıcı, yönetici ve hassas veri yetkilisi için izinleri ayrı tanımlarsınız. Ekip, ERP, kullanıcı veya kitaplık yöneticiliği tek başına maaş ve sağlık kayıtlarını açmaz. Ücret ve sağlık için ayrıca yetki gerekir. Dönem değerlendirmesini insan yazar. İK dönemi başlatır ve kimin değerlendirmesinin eksik olduğunu görür. Puan veya sıralama üretilmez. İsimsiz [çalışan anketinde](../platform/ortak-yetenekler.md#form) kimin ne yazdığı gösterilmez. Hedefler ve görüşme notları ücret bilgileri kadar sınırlı erişime sahiptir.
 
 Ücret, sağlık ve hukuki bilgiler varsayılan olarak arama önizlemelerine, bildirimlere ve yapay zekâ özetlerine girmez. Erişim kaldırılınca önizlemeler ve özetler de kapanır. Hassas kaynak ayrılamıyorsa karma sonucun tamamı gizlenir. Okumalar [denetim kaydına](../platform/denetim.md) girer. Denetçi olayı görebilir, belge içeriği için ayrıca izin gerekir. Yetkili yönetici erişimin gerekçesini Erişim Gezgini’nde inceleyebilir.
 
@@ -131,7 +131,7 @@ Deniz’in çıkış tarihini kesinleştirdiğinizde Yönetim Merkezi’nde eri�
 | Sorumlu | Ne tamamlanır? |
 |---|---|
 | Yönetim Merkezi | Erişimlerin kapatılması, açık işlerin ve yöneticiliklerin devri |
-| ERP | Zimmet iadesinin varlık kaydı, açık avans ve personel cari bakiyesi. ERP yoksa HR zimmeti kapatır, avansın dışarıda kapandığını yetkili kişi işaretler. |
+| ERP | Zimmet iadesinin varlık kaydı, açık avans ve personel cari bakiyesi. ERP yoksa zimmet iadesi varlık kartında tamamlanır, avansın dışarıda kapandığını yetkili kişi işaretler. |
 | Ortak dosya hizmeti | Kurumsal dosyaların devri |
 | Otomasyon | Çalışanın sorumlu olduğu akışların devri |
 | HR | Çıkış bildirimi, kullanılmayan izin verisi ve çalışma belgesi |

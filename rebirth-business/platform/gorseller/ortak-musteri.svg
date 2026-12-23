@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="430" viewBox="0 0 880 430" role="img" font-family="DejaVu Sans, sans-serif"><title>Siparişim nerede, servis ne zaman geliyor?</title>
+<rect x="0" y="0" width="880" height="430" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">MÜŞTERİ ALANI    /    MOBİLYA A.Ş.</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Tek giriş</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Siparişim nerede, servis ne zaman geliyor?</text>
+<rect x="26" y="112" width="218" height="252" fill="#252830" rx="12" stroke="none"/>
+<text x="46" y="146" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">Hesabım</text>
+<rect x="46" y="167" width="12" height="12" fill="#7fe3c3" rx="3" stroke="none"/>
+<text x="70" y="178" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Siparişlerim</text>
+<rect x="46" y="205" width="12" height="12" fill="#90c5ff" rx="3" stroke="none"/>
+<text x="70" y="216" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Taleplerim</text>
+<rect x="46" y="243" width="12" height="12" fill="#ffd183" rx="3" stroke="none"/>
+<text x="70" y="254" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Servislerim</text>
+<rect x="46" y="281" width="12" height="12" fill="#cfb1ff" rx="3" stroke="none"/>
+<text x="70" y="292" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Eğitimlerim</text>
+<rect x="46" y="319" width="12" height="12" fill="#b8bfcc" rx="3" stroke="none"/>
+<text x="70" y="330" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Bilgilerim</text>
+<rect x="264" y="112" width="290" height="122" fill="#252830" rx="12" stroke="none"/>
+<rect x="264" y="112" width="5" height="122" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="288" y="144" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">Siparişim</text>
+<text x="288" y="174" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="start">4 yeşil sandalye</text>
+<text x="288" y="206" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Teslim edildi</text>
+<text x="534" y="144" font-size="13" font-weight="400" fill="#b8bfcc" text-anchor="end">E-Ticaret</text>
+<rect x="564" y="112" width="290" height="122" fill="#252830" rx="12" stroke="none"/>
+<rect x="564" y="112" width="5" height="122" fill="#90c5ff" rx="2" stroke="none"/>
+<text x="588" y="144" font-size="15" font-weight="700" fill="#90c5ff" text-anchor="start">Talebim</text>
+<text x="588" y="174" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="start">Menteşe arızası</text>
+<text x="588" y="206" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Yanıtlandı</text>
+<text x="834" y="144" font-size="13" font-weight="400" fill="#b8bfcc" text-anchor="end">Destek Masası</text>
+<rect x="264" y="242" width="290" height="122" fill="#252830" rx="12" stroke="none"/>
+<rect x="264" y="242" width="5" height="122" fill="#ffd183" rx="2" stroke="none"/>
+<text x="288" y="274" font-size="15" font-weight="700" fill="#ffd183" text-anchor="start">Servisim</text>
+<text x="288" y="304" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="start">Salı 09.00</text>
+<text x="288" y="336" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Teknisyen atandı</text>
+<text x="534" y="274" font-size="13" font-weight="400" fill="#b8bfcc" text-anchor="end">Servis Yönetimi</text>
+<rect x="564" y="242" width="290" height="122" fill="#252830" rx="12" stroke="none"/>
+<rect x="564" y="242" width="5" height="122" fill="#cfb1ff" rx="2" stroke="none"/>
+<text x="588" y="274" font-size="15" font-weight="700" fill="#cfb1ff" text-anchor="start">Eğitimim</text>
+<text x="588" y="304" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="start">Bakım videosu</text>
+<text x="588" y="336" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Devam ediyor</text>
+<text x="834" y="274" font-size="13" font-weight="400" fill="#b8bfcc" text-anchor="end">LMS</text>
+<text x="29" y="404" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Her bölümü ilgili uygulama doldurur. Kullanmadığınız uygulamanın bölümü görünmez.</text>
+</svg>

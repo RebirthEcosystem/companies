@@ -2,7 +2,7 @@
 
 **Bir ayarın nereden geldiğini, kimleri etkilediğini ve neden değiştirilemediğini görün.**
 
-20 Aralık 2026 · [Ortak hizmetler](hizmetler.md) · [Rebirth Business](../README.md)
+23 Aralık 2026 · [Ortak hizmetler](hizmetler.md) · [Rebirth Business](../README.md)
 
 Elif destek talepleri için SMS’i seçmiş. Şirketi SMS kullanımını kapattığında tercihi silinmiyor. Elif, geçerli kanalın neden uygulama içi bildirim olduğunu ve hangi politikanın öncelik aldığını kendi ekranında görüyor.
 
@@ -29,6 +29,10 @@ Sistem, müşteri alanı (tenant), şirket, işletme, şube ve kullanıcı düze
 Geniş kapsamlı değişiklikleri yayımlamadan önce etki önizlemesinde uygulamaları, şubeleri ve istisnaları incelersiniz. Birden fazla ayarı paket halinde prova edebilirsiniz. Kritik değişiklikler ikinci onaydan geçer. [Geçmişte](denetim.md) eski değeri, gerekçeyi ve onayı görürsünüz.
 
 <img src="gorseller/ayar-prova.svg" width="760" alt="Şirketin ödeme süresi 30 günden 45 güne çıkıyor. Sekiz şubenin altısı yeni değeri devralıyor, iki şubede özel koşul korunuyor.">
+
+## Kayda kendi alanınızı ekleyin
+
+Cari kartta “bayi sınıfı” veya üründe “kumaş kartelası” gibi bir **ek alan** tanımlarsınız. Şirketin ortak **etiket listesi**, [formları](ortak-yetenekler.md#form) ve saklama kuralları da buradadır. Ek alan listede, içe aktarmada, raporda ve çıktıda kullanılır; fiyatı, stoku veya muhasebeyi etkilemez. [Ek alan ve etiket](ortak-yetenekler.md#ek-alan)
 
 ## Belge numarası ve görünüm
 

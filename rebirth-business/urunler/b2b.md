@@ -93,7 +93,7 @@ Dekont bir **ödeme beyanıdır**. “Kanıt bekliyor” aşamasında fatura aç
 
 Kartla öderken taksit ve komisyonun toplamı nasıl etkilediğini görürsünüz. Kart bilgilerinizi sağlayıcının güvenli adımında girersiniz. Rebirth bu bilgileri saklamaz. Hangi bayinin kartla ödeyebileceğini, hangisinin dekont göndereceğini satıcı belirler. [Entegrasyon Merkezi](entegrasyon.md) üzerinden kesin sonuç alınamazsa ekranda **Ödeme sonucu doğrulanıyor** yazar. Yeniden çekim yapılmadan durum sorgulanır. Sonuç hâlâ belirsizse inceleme görevi açılır.
 
-Aynı şirket [E-Ticaret mağazasıyla](e-ticaret.md#odeme) B2B portalında [aynı sanal POS bağlantısını](entegrasyon.md#sanal-pos) kullanabilir. Her tahsilat kendi siparişine ve ödeme referansına bağlıdır.
+Aynı şirket [E-Ticaret mağazasıyla](e-ticaret.md#odeme) B2B portalında [aynı sanal POS bağlantısını](entegrasyon.md#sanal-pos) kullanabilir. Her tahsilat kendi siparişine ve ödeme referansına bağlıdır. Ödemenin durumu bütün uygulamalarda [aynı kayıttan](../platform/ortak-yetenekler.md#odeme) okunur.
 
 <a id="erisim"></a>
 ## İki tedarikçimiz aynı gruptan. Bakiyelerimiz karışır mı?
@@ -106,7 +106,7 @@ Grup içindeki İnşaat A.Ş. de aynı yoldan alım yapabilir. Yetkilisi Mobilya
 
 ### Yeni bir firma bayimiz olmak istiyor
 
-Aday firma portalın giriş sayfasından **Bayilik başvurusu** bırakır. Satış ekibi başvuruyu açtığında mevcut carilerden hangisiyle eşleşebileceğini görür. Kabul edince mevcut cariye bağlar ya da yeni cari açar, bayi grubunu seçer ve davet gönderir. Aynı firma için ikinci cari açılmaz.
+Aday firma portalın giriş sayfasından **Bayilik başvurusu** bırakır. Başvuruda soracaklarınızı [ortak formla](../platform/ortak-yetenekler.md#form) belirlersiniz. Satış ekibi başvuruyu açtığında mevcut carilerden hangisiyle eşleşebileceğini görür. Kabul edince mevcut cariye bağlar ya da yeni cari açar, bayi grubunu seçer ve davet gönderir. Aynı firma için ikinci cari açılmaz.
 
 ### Aylin işten ayrılırsa sepeti ne olur?
 

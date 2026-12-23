@@ -1,6 +1,6 @@
 # Şablon ve gezinme çalışması
 
-21 Aralık 2026 · **Geçici çalışma klasörü. Katalog sayfası değildir.** Çalışma bitince kalıcı yerine taşınır ya da kaldırılır.
+23 Aralık 2026 · **Geçici çalışma klasörü. Katalog sayfası değildir.** Çalışma bitince kalıcı yerine taşınır ya da kaldırılır.
 
 Ekranı olan her Rebirth ürününün gezinmesini yazılı hâle getiriyoruz: üst, alt, sol ve sağ paneller, açılır ve sağ tık menüleri, kayıt eylemleri, kısayollar, telefon ve AI Asistan. **Ölçüt:** Bir geliştirme ajanı, hangi menünün nerede olacağını tahmin etmek zorunda kalmasın.
 
@@ -22,7 +22,7 @@ Ekranı olan her Rebirth ürününün gezinmesini yazılı hâle getiriyoruz: ü
 | 6 | [11 · AI uygulamaları](11-ai-uygulamalari.md): AI Mail · AI Contacts · AI Files · AI Identity. **Yalnız ekleme istekleri** (P11); AI Files için tasarım notları | Taslak 5; değerlendirme işlendi, mutabık |
 | 7 | [12 · Platform ekranları](12-platform-ekranlari.md): Otomasyon · Entegrasyon Merkezi · Veri Entegrasyon Stüdyosu · Çıktı Merkezi · İletişim Merkezi · Satış ve Yayın Noktaları · Sistem Sağlığı · Node Admin · Merkez Paneli · Login · Rebirth Status | Taslak 3 |
 | 8 | [13 · Çapraz denetim](13-capraz-denetim.md) · [14 · Claude Fable prototip brief'i](14-prototip-briefi.md) | Taslak 3. **Fable'ın başlaması Mustafa'nın onayını bekliyor** |
-| 9 | [15 · Ortak takvim, raporlar, kişi listesi ve telefon](15-ortak-takvim-rapor-telefon.md) · [16 · Görünme koşulları](16-gorunme-kosullari.md) | Taslak 1; kararlar onaylı, metin değerlendirilmedi |
+| 9 | [15 · Ortak takvim, raporlar, kişi listesi ve telefon](15-ortak-takvim-rapor-telefon.md) · [16 · Görünme koşulları](16-gorunme-kosullari.md) · [17 · Ortak yetenekler](17-ortak-yetenekler.md) | Taslak 1; kararlar onaylı, metin değerlendirilmedi |
 
 Sıra Mustafa tarafından onaylandı (21 Aralık).
 

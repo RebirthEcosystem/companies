@@ -44,7 +44,7 @@ Mobilya A.Ş. 500 sandalye ithal etmeyi değerlendiriyor. Önceki modelde mente�
 
 **WORK planına aktar** dediğinizde adımlara sorumlu, tarih ve tamamlanma koşulu verirsiniz. Deneme siparişini yetkili kişi [Ticari Çekirdek’te](erp.md) açar. WORK ilgili siparişin durumunu izler. Meridian kararı revize edilirse planın hangi sürüme dayandığını ve hangi adımları yeniden değerlendirmeniz gerektiğini görürsünüz.
 
-Projede görevleri ve kilometre taşlarını liste, pano, zaman çizelgesi veya takvimde izleyebilirsiniz. Menteşe testi aynı şirketin hem kalite hem ithalat projesinde yer alabilir. Ece sonucu bir kez kaydeder, iki proje de aynı görevi gösterir. Sorumlusu olmadığınız ama sonucunu merak ettiğiniz görevi **Takip et** ile izlersiniz.
+Projede görevleri ve kilometre taşlarını liste, pano, zaman çizelgesi veya takvimde izleyebilirsiniz. Menteşe testi aynı şirketin hem kalite hem ithalat projesinde yer alabilir. Ece sonucu bir kez kaydeder, iki proje de aynı görevi gösterir. Sorumlusu olmadığınız ama sonucunu merak ettiğiniz görevi **Takip et** ile izlersiniz. Başka ekipler sizden iş isterken [iş isteme formunu](../platform/ortak-yetenekler.md#form) doldurur; istek, siz kabul edince görev olur.
 
 <a id="teslim"></a>
 

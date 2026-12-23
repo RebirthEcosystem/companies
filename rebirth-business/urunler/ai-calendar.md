@@ -62,7 +62,7 @@ Toplantının saati, katılımcıları, yeri, tekrarı ve daveti AI Calendar’d
 | **Geçici** | Yanıtlanmamış davet |
 | **Yalnız bilgi** | Fatura vadesi, görev tarihi, kampanya başlangıcı, bakım saati |
 
-Boş saatler çalışma saatlerinizden hesaplanır. Vardiyanız varsa [HR’dan](hr.md#puantaj), yoksa [Yönetim Merkezi’ndeki](yonetim.md#organizasyon) şirket çalışma saatlerinden gelir. Yol ve hazırlık payını randevuyu veren uygulama ekler. Takvim kişiler ve araçlar içindir; makine kapasitesi [MRP’dedir](mrp.md#plan).
+Boş saatler çalışma saatlerinizden hesaplanır. Vardiyanız varsa [HR’dan](hr.md#puantaj), yoksa [Yönetim Merkezi’ndeki](yonetim.md#organizasyon) şirket çalışma saatlerinden gelir. Yol ve hazırlık payını randevuyu veren uygulama ekler. Toplantı odasını, aracı veya ekipmanı da [varlık kartındaki](../platform/ortak-yetenekler.md#varlik) boş saatine göre ayırırsınız; makine kapasitesi [MRP’dedir](mrp.md#plan).
 
 **Bir randevuyu sürüklemek öneridir.** Servis ziyaretini takvimde perşembeden cumaya taşıdığınızda Servis Yönetimi teknisyeni, parçayı ve müşteriyi yeniden değerlendirir. Öneriyi kabul eder ya da neden taşınamadığını yazar.
 

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="430" viewBox="0 0 880 430" role="img" font-family="DejaVu Sans, sans-serif"><title>Üç ayrı form, tek yetenek</title>
+<rect x="0" y="0" width="880" height="430" fill="#191b21" rx="19" stroke="none"/>
+<rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">ORTAK YETENEKLER    /    FORMLAR</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Mobilya A.Ş.</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Üç ayrı form, tek yetenek</text>
+<rect x="26" y="112" width="270" height="68" fill="#252830" rx="10" stroke="none"/>
+<rect x="26" y="112" width="5" height="68" fill="#7fe3c3" rx="2" stroke="none"/>
+<text x="48" y="141" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">Teklif iste</text>
+<text x="48" y="165" font-size="14" font-weight="400" fill="#b8bfcc" text-anchor="start">Sitede</text>
+<path d="M296 146H344" fill="none" stroke="#3b404b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M536 146H584" fill="none" stroke="#7fe3c3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<rect x="584" y="112" width="270" height="68" fill="#252830" rx="10" stroke="none"/>
+<text x="606" y="141" font-size="17" font-weight="700" fill="#7fe3c3" text-anchor="start">CRM</text>
+<text x="606" y="165" font-size="14" font-weight="400" fill="#b8bfcc" text-anchor="start">Fırsat taslağı</text>
+<rect x="26" y="196" width="270" height="68" fill="#252830" rx="10" stroke="none"/>
+<rect x="26" y="196" width="5" height="68" fill="#90c5ff" rx="2" stroke="none"/>
+<text x="48" y="225" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">Saha kontrol listesi</text>
+<text x="48" y="249" font-size="14" font-weight="400" fill="#b8bfcc" text-anchor="start">Telefonda, internetsiz de</text>
+<path d="M296 230H344" fill="none" stroke="#3b404b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M536 230H584" fill="none" stroke="#90c5ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<rect x="584" y="196" width="270" height="68" fill="#252830" rx="10" stroke="none"/>
+<text x="606" y="225" font-size="17" font-weight="700" fill="#90c5ff" text-anchor="start">Servis Yönetimi</text>
+<text x="606" y="249" font-size="14" font-weight="400" fill="#b8bfcc" text-anchor="start">SE-36</text>
+<rect x="26" y="280" width="270" height="68" fill="#252830" rx="10" stroke="none"/>
+<rect x="26" y="280" width="5" height="68" fill="#ffd183" rx="2" stroke="none"/>
+<text x="48" y="309" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">Memnuniyet sorusu</text>
+<text x="48" y="333" font-size="14" font-weight="400" fill="#b8bfcc" text-anchor="start">Talep kapanınca</text>
+<path d="M296 314H344" fill="none" stroke="#3b404b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M536 314H584" fill="none" stroke="#ffd183" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<rect x="584" y="280" width="270" height="68" fill="#252830" rx="10" stroke="none"/>
+<text x="606" y="309" font-size="17" font-weight="700" fill="#ffd183" text-anchor="start">Destek Masası</text>
+<text x="606" y="333" font-size="14" font-weight="400" fill="#b8bfcc" text-anchor="start">#2184</text>
+<rect x="344" y="112" width="192" height="236" fill="#213932" rx="12" stroke="none"/>
+<text x="440" y="146" font-size="17" font-weight="700" fill="#7fe3c3" text-anchor="middle">Form yeteneği</text>
+<text x="440" y="184" font-size="15" font-weight="400" fill="#fafbfd" text-anchor="middle">Sorular ve koşullar</text>
+<text x="440" y="216" font-size="15" font-weight="400" fill="#fafbfd" text-anchor="middle">Dosya eki</text>
+<text x="440" y="248" font-size="15" font-weight="400" fill="#fafbfd" text-anchor="middle">Dil</text>
+<text x="440" y="280" font-size="15" font-weight="400" fill="#fafbfd" text-anchor="middle">Aydınlatma metni</text>
+<text x="440" y="312" font-size="15" font-weight="400" fill="#fafbfd" text-anchor="middle">Yanıtın sürümü</text>
+<text x="29" y="396" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Form bilgiyi toplar. Fırsatı, işi ve talebi ilgili uygulama yönetir.</text>
+</svg>

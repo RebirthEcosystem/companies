@@ -46,6 +46,7 @@ SMS veya e-posta [iletişim kanalıdır](../urunler/iletisim.md). Mağazaya gele
 | LMS akademisi | Dış katılımcılara açık | Dış katılımcılara kapalı | Dış katılımcılara kapalı |
 | C2C Pazaryeri | Açık | Kapalı | Kapalı |
 | WORK dış katılımcı görünümü | Açık | Kapalı | Kapalı |
+| [Müşteri alanı](ortak-yetenekler.md#musteri-alani) | Açık | Kapalı | Kapalı |
 | Pazaryeri mağazası | Entegrasyonla | Kapalı | Kapalı |
 | POS satış noktası | Açık | Açık | Açık |
 

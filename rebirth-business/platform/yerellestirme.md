@@ -2,7 +2,7 @@
 
 **Ekranınızı Türkçe kullanın, teklifinizi İngilizce gönderin, şirketin belge tarihini koruyun.**
 
-21 Aralık 2026 · [Ortak hizmetler](hizmetler.md) · [Rebirth Business](../README.md)
+23 Aralık 2026 · [Ortak hizmetler](hizmetler.md) · [Rebirth Business](../README.md)
 
 Dubai’de çalışan Deniz, Türkiye’deki şirketi için bir teklif hazırlar. Türkçe menüleri kullanır, rakamları alıştığı biçimde okur ve İngilizce teklif gönderir. Arayüz dilini değiştirmek teklifin para birimini değiştirmez.
 
@@ -26,7 +26,7 @@ Bir editör Türkçe arayüzle [Rebirth CMS’te İngilizce bir sayfa](../urunle
 
 Aynı müşteri alanındaki iki şirket farklı ülke paketleri seçebilir. Paket, ülkeye özgü tanımları, belge biçimlerini, doğrulama kurallarını ve e-belge standartlarını geçerlilik tarihleriyle birlikte sunar. İlgili iş uygulaması o tarihteki kuralları kullanarak hesabı yapar. [Çıktı Merkezi](../urunler/cikti.md) uygun şablonu ve izin verilen belge dilini uygular.
 
-**Türkiye ülke paketi** şu elektronik belge ve defter türlerini kapsar: e-Fatura, e-Arşiv, e-İrsaliye ve e-Defter. Mali müşavire aktarım bu belge ve defterlerin dışa aktarımıyla yapılır. Mevzuat yorumu, şartnameler, eşikler, süreler ve kurum bağlantıları ülke paketinin kendi bilgi kaynaklarındadır; katalogda yazılmaz.
+**Türkiye ülke paketi** şu elektronik belge ve defter türlerini kapsar: e-Fatura, e-Arşiv, e-İrsaliye ve e-Defter. Ticari ileti izinlerinde İleti Yönetim Sistemi (İYS) kurallarını uygular. Mali müşavire aktarım bu belge ve defterlerin dışa aktarımıyla yapılır. Mevzuat yorumu, şartnameler, eşikler, süreler ve kurum bağlantıları ülke paketinin kendi bilgi kaynaklarındadır; katalogda yazılmaz.
 
 <a id="ulkeler"></a>
 

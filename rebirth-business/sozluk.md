@@ -45,6 +45,12 @@
 
 | Kavram | Tek cümlede | Nerede | Karıştırılan komşusu |
 |---|---|---|---|
+| Form | Site, saha, şirket içi veya iş sonrası sorulan alanların tek tanımı; yanıtı ilgili uygulama işler. | [Ortak yetenekler](platform/ortak-yetenekler.md#form) | Sınav, çıktı şablonu |
+| Ödeme bağlantısı | Müşteriye gönderilen, tutarı kaynak belgeden gelen ödeme isteği. | [Ortak yetenekler](platform/ortak-yetenekler.md#odeme) | Ödeme hesabı bağlantısı |
+| Varlık kartı | Araç, ekipman, bilgisayar veya odanın tek kaydı; zimmet, uygunluk ve bakım tarihi bu karttadır. | [Ortak yetenekler](platform/ortak-yetenekler.md#varlik) | Kurulu cihaz |
+| Müşteri alanı | Şirketin müşterisinin kendi sipariş, talep, servis ve eğitimini tek girişle gördüğü yer. | [Ortak yetenekler](platform/ortak-yetenekler.md#musteri-alani) | B2B portalı |
+| İç not | Yalnız ekibin gördüğü yorum; sonradan müşteriye açılmaz. | [Ortak yetenekler](platform/ortak-yetenekler.md#yorum) | Yanıt |
+| Ek alan | Şirketin kayda eklediği kendi bilgi alanı. | [Ortak yetenekler](platform/ortak-yetenekler.md#ek-alan) | Etiket |
 | Raporlar ve Analiz | Bütün uygulamaların raporlarını gösteren ortak ekran ve hizmet; ayrıca satılmaz. | [Raporlar ve Analiz](platform/raporlar-ve-analiz.md) | Çıktı Merkezi |
 | Ek satış, brüt kâr, kampanya katkısı | Kampanyada üç ayrı ölçü: kontrol grubuna göre fazladan satış, onun kârı ve gider düşülmüş hâli. | [Raporlar ve Analiz](platform/raporlar-ve-analiz.md#olcu) | — |
 | Rebirth Ticari Çekirdek | Her kurumsal kurulumda bulunan ortak ticari temel: kişi ve cari bağı, ürün, stok, fiyat, ticari kurallar, teklif ve sipariş kaydı, stok tahsisi ve rezervasyon. Ayrı satın alınan bir ürün değildir. | [ERP](urunler/erp.md), [Lisans Sistemi](platform/lisans-sistemi.md) | ERP edisyonu |

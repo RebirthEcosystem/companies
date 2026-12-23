@@ -34,7 +34,7 @@ Bir dersi birden çok dilde hazırlayabilirsiniz. Türkçe metin değiştiğinde
 
 “Antalya şubesinin satış ekibi” veya “Ekin Bayi’nin satış personeli” gibi bir kural seçersiniz. LMS çalışanları [Yönetim Merkezi’ndeki](yonetim.md) organizasyondan, dış katılımcıları [Kişi ve Kuruluş Hizmeti’ndeki](../platform/kisi-ve-kurulus.md) tarihli görevlerinden bulur. Ayrı bir kişi veya grup listesi tutmanız gerekmez.
 
-Atama önizlemesinde 120 kişi vardı. Siz onaylamadan önce üç kişi ekipten ayrıldı. LMS kitleyi yeniden hesaplar ve değişen listeyi önünüze getirir. Eski onayla atama yapmaz. Zorunlu ve süreli eğitimler [İşlerim’de](../platform/islerim.md) sistem görevi olarak görünür. İsteğe bağlı dersler öğrenme alanında kalır. Çalışan listede olmayan bir eğitimi isteyebilir; istek koordinatöre gider, kendiliğinden atama açmaz.
+Atama önizlemesinde 120 kişi vardı. Siz onaylamadan önce üç kişi ekipten ayrıldı. LMS kitleyi yeniden hesaplar ve değişen listeyi önünüze getirir. Eski onayla atama yapmaz. Zorunlu ve süreli eğitimler [İşlerim’de](../platform/islerim.md) sistem görevi olarak görünür. İsteğe bağlı dersler öğrenme alanında kalır. Çalışan listede olmayan bir eğitimi isteyebilir; istek koordinatöre gider, kendiliğinden atama açmaz. Eğitim bitince kısa bir [değerlendirme anketi](../platform/ortak-yetenekler.md#form) sorabilirsiniz.
 
 <a id="saha"></a>
 

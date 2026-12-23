@@ -68,7 +68,7 @@ Ret kaydı siparişi veya stoku değiştirmez. Yetkili kişi siparişte yeniden 
 
 ### Şoförün telefonunda bugünkü duraklar
 
-Kendi aracınızla dağıtım yapıyorsanız aracı, şoförü ve bayileri aynı seferde toplarsınız. Sefer saatleri [ortak takvimde](../platform/hizmetler.md#takvim) şoförün gününü ayırır. Şoför önerilen sırayı değiştirebilir. Merkez Bayi’de imzayı alıp kurulumu işaretler. Kuzey Bayi’de kısmi teslimi fotoğrafla kaydeder. Batı Bayi’ye geçerken hangi durakta ne kaldığını telefonunda görür.
+Kendi aracınızla dağıtım yapıyorsanız [aracı](../platform/ortak-yetenekler.md#varlik), şoförü ve bayileri aynı seferde toplarsınız. Durakların adresi ve aradaki mesafe [ortak adres kaydından](../platform/ortak-yetenekler.md#adres) gelir. Sefer saatleri [ortak takvimde](../platform/hizmetler.md#takvim) şoförün gününü ayırır. Şoför önerilen sırayı değiştirebilir. Merkez Bayi’de imzayı alıp kurulumu işaretler. Kuzey Bayi’de kısmi teslimi fotoğrafla kaydeder. Batı Bayi’ye geçerken hangi durakta ne kaldığını telefonunda görür.
 
 <img src="gorseller/lojistik-sefer.svg" width="800" alt="Şematik güzergâh ve şoförün telefonunda üç durak. İlkinde kurulum tamamlandı, ikincisinde kısmi teslim var, üçüncüsü sırada.">
 

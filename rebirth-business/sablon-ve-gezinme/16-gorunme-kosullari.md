@@ -25,6 +25,10 @@
 | İşlerim › Vekâlet, Üzerime al | Sade | Vekâlet · birden çok kişiye düşen iş |
 | Hesap › Müşteri değiştir | Sade | İki kurumsal müşteride üyelik |
 | AI Calendar › Ekip | Standart | Yönetici ya da planlamacı yetkisi |
+| Ortak kayıtlar › Varlıklar | Standart | HR, Lojistik, Servis, takvimde kaynak ayırma ya da ERP demirbaş kullanımı |
+| Yapılandırma › Formlar · Ek alanlar · Etiketler | Standart | Tanımlama yetkisi |
+| Ödeme bağlantısı gönder | Sade | Ödeme hesabı bağlı ve Bağlı profil |
+| Müşteri alanı ayarları | Standart | Müşteriye açılan en az bir uygulama ve Bağlı profil |
 
 ## ERP
 

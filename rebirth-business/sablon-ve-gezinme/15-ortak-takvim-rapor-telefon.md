@@ -38,7 +38,7 @@ WORK sonradan kurulunca toplantı **kopyalanmaz**; gündem ve not aynı etkinli�
 | **Geçici** | Henüz kabul edilmemiş davet |
 | **Yalnız bilgi** (kimseyi meşgul etmez) | Görevin son tarihi, fatura vadesi, kampanya ve yayın tarihi, bakım penceresi |
 
-Zemin çalışma saatidir: vardiya varsa HR'dan, yoksa şirketin çalışma saatlerinden (07 §3.2). Yol ve hazırlık payını randevunun sahibi ürün ekler. İlk kapsam insan ve araçtır; makine kapasitesi MRP'dedir.
+Zemin çalışma saatidir: vardiya varsa HR'dan, yoksa şirketin çalışma saatlerinden (07 §3.2). Yol ve hazırlık payını randevunun sahibi ürün ekler. Kapsam insan, araç, oda ve ekipmandır (varlık kartı, 17 §3); makine kapasitesi MRP'dedir.
 
 ### 1.3 Gezinme
 
@@ -74,7 +74,7 @@ Servis › Takvim · HR › İzin takvimi ve Vardiyalar · LMS › Oturumlar · 
 - Eşitlemede tekrarın tek örneği, saat dilimi ve yaz saati, iptal ve çift kayıt korunur. Bağlantı kesilince son eşitleme saati yazar. Kısıtlı ve kapalı ağda dış takvim yoktur (K).
 
 **Prototipin ilk turu:** gün ve hafta · katmanlar · çakışma uyarısı · basit etkinlik · Servis'te süzülü açılış. Dış eşitleme ve ürün kaydını sürükleyerek taşıma onayı yalnız Yol 21 kadar çizilir.
-**Sonraya bırakılanlar:** oda ve ekipman rezervasyonu · görüntülü görüşme altyapısı · internetten randevu.
+**Sonraya bırakılanlar:** görüntülü görüşme altyapısı · internetten randevu.
 
 ---
 

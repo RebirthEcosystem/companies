@@ -92,6 +92,10 @@ Müdüre giden onay bildirimi ile müşteriye gönderilen teklif iki ayrı ileti
 
 Bütün gününüzü [Rebirth AI Calendar](../urunler/ai-calendar.md) içinde görürsünüz. AI Files’ın ortak dosya hizmetinin uygulaması olması gibi, AI Calendar da bu hizmetin uygulamasıdır.
 
+## Form, ödeme ve araç kaydı kimin?
+
+Her uygulamada karşınıza çıkan işler bir kez kurulur: formlar, ödeme alma, araç ve ekipman, adres ve harita, müşteri alanı, yorumlar, ek alan ve etiket. Ayrı uygulama değildirler ve ayrıca satılmazlar. **[Ortak yetenekler](ortak-yetenekler.md)** sayfası her birinin sınırını anlatır.
+
 <a id="zamanlanmis"></a>
 
 ## Zamanlanmış işler hangi ürünle çalışır?

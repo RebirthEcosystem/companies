@@ -48,7 +48,7 @@ Destek Masası’na yazan biri henüz müşteriniz olmayabilir. **Kişi ve kurul
 
 [E-Ticaret mağazasında](../urunler/e-ticaret.md#vitrin) müşteri misafir olarak veya mağaza hesabıyla alışveriş yapar. Rebirth Hesabı gerekmez. Mağaza hesabı yalnız gerektiğinde kişi kaydına bağlanır. Üyelik kendiliğinden pazarlama izni vermez ve başka şirketlerin sitelerine taşınmaz.
 
-CMS formunda, kasada veya e-ticaret sitesinde verdiğiniz ticari ileti onayı ve retleriniz ilgili şirket ve kanal için kaydedilir. Kaynağı, zamanı ve metin sürümünü görebilirsiniz. Kişisel veriler için açık rıza ayrı tutulur. Bu kayıtlardan biri diğerinin yerine geçmez.
+CMS formunda, kasada veya e-ticaret sitesinde verdiğiniz ticari ileti onayı ve retleriniz ilgili şirket ve kanal için kaydedilir. Kaynağı, zamanı ve metin sürümünü görebilirsiniz. Kişisel veriler için açık rıza ayrı tutulur. Bu kayıtlardan biri diğerinin yerine geçmez. Türkiye’de ticari ileti onay ve retleri, bağlı profilde İleti Yönetim Sistemi (İYS) ile eşitlenir; kuralı [ülke paketi](yerellestirme.md) belirler.
 
 [Pazarlama ve Sadakat](../urunler/pazarlama-sadakat.md#izin) kitleyi hazırlarken bu kayıtları okur. [İletişim Merkezi](../urunler/iletisim.md) gönderim anında şablonun niteliğine göre güncel durumu uygular. Ret verdiğiniz kanalda ticari mesajlar durur. Tanıtım içermeyen teslimat bilgisi gönderilebilir.
 
@@ -59,6 +59,12 @@ CMS formunda, kasada veya e-ticaret sitesinde verdiğiniz ticari ileti onayı ve
 Her müşterinin veri alanı ayrıdır. Şirket kayıtları kendi sınırlarında kalır. Ortak kullanım ancak açıkça paylaşılan alanlarda ve verilmiş yetkilerle mümkündür. Aynı e-posta veya telefon farklı müşterilerin ya da şirketlerin kayıtlarını otomatik birleştirmez. Ortak santralden arayan kişiyi tanımak için ek bilgi gerekir.
 
 [Birden çok şirketi görüntüleyebilirsiniz](sirket-yapisi-ve-calisma-baglami.md). Yeni kurumsal kayıt çalışma şirketinizde başlar. Var olan bir kaydı açtığınızda işlem o kaydın şirketinde doğrulanır. Çalışma şirketiniz değişmez. [Arama](arama-ve-referans.md) ve [yapay zekâ özetleri](rebirth-ai.md) aynı izin sınırlarını uygular.
+
+<a id="adres"></a>
+
+## Bir kuruluşun kaç adresi olabilir?
+
+Fatura, teslim, şube ve şantiye adresleri aynı kuruluşta ayrı ayrı durur. Doğruladığınız adresi satış, sevkiyat ve servis birlikte kullanır. [Adres ve harita](ortak-yetenekler.md#adres)
 
 <a id="veri-talebi"></a>
 

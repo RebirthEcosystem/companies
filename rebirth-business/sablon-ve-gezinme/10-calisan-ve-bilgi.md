@@ -154,7 +154,7 @@ Yönetici ekibinin **Hedefler ve değerlendirmeler**ine yetkisi varsa çalışan
 - **Ortak terminal:** her işlemden sonra oturum kapanır; ekranda önceki kişinin hiçbir bilgisi kalmaz (Ö).
 
 **AI Asistan (HR):** hesabı ve bordro farkını açıklar, eksik belgeyi işaretler. Ücret, sağlık ve hukuki bölmeler özetlere girmez. Kişi puanlamaz, ayrılma riski tahmin etmez (K).
-**Sonraya bırakılanlar:** çalışan anketi · yan haklar. İşe alım ayrı ürün konusudur.
+**Sonraya bırakılanlar:** yan haklar. Çalışan anketi ortak formdur (17 §1). İşe alım ayrı ürün konusudur.
 
 ---
 
@@ -223,7 +223,7 @@ Hangi satırın geçerli olduğunu **görev türü ya da proje politikası** bel
 **Telefon:** `Bugün | Projeler | + | Toplantılar | Ara`; `+`: Görev · Kişisel not · Fotoğraftan görev.
 **Dış katılımcı** ortak çubuk görmez; yalnız `Bana açılan işler` ve o işin ekleri (K). İç yorumun varlığı da belli edilmez.
 **AI Asistan:** alt görev ve tarih taslağı, haftalık özet, neden gecikti (**Tahmin**). Atama yapmaz, söz vermez, teslim kabul etmez (K).
-**Sonraya bırakılanlar:** projelere toplu bakış · hedefler · iş isteme formu · etiket ve özel alan. Ekip sohbeti ve sprint aracı yoktur (bilinçli sınır).
+**Sonraya bırakılanlar:** projelere toplu bakış · hedefler. İş isteme formu, etiket ve ek alan ortaktır (17). Ekip sohbeti ve sprint aracı yoktur (bilinçli sınır).
 
 ---
 
@@ -288,7 +288,7 @@ Uygulanamayan seçenek gizlenmez: ülke kuralı tam tekrar istiyorsa "Yalnız de
 `+` yoktur. Keşfet'te **Eğitim iste** vardır (M): koordinatörün Bugün'üne düşer; atama ya da satın alma oluşturmaz. **Dış öğrenen** aynı üç ekranı işletmenin markasıyla görür; Rebirth ortak çubuğu yoktur.
 
 **AI Asistan (LMS):** taslak ders ve soru hazırlar, dayanağı olmayan cümleyi ayırır. Yayımlamaz, puan vermez, tamamlama oluşturmaz (K).
-**Sonraya bırakılanlar:** yöneticinin ataması · eğitim sonu anketi.
+**Sonraya bırakılanlar:** yöneticinin ataması. Eğitim sonu anketi ortak formdur (17 §1).
 
 ---
 
@@ -425,7 +425,7 @@ Hepsi **varsayım**.
 
 - `work.md`: "saha iş emrini" → "servis iş emrini"; `hr.md`: "MRP iş emrine" → "üretim iş emrine" (Ç11).
 - `work.md`: toplantının zamanı ve katılımcısı Rebirth AI Calendar'a geçer; gündem, not ve kararlar WORK'te kalır (23 Aralık).
-- `hr.md`: demirbaş kartı ERP yokken HR'ın kendi zimmet kaydıdır (Ç13 ile).
+- `hr.md`: demirbaş kartı ERP yokken HR'ın kendi zimmet kaydıdır (Ç13 ile). 23 Aralık: yerini ortak varlık kartı aldı (17 §3).
 - ~~`meridian.md`, `lms.md`: dosyanın yeri ortak dosya hizmeti (Ç12)~~ işlendi, 22 Aralık. `meridian.md`: ajanlarla "toplantı" → "değerlendirme", kabul edilirse.
 - `hr.md`: demirbaş, avans ve ödemenin ERP yokken nasıl kapandığı (Ç13).
 - `sozluk.md`: "Görev (pozisyon)" tanımı unvan ve rolü birlikte sayıyor; Pozisyon, Unvan ve Rol ayrılmalı.

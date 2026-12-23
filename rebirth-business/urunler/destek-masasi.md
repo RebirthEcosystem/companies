@@ -10,7 +10,7 @@ Rebirth Destek Masası, müşterilerinize, bayilerinize ve çalışanlarınıza 
 
 ## Güne tek bir gelen kutusundan başlayın
 
-Kurumsal mesajlaşma, sosyal medya, e-posta, telefon, canlı sohbet, müşteri ve bayi portalları, mobil uygulamalar ve ERP üzerinden gelen talepleri aynı ekranda karşılayın. Kendi müşteri panelinizi de API üzerinden bağlayın. [B2B portalından](b2b.md) gelen bayi talebini veya arıza bildirimini ilgili satıcı şirketin kutusunda karşılayın. Siparişi Ticari Çekirdek’te, görüşmeyi Destek Masası’nda izleyin. Pazaryerindeki müşteri soruları da [Orbit](orbit.md) bağlantısıyla burada talep olur.
+Kurumsal mesajlaşma, sosyal medya, e-posta, telefon, canlı sohbet, [müşteri alanı](../platform/ortak-yetenekler.md#musteri-alani) ve bayi portalı, mobil uygulamalar ve ERP üzerinden gelen talepleri aynı ekranda karşılayın. Kendi müşteri panelinizi de API üzerinden bağlayın. [B2B portalından](b2b.md) gelen bayi talebini veya arıza bildirimini ilgili satıcı şirketin kutusunda karşılayın. Siparişi Ticari Çekirdek’te, görüşmeyi Destek Masası’nda izleyin. Pazaryerindeki müşteri soruları da [Orbit](orbit.md) bağlantısıyla burada talep olur.
 
 **Bana atanan talepler** ile kendi işlerinize, **Yanıt bekleyenler** ile geri dönüş bekleyen müşterilere odaklanın. Bir talebi açtığınızda müşterinin hangi kanaldan yazdığını, önceki görüşmelerini ve ekibinizin son adımını görürsünüz.
 
@@ -112,7 +112,7 @@ Servis iş emri tamamlandığında talep kendiliğinden kapanmaz. Saha çalışm
 
 ## Hizmet kalitesini ölçün
 
-Şirket, ekip ve kanal bazında talep hacmini, ilk yanıt ve çözüm sürelerini, hizmet seviyesine uyumu ve müşteri memnuniyetini karşılaştırın. Gecikmenin nerede yaşandığını görmek için özetten ilgili kayıtlara geçin.
+Şirket, ekip ve kanal bazında talep hacmini, ilk yanıt ve çözüm sürelerini, hizmet seviyesine uyumu ve müşteri memnuniyetini karşılaştırın. Memnuniyeti, talep kapanınca gönderilen [tek soruluk formla](../platform/ortak-yetenekler.md#form) ölçersiniz. Gecikmenin nerede yaşandığını görmek için özetten ilgili kayıtlara geçin.
 
 <img src="gorseller/destek-performans.svg" width="720" alt="Örnek 30 günlük raporda 120 talebin 114’ü ilk yanıt hedefini karşıladı. Geciken altı talep mesajlaşma hattından geldi.">
 

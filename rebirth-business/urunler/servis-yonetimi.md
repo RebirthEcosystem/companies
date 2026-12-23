@@ -56,7 +56,7 @@ Teknisyen arızayı belirler, ofis **Teklif hazırla** ile bedeli müşteriye su
 
 ## Bodrum katta bağlantı yoksa ne olur?
 
-Teknisyenin telefonuna yalnız o gün, o şirket ve kendisine verilen işler için gereken bilgiler iner. Formu doldurur, fotoğraf çeker, kullanılan parçayı kaydeder ve imza alır. Uygulamayı kapatıp açtığında taslağı kaldığı yerden sürdürür. Aynı adreste başka bir cihazın da arızalı olduğunu görürse **Yeni arıza bildir** der; planlamacıya taslak düşer.
+Teknisyenin telefonuna yalnız o gün, o şirket ve kendisine verilen işler için gereken bilgiler iner. [Kontrol listesini](../platform/ortak-yetenekler.md#form) doldurur, fotoğraf çeker, kullanılan parçayı kaydeder ve imza alır. Uygulamayı kapatıp açtığında taslağı kaldığı yerden sürdürür. Aynı adreste başka bir cihazın da arızalı olduğunu görürse **Yeni arıza bildir** der; planlamacıya taslak düşer.
 
 <img src="gorseller/servis-telefon.svg" width="800" alt="SE-36 formu eşitlendi. Fotoğraf hâlâ yükleniyor. Takılan menteşenin stok hareketi teyit bekliyor.">
 
@@ -92,7 +92,7 @@ Asistan parça önerebilir ve önceki onarımlardan kaynaklarıyla birlikte adı
 
 SE-36’da teknik işlem bitti ve bayi ek satırı da kabul etti. Bu örnekte ERP garanti kapsamında sıfır tutarlı fatura düzenledi. Tahsil edilecek tutar yok. Ücretli bir işte Servis Yönetimi faturaya aday satırları iletir. Servis Yönetimi’nin ayrı bir fatura modülü yoktur; faturayı ve e-belgeyi ERP’nin faturalama yeteneği düzenler. Tekil pakette bu yeteneğin yalnız servis işine ait bölümü açılır. Cari hesap her iki durumda Ticari Çekirdek’tedir.
 
-Tahsilat yetkisi olan teknisyen ücretli işin bedelini kapıda alabilir ve yöntemini seçer. Bağlantı yokken doğrulanmamış kart ödemesi “alındı” görünmez.
+Tahsilat yetkisi olan teknisyen ücretli işin bedelini kapıda alabilir ve yöntemini seçer. Kartla ödeyecek müşteriye [ödeme bağlantısı](../platform/ortak-yetenekler.md#odeme) gönderebilir. Bağlantı yokken doğrulanmamış kart ödemesi “alındı” görünmez.
 
 **#2184 hâlâ açık.** Bayi raporu imzalayarak yapılan müdahaleyi kabul eder. Destek temsilcisi ayrıca sandalyenin artık sorunsuz kapandığını bayiden doğrular ve talebi kapatır. Müşteriye hangi aşamada “Tamamlandı” deneceğini şirket ve sözleşme koşulları belirler. İşletmeye özgü alt durumları ortak durumlara bağlayabilirsiniz.
 

@@ -75,6 +75,7 @@ Eski uygulama sürümü önce güncelleme uyarısı alır, destek süresi bitinc
 | Yeni kayıt | Yeni kayıt açmaya uygun ekranlarda **Yeni** hep görünür yerdedir. |
 | Yanlışlıkla silmek | Taslak ve kesinleşmemiş kayıt belirli bir süre geri alınır. Kesinleşmiş mali kayıt silinmez, düzeltme işlemiyle değişir. |
 | Eski hâline dönmek | Sürümü olan sayfa, şablon ve akışta iki sürümü karşılaştırır, eskisinden yeni taslak açarsınız. |
+| Kendi alanım ve etiketim | Kayda [ek alan ve etiket](ortak-yetenekler.md#ek-alan) eklersiniz; listede, raporda ve aramada kullanırsınız. |
 | Yardım | **Yardım ve destek** bulunduğunuz ekranın yardımını, yenilikleri ve destek isteğini açar. Ekran görüntüsü ve kayıt kendiliğinden gönderilmez. |
 
 ## Toplu karar ekranı

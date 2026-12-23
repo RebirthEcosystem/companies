@@ -84,7 +84,7 @@ Türkçe açıklamayı yenilediğinizde İngilizce açıklama **Kaynak değişti
 
 E-bülten formunda kanal bazlı ticari ileti tercihlerini toplarsınız. [Kişi ve Kuruluş Hizmeti](../platform/kisi-ve-kurulus.md) bu tercihleri kaydeder. [Pazarlama ve Sadakat](pazarlama-sadakat.md#izin) ulaşılabilir kitleyi gösterir. Abonelik kaydı tek başına kampanya gönderimi başlatmaz.
 
-Form bazında toplanacak alanları, bilgilendirme metnini, gerekli izinleri, saklama süresini ve yanıtları kimlerin görebileceğini belirleyin. [Harici sitelerin formları](entegrasyon.md#web-formlari) için şirket ve hedef uygulama bağlantı üzerinden tanımlanır.
+Formu [ortak form yeteneğiyle](../platform/ortak-yetenekler.md#form) hazırlarsınız. Form bazında toplanacak alanları, bilgilendirme metnini, gerekli izinleri, saklama süresini ve yanıtları kimlerin görebileceğini belirleyin. [Harici sitelerin formları](entegrasyon.md#web-formlari) için şirket ve hedef uygulama bağlantı üzerinden tanımlanır.
 
 <a id="yayin"></a>
 

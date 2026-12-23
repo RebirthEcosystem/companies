@@ -106,6 +106,8 @@ Kira veya aidat gibi yinelenen faturada **Tekrarla** dersiniz. Bir kez kopyalar 
 
 **Fiyat farkı ve vade farkı** iki ayrı işlemdir. İkisini de ilgili faturadan başlatırsınız. Hesap ve belge kuralları ülke paketinden gelir.
 
+Müşteriniz faturayı kartla ödemek isterse faturadan **ödeme bağlantısı** gönderirsiniz. Ödeme doğrulanınca [aynı fatura](../platform/ortak-yetenekler.md#odeme) kapanmak üzere finansa düşer.
+
 ## 07 · Sipariş ettiğim, teslim aldığım ve faturalanan miktarlar aynı mı?
 
 Satın alma talebinden tedarikçi tekliflerine geçer, fiyat ve teslim koşullarını karşılaştırarak siparişi oluşturursunuz. M2 için beklenen 50 sandalyenin 48’i geldi, tedarikçi 50’sini faturaladı. **Eşleşme masası**, tanımlı toleransı aşan iki adetlik farkı sipariş, mal kabulü ve alış faturasıyla birlikte gösterir. Eksik teslimatı takip eder veya tedarikçiden düzeltme istersiniz.
@@ -140,7 +142,7 @@ Defterinizi Rebirth’te tutabilir veya kayıtları mali müşavirinize aktarabi
 
 ### Bilgisayar kimde, kira hangi bölümün gideri?
 
-**Demirbaş kartı** bilgisayarın, aracın veya makinenin ne zaman alındığını ve kime zimmetli olduğunu gösterir. [HR](hr.md) kullanıyorsanız teslim ve iade tutanağı aynı karta bağlanır.
+Bilgisayarın, aracın veya makinenin nerede ve kimde olduğunu ortak [varlık kartı](../platform/ortak-yetenekler.md#varlik) gösterir. ERP aynı karta alış belgesini ve **demirbaş** muhasebe kaydını bağlar. [HR](hr.md) kullanıyorsanız teslim ve iade tutanağı da oradadır.
 
 **Masraf merkezi** ile giderleri bölüm, mağaza veya araç bazında ayırırsınız. Tanımı bir kez yapar, kırılımı raporlarda görürsünüz.
 

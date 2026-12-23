@@ -76,7 +76,7 @@ Uygulanan ülke kuralının kaynağını ve geçerlilik tarihini görürsünüz.
 - **Ödeme alındığında** tek satış siparişi Ticari Çekirdek’te oluşur. E-Ticaret, ödeme sonucu ve müşteri onayını bu kayda bağlar. Sipariş teyidi sitede ve ülke paketine göre en az bir iletişim kanalında, reklamsız olarak verilir.
 - **Ödeme kesinleşene kadar son sandalye mağazada satılmışsa** sipariş korunur. Yetkili kişi şirket politikasına göre yeni tedarikten ayırma veya iptal ve geri ödeme seçeneklerini değerlendirir. Müşteriye otomatik iptal bildirimi gitmez.
 
-İşletme kendi sanal POS’unu veya ödeme kuruluşu hesabını bağlar. [B2B](b2b.md#ekstre) ile aynı ödeme bağlantısını kullanabilir. Fiziksel kasanın kart cihazı ayrı bağlanır. **Rebirth müşteri parasını tutmaz ve ödemeye aracılık etmez.** POS hesabı, kart aileleri, taksit oranları, tahsilat, komisyon ve mutabakat ERP’de ya da harici ERP’de yönetilir.
+İşletme kendi sanal POS’unu veya ödeme kuruluşu hesabını bağlar. [B2B](b2b.md#ekstre) ile aynı ödeme hesabını kullanabilir. Ödemenin durumunu [ortak ödeme kaydı](../platform/ortak-yetenekler.md#odeme) tutar. Fiziksel kasanın kart cihazı ayrı bağlanır. **Rebirth müşteri parasını tutmaz ve ödemeye aracılık etmez.** POS hesabı, kart aileleri, taksit oranları, tahsilat, komisyon ve mutabakat ERP’de ya da harici ERP’de yönetilir.
 
 ### Müşteri telefonla sipariş vermek istiyor
 
@@ -90,7 +90,7 @@ S-240 siparişinde müşteri dört sandalye için 38.000 TL ödedi. İlk kolide 
 
 <img src="gorseller/eticaret-iade.svg" width="800" alt="Müşteride iki sandalye kaldı. Teslim edilip dönen sandalye için 9.500 TL iade, henüz gönderilmeyen için 9.500 TL iptal kaydı var. Toplam 19.000 TL tek seferde geri ödeniyor.">
 
-Müşteri cayma bildirimini sipariş sayfasından iletir. İade ve iptal siparişte ayrı satırlarda izlenir. Bu örnekte iade kargo bedeli düşülmeden **19.000 TL tek geri ödeme** olarak finansa iletilir, kesinleşene kadar finansın bekleyen işlerinde görünür.
+Müşteri cayma bildirimini [Müşteri alanındaki](../platform/ortak-yetenekler.md#musteri-alani) sipariş sayfasından iletir. İade ve iptal siparişte ayrı satırlarda izlenir. Bu örnekte iade kargo bedeli düşülmeden **19.000 TL tek geri ödeme** olarak finansa iletilir, kesinleşene kadar finansın bekleyen işlerinde görünür.
 
 <img src="gorseller/eticaret-sayac.svg" width="800" alt="Örnekte son kolinin müşteriye teslimi cayma süresini, iade ürününün belirlenen taşıyıcıya verilmesi geri ödeme süresini başlatıyor. Son günden önce görev açılıyor.">
 
