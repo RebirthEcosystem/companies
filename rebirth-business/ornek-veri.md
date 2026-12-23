@@ -120,8 +120,8 @@ Ekranların günü 23 Aralık 2026 Çarşamba’dır; 23 Aralık’tan önceki v
 | SE-36 | #2184'ten açılan servis iş emri. | Servis, Destek |
 | 24 Aralık, Ece'nin günü | 09.30 M2 menteşe değerlendirmesi (WORK), 11.00 Deniz Otelcilik görüşmesi (CRM), 14.00 eğitim (LMS), 18.30 kişisel etkinlik. | AI Calendar |
 | M2 SMS kampanyası sonucu | 20 sandalye ek satış × 9.000 TL = 180.000 TL; birim maliyet 6.000 TL ile brüt kâr 60.000 TL; 5.000 TL gönderim gideriyle katkı 55.000 TL. | Raporlar ve Analiz, Pazarlama ve Sadakat |
-| S-112 | Ekin Bayi'nin 120 adetlik M2 üretim siparişi. 100 adetlik S-100'den ayrı kayıttır. | MRP |
-| İE-41, İE-42 | S-112'ye bağlı kesim ve montaj üretim iş emirleri. | MRP |
+| S-120 | Ekin Bayi'nin 120 adetlik M2 üretim siparişi. 100 adetlik S-100'den ayrı kayıttır. | MRP |
+| İE-41, İE-42 | S-120'ye bağlı kesim ve montaj üretim iş emirleri. | MRP |
 
 ## Önekler
 
