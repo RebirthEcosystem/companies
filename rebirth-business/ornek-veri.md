@@ -129,9 +129,9 @@ Ekranların günü 23 Aralık 2026 Çarşamba’dır; 23 Aralık’tan önceki v
 | Satış 184 | Kasa 02'de dört M2 ceviz: 40.000 TL, %8 indirimle 36.800 TL. Masa kaporasıyla müşteri bugün 38.800 TL öder. | POS |
 | S-240 | Sitede dört M2 ceviz: 4 × 9.500 = 38.000 TL. | E-Ticaret |
 | S-104 | Mağazada 10.000 TL'lik satış; 100 puan kazandırır. | Pazarlama ve Sadakat |
-| F-201 | Ekin Bayi'nin vadesi geçmiş açık faturası; 30.000 TL, vadesi 14 Aralık. Bayi aynı tutarda dekont gönderir, banka hareketi doğrulanana kadar açık kalır. | B2B, ERP |
+| F-201 | Ekin Bayi'nin vadesi geçmiş açık faturası; 30.000 TL, vadesi 14 Aralık. Bayi aynı tutarda dekont gönderir, banka hareketi doğrulanana kadar açık kalır. Hareket 23 Aralık 16.58’de bankadan gelir; fatura o akşam kapanır, muhasebe fişi M-318. | B2B, ERP |
 | Ekin Bayi cari bakiyesi | 120.000 TL açık: 30.000 TL vadesi geçmiş (F-201), 90.000 TL vadesi gelmemiş. | ERP |
-| F-3050 | Atlas Yapı’ya Türk lirası fatura: 4 M2 (40.000 TL) + 20 H-20 (1.000 USD) + 10 m K-7 (300 EUR); örnek kurlar 40 ve 45; toplam 93.500 TL = 2.337,50 USD. Cari dolar takipli; ödeme kuru 42 → 4.675 TL kur farkı. | ERP |
+| F-3050 | Atlas Yapı’ya Türk lirası fatura: 4 M2 (40.000 TL) + 20 H-20 (1.000 USD) + 10 m K-7 (300 EUR); örnek kurlar 40 ve 45; toplam 93.500 TL = 2.337,50 USD. Cari dolar takipli; ödeme kuru 42 → 4.675 TL kur farkı. Vadesi 11 Aralık; 23 Aralık’ta 12 gün gecikmiş ve açık. | ERP |
 | F-1048 | 28 Aralık'ta kesilip 15 Ocak'ta tahsil edilen fatura. | ERP |
 | F-2048 | Murat İnşaat'ın ödeme sözüne bağlı fatura; 125.000 TL, 25.000 TL tahsilattan sonra 100.000 TL açık; vadesi 9 Aralık. | AI Mail, Otomasyon |
 | F-1712 | Deniz Otelcilik'in 14 Ekim 2026 tarihli satış faturası; 6 adet M2 ceviz × 9.200 TL = 55.200 TL. Müşterinin son ödediği birim fiyat. | Tezgâh |
