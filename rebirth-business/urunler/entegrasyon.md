@@ -44,6 +44,25 @@ Aynı şirketin [E-Ticaret](e-ticaret.md#odeme) ve [B2B](b2b.md#ekstre) uygulama
 
 Müşteri kart bilgilerini ödeme sağlayıcısının sayfasında girer. E-Ticaret’te ödeme sonucu yayın ortamına döner. Sonuç belirsizse ilk referansla sorgulanır. [Olay ve İşleme Altyapısı](../platform/olay-ve-isleme-altyapisi.md) yinelenen bildirimleri aynı işlemle ilişkilendirir. ERP Finans tahsilatı, komisyonu ve mutabakatı izler.
 
+<a id="saglayicilar"></a>
+
+## Hangi pazaryeri ve kargo firmalarını bağlayabilirim?
+
+| Ülke | Pazaryerleri | Kargo firmaları |
+|---|---|---|
+| Türkiye | Trendyol, Hepsiburada, Amazon, N11, Pazarama, ÇiçekSepeti, PttAVM, İdefix, Koçtaş | Yurtiçi Kargo, Aras Kargo, DHL eCommerce (eski adıyla MNG Kargo), Sürat Kargo, PTT Kargo, HepsiJET, Kolay Gelsin |
+| Birleşik Arap Emirlikleri | Amazon, Noon, Trendyol, Namshi, Carrefour | Aramex, Emirates Post (EMX), iMile |
+| Suudi Arabistan | Amazon, Noon, Trendyol, Namshi | SMSA Express, Saudi Post (SPL), Naqel Express, Aramex, J&T Express, iMile |
+| Amerika Birleşik Devletleri | Amazon, Walmart, eBay, Etsy, TikTok Shop, Target Plus | UPS, FedEx, USPS, OnTrac |
+| Almanya | Amazon, eBay, OTTO, Kaufland, Zalando, MediaMarkt | DHL, Hermes, DPD, GLS, UPS |
+| Birleşik Krallık | Amazon, eBay, Etsy, OnBuy, TikTok Shop, B&Q, Debenhams | Royal Mail, Evri, DPD, InPost |
+
+**Dünya genelinde** DHL, FedEx, UPS ve Aramex ile yurt dışına gönderi hazırlarsınız. Amazon, eBay ve Etsy mağazalarınızı ülke ülke ayrı satış noktası olarak bağlarsınız. Listede olmayan bir firmayla dosya aktarımı veya API üzerinden çalışırsınız.
+
+Pazaryerleri [Orbit](orbit.md), kargo firmaları [Lojistik](lojistik.md) ile kullanılır. Mağazanızı veya kargo sözleşmenizi [Bağlantılarım’da](baglantilarim.md) kendi hesabınızla bağlarsınız. Pazaryerinin kendi taşıma anlaşması varsa etiketi o mağazanın bağlantısından gelir. Bu canlı bağlantılar Bağlı profilde çalışır; kapalı ağda kurulmaz.
+
+Bir ülkedeki pazaryerinde satış yapmanız, o ülkenin [ülke paketinin](../platform/yerellestirme.md#ulkeler) bulunduğu anlamına gelmez. Hangi işlemlerin açık olduğunu sağlayıcının o ülkede sunduğu hizmet belirler. *Marka adları sahiplerine aittir; listede yer almaları ortaklık anlamına gelmez.*
+
 <a id="kaynak"></a>
 
 ## Harici ERP’m varken hangi bilgi nereden gelir?

@@ -165,7 +165,7 @@ Aşağıdaki uygulamalar kendi kullanıcı deneyimlerine sahiptir ve Ticari Çek
 
 **Satış ve yayın noktaları**
 - **Rebirth CMS** birden çok markanın web sitesini, dillerini, formlarını ve ürün vitrinlerini yönetir. Tasarımı değiştirirken içerik ve adresleri korur. Ürün sergilemek ve teklif isteği toplamak için sepet açmanız gerekmez.
-- **Rebirth Orbit** mağaza, site, bayi portalı ve pazaryerlerinde ürün sunumunu, yayını, satışa açılan miktarı, pazaryeri siparişlerini, iadeleri ve mutabakatı yönetir. Stok tahsisi Ticari Çekirdek’in yeteneğidir; Orbit onun çok noktalı yönetim ekranıdır.
+- **Rebirth Orbit** mağaza, site, bayi portalı ve pazaryerlerinde ürün sunumunu, yayını, satışa açılan miktarı, pazaryeri siparişlerini, iadeleri ve mutabakatı yönetir. Stok tahsisi Ticari Çekirdek’in yeteneğidir; Orbit onun çok noktalı yönetim ekranıdır. Trendyol, Hepsiburada, Amazon, eBay ve Noon gibi pazaryerlerine bağlanır.
 - **Rebirth B2B** bayilerin ve kurumsal müşterilerin kendi fiyatları ve ticari koşullarıyla sipariş verebildiği portaldır. Sipariş, koşul künyesiyle doğrudan Ticari Çekirdek’te oluşur.
 - **Rebirth E-Ticaret** markanın çevrimiçi mağazasında sepeti, ödemeyi ve müşteri hesabını yönetir. Kendi stoğunu tutmaz; stok, rezervasyon ve sipariş Ticari Çekirdek’tedir.
 - **Rebirth POS** fiziksel mağazada kasiyerin barkodla veya dokunarak satış yapmasını sağlar. Doğru varyantı sepete ekler, terminali ve vardiyayı korur, iadeyi özgün satışa bağlar. Bağlantı kesildiğinde satış belge yoluna göre sürer.
@@ -173,7 +173,7 @@ Aşağıdaki uygulamalar kendi kullanıcı deneyimlerine sahiptir ve Ticari Çek
 
 **Operasyon**
 - **Rebirth MRP / Üretim** ürün ağacını, malzeme ihtiyacını ve üretim iş emirlerini plana bağlar. Eksik bir parçanın hangi siparişi ve teslim tarihini etkilediğini gösterir.
-- **Rebirth Lojistik** sevkiyatı, kargoyu ve teslimatı takip eder. İki koliye bölünmüş bir siparişte hangi parçanın teslim edildiğini, hangisinin yolda olduğunu gösterir.
+- **Rebirth Lojistik** sevkiyatı, kargoyu ve teslimatı takip eder. İki koliye bölünmüş bir siparişte hangi parçanın teslim edildiğini, hangisinin yolda olduğunu gösterir. Yurtiçi, Aras, DHL, FedEx, UPS ve Aramex gibi kargo firmalarına bağlanır.
 - **Rebirth Servis Yönetimi** saha ve atölye onarımlarını, sözleşmeli bakımı ve yetkili servis ağını yönetir. Destek Masası bağlı servis iş emrinin sonucunu alır; müşterinin talebini kapatma kararı Destek Masası’nda kalır.
 
 **Çalışma, insan ve bilgi**

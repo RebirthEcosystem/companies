@@ -65,6 +65,10 @@ Pazaryeri mağazasından gelen sipariş önce Rebirth Ticari Çekirdek’te ilgi
 
 “Bu sandalye dış mekânda kullanılır mı?” sorusu [Destek Masası’na](destek-masasi.md) talep olarak düşer ve ilgili ürünle açılır. Destek Masası kullanmıyorsanız Orbit bekleyen soruyu gösterir ve sizi pazaryerinin ekranına götürür.
 
+### Hangi pazaryerlerini bağlayabilirim?
+
+Türkiye’de Trendyol, Hepsiburada, Amazon ve N11; yurt dışında Amazon, eBay, Etsy, Walmart, Noon ve OTTO gibi pazaryerlerini bağlarsınız. [Ülkelere göre bütün liste](entegrasyon.md#saglayicilar)
+
 ### Karşılaştırma sitesi benden XML istiyor
 
 Bir satış noktasının ürünlerini XML beslemesiyle dışarıya verebilirsiniz. Hangi ürünlerin, hangi fiyat ve stok bilgisiyle çıkacağını nokta kartında seçersiniz. Besleme yeni bir satış noktası oluşturmaz.

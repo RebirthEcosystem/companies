@@ -38,6 +38,10 @@ Etiket bedeli şirketin belirlediği sınır içindeyse sevkiyat sorumlusu işle
 
 Kendi taşıyıcı anlaşmanızla çıkan kolilerle pazaryeri anlaşmasını kullananları aynı listede görürsünüz. Gönderiyi açtığınızda hangi anlaşmanın kullanıldığı bellidir. Pazaryerinin anlaşmalı etiketi [Orbit’in](orbit.md) pazaryeri bağlantısından gelir.
 
+### Hangi kargo firmalarıyla çalışabilirim?
+
+Türkiye’de Yurtiçi, Aras, Sürat ve PTT; yurt dışında DHL, FedEx, UPS ve Aramex gibi firmaları kendi sözleşmenizle bağlarsınız. [Ülkelere göre bütün liste](entegrasyon.md#saglayicilar)
+
 ### Bugün kargoya ne verdik?
 
 Gün sonunda taşıyıcıya verilecek kolileri listeler, teslim listesini yazdırır, bağlantı destekliyorsa kurye çağırırsınız. “Liste hazır” ile “Taşıyıcı teslim aldı” ayrı durumlardır. Gönderi açmadan da kargo fiyatı hesaplayabilirsiniz; sonucun tahmin mi, taşıyıcının teklifi mi olduğu yazar.
