@@ -2,7 +2,7 @@
 
 **Faturayı kapatmadan cari hesabı açın, stokla karşılaştırın ve kaldığınız satırdan devam edin.**
 
-21 Aralık 2026 · [Ortak çalışma deneyimi](deneyim.md)
+23 Aralık 2026 · [Ortak çalışma deneyimi](deneyim.md)
 
 Rebirth Tezgâh, birden fazla işi aynı anda yürütebildiğiniz kişisel çalışma alanınızdır. Pencereleri serbestçe taşır, boyutlandırır veya yan yana hizalarsınız. Alt şeritte hangi kayıtların açık olduğunu ve hangi belgelerde kaydedilmemiş değişiklik bulunduğunu görürsünüz.
 
@@ -32,7 +32,7 @@ Pencereyi küçültmek de belgeyi kaydetmez. Kaydedilmemiş değişiklikler kapa
 
 ## Dört bölüm, her iş alanında aynı düzen
 
-<img src="gorseller/tezgah-alan.svg" width="720" alt="Satış alanında Başlat, Kayıtlar, Bekleyenler ve İzleme ve analiz bölümleriyle teklif, fatura, onay ve satış sonuçlarına erişim.">
+<img src="gorseller/tezgah-alan.svg" width="720" alt="Satış alanında Başlat, Kayıtlar, Bekleyenler ve İzleme ve analiz bölümleriyle teklif, fatura, iskonto onayı, sevk bekleyen sipariş ve satış sonuçlarına erişim.">
 
 Satıştan satın almaya, finansa veya stoğa geçtiğinizde işlemler değişir, yerleri tanıdık kalır.
 
@@ -40,10 +40,10 @@ Satıştan satın almaya, finansa veya stoğa geçtiğinizde işlemler değişir
 |---|---|---|
 | **Başlat** | Teklif hazırlayın. | Sipariş oluşturun. |
 | **Kayıtlar** | Önceki faturayı bulun. | Verilen siparişi açın. |
-| **Bekleyenler** | İskonto onayını inceleyin. | Onay bekleyen talebe bakın. |
+| **Bekleyenler** | Sevk bekleyen siparişleri ve iskonto onaylarını açın. | Teslimi geciken siparişlere bakın. |
 | **İzleme ve analiz** | Ürün kârlılığını izleyin. | Tedarikçi fiyatlarını karşılaştırın. |
 
-**Bekleyenler**, [İşlerim](islerim.md) listesinden bu alanda size atanan görevleri ve onayları gösterir. Satışta iskonto onayını burada görürsünüz. Dün yazmaya başladığınız teklif ise **açık ve yarım işler** arasında sizi bekler.
+**Bekleyenler** alanın bütün iş kuyruğudur. Tahsilat ekibi vadesi geçen bütün faturaları burada çalışır; **Bana atanan** süzgeci yalnız size düşenleri bırakır. Bütün uygulamalardaki kişisel işleriniz [İşlerim](islerim.md) listesindedir. Dün yazmaya başladığınız teklif ise **açık ve yarım işler** arasında sizi bekler.
 
 ## Yetki uyarısından incelemeye
 

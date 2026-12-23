@@ -611,6 +611,8 @@ Hepsi **varsayım**.
 
 ## 19. Katalog sayfalarına sonra işlenecekler
 
+**İşlendi (23 Aralık).** Bu listedeki maddeler katalog sayfalarına aktarıldı.
+
 - `veri-entegrasyon-studyosu.md`: "Tümü menüsü" yanına liste ekranındaki **İçe aktar** (Ç22).
 - `merkez-paneli.md`: Lisans Merkezi'nde "İşlerim" → "Lisans işleri" (07 §13 ile aynı); "Bayi" → "Rebirth iş ortağı".
 - `iletisim.md`: listenin adı **İletiler** kabul edilirse (Ç18).

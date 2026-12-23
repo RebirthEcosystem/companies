@@ -6,7 +6,7 @@ Ekin Bayi’nin sipariş sorumlusu Aylin, Mobilya A.Ş. portalında geçen ay al
 
 Rebirth B2B, üretici, distribütör ve toptancıların bayilerine ve kurumsal müşterilerine açtığı sipariş portalıdır. Bayiniz kendi koşullarıyla alışveriş yapar, sevki izler, ekstresini kontrol eder ve ödeme yapar. Siz bayi gruplarını, portalda nelerin görüneceğini ve hangi siparişlerin onaya gideceğini yönetirsiniz.
 
-21 Aralık 2026 · [Rebirth Business](../README.md) · [Fiyat](#fiyat) · [Sepet](#sepet) · [Onay](#onay) · [Sevk](#sevk) · [Hesap ve ödeme](#ekstre) · [Erişim](#erisim) · [Yayın](#yayin)
+23 Aralık 2026 · [Rebirth Business](../README.md) · [Fiyat](#fiyat) · [Sepet](#sepet) · [Onay](#onay) · [Sevk](#sevk) · [Hesap ve ödeme](#ekstre) · [Erişim](#erisim) · [Yayın](#yayin)
 
 *Şirketler, kişiler, tutarlar, tarihler ve onay eşikleri örnektir.*
 
@@ -17,9 +17,9 @@ Rebirth B2B, üretici, distribütör ve toptancıların bayilerine ve kurumsal m
 
 Satıcı, bayinin hangi ayrıntıları göreceğini seçer. Aylin net fiyatı ve geçerlilik tarihini görür. Satış ekibi aynı satırın **koşul künyesini** açar. Fiyat listesi, iskonto, varsa kampanya, geçerlilik dönemi ve dövizli fiyatlarda kur ile kur tarihi burada yer alır. Kurun sepette, gönderimde, sevkte veya faturada hangi anda sabitleneceğini şirket belirler.
 
-[ERP](erp.md) fiyatı hesaplar ve sipariş oluştuğunda o anki koşulları satıra bağlar. Ertesi gün liste değişse bile satış temsilcisi Aylin’in siparişindeki fiyatı ve dayanağını aynen görür.
+[Ticari Çekirdek](erp.md#fiyat) fiyatı hesaplar ve sipariş oluştuğunda o anki koşulları satıra bağlar. Ertesi gün liste değişse bile satış temsilcisi Aylin’in siparişindeki fiyatı ve dayanağını aynen görür.
 
-**Özel teklif istediğinizde** talebinizi portaldan iletirsiniz. Satış ekibi teklifi ERP’de hazırlar. Portalda inceleyip kabul edebilirsiniz. Süresi geçmişse siparişe çevirmeden önce yeni teklif istersiniz. Satış ekibi [CRM](crm.md) kullanıyorsa talebi ilgili fırsata bağlar.
+**Özel teklif istediğinizde** talebinizi portaldan iletirsiniz. Satış ekibi teklifi Ticari Çekirdek’te hazırlar. Portalda inceleyip kabul edebilirsiniz. Süresi geçmişse siparişe çevirmeden önce yeni teklif istersiniz. Satış ekibi [CRM](crm.md) kullanıyorsa talebi ilgili fırsata bağlar.
 
 <a id="sepet"></a>
 ## Sepetteki 100 sandalyenin kaçı hemen gelir?
@@ -81,13 +81,17 @@ Finans onayından sonra hazır 80 sandalye iki sevkle çıkar. Aylin siparişten
 
 Ekin Bayi’nin muhasebecisi kendi kayıtlarında bulamadığı iade faturasını seçip **İtiraz** der. İlgili satır ERP Cari’de mutabakat incelemesine gider. Diğer satırları “Uyuşuyor” diye işaretleyebilir. AI Asistan olası nedeni ilgili belgelerle açıklar. Mutabakatı kendiliğinden kapatmaz.
 
+### Dört sandalye kusurlu çıktı. Portaldan iade isteyebilir miyim?
+
+Aylin siparişi açar, dört sandalyeyi seçer, nedenini ve fotoğrafını ekleyerek **İade iste** der. İstek satıcıda siparişin yanında görünür. Yetkili kişi kabul eder ya da nedenini yazarak reddeder. İade belgesi ERP’de ya da harici ERP’de düzenlenir.
+
 ### Dekontu gönderdim. Açık tutar neden düşmedi?
 
 <img src="gorseller/b2b-dekont.svg" width="800" alt="30.000 TL’lik dekont alındığında F-201 hâlâ açık. Banka hareketi doğrulanıp tahsilat dağıtıldığında kalan tutar sıfırlanıyor.">
 
 Dekont bir **ödeme beyanıdır**. “Kanıt bekliyor” aşamasında fatura açık kalır. Banka hareketi doğrulanınca ERP Finans tahsilatı açık kalemlere dağıtır. Bayi hangi faturanın kapandığını görür.
 
-Kartla öderken taksit ve komisyonun toplamı nasıl etkilediğini görürsünüz. Kart bilgilerinizi sağlayıcının güvenli adımında girersiniz. Rebirth bu bilgileri saklamaz. [Entegrasyon Merkezi](entegrasyon.md) üzerinden kesin sonuç alınamazsa ekranda **Ödeme sonucu doğrulanıyor** yazar. Yeniden çekim yapılmadan durum sorgulanır. Sonuç hâlâ belirsizse inceleme görevi açılır.
+Kartla öderken taksit ve komisyonun toplamı nasıl etkilediğini görürsünüz. Kart bilgilerinizi sağlayıcının güvenli adımında girersiniz. Rebirth bu bilgileri saklamaz. Hangi bayinin kartla ödeyebileceğini, hangisinin dekont göndereceğini satıcı belirler. [Entegrasyon Merkezi](entegrasyon.md) üzerinden kesin sonuç alınamazsa ekranda **Ödeme sonucu doğrulanıyor** yazar. Yeniden çekim yapılmadan durum sorgulanır. Sonuç hâlâ belirsizse inceleme görevi açılır.
 
 Aynı şirket [E-Ticaret mağazasıyla](e-ticaret.md#odeme) B2B portalında [aynı sanal POS bağlantısını](entegrasyon.md#sanal-pos) kullanabilir. Her tahsilat kendi siparişine ve ödeme referansına bağlıdır.
 
@@ -99,6 +103,10 @@ Aynı şirket [E-Ticaret mağazasıyla](e-ticaret.md#odeme) B2B portalında [ayn
 Her portal tek satıcı şirkete aittir. Ekin Bayi’nin kuruluş kimliği ortaktır. Mobilya A.Ş. portalında yalnız o şirketteki siparişlerini ve bakiyesini görür. Tasarım A.Ş.’nin 15 sandalyesi Mobilya A.Ş.’nin 80 sandalyesine eklenmez.
 
 Grup içindeki İnşaat A.Ş. de aynı yoldan alım yapabilir. Yetkilisi Mobilya A.Ş. portalında İnşaat A.Ş. adına sipariş verir. Satıcıda satış siparişi, alıcıda satın alma siparişi oluşur. Her şirket kendi belgesini kendi kayıtlarında yönetir.
+
+### Yeni bir firma bayimiz olmak istiyor
+
+Aday firma portalın giriş sayfasından **Bayilik başvurusu** bırakır. Satış ekibi başvuruyu açtığında mevcut carilerden hangisiyle eşleşebileceğini görür. Kabul edince mevcut cariye bağlar ya da yeni cari açar, bayi grubunu seçer ve davet gönderir. Aynı firma için ikinci cari açılmaz.
 
 ### Aylin işten ayrılırsa sepeti ne olur?
 
@@ -117,18 +125,19 @@ Düğüm bekleyen istekleri kendisi çeker, gönderim koşullarını güncel kay
 
 | Bağlantı profili | Bayi neye ulaşır? | Sipariş nasıl alınır? |
 |---|---|---|
-| Bağlı | Rebirth yayın ortamında satıcının açtığı alanlara | Düğüm isteği çeker ve ERP’de oluşturur. |
+| Bağlı | Rebirth yayın ortamında satıcının açtığı alanlara | Düğüm isteği çeker, sipariş Ticari Çekirdek’te oluşur. |
 | Kısıtlı | İmzalı fiyat ve katalog dosyasına. Portal yayımlanmaz. | İmzalı sipariş dosyası içe alınır, koşullar yeniden doğrulanır. |
 | Kapalı ağ | Yalnız kurum ağındaki plasiyer ve şube kullanıcıları yerel hesapla çalışır. | Sipariş doğrudan kurum ağında alınır. Veri dışarı çıkmaz. |
 
 ### Portalın diğer uygulamalarla ilişkisi
 
-Portal [Satış ve Yayın Noktaları](../platform/satis-ve-yayin-noktalari.md) içinde tek bir noktadır. B2B, Rebirth Ticari Çekirdek üzerinde çalışır. CMS veya [Orbit](orbit.md) gerektirmez. Orbit varsa ürün sunumunu zenginleştirir. Portal siparişi Orbit’e uğramadan doğrudan Ticari Çekirdek’te oluşur.
+Portal [Satış ve Yayın Noktaları](../platform/satis-ve-yayin-noktalari.md) içinde tek bir noktadır. B2B, Rebirth Ticari Çekirdek üzerinde çalışır. CMS veya [Orbit](orbit.md) gerektirmez. Portalda hangi ürünün görüneceğini ve sırasını kendi ekranından düzenlersiniz. Orbit varsa ürün sunumunu zenginleştirir. Portal siparişi Orbit’e uğramadan doğrudan Ticari Çekirdek’te oluşur.
 
 - **Proje tescili.** Bayi bulduğu projeyi portaldan iletir. [CRM](crm.md) tescil kaydını ve çakışma kararını tutar. Bayi diğer başvuru sahibinin adını veya teklif tutarını göremez.
 - **Destek ve eğitim.** Talep ve arızalar [Destek Masası](destek-masasi.md) üzerinden izlenir. Bayi kendisine açılan eğitime [LMS](lms.md) bağlantısıyla geçer. Eğitimi dijital teslimli bir hizmet olarak portalda satabilirsiniz. Satış siparişi kesinleşince [LMS](lms.md#akademi) erişimi açar. İadede erişim politikaya göre kapanabilir. Verilmiş belgenin iptali ayrı karardır.
 - **İletişim.** Sipariş onayı ve sevk bildirimi işlem iletisidir. Duyuru ve kampanyalar [Pazarlama ve Sadakat](pazarlama-sadakat.md) üzerinden izin ve ret kurallarına göre gönderilir.
 - **Bayinin satış fiyatı.** Portalda gösterilen tavsiye fiyatının bağlayıcı olmadığı açıkça belirtilir. Bayinin kendi satış fiyatı izlenmez ve hiçbir ticari koşul bu fiyata bağlanmaz.
+- **Raporlar.** Hangi bayinin ne aldığını, portalı kimin kullandığını [Raporlar ve Analiz](../platform/raporlar-ve-analiz.md) ekranında görürsünüz.
 
 <a id="edinim"></a>
 

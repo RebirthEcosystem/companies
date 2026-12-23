@@ -2,9 +2,9 @@
 
 **Tedarikçinizin dosyasını kendi düzeninde alın. Rebirth’te hangi bilginin nereye gideceğini bir kez gösterin.**
 
-21 Aralık 2026 · [Rebirth Business](../README.md) · [Entegrasyon Merkezi](entegrasyon.md)
+23 Aralık 2026 · [Rebirth Business](../README.md) · [Entegrasyon Merkezi](entegrasyon.md)
 
-Veri Entegrasyon Stüdyosu, hazır aktarım şablonu bulunmayan tablo dosyalarını, XML ve JSON verilerini stok, cari, fatura ve diğer iş kayıtlarına dönüştürmenizi sağlar. Stüdyo’yu **Tümü** menüsündeki ortak araçlardan veya çalıştığınız kayıt ekranından açabilirsiniz. Stok ekranından başladığınızda hedef kayıt türü hazır gelir.
+Veri Entegrasyon Stüdyosu, hazır aktarım şablonu bulunmayan tablo dosyalarını, XML ve JSON verilerini stok, cari, fatura ve diğer iş kayıtlarına dönüştürmenizi sağlar. Stüdyo’yu çalıştığınız listedeki **İçe aktar** düğmesinden, aramadan veya Tezgâh’ta **Tümü** menüsündeki ortak araçlardan açabilirsiniz. Stok ekranından başladığınızda hedef kayıt türü hazır gelir.
 
 ## Yapay zekâ alanları önerir, eşlemeyi siz seçersiniz
 
@@ -25,6 +25,12 @@ Almanya’daki tedarikçiniz yeni fiyat listesini gönderdi. Stüdyo sütun baş
 Önizlemede kaynak satırla oluşacak kaydı karşılaştırın. Dördüncü satırdaki eksik stok kodunu tamamlayın. Beşinci satırdaki ürünün ikinci satırla aynı olup olmadığını inceleyin. Stüdyo eksik zorunlu alanları gösterir ve mükerrerlik şüphesi taşıyan kayıtları kararınıza sunar.
 
 Sayı ve tarih biçimlerini, birim dönüşümlerini ve alan eşlemelerini kontrol ettikten sonra şablonu tedarikçi adıyla kaydedin. Sonraki dosyada aynı kurallar yeniden uygulanır. Beklenen bir sütun değişmişse aktarım öncesi doğrulamada farkı görürsünüz.
+
+### Mevcut ürünlerimin üzerine yazılır mı?
+
+Aktarımın başında yalnız yeni kayıt mı açılacağını, mevcutların mı güncelleneceğini, ikisinin birden mi yapılacağını seçersiniz. Kaydın hangi alana göre eşleşeceğini de siz belirlersiniz. Provada her satırın eski ve yeni değerini yan yana görür, istemediğiniz satırı çıkarırsınız. **Dosyadaki boş hücre mevcut bilgiyi silmez.** Silmesini isterseniz provada ayrıca gösterilir.
+
+Aktarılamayan satırları nedeniyle indirir, düzeltip aynı aktarıma geri verirsiniz; yazılmış satır ikinci kez yazılmaz. Süren aktarımı durdurabilir, kalanını sonra sürdürebilirsiniz. Durdurmak yazılmış kayıtları geri almaz.
 
 ## İlişkili kayıtlar nasıl oluşur?
 

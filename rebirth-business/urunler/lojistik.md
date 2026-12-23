@@ -8,7 +8,7 @@ Bayi telefonda. Depo 50 sandalye göndermiş, bayi 30 tane saymış. [Destek Mas
 
 Rebirth Lojistik’te sipariş satırından kolinin içine, taşıyıcının son bildiriminden teslim alan kişinin imzasına kadar ilerleyebilirsiniz. Kendi aracınızla çıktığınız seferleri de aynı yerden izler, ay sonunda taşıyıcının faturasını ve size aktardığı tahsilatları gönderi gönderi kontrol edersiniz.
 
-21 Aralık 2026 · [Rebirth Business](../README.md) · [Depo](#depo) · [Teslimat](#teslimat) · [Hesap kontrolü](#hesap) · [Şirket ve bağlantı](#ortam)
+23 Aralık 2026 · [Rebirth Business](../README.md) · [Depo](#depo) · [Teslimat](#teslimat) · [Hesap kontrolü](#hesap) · [Şirket ve bağlantı](#ortam)
 
 *Mobilya A.Ş. siparişleri, taşıyıcı teklifleri ve tutarlar örnektir.*
 
@@ -38,6 +38,10 @@ Etiket bedeli şirketin belirlediği sınır içindeyse sevkiyat sorumlusu işle
 
 Kendi taşıyıcı anlaşmanızla çıkan kolilerle pazaryeri anlaşmasını kullananları aynı listede görürsünüz. Gönderiyi açtığınızda hangi anlaşmanın kullanıldığı bellidir. Pazaryerinin anlaşmalı etiketi [Orbit’in](orbit.md) pazaryeri bağlantısından gelir.
 
+### Bugün kargoya ne verdik?
+
+Gün sonunda taşıyıcıya verilecek kolileri listeler, teslim listesini yazdırır, bağlantı destekliyorsa kurye çağırırsınız. “Liste hazır” ile “Taşıyıcı teslim aldı” ayrı durumlardır. Gönderi açmadan da kargo fiyatı hesaplayabilirsiniz; sonucun tahmin mi, taşıyıcının teklifi mi olduğu yazar.
+
 ### Mağazada satılıp depodan çıkan ürünler
 
 [POS sepetinde](pos.md#satis) sandalyeleri mağazada teslim edip masa için **Sonra teslim** seçtiğinizde masa Ticari Çekirdek’te sipariş olur. Depo bu siparişi sevk ettiğinde masanın taşıma ve teslim kayıtlarını Lojistik’te izlersiniz.
@@ -64,7 +68,7 @@ Ret kaydı siparişi veya stoku değiştirmez. Yetkili kişi ERP’de yeniden se
 
 ### Şoförün telefonunda bugünkü duraklar
 
-Kendi aracınızla dağıtım yapıyorsanız aracı, şoförü ve bayileri aynı seferde toplarsınız. Şoför önerilen sırayı değiştirebilir. Merkez Bayi’de imzayı alıp kurulumu işaretler. Kuzey Bayi’de kısmi teslimi fotoğrafla kaydeder. Batı Bayi’ye geçerken hangi durakta ne kaldığını telefonunda görür.
+Kendi aracınızla dağıtım yapıyorsanız aracı, şoförü ve bayileri aynı seferde toplarsınız. Sefer saatleri [ortak takvimde](../platform/hizmetler.md#takvim) şoförün gününü ayırır. Şoför önerilen sırayı değiştirebilir. Merkez Bayi’de imzayı alıp kurulumu işaretler. Kuzey Bayi’de kısmi teslimi fotoğrafla kaydeder. Batı Bayi’ye geçerken hangi durakta ne kaldığını telefonunda görür.
 
 <img src="gorseller/lojistik-sefer.svg" width="800" alt="Şematik güzergâh ve şoförün telefonunda üç durak. İlkinde kurulum tamamlandı, ikincisinde kısmi teslim var, üçüncüsü sırada.">
 

@@ -2,7 +2,7 @@
 
 **Home’a gidersiniz. Hub ise gittiğiniz her yerde sizinle gelir.**
 
-21 Aralık 2026 · [Rebirth Business](../README.md)
+23 Aralık 2026 · [Rebirth Business](../README.md)
 
 <img src="gorseller/ortak-deneyim.svg" width="760" alt="Hub uygulamaları açar. Üst çubuk çalışma şirketini gösterir. Hesap menüsünden profile ve çalışma şirketi değişimine ulaşılır.">
 
@@ -15,7 +15,7 @@
 | Bugün hangi karar beni bekliyor? | [Home](../urunler/home.md) üzerinde T-826 teklifinin iskonto onayını görürsünüz. |
 | Ürünün ölçülerine nereden bakarım? | [Hub](../urunler/hub.md) üzerinden AI Files’a geçip M2 sandalye belgesini açarsınız. |
 | Fiyatı ve stoğu nasıl karşılaştırırım? | [Tezgâh](tezgah.md) üzerinde teklifi, stok kartını ve önceki satışları birlikte incelersiniz. |
-| Satış ekibine yeni biri katılırsa? | Boş hak yoksa ticari yetkili [Store](../urunler/store.md) üzerinden ek kullanıcı hakkı alır. |
+| Satış ekibine yeni biri katılırsa? | Boş hak yoksa satın alma yetkilisi [Store](../urunler/store.md) üzerinden ek kullanıcı hakkı alır. |
 | Yeni çalışan hangi işlemleri yapabilir? | Yetkili yönetici [Yönetim Merkezi](../urunler/yonetim.md) üzerinden kullanıcı hakkını atar, rol ve şube kapsamını belirler. |
 
 Doğrudan ERP’deki teklifi açabilirsiniz. Home’a uğramak gerekmez. Hangi yoldan gelirseniz gelin teklif kendi şirketinde kalır ve her işlem için yetkiniz kontrol edilir.
@@ -30,8 +30,10 @@ Doğrudan ERP’deki teklifi açabilirsiniz. Home’a uğramak gerekmez. Hangi y
 
 | Aradığınız | Nerede bulursunuz? |
 |---|---|
-| Benden ne bekleniyor? | **İşlerim** tüm atamalarınızı gösterir. Home’daki **Bekleyen işlerim** bunları özetler. Tezgâh’ta **Bekleyenler** yalnızca bulunduğunuz alanı gösterir. |
+| Benden ne bekleniyor? | **İşlerim** tüm atamalarınızı gösterir. Home’daki **Bekleyen işlerim** bunları özetler. Bir iş alanının bütün kuyruğunu görmek için Tezgâh’ta **Bekleyenler**i açarsınız. |
 | Nerede kalmıştım? | [Tezgâh](tezgah.md) üzerinde **açık ve yarım işler** arasından taslağınıza dönersiniz. Bir teklifin açık kalması size onay görevi vermez. |
+| Bugün neredeyim? | [AI Calendar](../urunler/ai-calendar.md) toplantı, randevu ve eğitimlerinizi aynı günde gösterir. |
+| İşim nasıl gidiyor? | [Raporlar ve Analiz](raporlar-ve-analiz.md) kullandığınız uygulamaların raporlarını toplar. |
 | Ne oldu? | [Bildirim Merkezi](../urunler/bildirim.md) isteğin geldiğini haber verir. Bildirimi okuduğunuzda onay hâlâ bekler. |
 
 [Otomasyon hizmeti](hizmetler.md) onay, inceleme ve devir görevlerini izler. [WORK](../urunler/work.md) ekip ve proje görevlerini yönetir. İşlerim iki kaynaktaki atamaları birlikte gösterir. Home’daki özetten, Tezgâh’tan veya İşlerim’den aynı göreve dönersiniz. Proje görevinin [dayanağı değiştiğinde](../urunler/work.md#dayanak) WORK sizi uyarır. Bağlı kaydın ayrıntılarını yalnız yetkiniz varsa görürsünüz. Teklifin gönderim saati geldiğinde [teknik iş kuyruğu](olay-ve-isleme-altyapisi.md) arka plan işlemini yürütür.
@@ -47,7 +49,33 @@ Doğrudan ERP’deki teklifi açabilirsiniz. Home’a uğramak gerekmez. Hangi y
 | Onay kaydedilmiş sürüme bağlanır | Kaydedilmemiş değişiklik onayın konusu olmaz. |
 | Başka cihazda devam | Yalnız sunucuya güvenle kaydedilmiş taslak başka cihazda “yarım iş” olarak devam ettirilebilir. Cihazda kalan değişiklik için vaat yoktur. |
 
-**Telefonda** Home, İşlerim, Bildirim ve çalışma şirketi değişimi vardır; Tezgâh yoktur. Teknisyen ve öğrenen listeleri İşlerim’in alan görünümüdür.
+<a id="telefon"></a>
+
+## Telefonda tek Rebirth uygulaması
+
+Ekin Bayi’nin menteşesi için yola çıkan teknisyen uygulamayı açtığında o günün servis işlerini görür. Şoför duraklarını, satış temsilcisi müşterilerini, işletme sahibi onaylarını ve kasasını görür. Hepsi aynı uygulamayı kullanır.
+
+<img src="gorseller/telefon-roller.svg" width="800" alt="Aynı Rebirth uygulaması teknisyende servis işlerini, şoförde durakları, işletme sahibinde onayları ve günün özetini açıyor.">
+
+- **Okur ve kısa işi bitirirsiniz.** Yetkili olduğunuz kaydı telefonda açar; onay verir, teklif hazırlar, tahsilat girer, belge fotoğrafı eklersiniz. Yüzlerce satırlık giriş ve toplu işlemler masaüstünde kalır. Şirketiniz bazı kayıtları telefona kapatabilir.
+- **Masaüstünde devam edersiniz.** Telefona uygun olmayan bir işte özeti görür, taslağı kaydedersiniz. Masaüstünü açtığınızda yarım işiniz sizi bekler.
+- **Söyleyerek açarsınız.** “Deniz Otelcilik’i aç” veya “Geçen ayki faturasını göster” yazmanız yeter. [AI Asistan](ai-asistan.md) kaydı bulur ve taslağı hazırlar. Kesinleştiren sizsiniz.
+- **Saha işi internetsiz sürer.** Teknisyenin formu, şoförün teslim kaydı ve fotoğraflar bağlantı gelince eşitlenir. Çakışan kayıt silinmez, incelemeye gider.
+- **Büyük kararda yeniden doğrularsınız.** Yüksek tutarlı onayda kimliğiniz tekrar sorulur, iş masaüstüne gönderilmez.
+
+Home, İşlerim, Bildirimler, arama ve çalışma şirketi değişimi her rolde aynıdır. Tezgâh telefonda yoktur. [AI Identity](../urunler/ai-identity.md), [AI Mail](../urunler/ai-mail.md), [AI Contacts](../urunler/ai-contacts.md), [AI Files](../urunler/ai-files.md) ve [AI Calendar](../urunler/ai-calendar.md) kendi uygulamalarıyla gelir. Kasa, atölye istasyonu ve el terminali ayrı cihaz ekranlarıdır.
+
+Eski uygulama sürümü önce güncelleme uyarısı alır, destek süresi bitince güncellenmeden açılmaz. Düğümünüzün henüz desteklemediği iş telefonda görünmez.
+
+## Her ekranda bildiğiniz kolaylıklar
+
+| İhtiyaç | Nasıl karşılanır? |
+|---|---|
+| Sık açtığım kayıt | Yıldızladığınız kayıt ve görünümler **Favoriler**de ve aramada görünür. Erişiminiz kalkarsa favori de kaybolur. |
+| Yeni kayıt | Yeni kayıt açmaya uygun ekranlarda **Yeni** hep görünür yerdedir. |
+| Yanlışlıkla silmek | Taslak ve kesinleşmemiş kayıt belirli bir süre geri alınır. Kesinleşmiş mali kayıt silinmez, düzeltme işlemiyle değişir. |
+| Eski hâline dönmek | Sürümü olan sayfa, şablon ve akışta iki sürümü karşılaştırır, eskisinden yeni taslak açarsınız. |
+| Yardım | **Yardım ve destek** bulunduğunuz ekranın yardımını, yenilikleri ve destek isteğini açar. Ekran görüntüsü ve kayıt kendiliğinden gönderilmez. |
 
 ## Toplu karar ekranı
 
@@ -62,6 +90,10 @@ Her satırda kararın dayanağını ve sonucunu inceleyin. Birden fazla şirketi
 ERP’de bu ekranı **Rebirth Otomasyon, Meridian veya WORK satın almadan** kullanabilirsiniz. Ekip talepleri elle girdiğinde de aynı incelemeyi yaparsınız. [Otomasyon’un tahsilat örneğinde](../urunler/otomasyon.md#toplu-karar-ekranı) ise aynı ekran, ajanın önerdiği alıcıları ve her birine gidecek iletiyi gösterir.
 
 ## Ortak araçlar
+
+**[Raporlar ve Analiz](raporlar-ve-analiz.md)** — Kullandığınız uygulamaların raporlarını iş sorularıyla listeler. Uygulamadaki **Raporlar** satırı aynı ekranı süzülü açar.
+
+**[Kişi ve kuruluşlar](kisi-ve-kurulus.md#liste)** — Tanıdığınız kişi ve kuruluşları cari hesap açmadan bulursunuz.
 
 **[Bağlantılarım](../urunler/baglantilarim.md)** — Kişisel ve kurumsal bağlantıların izinlerini, sağlığını, tüketimini ve kaldırma etkisini gösterir. Kişisel bağlantılar Rebirth Hesabı’ndan, şirket bağlantıları Yönetim Merkezi’nden yönetilir.
 

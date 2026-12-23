@@ -4,11 +4,11 @@
 
 Kişi ve Kuruluş Hizmeti, Rebirth uygulamalarının aynı kişi ve kuruluşla ilgili işleri birbirine bağlamasını sağlar. Atlas Yapı için teklif hazırlarken satın alma sorumlusu Selin Akın’ı seçersiniz. Selin yarın teslimat adresi için destek talebi açtığında ekip, izinli kuruluş kaydından onun görevini görebilir. Teklif fiyatını görebilmesi için ayrıca yetkisi gerekir.
 
-21 Aralık 2026 · [Katman 2 · Ortak hizmetler](hizmetler.md) · [Rebirth Business](../README.md)
+23 Aralık 2026 · [Katman 2 · Ortak hizmetler](hizmetler.md) · [Rebirth Business](../README.md)
 
 <img src="gorseller/contacts-ortak-kisi.svg" width="800" alt="Selin Akın ortak kişi bağlantısıyla ERP’de teklif alıcısı, CRM’de karar veren ve Destek Masası’nda talep sahibi.">
 
-[C2C Pazaryeri’nde](../urunler/c2c.md) bireysel üyelik pazarda kalır. Operatör üyeye bir hizmet faturası kesecekse kişi ortak kayda bağlanır. Kurumsal satıcının kuruluş bilgisi burada, ticari hesabı ERP’de tutulur.
+[C2C Pazaryeri’nde](../urunler/c2c.md) bireysel üyelik pazarda kalır. Operatör üyeye bir hizmet faturası kesecekse kişi ortak kayda bağlanır. Kurumsal satıcının kuruluş bilgisi burada, cari hesabı Ticari Çekirdek’te tutulur.
 
 ## Kişiyi bir kez tanıyın, görevini tarihiyle saklayın
 
@@ -22,11 +22,11 @@ Kişi ve Kuruluş Hizmeti, Rebirth uygulamalarının aynı kişi ve kuruluşla i
 
 Selin başka bir kuruluşta da görev yapabilir. Yeni bir görev eklerken kuruluşu ve tarihi seçersiniz. Haziran teklifini açtığınızda o günün muhatabı Mehmet’i, bugün yeni teklif hazırlarken Selin’i görürsünüz. Borçlar, satış fırsatları ve destek geçmişi Selin’in yeni iş yerine taşınmaz.
 
-Bir kişinin görevi bittiğinde [CRM’de rol aldığı açık fırsatları](../urunler/crm.md#hesap) inceleyebilirsiniz. Yeni görev, önceki fırsatlardaki karar veren kişiyi geriye dönük değiştirmez. Aday kişi ve kuruluş burada tanımlanır. Ticari ilişki doğduğunda cari hesabı ERP’de açarsınız.
+Bir kişinin görevi bittiğinde [CRM’de rol aldığı açık fırsatları](../urunler/crm.md#hesap) inceleyebilirsiniz. Yeni görev, önceki fırsatlardaki karar veren kişiyi geriye dönük değiştirmez. Aday kişi ve kuruluş burada tanımlanır. Ticari ilişki doğduğunda cari hesabı Ticari Çekirdek’te açarsınız; bunun için ERP edisyonu gerekmez.
 
 ## Her uygulama kendi işini yönetir
 
-[ERP](../urunler/erp.md) cari hesabı ve ticari belgeleri, [CRM](../urunler/crm.md) fırsatı, [Destek Masası](../urunler/destek-masasi.md) talebi, [AI Mail](../urunler/ai-mail.md) yazışmayı yönetir. Her biri yetkiniz dahilinde ilgili kişiyi bulur, yeni bir muhatap tanımlar veya mevcut kayda bağlar. Uygulamalar aynı kişi referansını kullanabilir. İlgili belge ve konuşmalar kaynaklarında kalır.
+Ticari Çekirdek cari hesabı, teklifi ve siparişi, [ERP](../urunler/erp.md) fatura ve muhasebeyi, [CRM](../urunler/crm.md) fırsatı, [Destek Masası](../urunler/destek-masasi.md) talebi, [AI Mail](../urunler/ai-mail.md) yazışmayı yönetir. Her biri yetkiniz dahilinde ilgili kişiyi bulur, yeni bir muhatap tanımlar veya mevcut kayda bağlar. Uygulamalar aynı kişi referansını kullanabilir. İlgili belge ve konuşmalar kaynaklarında kalır.
 
 Temel kişi işlemleri için ayrı hizmet lisansı veya [AI Contacts](../urunler/ai-contacts.md) satın almanız gerekmez. AI Contacts kişisel rehber, ilişki hafızası, Rehber Kâhyası ve iletişim görevleri sunar. Bir şirketin Selin’i müşteri temsilcisi olarak kaydetmesi kişisel rehberinizdeki Selin’e ait notları açmaz.
 
@@ -34,7 +34,15 @@ Temel kişi işlemleri için ayrı hizmet lisansı veya [AI Contacts](../urunler
 
 [Markalı akademide](../urunler/lms.md#akademi) dış katılımcı Rebirth Hesabı ile kuruluşu adına girer. Tarihli görev sona erince eski kuruluş yeni eğitimleri göremez. Yeni kuruluş önceki sonuçlara ancak kişi izin verirse ve üreticinin politikası uygunsa erişir.
 
-[Yetkili servis ve alt servis](../urunler/servis-yonetimi.md#ag) birer dış kuruluştur. Teknisyenin hangi kuruluş adına çalıştığı tarihli görevinde görünür. İş emri erişimi ayrıca tanımlanır. Bir kişiyle eşleşme diğer iş emirlerini açmaz.
+[Yetkili servis ve alt servis](../urunler/servis-yonetimi.md#ag) birer dış kuruluştur. Teknisyenin hangi kuruluş adına çalıştığı tarihli görevinde görünür. Servis iş emri erişimi ayrıca tanımlanır. Bir kişiyle eşleşme diğer servis iş emirlerini açmaz.
+
+<a id="liste"></a>
+
+## “Bu kişi kimdi?” sorusuna tek liste
+
+Destek Masası’na yazan biri henüz müşteriniz olmayabilir. **Kişi ve kuruluşlar** listesinde onu adıyla veya kuruluşuyla bulursunuz. Görmeye yetkili olduğunuz ilişkileri de aynı satırda okursunuz: müşteri, tedarikçi, bayi, çalışan. Listeyi [Destek Masası](../urunler/destek-masasi.md), [B2B](../urunler/b2b.md), [CRM](../urunler/crm.md) ve [Servis Yönetimi](../urunler/servis-yonetimi.md) içinden veya aramadan açarsınız. Kişi eklemek cari hesap açmaz.
+
+**Olası mükerrerler** görünümü aynı kişiye ait olabilecek kayıtları yan yana getirir. Birleştirmeye yetkili kişi karar verir. Liste maaşı, bakiyeyi, kişisel notları veya başka şirketle ilişkiyi göstermez. Kişisel rehberiniz [AI Contacts](../urunler/ai-contacts.md) içinde ayrı kalır.
 
 ## Hangi kanaldan ileti gönderilebilir?
 

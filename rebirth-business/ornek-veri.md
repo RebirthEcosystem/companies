@@ -1,6 +1,6 @@
 # Örnek veri kartı
 
-21 Aralık 2026 · [Rebirth Business](README.md) · [Sözlük](sozluk.md) · [Katalog çalışma rehberi](readme_for_agents.md)
+23 Aralık 2026 · [Rebirth Business](README.md) · [Sözlük](sozluk.md) · [Katalog çalışma rehberi](readme_for_agents.md)
 
 **Katalog örnekleri aynı şirketler, kişiler, ürünler ve kayıtlar üzerinden anlatılır.** Bu kart onların tek tanımıdır. Bir sayfada yeni örnek gerekiyorsa önce buraya bakın; aynı kayıt numarası her sayfada aynı kaydı göstermeli.
 
@@ -89,6 +89,8 @@ Varyantlar: ceviz, yeşil, kum.
 | F-2048 | Murat İnşaat'ın ödeme sözüne bağlı fatura. | AI Mail, Otomasyon |
 | #2184 | Ekin Bayi'nin menteşe arızası destek talebi. #2185 aynı mesajdaki fatura kopyası isteği. | Destek Masası, Servis |
 | SE-36 | #2184'ten açılan servis iş emri. | Servis, Destek |
+| 24 Aralık, Ece'nin günü | 09.30 M2 menteşe değerlendirmesi (WORK), 11.00 Deniz Otelcilik görüşmesi (CRM), 14.00 eğitim (LMS), 18.30 kişisel etkinlik. | AI Calendar |
+| M2 SMS kampanyası sonucu | 20 sandalye ek satış × 9.000 TL = 180.000 TL; birim maliyet 6.000 TL ile brüt kâr 60.000 TL; 5.000 TL gönderim gideriyle katkı 55.000 TL. | Raporlar ve Analiz, Pazarlama ve Sadakat |
 | İE-41, İE-42 | Ekin Bayi siparişine bağlı kesim ve montaj üretim iş emirleri. | MRP |
 
 ## Önekler

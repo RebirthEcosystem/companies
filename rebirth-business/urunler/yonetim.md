@@ -2,7 +2,7 @@
 
 **Hangi şirkette, kim, nerede, hangi işlemi yapabilir?**
 
-21 Aralık 2026 · [Rebirth Business](../README.md) · [Ortak çalışma deneyimi](../platform/deneyim.md)
+23 Aralık 2026 · [Rebirth Business](../README.md) · [Ortak çalışma deneyimi](../platform/deneyim.md)
 
 Rebirth Yönetim Merkezi, şirketinizin organizasyonunu, uygulamalarını ve erişim kurallarını tek panelde yönetmenizi sağlar. Şirket sahibi, BT yöneticisi ve görev verdiğiniz yöneticiler aynı paneli kendi yetkileriyle kullanır. Örneğin bir şube yöneticisi ekibine kullanıcı ekleyebilirken şirketin güvenlik politikalarını yalnızca bu konuda yetkili yönetici değiştirebilir.
 
@@ -20,7 +20,7 @@ Mobilya A.Ş. perakende ve toptan satış yapıyor. Antalya şubesi iki işletme
 
 <img src="gorseller/yonetim-organizasyon.svg" width="720" alt="Perakende ve toptan satış işletmeleri aynı Antalya şubesini kullanıyor. Ana depo ile showroom bu şubeye bağlı.">
 
-Şirketin işletmelerini, şubelerini, birimlerini, depolarını ve tesislerini aynı görünümde incelersiniz. Mali takvimi ve dönemleri tanımlar, bağlantısı eksik birimleri görürsünüz. Bir şubenin birden fazla işletmeye hizmet vermesi, çalışanlarına tüm işletmelerin kayıtlarını açmaz.
+Şirketin işletmelerini, şubelerini, birimlerini, depolarını ve tesislerini aynı görünümde incelersiniz. Mali takvimi ve dönemleri tanımlar, bağlantısı eksik birimleri görürsünüz. Çalışma saatlerini ve tatil günlerini burada bir kez girersiniz; [ortak takvim](../platform/hizmetler.md#takvim) ve Destek Masası aynı kaydı okur. Yapıyı liste veya **şema** olarak açarsınız. Bir şubenin birden fazla işletmeye hizmet vermesi, çalışanlarına tüm işletmelerin kayıtlarını açmaz.
 
 Birim ağacı müşterinin ekip yapısını gösterir. Örneğin aynı müşteri hizmetleri birimi iki şirkete hizmet verebilir. Çalışanların hangi talepleri görebileceğini ve hangi şirket adına yanıt verebileceğini her şirkette ayrı ayrı belirlersiniz.
 
@@ -31,7 +31,7 @@ Birim ve yönetici ilişkilerini geçerlilik tarihleriyle burada tutarsınız. [
 Bir çalışanı organizasyona kaydetmek, ona uygulama erişimi vermekten ayrı bir işlemdir. Örneğin Rebirth Hesabı olmayan bir usta, organizasyon kaydına bağlı kartı veya PIN’iyle MRP atölye istasyonunda yetkili olduğu [üretim iş emrine](mrp.md#atolye) çalışma bildirimi yapabilir. Kişi ve cihaz ayrı kaydedilir. İstasyonun tanınması tek başına işlem yetkisi vermez. Dışarıdan hizmet veren bir mali müşavir ise çalışan kadrosuna eklenmeden belirli bir dönem için yetkilendirilebilir.
 
 1. **Davet edin.** Kişinin [Rebirth Hesabı](hesap.md) ile şirket üyeliğini ilişkilendirin. Kapalı ağda düğümün yerel hesabını kullanın.
-2. **Uygulamayı atayın.** Şirketin sahip olduğu kullanıcı haklarından birini kişiye ayırın. Kapasite yetersizse ticari yetkili [Store](store.md) üzerinden ek hak alabilir.
+2. **Uygulamayı atayın.** Şirketin sahip olduğu kullanıcı haklarından birini kişiye ayırın. Kapasite yetersizse satın alma yetkilisi [Store](store.md) üzerinden ek hak alabilir.
 3. **Kapsamı belirleyin.** Grup ve rollerle hangi şubede, hangi kayıtlar üzerinde, hangi işlemlerin yapılabileceğini ve erişimin süresini belirleyin.
 4. **Sonucu kontrol edin.** Kişinin tüm atamaları birlikte değerlendirildiğinde hangi yetkileri kazanacağını inceleyin.
 
@@ -51,7 +51,7 @@ Bir çalışanı organizasyona kaydetmek, ona uygulama erişimi vermekten ayrı 
 
 ### Servis ağında kim hangi işi görür?
 
-[Yetkili servis ve alt servis](servis-yonetimi.md#ag) teknisyenleri kendi Rebirth Hesaplarıyla kuruluşları adına girer. Erişim yalnız atanan işin paylaşılan bölümüyle sınırlıdır. Rol atayan yöneticinin adresi, fotoğrafları veya iş emrinin içeriğini görebilmesi için ayrıca yetkisi olmalıdır.
+[Yetkili servis ve alt servis](servis-yonetimi.md#ag) teknisyenleri kendi Rebirth Hesaplarıyla kuruluşları adına girer. Erişim yalnız atanan işin paylaşılan bölümüyle sınırlıdır. Rol atayan yöneticinin adresi, fotoğrafları veya servis iş emrinin içeriğini görebilmesi için ayrıca yetkisi olmalıdır.
 
 ### Erişim Gezgini
 
@@ -69,7 +69,7 @@ Muhasebe birimini Finans altına taşıdığınızda Nur Aras, Finans’a bağl�
 
 <img src="gorseller/yonetim-prova.svg" width="720" alt="Muhasebe birimini taşımadan önce Nur’un kazanacağı ödeme hazırlama yetkisi ve kaynak rol gösteriliyor.">
 
-Rol, grup veya birim değişikliğinde kazanılan ve kaybedilen izinleri karşılaştırırsınız. Geçici vekâletlerde kapsamı ve bitiş tarihini seçer, aynı kişide birleşmemesi gereken görevleri kontrol edersiniz.
+Rol, grup veya birim değişikliğinde kazanılan ve kaybedilen izinleri karşılaştırırsınız. Geçici vekâletlerde kapsamı ve bitiş tarihini seçer, aynı kişide birleşmemesi gereken görevleri kontrol edersiniz. Çalışan izne çıkarken vekilini kendisi önerebilir.
 
 ### Ayrılış ve iş devri
 
@@ -113,17 +113,25 @@ Başka bir kuruluşun çalışanı kendi [Rebirth Hesabı](hesap.md) ile, kurulu
 
 [B2B portalında](b2b.md#erisim) dış taraf erişimini satıcı şirket, portal ve bayi kuruluşuyla sınırlarsınız. Çalışan kendi [Rebirth Hesabı](hesap.md) ile girer ve geçerli görevi olan kuruluşu seçer. Bayinin portal yöneticisi bu sınırlar içinde sipariş, onay ve ekstre rollerini ayrı ayrı verir. Görev bitince ilgili erişim kapanır. Satıcının portal ayarlarını yönetme yetkisi bayi bakiyelerini veya siparişlerini okuma hakkı vermez.
 
+<a id="kurumsal-giris"></a>
+
+### Çalışanlarımız şirket hesabıyla girebilir mi?
+
+Kurumunuzun kullandığı kimlik sağlayıcısını **Kurumsal giriş** ile bağlarsınız. Çalışan şirket hesabıyla giriş yapar, rolünü ve yetkisini yine Yönetim Merkezi belirler. Sağlayıcıya ulaşılamazsa yöneticinin yerel kurtarma girişi açık kalır.
+
+**Şirketinizin alan adını doğruladığınızda** o adresle kişisel Rebirth Hesabı açmış çalışanlara haber gider. Kişi hesabını şirkete bırakır ya da adresini değiştirip kişisel olarak sürdürür. Seçim yapana kadar hesap kişisel kalır, içindeki veriler şirkete geçmez.
+
 ## Şirketin diğer yönetim alanları
 
 | Alan | Burada ne yaparsınız? |
 |---|---|
 | Uygulamalar | Şirkette etkin uygulamaları ve bunlara kimlerin eriştiğini incelersiniz. |
 | [Lisanslar ve Abonelikler](../platform/lisans-denetimi.md) | Kullanıcı kapasitesini, atamaları ve yenileme tarihlerini izlersiniz. Satın alma ve yenileme için Store’a geçersiniz. Lisans Merkezi hakkın kaynağıdır; Yönetim Merkezi düğümdeki tahsisi ve kişiye atamayı, Store edinme ve talepleri gösterir. |
-| Güvenlik | Şirketin doğrulama koşullarını, erişim risklerini ve yönetici erişimini kurtarma seçeneklerini kontrol edersiniz. |
+| Güvenlik | Şirketin doğrulama koşullarını, [kurumsal girişi](#kurumsal-giris), alan adlarını, erişim risklerini ve yönetici erişimini kurtarma seçeneklerini kontrol edersiniz. |
 | [Yapay zekâ ve Ajanlar](../platform/rebirth-ai.md) | Hangi ajanın hangi şirket verisini okuyabileceğini, ne önerebileceğini ve hangi işlemler için onay isteyeceğini belirlersiniz. |
 | Bağlantılar | [Bağlantılarım](baglantilarim.md) üzerinden şirket hesaplarını, kullanım izinlerini ve bir bağlantıyı kaldırmanın etkisini incelersiniz. |
 | [Yapılandırma](../platform/yapilandirma.md) | Şirketin ortak tanımlarını, varsayılanlarını ve uygulamaların kullandığı politikaları düzenlersiniz. |
-| [Denetim](../platform/denetim.md) | Bir yetkiyi kimin, ne zaman ve hangi kapsamda değiştirdiğini izlersiniz. |
+| [Denetim](../platform/denetim.md) | Bir yetkiyi kimin, ne zaman ve hangi kapsamda değiştirdiğini, başarısız girişleri ve yeni cihazları izlersiniz. |
 
 ## Yönetimin sınırları
 

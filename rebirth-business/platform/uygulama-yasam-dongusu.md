@@ -2,14 +2,14 @@
 
 **Bir uygulamayı ilk kez açmadan önce kimin kullanacağını, kapatmadan önce de hangi işlerin etkileneceğini görürsünüz.** Rebirth, satın alma, kurulum, erişim ve veri yönetimini ayrı adımlarda ele alır.
 
-21 Aralık 2026 · [Ortak deneyim](deneyim.md) · [Rebirth Business](../README.md)
+23 Aralık 2026 · [Ortak deneyim](deneyim.md) · [Rebirth Business](../README.md)
 
 ## İlk destek talebine kadar
 
 Mobilya A.Ş. destek ekibini kuruyor. [Destek Masası](../urunler/destek-masasi.md) için ayrıca ERP edisyonu satın alması gerekmiyor. Ekip lideri önce aramada uygulamayı buluyor.
 
 - **Şirkette hak varsa** erişim isteği yetkili şirket yöneticisine gider.
-- **Yeni uygulama veya ek kapasite gerekiyorsa** satın alma talebi [Çatı](cati.md) üzerindeki ticari yetkiliye gider. Yetkili [Store](../urunler/store.md) üzerinden edinimi tamamlar.
+- **Yeni uygulama veya ek kapasite gerekiyorsa** satın alma talebi kurumunuzun satın alma yetkilisine gider. Yetkili [Store](../urunler/store.md) üzerinden edinimi tamamlar.
 
 | Adım | Ne olur? |
 |---|---|

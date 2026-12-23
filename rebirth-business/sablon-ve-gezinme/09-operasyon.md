@@ -402,6 +402,8 @@ Hepsi **varsayım**.
 
 ## 10. Katalog sayfalarına sonra işlenecekler
 
+**İşlendi (23 Aralık).** Bu listedeki maddeler katalog sayfalarına aktarıldı.
+
 - `servis-yonetimi.md`: yalın "iş emri" → "servis iş emri" (Ç6); ~~fotoğraf imhası ortak dosya hizmetinde (Ç7)~~ işlendi, 22 Aralık.
 - `destek-masasi.md`: "SLA", "hizmet taahhüdü" → "hizmet seviyesi" (Ç8).
 - `c2c.md`: mutabakatın operasyonel ve finansal kısmı (Ç10).

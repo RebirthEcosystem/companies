@@ -2,7 +2,7 @@
 
 **E-belge hizmeti geri geldi. Peki bekleyen faturalarınız ne oldu?**
 
-20 Aralık 2026 · [Sistem çekirdeği](cekirdek.md) · [Rebirth Business](../README.md)
+23 Aralık 2026 · [Sistem çekirdeği](cekirdek.md) · [Rebirth Business](../README.md)
 
 Mobilya A.Ş. satışa devam ederken e-belge sağlayıcısı yanıt vermeyi keser. Muhasebe ekibi [Home](../urunler/home.md) üzerinden hangi faturaların beklediğini görür. Teknik ekip bağlantıyı inceler. Hizmet geri geldiğinde Rebirth, teslimi doğrulanan faturaları ayırır ve sonucu belirsiz kalanları incelemeye sunar.
 
@@ -94,7 +94,7 @@ Yedekler müşterinin anahtarıyla şifrelenir. Yedekleme görevi, içeriği oku
 
 Saat 14.55’te bağlantı yeniden çalışır. Üç fatura henüz gönderilmemiştir. Diğer iki faturanın ise sağlayıcıya ulaşıp ulaşmadığı bilinmez. Rebirth bu iki belgeyi yeniden göndermeden önce durumlarını sorgular. Sorgu yapılamazsa veya sonuç belirsiz kalırsa [yetkili kişinin incelemesine](olay-ve-isleme-altyapisi.md) bırakır.
 
-Muhasebe ekibi rapordan doğrudan bu iki kayda gider. Sonuçlar doğrulandıkça rapor güncellenir. Yeterli kanıt olmadan mükerrer gönderim olmadığı söylenmez. **Teknik kesinti bittiğinde iş takibi açık kalabilir.**
+Muhasebe ekibi **Kesinti raporu**nu bildirimden veya Home’daki uyarıdan açar ve doğrudan bu iki kayda gider. Sonuçlar doğrulandıkça rapor güncellenir. Yeterli kanıt olmadan mükerrer gönderim olmadığı söylenmez. **Teknik kesinti bittiğinde iş takibi açık kalabilir.**
 
 ## Rebirth Status
 

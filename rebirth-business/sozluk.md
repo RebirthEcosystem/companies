@@ -1,6 +1,6 @@
 # Rebirth sözlüğü
 
-21 Aralık 2026 · [Rebirth Business](README.md) · [Örnek veri](ornek-veri.md) · [Katalog çalışma rehberi](readme_for_agents.md)
+23 Aralık 2026 · [Rebirth Business](README.md) · [Örnek veri](ornek-veri.md) · [Katalog çalışma rehberi](readme_for_agents.md)
 
 **Bu sayfa katalogda kullandığımız kavramları tek cümleyle tanımlar.** Aynı sözcük iki farklı şeyi anlatıyorsa niteleyicisiyle ayrı satırda durur. Ürün sayfalarındaki bir terim bu tanımla çelişiyorsa sözlük esas alınır.
 
@@ -16,7 +16,9 @@
 | Görüntüleme kapsamı | Hangi şirketlerin kayıtlarını birlikte görebileceğiniz. | [Şirket Yapısı](platform/sirket-yapisi-ve-calisma-baglami.md) | Çalışma şirketi |
 | Çalışma şirketi | Sıfırdan başlattığınız işlemin hangi şirket adına açılacağı. Komutun adı **Çalışma şirketini değiştir**. | [Şirket Yapısı](platform/sirket-yapisi-ve-calisma-baglami.md) | Görüntüleme kapsamı |
 | Kayıt bağlamı | Açtığınız mevcut kaydın kendi şirketi. Kayıt açmak çalışma şirketini değiştirmez. | [Şirket Yapısı](platform/sirket-yapisi-ve-calisma-baglami.md) | Çalışma şirketi |
-| Görev (pozisyon) | Kişinin bir kuruluştaki tarihli unvanı veya rolü. | [Kişi ve Kuruluş](platform/kisi-ve-kurulus.md) | Görev (iş) |
+| Görev (pozisyon) | Kişinin bir kuruluşta belirli tarihler arasında üstlendiği iş, örneğin satın alma sorumluluğu. | [Kişi ve Kuruluş](platform/kisi-ve-kurulus.md) | Unvan, rol, görev (iş) |
+| Unvan | Sözleşmede veya kartvizitte yazan ad. Yetki vermez. | [HR](urunler/hr.md) | Rol |
+| Rol | Kişiye atanan yetkilerin adı. | [Yönetim Merkezi](urunler/yonetim.md) | Unvan |
 | Görev (iş) | Birine atanmış yapılacak iş. | [İşlerim](platform/islerim.md), [WORK](urunler/work.md) | Görev (pozisyon) |
 | Dış taraf erişimi | Başka bir kuruluşun çalışanının kendi Rebirth Hesabıyla, kuruluşu adına tarihli görevle ve sınırlı erişimle çalışması. Yönetim Merkezi yeteneğidir. | [Yönetim Merkezi](urunler/yonetim.md) | Kullanıcı hakkı |
 | Hizmet kimliği | Şirket adına çalışan otomasyon veya ajanın kimliği; sorumlusu, amacı ve yetkileri vardır. | [Otomasyon](urunler/otomasyon.md), [Yönetim Merkezi](urunler/yonetim.md) | Kişi adına çalışan ajan |
@@ -30,7 +32,10 @@
 | Karar kartı | Bir kararın sonucu ve dayanaklarıyla göründüğü kart. İşlerim'de ve kaynak kayıtta aynıdır; ikisinden de karar verilir. Bildirim ve Home karar vermez, karar kartına götürür. | [Karar ve Onay](platform/karar-ve-onay.md) | Bildirim |
 | İşlerim | Size atanan görevleri ve onayları tek listede gösteren ortak ekran. Sekmeler: Onayımda · Bana atanan · Beklediklerim. | [İşlerim](platform/islerim.md) | Lisans işleri |
 | Bekleyen işlerim | İşlerim'in Home'daki özet kartı. | [Home](urunler/home.md) | — |
-| Bekleyenler | İşlerim'in Tezgâh'taki, o iş alanına ait görünümü. Operasyon kuyrukları burada değil, Kayıtlar ve İzleme bölümlerindedir. | [Tezgâh](platform/tezgah.md) | Operasyon kuyruğu |
+| Bekleyenler | Tezgâh'ta bir iş alanının, yetkiniz içindeki bütün iş kuyruğu; kime atandığına bakmaz. **Bana atanan** süzgeciyle yalnız size düşenleri görürsünüz. | [Tezgâh](platform/tezgah.md) | İşlerim |
+| Toplantı | Zamanı, katılımcıları ve daveti AI Calendar'da; gündemi, notları ve kararları WORK'te duran tek kayıt. | [AI Calendar](urunler/ai-calendar.md#toplanti), [WORK](urunler/work.md#soz) | Basit etkinlik |
+| Müsaitlik | Kişinin bir saatte uygun olup olmadığı. Neden dolu olduğu yazmaz. | [AI Calendar](urunler/ai-calendar.md) | İzin kaydı |
+| Şirket duyurusu | Yetkili kişinin çalışanlara yazdığı, bitiş tarihi olan kısa haber. | [Bildirim](urunler/bildirim.md#duyuru) | Kampanya |
 | Lisans işleri | Lisans Merkezi'nde KontrolSoft, iş ortağı ve müşteri yetkilisinin lisans talepleri listesi. | [Merkez Paneli](platform/merkez-paneli.md) | İşlerim |
 | İşlem Zinciri | Bir işlemin kim tarafından, kimin adına, hangi yetkiyle yapıldığının ortak kaydı. Uygulamalardaki çalıştırma, teslimat ve çıktı geçmişleri onun görünümleridir. | [Denetim](platform/denetim.md) | Uygulama geçmişi |
 | Tahmin | Söz verilmemiş tarih veya tutar etiketi. | Bütün uygulamalar | Taahhüt |
@@ -40,6 +45,8 @@
 
 | Kavram | Tek cümlede | Nerede | Karıştırılan komşusu |
 |---|---|---|---|
+| Raporlar ve Analiz | Bütün uygulamaların raporlarını gösteren ortak ekran ve hizmet; ayrıca satılmaz. | [Raporlar ve Analiz](platform/raporlar-ve-analiz.md) | Çıktı Merkezi |
+| Ek satış, brüt kâr, kampanya katkısı | Kampanyada üç ayrı ölçü: kontrol grubuna göre fazladan satış, onun kârı ve gider düşülmüş hâli. | [Raporlar ve Analiz](platform/raporlar-ve-analiz.md#olcu) | — |
 | Rebirth Ticari Çekirdek | Her kurumsal kurulumda bulunan ortak ticari temel: kişi ve cari bağı, ürün, stok, fiyat, ticari kurallar, teklif ve sipariş kaydı, stok tahsisi ve rezervasyon. Ayrı satın alınan bir ürün değildir. | [ERP](urunler/erp.md), [Lisans Sistemi](platform/lisans-sistemi.md) | ERP edisyonu |
 | ERP edisyonu | Ticari Çekirdek üzerinde fatura, muhasebe, finans ve e-belge gibi yetenekleri açan sürümlenmiş bileşim. | [Lisans Sistemi](platform/lisans-sistemi.md) | Ticari Çekirdek |
 | Tekil paket | Destek Masası, CMS, Servis Yönetimi veya C2C Pazaryeri'ni gereken çekirdek yetenekleriyle getiren paket. Destek Masası, Servis Yönetimi ve C2C Pazaryeri yalnız kendi işinin faturasını keser; CMS fatura kesmez. | [Lisans Sistemi](platform/lisans-sistemi.md) | ERP edisyonu |
@@ -116,6 +123,8 @@
 ## Adlar ve ekranlar
 
 - **"Merkez"** yalnız ürün ve hizmet adlarında kullanılır: Bildirim Merkezi, İletişim Merkezi, Yönetim Merkezi, Entegrasyon Merkezi, Çıktı Merkezi, Lisans Merkezi, Merkez Paneli. Uygulama içindeki ekranlar "… görünümü" veya işlevini söyleyen bir adla anılır.
+- **Temel uygulamalar** beştir: AI Identity, AI Mail, AI Contacts, AI Files, AI Calendar.
+- **Telefon uygulaması** tektir ve adı Rebirth'tür. Temel uygulamaların kendi uygulamaları vardır.
 - **Destek Masası**'nın adı her yerde "Rebirth Destek Masası" ya da kısaca "Destek Masası"dır.
 - Bildirim Merkezi'nde onay bekleyenler sekmesinin adı **Onaylar**'dır.
 

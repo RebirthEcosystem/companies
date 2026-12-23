@@ -1,6 +1,6 @@
 # Rebirth nedir?
 
-*KontrolSoft Yazılım A.Ş. · Ekosistem ve ürünlere kısa bakış · 21 Aralık 2026*
+*KontrolSoft Yazılım A.Ş. · Ekosistem ve ürünlere kısa bakış · 23 Aralık 2026*
 
 *Bu sürüm, Rebirth’ün kaynaklarına erişimi olmayan okuyucular içindir. Tek başına okunur, bağlantı içermez.*
 
@@ -37,7 +37,7 @@ Kâhyanın önerisini yetkili bir ajan uygulayabilir; bu sınırları gevşetmez
 
 Rebirth’te bir uygulamanın kendi ekranına ve lisansına sahip olması ile ortak altyapıdan bağımsız çalışması farklı şeylerdir.
 
-- **Bireysel uygulamalar:** AI Identity, AI Mail, AI Contacts ve AI Files kurumsal bir Rebirth kurulumu gerektirmeden, yalnız Rebirth Hesabı ile kullanılır. AI Files’ın kişisel alanı bulut kotasıyla sınırlıdır; ekip kitaplıkları kurumsal ortamda açılır.
+- **Bireysel uygulamalar:** AI Identity, AI Mail, AI Contacts, AI Files ve AI Calendar kurumsal bir Rebirth kurulumu gerektirmeden, yalnız Rebirth Hesabı ile kullanılır. AI Files’ın kişisel alanı bulut kotasıyla sınırlıdır; ekip kitaplıkları ve şirket takvimi kurumsal ortamda açılır.
 - **Kurumsal uygulamalar:** Diğer bütün uygulamalar ortak Rebirth altyapısı üzerinde çalışır. Her kurumsal kurulumda **Rebirth Ticari Çekirdek** bulunur: cari hesap, ürün, stok, fiyat, stok tahsisi, teklif ve sipariş kaydı. Ticari Çekirdek ayrı satın alınan bir ürün değildir; ERP edisyonları onun üzerine fatura, muhasebe, finans ve e-belge yeteneklerini ekler.
 - **Her yeteneğin tek bir sahibi vardır.** Kişi ve kuruluş kimlikleri Kişi ve Kuruluş Hizmeti’nde; cari hesaplar, ürünler, stoklar, fiyatlar ve siparişler Ticari Çekirdek’te yönetilir. Destek Masası’nda talep açmak cari hesap oluşturmaz; kişi, ticari ilişki doğduğunda cariye bağlanır. Kurumsal ödeme sözünün tek kaydı cari karttadır; diğer uygulamalar yalnız aday önerir.
 - **Harici sistemler ortak modele bağlanır.** Başka bir ERP kullanan işletmede bağlantı entegrasyon altyapısı üzerinden Ticari Çekirdek’e kurulur; diğer Rebirth uygulamaları harici sistemin veri yapısını bilmez. Varsayılan olarak sipariş ve satış noktası kaydı Rebirth’te, fatura, e-belge ve stok düşümü harici ERP’de tutulur; entegrasyonda esas alınan kaynak sistem belge türü bazında seçilebilir.
@@ -95,6 +95,8 @@ Bulut hesabıyla girişte kimliği Rebirth Login doğrular. Kurumsal kayıtlarda
 | Kişi ve Kuruluş | Aynı insanı farklı şirketlerdeki görevleri ve tarihleriyle tanımlar. Muhatap kaydı için AI Contacts gerekmez. Ticari hesap (cari) Ticari Çekirdek’te tutulur. Bir kişinin kendi verisine ilişkin talepleri de buradan yürür. |
 | Yönetim ve Yapılandırma | Organizasyonu, erişim kurallarını, dış taraf erişimini, ortak tanımları, numara serilerini, politikaları ve tercihleri sunar. |
 | Ortak dosya hizmeti | Her kurulumda bulunur, ayrı bir ürün değildir. Dosyayı kullanıldığı kayda bağlar, sürümü sabitler, saklama süresini, yasal bekletmeyi ve imhayı uygular, dışarıdan gelen dosyayı taramadan açmaz. İmza, doğrulama ve zaman damgası buradadır. |
+| Ortak takvim | Toplantı, randevu, eğitim, görüşme ve seferlerin zamanını ve kişilerin müsaitliğini uygulamalara sunar. İznin türü ve nedeni paylaşılmaz. |
+| Raporlar ve Analiz | Bütün uygulamaların raporlarını tek ekranda toplar. Bir ölçünün tek tanımı vardır, aynı sayı her yerde aynı çıkar. ERP edisyonu gerektirmez. |
 | Çıktı Merkezi | Belge, rapor, etiket ve fiş tasarımını, önizlemeyi ve baskıyı bir araya getirir. |
 | Bildirim ve İletişim | Bildirim kime, ne zaman ve hangi kanaldan ulaşılacağını belirler. İletişim seçilen kanaldaki sağlayıcıyla gönderimi yapar ve teslim sonucunu izler; kayıtlı elektronik posta da bir kanaldır. |
 | Otomasyon hizmeti | Kaynak uygulamanın belirlediği kuralları çalıştırır. Onay, vekâlet, inceleme ve devir görevlerini takip eder. Standart talep yönlendirmesi ve hazır tahsilat taraması bu ortak hizmetle gelir. |
@@ -117,6 +119,8 @@ Bulut hesabıyla girişte kimliği Rebirth Login doğrular. Kurumsal kayıtlarda
 - **Store** uygulama ve eklentileri keşfettiğiniz, lisansları, kullanıcı haklarını ve kapasiteyi edindiğiniz yerdir.
 - **Yönetim Merkezi** şirket yapısını, üyelikleri, rolleri, uygulama erişimlerini ve dış taraf erişimini yönetir. **Bağlantılarım** kişisel ve kurumsal bağlantıların izinlerini, kullanımını ve kaldırılmaları hâlinde nelerin etkileneceğini gösterir.
 - **İşlerim** proje görevleriyle sistemin atadığı inceleme, devir ve onayları üç sekmede gösterir: *Onayımda*, *Bana atanan*, *Beklediklerim*. Kaynak kayıt kapanınca ondan doğan görev de kapanır.
+- **Raporlar ve Analiz** kullandığınız uygulamaların raporlarını iş sorularıyla listeler. Yalnız CRM kullanan bir ekip de kendi raporlarını görür. Her raporda sayının nasıl hesaplandığı yazar.
+- **Telefon uygulaması** iş uygulamalarını tek uygulamada toplar. Teknisyen, şoför ve satış temsilcisi doğrudan kendi işini açar; işletme sahibi onay verir, kayıtlara bakar, teklif hazırlar. Bireysel uygulamalar ayrı uygulamalardır.
 - **Karar ve Onay** işlem öncesinde dayanakları, etkiyi ve istisnaları gösterir. Karar kartı tektir: İşlerim’de ve kaynak kayıtta aynı kart görünür. Onay, onaylanan sürüme bağlıdır. Toplu karar yalnızca bir şirkette önizlenen seçim için geçerlidir.
 - **AI Asistan** bulunduğunuz ekranda veriyi açıklar, kaynaklarını gösterir, öneri veya işlem taslağı hazırlar.
 - **Tasarım sistemi ve uygulama yaşam döngüsü** ortak komutları, erişim noktalarını ve durumları tutarlı kılar. Uygulamayı edinirken, yetkilendirirken veya kaldırırken etkilerini görürsünüz.
@@ -135,12 +139,13 @@ Bulut hesabıyla girişte kimliği Rebirth Login doğrular. Kurumsal kayıtlarda
 
 # Katman 4a — Temel uygulamalar
 
-AI Identity, AI Mail, AI Contacts ve AI Files ile şirket kurmadan ve kurumsal bir Rebirth kurulumu olmadan başlayabilirsiniz. Şirketinizi kurduğunuzda hangi kişisel kayıtlarınızı kuruma taşıyacağınızı tek tek seçersiniz; kişisel kayıtlarınız ve kurum adına eriştiğiniz bilgiler ayrı yetkilerle korunur.
+AI Identity, AI Mail, AI Contacts, AI Files ve AI Calendar ile şirket kurmadan ve kurumsal bir Rebirth kurulumu olmadan başlayabilirsiniz. Şirketinizi kurduğunuzda hangi kişisel kayıtlarınızı kuruma taşıyacağınızı tek tek seçersiniz; kişisel kayıtlarınız ve kurum adına eriştiğiniz bilgiler ayrı yetkilerle korunur.
 
 - **Rebirth AI Identity** parolalarınızı, geçiş anahtarlarınızı ve doğrulama kodlarınızı yönetir. Telefonunuzu kaybettiğinizde hangi hesaplara erişiminizin etkileneceğini gösterir. Desteklenen işlemleri sırlarınızı açıklamadan bir ajana devredebilirsiniz. Rebirth Hesabı’nı kurtarmak kişisel kasayı açmaz.
 - **Rebirth AI Mail** farklı posta kutularındaki sözleri, beklenen yanıtları, yenilemeleri ve riskleri izler. Yazışmayı arşivleseniz bile takip açık kalır. Gelen bir iletiyi sipariş, satış fırsatı veya destek talebi taslağına dönüştürebilirsiniz.
 - **Rebirth AI Contacts** kişiyi adıyla veya birlikte yaptığınız işle bulur. Aynı insanla arkadaşlık, müşterilik ve tedarik ilişkilerinizi kendi izinleriyle gösterir. Şirket adına tuttuğunuz notlar şirkette kalır. Rehber Kâhyası mükerrer kayıtları ve düzeltme önerilerini incelemenize yardımcı olur.
 - **Rebirth AI Files** Rebirth ortamının dosya uygulamasıdır ve ayrıca satılmaz. Genel amaçlı bir bulut deposu olmaya değil, dosyanın hangi teklifte, hangi müşteriyle, hangi ürün veya sözleşmede kullanıldığını bilmeye odaklanır. Dosyaları içeriklerinden bulur, sürümleri ve kullanım yerlerini izler; Dosya Talep Odası eksik belgeleri toplar. Bulut, yerel, hibrit ve harici bulut depolama seçenekleriyle çalışır.
+- **Rebirth AI Calendar** kişisel ve kurumsal zamanınızı tek takvimde gösterir ve ayrıca satılmaz. Toplantı, servis randevusu, eğitim, müşteri görüşmesi ve seferleri aynı günde görürsünüz; her kayıt kendi uygulamasında kalır. Bir iş arkadaşınızın müsait olup olmadığını görürsünüz, nedenini görmezsiniz. Kişisel etkinliğiniz şirkette yalnız “Meşgul” yazar.
 
 # Katman 4b — İş uygulamaları
 
@@ -171,7 +176,7 @@ Aşağıdaki uygulamalar kendi kullanıcı deneyimlerine sahiptir ve Ticari Çek
 - **Rebirth Servis Yönetimi** saha ve atölye onarımlarını, sözleşmeli bakımı ve yetkili servis ağını yönetir. Destek Masası bağlı servis iş emrinin sonucunu alır; müşterinin talebini kapatma kararı Destek Masası’nda kalır.
 
 **Çalışma, insan ve bilgi**
-- **Rebirth WORK** ekip işlerini, görevleri ve projeleri yönetir. Toplantıda verilen sözü sorumluya, teslim tarihine ve ilgili belge sürümüne bağlar. Standart sistem onayları için WORK gerekmez.
+- **Rebirth WORK** ekip işlerini, görevleri ve projeleri yönetir. Toplantının gündemini ve kararlarını tutar, verilen sözü sorumluya, teslim tarihine ve ilgili belge sürümüne bağlar. Standart sistem onayları için WORK gerekmez.
 - **Rebirth HR** personel, özlük, izin ve bordro hazırlığı süreçlerini yönetir. Yönetici izin çakışmalarını değerlendirirken özel personel belgeleri kendi erişim sınırlarında kalır.
 - **Rebirth LMS** çalışan, bayi ve müşteri eğitimlerini hazırlamayı ve ilerlemeyi izlemeyi sağlar. Bir ürün değiştiğinde hangi grubun hangi sürümü öğrendiğini ve hangi dersin yenileneceğini gösterir.
 - **Rebirth Meridian** kişisel ve kurumsal hafızanızı ilişkili sayfalarda kurduğunuz çalışma alanıdır. Belgeleri, görüşmeleri ve canlı iş kayıtlarını birlikte değerlendirir, uzman ajanlarla seçenekleri karşılaştırır, kararın gerekçesini ve sonucunu korursunuz.

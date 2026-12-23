@@ -2,7 +2,7 @@
 
 **İş akışlarınızı kod yazmadan kurun.**
 
-21 Aralık 2026
+23 Aralık 2026
 
 **Rebirth Otomasyon, kaynak ile hedef arasındaki işleyişi yönetir.** Akışı başlatan olayı veya zamanı seçer, hangi koşulda hangi uygulamanın ne yapacağını belirlersiniz. Görsel tasarımcıda uygulama işlemlerini, yapay zekâ ajanlarını ve insan onaylarını birbirine bağlar, her adımın sonucunu izlersiniz.
 
@@ -23,6 +23,8 @@ Görsel akış tasarımcısında adımları katalogdan sürükleyip iki yolu ayn
 Tekrarlanan bir iş için önce **ne zaman**, sonra **hangi koşulda**, son olarak **ne yapılacağını** seçin. Katalogda uygulamalarınızın sunduğu işlemleri bulursunuz. Her sabah aynı kontrolü çalıştırabilir veya stok hareketi kaydedildiği anda harekete geçebilirsiniz.
 
 <img src="gorseller/otomasyon-katalog.svg" width="720" alt="Her iş günü 08.30’da Otomasyon, ERP’de ana depodaki M2 sandalye stokunu kontrol eder. Stok 20 adedin altındaysa ve açık satın alma talebi yoksa yeni talep oluşturur.">
+
+Akışa **Bekle** adımı koyup “üç gün sonra yeniden bak” diyebilirsiniz; bekleme bitince koşullar yeniden kontrol edilir. Bir adım **Olmazsa** ne yapılacağını da siz seçersiniz. Sonucu belirsiz adım başarısız sayılmaz, incelemeye düşer. Akışı elle de başlatabilir, önceki sürümünü yeni taslak olarak açabilirsiniz.
 
 ### ERP’de aynı ürün ve depo için tek açık satın alma talebi
 

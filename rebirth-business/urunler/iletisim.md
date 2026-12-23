@@ -2,7 +2,7 @@
 
 **E-posta, SMS ve mobil bildirimlerinizi gönderimden teslimata kadar izleyin.**
 
-21 Aralık 2026
+23 Aralık 2026
 
 Rebirth İletişim Merkezi, tüm Rebirth uygulamalarının e-posta, SMS ve mobil bildirimlerini seçtiğiniz sağlayıcılar üzerinden gönderir. Şirketinizin gönderen kimliklerini, şablonlarını ve kullanım kotalarını tek yerden yönetirsiniz. Hangi iletinin teslim edildiğini, hangisinin beklediğini ve nerede müdahale gerektiğini görürsünüz.
 
@@ -10,7 +10,7 @@ Rebirth İletişim Merkezi, tüm Rebirth uygulamalarının e-posta, SMS ve mobil
 
 ## Gönderimleriniz tek listede
 
-Müşteriniz faturanın ulaşıp ulaşmadığını soruyor. Belge numarasıyla gönderimi bulun. Aynı listeden [Destek Masası](destek-masasi.md) üzerinden gönderilen servis mesajını, [WORK](work.md) görev bildirimini ve ERP’de hazırlanıp [CRM fırsatından](crm.md#ilk-temas) gönderilen teklifin teslim durumunu izleyin. [WORK toplantı daveti](work.md#soz) katılımcıya ulaştığında teslim bilgisini burada görürsünüz. Bir görev bildiriminin okunması görevi tamamlamaz.
+Müşteriniz faturanın ulaşıp ulaşmadığını soruyor. Belge numarasıyla gönderimi bulun. Aynı listeden [Destek Masası](destek-masasi.md) üzerinden gönderilen servis mesajını, [WORK](work.md) görev bildirimini ve [CRM fırsatından](crm.md#ilk-temas) gönderilen teklifin teslim durumunu izleyin. [WORK toplantı daveti](work.md#soz) katılımcıya ulaştığında teslim bilgisini burada görürsünüz. Bir görev bildiriminin okunması görevi tamamlamaz.
 
 **Sırada** olan ileti gönderilmeyi bekler. **Kabul edildi** durumunda sağlayıcı isteği almıştır. **Teslim edildi** durumunda ilgili kanal teslimi doğrulamıştır. **Başarısız** kaydını açtığınızda sorunun nedenini ve hangi adımda oluştuğunu görürsünüz. **Belirsiz** durumunda sağlayıcının işlemi tamamlayıp tamamlamadığı henüz bilinmez.
 
@@ -30,7 +30,7 @@ SMS sağlayıcısının API anahtarını [Gizli Anahtarlar](../platform/gizli-an
 
 ### Kayıtlı elektronik posta
 
-Hukuki sonuç doğuran yazışmalar için kayıtlı elektronik posta İletişim Merkezi’nin bir kanalıdır. Sağlayıcısını [Entegrasyon Merkezi](entegrasyon.md)’nden bağlarsınız, erişim bilgileri [Gizli Anahtarlar](../platform/gizli-anahtarlar.md)’da kalır. Gönderilen belgenin imzası, doğrulaması ve zaman damgası [ortak dosya hizmetindedir](../platform/dosya-hizmeti.md#imza), kanıt [Denetim](../platform/denetim.md)’e yazılır. [Sahiplik tablosu](../platform/hizmetler.md#imza)
+Hukuki sonuç doğuran yazışmalar için kayıtlı elektronik posta İletişim Merkezi’nin bir kanalıdır. Sağlayıcısını [Bağlantılarım](baglantilarim.md)’dan bağlarsınız, erişim bilgileri [Gizli Anahtarlar](../platform/gizli-anahtarlar.md)’da kalır. Gönderilen belgenin imzası, doğrulaması ve zaman damgası [ortak dosya hizmetindedir](../platform/dosya-hizmeti.md#imza), kanıt [Denetim](../platform/denetim.md)’e yazılır. [Sahiplik tablosu](../platform/hizmetler.md#imza)
 
 ### AI Mail üzerinden kurumsal gönderim
 
@@ -40,7 +40,7 @@ E-posta sağlayıcısı olarak [Rebirth AI Mail’i](ai-mail.md#kurumsal-gönder
 
 ## Belgeden hazır iletiye
 
-[ERP](erp.md) içinde bir faturayı açıp e-postayla göndermeyi seçin. İletişim Merkezi, faturanın sahibi olan şirketin yetkili gönderici adresini ve satış faturası şablonunu kullanır. Ortak listede son kullandığınız hesap başka bir şirkete aitse o hesaptan gönderim yapılmaz. Faturanın numarası konuya, müşterinin adresi alıcı alanına gelir. Belgenin PDF’si iletiye eklenir.
+[ERP](erp.md) içinde bir faturayı açıp e-postayla göndermeyi seçin. İletişim Merkezi, faturanın sahibi olan şirketin yetkili gönderici adresini ve satış faturası şablonunu kullanır. Ortak listede son kullandığınız hesap başka bir şirkete aitse o hesaptan gönderim yapılmaz. Faturanın numarası konuya, müşterinin adresi alıcı alanına gelir. Belgenin PDF’si iletiye eklenir. Şablonun birden çok dili varsa alıcının diline uyan sürüm seçilir.
 
 <img src="gorseller/iletisim-sablon.svg" width="720" alt="F-2048 faturası için gönderen, alıcı, satış faturası şablonu, ileti metni ve PDF eki">
 
@@ -57,6 +57,14 @@ Her şablon için **ticari** veya **bilgilendirme** seçersiniz. Bilgilendirme �
 İletişim Merkezi gönderim anında ilgili şirket ve kanal için [Kişi ve Kuruluş Hizmeti’ndeki](../platform/kisi-ve-kurulus.md) güncel izin ve ret kayıtlarını kontrol eder. SMS reddi o kanaldaki tüm ticari iletileri durdurur. Tanıtımsız teslimat bildirimi sürebilir. Kişisel veri açık rızası ticari ileti onayı yerine geçmez. [Pazarlama ve Sadakat](pazarlama-sadakat.md#izin) gönderim dışında kalan her kişi için gerekçeyi gösterir.
 
 “Randevunuz yarın” bir [servis bilgilendirmesidir](servis-yonetimi.md#emir). Kampanya eklerseniz bilgilendirme şablonu ile gönderim durur. Tanıtım için ticari ileti izin ve kayıt kontrolleri uygulanır. Destek Masası ile Servis Yönetimi aynı ziyaret için iki ayrı mesaj göndermez. Kısıtlı ve kapalı ağda otomatik randevu ve yola çıkış iletileri gönderilmez.
+
+### Adres artık çalışmıyorsa
+
+Kalıcı olarak ulaşılamayan e-posta ve numaralar **Ulaşılamayan adresler** görünümünde nedeniyle toplanır. Bu, müşterinin iletiyi reddetmesinden ayrıdır. Adres düzeltilince gönderim sürer.
+
+### İletilerimiz neden istenmeyen kutusuna düşüyor?
+
+Gönderen kimliğinizin yanında **Doğrulandı**, **Bekliyor** veya **Bozuldu** yazar ve yapılacak adım gösterilir. Doğrulanmamış kimlikle gönderim başlamaz. Yanlış bir şablon fark ettiğinizde gönderimi duraklatırsınız; bekleyen iletiler sırada kalır.
 
 ## Şablon hangi durumda otomatik gönderilir?
 

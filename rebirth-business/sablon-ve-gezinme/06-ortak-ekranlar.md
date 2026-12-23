@@ -603,7 +603,7 @@ Hepsi **varsayım**; kullanım verisiyle doğrulanacak.
 
 ## 16. Bu belgenin başka belgelere etkisi
 
-Kurallar (Sürüm 1.1) ve ERP belgesine işlendi. Katalog sayfaları ve Design Lab sonraki turu bekliyor.
+Kurallar (Sürüm 1.1) ve ERP belgesine işlendi. Katalog sayfalarına 23 Aralık'ta işlendi. Design Lab sonraki turu bekliyor.
 
 | Belge | Değişiklik | Dayanak |
 |---|---|---|
@@ -612,5 +612,5 @@ Kurallar (Sürüm 1.1) ve ERP belgesine işlendi. Katalog sayfaları ve Design L
 | Kurallar E5 | `Ctrl Alt` birleşimlerinin kullanılmaması; `H` `W` `A` ayrılmış harf | S5, bölüm 12 |
 | Kurallar P6 | İki ürünlü Tezgâh | S6 |
 | ERP §9 | `Ctrl Alt N` → `Alt N` | S5 |
-| Companies (sonraki tur; şimdi yazılmaz) | Bekleyenler tanımı: `sozluk.md`, `tezgah.md`, `islerim.md`, `deneyim.md`, README, `readme_for_agents.md`, `kisa-tanitim.md` · `bildirim.md` "İşlemler" → "Onaylar" · `ai-contacts.md` kişisel sözün İşlerim'den açılması yalnız WORK görevine bağlıysa (`islerim.md` ile uyum) | S1, S7 |
+| Companies (işlendi, 23 Aralık) | Bekleyenler tanımı: `sozluk.md`, `tezgah.md`, `islerim.md`, `deneyim.md`, README, `readme_for_agents.md`, `kisa-tanitim.md` · `bildirim.md` "İşlemler" → "Onaylar" · `ai-contacts.md` kişisel sözün İşlerim'den açılması yalnız WORK görevine bağlıysa (`islerim.md` ile uyum) | S1, S7 |
 | Design Lab (sonraki tur; şimdi yazılmaz) | Notification kapsam sorusu ve erişimi kalkan satır · "gizlenmez, pasif durur" ilkesi · `Alt M` | S4, S8, S9 |

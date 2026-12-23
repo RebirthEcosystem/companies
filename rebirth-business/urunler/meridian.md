@@ -2,7 +2,7 @@
 
 **Yapay zekâyla işine hâkim ol.**
 
-21 Aralık 2026
+23 Aralık 2026
 
 Rebirth Meridian, kişisel ve kurumsal hafızanızı oluşturduğunuz, bilgilerinizi ilişkilendirdiğiniz ve yapay zekâ ajanlarıyla birlikte çalıştığınız akıllı çalışma alanıdır. Kendi notlarınızı Rebirth’teki güncel iş kayıtlarıyla buluşturur, farklı görüşleri aynı masada tartışır ve aldığınız kararların sonuçlarını takip edersiniz.
 
@@ -10,7 +10,7 @@ Meridian, Rebirth ortamında kendi sayfalarınızı ve izinli kaynaklarınızı 
 
 ## Bir sayfayla başlayın
 
-Meridian’ın blok tabanlı editöründe metin, görsel, dosya, alıntı ve kontrol listelerini aynı sayfada düzenleyin. Blokları sürükleyerek taşıyın. Ayrıntılandırmak istediğiniz bir başlığı alt sayfaya dönüştürün. Bir kişiyi, e-postayı veya satış kaydını yazdığınız paragrafın yanına bağlayın.
+Meridian’ın blok tabanlı editöründe metin, görsel, dosya, alıntı ve kontrol listelerini aynı sayfada düzenleyin. Blokları sürükleyerek taşıyın. Ayrıntılandırmak istediğiniz bir başlığı alt sayfaya dönüştürün. Bir kişiyi, e-postayı veya satış kaydını yazdığınız paragrafın yanına bağlayın. Düz tablo ekleyebilir, sayfanın önceki hâllerini karşılaştırabilirsiniz.
 
 <img src="gorseller/meridian-editor.svg" width="720" alt="M2 sandalye sayfasında ürün çizimi, kontrol listesi, tedarikçi e-postası ve ilişkili kayıtlar">
 
@@ -27,6 +27,8 @@ Meridian’ın blok tabanlı editöründe metin, görsel, dosya, alıntı ve kon
 ### Kendi geçmişiniz, şirketleriniz ve ekibiniz
 
 Kariyerinizdeki dönüm noktalarını, girişimlerinizi ve aldığınız kararları kişisel zaman çizginizde birleştirin. Bir girişimi neden başlattığınızı anlatırken ilk müşteri görüşmesine kadar geri gidin. Ekibinizle ürün sayfasını paylaşırken özel notlarınızı kendi alanınızda tutun. Bir bağlantı kurmak, bağlı kayda erişim izni vermez.
+
+Paylaştığınız sayfada iş arkadaşlarınız yorum bırakır, konu kapanınca çözüldü der. Kurumsal sayfanın bir sahibi ve gözden geçirme tarihi vardır. Tarihi geçen sayfa işaretlenir; ajan o sayfaya dayanarak yanıt verirse bu bilgi yanıtta da yazar.
 
 Yetkili olduğunuz iki şirketin sonuçlarını bir arada incelerken her bilginin hangi şirkete ait olduğunu görürsünüz. Kararı bir göreve dönüştürdüğünüzde görev tek şirkete bağlanır. Ajan bu şirket için kendisine verilen işlem yetkisiyle çalışır. Başka bir şirketin kayıtlarını incelemek çalışma şirketinizi değiştirmez. Oturumda sizin adınıza çalışan ajan, çalışma şirketinizden farklı bir şirket adına yeni belge üretmeden veya mali sonuç doğuran bir işlem yapmadan önce hangi şirket adına çalışacağını gösterir ve bu şirketi teyit etmenizi ister.
 

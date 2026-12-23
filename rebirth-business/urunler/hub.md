@@ -2,7 +2,7 @@
 
 **Home’a gidersiniz. Hub ise gittiğiniz her yerde sizinle gelir.**
 
-20 Aralık 2026 · [Ortak çalışma deneyimi](../platform/deneyim.md)
+23 Aralık 2026 · [Ortak çalışma deneyimi](../platform/deneyim.md)
 
 Rebirth Hub, [ortak çalışma ortamının](../platform/deneyim.md) uygulamalar arası geçiş menüsüdür. Yalnızca yetkili olduğunuz uygulamaları gösterir. Çalıştığınız belgeyi kapatmadan başka bir uygulamayı açar, işiniz bittiğinde belgenize dönersiniz. Hub için ayrı lisans gerekmez.
 
@@ -19,6 +19,8 @@ Deniz Otelcilik için teklif hazırlarken müşteri M2 sandalyenin ölçülerini
 | Amaç | Kullanacağınız yer |
 |---|---|
 | AI Files’a veya [Home](home.md) sayfasına geçmek | **Hub** üzerinden uygulamayı seçin. |
+| Günümü görmek | **AI Calendar** uygulamasını açın. |
+| Satışların nasıl gittiğine bakmak | [Raporlar ve Analiz](../platform/raporlar-ve-analiz.md) ekranını açın. |
 | Şirketi değiştirmek | Üst çubuktaki şirket adına dokunun veya hesap menüsünden **Çalışma şirketini değiştir** komutunu seçin. |
 | Bir müşteriyi bulmak | [Ortak aramadan](../platform/arama-ve-referans.md) yetkili olduğunuz kaydı açın. |
 | Onay bekleyen belgeyi açmak | [İşlerim](../platform/islerim.md)’de veya [Bildirimler](bildirim.md)’den karar kartına gidin. |

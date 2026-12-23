@@ -23,7 +23,7 @@
 <text x="78" y="284" font-size="18" font-weight="700" fill="#ffce86" text-anchor="start">Bekleyenler</text>
 <text x="45" y="332" font-size="17" font-weight="400" fill="#fafafa" text-anchor="start">İskonto onayları   ·   2</text>
 <g transform="translate(332 316) scale(0.75)" fill="none" stroke="#bbbdc6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m9 18 6-6-6-6"/></g>
-<text x="45" y="374" font-size="17" font-weight="400" fill="#fafafa" text-anchor="start">Bana atanan incelemeler   ·   1</text>
+<text x="45" y="374" font-size="17" font-weight="400" fill="#fafafa" text-anchor="start">Sevk bekleyen siparişler   ·   12</text>
 <g transform="translate(332 358) scale(0.75)" fill="none" stroke="#bbbdc6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m9 18 6-6-6-6"/></g>
 <rect x="386" y="248" width="350" height="151" rx="10" fill="#28282d" stroke="none"/>
 <g transform="translate(405 267) scale(0.875)" fill="none" stroke="#cfb1ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="m19 9-5 5-4-4-3 3"/></g>

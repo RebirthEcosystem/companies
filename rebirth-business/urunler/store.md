@@ -2,7 +2,7 @@
 
 **Rebirth ekosisteminin ticari ve teknolojik dağıtım merkezi**
 
-21 Aralık 2026 · [Lisans Merkezi](../platform/lisans-sistemi.md)
+23 Aralık 2026 · [Lisans Merkezi](../platform/lisans-sistemi.md)
 
 Rebirth Store’da işletmeniz için yazılım satın alır, kullandığınız uygulamalara yeni özellikler ekler ve lisanslarınızı yönetirsiniz. İlk ERP lisansınızı aldığınız yerden yeni şubeniz için kullanıcı hakkı ekleyebilir, kargo hesabınızı bağlayabilir veya satış ekibinize yeni teklif şablonları sunabilirsiniz.
 
@@ -14,11 +14,13 @@ Rebirth uygulamalarını ve üçüncü taraf uygulamalarını Store’da keşfed
 
 **Keşfet** bölümünde uygulama, eklenti veya hizmet arayın. Bir ürünün ne işe yaradığını, hangi uygulamayla çalıştığını ve nasıl ücretlendirildiğini inceleyin.
 
-**Uygulamalarım** şirketinizin edindiği yazılımları gösterir. Kurulumu tamamlayabilir veya etkin bir uygulamayı açabilirsiniz.
+**Edindiklerimiz** şirketinizin edindiği yazılımları gösterir. Kurulumu tamamlayabilir veya etkin bir uygulamayı açabilirsiniz.
 
 **Lisanslarım** sahip olduğunuz hakları ve kullanılabilir kapasiteyi gösterir. Lisans Merkezi hakkın kaynağıdır; Yönetim Merkezi düğümdeki tahsisi ve kişiye atamayı, Store edinme ve talepleri gösterir. Ek kullanıcı almadan önce kaç boş hakkınız olduğunu buradan kontrol edin.
 
 **Aboneliklerim** bölümünde kullanım dönemlerini ve yaklaşan yenilemeleri takip eder, lisansınızı yenilersiniz.
+
+**Faturalar ve ödeme** bölümünde Rebirth faturalarınızı indirir, ödeme yönteminizi ve fatura bilgilerinizi düzenlersiniz. Bu bölümü yalnız yetkilendirdiğiniz kişiler görür. Bir Rebirth iş ortağıyla çalışıyorsanız adı ve iletişim bilgisi aboneliğinizde yazar.
 
 ## Store’dan ne edinebilirsiniz?
 
@@ -36,6 +38,10 @@ Rebirth uygulamalarını ve üçüncü taraf uygulamalarını Store’da keşfed
 | Hizmet | Özel destek | Sözleşmedeki hizmet düzeyi değişir. Uygulama hakkı eklenmez. |
 | Hizmet | Eğitim | KontrolSoft’tan eğitim hizmeti alırsınız. Bu hizmet [Rebirth LMS](lms.md) lisansı vermez. |
 
+### Almadan önce deneyebilir miyim?
+
+Deneme sunulan ürünlerde **Deneme iste** dersiniz. KontrolSoft talebi inceler, uygunsa denemeyi bitiş tarihiyle açar. Bittiğinde haberiniz olmadan ücret alınmaz.
+
 ### Aynı ihtiyacı iki farklı yoldan karşılayın
 
 Kendi SMS sağlayıcınızla çalışıyorsanız Store’dan sağlayıcının bağlantısını kurun. Hesap bilgilerinizi **Bağlantılarım** bölümünde bir kez tanımlayın. Hangi şirketin hesabını bağladığınızı, hangi uygulamaların bu bağlantıyı kullandığını ve bağlantının durumunu buradan izleyin.
@@ -52,9 +58,9 @@ Yalnızca web sitenizi yönetmek istiyorsanız CMS paketini seçebilirsiniz. Ür
 
 ### Satın alınan hak kime verilir?
 
-[Lisans Denetimi](../platform/lisans-denetimi.md) kapasiteyi ve işlem hakkını kontrol eder. Ortak aramada edinilebilir uygulamalar ayrı listelenir. Şirket politikası izin veriyorsa mevcut hak için yetkili şirket yöneticisine, yeni satın alma için Çatı’daki ticari yetkiliye talep gönderirsiniz.
+[Lisans Denetimi](../platform/lisans-denetimi.md) kapasiteyi ve işlem hakkını kontrol eder. Ortak aramada edinilebilir uygulamalar ayrı listelenir. Şirket politikası izin veriyorsa mevcut hak için yetkili şirket yöneticisine, yeni satın alma için kurumunuzun satın alma yetkilisine talep gönderirsiniz.
 
-Store’da yaptığınız satın alma, kuruluşunuzun [Çatı](../platform/cati.md) üzerindeki lisansına yansır. Yönetici **Kişiler ve Erişim** bölümünde uygulamayı kullanacak kişileri seçer. Her çalışanın uygulamada hangi işlemleri yapabileceğini kendi yetkileri belirler.
+Store’da yaptığınız satın alma, kuruluşunuzun [Çatı](../platform/cati.md) üzerindeki lisansına yansır. Yönetici Yönetim Merkezi’nin **Kullanıcılar ve Yetkiler** bölümünde uygulamayı kullanacak kişileri seçer. Her çalışanın uygulamada hangi işlemleri yapabileceğini kendi yetkileri belirler.
 
 <img src="gorseller/store-haklar.svg" width="880" alt="Ticari hak, düğüm tahsisi, kişiye atama ve işlem yetkisi ayrı değerlendirilir.">
 

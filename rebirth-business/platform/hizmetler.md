@@ -2,7 +2,7 @@
 
 **Teklifi ERP’de hazırlayın. Onayı, belgeyi ve teslim sonucunu aynı işin parçaları olarak izleyin.**
 
-21 Aralık 2026 · [Rebirth Business](../README.md) · [Katman 1 · Sistem çekirdeği](cekirdek.md)
+23 Aralık 2026 · [Rebirth Business](../README.md) · [Katman 1 · Sistem çekirdeği](cekirdek.md)
 
 Mobilya A.Ş. satış ekibi bir otel için İngilizce teklif hazırlıyor. İstenen iskonto satış temsilcisinin sınırını aştığı için ERP onay istiyor. Satış müdürü [İşlerim](islerim.md) üzerinden teklifi inceliyor. Onay geldiğinde ERP kararı uyguluyor. Temsilci belgeyi önizliyor, alıcıyı doğruluyor ve gönderimi başlatıyor.
 
@@ -24,7 +24,7 @@ Ayar yönetimi, etkilenen iş kayıtlarını okuma yetkisi vermez. Bir teklifin 
 
 ## Onay ve teslim nasıl izlenir?
 
-**Otomasyon hizmeti (kural ve onay altyapısı)** — Uygulamalar, insanlar ve ajanlar aynı onay altyapısını kullanır. Hizmet, sistemin oluşturduğu onay, inceleme ve devir görevlerinde atamayı, vekâleti, süreyi ve sonucu tek kayıtta izler. [İşlerim](islerim.md), Home ve Tezgâh aynı kararı gösterir. İskonto sınırını ERP belirler ve kararı teklife ERP uygular.
+**Otomasyon hizmeti (kural ve onay altyapısı)** — Uygulamalar, insanlar ve ajanlar aynı onay altyapısını kullanır. Hizmet, sistemin oluşturduğu onay, inceleme ve devir görevlerinde atamayı, vekâleti, süreyi ve sonucu tek kayıtta izler. [İşlerim](islerim.md), Home ve kaynak kayıt aynı kararı gösterir. İskonto sınırını ERP belirler ve kararı teklife ERP uygular.
 
 [Teyit ve bağımsız onay](karar-ve-onay.md#teyit) ayrı değerlendirilir. Ajanın bir kişi adına başlattığı talepte hizmet, o kişiyi talep sahibi olarak dikkate alır ve bağımsız onayı başka bir yetkiliye yönlendirir.
 
@@ -78,9 +78,19 @@ Müdüre giden onay bildirimi ile müşteriye gönderilen teklif iki ayrı ileti
 
 ## Bilgiyi nasıl bulur ve yorumlarsınız?
 
+**[Raporlar ve Analiz](raporlar-ve-analiz.md)** — Uygulamaların raporlarını tek ekranda toplar. Net satışı ticari kayıtlar, izin gününü HR tanımlar; aynı ölçü her raporda aynı çıkar. ERP edisyonu gerektirmez. [Çıktı Merkezi](../urunler/cikti.md) sonucu basar, hesaplamaz.
+
 **[Arama ve Referans](arama-ve-referans.md)** — Yetkili kayıtları, belgeleri ve komutları bulur. İlişkiler Gezgini ile kayıttan kayda geçersiniz.
 
 **[Rebirth AI · Ortak Yapay Zekâ Hizmetleri](rebirth-ai.md)** — Model seçimini, izinli kaynakları, ajanları ve kullanım bütçelerini uygulamalara sunar. Rebirth AI Asistan ekran içinde çalışır. [Rebirth Meridian](../urunler/meridian.md) Rebirth içinde bir bilgi ve çalışma alanıdır.
+
+<a id="takvim"></a>
+
+## Kimin ne zaman müsait olduğu nereden bilinir?
+
+**Ortak takvim hizmeti** her kurulumda bulunur, ayrı bir ürün değildir. [Servis Yönetimi](../urunler/servis-yonetimi.md) randevuyu, [LMS](../urunler/lms.md) oturumu, [CRM](../urunler/crm.md) görüşmeyi, [Lojistik](../urunler/lojistik.md) seferi kendi kaydında tutar ve zamanını bu hizmete bildirir. [HR](../urunler/hr.md#izin) izin ve vardiyadan yalnız müsaitliği iletir. Böylece servis planlamacısı, eğitimde olan teknisyene randevu vermez; neden dolu olduğunu ise görmez.
+
+Bütün gününüzü [Rebirth AI Calendar](../urunler/ai-calendar.md) içinde görürsünüz. AI Files’ın ortak dosya hizmetinin uygulaması olması gibi, AI Calendar da bu hizmetin uygulamasıdır.
 
 <a id="zamanlanmis"></a>
 

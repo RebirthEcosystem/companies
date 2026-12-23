@@ -8,7 +8,7 @@ Dün Mobilya A.Ş.’nin sitesinde bu soruyu satış ekibine gönderiyordunuz. B
 
 Rebirth E-Ticaret, kendi markanızla açtığınız çevrimiçi mağazadır. Müşteri vitrinden ödeme adımına kadar sizin tasarımınızı görür. Siz Rebirth’te siparişleri, ödemeleri, iadeleri, terk edilen sepetleri, yorumları ve site ayarlarını yönetirsiniz.
 
-21 Aralık 2026 · [Rebirth Business](../README.md) · [Vitrin](#vitrin) · [Stok](#stok) · [Fiyat](#fiyat) · [Ödeme](#odeme) · [İade](#iade) · [İletişim](#izin) · [Yetkiler](#yetki) · [Yayın](#yayin)
+23 Aralık 2026 · [Rebirth Business](../README.md) · [Vitrin](#vitrin) · [Stok](#stok) · [Fiyat](#fiyat) · [Ödeme](#odeme) · [İade](#iade) · [İletişim](#izin) · [Yetkiler](#yetki) · [Yayın](#yayin)
 
 *Şirketler, ürünler, tutarlar ve tarihler örnektir. Fiyat değişikliği, indirim ve parçalı teslim senaryoları ayrı alışverişleri gösterir.*
 
@@ -20,7 +20,9 @@ Mobilya A.Ş. yeni sandalyeyi kendi mağazasında sattığında sipariş kendi T
 
 [CMS](cms.md#vitrin) ile kurduğunuz siteye E-Ticaret eklediğinizde sayfalarınız, eski bağlantılarınız ve [satış noktası kaydınız](../platform/satis-ve-yayin-noktalari.md) korunur. ERP’de ürünü siteye atar, eksiklerini tamamlar, yayını doğrular ve satışa açarsınız. Böylece bir koleksiyonun satışına başlarken diğerinde teklif toplamaya devam edebilirsiniz.
 
-Doğrudan E-Ticaret ile de başlayabilirsiniz. **CMS veya Orbit gerekmez.** Mağazanız için sayfa yönetimi, tema ve kendi tasarım paketinizi kullanma imkânı dahildir. Sepeti ve ödeme sayfalarını da tasarlayabilirsiniz. Zorunlu bilgiler ve ödeme güvenliği adımları tasarımla kaldırılamaz.
+Doğrudan E-Ticaret ile de başlayabilirsiniz. **CMS veya Orbit gerekmez.** Mağazanız için sayfa yönetimi, tema ve kendi tasarım paketinizi kullanma imkânı dahildir. Sepeti ve ödeme sayfalarını da tasarlayabilirsiniz. Zorunlu bilgiler ve ödeme güvenliği adımları tasarımla kaldırılamaz. CMS bağladığınızda sayfaların, temanın ve metinlerin tek yeri CMS olur.
+
+**Ürünlerin sırasını** mağaza ekranında kategoriye göre süzüp sürükleyerek belirler, istediğinizi üste sabitler veya gizlersiniz. Kategoriler ortak ürün sınıflandırmasından hazır gelir. Orbit eklerseniz aynı sıralama orada sürer. Eski sitenizden taşınırken değişen adresleri yenilerine yönlendirebilirsiniz.
 
 Müşteri mağazanızda hesap açabilir veya misafir olarak alışveriş yapabilir. Rebirth Hesabı gerekmez. Misafirden yalnız sipariş, fatura ve zorunlu saklama için gereken bilgiler alınır. Üyelik, [kişi kaydı](../platform/kisi-ve-kurulus.md) ve pazarlama izni ayrı tutulur.
 
@@ -44,7 +46,7 @@ Renk, beden, kumaş ve ölçü seçenekleri ERP’deki ürün kartından gelir. 
 
 <img src="gorseller/eticaret-indirim.svg" width="800" alt="Sitenin ilgili dönemdeki en düşük fiyatı 9.200 TL. Kampanyada 8.900 TL’nin yanında bu fiyatın üzeri çiziliyor. Fiziksel mağazanın 10.000 TL’lik fiyatı hesaba katılmıyor.">
 
-Üstü çizili tutarı elle girmezsiniz. ERP, ülke paketinin belirlediği dönem içinde **bu sitede** uygulanan en düşük fiyatı kanal geçmişinden bulur. Ani fiyat artışlarında sizi uyarır. Kampanya fiyatını ERP hesaplar. [Pazarlama ve Sadakat](pazarlama-sadakat.md#puan) kupon dağıtımını ve puan bakiyesini yönetir. Müşteri kuponunu veya puanını ödeme adımında kullanır.
+Üstü çizili tutarı elle girmezsiniz. ERP, ülke paketinin belirlediği dönem içinde **bu sitede** uygulanan en düşük fiyatı sitenin fiyat geçmişinden bulur. Ani fiyat artışlarında sizi uyarır. Kampanya fiyatını ERP hesaplar. [Pazarlama ve Sadakat](pazarlama-sadakat.md#puan) kupon dağıtımını ve puan bakiyesini yönetir. Müşteri kuponunu veya puanını ödeme adımında kullanır.
 
 ### Sepetteki fiyat değişirse
 
@@ -68,13 +70,17 @@ Uygulanan ülke kuralının kaynağını ve geçerlilik tarihini görürsünüz.
 
 <img src="gorseller/eticaret-banka.svg" width="800" alt="P-582 için doğrulama dönüşü alınamıyor. İlk referans sorgulanıyor. Üç başarılı bildirim aynı 38.000 TL’lik işleme, tek siparişe, tek tahsilata ve tek rezervasyona bağlanıyor.">
 
-3D Secure dönüşü alınamazsa işlem **Ödeme belirsiz** durumunda kalır. İlk referansla sağlayıcıdan sonuç sorgulanır. Sonuç hâlâ belirsizse yetkili kişiye inceleme görevi açılır. Aynı başarılı bildirim tekrar gelse bile ikinci kez tahsilat, sipariş veya rezervasyon oluşmaz.
+3D Secure dönüşü alınamazsa işlem **Sonuç belirsiz** durumunda kalır. İlk referansla sağlayıcıdan sonuç sorgulanır. Sonuç hâlâ belirsizse yetkili kişiye inceleme görevi açılır. Aynı başarılı bildirim tekrar gelse bile ikinci kez tahsilat, sipariş veya rezervasyon oluşmaz.
 
 - **Taksit seçerken** müşteri kartın bankasına ve ailesine uygun seçenekleri, vade farkını ve toplam tutarı görür. Kategori sınırını aşan seçenek sunulmaz. Ülke kuralı değiştiğinde açık sepetler yeniden hesaplanır.
 - **Ödeme alındığında** tek satış siparişi Ticari Çekirdek’te oluşur. E-Ticaret, ödeme sonucu ve müşteri onayını bu kayda bağlar. Sipariş teyidi sitede ve ülke paketine göre en az bir iletişim kanalında, reklamsız olarak verilir.
 - **Ödeme kesinleşene kadar son sandalye mağazada satılmışsa** sipariş korunur. Yetkili kişi şirket politikasına göre yeni tedarikten ayırma veya iptal ve geri ödeme seçeneklerini değerlendirir. Müşteriye otomatik iptal bildirimi gitmez.
 
 İşletme kendi sanal POS’unu veya ödeme kuruluşu hesabını bağlar. [B2B](b2b.md#ekstre) ile aynı ödeme bağlantısını kullanabilir. Fiziksel kasanın kart cihazı ayrı bağlanır. **Rebirth müşteri parasını tutmaz ve ödemeye aracılık etmez.** POS hesabı, kart aileleri, taksit oranları, tahsilat, komisyon ve mutabakat ERP Finans’ta yönetilir.
+
+### Müşteri telefonla sipariş vermek istiyor
+
+Ekibiniz **Yeni sipariş** ile siparişi mağazanın adına açar. Siparişi kimin, hangi yoldan aldığı kayıtta yazar. Sözleşme onayını çalışan müşterinin yerine veremez; müşteri kendi bağlantısından onaylar.
 
 <a id="iade"></a>
 
@@ -105,6 +111,8 @@ Hatırlatmayı [Pazarlama ve Sadakat](pazarlama-sadakat.md#izin) üzerinden plan
 <img src="gorseller/eticaret-sepet.svg" width="800" alt="Ceviz M2’nin sepete eklendiği 36 olayın 11’inde ödeme sırasında stok tükendi. Stok kaybının alışverişten vazgeçmeye yol açmış olabileceği tahmin olarak işaretli.">
 
 Sepet analizinde müşterilerin hangi adımda ayrıldığını, o sıradaki stok ve kargo durumunu görürsünüz. Analiz çerezlerine izin vermeyen ziyaretçiler hesaba katılmaz. AI Asistan sayıları kaynak kayıtlara bağlar, olası nedeni **Tahmin** olarak işaretler. Ürünü satın alan müşteri yorum yazabilir. Yorum, satın almayı doğrulayan siparişe bağlanır.
+
+Satış, iade ve ödeme adımı sonuçlarını dönemlere göre [Raporlar ve Analiz](../platform/raporlar-ve-analiz.md) ekranında izlersiniz.
 
 <a id="yetki"></a>
 

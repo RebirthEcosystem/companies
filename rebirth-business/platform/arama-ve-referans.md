@@ -2,7 +2,7 @@
 
 **Bir müşteri adından siparişe, teslim belgesine ve açık destek talebine ulaşın.**
 
-20 Aralık 2026 · [Ortak hizmetler](hizmetler.md) · [Rebirth Business](../README.md)
+23 Aralık 2026 · [Ortak hizmetler](hizmetler.md) · [Rebirth Business](../README.md)
 
 Üst çubukta “Deniz Otelcilik” yazın. Mobilya A.Ş.’deki faturayı ve Servis A.Ş.’deki destek talebini şirket adlarıyla birlikte görün. Yalnız belgeleri veya tek şirketi seçerek listeyi daraltın.
 
@@ -28,7 +28,7 @@ Arama önizlemesindeki [AI yorumları](rebirth-ai.md#bir-yanıtı-kimler-görebi
 
 ## Geçmiş ve bulut kaynakları
 
-Arama geçmişiniz kişiseldir. Geçmişi kapatabilir veya silebilirsiniz. Denetim kapsamındaki işlemler ayrı kurallara tabidir. Bağlı profilde bulut uygulamalarını ortak aramaya katmak başlangıçta kapalıdır. Müşteri açarsa izinli kaynakların sonuçları sorgu sırasında bir araya gelir. Şirketin bütün kayıtlarını buluta taşımak gerekmez.
+Arama geçmişiniz kişiseldir. Geçmişi kapatabilir veya silebilirsiniz. Denetim kapsamındaki işlemler ayrı kurallara tabidir. Bağlı profilde bulut uygulamalarını ortak aramaya katmak başlangıçta kapalıdır. Müşteri açarsa izinli kaynakların sonuçları sorgu sırasında bir araya gelir. Şirketin bütün kayıtlarını buluta taşımak gerekmez. [AI Identity](../urunler/ai-identity.md) kasanızdaki kayıtların adları ortak aramada görünmez.
 
 Henüz edinilmemiş uygulamalar, iş sonuçlarının altında ayrı bir [Store bölümünde](lisans-denetimi.md) listelenir. Bu bölüm şirket kaydı göstermez.
 

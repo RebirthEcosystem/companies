@@ -4,7 +4,7 @@
 
 22 Aralık 2026 · [Ortak hizmetler](hizmetler.md) · [Rebirth AI Files](../urunler/ai-files.md) · [Rebirth Business](../README.md)
 
-Katman 2’deki bu hizmeti bütün uygulamalar kullanır. **Ayrı bir ürün değildir, her kurulumda bulunur.** Yalnız HR kullanan bir şirket özlük belgelerinde saklama süresi ve imha uygular; Destek Masası talebe ek alır; MRP iş emrine çizim bağlar. Yapay zekâ kapalıyken de çalışır. [Depolama kapasitesi](lisans-sistemi.md#kapasite) kurulumun nerede barındırıldığına bağlıdır.
+Katman 2’deki bu hizmeti bütün uygulamalar kullanır. **Ayrı bir ürün değildir, her kurulumda bulunur.** Yalnız HR kullanan bir şirket özlük belgelerinde saklama süresi ve imha uygular; Destek Masası talebe ek alır; MRP üretim iş emrine çizim bağlar. Yapay zekâ kapalıyken de çalışır. [Depolama kapasitesi](lisans-sistemi.md#kapasite) kurulumun nerede barındırıldığına bağlıdır.
 
 ## Ortak yetenekler ve uygulama yetenekleri
 

@@ -2,7 +2,7 @@
 
 **Bir şirket için bağlantıyı bir kez kurun. Hangi uygulamanın ne yapabileceğini ayrı ayrı belirleyin.**
 
-21 Aralık 2026 · [Rebirth Business](../README.md) · [Ortak hizmetler](../platform/hizmetler.md)
+23 Aralık 2026 · [Rebirth Business](../README.md) · [Ortak hizmetler](../platform/hizmetler.md)
 
 Rebirth Entegrasyon Merkezi, banka hesapları, kargo hizmetleri, ödeme sistemleri, pazaryerleri ve iletişim sağlayıcılarıyla kurduğunuz bağlantıları Rebirth uygulamalarının ortak kullanımına sunar. Aynı şirketin Destek Masası ve CRM ekipleri tek bir mesajlaşma hattıyla çalışabilir. Her ekip, kendi işinin gerektirdiği işlemlere erişir.
 
@@ -43,6 +43,16 @@ BG-01 üzerinden kargo durumunu sorgularken kimsenin kişisel kasasını açmas�
 Aynı şirketin [E-Ticaret](e-ticaret.md#odeme) ve [B2B](b2b.md#ekstre) uygulamalarına, işletmenin kendi sözleşmesiyle açtığı ödeme bağlantısını yetkilendirebilirsiniz. Mağazadaki fiziksel kart cihazı ayrıca bağlanır. Erişim bilgileri [Gizli Anahtarlar](../platform/gizli-anahtarlar.md) hizmetinde kalır.
 
 Müşteri kart bilgilerini ödeme sağlayıcısının sayfasında girer. E-Ticaret’te ödeme sonucu yayın ortamına döner. Sonuç belirsizse ilk referansla sorgulanır. [Olay ve İşleme Altyapısı](../platform/olay-ve-isleme-altyapisi.md) yinelenen bildirimleri aynı işlemle ilişkilendirir. ERP Finans tahsilatı, komisyonu ve mutabakatı izler.
+
+<a id="kaynak"></a>
+
+## Harici ERP’m varken hangi bilgi nereden gelir?
+
+Bağlantıyı kurarken **Kaynak sistemler** tablosunda her belge türü için esas alınacak sistemi seçersiniz. Varsayılan olarak sipariş ve satış noktası kaydı Rebirth’te, fatura, e-belge ve stok düşümü harici ERP’dedir. Seçim yapılmadan nokta satışa açılmaz. Sonradan yaptığınız değişiklik devam eden kayıtları geriye dönük etkilemez.
+
+## Aktarım durduğunda ne yaparım?
+
+Bağlantının satırını açtığınızda son aktarımları, hataları ve sıradaki eşitlemeyi görürsünüz. **Şimdi eşitle** bekleyenleri alır, **Duraklat** izni kaldırmadan akışı bekletir. Düzeltilmeyecek bir hatayı nedenini yazarak kapatırsınız, kayıt silinmez. Toplu yeniden denemeye yalnız güvenle tekrarlanabilen satırlar girer; ödeme ve e-belge girmez.
 
 ## Bir veri alışverişinde kim ne yapar?
 

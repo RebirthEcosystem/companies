@@ -2,7 +2,7 @@
 
 **İş uygulamaları açılmadığında da sisteminizi yönetirsiniz.**
 
-20 Aralık 2026 · [Rebirth Business](../README.md) · [Sistem Sağlığı](sistem-sagligi.md)
+23 Aralık 2026 · [Rebirth Business](../README.md) · [Sistem Sağlığı](sistem-sagligi.md)
 
 Sabah mağazalar açılmadan önce arka plan işleri duruyor. Düğüm operatörü ayrı bir adresten Node Admin’e giriyor, kuyruğu kontrol ediyor ve izinli bakım adımını çalıştırıyor. Kuyruk yeniden ilerlediğinde teknik sonucu görüyor. Hangi faturaların teslim edildiğini ise muhasebe ekibi kendi uygulamasından doğruluyor.
 
@@ -15,6 +15,8 @@ Kurulum sihirbazı düğümü etkinleştirirken lisansınızı, bağlantı profi
 <img src="gorseller/node-kurulum.svg" width="760" alt="Mobilya A.Ş. kurulum özeti. Bağlı profil, kararlı sürüm kanalı ve gece yedeği seçili. İki isteğe bağlı paylaşım da kapalı.">
 
 **Kısıtlı profilde** lisans ve güncelleme trafiği ile müşterinin açtığı [herkese açık yayın noktası yayını](../README.md#veri-yeri) bulunur. Merkez Paneli’nden uzaktan işletim, dış sağlık izlemesi ve sipariş veya stok çekme kapalıdır. Kapalı ağda lisans çevrimdışı etkinleştirilir, imzalı güncelleme elle yüklenir.
+
+**Sürüm kanalını müşteri seçer.** Varsayılan kararlı kanaldır. KontrolSoft öneride bulunur, sorun görürse dağıtımı durdurur. Güncel sürüm ve ondan önceki belirli bir dönemin sürümleri desteklenir; sürümünüzün destek bitiş tarihi güncelleme ekranında yazar.
 
 ## İşletim iznini siz verirsiniz
 
@@ -43,6 +45,14 @@ Yedeğin alınma zamanı ile son başarılı geri yükleme provasını ayrı gö
 <img src="gorseller/node-yedek.svg" width="760" alt="Bugünün yedeği alındı ancak prova tamamlanamadı. Son doğrulanmış yedek düne ait. Canlı kayıtlar değişmedi.">
 
 Yedekler müşteri anahtarıyla şifrelenir. İndirme başlangıçta kapalıdır. İşletim izni bulunsa bile indirme ve canlı geri yükleme müşteri onayı ister. Birden fazla sistem sahibi varsa geri yüklemeyi iki sahip onaylar. Tek sahip varsa güçlü yeniden doğrulama, yazılı onay, işlem öncesi güvenlik yedeği ve diğer yetkili yöneticilere bildirim gerekir.
+
+### Sunucu bozuldu. Yeni sunucuda nasıl devam ederim?
+
+Kurulum sihirbazında **Yedekten kur** seçeneğini kullanırsınız. Yedek önce ayrı ortamda açılıp doğrulanır, ardından yeni düğüm yetkilendirilir. **Eski düğüm durdurulmadan yenisi işlem yapmaya başlamaz**; aynı şirketin kayıtları iki yerde birden değişmez. Geçişi sistem sahibi onaylar.
+
+## Sorun büyümeden haber alın
+
+Disk dolmaya yaklaştığında, sertifikanın süresi azaldığında veya yedek alınamadığında uyarı gelir. Disk, bellek ve işlemci kullanımının geçmişini görür, diskin ne zaman dolacağını **Tahmin** etiketiyle okursunuz. Sertifikayı aynı panelden yenilersiniz. Yedekler için saklama süresi ve ikinci hedef belirlersiniz; son doğrulanmış yedek süresi dolsa da silinmez.
 
 ## Erişim kaybında neyi kurtarırsınız?
 

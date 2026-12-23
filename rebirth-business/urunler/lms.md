@@ -8,7 +8,7 @@ Ekin Bayi’de Nazlı ve Mert yeni pimin nasıl takılacağını öğrendi. Okan
 
 Rebirth LMS ile çalışanlarınıza, bayilerinize ve müşterilerinize eğitim hazırlayabilir, atayabilir ve sonuçlarını izleyebilirsiniz. **Kimin hangi sürümü, hangi yöntemle tamamladığını** görür, bilgi değiştiğinde yeniden eğitim alması gerekenleri bulursunuz.
 
-21 Aralık 2026 · [Rebirth Business](../README.md) · [Sürümler](#surum) · [Saha](#saha) · [Kanıt](#kanit) · [Yetkiler](#yetki) · [Sınav](#sinav) · [Akademi](#akademi) · [Bağlantı](#baglanti) · [Lisans](#lisans)
+23 Aralık 2026 · [Rebirth Business](../README.md) · [Sürümler](#surum) · [Saha](#saha) · [Kanıt](#kanit) · [Yetkiler](#yetki) · [Sınav](#sinav) · [Akademi](#akademi) · [Bağlantı](#baglanti) · [Lisans](#lisans)
 
 *Şirketler, kişiler, sürümler, saatler ve sayılar örnektir.*
 
@@ -28,11 +28,13 @@ Okan’ın üçüncü sürümde gördüğü çizimi açarsınız. Dördüncü s�
 
 Ders, modül, program ve sınav sürümlerini eğitim yönetiminde hazırlarsınız. Video, belge, görsel ve etkileşimli bölümlerde kullanılan kaynak sürümlerini yayın sırasında sabitlersiniz. Kaynak sabitlenemiyorsa yayın durur ve nedeni gösterilir. Gerektiğinde [Karar ve Onay](../platform/karar-ve-onay.md) üzerinden yayın onayı alırsınız. Yayımlanan sürüm değişmez. Düzeltme yeni sürümle çıkar. Tamamlama kaydı bulunan sürüm yalnızca arşivlenebilir.
 
+Bir dersi birden çok dilde hazırlayabilirsiniz. Türkçe metin değiştiğinde İngilizce sürüm **Kaynak değişti** olarak işaretlenir. Kimin hangi dildeki sürümü tamamladığı kayıtta kalır.
+
 ### Eğitimi herkese yeniden mi atamalıyım?
 
 “Antalya şubesinin satış ekibi” veya “Ekin Bayi’nin satış personeli” gibi bir kural seçersiniz. LMS çalışanları [Yönetim Merkezi’ndeki](yonetim.md) organizasyondan, dış katılımcıları [Kişi ve Kuruluş Hizmeti’ndeki](../platform/kisi-ve-kurulus.md) tarihli görevlerinden bulur. Ayrı bir kişi veya grup listesi tutmanız gerekmez.
 
-Atama önizlemesinde 120 kişi vardı. Siz onaylamadan önce üç kişi ekipten ayrıldı. LMS kitleyi yeniden hesaplar ve değişen listeyi önünüze getirir. Eski onayla atama yapmaz. Zorunlu ve süreli eğitimler [İşlerim’de](../platform/islerim.md) sistem görevi olarak görünür. İsteğe bağlı dersler öğrenme alanında kalır.
+Atama önizlemesinde 120 kişi vardı. Siz onaylamadan önce üç kişi ekipten ayrıldı. LMS kitleyi yeniden hesaplar ve değişen listeyi önünüze getirir. Eski onayla atama yapmaz. Zorunlu ve süreli eğitimler [İşlerim’de](../platform/islerim.md) sistem görevi olarak görünür. İsteğe bağlı dersler öğrenme alanında kalır. Çalışan listede olmayan bir eğitimi isteyebilir; istek koordinatöre gider, kendiliğinden atama açmaz.
 
 <a id="saha"></a>
 
@@ -44,7 +46,9 @@ Döşemealtı şantiyesindeki kalıp ustası genel bilgilendirmeyi tamamladı. E
 
 LMS eğitim takvimini ülke kuralları, şirket politikası ve çalışanı etkileyen olaylarla oluşturur. İşe giriş, uzun izinden dönüş, iş veya ekipman değişikliği [HR’dan](hr.md#sure) gelebilir. HR yoksa koordinatör olayı girer. Kaynağı “Elle” olarak görünür. Tehlike sınıfı şirket kaydından okunur. Gereken bilgi eksikse **Kapsam eksik** uyarısı çıkar.
 
-Mevzuat zorunluluğu, şirket kuralı ve öneri ayrı gösterilir. Yüz yüze verilmesi gereken konu uzaktan tamamlanmış sayılmaz. İlgili oturumu doğrudan atayabilirsiniz. Belge olmadan çalışmaya başlanamayacağı bir durumda kart bunu açıkça belirtir.
+Mevzuat zorunluluğu, şirket kuralı ve öneri ayrı gösterilir. Yüz yüze verilmesi gereken konu uzaktan tamamlanmış sayılmaz. İlgili oturumu doğrudan atayabilirsiniz.
+
+**Çevrim içi oturum** için kullandığınız görüntülü görüşme aracının bağlantısını eklersiniz, katılımı LMS kaydeder. Yüz yüze zorunlu bir konu çevrim içi oturumla tamamlanmış sayılmaz. Oturum saatleri [AI Calendar’da](ai-calendar.md) katılımcıların gününde görünür. Belge olmadan çalışmaya başlanamayacağı bir durumda kart bunu açıkça belirtir.
 
 **Süre dolduğunda** Otomasyon hizmeti yetkili yöneticiye inceleme görevi açar. LMS çalışanın rolünü veya erişimini kendiliğinden değiştirmez. İşe başlatma kararı ve sorumluluğu işverende kalır.
 
@@ -57,6 +61,8 @@ Eğitici tabletinden oturumu açar. Rebirth’e hiç giriş yapmamış ustayı d
 <img src="gorseller/lms-kanit.svg" width="800" alt="Tamamlama belgesinden içerik sürümüne, eğitim yöntemine, katılım saatlerine, ölçme sonucuna ve imzalı tutanağa dönülebiliyor.">
 
 Uzaktan, yüz yüze ve karma eğitimlerde her tamamlamanın dayanağı saklanır. Bir hata düzeltilirken önceki olay korunur ve düzeltme ona bağlanır. Tamamlama belgesi Çıktı Merkezi’nde üretilip ortak dosya hizmetinde saklanır. HR kullanıyorsanız çalışan belgesi özlük dosyasına bağlanır. Diğer durumlarda şirketin dosya kitaplığında kalır.
+
+Denetçi geldiğinde zorunlu eğitimlerin uyum dökümünü [Raporlar ve Analiz](../platform/raporlar-ve-analiz.md) ekranından alırsınız.
 
 Dışarıdan doğrulama yapan kişi yalnızca ilgili belgenin o kişi ve tarih için geçerlilik veya iptal durumunu görür. Başka eğitimlere ulaşamaz. LMS, yetkili kuruluşların verdiği resmî belgelerin geçerliliğini takip eder. Bu belgeleri kendisi düzenlemez.
 

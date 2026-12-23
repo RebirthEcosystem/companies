@@ -8,7 +8,7 @@ Pazartesi toplantısında Mert bu cümleyi seçiyor. Satış müdürü Ece Kaya,
 
 Rebirth WORK, ekiplerin verdikleri sözleri projelere ve görevlere dönüştürdüğü iş uygulamasıdır. Her görevde kimin neyi, ne zamana kadar yapacağını ve işin hangi koşulda tamamlanacağını görürsünüz. **İşin dayandığı teklif, çizim veya karar değişirse görev sizi uyarır.**
 
-21 Aralık 2026 · [Rebirth Business](../README.md) · [Toplantı](#soz) · [Dayanak](#dayanak) · [Plan](#plan) · [Teslim](#teslim) · [İşlerim](#islerim) · [Ajanlar](#ajan) · [Ekip](#ekip) · [Şantiye](#saha) · [Efor](#efor) · [Bağlantı](#baglanti)
+23 Aralık 2026 · [Rebirth Business](../README.md) · [Toplantı](#soz) · [Dayanak](#dayanak) · [Plan](#plan) · [Teslim](#teslim) · [İşlerim](#islerim) · [Ajanlar](#ajan) · [Ekip](#ekip) · [Şantiye](#saha) · [Efor](#efor) · [Bağlantı](#baglanti)
 
 *Şirketler, kişiler, teklifler, tutarlar ve tarihler örnektir.*
 
@@ -16,9 +16,9 @@ Rebirth WORK, ekiplerin verdikleri sözleri projelere ve görevlere dönüştür
 
 ## Toplantıda verilen söz nasıl unutulmaz?
 
-Toplantının gündemini, katılımcılarını ve notlarını WORK’te tutarsınız. Bir cümleyi seçip göreve bağladığınızda “Bu işi neden yapıyoruz?” sorusunun yanıtı da görevde kalır. [AI Asistan](../platform/ai-asistan.md) notlardaki sözleri bulup taslak önerebilir. Mert öneriyi kabul ettiğinde görev açılır ve Ece’ye bildirim gider.
+Toplantının gündemini, notlarını ve kararlarını WORK’te tutarsınız. Saati, katılımcıları ve daveti [Rebirth AI Calendar’dadır](ai-calendar.md#toplanti); ikisi aynı toplantının parçalarıdır. Bir cümleyi seçip göreve bağladığınızda “Bu işi neden yapıyoruz?” sorusunun yanıtı da görevde kalır. [AI Asistan](../platform/ai-asistan.md) notlardaki sözleri bulup taslak önerebilir. Mert öneriyi kabul ettiğinde görev açılır ve Ece’ye bildirim gider.
 
-Davetler [Bildirim](bildirim.md) ve [İletişim Merkezi](iletisim.md) üzerinden gider. Bağlı bir dış takviminiz varsa toplantı oraya da işlenir. Tartışmayı [Meridian](meridian.md) içinde yürüttüyseniz yalnızca üstlendiğiniz işleri WORK’e alırsınız.
+Daveti AI Calendar hazırlar, [Bildirim](bildirim.md) ve [İletişim Merkezi](iletisim.md) ulaştırır. Bağlı bir dış takviminiz varsa toplantının saati oraya da işlenir. Tartışmayı [Meridian](meridian.md) içinde yürüttüyseniz yalnızca üstlendiğiniz işleri WORK’e alırsınız.
 
 [AI Mail](ai-mail.md) içindeki kişisel takibinizi ekip görevine bağladığınızda yazışma ve taahhüt kaydı posta kutunuzda kalır. [Destek Masası](destek-masasi.md) talebinden bir iyileştirme projesi başlatabilir, müşteriyle görüşmeyi özgün talepte sürdürebilirsiniz.
 
@@ -44,7 +44,7 @@ Mobilya A.Ş. 500 sandalye ithal etmeyi değerlendiriyor. Önceki modelde mente�
 
 **WORK planına aktar** dediğinizde adımlara sorumlu, tarih ve tamamlanma koşulu verirsiniz. Deneme siparişini [ERP’de](erp.md) yetkili kişi açar. WORK ilgili siparişin durumunu izler. Meridian kararı revize edilirse planın hangi sürüme dayandığını ve hangi adımları yeniden değerlendirmeniz gerektiğini görürsünüz.
 
-Projede görevleri ve kilometre taşlarını liste, pano, zaman çizelgesi veya takvimde izleyebilirsiniz. Menteşe testi aynı şirketin hem kalite hem ithalat projesinde yer alabilir. Ece sonucu bir kez kaydeder, iki proje de aynı görevi gösterir.
+Projede görevleri ve kilometre taşlarını liste, pano, zaman çizelgesi veya takvimde izleyebilirsiniz. Menteşe testi aynı şirketin hem kalite hem ithalat projesinde yer alabilir. Ece sonucu bir kez kaydeder, iki proje de aynı görevi gösterir. Sorumlusu olmadığınız ama sonucunu merak ettiğiniz görevi **Takip et** ile izlersiniz.
 
 <a id="teslim"></a>
 
@@ -84,13 +84,15 @@ Ajan yalnız devrettiğiniz yetkiyle çalışır. Yetkiyi geri alabilirsiniz. Al
 
 Haftalık özette gecikmeler görev tarihlerinden ve bağımlılıklardan hesaplanır. Asistan olası nedenleri **Tahmin** etiketiyle açıklar. Özet yalnız okuyucunun görebildiği işlerden hazırlanır. Başka bir şirketin projeleri şablon önerilerine kaynak olmaz. WORK’ün tüm işlevlerini yapay zekâ kullanmadan da yürütebilirsiniz.
 
+Hangi projelerin geciktiğini ve ne kadarının tamamlandığını [Raporlar ve Analiz](../platform/raporlar-ve-analiz.md) ekranında karşılaştırırsınız. Gizli projeler üyesi olmayanın raporunda sayı olarak da görünmez.
+
 <a id="ekip"></a>
 
 ## Kimin müsait olduğunu nasıl görürüm?
 
 <img src="gorseller/work-musait.svg" width="800" alt="Haftalık ekip yükü toplu gösteriliyor. Atama sırasında Esra’nın perşembe günü müsait olmadığı görülüyor. İzin gerekçesi görünmüyor.">
 
-Esra’ya perşembe günü görev vermek istediğinizde yalnızca o tarihte müsait olmadığını görürsünüz. [HR izin takvimi](hr.md#izin) WORK’e yalnız müsaitlik bilgisini iletir. İzin türü ve gerekçesi paylaşılmaz. HR kullanılmıyorsa Esra’nın kendi beyanı esas alınır. Ekip yükü toplu gösterilir. Kişinin iş yükü ayrıntılarını yalnız kendisi ve yetkili yöneticisi görebilir.
+Esra’ya perşembe günü görev vermek istediğinizde yalnızca o tarihte müsait olmadığını görürsünüz. [HR izin takvimi](hr.md#izin) WORK’e yalnız müsaitlik bilgisini iletir. İzin türü ve gerekçesi paylaşılmaz. HR kullanılmıyorsa Esra’nın kendi beyanı esas alınır. Toplantı ve eğitim gibi dolu saatler [ortak takvimden](../platform/hizmetler.md#takvim) gelir. Ekip yükü toplu gösterilir. Kişinin iş yükü ayrıntılarını yalnız kendisi ve yetkili yöneticisi görebilir.
 
 **Deniz ekipten ayrıldığında** [Yönetim Merkezi](yonetim.md) devredilecek 12 açık görevi ve üç proje yöneticiliğini ayrı gösterir. Tamamladığı 40 görevde işi kimin bitirdiği bilgisi korunur.
 
@@ -130,7 +132,7 @@ Görev eforu mesai belgesi sayılmaz. [Puantaj, mesai, fazla çalışma onayı v
 
 ## Hangi ortamda neleri kullanabilirim?
 
-WORK masaüstünde ve telefonda ortak Rebirth altyapısıyla çalışır. ERP’nin satış, satın alma veya üretim modülleri gerekmez. Satış fırsatını [CRM](crm.md), saha iş emrini ve randevuyu [Servis Yönetimi](servis-yonetimi.md), eğitim içeriğini ve katılımı [LMS](lms.md) yönetir. WORK’te bu ekiplerin üstlendiği işleri planlayabilirsiniz.
+WORK masaüstünde ve telefonda ortak Rebirth altyapısıyla çalışır. ERP’nin satış, satın alma veya üretim modülleri gerekmez. Satış fırsatını [CRM](crm.md), servis iş emrini ve randevuyu [Servis Yönetimi](servis-yonetimi.md), eğitim içeriğini ve katılımı [LMS](lms.md) yönetir. WORK’te bu ekiplerin üstlendiği işleri planlayabilirsiniz.
 
 | Özellik | Bağlı | Kısıtlı | Kapalı ağ |
 |---|---|---|---|
@@ -138,7 +140,7 @@ WORK masaüstünde ve telefonda ortak Rebirth altyapısıyla çalışır. ERP’
 | Telefon | Var | Kurum ağı içinde | Kurum ağı içinde |
 | Bildirim | Anlık mobil bildirim | Uygulama içinde | Uygulama içinde |
 | Dış katılımcı | Davetle | Yok | Yok |
-| Dış takvim | Bağlanabilir | Yok | Yok |
+| Dış takvim (AI Calendar üzerinden) | Bağlanabilir | Yok | Yok |
 | Yapay zekâ | Buluta gidecek bilgi önceden gösterilir. Şirket izin verirse gönderilir. | Bulut bağlantısı yok | Yerel model varsa kullanılabilir |
 
 **WORK lisansı sona erdiğinde** proje ve görevler salt okunur kalır, dışa aktarılabilir. İşlerim’deki sistem görevleri ve ERP onayları sürer. WORK kaldırıldığında diğer uygulamalar çalışmaya devam eder. ERP kaydındaki görev bağlantısında “Kaynak uygulama kaldırıldı” bilgisi görünür.

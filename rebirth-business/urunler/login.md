@@ -2,7 +2,7 @@
 
 **Bir kez giriş yapın. Yetkiniz olan her yerde çalışın.**
 
-21 Aralık 2026 · [Rebirth Business](../README.md) · [Sistem çekirdeği](../platform/cekirdek.md)
+23 Aralık 2026 · [Rebirth Business](../README.md) · [Sistem çekirdeği](../platform/cekirdek.md)
 
 Rebirth Login, web’de, masaüstünde ve mobilde Rebirth uygulamalarına ortak giriş sağlar. Bir uygulamayı, bildirimi veya size gönderilen bir kayıt bağlantısını açtığınızda oturumunuzu kontrol eder. Oturumunuz geçerliyse ve hedef belliyse yeniden parola girmeden, şirket seçmeden veya [Home](home.md) üzerinden geçmeden doğrudan işinize ulaşırsınız.
 
@@ -38,7 +38,7 @@ Kasadaki görevli oturumunu kapatır. Sıradaki görevli kendi hesabıyla giriş
 
 <img src="gorseller/login-cihaz.svg" width="720" alt="Paylaşılan bilgisayarda önceki oturum kapandıktan sonra yeni görevli kendi hesabını doğruluyor.">
 
-Girişte kullanabileceğiniz doğrulama yöntemleri cihaza ve kurumunuzun güvenlik kurallarına göre değişir. Yeni bir cihazda veya ek doğrulama gerektiren bir işlemde kimliğinizi yeniden doğrulamanız istenebilir. Açık oturumlarınızı [Rebirth Hesabı](hesap.md) panelinde inceleyebilir ve artık kullanmadığınız cihazdaki oturumu kapatabilirsiniz.
+Girişte kullanabileceğiniz doğrulama yöntemleri cihaza ve kurumunuzun güvenlik kurallarına göre değişir. Kurumunuz [kurumsal giriş](yonetim.md#kurumsal-giris) kullanıyorsa şirket hesabınızla girersiniz. Yeni bir cihazda veya ek doğrulama gerektiren bir işlemde kimliğinizi yeniden doğrulamanız istenebilir. Açık oturumlarınızı [Rebirth Hesabı](hesap.md) panelinde inceleyebilir ve artık kullanmadığınız cihazdaki oturumu kapatabilirsiniz.
 
 ## Yeni bir cihazdan giriş
 

@@ -356,6 +356,8 @@ Hepsi **varsayım**.
 
 ## 13. Katalog sayfalarına sonra işlenecekler
 
+**İşlendi (23 Aralık).** Bu listedeki maddeler katalog sayfalarına aktarıldı.
+
 - `store.md`: "Kişiler ve Erişim" → "Kullanıcılar ve Yetkiler" (Y1); "Uygulamalarım" → kabul edilen ad (Y2).
 - `merkez-paneli.md`: Lisans Merkezi'nde "İşlerim" → "Lisans işleri" (Y4).
 - `yonetim-genel.svg`: bölüm adları metinle eşitlenir (Y5).

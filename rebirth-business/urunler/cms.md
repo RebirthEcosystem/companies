@@ -2,7 +2,7 @@
 
 **Tasarım değişir. İçerik kalır. Kontrol sizde.**
 
-21 Aralık 2026 · [Rebirth Business](../README.md) · [Tasarım paketi](#tasarim) · [Ürün vitrini](#vitrin) · [Formlar](#formlar) · [Yayın](#yayin) · [Site taşıma](#tasima)
+23 Aralık 2026 · [Rebirth Business](../README.md) · [Tasarım paketi](#tasarim) · [Ürün vitrini](#vitrin) · [Formlar](#formlar) · [Yayın](#yayin) · [Site taşıma](#tasima)
 
 Rebirth CMS ile şirketinizin markalarına ait web sitelerini tek yerden yönetirsiniz. Sade başlangıç temasıyla hemen içerik girebilir, markanıza özel tasarımı bir tasarımcıya veya dilediğiniz yapay zekâya hazırlatabilirsiniz. Tasarımı yıllar sonra yenilediğinizde ürünlerinizi, yazılarınızı ve çevirilerinizi yeniden girmeniz gerekmez. Ürün sergilemeyen bir site de Rebirth ortamında çalışır. [Tekil CMS paketi](../platform/lisans-sistemi.md) ile ayrıca ERP edisyonu veya Orbit almadan sitenizi açabilirsiniz.
 
@@ -16,7 +16,7 @@ Kuzey Güç yeni jeneratör serisini tanıtacak. Site ağacında **Ürünler**, 
 
 Bir referans projesi için **proje adı, sektör, kurulu güç ve fotoğraflar** alanlarını bir kez tanımlarsınız. Editör yeni projelerde bu alanları doldurur. Sayfa tasarımının izin verdiği bölümleri ekler, sıralar veya gizler. Menüleri, blog yazılarını, arama motorları için sayfa başlıklarını ve açıklamalarını aynı yerde düzenlersiniz.
 
-Bir kampanya için tanıtım alanını belirli tarihlerde gösterin. Yayınladığınız yazıların yorumlarını inceleyin, sosyal ağ bağlantılarını ve sözleşme metinlerinin sürümlerini yönetin. Temel ziyaret istatistiklerini sitenizin ölçüm ve izin ayarlarına göre izleyin.
+Bir kampanya için tanıtım alanını belirli tarihlerde gösterin. Yayınladığınız yazıların yorumlarını inceleyin, sosyal ağ bağlantılarını ve sözleşme metinlerinin sürümlerini yönetin. Üst bilgi, alt bilgi ve duyuru şeridi gibi **ortak bölümleri** bir kez düzenlersiniz; hangi sayfaların etkileneceğini yayımdan önce görürsünüz. Yazıları kategori ve etiketlerle gruplarsınız. Temel ziyaret istatistiklerini sitenizin ölçüm ve izin ayarlarına göre izleyin.
 
 Her site bir [Satış ve Yayın Noktası](../platform/satis-ve-yayin-noktalari.md) olarak tek şirkete bağlıdır. Bir şirkete birden çok marka ve site ekleyebilirsiniz. [Yönetim Merkezi’nde](yonetim.md) bir editöre yalnızca Kuzey Güç sitesinde içerik düzenleme yetkisi verebilirsiniz. Bu yetki diğer markanın taslaklarını, form yanıtlarını veya yayın yetkisini açmaz.
 
@@ -78,7 +78,7 @@ Türkçe açıklamayı yenilediğinizde İngilizce açıklama **Kaynak değişti
 
 <img src="gorseller/cms-formlar.svg" width="920" alt="Kuzey Güç sitesinde genel soru CMS’te kalır, KG–100 teklif isteği satışa, servis arızası bağlı Destek Masası’na gider.">
 
-- **Teklif iste** formunu satış ekibine yönlendirin. [CRM’de](crm.md#ilk-temas) ilgili ürün ve kaynak başvuruyla bir fırsat taslağı hazırlayabilirsiniz. Satış sorumlusu fırsatı kesinleştirir. Teklifi ERP’de açar.
+- **Teklif iste** formunu satış ekibine yönlendirin. [CRM’de](crm.md#ilk-temas) ilgili ürün ve kaynak başvuruyla bir fırsat taslağı hazırlayabilirsiniz. Satış sorumlusu fırsatı kesinleştirir. Teklifi Ticari Çekirdek’te hazırlar.
 - **Servis talebi** için [Destek Masası](destek-masasi.md) bağlıysa mevcut taleple eşleştirme veya yeni talep açma kuralını kullanın.
 - **Genel iletişim** için yanıtı CMS’te tutup [Bildirim Merkezi](bildirim.md) üzerinden sorumluya haber verin. Birine işlem atandığında [İşlerim](../platform/islerim.md) aynı işe bağlantı verir.
 

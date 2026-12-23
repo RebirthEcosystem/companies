@@ -2,7 +2,7 @@
 
 **Bir kez tasarlayın, binlerce kez kullanın.**
 
-21 Aralık 2026 · [Rebirth Business](../README.md) · [Ortak hizmetler](../platform/hizmetler.md)
+23 Aralık 2026 · [Rebirth Business](../README.md) · [Ortak hizmetler](../platform/hizmetler.md)
 
 Rebirth Çıktı Merkezi, tüm Rebirth uygulamalarında belge, rapor, etiket ve fiş hazırlamak için kullandığınız ortak tasarım ve çıktı hizmetidir. Tasarımcı şirketin şablonlarını hazırlar. Operatör çalıştığı kayıtta **Çıktı Al**’ı seçer, doldurulmuş belgeyi kontrol eder ve yazdırır ya da PDF olarak indirir.
 
@@ -41,6 +41,10 @@ Belge türüne ad verin, uygulamanın sunduğu veri kaynağını seçin ve alanl
 Logo, renkler ve iletişim bilgilerini marka profilinde yönetin. Logoyu [ortak dosya seçicisiyle](../platform/dosya-hizmeti.md#yuzeyler) seçin. Şirketin standart formunu tüm müşterilerde kullanabilir, özel bir düzen isteyen müşteriye ayrı şablon atayabilirsiniz.
 
 Deniz Otelcilik için **İmzalı teslim** şablonu müşteri kartından, **Ofis 02, A4 ve iki kopya** ayarları Antalya şubesinin baskı profilinden gelir. Çıktı ekranında her seçimin kaynağını görebilirsiniz. Yetkiniz varsa yalnızca o baskı için yazıcıyı değiştirebilir veya kişisel varsayılanınızı belirleyebilirsiniz.
+
+Başlık, alt bilgi ve satış koşulları gibi **ortak parçaları** bir kez düzenlersiniz. Değişikliğin hangi şablonları etkileyeceğini yayımdan önce görürsünüz. Yazıcı kapalıysa veya iş sırada bekliyorsa bunu Çıktı Merkezi’nde görür, işi iptal eder ya da başka yazıcıya gönderirsiniz.
+
+Rapordaki sayıları [Raporlar ve Analiz](../platform/raporlar-ve-analiz.md) hesaplar. Çıktı Merkezi onları şirketinizin düzeniyle basar.
 
 ## Raf etiketi ve termal fiş
 

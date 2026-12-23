@@ -14,7 +14,7 @@ Kuzey Güç jeneratör ve elektrikli araç şarj ünitesi üretir. Üniteleri ku
 
 **Bayiden siparişe.** Kurulumcu bayi Volt Kurulum, [B2B](urunler/b2b.md) portalında kendi fiyatıyla 12 ünite sipariş eder. Sipariş Ticari Çekirdek’te oluşur. Sevkte ERP her seri numarasını **kurulu cihaz** kaydına bağlar; garanti teslimle başlar.
 
-**Arızadan servise.** Bir site yöneticisi ünitenin şarj başlatmadığını yazar. [Destek Masası](urunler/destek-masasi.md)’nda #5120 talebi açılır; temsilci seri numarasından cihazı, kurulum tarihini ve garantiyi görür. Talepten açılan SE-512 [servis iş emri](urunler/servis-yonetimi.md) yetkili servis olan Volt Kurulum’un teknisyenine gider. Değişen parça garanti kapsamındadır, müşteriye ücret yansımaz. İş emrinin tamamlanması talebi kapatmaz; kapatma kararı Destek Masası’ndadır.
+**Arızadan servise.** Bir site yöneticisi ünitenin şarj başlatmadığını yazar. [Destek Masası](urunler/destek-masasi.md)’nda #5120 talebi açılır; temsilci seri numarasından cihazı, kurulum tarihini ve garantiyi görür. Talepten açılan SE-512 [servis iş emri](urunler/servis-yonetimi.md) yetkili servis olan Volt Kurulum’un teknisyenine gider. Değişen parça garanti kapsamındadır, müşteriye ücret yansımaz. Servis iş emrinin tamamlanması talebi kapatmaz; kapatma kararı Destek Masası’ndadır.
 
 | İhtiyaç | Ürün |
 |---|---|

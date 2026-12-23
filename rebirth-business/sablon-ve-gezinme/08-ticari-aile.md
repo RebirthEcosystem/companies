@@ -442,6 +442,8 @@ Hepsi **varsayım**.
 
 ## 12. Katalog sayfalarına sonra işlenecekler
 
+**İşlendi (23 Aralık).** Bu listedeki maddeler katalog sayfalarına aktarıldı.
+
 - `orbit.md`: "Kontrol Merkezi" → "Başlangıç" (Ç1); "kanal" → "nokta" (Ç2).
 - `pos.md`, `e-ticaret.md` ve görselleri: iç durum adı "Ödeme belirsiz" → "Sonuç belirsiz" (Ç3).
 - `e-ticaret.md`: CMS edinilmişse sayfa, tema ve metinlerin tek yerinin CMS olduğu cümlesi (Ç4).

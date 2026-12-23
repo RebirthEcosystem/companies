@@ -2,7 +2,7 @@
 
 **Tüm uygulamalarınızdan gelen bildirimler tek kutuda.**
 
-20 Aralık 2026
+23 Aralık 2026
 
 Rebirth Bildirim Merkezi, sizi ilgilendiren gelişmeleri tek yerde toplar. Bir olayın kimi ilgilendirdiğini, ne kadar acil olduğunu ve size hangi kanaldan ulaşacağını belirler. Uygulamalar arasında dolaşmadan bekleyen onaylarınızı, size atanan işleri, dosya paylaşımlarını ve hesap güvenliği uyarılarını takip edersiniz.
 
@@ -12,7 +12,7 @@ Rebirth Bildirim Merkezi, sizi ilgilendiren gelişmeleri tek yerde toplar. Bir o
 
 [ERP](erp.md) üzerinde çalışırken bildirim kutunuzu açın. Sizinle paylaşılan fiyat listesini, az önce size atanan acil destek talebini ve onayınızı bekleyen siparişi aynı listede görürsünüz. Her satırda olayın kaynağı, zamanı ve ilgili kaydı ayırt etmenizi sağlayan bilgiler yer alır.
 
-Güvenlik uyarılarını ayrı incelemek için **Güvenlik** sekmesini seçin. Bekleyen satın alma onayına dönmek için **İşlemler** sekmesine geçin. Bir olayı telefonunuzda da görseniz kutunuzda aynı olay için tek kayıt bulunur.
+Güvenlik uyarılarını ayrı incelemek için **Güvenlik** sekmesini seçin. Bekleyen satın alma onayına dönmek için **Onaylar** sekmesine geçin. Bir yorumda veya görevde adınız geçtiyse **Bahsedilenler** sekmesinde bulursunuz. Bir olayı telefonunuzda da görseniz kutunuzda aynı olay için tek kayıt bulunur.
 
 ## Hangi haber bekleyebilir?
 
@@ -43,6 +43,12 @@ Farklı şirketlerin bildirimlerini aynı listede görebilirsiniz. İki şirketi
 Aynı şekilde bir [Destek Masası](destek-masasi.md) bildirimini okumak talebi çözmez. Bir [AI Files](ai-files.md) paylaşımını açtığınızda ise dosyaya o anki erişim haklarınızla ulaşırsınız.
 
 AI tarafından hazırlanan bildirim özetinde [kaynak izinleri](../platform/rebirth-ai.md#bir-yanıtı-kimler-görebilir) alıcıya göre kontrol edilir. Korunan içerik konu satırına veya önizlemeye taşınmaz.
+
+<a id="duyuru"></a>
+
+## Yarın depo sayımı var. Herkese nasıl haber veririm?
+
+Yetkili kişi kısa bir **şirket duyurusu** yazar, hangi şirket veya şubeye gideceğini ve ne zaman kalkacağını seçer. Çalışanlar bildirim alır, duyuru [Home](home.md) kartında durur ve süresi dolunca kalkar. Okunduğunun kanıtlanması gereken bilgilendirmeler [LMS](lms.md) üzerinden atanır.
 
 ## Onaycı izinliyse
 

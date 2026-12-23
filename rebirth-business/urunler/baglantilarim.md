@@ -2,7 +2,7 @@
 
 **Hangi hesap bağlı, kim kullanıyor, bağlantıyı kaldırırsanız ne durur?**
 
-21 Aralık 2026 · [Rebirth Business](../README.md) · [Ortak çalışma deneyimi](../platform/deneyim.md)
+23 Aralık 2026 · [Rebirth Business](../README.md) · [Ortak çalışma deneyimi](../platform/deneyim.md)
 
 Bağlantılarım, [Entegrasyon Merkezi](entegrasyon.md) üzerinden çalışan hesapları, hatları ve izinleri yönettiğiniz ortak ekrandır. Bir bağlantıyı açtığınızda sahibini, bağlantıyı kuran kişiyi, kullanan uygulamaları, son işlemleri ve tüketimi görürsünüz.
 
@@ -31,7 +31,7 @@ Yazılım A.Ş.’nin mesajlaşma hattında her uygulama, ajan ve otomasyon kura
 | Kullanıcı veya uygulama | Örnek izin | Sınır |
 |---|---|---|
 | Destek Masası | Destek mesajlarını alır ve yanıtlar. | Yalnızca yetkili ekibin görüşmelerini açar. |
-| [CRM](crm.md#ilk-temas) | ERP’de hazırlanan teklifi CRM fırsatından İletişim Merkezi ile gönderir. | Destek görüşmesini devralamaz. |
+| [CRM](crm.md#ilk-temas) | Hazırlanan teklifi CRM fırsatından İletişim Merkezi ile gönderir. | Destek görüşmesini devralamaz. |
 | Destek ajanı | İzin verilen mesajdan yanıt taslağı hazırlar. | Taslağı müşteriye gönderemez. |
 | Teknik destek kuralı | Gelen mesajla yönlendirme başlatır. | Hat ayarlarını değiştiremez. |
 
@@ -46,6 +46,10 @@ Bağlantının yeniden çalışması, bekleyen tüm gönderimlerin tamamlandığ
 ## Kurumsal akışta kişisel bağlantı kullanılırsa
 
 Şirket adına çalışan [otomasyonlar](otomasyon.md) için şirket bağlantısını seçin. İstisna olarak kişisel posta kutusu seçerseniz kurulum sırasında hangi adımın bu kişiye bağlı olduğunu görürsünüz. Kişi şirketten ayrılırsa bu adımdaki gönderim durur. Yetkili yönetici, devir sırasında ilgili adımı uygun bir şirket bağlantısına bağlayabilir. Kişisel kutu veya erişim izni şirkete aktarılmaz.
+
+### Bağlantının sorumlusu veya hesabı değişirse
+
+Sorumluyu değiştirdiğinizde bağlı hesap aynı kalır. Bağlantıyı başka bir hesaba geçirmek ayrı bir işlemdir: yeni hesabı bağlar, verdiği izinleri ve etkilenecek akışları görür, kullanımı yeniden onaylarsınız. Eski izinler yeni hesaba kendiliğinden geçmez. Yetkisi yakında bitecek bağlantılar için sorumluya önceden haber gider.
 
 ## Kaldırmadan önce etkisini görün
 

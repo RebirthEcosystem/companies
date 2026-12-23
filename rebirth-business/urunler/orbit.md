@@ -1,9 +1,9 @@
 # Rebirth Orbit
 
-**Çok kanallı ticaret yönetimi · 21 Aralık 2026**  
+**Çok noktalı ticaret yönetimi · 23 Aralık 2026**  
 [Rebirth Business](../README.md) · [Satış ve Yayın Noktaları](../platform/satis-ve-yayin-noktalari.md) · [ERP](erp.md)
 
-Rebirth Orbit ile mağaza, toptan satış, e-ticaret sitesi, kurumsal web sitesi ve pazaryeri mağazalarınızı tek merkezden yönetirsiniz. Bir ürünün nerede yer alacağını seçersiniz. Kendi çevrimiçi mağazanızda ürüne ayırdığınız miktarı ve sunumunu yönetir, siparişleri diğer kanallarla birlikte izlersiniz. Bayi portalında ürün sunumunu zenginleştirirsiniz. Pazaryerlerinde siparişten iadeye kadar hareketleri izler, pazaryerinin hesabınıza yatırdığı tutarı satışlarla karşılaştırırsınız.
+Rebirth Orbit ile mağaza, toptan satış, e-ticaret sitesi, kurumsal web sitesi ve pazaryeri mağazalarınızı tek merkezden yönetirsiniz. Bir ürünün nerede yer alacağını seçersiniz. Kendi çevrimiçi mağazanızda ürüne ayırdığınız miktarı ve sunumunu yönetir, siparişleri diğer noktalarla birlikte izlersiniz. Bayi portalında ürün sunumunu zenginleştirirsiniz. Pazaryerlerinde siparişten iadeye kadar hareketleri izler, pazaryerinin hesabınıza yatırdığı tutarı satışlarla karşılaştırırsınız.
 
 Mobilya A.Ş. aynı sandalyeyi web sitesinde fiyat göstermeden sergiliyor, bayilerine kolilerle, Antalya mağazasında tek tek satıyor. İki pazaryeri mağazasından yalnızca birinde satışa açıyor. Ürün kartı bütün bu kullanımlarda aynı kalıyor.
 
@@ -11,9 +11,9 @@ Mobilya A.Ş. aynı sandalyeyi web sitesinde fiyat göstermeden sergiliyor, bayi
 
 *Görsellerdeki işletme, işlem ve tutarlar temsilidir.*
 
-## Kontrol Merkezi
+## Güne eksiklerle başlayın
 
-Güne, müdahale bekleyen işleri görerek başlarsınız. Bir mağazada yayını bekleyen ürünlere, başka bir sitede geciken stok eşitlemesine veya tutarı uyuşmayan hakedişe doğrudan gidersiniz. Yetkili olduğunuz şirketleri birlikte izleyebilirsiniz. Her değişiklik ilgili şirketin kayıtlarında yapılır.
+**Başlangıç** ekranında müdahale bekleyen işleri görürsünüz. Bir mağazada yayını bekleyen ürünlere, başka bir sitede geciken stok eşitlemesine veya tutarı uyuşmayan hakedişe doğrudan gidersiniz. Yetkili olduğunuz şirketleri birlikte izleyebilirsiniz. Her değişiklik ilgili şirketin kayıtlarında yapılır.
 
 ## Yayın Matrisi
 
@@ -21,7 +21,11 @@ Satırlarda ürünler, sütunlarda tek tek satış ve yayın noktaları yer alı
 
 <img src="gorseller/orbit-matris.svg" width="800" alt="M2 sandalye sitede ve bayi portalında yayında. A mağazası kategori bekliyor. B mağazası bilerek kapsam dışında.">
 
-**Kapsam dışı** bıraktığınız ürün eksik işler listesine düşmez. **Hazır** olan ürünün yayını henüz doğrulanmamış olabilir. Örnekte A mağazasının kategori eşlemesini tamamladığınızda yalnızca o mağazadaki yayını başlatabilirsiniz.
+**Kapsam dışı** bıraktığınız ürün eksik işler listesine düşmez. **Hazır** olan ürünün yayını henüz doğrulanmamış olabilir. Örnekte A mağazasının kategori eşlemesini tamamladığınızda yalnızca o mağazadaki yayını başlatabilirsiniz. Pazaryeri bir ürünü reddederse hücrede **Reddedildi** ve nedeni yazar. Aynı nedenle reddedilenleri birlikte açıp düzeltirsiniz.
+
+### Pazaryerinde zaten satıyorum. Ürünlerim iki kez mi açılacak?
+
+Hayır. Mağazanızı bağladığınızda Orbit oradaki ilanları ürün kartlarınızla karşılaştırır. Kesin eşleşmeyenler **Eşleşmeyenler** görünümünde bekler. Sistem aday gösterir, eşleştirmeyi siz onaylarsınız. Ürünü tanınmayan bir sipariş satırı da burada durur; eşleşene kadar yanlış ürün sevk edilmez.
 
 [Satış ve Yayın Noktaları](../platform/satis-ve-yayin-noktalari.md) ürünle nokta arasındaki atamayı bir kez tutar. ERP Ürün Kartı’ndaki [Yayına Hazırlık](erp.md#noktalar) ve Orbit’teki **Yayın Matrisi** aynı kaydı düzenler. Bir ekranda seçtiğiniz ürünü diğerinde yeniden seçmezsiniz.
 
@@ -35,7 +39,9 @@ Satırlarda ürünler, sütunlarda tek tek satış ve yayın noktaları yer alı
 
 <img src="gorseller/kanal-kontrol.svg" width="760" alt="A mağazasında açıklama, görseller ve fiyat hazır. Eksik kategori eşlemesi diğer yayınları durdurmuyor.">
 
-**Vitrin sıralaması** ile kendi sitenizde yeni koleksiyonu en üste sabitler, ürünleri sürükleyerek sıralar, tükenenleri aşağı taşırsınız. Bayi portalında farklı bir sıra kullanabilirsiniz. Dış pazaryerlerinde yalnızca sağlayıcının açtığı vitrin alanlarını düzenlersiniz.
+**Vitrin sıralaması** ile kendi sitenizde yeni koleksiyonu en üste sabitler, ürünleri sürükleyerek sıralar, tükenenleri aşağı taşırsınız. Bayi portalında farklı bir sıra kullanabilirsiniz. Dış pazaryerlerinde yalnızca sağlayıcının açtığı vitrin alanlarını düzenlersiniz. Binlerce üründe önce kategori ve markayla süzer, sonra sıralarsınız.
+
+Sıra, ürün ile nokta arasındaki ortak kayıtta tutulur. Orbit kullanmıyorsanız aynı sırayı [E-Ticaret](e-ticaret.md) ve [B2B](b2b.md) ekranında düzenlersiniz. Sonradan Orbit’e geçtiğinizde sıralamanız korunur.
 
 [Rebirth CMS’te](cms.md#vitrin) kategori listesini Orbit’teki sırayla gösterebilirsiniz. Editörün ana sayfada öne çıkardığı sekiz ürün ayrı bir seçkidir. Bu seçim kategori sırasını, ürün atamasını veya yayın yetkisini değiştirmez.
 
@@ -55,6 +61,14 @@ Pazaryeri mağazasından gelen sipariş önce Rebirth Ticari Çekirdek’te ilgi
 
 Örneğin dört sandalyeden üçünü teslim ettiniz. Müşteri birini iade etti, henüz göndermediğiniz dördüncüyü iptal etti. Orbit iki işlemi ilgili sipariş satırlarıyla ilişkilendirir. Geri gelen ürünün stok kabulünü ve para iadesini kendi kaynaklarından ayrı ayrı izlersiniz.
 
+### Pazaryerinden gelen müşteri sorusunu kim yanıtlar?
+
+“Bu sandalye dış mekânda kullanılır mı?” sorusu [Destek Masası’na](destek-masasi.md) talep olarak düşer ve ilgili ürünle açılır. Destek Masası kullanmıyorsanız Orbit bekleyen soruyu gösterir ve sizi pazaryerinin ekranına götürür.
+
+### Karşılaştırma sitesi benden XML istiyor
+
+Bir satış noktasının ürünlerini XML beslemesiyle dışarıya verebilirsiniz. Hangi ürünlerin, hangi fiyat ve stok bilgisiyle çıkacağını nokta kartında seçersiniz. Besleme yeni bir satış noktası oluşturmaz.
+
 ## Pazaryeri mutabakatı
 
 Satışlar ile iadeleri, komisyonları, kargoyu ve diğer kesintileri pazaryerinin hesap özetiyle eşleştirirsiniz. Beklenen tutar ile hesabınıza geçen ödeme farklıysa kesintiden ilgili siparişe kadar inebilirsiniz.
@@ -64,6 +78,8 @@ Satışlar ile iadeleri, komisyonları, kargoyu ve diğer kesintileri pazaryerin
 Farkın kaynağı doğrulanıncaya kadar inceleme açık kalır. Orbit farkı kendiliğinden gider yazmaz. Mutabakat tamamlanınca Orbit, ERP Finans’a pazaryeri hakediş belgesini gönderir. Komisyon, kargo ve diğer kesintiler alış veya gider belgesi olarak işlenir; kalan fark incelemesi ERP’de kapanır.
 
 **Satış noktası kârlılığı.** Finans yetkinizle ürün maliyetini ve noktaya özgü giderleri düşerek satışın ne kadar katkı bıraktığını karşılaştırırsınız. Eksik maliyet sıfır sayılmaz. Tahmini giderler doğrulanan tutarlardan ayrı görünür.
+
+Mağaza, site ve pazaryerlerinin satış ve iadelerini [Raporlar ve Analiz](../platform/raporlar-ve-analiz.md) ekranında karşılaştırırsınız.
 
 ## Ticaret Kâhyası
 
@@ -93,7 +109,7 @@ Orbit müşterinin düğümünde veya müşterinin seçtiği yerleşimde çalı�
 | [Rebirth ERP](erp.md) | Ürün kartı, hazırlık hesabı, ticari kayıtlar, stok, maliyet, fiyat ve finansı yönetir. Satış Noktası Performansı satışları karşılaştırır. |
 | **Rebirth Orbit** | Noktaya özel sunumu, yayını, vitrin sırasını, stok ve fiyat eşitlemesini, pazaryeri siparişlerini, iadelerini ve mutabakatını yönetir. |
 | [CMS](cms.md) | Web sitesinin sayfalarını, içeriğini ve düzenini yönetir. |
-| [E-Ticaret](e-ticaret.md) | Sepeti ve ödemeyi yönetir. Site siparişi doğrudan Ticari Çekirdek’te oluşur. Orbit siteye ayrılan miktarı ve sunumu düzenler, siparişleri kanallar arasında birlikte izlemenizi sağlar. |
+| [E-Ticaret](e-ticaret.md) | Sepeti ve ödemeyi yönetir. Site siparişi doğrudan Ticari Çekirdek’te oluşur. Orbit siteye ayrılan miktarı ve sunumu düzenler, bütün noktaların siparişlerini birlikte izlemenizi sağlar. |
 | [B2B](b2b.md) | Portal siparişi Orbit’ten geçmeden doğrudan Ticari Çekirdek’te oluşur. Orbit yalnızca ürün sunumunu zenginleştirir. |
 | [POS](pos.md) | Fiziksel mağazada satış işlemlerini yürütür. |
 | [CRM](crm.md) | Müşteri ilişkilerini ve satış fırsatlarını yönetir. |

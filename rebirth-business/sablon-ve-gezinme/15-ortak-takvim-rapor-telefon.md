@@ -171,6 +171,8 @@ Kâğıt üzerinde yürütüldü.
 
 ## 6. Katalog sayfalarına sonra işlenecekler
 
+**İşlendi (23 Aralık).** Bu listedeki maddeler katalog sayfalarına aktarıldı.
+
 - Yeni sayfa: `ai-calendar.md`; dört AI uygulamasını sayan bütün sayfalar **beş** olur (README, `readme_for_agents.md`, `kisa-tanitim.md`, `sozluk.md`).
 - Yeni ortak hizmetler: takvim ve raporlama (`hizmetler.md`). `erp.md#analiz`: rapor merkezi ortak hizmettedir.
 - `work.md`, `servis-yonetimi.md`, `hr.md`, `lms.md`, `crm.md`: ortak takvim. `deneyim.md`: tek telefon uygulaması.

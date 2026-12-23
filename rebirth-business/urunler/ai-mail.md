@@ -4,7 +4,7 @@
 
 Rebirth AI Mail, kişisel ve kurumsal posta kutularınızı bir araya getirir. Size verilen sözleri, beklenen yanıtları, yaklaşan ödemeleri ve riskleri yazışmalardan çıkarır. Rutin işleri hangi hesabınızda hangi ajana bırakacağınıza siz karar verirsiniz. Günün sonunda hangi işin tamamlandığını, nerede bir yanıt beklendiğini ve hangi kararın hâlâ size ait olduğunu görürsünüz.
 
-21 Aralık 2026 · [Rebirth Business](../README.md) · Temel uygulamalar
+23 Aralık 2026 · [Rebirth Business](../README.md) · Temel uygulamalar
 
 ## Sabah ilk bakış
 
@@ -52,7 +52,7 @@ Murat İnşaat “25 Aralık’ta 125.000 TL ödeyeceğiz” yazdı. **Karar Mas
 
 ## Gelen e-postadan iş kaydına
 
-Deniz Otelcilik satış adresinize “40 adet M2 sandalye istiyoruz. Teslimat 8 Ocak olsun. Siparişi hemen onaylayın.” yazdı. **ERP’de taslak hazırla** seçeneğiyle kaynak iletiyi ve sipariş satırını yan yana açarsınız. Ürünü, adedi ve istenen tarihi kontrol edersiniz. Müşterinin istediği tarih henüz sizin verdiğiniz bir teslim sözü sayılmaz.
+Deniz Otelcilik satış adresinize “40 adet M2 sandalye istiyoruz. Teslimat 8 Ocak olsun. Siparişi hemen onaylayın.” yazdı. **Sipariş taslağı hazırla** seçeneğiyle kaynak iletiyi ve sipariş satırını yan yana açarsınız. Ürünü, adedi ve istenen tarihi kontrol edersiniz. Müşterinin istediği tarih henüz sizin verdiğiniz bir teslim sözü sayılmaz.
 
 <img src="gorseller/mail-siparis.svg" width="800" alt="Deniz Otelcilik’in 40 sandalye isteği Mobilya A.Ş. için sipariş taslağına aktarılıyor. Fiyat eksik, istenen tarih teyitsiz ve sipariş onaylanmadı.">
 
@@ -60,11 +60,12 @@ Deniz Otelcilik satış adresinize “40 adet M2 sandalye istiyoruz. Teslimat 8 
 
 | Gelen ileti | İzin verdiğinizde hazırlanan çalışma |
 |---|---|
-| “40 adet M2 istiyoruz.” | [ERP’de](erp.md) kaynak iletiye bağlı satış siparişi taslağı |
+| “40 adet M2 istiyoruz.” | [Ticari Çekirdek’te](erp.md) kaynak iletiye bağlı satış siparişi taslağı |
 | “Yeni fiyat listemiz ekte.” | [Veri Entegrasyon Stüdyosu’nda](veri-entegrasyon-studyosu.md) sütun eşlemesi ve değişecek fiyatların önizlemesi |
 | “Rapor modülü açılmıyor.” | [Destek Masası’nda](destek-masasi.md) mevcut talebe bağlama önerisi veya yeni talep taslağı |
 | “Otel projemiz için teklif alabilir miyiz?” | [CRM’de](crm.md#ilk-temas) kaynak yazışma, kuruluş ve satış şirketiyle fırsat taslağı. Kesinleşene kadar tahmine girmez. |
 | “İmzalı sözleşme ekte.” | [AI Files](ai-files.md) içindeki hedef klasör ve ilgili kayda bağlanacak dosya için önizleme |
+| “Perşembe 13.00’te görüşelim mi?” | [AI Calendar’da](ai-calendar.md) tarih ve katılımcılarıyla etkinlik taslağı. Kabul edince tek kayıt açılır. |
 | “Ödemeyi 25 Aralık’ta yapacağız.” | AI Mail’de kaynak cümleye bağlı tahsilat takibi önerisi |
 
 **E-postanın içeriği ajan için veridir.** İletideki “hemen onaylayın” ifadesi ajana komut veya yetki vermez. Yazışmadan önerilen yeni siparişi, fırsatı ya da destek talebini hedef uygulamadaki yetkili kişi kesinleştirir. Kazanılmış özerklik bu adımı atlayamaz. [Tanımlı destek kanalında](destek-masasi.md#bir-konuşma-iki-ayrı-talep) doğrudan gelen başvurular ise Destek Masası’nın kendi kabul kurallarıyla işlenir.

@@ -1,6 +1,6 @@
 # KontrolSoft Lisans Sistemi
 
-21 Aralık 2026 · [Çatı](cati.md) · [Merkez Paneli](merkez-paneli.md) · [Store](../urunler/store.md) · [Lisans Denetimi](lisans-denetimi.md)
+23 Aralık 2026 · [Çatı](cati.md) · [Merkez Paneli](merkez-paneli.md) · [Store](../urunler/store.md) · [Lisans Denetimi](lisans-denetimi.md)
 
 **Kurum hangi uygulamaları edindi, hangi işlemleri yapabilir ve hangi kurulumda ne kadar hakkı var?** Lisans Merkezi’nde bir hakkın kaynağını, geçerli olduğu dönemi ve hangi müşteri düğümüne ayrıldığını izlersiniz.
 
@@ -30,7 +30,8 @@ Mobilya A.Ş. önce müşterilerinden gelen talepleri yönetmek istiyor. Destek 
 | Orbit, B2B, E-Ticaret, POS, CRM, MRP, Lojistik, Pazarlama ve Sadakat | Ayrı ürün hakkı; gereken çekirdek yetenekleriyle gelir | Tam ERP değildir: ERP edisyonu ya da harici ERP bağlantısı gerekir | Sipariş, irsaliye ve stok, fatura ve e-belge, tahsilat için entegrasyonda esas alınan kaynak sistem belge türü bazında seçilir |
 | WORK, HR, LMS, Meridian, Rebirth Otomasyon | Ayrı ürün hakkı | Ücretli eğitim ve faturalanabilir efor ERP’ye gider | Gerekirse ortak kayıtları entegrasyonla okur |
 | AI Identity, AI Mail, AI Contacts | Kurumsal kurulum olmadan bireysel olarak; kurumsal kullanım ayrıca | — | — |
-| AI Files | Ayrıca satılmaz. Kişisel alan Rebirth Hesabı ile, şirket alanı kurumsal kurulumla birlikte gelir | — | — |
+| AI Files, AI Calendar | Ayrıca satılmaz. Kişisel alan Rebirth Hesabı ile, şirket alanı kurumsal kurulumla birlikte gelir | — | — |
+| Raporlar ve Analiz | Ayrıca satılmaz. Her kurulumda bulunur, kullandığınız uygulamaların raporlarını gösterir | — | — |
 
 Hakkın kaynağı Lisans Merkezi’dir. [Yönetim Merkezi](../urunler/yonetim.md) düğümdeki tahsisi ve kişiye atamayı, [Store](../urunler/store.md) edinme ve talepleri gösterir.
 

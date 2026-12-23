@@ -8,7 +8,7 @@ Mobilya A.Ş. geçen ay M2 sandalyede indirim yaptı. Aynı indirimden yararlana
 
 Rebirth Pazarlama ve Sadakat ile mağazanıza dönmesini istediğiniz müşterileri bulur, hangi kanaldan kimlere ulaşabileceğinizi görür ve kampanyanın getirdiği ek satışı ölçersiniz. Müşteri kasaya döndüğünde hangi alışverişten kaç puan kazandığını, bugün ne kadarını kullanabileceğini ve iadenin bakiyesini nasıl değiştirdiğini gösterebilirsiniz.
 
-21 Aralık 2026 · [Rebirth Business](../README.md) · [Kampanya](#kampanya) · [Gönderim](#izin) · [Sadakat](#puan) · [Sonuçlar](#olcum)
+23 Aralık 2026 · [Rebirth Business](../README.md) · [Kampanya](#kampanya) · [Gönderim](#izin) · [Sadakat](#puan) · [Sonuçlar](#olcum)
 
 *Mobilya A.Ş., kampanyalar, satış sonuçları ve puan hareketleri örnektir.*
 
@@ -70,7 +70,7 @@ Her şablonu **ticari** veya **bilgilendirme** olarak işaretlersiniz. “Kolini
 
 Hoş geldin mesajını, uzun süre dönmeyen müşterilere duyuruyu ve puan süresi hatırlatmasını bir kez kurabilirsiniz. Şirketinize özel çok adımlı akışları [Rebirth Otomasyon](otomasyon.md) ile yönetirsiniz. **Arkadaşını getir** davetinde, davet edilen kişi kendi aydınlatma ve onay adımlarını tamamlamadan pazarlama iletisi almaz.
 
-**Bayilere** yeni koleksiyonu duyurabilir, katalog gönderebilirsiniz. [B2B portalındaki](b2b.md) sipariş onayı ve sevk bildirimi işlem iletisidir. Duyuru ve kampanyalarda izin ve ret kuralları uygulanır. Ön onay koşulunu ülke paketi belirler. Her iletide ret yolu sunulur ve retler kontrol edilir. Bayinin kendi satış fiyatını kitle koşulu olarak kullanamazsınız. Bayi primi, puanı ve teşviki bu programın dışındadır. Birebir satış görüşmelerini [CRM fırsatında](crm.md#ilk-temas) izler, teklifi ERP’de hazırlarsınız.
+**Bayilere** yeni koleksiyonu duyurabilir, katalog gönderebilirsiniz. [B2B portalındaki](b2b.md) sipariş onayı ve sevk bildirimi işlem iletisidir. Duyuru ve kampanyalarda izin ve ret kuralları uygulanır. Ön onay koşulunu ülke paketi belirler. Her iletide ret yolu sunulur ve retler kontrol edilir. Bayinin kendi satış fiyatını kitle koşulu olarak kullanamazsınız. Bayi primi, puanı ve teşviki bu programın dışındadır. Birebir satış görüşmelerini [CRM fırsatında](crm.md#ilk-temas) izler, teklifi Ticari Çekirdek’te hazırlarsınız.
 
 ### Sepetini bırakan müşteriye yazabilir miyim?
 
@@ -110,7 +110,9 @@ Puan önceden harcanmışsa şirket politikanıza göre bakiye eksiye düşebili
 
 Sayfanın başındaki önceki dönem örneğinde iki grup da 1.000 kişiydi. 30 günde gerçekleşen 30 satışın 10’u, kontrol grubunun alışveriş düzeyine göre mesaj olmadan da bekleniyordu. Aradaki 20 adet, mesajın tahmini katkısıdır. Bu ayın 35 kişilik kontrol grubuyla yapılan karşılaştırmada fark anlamlı değilse **Yeterli veri yok** görürsünüz.
 
-Finans yetkiniz varsa iadeler, verilen puanların karşılığı ve maliyetler düşüldükten sonra kalan katkıyı da açabilirsiniz. Maliyeti eksik ürünler ayrıca işaretlenir. Hesaplamada maliyetleri sıfır kabul edilmez.
+Finans yetkiniz varsa iadeler, verilen puanların karşılığı ve maliyetler düşüldükten sonra kalan katkıyı da açabilirsiniz. Maliyeti eksik ürünler ayrıca işaretlenir. Hesaplamada maliyetleri sıfır kabul edilmez. [Ek satış, brüt kâr ve kampanya katkısı](../platform/raporlar-ve-analiz.md#olcu) üç ayrı tutardır.
+
+Bütün programın dağıtılan, harcanan ve süresi dolan puanlarını **Sonuçlar** içindeki Sadakat görünümünde izlersiniz. “Bana neden yazdınız?” diye soran müşteriye giden iletileri, yetkiniz varsa kişi kartından açarsınız. Kampanya tarihlerini takvimde görürsünüz; bu tarihler kimsenin zamanını kapatmaz.
 
 ### İki şirketi yan yana getirince
 

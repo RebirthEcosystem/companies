@@ -2,9 +2,9 @@
 
 **Şirket üyeliğiniz değişebilir. Kişisel Rebirth Hesabınız sizinle kalır.**
 
-21 Aralık 2026 · [Rebirth Business](../README.md) · [Sistem çekirdeği](../platform/cekirdek.md)
+23 Aralık 2026 · [Rebirth Business](../README.md) · [Sistem çekirdeği](../platform/cekirdek.md)
 
-Rebirth Hesabı, Rebirth uygulamalarında kullandığınız ortak kimliğinizdir. Bir şirket kurmadan veya bir şirkete katılmadan [AI Mail](ai-mail.md), [AI Contacts](ai-contacts.md), [AI Identity](ai-identity.md) ve [AI Files](ai-files.md) ile başlayabilirsiniz. Daha sonra bir şirket sizi davet ettiğinde aynı kişisel hesapla ekibe katılabilirsiniz.
+Rebirth Hesabı, Rebirth uygulamalarında kullandığınız ortak kimliğinizdir. Bir şirket kurmadan veya bir şirkete katılmadan [AI Mail](ai-mail.md), [AI Contacts](ai-contacts.md), [AI Identity](ai-identity.md), [AI Files](ai-files.md) ve [AI Calendar](ai-calendar.md) ile başlayabilirsiniz. Daha sonra bir şirket sizi davet ettiğinde aynı kişisel hesapla ekibe katılabilirsiniz.
 
 ## Avatarınızdan kendi hesabınıza
 
@@ -36,6 +36,10 @@ Deniz, Mobilya A.Ş.’de satış temsilcisi, Kuzey Yazılım’da destek uzman�
 
 Avatar menüsünden **Rebirth Hesabı** bölümünü açarak güvenlik ayarlarınızı, bağlı uygulamaları ve açık oturumlarınızı inceleyin. Ofis bilgisayarında çıkış yapmayı unuttuysanız o oturumu telefonunuzdan kapatabilirsiniz.
 
+**Son etkinlik** bölümünde girişlerinizi ve güvenlik değişikliklerini görürsünüz. Tanımadığınız bir giriş için **Bunu ben yapmadım** dediğinizde o oturum kapanır ve kimliğinizi yeniden doğrularsınız.
+
+**Gizlilik ve verilerim** bölümünden verilerinizin dökümünü ister, hesabınızı askıya alır veya kapatırsınız. Şirketin yönettiği hesapta kapatma şirkettedir ve nedeni yazar; kişisel veri talebi hakkınız sürer.
+
 **İki hesabı birbirine bağlarken** her iki hesabı da yeniden doğrularsınız. Hesaplar ayrı kalır ve bağı sonradan kaldırabilirsiniz. Yerel bir hesabı bağlamak için ayrıca yönetici onayı gerekir.
 
 ## Şirketten ayrıldığınızda ne olur?
@@ -45,6 +49,10 @@ Avatar menüsünden **Rebirth Hesabı** bölümünü açarak güvenlik ayarları
 **Kişisel hesap.** Deniz’in Mobilya A.Ş. üyeliği sona erdiğinde şirket yöneticisi yalnızca o şirkete ait erişimi ve oturum kapsamını kapatır. Deniz kişisel dosyalarına ve Kuzey Yazılım’daki işlerine aynı hesapla ulaşmaya devam eder.
 
 **Yönetilen hesap.** Mobilya A.Ş., doğruladığı kurumsal alan adı altında Ece için bir hesap açmıştır. Hesabın yönetimi şirkette kalır. Yetkili yönetici bu hesabı askıya alabilir, kapatabilir ve hesaba ait tüm oturumları sonlandırabilir. Başka şirketlerin üyeliklerini veya rollerini değiştiremez.
+
+**Ayrılmak isterseniz.** Kişisel hesabınızla bağlı olduğunuz bir şirketten kendiniz de ayrılabilirsiniz. Açık işleriniz devredilir. Şirketin son yöneticisi, yerine birini atamadan ayrılamaz.
+
+**Adresiniz şirketin alan adındaysa** şirket bu alan adını doğruladığında hesabınız kendiliğinden şirkete geçmez. [Seçimi siz yaparsınız](yonetim.md#kurumsal-giris).
 
 ## Kimliğinizi kim doğrular, yetkinizi kim belirler?
 

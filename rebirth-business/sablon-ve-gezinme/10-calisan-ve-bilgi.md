@@ -421,6 +421,8 @@ Hepsi **varsayım**.
 
 ## 10. Katalog sayfalarına sonra işlenecekler
 
+**İşlendi (23 Aralık).** Bu listedeki maddeler katalog sayfalarına aktarıldı. Açık kalan: Meridian'da ajanlarla "toplantı" sözcüğü, ad kararı bekliyor.
+
 - `work.md`: "saha iş emrini" → "servis iş emrini"; `hr.md`: "MRP iş emrine" → "üretim iş emrine" (Ç11).
 - `work.md`: toplantının zamanı ve katılımcısı Rebirth AI Calendar'a geçer; gündem, not ve kararlar WORK'te kalır (23 Aralık).
 - `hr.md`: demirbaş kartı ERP yokken HR'ın kendi zimmet kaydıdır (Ç13 ile).

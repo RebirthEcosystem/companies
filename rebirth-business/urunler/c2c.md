@@ -8,7 +8,7 @@ Mobilya A.Ş. kendi markasıyla bir ikinci el pazarı açıyor. Kerem’in ilan�
 
 Rebirth C2C Pazaryeri ile bireylerin ve işletmelerin satış yapabildiği bir pazar kurarsınız. **Pazarı siz işletirsiniz.** KontrolSoft yazılımı ve yayın ortamını sağlar. Bir bisiklet topluluğu ikinci el pazarı açabilir, bir konut projesi sakinleri için yüz yüze teslimli bir ilan panosu kurabilir.
 
-21 Aralık 2026 · [Ürünler](../README.md) · [Pazar](#pazar) · [İlan](#ilan) · [Ücretler](#ucret) · [Teslim](#teslim) · [İtiraz](#itiraz) · [Erişim](#erisim) · [Bağlantı](#profil) · [Lisans](#lisans)
+23 Aralık 2026 · [Ürünler](../README.md) · [Pazar](#pazar) · [İlan](#ilan) · [Ücretler](#ucret) · [Teslim](#teslim) · [İtiraz](#itiraz) · [Erişim](#erisim) · [Bağlantı](#profil) · [Lisans](#lisans)
 
 *İşletme, kişiler, tutarlar ve ücret politikası örnektir.*
 
@@ -56,9 +56,9 @@ Kerem ilanı açarken eline geçecek tutarı, alıcı ödemeden önce kargo dahi
 
 <img src="gorseller/c2c-hesap.svg" width="800" alt="12.000 TL satışta alıcı 240 TL koruma bedeli ve 300 TL kargoyla 12.540 TL öder. Kerem 960 TL komisyon sonrası 11.040 TL alır.">
 
-**Mobilya A.Ş. bu işlemde ne kazanır?** Komisyon ve koruma bedeli toplamı 1.200 TL’dir. Dört sandalyenin satışı Kerem’e aittir. Operatörün kayıtlarında yalnız kendi hizmet ücretleri, ortak faturalama yeteneğiyle kesilen komisyon faturası ve bunların muhasebe kayıtları oluşur. Finans ekibi ödeme kuruluşunun hesap özetini pazardaki işlemle eşleştirir ve ERP’de mutabakatı izler.
+**Mobilya A.Ş. bu işlemde ne kazanır?** Komisyon ve koruma bedeli toplamı 1.200 TL’dir. Dört sandalyenin satışı Kerem’e aittir. Operatörün kayıtlarında yalnız kendi hizmet ücretleri, ortak faturalama yeteneğiyle kesilen komisyon faturası ve bunların muhasebe kayıtları oluşur. Finans ekibi ödeme kuruluşunun hesap özetini pazardaki işlemle C2C Pazaryeri’nde eşleştirir. ERP edisyonu veya harici ERP kullanıyorsanız muhasebe kaydı orada kesinleşir.
 
-Marka sandalyeleri kendisi satın alırsa ERP’de alış belgesi açar. Daha sonra kendi stoğundan [POS](pos.md) veya E-Ticaret ile satış yapabilir.
+Marka sandalyeleri kendisi satın alırsa ERP’de veya harici ERP’de alış belgesi açar. Daha sonra kendi stoğundan [POS](pos.md) veya E-Ticaret ile satış yapabilir.
 
 <a id="teslim"></a>
 
@@ -72,7 +72,7 @@ Sonuç belirsizse yeniden tahsilat yapılmaz. Pazar önce kuruluşun işlem kayd
 
 Alıcı “Sorun yok” derse ödeme kuruluşu tutarı satıcıya aktarır. Alıcı yanıt vermezse **sürenin dolması onay sayılmaz**. Teslim doğrulanmışsa, açık uyuşmazlık ve risk işareti yoksa önceden yetkilendirdiğiniz kural süre sonunda çalışır. İşlem geçmişinde “Kural gereği serbest bırakıldı” kaydıyla kuralın sürümü görünür.
 
-Satıcı ödeme hesabını değiştirdiğinde yeniden doğrulama istenir, kayıtlı kanala bildirim gider ve bekleyen ödemeler belirlenen süre boyunca durur. Yeni cihazdan giriş, hesap değişikliği ve toplu ilan açılışı birlikte görülürse risk işareti oluşur.
+Satıcı ödeme hesabını değiştirdiğinde yeniden doğrulama istenir, kayıtlı kanala bildirim gider ve bekleyen ödemeler belirlenen süre boyunca durur. Süresinde kargoya verilmeyen satışları ayrı görürsünüz. Yeni cihazdan giriş, hesap değişikliği ve toplu ilan açılışı birlikte görülürse risk işareti oluşur.
 
 <a id="itiraz"></a>
 
@@ -84,7 +84,7 @@ Alıcı, bir sandalyenin sırtlığında çatlak olduğunu bildirir. Açık itir
 
 AI Asistan bulguları **Doğrulandı**, **Çelişki** ve **İncelenemedi** olarak ayırır. Yetkili moderatör gerekçeli kararını iki tarafa bildirir. Kendisi işleme tarafsa dosya başka bir yetkiliye geçer. Ajan karar veremez ve iade talimatı oluşturamaz.
 
-Yasaklı ilanlar, sahte ürün bildirimleri ve hak sahibi şikâyetleri moderasyon kuyruğuna gelir. Kaldırma, itiraz ve yeniden yayım ayrı kayıtlardır. Ülke paketindeki süreleri izlersiniz. Toplu kaldırmada tek pazardaki seçimi önce gözden geçirirsiniz.
+Yasaklı ilanlar, sahte ürün bildirimleri ve hak sahibi şikâyetleri moderasyon kuyruğuna gelir. Kaldırma, itiraz ve yeniden yayım ayrı kayıtlardır. Ülke paketindeki süreleri izlersiniz. Toplu kaldırmada tek pazardaki seçimi önce gözden geçirirsiniz. Yetkili kişi bir üyeyi nedenini ve süresini yazarak askıya alabilir. Bir ödemeyi bekletmek ayrı yetki ve bağımsız onay ister.
 
 <a id="erisim"></a>
 
@@ -111,7 +111,7 @@ Her pazar tek şirkete aittir. Mobilya A.Ş.’nin moderatörü aynı gruptaki T
 
 ## Biri beni pazar dışında ödemeye çekmeye çalışırsa?
 
-Yazışmada banka hesabı, dış ödeme bağlantısı veya kapıda ödeme teklifi görülürse alıcı o anda uyarılır. Mesaj otomatik engellenmez ve içeriği moderatöre gönderilmez.
+Yazışmada banka hesabı, dış ödeme bağlantısı veya kapıda ödeme teklifi görülürse alıcı o anda uyarılır. Mesaj otomatik engellenmez ve içeriği moderatöre gönderilmez. Rahatsız olduğunuz mesajı veya üyeyi kendiniz bildirebilirsiniz. Moderatör yalnız seçtiğiniz mesajları görür, yazışmanın kalanı kapalı kalır.
 
 <img src="gorseller/c2c-mesaj.svg" width="800" alt="Alıcı konuşmanın içinde dış ödeme uyarısını görür ve pazardaki ödemeye dönebilir.">
 

@@ -6,9 +6,9 @@ Ekin Bayi, M2 sandalyeyi kapatırken menteşenin sıkıştığını bildiriyor. 
 
 <img src="gorseller/servis-talep.svg" width="800" alt="Destek Masası’ndaki açık #2184 talebinden Servis Yönetimi’nde SE-36 açılıyor. Teknik ekip menteşe kontrolü ve parça hazırlığı için ziyaret planlıyor.">
 
-Rebirth Servis Yönetimi saha ziyaretlerini, atölye onarımlarını, sözleşmeli bakımları ve yetkili servis ağını aynı iş emri üzerinden izlemenizi sağlar. Yapılan müdahaleden imzalanan rapora, kullanılan parçadan faturaya aday satıra kadar her adımın dayanağını görebilirsiniz.
+Rebirth Servis Yönetimi saha ziyaretlerini, atölye onarımlarını, sözleşmeli bakımları ve yetkili servis ağını aynı servis iş emri üzerinden izlemenizi sağlar. Yapılan müdahaleden imzalanan rapora, kullanılan parçadan faturaya aday satıra kadar her adımın dayanağını görebilirsiniz.
 
-21 Aralık 2026 · [Rebirth Business](../README.md) · [İş emri](#emir) · [Garanti](#garanti) · [Saha](#saha) · [İmza](#imza) · [Kapanış](#kapanis) · [Atölye](#atolye) · [Bakım](#bakim) · [Servis ağı](#ag) · [Bağlantı](#baglanti) · [Lisans](#lisans)
+23 Aralık 2026 · [Rebirth Business](../README.md) · [Servis iş emri](#emir) · [Garanti](#garanti) · [Saha](#saha) · [İmza](#imza) · [Kapanış](#kapanis) · [Atölye](#atolye) · [Bakım](#bakim) · [Servis ağı](#ag) · [Bağlantı](#baglanti) · [Lisans](#lisans)
 
 *Şirketler, kişiler, kayıt numaraları ve miktarlar örnektir.*
 
@@ -16,7 +16,7 @@ Rebirth Servis Yönetimi saha ziyaretlerini, atölye onarımlarını, sözleşme
 
 ## Bu arıza için birinin gitmesi gerekiyor mu? Kim gidecek?
 
-[Destek Masası](destek-masasi.md) müşteriyle görüşmeyi, hizmet seviyesini ve **#2184** talebini yönetir. Yerinde müdahale gerektiğinde temsilci bu talep üzerinden **SE-36** servis iş emrini açar. Bağlantı kesilip aynı istek tekrar gelirse mevcut iş emri bulunur. Destek temsilcisi sonucu talebinden izler.
+[Destek Masası](destek-masasi.md) müşteriyle görüşmeyi, hizmet seviyesini ve **#2184** talebini yönetir. Yerinde müdahale gerektiğinde temsilci bu talep üzerinden **SE-36** servis iş emrini açar. Bağlantı kesilip aynı istek tekrar gelirse mevcut servis iş emri bulunur. Destek temsilcisi sonucu talebinden izler.
 
 | Kayıt | Hangi soruyu yanıtlar? |
 |---|---|
@@ -36,7 +36,7 @@ Planlamacı parça rezervini, teknisyenin beceri ve belge uygunluğunu, garanti 
 
 Beceri, bölge ve araç profili Servis Yönetimi’nde, rol [Yönetim Merkezi’nde](yonetim.md) tutulur. Yetki belgesi [HR’daki özlük kaydından](hr.md#ozluk), eğitim kanıtı [LMS’ten](lms.md#kanit) kontrol edilir. Bu uygulamalar yoksa Servis Yönetimi belge referansını tutar. İzin takviminden yalnız müsaitlik bilgisi gelir.
 
-[Otomasyon hizmeti](../platform/hizmetler.md) kategoriye göre atama kurallarını uygular. Planlama ajanı takvim önerir, randevuyu planlamacı kesinleştirir. İki planlamacı aynı teknisyeni aynı saate atayamaz. Bayi salı sabahını teyit ettiğinde randevu hatırlatması bilgilendirme olarak gider. Şablona kampanya eklenirse tanıtım izni ve kayıt kontrolleri devreye girer.
+[Otomasyon hizmeti](../platform/hizmetler.md) kategoriye göre atama kurallarını uygular. Planlama ajanı takvim önerir, randevuyu planlamacı kesinleştirir. Teknisyenin o saatte eğitimde veya izinde olup olmadığı [ortak takvimden](../platform/hizmetler.md#takvim) görünür, nedeni yazmaz. Randevular [AI Calendar’da](ai-calendar.md) da yer alır. İki planlamacı aynı teknisyeni aynı saate atayamaz. Bayi salı sabahını teyit ettiğinde randevu hatırlatması bilgilendirme olarak gider. Şablona kampanya eklenirse tanıtım izni ve kayıt kontrolleri devreye girer.
 
 <a id="garanti"></a>
 
@@ -48,11 +48,15 @@ Beceri, bölge ve araç profili Servis Yönetimi’nde, rol [Yönetim Merkezi’
 
 Seri numarası okunamıyorsa geçici cihaz kaydıyla işe başlayabilirsiniz. Eşleşme doğrulanana kadar durum **İncelemede** kalır. Bayiye garanti sözü verilmez.
 
+### Garanti dışındaysa müşteri fiyatı görmeden başlar mıyız?
+
+Teknisyen arızayı belirler, ofis **Teklif hazırla** ile bedeli müşteriye sunar. İş “Müşteri onayı bekliyor” durumunda bekler. Müşteri kabul edince onarım sürer. Teklif Ticari Çekirdek’te hazırlanır, ERP edisyonu gerekmez.
+
 <a id="saha"></a>
 
 ## Bodrum katta bağlantı yoksa ne olur?
 
-Teknisyenin telefonuna yalnız o gün, o şirket ve kendisine verilen işler için gereken bilgiler iner. Formu doldurur, fotoğraf çeker, kullanılan parçayı kaydeder ve imza alır. Uygulamayı kapatıp açtığında taslağı kaldığı yerden sürdürür.
+Teknisyenin telefonuna yalnız o gün, o şirket ve kendisine verilen işler için gereken bilgiler iner. Formu doldurur, fotoğraf çeker, kullanılan parçayı kaydeder ve imza alır. Uygulamayı kapatıp açtığında taslağı kaldığı yerden sürdürür. Aynı adreste başka bir cihazın da arızalı olduğunu görürse **Yeni arıza bildir** der; planlamacıya taslak düşer.
 
 <img src="gorseller/servis-telefon.svg" width="800" alt="SE-36 formu eşitlendi. Fotoğraf hâlâ yükleniyor. Takılan menteşenin stok hareketi ERP teyidini bekliyor.">
 
@@ -88,11 +92,15 @@ Asistan parça önerebilir ve önceki onarımlardan kaynaklarıyla birlikte adı
 
 SE-36’da teknik işlem bitti ve bayi ek satırı da kabul etti. Bu örnekte ERP garanti kapsamında sıfır tutarlı fatura düzenledi. Tahsil edilecek tutar yok. Ücretli bir işte Servis Yönetimi faturaya aday satırları iletir. ERP edisyonunuz varsa kesin faturayı, e-belgeyi ve tahsilatı ERP yönetir. Tekil Servis Yönetimi paketinde servis işinin faturası ortak faturalama yeteneğiyle düzenlenir. Cari hesap her iki durumda Ticari Çekirdek’tedir.
 
+Tahsilat yetkisi olan teknisyen ücretli işin bedelini kapıda alabilir ve yöntemini seçer. Bağlantı yokken doğrulanmamış kart ödemesi “alındı” görünmez.
+
 **#2184 hâlâ açık.** Bayi raporu imzalayarak yapılan müdahaleyi kabul eder. Destek temsilcisi ayrıca sandalyenin artık sorunsuz kapandığını bayiden doğrular ve talebi kapatır. Müşteriye hangi aşamada “Tamamlandı” deneceğini şirket ve sözleşme koşulları belirler. İşletmeye özgü alt durumları ortak durumlara bağlayabilirsiniz.
 
 ### Aynı arıza başka bayilerde de yaşandı mı?
 
 Şikâyeti “Menteşe sıkışıyor”, çözümü “Menteşe değiştirildi” olarak ayrı listelerden seçersiniz. Aynı ay üç bayide aynı lottan parçalar arızalandığında sistem şikâyet, çözüm, seri ve lot kayıtlarını karşılaştırır. Kaç kayıt incelendiğini görürsünüz. Eşik aşılırsa üretim ekibine veya [Meridian’a](meridian.md) inceleme önerir. Asistan olası nedeni **Tahmin** olarak işaretler.
+
+Çözüm süresi ve ikinci kez gidilen işler [Raporlar ve Analiz](../platform/raporlar-ve-analiz.md) ekranında dönemlere göre karşılaştırılır.
 
 <a id="atolye"></a>
 
@@ -118,17 +126,17 @@ Dönemsel faturayı ERP, tekil pakette ortak faturalama yeteneği düzenler. Kap
 
 ## İnşaat A.Ş.’nin işine Mobilya ekibinden kim gitti?
 
-<img src="gorseller/servis-sirket.svg" width="800" alt="Mobilya A.Ş. teknisyeni Emre, İnşaat A.Ş.’nin şantiyesine atanıyor. İş emri İnşaat A.Ş.’de kalıyor. İç hizmet bedeli adayı ERP’ye gidiyor.">
+<img src="gorseller/servis-sirket.svg" width="800" alt="Mobilya A.Ş. teknisyeni Emre, İnşaat A.Ş.’nin şantiyesine atanıyor. Servis iş emri İnşaat A.Ş.’de kalıyor. İç hizmet bedeli adayı ERP’ye gidiyor.">
 
-Emre Döşemealtı şantiyesine gittiğinde iş emri hizmeti alan İnşaat A.Ş.’de kalır. Telefonda yalnız işin adresi, arıza ve izinli cihaz geçmişi açılır. Aynı araçta iki şirketin parçaları olsa da yalnız İnşaat A.Ş.’ye ait parçalar kullanılabilir görünür. İç hizmet bedeli adayı ERP’de şirketler arası eşleşmeye gider. Grup raporunda iç hizmet ve dış gelir ayrı gösterilir.
+Emre Döşemealtı şantiyesine gittiğinde servis iş emri hizmeti alan İnşaat A.Ş.’de kalır. Telefonda yalnız işin adresi, arıza ve izinli cihaz geçmişi açılır. Aynı araçta iki şirketin parçaları olsa da yalnız İnşaat A.Ş.’ye ait parçalar kullanılabilir görünür. İç hizmet bedeli adayı ERP’de şirketler arası eşleşmeye gider. Grup raporunda iç hizmet ve dış gelir ayrı gösterilir.
 
 ### Yetkili servislerim ve bayim neyi görür?
 
 <img src="gorseller/servis-erisim.svg" width="800" alt="Örnek paylaşımda üretici iç maliyeti görür. Yetkili servis atanan müdahaleyi görür. Bayi randevuya ve kendisine açılan rapora erişir.">
 
-Üretici veya ithalatçı, yetkili servisleri ve alt servisleri dış kuruluş olarak tanımlar. Teknisyen [Rebirth Hesabı](hesap.md) ile kuruluşu adına girer. [B2B](b2b.md#erisim) ve [WORK](work.md#saha) ile aynı [dış taraf erişimi](yonetim.md#dis-taraf) kullanılır. Her katılımcı yalnız görevi için paylaşılan alanlara ulaşır. Rol atayan yöneticiye iş emrinin içeriği, müşteri adresi veya fotoğraflar kendiliğinden açılmaz.
+Üretici veya ithalatçı, yetkili servisleri ve alt servisleri dış kuruluş olarak tanımlar. Teknisyen [Rebirth Hesabı](hesap.md) ile kuruluşu adına girer. [B2B](b2b.md#erisim) ve [WORK](work.md#saha) ile aynı [dış taraf erişimi](yonetim.md#dis-taraf) kullanılır. Her katılımcı yalnız görevi için paylaşılan alanlara ulaşır. Rol atayan yöneticiye servis iş emrinin içeriği, müşteri adresi veya fotoğraflar kendiliğinden açılmaz.
 
-Garanti talebini, işçilik geri ödemesini ve parça iadesini aynı iş emrinden izlersiniz. Servis listesinin güncelliğini ve belge yenileme tarihlerini görürsünüz. Resmî kayıt işlemlerini üretici yapar, Servis Yönetimi hatırlatır.
+Garanti talebini, işçilik geri ödemesini ve parça iadesini aynı servis iş emrinden izlersiniz. Servis listesinin güncelliğini ve belge yenileme tarihlerini görürsünüz. Resmî kayıt işlemlerini üretici yapar, Servis Yönetimi hatırlatır.
 
 <a id="baglanti"></a>
 
@@ -138,13 +146,13 @@ Konum yalnız iş sırasında “Yola çıktım”, “Vardım” ve “Bitirdim
 
 Fotoğrafın amacı, kimlerin görebileceği ve saklama süresi şirket politikasında belirlenir. Müşteri onayı ve şirket izni olmadan fotoğraf dış modele gönderilmez. Saklama süresi sonunda fotoğrafı [ortak dosya hizmeti](../platform/dosya-hizmeti.md) insan onayıyla imha eder. İşlem Zinciri’nde olay kaydı kalır, fotoğrafın içeriği kalmaz.
 
-Telefon kaybolursa yetkili güvenlik sorumlusu cihazdaki şirketleri, iş emri ve fotoğraf sayılarını, kayıtlı adresleri yetkisi kapsamında inceleyebilir. Erişimi kaldırılan telefon yeniden bağlandığında yeni veri alamaz. Bekleyen değişiklikler incelemeye düşer.
+Telefon kaybolursa yetkili güvenlik sorumlusu cihazdaki şirketleri, servis iş emri ve fotoğraf sayılarını, kayıtlı adresleri yetkisi kapsamında inceleyebilir. Erişimi kaldırılan telefon yeniden bağlandığında yeni veri alamaz. Bekleyen değişiklikler incelemeye düşer.
 
 Asıl kayıtlar müşteri düğümünde kalır. Bağlı profilde şirket izin verirse düğüm şifreli iş paketini Rebirth yayın ortamına bırakır ve teknisyenin kayıtlarını kendisi çeker. Düğüme dışarıdan bağlantı açılmaz.
 
 | İşlem | Bağlı | Kısıtlı | Kapalı ağ |
 |---|---|---|---|
-| Ofiste planlama, iş emri, rapor ve fiş | Var | Var | Var |
+| Ofiste planlama, servis iş emri, rapor ve fiş | Var | Var | Var |
 | Teknisyen erişimi | Yayın ortamı, kurum ağı veya şirket VPN’i | Kurum ağı veya şirket VPN’i | Kurum içinde eşitleme |
 | Çevrimdışı çalışma | Var | Var | Var |
 | Randevu ve yola çıkış iletisi | İletişim Merkezi üzerinden | Otomatik ileti yok, ofis arar | Otomatik ileti yok, ofis arar |

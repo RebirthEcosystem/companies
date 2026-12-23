@@ -399,6 +399,8 @@ ChatGPT yedi soruyu yanıtladı; yaklaşım mutabık, yeni şablon istenmiyor.
 
 ## 11. Katalog sayfalarına sonra işlenecekler
 
+**İşlendi (23 Aralık).** Bu listedeki maddeler katalog sayfalarına aktarıldı. Açık kalan: AI Mail'de "Posta özeti" ile "Komuta merkezi" adı.
+
 - `ai-mail.md`: "Posta özeti" ile tasarımdaki "Komuta merkezi" arasında tek ad seçilmeli; Karar Masası'nın onun içindeki yeri yazılmalı (§3.2).
 - ~~`ai-files.md`: "Gözat" düğmesinin açtığı ekranın sahibi.~~ 22 Aralık'ta düzeltildi: ortak seçici.
 - `ai-identity.md`: ekosistem araması kasadaki adları göstermez (I2 kabul edilirse).

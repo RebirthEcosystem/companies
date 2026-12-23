@@ -2,7 +2,7 @@
 
 **Her rakamın nasıl oluştuğunu görün. İşlemin izini sürün, aynı yerden harekete geçin.**
 
-21 Aralık 2026 · [Rebirth Business](../README.md) · [Tezgâh](../platform/tezgah.md) · [Satıştan tahsilata](#belge-akisi) · [Dövizli işlemler](#doviz) · [Raporlama](#analiz)
+23 Aralık 2026 · [Rebirth Business](../README.md) · [Tezgâh](../platform/tezgah.md) · [Satıştan tahsilata](#belge-akisi) · [Dövizli işlemler](#doviz) · [Raporlama](#analiz)
 
 Rebirth ERP, işletmenizin satıştan tahsilata ve satın almadan ödemeye uzanan işlerini aynı ticari kayıtlar üzerinden yürütmenizi sağlar. Bir bayi siparişinin ne kadarını teslim ettiğinizi, hangi satırları faturaladığınızı ve hangi alacakların açık kaldığını aynı işlemden izlersiniz. Ürün, fiyat, cari hesap, stok ve finans bilgilerine ihtiyaç duyduğunuz yerde ulaşır, genel muhasebe ve elektronik belge süreçlerini bu kayıtlarla birlikte yönetirsiniz.
 
@@ -48,7 +48,7 @@ M2 ailesinden ceviz varyantını seçtiğinizde o varyantın stok kodunu, birime
 
 ### Sitenin önceki fiyatını bulun
 
-ERP Ürünler fiyat geçmişini satış kanalı bazında tutar. [E-Ticaret](e-ticaret.md#fiyat) indirimi gösterirken ülke paketinin belirlediği dönemdeki en düşük site fiyatını kullanır. Fiziksel mağazanın fiyatı bu hesaba girmez.
+ERP Ürünler fiyat geçmişini satış noktası bazında tutar. [E-Ticaret](e-ticaret.md#fiyat) indirimi gösterirken ülke paketinin belirlediği dönemdeki en düşük site fiyatını kullanır. Fiziksel mağazanın fiyatı bu hesaba girmez.
 
 ### Bayinin gördüğü fiyatı siparişte bulun
 
@@ -66,7 +66,7 @@ ERP Ürünler fiyat geçmişini satış kanalı bazında tutar. [E-Ticaret](e-ti
 
 **Lot ve son kullanma tarihi.** Lotla izlenen üründe mal kabulünde ve üretim girişinde lot numarası, gerekiyorsa son kullanma tarihiyle kaydedilir. Ayırma ve sevkte varsayılan sıra önce bitecek lottur; şirket ürün bazında değiştirebilir. Tarihi geçen lot kullanılabilir stoktan düşer. Her sevk ve fatura satırı hangi lotun gittiğini taşır; bir üretici partisiyle ilgili soru geldiğinde lot kartından o lotun hangi müşterilere, hangi belgelerle gittiğini ve depoda ne kadar kaldığını görürsünüz. Satılan lotu geri çağırırken müşteri listesi buradan gelir.
 
-**Karantina** ayrı bir stok durumudur. Kalite kontrolünde reddedilen veya incelemedeki ürün kullanılabilir stoktan düşer; karar sonrası kullanılabilir stoğa döner ya da hurdaya ayrılır ve maliyeti ilgili iş emrine yansır.
+**Karantina** ayrı bir stok durumudur. Kalite kontrolünde reddedilen veya incelemedeki ürün kullanılabilir stoktan düşer; karar sonrası kullanılabilir stoğa döner ya da hurdaya ayrılır ve maliyeti ilgili üretim iş emrine yansır.
 
 Ürün kartında **Kullanıldığı yerler** ile parçanın bağlı olduğu [üretim reçetelerini](mrp.md#recete) görür, beklenen giriş ve çıkışlardan [üretim iş emrine](mrp.md#atolye), Tedarik masasındaki **Üretim ihtiyacı** satırından da ihtiyacı doğuran işe geçersiniz.
 
@@ -100,6 +100,12 @@ Tekliften iadeye kadar aynı belge düzenleyicisini kullanırsınız. **Faturala
 
 **Tahsilata kadar izleyin.** İade ikinci faturadan düşülür. Bayi ilk faturanın bir bölümünü ödediğinde doğrulanmış tahsilatı o faturaya dağıtır, kalan alacağı aynı siparişten açarsınız. Tahsilat, sevk ve fatura bekleyen miktarları değiştirmez.
 
+### Her ay kesilen faturayı yeniden mi yazarım?
+
+Kira veya aidat gibi yinelenen faturada **Tekrarla** dersiniz. Bir kez kopyalar ya da her ay hazırlanacak bir taslak kurarsınız. Taslak size gelir, kendiliğinden kesinleşmez ve gönderilmez. Gider faturaları için de aynı yol vardır. Sözleşmeli müşteride dönem faturası sözleşmeden hazırlanır; aynı dönem için ikinci taslak açılmaz.
+
+**Fiyat farkı ve vade farkı** iki ayrı işlemdir. İkisini de ilgili faturadan başlatırsınız. Hesap ve belge kuralları ülke paketinden gelir.
+
 ## 07 · Sipariş ettiğim, teslim aldığım ve faturalanan miktarlar aynı mı?
 
 Satın alma talebinden tedarikçi tekliflerine geçer, fiyat ve teslim koşullarını karşılaştırarak siparişi oluşturursunuz. M2 için beklenen 50 sandalyenin 48’i geldi, tedarikçi 50’sini faturaladı. **Eşleşme masası**, tanımlı toleransı aşan iki adetlik farkı sipariş, mal kabulü ve alış faturasıyla birlikte gösterir. Eksik teslimatı takip eder veya tedarikçiden düzeltme istersiniz.
@@ -132,6 +138,12 @@ Fişten K–14’e geçip 15 Kasım’dan beri aynı kuralla işlenen kayıtlar�
 
 Defterinizi Rebirth’te tutabilir veya kayıtları mali müşavirinize aktarabilirsiniz.
 
+### Bilgisayar kimde, kira hangi bölümün gideri?
+
+**Demirbaş kartı** bilgisayarın, aracın veya makinenin ne zaman alındığını ve kime zimmetli olduğunu gösterir. [HR](hr.md) kullanıyorsanız teslim ve iade tutanağı aynı karta bağlanır.
+
+**Masraf merkezi** ile giderleri bölüm, mağaza veya araç bazında ayırırsınız. Tanımı bir kez yapar, kırılımı raporlarda görürsünüz.
+
 [Zorunlu dayanağın](ai-files.md#bağ) kullanılan sürümü [ortak dosya hizmetinde](../platform/dosya-hizmeti.md) şirket adına korunup sabitlenmeden fiş kesinleşmez. Sonraki dosya değişiklikleri kesinleşmiş fişin dayanağını değiştirmez.
 
 ## 10 · Elektronik faturam karşı tarafa ulaştı mı?
@@ -145,6 +157,8 @@ e-Dönüşüm alanında gelen ve giden belgeleri, yanıt bekleyenleri ve gönder
 ## 11 · Aynı miktarı sattığım hâlde brüt kârım neden düştü?
 
 Düzeltilmiş raporda ekim ve kasım satışları 60’ar M2. Her iki ayın net satışı 480.000 TL iken kasımda satılan ürünlerin maliyeti 30.000 TL arttı. Yetkiniz kapsamında maliyet farkını açar, stok hareketinden mal kabulüne ve alış faturası satırına ulaşırsınız. Aynı görünümü kaydedip başka bir tarih itibarıyla tekrar inceleyebilirsiniz.
+
+Bu raporu ERP içindeki **Raporlar ve Analiz** satırından açarsınız. [Raporlar ve Analiz](../platform/raporlar-ve-analiz.md) bütün Rebirth uygulamalarının ortak ekranıdır; ERP’den girdiğinizde ticari ve mali raporlarla açılır.
 
 <img src="gorseller/erp-11-analiz.svg" width="840" alt="M2 brüt kârı yüzde 20 düştü. Maliyet farkından alış faturasına, tedarikçi tekliflerine ve satın alma talebi taslağına geçilir.">
 

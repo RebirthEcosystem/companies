@@ -4,7 +4,7 @@
 
 Rebirth AI Contacts, telefon rehberinizi kişisel ve profesyonel ilişki hafızanıza dönüştürür. Adını unuttuğunuz birini birlikte yaptığınız işten bulur, son konuşmanızda kimin ne söz verdiğini görür, bir sonraki görüşmeye hazırlanırsınız. İsterseniz üç tedarikçiden fiyat toplama işini de asistana devredersiniz. Kimlerle, hangi koşullarda iletişim kuracağına siz karar verirsiniz.
 
-21 Aralık 2026 · [Rebirth Business](../README.md) · Katman 4a · Temel uygulamalar
+23 Aralık 2026 · [Rebirth Business](../README.md) · Katman 4a · Temel uygulamalar
 
 ## Adı aklınızdan çıktıysa işi tarif edin
 
@@ -108,7 +108,7 @@ Görüşme sonunda kendi sözlerinizle yazın. “Selin’le numuneyi konuştuk.
 
 <img src="gorseller/contacts-not.svg" width="800" alt="Görüşme notu, kullanıcının görevi, karşı taraftan beklenen ödeme ve teyit gerektiren görev değişimi.">
 
-Pazartesi sözü AI Mail’de zaten takip ediliyorsa aynı işe bağlanır. Kişi kartından ve [İşlerim](../platform/islerim.md) üzerinden aynı görevi açarsınız. Çarşamba geldiğinde ödeme sözünü kontrol edersiniz. Tahsilatın gerçekleştiğini ERP’deki kayıt gösterir.
+Pazartesi sözü AI Mail’de zaten takip ediliyorsa aynı işe bağlanır. Kişi kartından aynı takibi açarsınız. Takibi bir [WORK](work.md) görevine bağladığınızda [İşlerim](../platform/islerim.md) listesinde de görünür. Çarşamba geldiğinde ödeme sözünü kontrol edersiniz. Tahsilatın gerçekleştiğini ERP’deki kayıt gösterir.
 
 ## Kime hangi kartınızı verirsiniz?
 

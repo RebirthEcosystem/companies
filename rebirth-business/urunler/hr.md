@@ -4,7 +4,7 @@
 
 Rebirth HR, bir kişinin hangi şirkette, hangi tarihten itibaren, hangi koşullarla çalıştığını ve bu ay bordroya ne gideceğini dayanaklarıyla gösterir. Çalışan kendi izin hesabını inceler, talebini iletir ve belgesini alır. Yönetici ekipte kimlerin kalacağını görerek karar verir. İK ekibi işe girişten ayrılışa kadar her değişikliğin ne zaman geçerli olduğunu izler.
 
-21 Aralık 2026 · [Rebirth Business](../README.md) · [İstihdam](#istihdam) · [İzin](#izin) · [Puantaj](#puantaj) · [Bordro](#bordro) · [Özlük](#ozluk) · [Süreler](#sure) · [Geçiş](#gecis) · [Ayrılış](#ayrilis) · [Telefon](#telefon) · [Lisans](#lisans)
+23 Aralık 2026 · [Rebirth Business](../README.md) · [İstihdam](#istihdam) · [İzin](#izin) · [Puantaj](#puantaj) · [Bordro](#bordro) · [Özlük](#ozluk) · [Süreler](#sure) · [Geçiş](#gecis) · [Ayrılış](#ayrilis) · [Telefon](#telefon) · [Lisans](#lisans)
 
 *Şirketler, kişiler, tarihler ve kural sürümleri örnektir.*
 
@@ -26,7 +26,7 @@ Hasan, 6 Mayıs’ta Mobilya A.Ş.’nin Antalya üretim hattında işe başlad�
 
 ### İlk günden yönetici değişikliğine
 
-İşe giriş kesinleştiğinde erişim işi Yönetim Merkezi’ne, zorunlu eğitim [LMS’e](lms.md), bildirim ve belge işleri İK’ya gider. Bilgisayarın demirbaş kartı ERP’de kalır. HR cihazı kime, ne zaman verdiğinizi ve geri aldığınızı tutanakla izler.
+İşe giriş kesinleştiğinde erişim işi Yönetim Merkezi’ne, zorunlu eğitim [LMS’e](lms.md), bildirim ve belge işleri İK’ya gider. HR bilgisayarı kime, ne zaman verdiğinizi ve geri aldığınızı tutanakla izler. ERP kullanıyorsanız kayıt [demirbaş kartına](erp.md) bağlanır, kullanmıyorsanız zimmet kaydı HR’da tutulur. Bütün zimmetleri tek listede görürsünüz.
 
 Terfi, nakil, sözleşme veya çalışma düzeni değişikliğini kaydetmeden önce bordroya, izin hakkına, onay rotasına ve önerilen erişimlere etkisini görürsünüz. Yeni yönetici 1 Ocak’ta göreve başlayacaksa bekleyen talepleri ona devredebilir veya mevcut atamada bırakabilirsiniz. Aynı talep iki kişide birden açık kalmaz.
 
@@ -50,17 +50,17 @@ Kart açıkken başka bir izin onaylanırsa HR kadroyu yeniden kontrol eder. Esk
 
 Gizem izin bakiyesini açtığında kıdem eşiğini, kazandığı hakkı, kullandığı izni ve ilgili tarihte uygulanan ülke paketi sürümünü görür. Hesabı HR yapar. Asistan hesabı kaynağıyla açıklar. Kayıtta bulunmayan bir hak için “Bulunamadı” yanıtını verir.
 
-Yönetici kendi ekibinin izin ve devam durumunu görebilir. [WORK’te görev atayan kişi](work.md#ekip) yalnız müsaitlik bilgisini alır. İzin türü ve nedeni paylaşılmaz.
+Yönetici kendi ekibinin izin ve devam durumunu görebilir. [WORK’te görev atayan kişi](work.md#ekip) yalnız müsaitlik bilgisini alır. İzin türü ve nedeni paylaşılmaz. Aynı bilgi [AI Calendar’da](ai-calendar.md) yalnız müsaitlik olarak görünür.
 
 <a id="puantaj"></a>
 
 ## Kasayı kapattığım saat mesaimin bitişi sayılır mı?
 
-<img src="gorseller/hr-puantaj.svg" width="800" alt="HR devam kaydı puantaja girer. WORK eforu, MRP iş emri süresi ve POS kasa oturumu ayrı izlenir.">
+<img src="gorseller/hr-puantaj.svg" width="800" alt="HR devam kaydı puantaja girer. WORK eforu, üretim iş emri süresi ve POS kasa oturumu ayrı izlenir.">
 
-Kasiyer vardiyayı devrettikten sonra sayıma katılabilir. [POS](pos.md#vardiya) kasa oturumunu kapatır. Çalışanın çıkışı HR’da ayrıca kaydedilir. [MRP](mrp.md) iş emrine ayrılan işçiliği, [WORK](work.md#efor) projeye harcanan eforu izler. Bu süreler HR puantajına aktarılmaz.
+Kasiyer vardiyayı devrettikten sonra sayıma katılabilir. [POS](pos.md#vardiya) kasa oturumunu kapatır. Çalışanın çıkışı HR’da ayrıca kaydedilir. [MRP](mrp.md) üretim iş emrine ayrılan işçiliği, [WORK](work.md#efor) projeye harcanan eforu izler. Bu süreler HR puantajına aktarılmaz.
 
-Çalışma düzenlerini ve vardiyaları HR’da tanımlarsınız. MRP’den gelen fazla mesai talebini HR onaylar ve puantaja yazar. Giriş çıkışlar kart, PIN, QR veya yönetici onaylı elle girişle kaydedilir. [Entegrasyon Merkezi](entegrasyon.md) üzerinden bağlanan mevcut cihazdan yalnız kart kimliği ve zaman damgası alınır. Biyometrik veri alınmaz. Devam, fazla çalışma ve fazla çalışma onayı HR’da izlenir.
+Çalışma düzenlerini ve vardiyaları HR’da tanımlarsınız. MRP’den gelen fazla çalışma talebini HR onaylar ve puantaja yazar. Giriş çıkışlar kart, PIN, QR veya yönetici onaylı elle girişle kaydedilir. [Entegrasyon Merkezi](entegrasyon.md) üzerinden bağlanan mevcut cihazdan yalnız kart kimliği ve zaman damgası alınır. Biyometrik veri alınmaz. Devam, fazla çalışma ve fazla çalışma onayı HR’da izlenir.
 
 <a id="bordro"></a>
 
@@ -74,6 +74,8 @@ Bordro hazırlayan Mert, çalışan bazında çalışılan ve eksik günleri, ek
 
 Aralık kapandıktan sonra bir rapor gelirse veya kaynak sistemde prim düzeltilirse ocak döneminde fark satırı açılır. Aralık paketinin içeriği korunur.
 
+Kadro, giriş ve çıkış, izin yükü ve fazla çalışma özetleri [Raporlar ve Analiz](../platform/raporlar-ve-analiz.md) ekranındadır. Ücret bilgisi yalnız yetkili kişinin raporunda görünür.
+
 HR ortak Rebirth altyapısında çalışır. ERP’nin ticari modülleri gerekmez. [ERP](erp.md) Muhasebe ve Finans kullanıyorsanız tahakkuk muhasebe fişine, maaş ödemesi ödeme talimatına dönüşür. Bu uygulamaları kullanmıyorsanız çıktıları dosya olarak alırsınız.
 
 <a id="ozluk"></a>
@@ -84,7 +86,7 @@ HR ortak Rebirth altyapısında çalışır. ERP’nin ticari modülleri gerekme
 
 HR gerekli belgeleri, eksikleri, kesinleşme tarihlerini ve saklama kurallarını izler. Dosyalar [ortak dosya hizmetinde](../platform/dosya-hizmeti.md), şablonlar [Çıktı Merkezi’nde](cikti.md) tutulur. **Yetkiniz olmayan bölmenin adı, varlığı ve belge sayısı görünmez.**
 
-Yönetim Merkezi’nde İK uzmanı, bordro hazırlayıcı, yönetici ve hassas veri yetkilisi için izinleri ayrı tanımlarsınız. Ekip, ERP, kullanıcı veya kitaplık yöneticiliği tek başına maaş ve sağlık kayıtlarını açmaz. Ücret ve sağlık için ayrıca yetki gerekir. Dönem değerlendirmesini insan yazar. Hedefler ve görüşme notları ücret bilgileri kadar sınırlı erişime sahiptir.
+Yönetim Merkezi’nde İK uzmanı, bordro hazırlayıcı, yönetici ve hassas veri yetkilisi için izinleri ayrı tanımlarsınız. Ekip, ERP, kullanıcı veya kitaplık yöneticiliği tek başına maaş ve sağlık kayıtlarını açmaz. Ücret ve sağlık için ayrıca yetki gerekir. Dönem değerlendirmesini insan yazar. İK dönemi başlatır ve kimin değerlendirmesinin eksik olduğunu görür. Puan veya sıralama üretilmez. Hedefler ve görüşme notları ücret bilgileri kadar sınırlı erişime sahiptir.
 
 Ücret, sağlık ve hukuki bilgiler varsayılan olarak arama önizlemelerine, bildirimlere ve yapay zekâ özetlerine girmez. Erişim kaldırılınca önizlemeler ve özetler de kapanır. Hassas kaynak ayrılamıyorsa karma sonucun tamamı gizlenir. Okumalar [denetim kaydına](../platform/denetim.md) girer. Denetçi olayı görebilir, belge içeriği için ayrıca izin gerekir. Yetkili yönetici erişimin gerekçesini Erişim Gezgini’nde inceleyebilir.
 
@@ -129,7 +131,7 @@ Deniz’in çıkış tarihini kesinleştirdiğinizde her ekip kendi kaydını ta
 | Sorumlu | Ne tamamlanır? |
 |---|---|
 | Yönetim Merkezi | Erişimlerin kapatılması, açık işlerin ve yöneticiliklerin devri |
-| ERP | Zimmet iadesinin varlık kaydı, açık avans ve personel cari bakiyesi |
+| ERP | Zimmet iadesinin varlık kaydı, açık avans ve personel cari bakiyesi. ERP yoksa HR zimmeti kapatır, avansın dışarıda kapandığını yetkili kişi işaretler. |
 | Ortak dosya hizmeti | Kurumsal dosyaların devri |
 | Otomasyon | Çalışanın sorumlu olduğu akışların devri |
 | HR | Çıkış bildirimi, kullanılmayan izin verisi ve çalışma belgesi |
@@ -142,7 +144,7 @@ Acil durumda erişim, çıkış kesinleşmeden [Yönetim Merkezi’nde tek işle
 
 <img src="gorseller/hr-telefon.svg" width="800" alt="Bağlı profilde izin bakiyesi ve talep durumu şirketin seçimiyle telefona açılır. Sağlık ve hukuki kayıtlar düğümde kalır. Ücret pusulası varsayılan olarak kapalıdır.">
 
-Kendi ekranınızdan izin, avans, masraf ve çalışma belgesi isteyebilir, belgelerinizi inceleyebilir ve [kişisel veri talebi](../platform/kisi-ve-kurulus.md#veri-talebi) başlatabilirsiniz. Avans ve masraf onayını Otomasyon hizmeti yürütür. Ödeme ve mali kayıt ERP Finans’tadır. “Bordromda hata var” talebiniz [Destek Masası’nda](destek-masasi.md#ik) İK’ya ayrılmış gizli kategoride açılır.
+Kendi ekranınızdan izin, avans, masraf ve çalışma belgesi isteyebilir, belgelerinizi inceleyebilir ve [kişisel veri talebi](../platform/kisi-ve-kurulus.md#veri-talebi) başlatabilirsiniz. Adresiniz veya telefonunuz değiştiğinde **Bilgimi güncelle** dersiniz, İK teyit eder. Banka hesabı değişikliği ikinci bir doğrulama ister. Avans ve masraf onayını Otomasyon hizmeti yürütür. Ödeme ve mali kayıt ERP Finans’tadır; ERP kullanmıyorsanız onaylanan tutarlar ödeme için dosya olarak alınır. “Bordromda hata var” talebiniz [Destek Masası’nda](destek-masasi.md#ik) İK’ya ayrılmış gizli kategoride açılır.
 
 İstihdam, izin, puantaj ve özlük kayıtları her profilde şirketinizin düğümünde kalır. Bağlı profilde şirket dışından erişim için yalnız seçilen alanlar Rebirth’ün yayın ortamına çıkar. Sağlık ve hukuki bölmeler hiç yayımlanmaz. Ücret pusulasını şirket ayrıca açabilir.
 

@@ -8,7 +8,7 @@ Antalya mağazasında müşteri dört ceviz sandalye seçiyor. Masanın istediğ
 
 Rebirth POS, [Rebirth Ticari Çekirdek](erp.md) üzerinde çalışan mağaza uygulamasıdır. Kasiyer tek ekranda barkod okutur, sepeti düzenler, ödemeyi alır ve iadeyi özgün satışa bağlar. Mağaza müdürü vardiyaları, onay bekleyen işlemleri ve gün sonu farklarını aynı uygulamada izler.
 
-21 Aralık 2026 · [Rebirth Business](../README.md) · [Satış](#satis) · [Ödeme ve belge](#odeme) · [İade](#iade) · [Vardiya](#vardiya) · [Gün sonu](#gun-sonu) · [Bağlantı](#baglanti)
+23 Aralık 2026 · [Rebirth Business](../README.md) · [Satış](#satis) · [Ödeme ve belge](#odeme) · [İade](#iade) · [Vardiya](#vardiya) · [Gün sonu](#gun-sonu) · [Bağlantı](#baglanti)
 
 *Mobilya A.Ş., satışlar, tutarlar, oranlar ve onay sınırları örnektir.*
 
@@ -42,7 +42,9 @@ Zeynep’in indirim sınırı %5. Müşteri dört sandalye için %8 istiyor. Mü
 
 Onay yalnızca gösterilen dört sandalye ve o oran için geçerlidir. Masaya uygulanmaz. Müşteri bir sandalye daha isterse değişen satır yeniden onaya gider. Kasiyer kendi indirimini onaylayamaz.
 
-İndirim ve kampanya fiyatını [ERP fiyat kuralları](erp.md#fiyat) hesaplar. Kuponu, kademeyi, kazanılan puanı ve harcanabilir bakiyeyi [Pazarlama ve Sadakat](pazarlama-sadakat.md#puan) yönetir. Kasiyer bu bilgileri satış ekranında görür.
+İndirim ve kampanya fiyatını [ERP fiyat kuralları](erp.md#fiyat) hesaplar. Kuponu, kademeyi, kazanılan puanı ve harcanabilir bakiyeyi [Pazarlama ve Sadakat](pazarlama-sadakat.md#puan) yönetir. Kasiyer bu bilgileri satış ekranında görür. Müşteri üye değilse adı ve telefonuyla kasada üye olabilir. Pazarlama izni ayrı sorulur, kutu boş gelir.
+
+**Sepetin tamamına indirim** istendiğinde aynı onay kuralı işler. İndirim uygun ürünlere tutarlarıyla orantılı dağılır, böylece sonraki iade doğru fiyattan yapılır.
 
 ### “Rafta daha düşük bir fiyat yazıyordu”
 
@@ -58,9 +60,9 @@ Mağaza müdürü yeni fiyatlar yürürlüğe girmeden önce [Çıktı Merkezi�
 
 Dört sandalyenin liste tutarı 40.000 TL, indirimli tutarı 36.800 TL. Masanın 2.000 TL kaporasıyla birlikte müşteri bugün **38.800 TL** ödüyor. Kartını okuttu, ancak cihazdan yanıt gelmedi. Müşteri “Bir daha okutayım mı?” diye soruyor.
 
-<img src="gorseller/pos-belirsiz.svg" width="800" alt="Satış 184’te 38.800 TL ödeme belirsiz. POS ilk isteğin durumunu sorguluyor. İkinci çekim başlamadı.">
+<img src="gorseller/pos-belirsiz.svg" width="800" alt="Satış 184’te 38.800 TL ödemenin sonucu belirsiz. POS ilk isteğin durumunu sorguluyor. İkinci çekim başlamadı.">
 
-**POS ikinci çekimi başlatmaz.** Zeynep ödeme düğmesine iki kez dokunsa da tek istek gider. Ekranda **Ödeme belirsiz** yazar ve POS ilk işlemin sonucunu cihazdan sorgular. Bu satışta sorgu onayı doğruluyor. Zeynep aynı ödemeyle devam ediyor.
+**POS ikinci çekimi başlatmaz.** Zeynep ödeme düğmesine iki kez dokunsa da tek istek gider. Ekranda **Sonuç belirsiz** yazar ve POS ilk işlemin sonucunu cihazdan sorgular. Bu satışta sorgu onayı doğruluyor. Zeynep aynı ödemeyle devam ediyor.
 
 Sonuç alınamazsa kayıt müdürün ve Finans’ın [İşlerim](../platform/islerim.md) listesine düşer. Şirket politikasına göre müdür kanıtı inceleyerek karar verir veya müşteri başka yöntemle ödeme yapar. İlk işlemin belirsizliği korunur ve ertesi gün banka mutabakatında çözülür.
 
@@ -96,9 +98,15 @@ Müşteri web sitesinden aldığı dört yeşil sandalyenin birini iade ediyor. 
 
 **Başka mağazadan alınan ürün.** Ürün iadeyi alan mağazanın deposuna girer. Nakit iade o mağazanın açık vardiyasından ödenir. Kart iadesi kart cihazı destekliyorsa özgün karta yapılır. Desteklemiyorsa mağaza kredisi kendiliğinden önerilmez: iade yöntemi müşterinin tercihine, şirket politikasına ve ülke paketine göre seçilir; sonuçlanamayan iade finans incelemesine gider. Satış Noktası Performansı iadeyi asıl satış noktasına yazar. Farklı şirketin mağazasında yalnız o şirketin satışı iade alınır. Satışın bir bölümü puanla ödendiyse puan hareketini [Pazarlama ve Sadakat’in iade kuralı](pazarlama-sadakat.md#puan) düzenler.
 
+### “Yeşilini iade etmeyeyim, cevizle değiştirelim”
+
+Zeynep iadede **Değiştir** der ve yeni ürünü okutur. Müşteri için tek işlemdir: fark varsa öder ya da geri alır. Kayıtta iade özgün satışa, yeni ürün yeni satışa bağlanır. Ödemenin sonucu belirsizse iade ile yeni satışın durumu ayrı ayrı görünür.
+
 ### Fiş yanında değilse
 
 Fiş numarası yoksa müşterinin izniyle adı, kartı veya telefonu üzerinden satış aranabilir. Eşleşme bulunursa aynı satırdan devam edersiniz. Bulunamazsa ekranda yalnızca satışın eşleştirilemediği belirtilir. Şirketin fişsiz iade politikası devreye girer. Varsayılan yol müdür onayıyla mağaza kredisi tanımlamaktır.
+
+Fişini kaybeden müşteri için **Son satışlar** ekranından fişi yeniden yazdırırsınız. Üzerinde “nüsha” yazar. Mali belgenin nüshası ülke paketinin kuralına uyar.
 
 <a id="vardiya"></a>
 
@@ -109,6 +117,10 @@ Zeynep bir sepeti bekletmiş. Burak kendi hesabıyla giriş yaptığında sepet 
 <img src="gorseller/pos-devir.svg" width="800" alt="Bekleyen 205 numaralı sepet açıkça devralınana kadar Zeynep’e ait. Burak kendi işlem ve indirim yetkileriyle çalışıyor.">
 
 Kasiyerin rolü gün içinde [Yönetim Merkezi’nden](yonetim.md) kaldırılırsa açık sepeti kesinleştiremez. Sepet müdüre devredilir. **Kasada müdür onayı.** İndirim veya fişsiz iade onayı gerektiğinde istek müdürün telefonuna bildirim olarak gider ve İşlerim’ine düşer. Müdür aynı kasada kendi hesabıyla da onaylayabilir. Müşteri beklediği için süre kısadır; süre dolarsa onay sayılmaz. Satışsız çekmece açma, fiş iptali, fiyat değişikliği, fişsiz iade ve indirim onayı [İşlem Zinciri’ne](../platform/denetim.md) ayrı olaylar olarak kaydedilir.
+
+## Gün içinde kasadan para alındı
+
+Başka bir gün mağazaya gelen kargo için kasadan 300 TL verildi, öğleden sonra müdür 5.000 TL’yi merkeze teslim etti. **Kasadan para al**, **Kasaya para koy** ve **Ara teslim** ayrı hareketlerdir. Her biri tutarını, nedenini ve parayı alanı taşır. Şirketin sınırını aşan tutar müdür onayı ister. O günün akşam sayımında beklenen nakit bu hareketlerle hesaplanır.
 
 <a id="gun-sonu"></a>
 
@@ -129,6 +141,8 @@ Ertesi gün bankaya yatan net tutarı Finans’taki kart tahsilatlarıyla eşle�
 <img src="gorseller/pos-islerim.svg" width="800" alt="Müdürün İşlerim ekranında sonradan doğrulanan kart işlemi, fişsiz iadeler ve yoğunlaşan indirim talepleri kaynaklarıyla listeleniyor.">
 
 Kasiyerin satış ekranında yapay zekâ yoktur. [AI Asistan](../platform/ai-asistan.md) gün sonunda müdürün görmeye yetkili olduğu kayıtları özetler. Örneğin 184 numaralı satışta kart yanıtının geciktiğini, sorguda onay alındığını görürsünüz. Her bulgudan dayanağına geçebilirsiniz. Asistan kişileri “şüpheli” diye etiketlemez. Kararı müdür verir.
+
+Mağazanın günlük ve aylık satışlarını müdür [Raporlar ve Analiz](../platform/raporlar-ve-analiz.md) ekranında karşılaştırır; ERP edisyonu gerekmez.
 
 ## Aynı depoda iki şirketin sandalyeleri varsa
 

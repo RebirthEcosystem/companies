@@ -2,7 +2,7 @@
 
 **Mağaza, site, portal ve pazaryeri mağazalarınızı bir kez tanımlayın. Her uygulama ürünün nerede satıldığını veya sergilendiğini aynı kayıttan görür.**
 
-21 Aralık 2026 · [Ortak hizmetler](hizmetler.md) · [Rebirth Business](../README.md)
+23 Aralık 2026 · [Ortak hizmetler](hizmetler.md) · [Rebirth Business](../README.md)
 
 Mobilya A.Ş. kurumsal web sitesinde ürünlerini sergiliyor, Antalya mağazasında perakende satış yapıyor, bayi portalında toptan fiyat yayımlıyor. Bu üç nokta aynı şirkete ait. İkinci web sitesi açılırsa kendi nokta kaydı olur.
 
@@ -19,6 +19,12 @@ Her kayıt tek şirkete bağlıdır. CMS, ERP, B2B ve e-ticaret uygulamaları ay
 [B2B portalına](../urunler/b2b.md#yayin) M2 sandalyeyi bu noktadan atarsınız. Sipariş gönderilirken atama yeniden kontrol edilir. Portal CMS veya Orbit gerektirmez. Orbit varsa ürün sunumunu zenginleştirir. Sipariş doğrudan Ticari Çekirdek’te oluşur.
 
 [LMS ile açılan markalı akademi](../urunler/lms.md#akademi) de tek şirkete ait bir yayın noktasıdır. Bağlı profilde düğüm seçilen ders sürümlerini Rebirth yayın ortamına gönderir ve katılım olaylarını kendisi çeker. Kısıtlı ve kapalı ağ profillerinde akademi dış katılımcılara açılmaz.
+
+## Yeni mağazanın neyi eksik?
+
+Yeni açtığınız nokta **Hazırlanıyor** durumunda başlar. Kartında eksikler listelenir, her biri kendi ekranını açar. Mağazanın hangi depodan sattığını, birden çok şubeniz varsa hangi şubeye bağlı olduğunu, çalışma saatlerini ve mağazadan teslim verip vermediğini burada seçersiniz. Kapattığınız noktayı yeniden açtığınızda bağlantı ve kapasite tekrar kontrol edilir, eski ürünler kendiliğinden yayımlanmaz.
+
+**Ürünlerin sırası ve görünürlüğü** ürün ile nokta arasındaki ortak kayıttadır. [Orbit](../urunler/orbit.md) varsa orada, yoksa [E-Ticaret](../urunler/e-ticaret.md) ve [B2B](../urunler/b2b.md) ekranında düzenlenir. Bir noktanın ürünlerini XML beslemesiyle dışarı vermek yeni bir nokta açmaz.
 
 ## Hangi nokta, hangi bağlantı?
 

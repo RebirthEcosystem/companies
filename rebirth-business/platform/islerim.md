@@ -2,7 +2,7 @@
 
 **Bugün hangi işler benim kararımı bekliyor, hangileri için ben başkasını bekliyorum?** İşlerim, kullandığınız uygulamalardaki görevleri, incelemeleri ve onayları tek listede toplar. Bir işi buradan tamamladığınızda sonucu işi başlatan uygulama da görür.
 
-21 Aralık 2026 · [Ortak deneyim](deneyim.md) · [Rebirth Business](../README.md)
+23 Aralık 2026 · [Ortak deneyim](deneyim.md) · [Rebirth Business](../README.md)
 
 ## Sabah ilk iş
 
@@ -10,9 +10,13 @@ Ece, satış ekibinin Deniz Otelcilik için istediği %8 iskontoyu [Home](../uru
 
 <img src="gorseller/islerim-gun.svg" width="800" alt="Ece’nin gününde iskonto kararı, proje görevi ve beklediği fiyat araştırması ayrı gruplarda.">
 
-İşlerim üç sekmeden oluşur: **Onayımda**, **Bana atanan** ve **Beklediklerim**. Her sekme **Bugün** ve **Gecikenler** sırasıyla listelenir. Eksik bilgiler ve sonucu belirsiz işlemler **Bana atanan** sekmesinde inceleme görevi olarak görünür. Karar kartı İşlerim’de ve kaynak kayıtta aynıdır; ikisinden de karar verirsiniz. Vekâleten üstlendiğiniz işlerde kimin adına hareket ettiğinizi görürsünüz. Sonuçlanan işler tamamlananlar arasına geçer.
+İşlerim üç sekmeden oluşur: **Onayımda**, **Bana atanan** ve **Beklediklerim**. Her sekme **Bugün** ve **Gecikenler** sırasıyla listelenir. Eksik bilgiler ve sonucu belirsiz işlemler **Bana atanan** sekmesinde inceleme görevi olarak görünür. Karar kartı İşlerim’de ve kaynak kayıtta aynıdır; ikisinden de karar verirsiniz. Vekâleten üstlendiğiniz işlerde kimin adına hareket ettiğinizi görürsünüz. İzne çıkarken hesap menüsündeki **Yokluğumda** ile vekilinizi, tarihleri ve kapsamı önerirsiniz; kurumunuz isterse yöneticiniz onaylar. Sonuçlanan işler tamamlananlar arasına geçer.
 
 [LMS](../urunler/lms.md#saha) üzerinden atanan zorunlu ve süreli eğitimler burada sistem görevi olarak görünür. İsteğe bağlı dersleri öğrenme alanında bulursunuz. Zorunlu eğitimin süresi dolduğunda yöneticiye ayrıca inceleme görevi açılır.
+
+## İş yanlış kişiye geldiyse
+
+Bir işi nedenini yazarak o işe yetkili başka birine **devredersiniz**. İş talebin sahibine devredilemez. Eksik bilgi varsa reddetmek yerine **Bilgi iste** dersiniz; talep sahibi yanıtlayınca iş aynı onaycıya döner. Birden çok yetkiliye düşen işte **Üzerime al** ile kimin baktığı belli olur. Size atanan bir görevi tarih vererek erteleyebilirsiniz, son tarihi değişmez. Onaylar ertelenmez, çünkü başkası bekler.
 
 ## Beklediklerim
 
@@ -23,7 +27,7 @@ Satın alma ekibinden fiyat araştırması istediniz. İşi kimin üstlendiğini
 | Nereden açtınız? | Ne görürsünüz? |
 |---|---|
 | Home · Bekleyen işlerim | Günün özeti ve öncelikli atamalar |
-| Tezgâh · Bekleyenler | Çalıştığınız alandaki atamalar |
+| Tezgâh · Bekleyenler · **Bana atanan** | Alanın iş kuyruğundan yalnız size düşenler. Süzgeci kaldırınca kuyruğun bütününü görürsünüz. |
 | İşlerim | Görüntüleme kapsamınızdaki şirketlerden ve uygulamalardan gelen işler |
 | [Bildirim Merkezi](../urunler/bildirim.md) | İlgili gelişme ve varsa göreve bağlantı |
 

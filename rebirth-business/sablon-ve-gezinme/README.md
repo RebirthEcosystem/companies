@@ -75,6 +75,8 @@ Tur 7 (22 Aralık): sürüm kanalını yetkili müşteri yöneticisi seçer, var
 
 ## Katalog sayfalarına sonra işlenecekler
 
+**İşlendi (23 Aralık).** Açık kalan iki ad: AI Mail'de "Posta özeti" ile "Komuta merkezi", Meridian'da ajanlarla "toplantı" sözcüğü.
+
 - `crm.md`: "ERP’de teklif hazırla" → "Teklif hazırla". `#sonuc`: üç kapanış sonucu, iki başarı oranı, ertelenen fırsat.
 - Bekleyenler tanımı (06 S1): `sozluk.md`, `tezgah.md`, `islerim.md`, `deneyim.md`, README, `readme_for_agents.md`, `kisa-tanitim.md`.
 - `bildirim.md`: "İşlemler" sekmesi → "Onaylar".

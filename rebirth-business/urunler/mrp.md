@@ -8,7 +8,7 @@ Satış temsilcisi sipariş taslağında tarihi soruyor. Antalya tesisinde monta
 
 Rebirth MRP ile neyi, ne kadar, hangi malzemeyle ve hangi hatta üreteceğinizi planlarsınız. Planlamacı geniş ekranda bir makine durduğunda hangi siparişlerin gecikeceğini görür. Usta istasyonda önündeki işi açar, adedi ve fireyi bildirir. İş bittiğinde gerçekleşen süreyi, tüketimi ve maliyeti ilk planla karşılaştırırsınız.
 
-21 Aralık 2026 · [Rebirth Business](../README.md) · [Planlama](#plan) · [Reçete](#recete) · [Atölye](#atolye) · [Maliyet](#maliyet) · [Şirket ve bağlantı](#sirket)
+23 Aralık 2026 · [Rebirth Business](../README.md) · [Planlama](#plan) · [Reçete](#recete) · [Atölye](#atolye) · [Maliyet](#maliyet) · [Şirket ve bağlantı](#sirket)
 
 *Mobilya A.Ş., siparişler, tarihler, maliyetler ve fire sınırları örnektir.*
 
@@ -36,17 +36,17 @@ Her üretim iş emrinde ve sipariş satırında tek bir hazırlık durumu görü
 
 Eksik miktarın ne kadarının yolda olduğunu inceleyin. Reçetedeki alternatif bileşene geçebilir, işi bölebilir veya karşılanmayan miktar için satın alma talebi hazırlayabilirsiniz.
 
-Gece çalışan hesap, reçeteyi [ERP’nin kullanılabilir stoğu ve beklenen hareketleriyle](erp.md#stok) karşılaştırır. Ekin Bayi için iki iş emri ve bir satın alma ihtiyacı önerir. ERP’nin **Tedarik masasında** ihtiyacın kaynağı **Üretim ihtiyacı** olarak görünür. Satın almacı ilgili iş emrini buradan açar. Satın alma onayını yetkili kişi verir.
+Gece çalışan hesap, reçeteyi [ERP’nin kullanılabilir stoğu ve beklenen hareketleriyle](erp.md#stok) karşılaştırır. Ekin Bayi için iki iş emri ve bir satın alma ihtiyacı önerir. ERP’nin **Tedarik masasında** ihtiyacın kaynağı **Üretim ihtiyacı** olarak görünür. Satın almacı ilgili iş emrini buradan açar. Satın alma onayını yetkili kişi verir. Hesabı gün içinde kendiniz de çalıştırabilirsiniz; sonuç yine öneridir.
 
 ### Hat durduğunda iki planı yan yana açın
 
-Salı sabahı Montaj 1 arızalandı. Planlamacı, İE-42 numaralı üretim iş emrini Montaj 2’ye taşıyor. Aynı gün üretimi bitirmek için ek mesai gerekiyor. Çizelgenin solunda atölyeye verilmiş plan, sağında değişikliğin etkisi var.
+Salı sabahı Montaj 1 arızalandı. Planlamacı, İE-42 numaralı üretim iş emrini Montaj 2’ye taşıyor. Aynı gün üretimi bitirmek için fazla çalışma gerekiyor. Çizelgenin solunda atölyeye verilmiş plan, sağında değişikliğin etkisi var.
 
-<img src="gorseller/mrp-plan.svg" width="840" alt="İş merkezi ve gün bazında iki çizelge. 22 Aralık’ta Montaj 1 arızalı. İE-42 alternatif planda Montaj 2’ye ve ek mesaiye taşınıyor.">
+<img src="gorseller/mrp-plan.svg" width="840" alt="İş merkezi ve gün bazında iki çizelge. 22 Aralık’ta Montaj 1 arızalı. İE-42 alternatif planda Montaj 2’ye ve fazla çalışmaya taşınıyor.">
 
 MRP her iş merkezinde vardiya takvimine göre gerçekten kullanılabilir süreyi dikkate alır. İş emrindeki işçilik süresi üretim ve maliyet hesabında kullanılır. Çalışanın [puantajı ve fazla çalışma onayı](hr.md#puantaj) HR’da ayrı tutulur. Arızalı veya güvenlik nedeniyle durdurulmuş makineyi kapasiteden çıkarır ve nedenini gösterir. Taslakta hangi siparişin kaydığını, hangi satın almanın öne çekilmesi gerektiğini ve hangi işler için ek süre gerektiğini incelersiniz.
 
-Planı ve ek mesai talebini vardiya amirine iletirsiniz. Mesai kararını insan verir. MRP fazla mesaiyi talep eder; [HR](hr.md#puantaj) onaylar ve puantaja yazar. **Yetkili kişi yeni planı yayımlayana kadar atölyede son yayımlanan plan görünür.** Durdurulmuş makine bu sırada kapasiteye geri dönmez. Plan, mesai, sapma ve fire kararları ortak [Karar ve Onay](../platform/karar-ve-onay.md) ekranında izlenir.
+Planı ve fazla çalışma talebini vardiya amirine iletirsiniz. Kararı insan verir. MRP fazla çalışmayı talep eder; [HR](hr.md#puantaj) onaylar ve puantaja yazar. **Yetkili kişi yeni planı yayımlayana kadar atölyede son yayımlanan plan görünür.** Durdurulmuş makine bu sırada kapasiteye geri dönmez. Plan, fazla çalışma, sapma ve fire kararları ortak [Karar ve Onay](../platform/karar-ve-onay.md) ekranında izlenir.
 
 MRP’de İE-41 bir **üretim iş emridir**. Bir müşterinin ürününe müdahale gerektiğinde [Servis Yönetimi](servis-yonetimi.md#emir) ayrı bir servis iş emri açar. SE-36 gibi servis kayıtları üretim planına iş emri olarak eklenmez.
 
@@ -90,13 +90,13 @@ Kurulum doğrulayıcısı, teslim süresi tanımlanmamış ürünleri, reçetesi
 
 Usta sırasıyla 4, 5 ve 3 adet bildirdi. Ekrandaki 84 adede bu 12 sandalye de dahil. Bağlantı dönünce bekleyen üç kayıt birer kez işlenir. Usta miktarları tekrar girmez. Yanlış bildirim varsa eski kayıt silinmeden düzeltme eklenir.
 
-Operasyonda **Kabul**, **Ret** veya **Yeniden işleme** sonucunu kaydedersiniz. Reddedilen mamul ERP’de [karantina](erp.md#stok) durumuna geçer ve kullanılabilir stoktan düşer; hurda kararında maliyet iş emrine yansır. MRP malzeme rezervasyonunu ERP’den ister. Tüketim, fire ve üretim girişi ERP stok defterine işlenir. Lot ve seri numaraları üretim girişinde ERP’de atanır. İş emri föyünü, mamul ve yarı mamul etiketlerini [Çıktı Merkezi’nden](cikti.md) basarsınız.
+Operasyonda **Kabul**, **Ret** veya **Yeniden işleme** sonucunu kaydedersiniz. Reddedilen mamul ERP’de [karantina](erp.md#stok) durumuna geçer ve kullanılabilir stoktan düşer; hurda kararında maliyet iş emrine yansır. MRP malzeme rezervasyonunu ERP’den ister. Tüketim, fire ve üretim girişi ortak stok defterine işlenir. Reçetedeki miktar **öneri** olarak gelir; kullanılan malzemeyi bildirmeden gerçek tüketim sayılmaz. Lot izliyorsanız hangi hammadde lotunun hangi mamule girdiğini iki yönde de bulursunuz. Lot ve seri numaraları üretim girişinde ERP’de atanır. İş emri föyünü, mamul ve yarı mamul etiketlerini [Çıktı Merkezi’nden](cikti.md) basarsınız.
 
 ### Paylaşılan tablet, kişiye ait işlem
 
 Planlamacı [Rebirth Hesabı](hesap.md) ile oturum açar. Hesabı olmayan usta [Yönetim Merkezi’ndeki](yonetim.md) organizasyon kaydıyla, paylaşılan istasyonda kart veya PIN kullanarak bildirim yapar. Biyometrik giriş kullanılmaz. Her işlemde kişi ve cihaz ayrı kaydedilir. Cihazın tanınması kişiye yetki vermez.
 
-Süre ve fireyi varsayılan olarak üretim iş emri ve operasyon üzerinden incelersiniz. Kişi bazlı raporları yalnızca ilgili role sahip çalışanlar açabilir.
+Süre ve fireyi varsayılan olarak üretim iş emri ve operasyon üzerinden incelersiniz. Kişi bazlı raporları yalnızca ilgili role sahip çalışanlar açabilir. Hattın neden durduğunu iş merkezi bazında toplu görürsünüz.
 
 ### Boyaya 100 gövde gitti. İkisi nerede?
 
