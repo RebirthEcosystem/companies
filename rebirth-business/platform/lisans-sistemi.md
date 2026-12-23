@@ -8,7 +8,7 @@
 
 Mobilya A.Ş. önce müşterilerinden gelen talepleri yönetmek istiyor. Destek Masası paketini seçiyor. Ekip, talebi açan kişiyi ortak kişi kayıtlarından buluyor. Ticari ilişki başladığında yetkili çalışan aynı kişiyi cari hesaba bağlıyor. Kurum daha sonra satış faturası düzenlemek istediğinde bu yeteneği içeren ERP edisyonunu ediniyor. Ekip aynı kayıtlarla çalışmayı sürdürüyor.
 
-**Standart ERP serisi** Oxygen, Ruthenium, Palladium, Rhodium, Platinum ve Tritium sırasıyla genişler. Satış, alış, stok, cari, kasa, banka, fatura ve e-belge her pakette vardır. Muhasebe ve Destek Masası Palladium’da, CMS Rhodium’da kapsama katılır. **Tritium’da bütün iş uygulamaları dahildir.**
+**Standart ERP serisi** Oxygen, Ruthenium, Palladium, Rhodium, Platinum ve Tritium sırasıyla genişler. Satış, alış, stok, cari, kasa, banka, fatura ve e-belge her pakette vardır. Muhasebe ve Destek Masası Palladium’da, CMS Rhodium’da kapsama katılır. **Tritium’da bütün iş uygulamaları ile AI Mail, AI Contacts ve AI Identity’nin kurumsal kullanımı dahildir.**
 
 <img src="gorseller/lisans-seri.svg" width="880" alt="ERP serisi Oxygen’den Tritium’a genişler. Destek Masası, CMS, Servis Yönetimi ve C2C Pazaryeri için tekil paketler de vardır. Muhasebe Palladium’da, CMS Rhodium’da, bütün iş uygulamaları Tritium’da kapsama katılır.">
 
@@ -33,10 +33,11 @@ Mobilya A.Ş. önce müşterilerinden gelen talepleri yönetmek istiyor. Destek 
 | Destek Masası | Ayrıca alınır | Var | Var | Var |
 | CMS | Ayrıca alınır | Ayrıca alınır | Var | Var |
 | Diğer iş uygulamaları | Ayrıca alınır | Ayrıca alınır | Ayrıca alınır | Var |
+| AI Mail, AI Contacts ve AI Identity’nin kurumsal kullanımı | Ayrıca alınır | Ayrıca alınır | Ayrıca alınır | Var |
 
 **Bir kullanıcı eksik diye üst pakete geçmeniz gerekmez.** Tablodaki her sayıyı tek tek artırırsınız. Üst pakete muhasebe veya yeni uygulamalar için geçersiniz. Geçişte kayıtlarınız yerinde kalır; muhasebe, seçtiğiniz tarihte açılış fişiyle başlar.
 
-**Tritium’daki iş uygulamaları:** Destek Masası, CMS, Servis Yönetimi, C2C Pazaryeri, Orbit, B2B, E-Ticaret, POS, CRM, MRP, Lojistik, Pazarlama ve Sadakat, WORK, HR, LMS, Meridian ve Rebirth Otomasyon. Uygulamanın pakete dahil olması sınırsız kullanım anlamına gelmez; her birinin kapasitesi vardır. AI Identity, AI Mail ve AI Contacts’ın [kurumsal kullanımı ayrıca edinilir](#edinim).
+**Tritium’daki iş uygulamaları:** Destek Masası, CMS, Servis Yönetimi, C2C Pazaryeri, Orbit, B2B, E-Ticaret, POS, CRM, MRP, Lojistik, Pazarlama ve Sadakat, WORK, HR, LMS, Meridian ve Rebirth Otomasyon. Uygulamanın pakete dahil olması sınırsız kullanım anlamına gelmez; her birinin kapasitesi vardır. AI Mail, AI Contacts ve AI Identity’nin kurumsal kullanımı da Tritium’a dahildir; öteki paketlerde [ayrıca edinilir](#edinim).
 
 **Tritium’la gelen uygulamaların kapasitesi:** 60 kasa, 50 satış ve yayın noktası, 1.000 bayi portalı hesabı, 40 teknisyen, 500 aktif istihdam, 500 çalışan öğrenen, 500 dış öğrenen, 500 aktif satıcı ve 25 hizmet kimliği.
 
@@ -63,7 +64,7 @@ Sayılar paketin bugünkü sürümüne aittir. Paket sonradan değişirse mevcut
 | CMS | Tekil paket veya ERP serisinin içinde | Fatura kesmez; teklif hazırlanabilir | Kayıtlar Entegrasyon Merkezi üzerinden ortak modele bağlanır |
 | Orbit, B2B, E-Ticaret, POS, CRM, MRP, Lojistik, Pazarlama ve Sadakat | Ayrı ürün hakkı; gereken çekirdek yetenekleriyle gelir | Tam ERP değildir: ERP edisyonu ya da harici ERP bağlantısı gerekir | Sipariş, irsaliye ve stok, fatura ve e-belge, tahsilat için entegrasyonda esas alınan kaynak sistem belge türü bazında seçilir |
 | WORK, HR, LMS, Meridian, Rebirth Otomasyon | Ayrı ürün hakkı | Ücretli eğitim ve faturalanabilir efor ERP’ye gider | Gerekirse ortak kayıtları entegrasyonla okur |
-| AI Identity, AI Mail, AI Contacts | Kurumsal kurulum olmadan bireysel olarak; kurumsal kullanım ayrıca | — | — |
+| AI Identity, AI Mail, AI Contacts | Kurumsal kurulum olmadan bireysel olarak; kurumsal kullanım Tritium’un içinde, öteki paketlerde ayrıca | — | — |
 | AI Files, AI Calendar | Ayrıca satılmaz. Kişisel alan Rebirth Hesabı ile, şirket alanı kurumsal kurulumla birlikte gelir | — | — |
 | Raporlar ve Analiz | Ayrıca satılmaz. Her kurulumda bulunur, kullandığınız uygulamaların raporlarını gösterir | — | — |
 
