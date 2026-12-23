@@ -1,6 +1,6 @@
 # Rebirth Lojistik
 
-**“Tek koli geldi. Diğeri nerede?”**
+**“Tek palet geldi. Diğeri nerede?”**
 
 Bayi telefonda. Depo 50 sandalye göndermiş, bayi 30 tane saymış. [Destek Masası’ndaki](destek-masasi.md) talebi açtığınızda ilk paleti Hakan Er’in saat 16.15’te teslim aldığını görürsünüz. Kalan 20 sandalye ikinci palette. Taşıyıcının son kaydı saat 14.40’ta aktarma merkezinden gelmiş.
 

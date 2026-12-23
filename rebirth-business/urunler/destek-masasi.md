@@ -64,7 +64,7 @@ Talebi açan kişinin kim olduğu [Kişi ve Kuruluş Hizmeti’nde](../platform/
 
 Satış ekibi [CRM hesap planında](crm.md#hesap) yalnızca erişim izni olan talepleri görür. Ortak hattan teklif gönderme izni destek görüşmelerini açmaz.
 
-Bayi “Tek koli geldi” diye yazdığında, yetkiniz kapsamında [Rebirth Lojistik’ten](lojistik.md) her kolinin içeriğini, son taşıyıcı bildirimini ve güncelleme saatini talebin içinde görürsünüz.
+Bayi “Tek palet geldi” diye yazdığında, yetkiniz kapsamında [Rebirth Lojistik’ten](lojistik.md) her paletin içeriğini, son taşıyıcı bildirimini ve güncelleme saatini talebin içinde görürsünüz.
 
 ### Yanıt tedarikçiye bağlıysa
 

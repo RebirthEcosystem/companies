@@ -69,7 +69,7 @@ Her ürün için ürünü en iyi anlatan anı seç. Aşağıdakiler katalogdan �
 | [Orbit](../urunler/orbit.md) | Yayın Matrisi |
 | [E-Ticaret](../urunler/e-ticaret.md) | Müşteri kartını doğruladı ama banka yanıt vermedi |
 | [B2B](../urunler/b2b.md) | Ekin Bayi'nin 100 sandalyesi: 80'i hazır, 20'si beklemede |
-| [Lojistik](../urunler/lojistik.md) | "Tek koli geldi. Diğeri nerede?" |
+| [Lojistik](../urunler/lojistik.md) | "Tek palet geldi. Diğeri nerede?" |
 | [Pazarlama ve Sadakat](../urunler/pazarlama-sadakat.md) | "Mesajı göndermeseydik kaç sandalye satardık?" |
 | [Destek Masası](../urunler/destek-masasi.md) | #2184: konuşma ve ticari kayıtlar aynı ekranda |
 | [Servis Yönetimi](../urunler/servis-yonetimi.md) | SE-36: teknisyenin telefonu ve müşterinin imzası |
