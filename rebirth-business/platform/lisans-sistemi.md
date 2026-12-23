@@ -39,7 +39,7 @@ Mobilya A.Ş. önce müşterilerinden gelen talepleri yönetmek istiyor. Destek 
 
 **Tritium’daki iş uygulamaları:** Destek Masası, CMS, Servis Yönetimi, C2C Pazaryeri, Orbit, B2B, E-Ticaret, POS, CRM, MRP, Lojistik, Pazarlama ve Sadakat, WORK, HR, LMS, Meridian ve Rebirth Otomasyon. Uygulamanın pakete dahil olması sınırsız kullanım anlamına gelmez; her birinin kapasitesi vardır. AI Mail, AI Contacts ve AI Identity’nin kurumsal kullanımı da Tritium’a dahildir; öteki paketlerde [ayrıca edinilir](#edinim).
 
-**Tritium’la gelen uygulamaların kapasitesi:** 60 kasa, 50 satış ve yayın noktası, 1.000 bayi portalı hesabı, 40 teknisyen, 500 aktif istihdam, 500 çalışan öğrenen, 500 dış öğrenen, 500 aktif satıcı ve 25 hizmet kimliği.
+**Tritium’la gelen uygulamaların kapasitesi:** 60 kasa, 50 satış ve yayın noktası, 1.000 bayi portalı hesabı, 300 kurumsal posta hesabı, 40 teknisyen, 500 aktif istihdam, 500 çalışan öğrenen, 500 dış öğrenen, 500 aktif satıcı ve 25 hizmet kimliği.
 
 Sayılar paketin bugünkü sürümüne aittir. Paket sonradan değişirse mevcut sözleşmenizdeki haklar kendiliğinden küçülmez.
 
