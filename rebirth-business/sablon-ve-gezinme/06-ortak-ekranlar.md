@@ -102,8 +102,8 @@ Oturum açılınca sırayla bakılır; ilk uyan geçerlidir.
 |---|---|---|
 | 1 | Doğrudan bir hedefe geldim (kayıt bağlantısı, bildirim, uygulama adresi) ve yetkim var | O hedef (K `login.md`) |
 | 2 | Açılış tercihim var **ve hâlâ erişebiliyorum** | Tercihim (Hesap › Tercihler). Erişim kalkmışsa alttaki sıraya geçilir |
-| 3 | Bana atanmış **iki ya da daha çok** uygulama var | Home |
-| 4 | Bana atanmış **bir** uygulama var | O uygulamanın başlangıcı |
+| 3 | Kullanmaya yetkili olduğum **iki ya da daha çok** uygulama var | Home |
+| 4 | Kullanmaya yetkili olduğum **bir** uygulama var | O uygulamanın başlangıcı |
 | 5 | Uygulamam yok, yönetim yetkim var (ör. BT yöneticisi) | Yönetim Merkezi |
 | 6 | Uygulamam ve yönetim yetkim yok, satın alma yetkim var | Store |
 | 7 | Hiçbiri yok | Bekleyen davetim varsa o; yoksa Home (AI Calendar ve AI Files orada) ve "Erişim iste" |

@@ -297,7 +297,7 @@ Hiçbir liste kalmazsa grup çizilmez. Ürün belgelerindeki "Ortak kayıtlar" t
 
 **P5 · Ürün başlangıcı.** Her ürünün bir başlangıç ekranı vardır ve ürün kimliği oraya götürür. Günlük ritmi olan ürünlerde bu bir **ürün günü ekranıdır** (CRM Bugün; bölüm İ). Home ayrıdır: ekosistemin kişisel başlangıcı, Hub'ın ilk satırı.
 
-**P5a · Açılış ekranı (1.1; Mustafa onayladı, 21 Aralık).** Sıra: doğrudan hedef → kişinin hâlâ erişebildiği tercihi → iki ya da daha çok uygulama: Home → bir uygulama: onun başlangıcı → uygulama yok, yönetim yetkisi var: Yönetim Merkezi → satın alma yetkisi var: Store → hiçbiri: davet ya da erişim isteği. Sayım kişiye atanmış uygulamalardır; her hesapla gelen AI Calendar, AI Files ve Raporlar ve Analiz sayılmaz. Yeni uygulama açılış ekranını kendiliğinden değiştirmez. Ayrıntı 06 §2.1.
+**P5a · Açılış ekranı (1.1; Mustafa onayladı, 21 Aralık).** Sıra: doğrudan hedef → kişinin hâlâ erişebildiği tercihi → iki ya da daha çok uygulama: Home → bir uygulama: onun başlangıcı → uygulama yok, yönetim yetkisi var: Yönetim Merkezi → satın alma yetkisi var: Store → hiçbiri: bekleyen daveti varsa o, yoksa Home; erişim oradan istenir. Sayım kişinin kullanmaya yetkili olduğu uygulamalardır: kurumun atadıkları ve bireysel olarak edindikleri. AI Calendar, AI Files ve Raporlar ve Analiz sayılmaz. Yeni uygulama açılış ekranını kendiliğinden değiştirmez. Ayrıntı 06 §2.1.
 
 **P3 · Ürün menüsünün sonu sabittir.** Son iki öğe: **Ayarlar** (A2) ve, varsa, **Yardım ve kısayollar** hesap menüsüne bağlantı. (Ö)
 

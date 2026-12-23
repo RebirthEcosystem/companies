@@ -25,10 +25,10 @@ Bütün kataloğu baştan sona okuman gerekmez. **Görünüm Ekosistem'den, ür�
 - **Renk paleti, yazı ailesi, logo ve durum renklerinin anlamı.** Paket simgeleri bunun tek istisnasıdır (§4).
 - **Ürün, menü ve kayıt adları**, [örnek veri](../ornek-veri.md) ve [sözlük](../sozluk.md). Gerçek müşteri, kişi ya da e-posta kullanılmaz. Kartta olmayan kayıt gerekirse uydur ve teslimde yaz.
 - **Ürün davranışı.** Katalogda olmayan özellik eklenmez. Eksik ya da çelişki görürsen soru olarak yaz, öteki ekranlara devam et.
-- **Onaylanan ortak parçalar:** üst çubuk, Hub, hesap menüsü, karar kartı, pencere başlığı, durum işaretleri ve ortak yeteneklerin ekranları Ekosistem'deki hâliyle kullanılır. Yaratıcılık ürünün kendi alanındadır.
+- **Onaylanan ortak parçalar** (istisnaları 06 §1 ve 13 §5'te): üst çubuk, Hub, hesap menüsü, karar kartı, pencere başlığı, durum işaretleri ve ortak yeteneklerin ekranları Ekosistem'deki hâliyle kullanılır. Yaratıcılık ürünün kendi alanındadır.
 - **Hangi şirket?** Açık kaydın şirketi çalışma şirketinden farklıysa şirketin adı kayıtta açıkça yazar; yalnız renge ya da koda bırakılmaz.
 - **Ekranların günü 23 Aralık 2026 Çarşamba'dır.** AI Calendar 24 Aralık Perşembe'yi gösterir.
-- **Rakamlar tutar.** Toplamlar doğrudur; aynı kayıt her ekranda aynı durumda ve tutardadır.
+- **Rakamlar tutar.** Toplamlar doğrudur; aynı kaydın aynı aşaması her ekranda aynı tutardadır. Onay öncesi ve sonrası ayrı aşamalardır; **istenen** ile **uygulanmış** işlem ayırt edilir.
 - **Onayı insan verir.** Yapay zekâ önerisi, dayanağı ve onaylayan kişi ayırt edilir.
 - Ekranlar **düzenlenebilir tasarımdır**; yapay zekâyla üretilmiş resim değildir. Metinler Türkçedir ve okunur.
 - **Asıllara dokunulmaz.** Her güncelleme kopyada yapılır; adı "Rebirth 2.0 · …" ile başlar. Hiçbir depoya yazılmaz, hiçbir şey herkese açılmaz.
@@ -49,8 +49,8 @@ Biçim, malzeme, ışık, renk ve hareket sana kalmış. İki pratik sınır var
 |---|---|---|
 | 1 | **Rebirth 2.0 · Ekosistem**: tasarım dilini güncelle, altı paket simgesini ekle. Yalnız görünümü anlatır; ürün bilgisi için kataloğa gönderir | Dur, göster |
 | 2 | **Rebirth 2.0 · Tezgâh** | Devam et |
-| 3 | **Rebirth 2.0 · AI Mail**: şablon değişmez, yalnız [11 §2 ve §3](11-ai-uygulamalari.md)'teki eklemeler işlenir | Dur, göster |
-| 4 | **Üç deneme ekranı:** ERP, POS, AI Calendar | Dur, göster. Mustafa onaylamadan 5'e geçme |
+| 3 | **Rebirth 2.0 · AI Mail**: şablon değişmez, yalnız [11 §2 ve §3](11-ai-uygulamalari.md)'teki eklemeler işlenir | Devam et |
+| 4 | **Üç deneme ekranı:** ERP, POS, AI Calendar | Dur, 3 ile 4'ü birlikte göster. Mustafa onaylamadan 5'e geçme |
 | 5 | Kalan ürünler, ürün başına bir ya da iki ekran | Aile aile göster |
 
 AI Contacts ve AI Identity'nin kendi tasarımları vardır; ekranları çizilmez.
