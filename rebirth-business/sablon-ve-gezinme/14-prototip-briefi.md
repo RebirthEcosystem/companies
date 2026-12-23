@@ -207,7 +207,8 @@ Hepsi "evet" olmalıdır:
 5. R1'in dört kullanıcısı o aşamanın bir işini ekranda bitirebiliyor.
 6. Kritik durumlar (§7) görünüyor.
 7. Menü adları belgeyle **harfi harfine** aynı; fark varsa teslim notunda nedeni var.
-8. Ortak yetenekler (17) her üründe aynı ekranı ve aynı kaydı açıyor; ikinci bir form, ödeme ya da varlık ekranı yok.
+8. Paket simgesi yalnız şirket içinde (şirket adının yanı, hesap menüsü, Lisanslar ve Abonelikler) görünüyor; durum rengiyle karışmıyor.
+9. Ortak yetenekler (17) her üründe aynı ekranı ve aynı kaydı açıyor; ikinci bir form, ödeme ya da varlık ekranı yok.
 
 **Her aşamayla iki şey verilir.**
 

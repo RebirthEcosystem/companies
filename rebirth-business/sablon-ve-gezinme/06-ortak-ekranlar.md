@@ -6,7 +6,7 @@ Taslak 2.1: Tur 8 çapraz denetimi (Hub'da üç merkez, tek yüzeyde yarım iş,
 
 Taslak 2: ChatGPT'nin 21 Aralık değerlendirmesi işlendi (bölüm 15). Claude ve ChatGPT mutabık; **S2** (açılış ekranı) Mustafa tarafından onaylandı.
 
-21 Aralık 2026 · Tur 1. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. Ortak gezinme kuralları Sürüm 1.7'ye (`01-ortak-gezinme-kurallari.md`) dayanır; kural kodları (T0, G1, İ2, P5…) oradandır.
+23 Aralık 2026 · Tur 1. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. Ortak gezinme kuralları Sürüm 1.7'ye (`01-ortak-gezinme-kurallari.md`) dayanır; kural kodları (T0, G1, İ2, P5…) oradandır.
 
 **Kapsam:** Home · Hub · İşlerim (toplu karar ekranıyla) · Bildirimler · Hesap · AI Asistan · Tezgâh (çalışma ortamı). Turların hiçbirinde yeri olmayan iki ortak erişim de buraya alındı: **Arama ve komut** (erişim 2) ile **Çalışma bağlamı** (erişim 7).
 
@@ -447,7 +447,7 @@ Yalnız kişisel olan burada durur (A1). Sıra her üründe aynıdır.
 
 | Sıra | Satır | İhtiyaç | Diğer yollar | Neden burada |
 |---|---|---|---|---|
-| 1 | Kimlik: ad, adres, hesap türü (kişisel / kurumun yönettiği) | Hangi hesapla girdiğimi bilmek | — | K DS |
+| 1 | Kimlik: ad, adres, hesap türü (kişisel / kurumun yönettiği) · çalışma şirketinin **paket simgesi** (M) | Hangi hesapla girdiğimi bilmek | — | K DS |
 | 2 | **Çalışma şirketini değiştir** | Başka şirkete geçmek | Üst çubuk çipi; `cs` | K. Birden çok şirket varsa |
 | 3 | **Müşteri değiştir** | Öteki kurumsal müşterime geçmek | — | Yalnız iki müşteride üyeyse; Login'e götürür (bölüm 4) |
 | 4 | **Rebirth Hesabı** | Güvenlik, cihaz, izin, üyelik | Komut | K; sayfayı açar |

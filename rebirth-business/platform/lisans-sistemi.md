@@ -8,11 +8,43 @@
 
 Mobilya A.Ş. önce müşterilerinden gelen talepleri yönetmek istiyor. Destek Masası paketini seçiyor. Ekip, talebi açan kişiyi ortak kişi kayıtlarından buluyor. Ticari ilişki başladığında yetkili çalışan aynı kişiyi cari hesaba bağlıyor. Kurum daha sonra satış faturası düzenlemek istediğinde bu yeteneği içeren ERP edisyonunu ediniyor. Ekip aynı kayıtlarla çalışmayı sürdürüyor.
 
-**Standart ERP serisi** Oxygen, Ruthenium, Palladium, Rhodium, Platinum ve Tritium sırasıyla genişler. Üst basamaklarda kapasite artar, önce Destek Masası, ardından CMS de kapsama katılır.
+**Standart ERP serisi** Oxygen, Ruthenium, Palladium, Rhodium, Platinum ve Tritium sırasıyla genişler. Satış, alış, stok, cari, kasa, banka, fatura ve e-belge her pakette vardır. Muhasebe ve Destek Masası Palladium’da, CMS Rhodium’da kapsama katılır. **Tritium’da bütün iş uygulamaları dahildir.**
 
-<img src="gorseller/lisans-seri.svg" width="880" alt="ERP serisi Oxygen’den Tritium’a genişler. Destek Masası, CMS, Servis Yönetimi ve C2C Pazaryeri için tekil paketler de vardır.">
+<img src="gorseller/lisans-seri.svg" width="880" alt="ERP serisi Oxygen’den Tritium’a genişler. Destek Masası, CMS, Servis Yönetimi ve C2C Pazaryeri için tekil paketler de vardır. Muhasebe Palladium’da, CMS Rhodium’da, bütün iş uygulamaları Tritium’da kapsama katılır.">
 
-**Tekil paketler.** Destek Masası, CMS, [Servis Yönetimi](../urunler/servis-yonetimi.md) ve [C2C Pazaryeri](../urunler/c2c.md) ayrı ayrı edinilebilir. Her biri Rebirth ortamında, ihtiyaç duyduğu Ticari Çekirdek yetenekleriyle çalışır. Ayrıca Oxygen almanız gerekmez. Fatura kesen paketler yalnız kendi işinin faturasını keser: Destek Masası hizmet faturasını, Servis Yönetimi servis işinin faturasını, C2C Pazaryeri komisyon faturasını. CMS satış yapmaz, fatura kesmez. Bu ürünlerin kendi fatura modülü yoktur. Fatura ve e-belge ERP’nin faturalama yeteneğiyle düzenlenir; pakette bu yeteneğin yalnız o işe ait bölümü açılır. Genel satış faturası ve muhasebe ERP edisyonundadır.
+<a id="paketler"></a>
+
+### Hangi paket bana uygun?
+
+| Paket | Kullanıcı | Şirket | Şube | Destek temsilcisi | Web sitesi | Yapay zekâ kredisi / ay |
+|---|---|---|---|---|---|---|
+| Oxygen | 3 | 1 | 1 | — | — | 500 |
+| Ruthenium | 5 | 1 | 2 | — | — | 1.000 |
+| Palladium | 10 | 2 | 5 | 3 | — | 2.000 |
+| Rhodium | 25 | 3 | 8 | 8 | 3 | 4.000 |
+| Platinum | 50 | 5 | 15 | 15 | 5 | 7.500 |
+| Tritium | 100 | 10 | 30 | 30 | 10 | 15.000 |
+
+| Kapsam | Oxygen, Ruthenium | Palladium | Rhodium, Platinum | Tritium |
+|---|---|---|---|---|
+| Satış, alış, stok, cari, kasa, banka, fatura, e-belge | Var | Var | Var | Var |
+| Mali müşavire dosyayla aktarım | Var | Var | Var | Var |
+| Muhasebe ve e-Defter | — | Var | Var | Var |
+| Destek Masası | Ayrıca alınır | Var | Var | Var |
+| CMS | Ayrıca alınır | Ayrıca alınır | Var | Var |
+| Diğer iş uygulamaları | Ayrıca alınır | Ayrıca alınır | Ayrıca alınır | Var |
+
+**Bir kullanıcı eksik diye üst pakete geçmeniz gerekmez.** Tablodaki her sayıyı tek tek artırırsınız. Üst pakete muhasebe veya yeni uygulamalar için geçersiniz. Geçişte kayıtlarınız yerinde kalır; muhasebe, seçtiğiniz tarihte açılış fişiyle başlar.
+
+**Tritium’la gelen uygulamaların kapasitesi:** 60 kasa, 50 satış ve yayın noktası, 1.000 bayi portalı hesabı, 40 teknisyen, 500 aktif istihdam, 500 çalışan öğrenen, 500 dış öğrenen, 500 aktif satıcı ve 25 hizmet kimliği.
+
+Sayılar paketin bugünkü sürümüne aittir. Paket sonradan değişirse mevcut sözleşmenizdeki haklar kendiliğinden küçülmez.
+
+<a id="simge"></a>
+
+**Paketinizin simgesi.** Her paketin kendi rengi ve simgesi vardır. Simge kuruma aittir; çalışanlarınız onu şirket adının yanında ve hesap menüsünde görür. Fatura, bayi portalı ve müşteri alanı gibi dışarıya açık yüzlerde görünmez.
+
+**Tekil paketler.** Destek Masası, CMS, [Servis Yönetimi](../urunler/servis-yonetimi.md) ve [C2C Pazaryeri](../urunler/c2c.md) ayrı ayrı edinilebilir. Her biri Rebirth ortamında, ihtiyaç duyduğu Ticari Çekirdek yetenekleriyle çalışır. Ayrıca Oxygen almanız gerekmez. Fatura kesen paketler yalnız kendi işinin faturasını keser: Destek Masası hizmet faturasını, Servis Yönetimi servis işinin faturasını, C2C Pazaryeri komisyon faturasını. CMS satış yapmaz, fatura kesmez. Bu ürünlerin kendi fatura modülü yoktur. Fatura ve e-belge ERP’nin faturalama yeteneğiyle düzenlenir; pakette bu yeteneğin yalnız o işe ait bölümü açılır. Genel satış faturası ERP edisyonundadır; muhasebe Palladium ve üstünde gelir.
 
 **Özel paketler.** KontrolSoft, kurumunuza özel bir bileşim hazırlayabilir ve farklı ürün aileleri için yeni paket serileri tanımlayabilir. Bir edisyon, açtığı yetenekler ve kapasitelerle birlikte sürümlenir. Yeni bir katalog sürümü yayımlanması mevcut sözleşmeden doğan hakları kendiliğinden değiştirmez.
 
@@ -24,8 +56,8 @@ Mobilya A.Ş. önce müşterilerinden gelen talepleri yönetmek istiyor. Destek 
 
 | Uygulama | Nasıl edinilir? | Fatura, muhasebe ve e-belge | Harici ERP ile |
 |---|---|---|---|
-| ERP | Standart seri veya özel paket | ERP edisyonunda | Harici ERP yerine ya da yanında kullanılır |
-| Destek Masası, Servis Yönetimi, C2C Pazaryeri | Tekil paket veya ERP serisinin içinde | Yalnız kendi işinin faturası ve e-belgesi, ERP’nin faturalama yeteneğiyle; muhasebe ERP edisyonunda | Kayıtlar Entegrasyon Merkezi üzerinden ortak modele bağlanır |
+| ERP | Standart seri veya özel paket | Fatura ve e-belge her edisyonda; muhasebe Palladium ve üstünde | Harici ERP yerine ya da yanında kullanılır |
+| Destek Masası, Servis Yönetimi, C2C Pazaryeri | Tekil paket veya ERP serisinin içinde | Yalnız kendi işinin faturası ve e-belgesi, ERP’nin faturalama yeteneğiyle; muhasebe Palladium ve üstünde | Kayıtlar Entegrasyon Merkezi üzerinden ortak modele bağlanır |
 | CMS | Tekil paket veya ERP serisinin içinde | Fatura kesmez; teklif hazırlanabilir | Kayıtlar Entegrasyon Merkezi üzerinden ortak modele bağlanır |
 | Orbit, B2B, E-Ticaret, POS, CRM, MRP, Lojistik, Pazarlama ve Sadakat | Ayrı ürün hakkı; gereken çekirdek yetenekleriyle gelir | Tam ERP değildir: ERP edisyonu ya da harici ERP bağlantısı gerekir | Sipariş, irsaliye ve stok, fatura ve e-belge, tahsilat için entegrasyonda esas alınan kaynak sistem belge türü bazında seçilir |
 | WORK, HR, LMS, Meridian, Rebirth Otomasyon | Ayrı ürün hakkı | Ücretli eğitim ve faturalanabilir efor ERP’ye gider | Gerekirse ortak kayıtları entegrasyonla okur |
@@ -86,7 +118,7 @@ Sözleşmenize ek kapasite aldığınızda hak defterine kaynağı belli bir har
 | Servis Yönetimi | [Teknisyen, dış teknisyen](#teknisyen) |
 | Otomasyon ve yapay zekâ | [Etkin hizmet kimliği](#hizmet-kimligi), yapay zekâ kredisi |
 
-Tabloda sayı yoktur; sınırlar sözleşmede ve paket sürümünde belirlenir.
+ERP serisindeki sayılar [paket tablosundadır](#paketler). Tekil ve özel paketlerin sınırları sözleşmede belirlenir.
 
 **Depolama kapasitesi** yalnız Rebirth’ün barındırdığı kurulumda sınırlanır ve artırılabilir. Kendi sunucunuzu kullanıyorsanız alanı donanımınız belirler. AI Files’taki kişisel alanın kotası Rebirth Hesabı’na bağlıdır, şirket kapasitesinden düşmez.
 

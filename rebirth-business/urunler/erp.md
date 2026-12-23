@@ -138,7 +138,7 @@ Kasımda 12 adet M2’yi birim başına 8.000 TL’den sattınız. Net satış 9
 
 Fişten K-14’e geçip 15 Kasım’dan beri aynı kuralla işlenen kayıtları inceleyin. Kuralı düzeltin, geçmiş fişler için düzeltme etkisini ayrı ayrı önizleyin. Yetkili onayından sonra dönem kurallarına uygun düzeltme kayıtları oluşur. **Satış belgesi değişmez.** Ticari işlemin kendisi hatalıysa düzeltmeyi kaynağında yaparsınız.
 
-Defterinizi Rebirth’te tutabilir veya kayıtları mali müşavirinize aktarabilirsiniz.
+Defterinizi Rebirth’te tutabilir veya kayıtları mali müşavirinize aktarabilirsiniz. Muhasebe ve e-Defter [Palladium ve üstü paketlerde](../platform/lisans-sistemi.md#paketler) bulunur; dosyayla aktarım her pakette vardır.
 
 ### Bilgisayar kimde, kira hangi bölümün gideri?
 

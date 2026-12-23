@@ -35,7 +35,7 @@
 | Satır | Profil | Koşul |
 |---|---|---|
 | `DP` Stok ve Depo | Sade | Stoklu ürün ya da stok takibi açık |
-| `MH` Muhasebe | Standart | Muhasebe yeteneği; sadede kullanınca |
+| `MH` Muhasebe | Standart | Muhasebe yeteneği (Palladium ve üstü); sadede kullanınca. Yoksa çizilmez |
 | `ED` e-Dönüşüm | Standart | Ülke paketi gerektiriyor |
 | Satış › Vadesi geçen tahsilatlar | Standart | Sadede yalnız Cari'ye giremeyen kişide |
 | Dönem faturası gelenler | Standart | Satış sözleşmesi var |
