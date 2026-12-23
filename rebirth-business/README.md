@@ -206,7 +206,7 @@ Müşterinin [Sistem Yönetim Paneli (Node Admin)](platform/node-admin.md) kendi
 | **[Rebirth AI Mail](urunler/ai-mail.md)** | Kişisel ve kurumsal kutulardan bekleyen yanıtları, taahhütleri ve yenilemeleri çıkarır. Güvenilirliğini sınadığınız ajanlara hesap bazında rutin işleri devredersiniz. Yazışma arşivlense de takip açık kalır. [Gelen e-postadan](urunler/ai-mail.md#gelen-e-postadan-iş-kaydına) sipariş, fırsat veya destek talebi taslağı hazırlayabilirsiniz. |
 | **[Rebirth AI Contacts](urunler/ai-contacts.md)** | Adını unuttuğunuz kişiyi birlikte yaptığınız işten bulursunuz. Aynı kartta arkadaşlık, müşteri ve tedarikçi geçmişini ayrı izinlerle görürsünüz. Rehber Kâhyası ile kayıtları düzenler, izin verdiğiniz iletişim işlerini asistana devredersiniz. |
 | **[Rebirth AI Files](urunler/ai-files.md)** | Ayrıca satılmaz, ekosistemle birlikte gelir. Dosyanın nerede ve hangi sürümüyle kullanıldığını görün. Dosya Kâhyası ile içeriğinden arayın, [Dosya Soy Ağacı](urunler/ai-files.md#dosya-soy-ağacı) ile ondan üretilenleri izleyin. [Dosya Talep Odası](urunler/ai-files.md#dosya-talep-odası) eksik belgeleri toplar. Bulut, hibrit, yerel ve harici bulut depolama seçeneklerinde yönetim Rebirth’te kalır. |
-| **[Rebirth AI Calendar](urunler/ai-calendar.md)** | Ayrıca satılmaz, ekosistemle birlikte gelir. Kişisel ve kurumsal zamanınızı tek takvimde görür, kimin müsait olduğunu nedenini öğrenmeden bulursunuz. Kişisel etkinlikleriniz şirkette yalnız “Meşgul” görünür. |
+| **[Rebirth AI Calendar](urunler/ai-calendar.md)** | Ayrıca satılmaz, ekosistemle birlikte gelir. Kişisel ve kurumsal zamanınızı tek takvimde görür, kimin müsait olduğunu nedenini öğrenmeden bulursunuz. İzin verdiğinizde kişisel etkinlikleriniz şirkette yalnız “Meşgul” görünür. |
 
 </details>
 

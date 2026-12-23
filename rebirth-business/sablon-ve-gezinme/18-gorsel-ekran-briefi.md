@@ -1,6 +1,6 @@
 # Görsel ekran brief'i · Claude Fable
 
-23 Aralık 2026 · Mustafa "başla" dediğinde uygulanır. Okunacak commit'i ve tasarım bağlantılarını başlangıç mesajı verir; iş boyunca `main` değil o commit okunur.
+23 Aralık 2026 · Mustafa'nın onayıyla başladı. Okunacak commit'i ve tasarım bağlantılarını başlangıç mesajı verir; iş boyunca `main` değil o commit okunur.
 
 ## 1. Senden istenen
 
@@ -15,7 +15,8 @@ Bu iş görseldir. Çalışan gezinme prototipi istenmiyor; [14](14-prototip-bri
 1. [Kısa tanıtım](../kisa-tanitim.md): Rebirth'in tamamı.
 2. [Örnek veri kartı](../ornek-veri.md): bütün ekranlardaki şirket, kişi, ürün, numara ve tutarlar.
 3. Tasarım dili: başlangıç mesajındaki Rebirth Ekosistem.
-4. Çizeceğin ürünün katalog sayfası, sırası gelince. Menüde ne olduğu gerekirse bu klasördeki belgesi.
+4. **Ortak parçaların kuralları:** [06](06-ortak-ekranlar.md) (üst çubuk, Hub, hesap menüsü, karar kartı, Tezgâh). Gerektikçe [01](01-ortak-gezinme-kurallari.md), [16](16-gorunme-kosullari.md) ve [17](17-ortak-yetenekler.md).
+5. Çizeceğin ürünün katalog sayfası, sırası gelince. Menüde ne olduğu gerekirse bu klasördeki belgesi.
 
 Bütün kataloğu baştan sona okuman gerekmez. **Görünüm Ekosistem'den, ürün bilgisi katalogdan gelir.** Eski tasarımdaki bir ad ya da özellik katalogla çelişirse katalog geçerlidir. Bilinen farklar [14 §2.1 ve §2.2](14-prototip-briefi.md)'dedir.
 
@@ -24,6 +25,9 @@ Bütün kataloğu baştan sona okuman gerekmez. **Görünüm Ekosistem'den, ür�
 - **Renk paleti, yazı ailesi, logo ve durum renklerinin anlamı.** Paket simgeleri bunun tek istisnasıdır (§4).
 - **Ürün, menü ve kayıt adları**, [örnek veri](../ornek-veri.md) ve [sözlük](../sozluk.md). Gerçek müşteri, kişi ya da e-posta kullanılmaz. Kartta olmayan kayıt gerekirse uydur ve teslimde yaz.
 - **Ürün davranışı.** Katalogda olmayan özellik eklenmez. Eksik ya da çelişki görürsen soru olarak yaz, öteki ekranlara devam et.
+- **Onaylanan ortak parçalar:** üst çubuk, Hub, hesap menüsü, karar kartı, pencere başlığı, durum işaretleri ve ortak yeteneklerin ekranları Ekosistem'deki hâliyle kullanılır. Yaratıcılık ürünün kendi alanındadır.
+- **Hangi şirket?** Açık kaydın şirketi çalışma şirketinden farklıysa şirketin adı kayıtta açıkça yazar; yalnız renge ya da koda bırakılmaz.
+- **Rakamlar tutar.** Toplamlar doğrudur; aynı kayıt her ekranda aynı durumda ve tutardadır.
 - **Onayı insan verir.** Yapay zekâ önerisi, dayanağı ve onaylayan kişi ayırt edilir.
 - Ekranlar **düzenlenebilir tasarımdır**; yapay zekâyla üretilmiş resim değildir. Metinler Türkçedir ve okunur.
 - **Asıllara dokunulmaz.** Her güncelleme kopyada yapılır; adı "Rebirth 2.0 · …" ile başlar. Hiçbir depoya yazılmaz, hiçbir şey herkese açılmaz.
@@ -83,6 +87,8 @@ Her ürün için ürünü en iyi anlatan anı seç. Aşağıdakiler katalogdan �
 | [Çıktı Merkezi](../urunler/cikti.md) | Bir belgenin tasarımı ve kâğıttaki hâli |
 
 Entegrasyon Merkezi, Veri Entegrasyon Stüdyosu, Bağlantılarım, İletişim Merkezi, Bildirim Merkezi ve Hesap en sona kalır; birer ekran yeter.
+
+**Bu çalışmada çizilmeyenler:** Login, Lisans Merkezi, Satış ve Yayın Noktaları, Sistem Yönetim Paneli (Node Admin), Merkez Paneli, Sistem Sağlığı ve Rebirth Status.
 
 ## 7. Teslim
 

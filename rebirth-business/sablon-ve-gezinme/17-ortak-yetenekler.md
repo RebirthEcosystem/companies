@@ -11,7 +11,7 @@
 | <a id="y3"></a>3 | Araç ve ekipman | **Ortak kayıtlar › Varlıklar** | HR zimmet, Lojistik sefer, Servis araç deposu, takvimde kaynak ayırma, ERP demirbaş | Müşterideki cihaz "kurulu cihaz"dır. Makine kapasitesi MRP'de |
 | <a id="y4"></a>4 | Adres ve harita | Kişi ve Kuruluş kartı › Adresler | Sipariş, sevkiyat, servis randevusu, CRM ziyareti | Durak sırasına ürün karar verir. Sürekli konum izleme yok |
 | <a id="y5"></a>5 | Müşteri alanı | Satış ve Yayın Noktaları › Müşteri alanı | E-Ticaret, Destek Masası, Servis, LMS; bayide B2B portalının içinde | Yalnız Bağlı profil. C2C üyeliği ayrı. Tek şirketin müşterisi |
-| <a id="y6"></a>6 | Yorumlar | — | Yorum taşıyan her kayıt; **İç not** varsayılan, **Yanıtla** ayrı düğme | İç not müşteriye çevrilemez. Bahsetme yetki vermez. Sohbet değildir |
+| <a id="y6"></a>6 | Yorumlar | — | Yorum taşıyan her kayıt. Müşteriye açık yüzü olan kayıtta **İç not** varsayılan, **Yanıtla** ayrı düğme; ötekilerde bu ayrım çizilmez | Yorum, kaydı görebilenlere açıktır. İç not müşteriye çevrilemez. Bahsetme yetki vermez. Sohbet değildir |
 | <a id="y7"></a>7 | Ek alan ve etiket | Yapılandırma › Ek alanlar · Etiketler | Kayıt formu, liste süzgeci, arama, içe aktarma, rapor, çıktı | Hesap, stok, vergi ve muhasebeyi etkilemez |
 
 ## Ekranlar

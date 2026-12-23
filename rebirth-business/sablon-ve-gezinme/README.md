@@ -23,7 +23,7 @@ Ekranı olan her Rebirth ürününün gezinmesini yazılı hâle getiriyoruz: ü
 | 7 | [12 · Platform ekranları](12-platform-ekranlari.md): Otomasyon · Entegrasyon Merkezi · Veri Entegrasyon Stüdyosu · Çıktı Merkezi · İletişim Merkezi · Satış ve Yayın Noktaları · Sistem Sağlığı · Node Admin · Merkez Paneli · Login · Rebirth Status | Taslak 3 |
 | 8 | [13 · Çapraz denetim](13-capraz-denetim.md) · [14 · Claude Fable prototip brief'i](14-prototip-briefi.md) | Taslak 3. **Fable'ın başlaması Mustafa'nın onayını bekliyor** |
 | 9 | [15 · Ortak takvim, raporlar, kişi listesi ve telefon](15-ortak-takvim-rapor-telefon.md) · [16 · Görünme koşulları](16-gorunme-kosullari.md) · [17 · Ortak yetenekler](17-ortak-yetenekler.md) | Taslak 1; kararlar onaylı, metin değerlendirilmedi |
-| 10 | [18 · Görsel ekran brief'i](18-gorsel-ekran-briefi.md) | Hazır. **Mustafa'nın "başla" demesini bekliyor** |
+| 10 | [18 · Görsel ekran brief'i](18-gorsel-ekran-briefi.md) | Uygulanıyor |
 
 Sıra Mustafa tarafından onaylandı (21 Aralık).
 
