@@ -2,6 +2,8 @@
 
 23 Aralık 2026 · Tur 8. **Yapacak olan: Claude Fable.** ChatGPT değerlendirmesi işlendi; Taslak 3 (23 Aralık) yeni ortak ekranları, görünme koşullarını ve dört yolu ekler. İş, Mustafa'nın "başla" demesiyle başlar.
 
+> **Önce görsel ekranlar çizilir:** [18 · Görsel ekran brief'i](18-gorsel-ekran-briefi.md). Bu belge çalışan gezinme prototipi içindir ve ancak Mustafa ayrıca isterse uygulanır.
+
 ## 1. Görev
 
 Rebirth'in bütün ürünlerinin gezinmesini tek bir çalışan prototipte görünür kıl. Bu yeni bir tasarım turu değildir: var olan tasarım yeni gezinme mimarisine bağlanır. Kullanıcı bir üründen ötekine geçebilmeli, menüleri açabilmeli ve §6'daki yolları baştan sona yürüyebilmelidir.

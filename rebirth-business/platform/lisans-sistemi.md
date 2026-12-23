@@ -42,7 +42,7 @@ Sayılar paketin bugünkü sürümüne aittir. Paket sonradan değişirse mevcut
 
 <a id="simge"></a>
 
-**Paketinizin simgesi.** Her paketin kendi rengi ve simgesi vardır. Simge kuruma aittir; çalışanlarınız onu şirket adının yanında ve hesap menüsünde görür. Fatura, bayi portalı ve müşteri alanı gibi dışarıya açık yüzlerde görünmez.
+**Paketinizin simgesi.** Her paketin kendi simgesi vardır. Oxygen’in simgesi sade ve zariftir; paketler büyüdükçe simge zenginleşir, en görkemlisi Tritium’undur. Simge kuruma aittir; çalışanlarınız onu şirket adının yanında ve hesap menüsünde görür. Fatura, bayi portalı ve müşteri alanı gibi dışarıya açık yüzlerde görünmez.
 
 **Tekil paketler.** Destek Masası, CMS, [Servis Yönetimi](../urunler/servis-yonetimi.md) ve [C2C Pazaryeri](../urunler/c2c.md) ayrı ayrı edinilebilir. Her biri Rebirth ortamında, ihtiyaç duyduğu Ticari Çekirdek yetenekleriyle çalışır. Ayrıca Oxygen almanız gerekmez. Fatura kesen paketler yalnız kendi işinin faturasını keser: Destek Masası hizmet faturasını, Servis Yönetimi servis işinin faturasını, C2C Pazaryeri komisyon faturasını. CMS satış yapmaz, fatura kesmez. Bu ürünlerin kendi fatura modülü yoktur. Fatura ve e-belge ERP’nin faturalama yeteneğiyle düzenlenir; pakette bu yeteneğin yalnız o işe ait bölümü açılır. Genel satış faturası ERP edisyonundadır; muhasebe Palladium ve üstünde gelir.
 

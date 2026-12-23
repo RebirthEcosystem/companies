@@ -23,6 +23,7 @@ Ekranı olan her Rebirth ürününün gezinmesini yazılı hâle getiriyoruz: ü
 | 7 | [12 · Platform ekranları](12-platform-ekranlari.md): Otomasyon · Entegrasyon Merkezi · Veri Entegrasyon Stüdyosu · Çıktı Merkezi · İletişim Merkezi · Satış ve Yayın Noktaları · Sistem Sağlığı · Node Admin · Merkez Paneli · Login · Rebirth Status | Taslak 3 |
 | 8 | [13 · Çapraz denetim](13-capraz-denetim.md) · [14 · Claude Fable prototip brief'i](14-prototip-briefi.md) | Taslak 3. **Fable'ın başlaması Mustafa'nın onayını bekliyor** |
 | 9 | [15 · Ortak takvim, raporlar, kişi listesi ve telefon](15-ortak-takvim-rapor-telefon.md) · [16 · Görünme koşulları](16-gorunme-kosullari.md) · [17 · Ortak yetenekler](17-ortak-yetenekler.md) | Taslak 1; kararlar onaylı, metin değerlendirilmedi |
+| 10 | [18 · Görsel ekran brief'i](18-gorsel-ekran-briefi.md) | Hazır. **Mustafa'nın "başla" demesini bekliyor** |
 
 Sıra Mustafa tarafından onaylandı (21 Aralık).
 
@@ -34,7 +35,7 @@ Sıra Mustafa tarafından onaylandı (21 Aralık).
 
 Sekiz tur 22 Aralık'ta tamamlandı. 23 Aralık'ta 33 ekranın dış incelemesinden onaylanan kararlar işlendi; yeni davranış **M**, kabul edilen prototipten gelen **PR** ile işaretlidir. Okuma sırası: [01](01-ortak-gezinme-kurallari.md)'de **(1.7)** · [15](15-ortak-takvim-rapor-telefon.md) · [16](16-gorunme-kosullari.md) · [14](14-prototip-briefi.md) Taslak 3 · sonra ürün belgelerinde M ve PR işaretli satırlar.
 
-**Claude Fable:** başlangıç noktan [14](14-prototip-briefi.md)'tür.
+**Claude Fable:** başlangıç noktan [18 · Görsel ekran brief'i](18-gorsel-ekran-briefi.md)'dir. [14](14-prototip-briefi.md) çalışan gezinme prototipi içindir ve ayrıca istenirse uygulanır.
 
 **Gemini (dış göz, ilk okuma)**
 
