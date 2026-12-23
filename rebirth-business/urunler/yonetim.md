@@ -10,7 +10,7 @@ Merkezi doğrudan kendi adresinden veya [Hub](hub.md) üzerinden açabilirsiniz.
 
 <img src="gorseller/yonetim-genel.svg" width="720" alt="Mobilya A.Ş. genel bakışında ERP için boş kullanıcı hakkı var. İki davet, süresi dolacak bir vekâlet ve T-826 için erişim incelemesi görünüyor.">
 
-**Genel bakış** bekleyen davetleri, süresi dolan vekâletleri, boş kullanıcı haklarını ve inceleme gerektiren erişimleri bir araya getirir. Yönetici, uyarıyı açarak doğrudan ilgili kişiye veya kurala ulaşır.
+**Genel bakış** bekleyen davetleri, süresi dolan vekâletleri, boş kullanıcı haklarını ve inceleme gerektiren erişimleri bir araya getirir. Yönetici, uyarıyı açarak doğrudan ilgili kişiye veya kurala ulaşır. **Bağlantı profili özeti** kurulumun profilini ve bu profilde sunulmayan özellikleri tek listede gösterir.
 
 ## Organizasyon
 

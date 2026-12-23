@@ -13,7 +13,7 @@ Rebirth, bireylerin ve işletmelerin dijital yaşamlarını, iletişimlerini ve 
 
 Bir kişi [AI Mail](urunler/ai-mail.md) ve [AI Contacts](urunler/ai-contacts.md) ile başlayabilir. İş kurduğunda web sitesini [Rebirth CMS](urunler/cms.md) ile açar, satışlarını ERP’ye taşır ve bayi ağı büyüdüğünde B2B’yi ekler. Bir işletme doğrudan Destek Masası ile de başlayabilir. KontrolSoft Yazılım A.Ş. bu farklı giriş noktalarını aynı çalışma ortamında buluşturuyor.
 
-**Kişiselden kurumsala.** Şirketini kurduğunda kişi [kurulum adımlarında](platform/sirket-yapisi-ve-calisma-baglami.md#kurulus) hangi kişisel kayıtlarını kuruma taşıyacağını tek tek seçer. AI Contacts’taki kişiler açıkça kopyalanır, AI Files dosyaları sahibinin kararıyla şirkete devredilir, kurumsal kopyası oluşturulur veya yalnız taslakta geçici olarak kullanılır, kişisel posta kutusu ve kişisel takvim devre girmez. Seçilmeyenler kişisel alanda kalır.
+**Kişiselden kurumsala.** Şirketini kurduğunda kişi [kurulum adımlarında](platform/sirket-yapisi-ve-calisma-baglami.md#kurulus) hangi kişisel kayıtlarını kuruma taşıyacağını tek tek seçer. AI Contacts’taki kişiler açıkça kopyalanır, AI Files dosyaları sahibinin kararıyla şirkete devredilir, kurumsal kopyası oluşturulur veya yalnız taslakta geçici olarak kullanılır, kişisel posta kutusu ve kişisel takvim devre girmez. Seçilmeyenler kişisel alanda kalır. Kişisel bir kaydı sonradan kuruma aktarırken de hangi şirkete gideceğini seçer; şirket seçilmeden aktarım yapılmaz.
 
 ## Ürün haritası
 
@@ -73,6 +73,8 @@ Mevcut ERP’nizi kullanmaya devam edebilirsiniz. [Entegrasyon Merkezi](urunler/
 | Bağlı | Yetkili entegrasyonlar ve çevrimiçi hizmetler kullanılabilir. |
 | Kısıtlı | Yalnız dört akış vardır: lisans, güncelleme ve müşterinin ayrıca açtığı iki akış, **herkese açık yayın noktası yayını** ile **e-belge alışverişi**. Gelen başvuru, form, sipariş veya stok çekme, dış ileti, dış yapay zekâ modeli ve uzaktan işletim yoktur. Bu profil kurumun dijital satış yapmadığı durum içindir. |
 | Kapalı ağ | İnternete hiç çıkılmaz. Yerel hesapla çalışılır. Lisans ve güncelleme çevrimdışı taşınır. İşi dış dünyayla olan özellikler (e-belge, dış posta, pazaryeri, kargo ve ödeme bağlantıları) sunulmaz. |
+
+Kurulumunuzda hangi özelliklerin profil nedeniyle kapalı olduğunu yönetici tek listede görür; menülerde tek tek aramaz.
 
 **Kendi sunucunuzda çalışmak kapalı ağ demek değildir.** Verinizi kendi sunucunuzda tutup e-posta, pazaryeri ve e-belge kullanmak istiyorsanız Bağlı profili seçersiniz.
 

@@ -394,7 +394,7 @@ Ayrı adres, ayrı oturum, çok adımlı doğrulama (K). **Ortak üst çubuk, Hu
 | Erişim | **Kurtarma** | Yönetici kilitlendi | Yalnız acil işlemler | K |
 | Kayıt | **Paylaşılan bilgiler** | KontrolSoft'a ne gitti | Son gönderilen özetin **kendisi** açılır | K |
 | Kayıt | **Sistem denetimi** · **Ajan günlüğü** · **Teknik günlükler** (M; kişisel bilgi ve sırlar maskeli) | Kim ne yaptı; düğüm ne uyguladı | İkisi ayrı soruyu yanıtlar | K |
-| — | **Ayarlar** | Bağlantı profili, saat, yedek hedefi, uyarı kanalı, **dış izleme ve sağlık paylaşımı** (K; ikisi ayrıdır, kapalı gelir), **sertifika** (yükle, yenile; "doğrulamadan devam et" yolu yoktur, M), vekil sunucu (M) | A5 | K |
+| — | **Ayarlar** | Bağlantı profili (seçerken kapalı kalacak özellikler listelenir), saat, yedek hedefi, uyarı kanalı, **dış izleme ve sağlık paylaşımı** (K; ikisi ayrıdır, kapalı gelir), **sertifika** (yükle, yenile; "doğrulamadan devam et" yolu yoktur, M), vekil sunucu (M) | A5 | K |
 
 - **Teknik ölçüm görünür, ticari bilgiye dönüşen ayrıntı görünmez:**
 

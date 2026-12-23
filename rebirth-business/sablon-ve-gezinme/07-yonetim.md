@@ -97,7 +97,7 @@ On bölüm üç grupta durur; grup adları tıklanmaz.
 
 | Grup | Öğe | İhtiyaç | Diğer yollar | Neden burada | Kaynak |
 |---|---|---|---|---|---|
-| — | **Genel bakış** | Bugün ilgilenmem gerekenler: davet, biten vekâlet, boş hak, incelenecek erişim, bekleyen erişim istekleri, doğrulaması eksik kişi sayısı | Merkez logosu; İşlerim (bana atanan incelemeler) | Başlangıç (P5) | K |
+| — | **Genel bakış** | Bugün ilgilenmem gerekenler: davet, biten vekâlet, boş hak, incelenecek erişim, bekleyen erişim istekleri, doğrulaması eksik kişi sayısı · **Bağlantı profili özeti** (profil ve bu profilde sunulmayan özellikler; menüde çizilmeyenin tek açıklaması, 01 K8a) | Merkez logosu; İşlerim (bana atanan incelemeler) | Başlangıç (P5) | K |
 | Kişi ve yetki | **Organizasyon** | Şirket, işletme, şube, birim, depo, tesis, mali dönem, **çalışma saatleri ve tatil günleri** (tek kayıt, Ö; ortak takvim ve Destek Masası buradan okur). Görünüm: **Şema** (M) | HR'da nakil; Yapılandırma | Yetkinin kapsamı buradan gelir | K |
 | Kişi ve yetki | **Kullanıcılar ve Yetkiler** | Davet, rol, kapsam, ayrılış | Kişi kartı; uyarıdaki bağlantı; komut | Merkezin asıl işi | K |
 | Kişi ve yetki | **Yapay zekâ ve Ajanlar** | Hangi ajan neyi okur, neyi önerir, nerede durur; hizmet kimlikleri; **Dış istemciler** (K `rebirth-ai.md`): Rebirth'e erişen dış asistan ve uygulamalar, API anahtarları; izin, son erişim, geri al. Varsayılan salt okunurdur. **Modeller ve kullanım**: açık modeller, bütçe, harcanan kredi | AI Asistan'daki "kimin adına" satırı | Ajan da yetkilidir; insanın yanında durur | K |

@@ -84,7 +84,7 @@ Onayladığınız kararı [WORK](work.md) planına aktarın. Plan kararın o gü
 
 <img src="gorseller/meridian-sonuc.svg" width="720" alt="Örnek denemede 50 sandalyeden 44’ü satıldı. İki iadenin hiçbiri menteşe arızasından kaynaklanmadı.">
 
-**90 gün sonra** aynı sayfayı açtığınızda karar günündeki beklentiyi gerçekleşen satış ve iadelerle karşılaştırırsınız. Örnekte 50 sandalyeden 44’ü satıldı. İki müşteri ürünü iade etti. İkisinde de menteşe sorunu görülmedi. Yeni siparişi tartışırken ekip, geçen değerlendirmeyi baştan anlatmadan iki iadenin nedenlerini inceleyerek devam eder.
+**90 gün sonra** aynı sayfada **Sonuç değerlendirmesi** yaparsınız: karar günündeki beklentiyi gerçekleşen satış ve iadelerle karşılaştırırsınız. Örnekte 50 sandalyeden 44’ü satıldı. İki müşteri ürünü iade etti. İkisinde de menteşe sorunu görülmedi. Yeni siparişi tartışırken ekip, geçen değerlendirmeyi baştan anlatmadan iki iadenin nedenlerini inceleyerek devam eder.
 
 ### Bir sonraki sorunuz
 
