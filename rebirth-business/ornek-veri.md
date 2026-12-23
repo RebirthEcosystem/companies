@@ -70,12 +70,36 @@ Varyantlar: ceviz, yeşil, kum.
 | H-20 menteşe seti | 50 USD | İthal ürün; dövizli satış örneği |
 | K-7 döşeme kumaşı | 30 EUR / metre | Dövizli satış örneği |
 
+### M2 stoku
+
+Aynı ekranda iki depo görünüyorsa sayılar bu tablodan gelir.
+
+| Yer | Miktar | Sayfa |
+|---|---|---|
+| Ana depo | Ceviz 18, yeşil 6, kum 11; hepsi kullanılabilir | Tezgâh (T-826) |
+| Antalya mağazası | Ceviz 4 | Tezgâh |
+| Dağıtım merkezi, bütün varyantlar | 120 elde, 35 siparişlere ve 5 transfere ayrılmış, 80 kullanılabilir, 50 bekleniyor | ERP |
+
+[Şirket Yapısı](platform/sirket-yapisi-ve-calisma-baglami.md) ve POS’taki “80 Mobilya A.Ş., 20 Tasarım A.Ş.” örneği stokun hangi şirkete ait olduğunu anlatır; yukarıdaki sayılarla aynı ekranda kullanılmaz.
+
+### Kodlar, paketler ve adresler
+
+| Tür | Değer |
+|---|---|
+| Stok kodu | M2-CV ceviz, M2-YŞ yeşil, M2-KM kum |
+| Cari kodu | Deniz Otelcilik 120.01.0087, Murat İnşaat 120.01.0042 |
+| Şirket kısa kodu | MOB Mobilya, TSR Tasarım, İNŞ İnşaat, YZL Yazılım, KZY Kuzey Yazılım, EKN Ekin Bayi |
+| ERP paketi | Akdeniz Grubu Tritium, Kuzey Yazılım Oxygen |
+| E-posta | Yalnız `.example` uzantılı: `ece.kaya@mobilya.example`, `satis@mobilya.example`, `deniz@kuzeyyazilim.example`, `selin.akin@denizotelcilik.example`, `muhasebe@muratinsaat.example` |
+
 ## Kayıtlar
+
+Ekranların günü 23 Aralık 2026 Çarşamba’dır; 23 Aralık’tan önceki vadeler geçmiş görünür.
 
 | Kayıt | Tanım | Sayfa |
 |---|---|---|
 | T-826 | Deniz Otelcilik için 10 adet M2, liste 100.000 TL. Deniz %8 iskonto talep eder, Ece Kaya onaylar; teklif 92.000 TL olur. | Karar ve Onay, İşlerim, Deneyim, Home, Tezgâh, Login, Yönetim, Hub, AI Files |
-| T-880 | Deniz Otelcilik restoran projesi. Sürüm 2: 300 adet × 7.500 TL = 2.250.000 TL. Sürüm 3: 320 adet × 7.400 TL = 2.368.000 TL. | CRM, WORK |
+| T-880 | Deniz Otelcilik restoran projesi. Sürüm 2 (8 Aralık): 300 adet × 7.500 TL = 2.250.000 TL. Sürüm 3: 320 adet × 7.400 TL = 2.368.000 TL. | CRM, WORK |
 | FR-204 | T-880'in bağlı olduğu CRM fırsatı. | CRM, AI Mail, Otomasyon, İletişim |
 | S-508 | FR-204 kazanıldığında oluşan satış siparişi. | CRM |
 | S-100 | Ekin Bayi'nin 100 adet M2 siparişi, bayi net 8.000 TL; 80 adet hazır, 20 adet mal kabulüne bağlı. | B2B, Lojistik |
@@ -83,10 +107,13 @@ Varyantlar: ceviz, yeşil, kum.
 | Satış 184 | Kasa 02'de dört M2 ceviz: 40.000 TL, %8 indirimle 36.800 TL. Masa kaporasıyla müşteri bugün 38.800 TL öder. | POS |
 | S-240 | Sitede dört M2 ceviz: 4 × 9.500 = 38.000 TL. | E-Ticaret |
 | S-104 | Mağazada 10.000 TL'lik satış; 100 puan kazandırır. | Pazarlama ve Sadakat |
-| F-201 | Ekin Bayi'nin açık faturası. | B2B, ERP |
+| F-201 | Ekin Bayi'nin vadesi geçmiş açık faturası; 30.000 TL, vadesi 14 Aralık. Bayi aynı tutarda dekont gönderir, banka hareketi doğrulanana kadar açık kalır. | B2B, ERP |
 | F-3050 | Atlas Yapı’ya Türk lirası fatura: 4 M2 (40.000 TL) + 20 H-20 (1.000 USD) + 10 m K-7 (300 EUR); örnek kurlar 40 ve 45; toplam 93.500 TL = 2.337,50 USD. Cari dolar takipli; ödeme kuru 42 → 4.675 TL kur farkı. | ERP |
 | F-1048 | 28 Aralık'ta kesilip 15 Ocak'ta tahsil edilen fatura. | ERP |
-| F-2048 | Murat İnşaat'ın ödeme sözüne bağlı fatura; 125.000 TL, 25.000 TL tahsilattan sonra 100.000 TL açık. | AI Mail, Otomasyon |
+| F-2048 | Murat İnşaat'ın ödeme sözüne bağlı fatura; 125.000 TL, 25.000 TL tahsilattan sonra 100.000 TL açık; vadesi 9 Aralık. | AI Mail, Otomasyon |
+| F-1712 | Deniz Otelcilik'in 14 Ekim 2026 tarihli satış faturası; 6 adet M2 ceviz × 9.200 TL = 55.200 TL. Müşterinin son ödediği birim fiyat. | Tezgâh |
+| F-2049 | Murat İnşaat'ın kısmen tahsil edilen faturası; 21.600 TL açık, vadesi 15 Aralık. | ERP açık kalemler |
+| F-3052 | Atlas Yapı'nın e-Fatura'sı reddedilen faturası; 6.000 TL, vadesi 16 Aralık. | ERP açık kalemler |
 | F-2051 | Onaydan sonra tamamı ödenen, bu yüzden hatırlatması durdurulan fatura. | Otomasyon |
 | TF-1048 | Kuzey Yazılım'ın Deniz Otelcilik'e teslim formu. | Çıktı Merkezi |
 | #2184 | Ekin Bayi'nin menteşe arızası destek talebi. #2185 aynı mesajdaki fatura kopyası isteği. | Destek Masası, Servis |
