@@ -68,7 +68,7 @@ Yalnız kendi sayfasında görünür; ana kadronun rolünü almaz.
 
 ### M2 sandalye
 
-Varyantlar: ceviz, yeşil, kum.
+Varyantlar: ceviz, yeşil, kum. Katlanır sandalyedir: koyu renk iki çapraz kol tek menteşede birleşir, oturak ve arkalık varyantın rengindedir. Bütün görsellerde aynı biçimde çizilir.
 
 | Fiyat türü | Tutar | Nerede |
 |---|---|---|

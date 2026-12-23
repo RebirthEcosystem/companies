@@ -12,11 +12,7 @@
 <path d="M654 132V169m-5 -6l5 6 5 -6" fill="none" stroke="#a5caff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="24" y="176" width="712" height="146" rx="10" fill="#242f2e" stroke="#477265"/>
 <rect x="40" y="191" width="125" height="115" rx="10" fill="#bbcfc7" stroke="none"/>
-<g transform="translate(44 192) scale(0.95)">
-<ellipse cx="62" cy="108" rx="54" ry="7" fill="#000" opacity=".18"/>
-<path d="M25 21L32 65L23 102 M88 16L97 56L109 97 M52 76L48 111 M97 68L101 106" fill="none" stroke="#2f3841" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M20 16Q18 7 28 7L82 3Q91 2 93 10L97 34L24 41Z M28 56L84 47L109 60L51 74Z" fill="#549c83" stroke="#384250" stroke-width="2"/><path d="M28 56L51 74L109 60V68L51 82L28 64Z" fill="#384250"/>
-</g>
+<g transform="translate(51.1 204.1) scale(0.1862)" stroke-linecap="round"><line x1="204" y1="432" x2="333" y2="188" stroke="#15181c" stroke-width="14"/><line x1="460" y1="432" x2="224" y2="198" stroke="#15181c" stroke-width="14"/><line x1="110" y1="486" x2="218" y2="406" stroke="#15181c" stroke-width="10"/><line x1="326" y1="486" x2="434" y2="406" stroke="#15181c" stroke-width="10"/><polygon points="108,276 316,262 316,279 108,293" fill="#2d5241"/><polygon points="108,276 316,262 424,182 216,196" fill="#4a7d65"/><line x1="333" y1="188" x2="434" y2="-2" stroke="#15181c" stroke-width="14"/><polygon points="277,170 319,92 427,12 385,90" fill="#4a7d65"/><polygon points="277,170 385,90 385,102 277,182" fill="#2d5241"/><line x1="352" y1="512" x2="116" y2="278" stroke="#262a30" stroke-width="15"/><line x1="96" y1="512" x2="326" y2="78" stroke="#262a30" stroke-width="15"/><circle cx="184.2" cy="345.6" r="12" fill="#15181c"/><circle cx="184.2" cy="345.6" r="7.4" fill="#c9a24b"/><circle cx="116" cy="278" r="8.5" fill="#15181c"/><circle cx="116" cy="278" r="5.3" fill="#c9a24b"/><circle cx="224.2" cy="270" r="8.5" fill="#15181c"/><circle cx="224.2" cy="270" r="5.3" fill="#c9a24b"/></g>
 <text x="184" y="211" font-size="19" font-weight="700" fill="#8be0be" text-anchor="start">Dosya seçin</text>
 <text x="184" y="245" font-size="16" font-weight="400" fill="#bbbdc6" text-anchor="start">Ürünler   /   M2 sandalye</text>
 <text x="184" y="283" font-size="18" font-weight="700" fill="#fafafa" text-anchor="start">M2-yesil.jpg</text>
@@ -33,8 +29,4 @@
 <text x="443" y="421" font-size="14" font-weight="400" fill="#bbbdc6" text-anchor="start">Dosya adı</text>
 <text x="443" y="450" font-size="17" font-weight="700" fill="#fafafa" text-anchor="start">M2-yesil.jpg</text>
 <rect x="331" y="401" width="53" height="54" rx="10" fill="#bbcfc7" stroke="none"/>
-<g transform="translate(334 404) scale(0.41)">
-<ellipse cx="62" cy="108" rx="54" ry="7" fill="#000" opacity=".18"/>
-<path d="M25 21L32 65L23 102 M88 16L97 56L109 97 M52 76L48 111 M97 68L101 106" fill="none" stroke="#2f3841" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M20 16Q18 7 28 7L82 3Q91 2 93 10L97 34L24 41Z M28 56L84 47L109 60L51 74Z" fill="#549c83" stroke="#384250" stroke-width="2"/><path d="M28 56L51 74L109 60V68L51 82L28 64Z" fill="#384250"/>
-</g></svg>
+<g transform="translate(337.1 409.2) scale(0.0804)" stroke-linecap="round"><line x1="204" y1="432" x2="333" y2="188" stroke="#15181c" stroke-width="14"/><line x1="460" y1="432" x2="224" y2="198" stroke="#15181c" stroke-width="14"/><line x1="110" y1="486" x2="218" y2="406" stroke="#15181c" stroke-width="10"/><line x1="326" y1="486" x2="434" y2="406" stroke="#15181c" stroke-width="10"/><polygon points="108,276 316,262 316,279 108,293" fill="#2d5241"/><polygon points="108,276 316,262 424,182 216,196" fill="#4a7d65"/><line x1="333" y1="188" x2="434" y2="-2" stroke="#15181c" stroke-width="14"/><polygon points="277,170 319,92 427,12 385,90" fill="#4a7d65"/><polygon points="277,170 385,90 385,102 277,182" fill="#2d5241"/><line x1="352" y1="512" x2="116" y2="278" stroke="#262a30" stroke-width="15"/><line x1="96" y1="512" x2="326" y2="78" stroke="#262a30" stroke-width="15"/><circle cx="184.2" cy="345.6" r="12" fill="#15181c"/><circle cx="184.2" cy="345.6" r="7.4" fill="#c9a24b"/><circle cx="116" cy="278" r="8.5" fill="#15181c"/><circle cx="116" cy="278" r="5.3" fill="#c9a24b"/><circle cx="224.2" cy="270" r="8.5" fill="#15181c"/><circle cx="224.2" cy="270" r="5.3" fill="#c9a24b"/></g></svg>

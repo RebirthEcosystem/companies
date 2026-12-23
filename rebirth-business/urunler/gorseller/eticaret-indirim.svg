@@ -6,24 +6,7 @@
 <text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Üstü çizilen 9.200 TL nereden geldi?</text>
 <text x="30" y="127" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Site  /  Kuralın kapsadığı dönem</text>
 <rect x="579" y="109" width="275" height="283" fill="#faf6ec" rx="10" stroke="none"/>
-<g transform="translate(598 128) scale(0.6)">
-<ellipse cx="93" cy="186" rx="85" ry="10" fill="#b7a68b" opacity=".4"/>
-<path d="M39 102L33 166" fill="none" stroke="#603521" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<path d="M142 97L149 162" fill="none" stroke="#603521" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<path d="M18 108L9 180" fill="none" stroke="#603521" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<path d="M120 123L127 190" fill="none" stroke="#603521" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<path d="M17 108L23 27M140 97L137 20" fill="none" stroke="#62321b" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<path d="M16 22Q68 -7 138 10Q143 12 141 18L140 52Q86 39 20 65Z" fill="#985634" stroke="#673619" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<path d="M24 29q47 -21 109 -11" fill="none" stroke="#b97950" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<path d="M24 34q47 -21 109 -11" fill="none" stroke="#b97950" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<path d="M24 39q47 -21 109 -11" fill="none" stroke="#b97950" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<path d="M24 47q47 -21 109 -11" fill="none" stroke="#b97950" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<path d="M24 52q47 -21 109 -11" fill="none" stroke="#b97950" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<path d="M24 56q47 -21 109 -11" fill="none" stroke="#b97950" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<path d="M16 99L81 83L153 97L118 131L17 114Z" fill="#774128" stroke="#63351e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<path d="M14 96Q12 92 23 90L81 80L146 89Q164 94 149 104L120 122L19 108Q11 106 14 96" fill="#ad6944" stroke="#5e351e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<path d="M22 94L123 108M33 91L130 104M45 88L145 100" fill="none" stroke="#c08254" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-</g>
+<g transform="translate(597.7 140.3) scale(0.2017)" stroke-linecap="round"><line x1="204" y1="432" x2="333" y2="188" stroke="#15181c" stroke-width="14"/><line x1="460" y1="432" x2="224" y2="198" stroke="#15181c" stroke-width="14"/><line x1="110" y1="486" x2="218" y2="406" stroke="#15181c" stroke-width="10"/><line x1="326" y1="486" x2="434" y2="406" stroke="#15181c" stroke-width="10"/><polygon points="108,276 316,262 316,279 108,293" fill="#5e3719"/><polygon points="108,276 316,262 424,182 216,196" fill="#8a5633"/><line x1="136.8" y1="254.56" x2="344.8" y2="240.56" stroke="#5e3719" stroke-width="1.6" opacity=".45"/><line x1="165.6" y1="233.12" x2="373.6" y2="219.12" stroke="#5e3719" stroke-width="1.6" opacity=".45"/><line x1="194.4" y1="211.68" x2="402.4" y2="197.68" stroke="#5e3719" stroke-width="1.6" opacity=".45"/><line x1="333" y1="188" x2="434" y2="-2" stroke="#15181c" stroke-width="14"/><polygon points="277,170 319,92 427,12 385,90" fill="#8a5633"/><polygon points="277,170 385,90 385,102 277,182" fill="#5e3719"/><line x1="352" y1="512" x2="116" y2="278" stroke="#262a30" stroke-width="15"/><line x1="96" y1="512" x2="326" y2="78" stroke="#262a30" stroke-width="15"/><circle cx="184.2" cy="345.6" r="12" fill="#15181c"/><circle cx="184.2" cy="345.6" r="7.4" fill="#c9a24b"/><circle cx="116" cy="278" r="8.5" fill="#15181c"/><circle cx="116" cy="278" r="5.3" fill="#c9a24b"/><circle cx="224.2" cy="270" r="8.5" fill="#15181c"/><circle cx="224.2" cy="270" r="5.3" fill="#c9a24b"/></g>
 <text x="723" y="168" font-size="25" font-weight="700" fill="#30281e" text-anchor="start">M2</text>
 <text x="723" y="198" font-size="16" font-weight="400" fill="#675f50" text-anchor="start">Ceviz</text>
 <text x="95" y="178" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">10.000</text>

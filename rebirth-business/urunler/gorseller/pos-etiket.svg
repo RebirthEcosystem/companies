@@ -40,15 +40,7 @@
 <rect x="198" y="232" width="2" height="42" fill="#191b21" rx="0" stroke="none"/>
 <rect x="203" y="232" width="3" height="42" fill="#191b21" rx="0" stroke="none"/>
 <rect x="208" y="232" width="1" height="42" fill="#191b21" rx="0" stroke="none"/>
-<g transform="translate(255 154) scale(1.0)">
-<path d="M12 16L18 53L8 90" fill="none" stroke="#283642" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<path d="M67 16L71 55L82 86" fill="none" stroke="#283642" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<path d="M35 67L31 97" fill="none" stroke="#283642" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<path d="M72 55L73 95" fill="none" stroke="#283642" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<path d="M5 4L61 0Q69 0 70 9L73 31L9 36Z" fill="#cca172" stroke="#263744" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<path d="M12 51L60 44L84 55L34 68Z" fill="#cca172" stroke="#283642" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<path d="M35 71L81 59" fill="none" stroke="#283642" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-</g>
+<g transform="translate(252.4 162.5) scale(0.1696)" stroke-linecap="round"><line x1="204" y1="432" x2="333" y2="188" stroke="#15181c" stroke-width="14"/><line x1="460" y1="432" x2="224" y2="198" stroke="#15181c" stroke-width="14"/><line x1="110" y1="486" x2="218" y2="406" stroke="#15181c" stroke-width="10"/><line x1="326" y1="486" x2="434" y2="406" stroke="#15181c" stroke-width="10"/><polygon points="108,276 316,262 316,279 108,293" fill="#bba77f"/><polygon points="108,276 316,262 424,182 216,196" fill="#dccba6"/><line x1="333" y1="188" x2="434" y2="-2" stroke="#15181c" stroke-width="14"/><polygon points="277,170 319,92 427,12 385,90" fill="#dccba6"/><polygon points="277,170 385,90 385,102 277,182" fill="#bba77f"/><line x1="352" y1="512" x2="116" y2="278" stroke="#262a30" stroke-width="15"/><line x1="96" y1="512" x2="326" y2="78" stroke="#262a30" stroke-width="15"/><circle cx="184.2" cy="345.6" r="12" fill="#15181c"/><circle cx="184.2" cy="345.6" r="7.4" fill="#c9a24b"/><circle cx="116" cy="278" r="8.5" fill="#15181c"/><circle cx="116" cy="278" r="5.3" fill="#c9a24b"/><circle cx="224.2" cy="270" r="8.5" fill="#15181c"/><circle cx="224.2" cy="270" r="5.3" fill="#c9a24b"/></g>
 <text x="405" y="214" font-size="34" font-weight="700" fill="#ffd183" text-anchor="middle">≠</text>
 <rect x="439" y="113" width="414" height="192" fill="#252830" rx="10" stroke="none"/>
 <text x="461" y="147" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">Geçerli fiyat    /    Kasa 02</text>

@@ -21,20 +21,12 @@
 <g transform="translate(701 85) scale(0.875)" fill="none" stroke="#bbbdc6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 5h.01"/><path d="M3 12h.01"/><path d="M3 19h.01"/><path d="M8 5h13"/><path d="M8 12h13"/><path d="M8 19h13"/></g>
 <rect x="234" y="133" width="158" height="197" rx="10" fill="#28282d" stroke="#8be0be"/>
 <rect x="242" y="141" width="142" height="119" rx="10" fill="#bbcfc7" stroke="none"/>
-<g transform="translate(255 146) scale(0.94)">
-<ellipse cx="62" cy="108" rx="54" ry="7" fill="#000" opacity=".18"/>
-<path d="M25 21L32 65L23 102 M88 16L97 56L109 97 M52 76L48 111 M97 68L101 106" fill="none" stroke="#2f3841" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M20 16Q18 7 28 7L82 3Q91 2 93 10L97 34L24 41Z M28 56L84 47L109 60L51 74Z" fill="#549c83" stroke="#384250" stroke-width="2"/><path d="M28 56L51 74L109 60V68L51 82L28 64Z" fill="#384250"/>
-</g>
+<g transform="translate(262.1 157.9) scale(0.1842)" stroke-linecap="round"><line x1="204" y1="432" x2="333" y2="188" stroke="#15181c" stroke-width="14"/><line x1="460" y1="432" x2="224" y2="198" stroke="#15181c" stroke-width="14"/><line x1="110" y1="486" x2="218" y2="406" stroke="#15181c" stroke-width="10"/><line x1="326" y1="486" x2="434" y2="406" stroke="#15181c" stroke-width="10"/><polygon points="108,276 316,262 316,279 108,293" fill="#2d5241"/><polygon points="108,276 316,262 424,182 216,196" fill="#4a7d65"/><line x1="333" y1="188" x2="434" y2="-2" stroke="#15181c" stroke-width="14"/><polygon points="277,170 319,92 427,12 385,90" fill="#4a7d65"/><polygon points="277,170 385,90 385,102 277,182" fill="#2d5241"/><line x1="352" y1="512" x2="116" y2="278" stroke="#262a30" stroke-width="15"/><line x1="96" y1="512" x2="326" y2="78" stroke="#262a30" stroke-width="15"/><circle cx="184.2" cy="345.6" r="12" fill="#15181c"/><circle cx="184.2" cy="345.6" r="7.4" fill="#c9a24b"/><circle cx="116" cy="278" r="8.5" fill="#15181c"/><circle cx="116" cy="278" r="5.3" fill="#c9a24b"/><circle cx="224.2" cy="270" r="8.5" fill="#15181c"/><circle cx="224.2" cy="270" r="5.3" fill="#c9a24b"/></g>
 <text x="246" y="288" font-size="15" font-weight="700" fill="#fafafa" text-anchor="start">M2-yesil.jpg</text>
 <text x="246" y="312" font-size="14" font-weight="400" fill="#bbbdc6" text-anchor="start">Sürüm 3</text>
 <rect x="404" y="133" width="158" height="197" rx="10" fill="#28282d" stroke="#404045"/>
 <rect x="412" y="141" width="142" height="119" rx="10" fill="#ded2bc" stroke="none"/>
-<g transform="translate(425 146) scale(0.94)">
-<ellipse cx="62" cy="108" rx="54" ry="7" fill="#000" opacity=".18"/>
-<path d="M25 21L32 65L23 102 M88 16L97 56L109 97 M52 76L48 111 M97 68L101 106" fill="none" stroke="#2f3841" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M20 16Q18 7 28 7L82 3Q91 2 93 10L97 34L24 41Z M28 56L84 47L109 60L51 74Z" fill="#c8955f" stroke="#384250" stroke-width="2"/><path d="M28 56L51 74L109 60V68L51 82L28 64Z" fill="#384250"/>
-</g>
+<g transform="translate(432.1 157.9) scale(0.1842)" stroke-linecap="round"><line x1="204" y1="432" x2="333" y2="188" stroke="#15181c" stroke-width="14"/><line x1="460" y1="432" x2="224" y2="198" stroke="#15181c" stroke-width="14"/><line x1="110" y1="486" x2="218" y2="406" stroke="#15181c" stroke-width="10"/><line x1="326" y1="486" x2="434" y2="406" stroke="#15181c" stroke-width="10"/><polygon points="108,276 316,262 316,279 108,293" fill="#bba77f"/><polygon points="108,276 316,262 424,182 216,196" fill="#dccba6"/><line x1="333" y1="188" x2="434" y2="-2" stroke="#15181c" stroke-width="14"/><polygon points="277,170 319,92 427,12 385,90" fill="#dccba6"/><polygon points="277,170 385,90 385,102 277,182" fill="#bba77f"/><line x1="352" y1="512" x2="116" y2="278" stroke="#262a30" stroke-width="15"/><line x1="96" y1="512" x2="326" y2="78" stroke="#262a30" stroke-width="15"/><circle cx="184.2" cy="345.6" r="12" fill="#15181c"/><circle cx="184.2" cy="345.6" r="7.4" fill="#c9a24b"/><circle cx="116" cy="278" r="8.5" fill="#15181c"/><circle cx="116" cy="278" r="5.3" fill="#c9a24b"/><circle cx="224.2" cy="270" r="8.5" fill="#15181c"/><circle cx="224.2" cy="270" r="5.3" fill="#c9a24b"/></g>
 <text x="416" y="288" font-size="15" font-weight="700" fill="#fafafa" text-anchor="start">M2-kum.jpg</text>
 <text x="416" y="312" font-size="14" font-weight="400" fill="#bbbdc6" text-anchor="start">Sürüm 1</text>
 <rect x="574" y="133" width="158" height="197" rx="10" fill="#28282d" stroke="#404045"/>

@@ -7,15 +7,7 @@
 <rect x="24" y="112" width="389" height="326" fill="#252830" rx="10" stroke="none"/>
 <text x="43" y="146" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="start">Bayi portalı</text>
 <rect x="44" y="174" width="134" height="152" fill="#e4d3bb" rx="10" stroke="none"/>
-<g transform="translate(53 185) scale(1.3)">
-<path d="M12 16L18 53L8 90" fill="none" stroke="#283642" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<path d="M67 16L71 55L82 86" fill="none" stroke="#283642" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<path d="M35 67L31 97" fill="none" stroke="#283642" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<path d="M72 55L73 95" fill="none" stroke="#283642" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<path d="M5 4L61 0Q69 0 70 9L73 31L9 36Z" fill="#a47551" stroke="#263744" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<path d="M12 51L60 44L84 55L34 68Z" fill="#a47551" stroke="#283642" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-<path d="M35 71L81 59" fill="none" stroke="#283642" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
-</g>
+<g transform="translate(49.6 196.0) scale(0.2204)" stroke-linecap="round"><line x1="204" y1="432" x2="333" y2="188" stroke="#15181c" stroke-width="14"/><line x1="460" y1="432" x2="224" y2="198" stroke="#15181c" stroke-width="14"/><line x1="110" y1="486" x2="218" y2="406" stroke="#15181c" stroke-width="10"/><line x1="326" y1="486" x2="434" y2="406" stroke="#15181c" stroke-width="10"/><polygon points="108,276 316,262 316,279 108,293" fill="#5e3719"/><polygon points="108,276 316,262 424,182 216,196" fill="#8a5633"/><line x1="136.8" y1="254.56" x2="344.8" y2="240.56" stroke="#5e3719" stroke-width="1.6" opacity=".45"/><line x1="165.6" y1="233.12" x2="373.6" y2="219.12" stroke="#5e3719" stroke-width="1.6" opacity=".45"/><line x1="194.4" y1="211.68" x2="402.4" y2="197.68" stroke="#5e3719" stroke-width="1.6" opacity=".45"/><line x1="333" y1="188" x2="434" y2="-2" stroke="#15181c" stroke-width="14"/><polygon points="277,170 319,92 427,12 385,90" fill="#8a5633"/><polygon points="277,170 385,90 385,102 277,182" fill="#5e3719"/><line x1="352" y1="512" x2="116" y2="278" stroke="#262a30" stroke-width="15"/><line x1="96" y1="512" x2="326" y2="78" stroke="#262a30" stroke-width="15"/><circle cx="184.2" cy="345.6" r="12" fill="#15181c"/><circle cx="184.2" cy="345.6" r="7.4" fill="#c9a24b"/><circle cx="116" cy="278" r="8.5" fill="#15181c"/><circle cx="116" cy="278" r="5.3" fill="#c9a24b"/><circle cx="224.2" cy="270" r="8.5" fill="#15181c"/><circle cx="224.2" cy="270" r="5.3" fill="#c9a24b"/></g>
 <text x="198" y="202" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="start">M2   /   Ceviz</text>
 <text x="198" y="254" font-size="28" font-weight="700" fill="#fafbfd" text-anchor="start">8.000 TL</text>
 <text x="198" y="281" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Adet fiyatı</text>
