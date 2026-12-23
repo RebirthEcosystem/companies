@@ -45,6 +45,22 @@ Ana kadro bütün sayfalarda aynı rolde kalır. Başka sayfalarda geçen kişil
 | Deniz | Mobilya A.Ş. Antalya satış temsilcisi; teklifleri hazırlar, iskonto talep eder. Hesap ve Login örneklerinde Kuzey Yazılım’a da üyedir; Derya aynı durumdaki ikinci çalışandır. |
 | Selin Akın | Deniz Otelcilik satın alma sorumlusu; görevi 15 Aralık'ta biter, 18 Aralık'ta Atlas Yapı'da başlar |
 
+### Sayfaya özgü kişiler
+
+Yalnız kendi sayfasında görünür; ana kadronun rolünü almaz.
+
+| Kişi | Rol |
+|---|---|
+| İpek | CMS editörü |
+| Aslı | E-Ticaret ve İletişim Merkezi sorumlusu |
+| Serkan | MRP planlamacısı |
+| Tolga | Lojistik sorumlusu |
+| Elif | Destek temsilcisi |
+| Canan | LMS içerik sahibi |
+| Tuna | Meridian örneğindeki şirket sahibi |
+| Baran | Mobilya A.Ş. Yönetim Merkezi yöneticisi |
+| Pınar | Yazılım A.Ş. akış ve bağlantı sorumlusu |
+
 ## Ürünler ve fiyat türleri
 
 ### M2 sandalye
@@ -89,6 +105,8 @@ Aynı ekranda iki depo görünüyorsa sayılar bu tablodan gelir.
 | Stok kodu | M2-CV ceviz, M2-YŞ yeşil, M2-KM kum |
 | Cari kodu | Deniz Otelcilik 120.01.0087, Murat İnşaat 120.01.0042 |
 | Şirket kısa kodu | MOB Mobilya, TSR Tasarım, İNŞ İnşaat, YZL Yazılım, KZY Kuzey Yazılım, EKN Ekin Bayi |
+| Site adresi | Kurumsal site (CMS, fiyatsız) `mobilya.example`; mağaza (E-Ticaret) `magaza.mobilya.example` |
+| Ambalaj | M2 ikişerli kolidedir. Taşıyıcıya paletle verilir: G-204'te K1 paleti 30 adet (15 koli), K2 paleti 20 adet (10 koli) |
 | ERP paketi | Akdeniz Grubu Tritium, Kuzey Yazılım Oxygen |
 | E-posta | Yalnız `.example` uzantılı: `ece.kaya@mobilya.example`, `satis@mobilya.example`, `deniz@kuzeyyazilim.example`, `selin.akin@denizotelcilik.example`, `muhasebe@muratinsaat.example` |
 
@@ -101,8 +119,10 @@ Ekranların günü 23 Aralık 2026 Çarşamba’dır; 23 Aralık’tan önceki v
 | T-826 | Deniz Otelcilik için 10 adet M2, liste 100.000 TL. Deniz %8 iskonto talep eder, Ece Kaya onaylar; teklif 92.000 TL olur. | Karar ve Onay, İşlerim, Deneyim, Home, Tezgâh, Login, Yönetim, Hub, AI Files |
 | T-880 | Deniz Otelcilik restoran projesi. Sürüm 2 (8 Aralık): 300 adet × 7.500 TL = 2.250.000 TL. Sürüm 3: 320 adet × 7.400 TL = 2.368.000 TL. | CRM, WORK |
 | FR-204 | T-880'in bağlı olduğu CRM fırsatı. | CRM, AI Mail, Otomasyon, İletişim |
+| FR-211, FR-218 | Deniz Otelcilik'in öteki iki açık fırsatı: lobi yenileme ve teras masaları. | CRM |
 | S-508 | FR-204 kazanıldığında oluşan satış siparişi. | CRM |
 | S-100 | Ekin Bayi'nin 100 adet M2 siparişi, bayi net 8.000 TL; 80 adet hazır, 20 adet mal kabulüne bağlı. | B2B, Lojistik |
+| G-204 | S-100'ün ilk gönderisi, 50 adet, 23 Aralık. K1 16.15'te Hakan Er'e teslim edildi; K2'nin son okutması 14.40. Sorunun talebi #2186. | Lojistik, Destek Masası |
 | S-091, S-094 | M2'nin dağıtım merkezinde ayrılmış 35 adedi: S-091 Atlas Yapı 20 adet (18 Aralık), S-094 İnşaat A.Ş. 15 adet (21 Aralık). | ERP |
 | SA-2026-00398 | Onaylı satın alma; dağıtım merkezinin beklenen 50 adet M2'si, tahmini mal kabulü 28 Aralık. Onay bekleyen SA-2026-00421 ayrı kayıttır ve beklenen stoka girmez. | ERP |
 | S-184 | Antalya mağazasında satılan T4 masa siparişi, 2.000 TL kaporayla. | POS |

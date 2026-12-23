@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="464" viewBox="0 0 880 464" role="img" font-family="DejaVu Sans, sans-serif"><title>“Tek koli geldi. Diğeri nerede?”</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="464" viewBox="0 0 880 464" role="img" font-family="DejaVu Sans, sans-serif"><title>“Tek palet geldi. Diğeri nerede?”</title>
 <rect x="0" y="0" width="880" height="464" fill="#191b21" rx="19" stroke="none"/>
 <rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
 <text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">DESTEK MASASI    /    #2186</text>
 <text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">Mobilya A.Ş.    /    Gönderi G-204</text>
-<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">“Tek koli geldi. Diğeri nerede?”</text>
+<text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">“Tek palet geldi. Diğeri nerede?”</text>
 <text x="26" y="116" font-size="16" font-weight="400" fill="#b8bfcc" text-anchor="start">M2 sandalye    /    100 adet sipariş    ·    50 adet ilk sevkte    ·    50 adet sevk bekliyor</text>
 <rect x="24" y="140" width="832" height="116" fill="#252830" rx="12" stroke="#3b404b"/>
 <g transform="translate(43 161) scale(0.84)">
@@ -29,7 +29,7 @@
 <text x="532" y="214" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="middle">Aktarma</text>
 <circle cx="738" cy="180" r="7" fill="#7fe3c3" stroke="#7fe3c3" stroke-width="2"/>
 <text x="738" y="214" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="middle">Teslim</text>
-<text x="739" y="237" font-size="14" font-weight="400" fill="#7fe3c3" text-anchor="middle">10.15 · Hakan Er</text>
+<text x="739" y="237" font-size="14" font-weight="400" fill="#7fe3c3" text-anchor="middle">16.15 · Hakan Er</text>
 <rect x="24" y="268" width="832" height="116" fill="#252830" rx="12" stroke="#85643d"/>
 <g transform="translate(43 289) scale(0.84)">
 <path d="M0 19L39 0L80 18L41 38Z" fill="#edc18b" stroke="#f4d3a1" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
@@ -54,7 +54,7 @@
 <text x="532" y="342" font-size="15" font-weight="700" fill="#ffd183" text-anchor="middle">Aktarma</text>
 <circle cx="738" cy="308" r="7" fill="#252830" stroke="#b8bfcc" stroke-width="2"/>
 <text x="738" y="342" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="middle">Teslim</text>
-<text x="532" y="365" font-size="14" font-weight="400" fill="#ffd183" text-anchor="middle">08.40 · Son bildirim</text>
+<text x="532" y="365" font-size="14" font-weight="400" fill="#ffd183" text-anchor="middle">14.40 · Son bildirim</text>
 <text x="26" y="429" font-size="16" font-weight="700" fill="#ffd183" text-anchor="start">23 Aralık    /    K2 için aktarma sonrasında yeni kayıt yok.</text>
 <text x="850" y="429" font-size="16" font-weight="700" fill="#7fe3c3" text-anchor="end">Hareketleri aç  →</text>
 </svg>

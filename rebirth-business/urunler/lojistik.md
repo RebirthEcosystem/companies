@@ -2,11 +2,11 @@
 
 **“Tek koli geldi. Diğeri nerede?”**
 
-Bayi telefonda. Depo 50 sandalye göndermiş, bayi 30 tane saymış. [Destek Masası’ndaki](destek-masasi.md) talebi açtığınızda ilk koliyi Hakan Er’in saat 10.15’te teslim aldığını görürsünüz. Kalan 20 sandalye ikinci kolide. Taşıyıcının son kaydı saat 08.40’ta aktarma merkezinden gelmiş.
+Bayi telefonda. Depo 50 sandalye göndermiş, bayi 30 tane saymış. [Destek Masası’ndaki](destek-masasi.md) talebi açtığınızda ilk paleti Hakan Er’in saat 16.15’te teslim aldığını görürsünüz. Kalan 20 sandalye ikinci palette. Taşıyıcının son kaydı saat 14.40’ta aktarma merkezinden gelmiş.
 
-<img src="gorseller/lojistik-koli.svg" width="800" alt="İlk koliyi Hakan Er teslim aldı. İkinci koliye ait son bildirim aktarma merkezinden. Güncel konumu henüz bilinmiyor.">
+<img src="gorseller/lojistik-koli.svg" width="800" alt="İlk paleti Hakan Er teslim aldı. İkinci palete ait son bildirim aktarma merkezinden. Güncel konumu henüz bilinmiyor.">
 
-Rebirth Lojistik’te sipariş satırından kolinin içine, taşıyıcının son bildiriminden teslim alan kişinin imzasına kadar ilerleyebilirsiniz. Kendi aracınızla çıktığınız seferleri de aynı yerden izler, ay sonunda taşıyıcının faturasını ve size aktardığı tahsilatları gönderi gönderi kontrol edersiniz.
+Rebirth Lojistik’te sipariş satırından palete ve kolinin içine, taşıyıcının son bildiriminden teslim alan kişinin imzasına kadar ilerleyebilirsiniz. Kendi aracınızla çıktığınız seferleri de aynı yerden izler, ay sonunda taşıyıcının faturasını ve size aktardığı tahsilatları gönderi gönderi kontrol edersiniz.
 
 23 Aralık 2026 · [Rebirth Business](../README.md) · [Depo](#depo) · [Teslimat](#teslimat) · [Hesap kontrolü](#hesap) · [Şirket ve bağlantı](#ortam)
 
@@ -22,7 +22,7 @@ Rebirth Lojistik’te sipariş satırından kolinin içine, taşıyıcının son
 
 Sipariş için üretim gerekiyorsa [MRP’deki tarih önerisini](mrp.md#plan) satış ekibi değerlendirir. Lojistik’te sevkiyata bağlı kolileri ve taşıyıcının teslim tahminini izlersiniz.
 
-Depo çalışanı Stok ve Depo ekranında ürünleri toplar, paketlerken K1 ve K2’yi okutur. Lojistik her kolinin içeriğini ilgili sevkiyat satırıyla eşleştirir.
+Depo çalışanı Stok ve Depo ekranında ürünleri toplar, koliledikten sonra K1 ve K2 paletlerini okutur. Lojistik her paletteki kolileri ve içeriğini ilgili sevkiyat satırıyla eşleştirir.
 
 <img src="gorseller/lojistik-sevk.svg" width="800" alt="İlk sevkiyat SV-01 ve irsaliye İR-01 aynı 50 adetle bağlantılı. K1’de 30, K2’de 20 adet var. Stoktan yalnızca 50 adet düşüyor.">
 
@@ -56,15 +56,15 @@ Gün sonunda taşıyıcıya verilecek kolileri listeler, teslim listesini yazdı
 
 ### Son bildirimle şu anki konumu ayırın
 
-Taşıyıcı kolileri teslim aldığında [İletişim Merkezi](iletisim.md) önceden yetkilendirdiğiniz şablonla takip bilgisini bayiye gönderir. K2 için 08.40’tan sonra bildirim gelmediyse temsilci “Hâlâ aktarma merkezinde” demek yerine **“Son okutma 08.40’ta, sonrasını henüz doğrulayamadık”** diyebilir.
+Taşıyıcı paletleri teslim aldığında [İletişim Merkezi](iletisim.md) önceden yetkilendirdiğiniz şablonla takip bilgisini bayiye gönderir. K2 için 14.40’tan sonra bildirim gelmediyse temsilci “Hâlâ aktarma merkezinde” demek yerine **“Son okutma 14.40’ta, sonrasını henüz doğrulayamadık”** diyebilir.
 
 Her olayın kaynağı ve güncelleme zamanı görünür. Yinelenen bildirim yeni hareket oluşturmaz. Gecikmiş bir aktarma kaydı, teslim edilen koliyi yeniden yolda göstermez.
 
 **İstisna masası** hareketsiz, adresi hatalı, hasarlı veya teslim edilemeyen gönderileri sorumlu kişinin [İşlerim](../platform/islerim.md) listesine taşır. [AI Asistan](../platform/ai-asistan.md) “72 saattir hareket görmeyen 12 gönderinin 9’u aynı aktarma merkezinde” dediğinde bu dokuz kaydı açabilirsiniz. Müşteriye gidecek yorum içeren açıklamayı insan onaylar.
 
-### Koli ulaştı, içindeki on sandalye geri döndü
+### Palet ulaştı, içindeki on sandalye geri döndü
 
-Saat 16.25’te bayi K2’yi açıyor. On sandalyeyi kabul ediyor, hasarlı onunu geri çeviriyor. Artık ilk sevkiyatta **40 adet kabul edilmiş, 10 adet karar bekliyor**. Depoda sevk bekleyen diğer 50 adet hâlâ ayrı.
+Saat 17.25’te bayi K2’yi açıyor. On sandalyeyi kabul ediyor, hasarlı onunu geri çeviriyor. Artık ilk sevkiyatta **40 adet kabul edilmiş, 10 adet karar bekliyor**. Depoda sevk bekleyen diğer 50 adet hâlâ ayrı.
 
 <img src="gorseller/lojistik-ret.svg" width="800" alt="K2’nin hasar fotoğrafı ve kabul edilen 10 adetle reddedilen 10 adet aynı tutanakta. Satışta yeniden sevk, iade ve kalanı kapatma seçenekleri var.">
 

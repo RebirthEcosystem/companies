@@ -2,7 +2,7 @@
 
 **“Menteşeyi değiştirdik. Bayi neyi imzaladı, araçta kaç parça kaldı, müşteriye fatura gidecek mi?”**
 
-Ekin Bayi, M2 sandalyeyi kapatırken menteşenin sıkıştığını bildiriyor. Fotoğrafı inceleyen destek temsilcisi yerinde müdahale istiyor. Teknisyen salı sabahı yola çıkarken hangi sandalyeye bakacağını, hangi parçanın ayrıldığını ve önceki onarımda ne yapıldığını biliyor.
+Ekin Bayi, M2 sandalyeyi kapatırken menteşenin sıkıştığını bildiriyor. Fotoğrafı inceleyen destek temsilcisi yerinde müdahale istiyor. Teknisyen çarşamba sabahı yola çıkarken hangi sandalyeye bakacağını, hangi parçanın ayrıldığını ve önceki onarımda ne yapıldığını biliyor.
 
 <img src="gorseller/servis-talep.svg" width="800" alt="Destek Masası’ndaki açık #2184 talebinden Servis Yönetimi’nde SE-36 açılıyor. Teknik ekip menteşe kontrolü ve parça hazırlığı için ziyaret planlıyor.">
 
@@ -30,13 +30,13 @@ Rebirth Servis Yönetimi saha ziyaretlerini, atölye onarımlarını, sözleşme
 
 ### Teknisyen bu ziyarette işi bitirebilir mi?
 
-<img src="gorseller/servis-hazirlik.svg" width="800" alt="Parça ayrılmış, teknisyen uygun ve garanti dayanağı bulunmuş. Ekin Bayi salı sabahı için henüz teyit vermemiş.">
+<img src="gorseller/servis-hazirlik.svg" width="800" alt="Parça ayrılmış, teknisyen uygun ve garanti dayanağı bulunmuş. Ekin Bayi çarşamba sabahı için henüz teyit vermemiş.">
 
 Planlamacı parça rezervini, teknisyenin beceri ve belge uygunluğunu, garanti dayanağını ve müşterinin kabul edebileceği saatleri kontrol eder. Eksik bilgi açıkça işaretlenir. Acil bir işte eksikle yola çıkılması gerekiyorsa planlamacı gerekçeyi yazar. Karar denetim kaydına girer.
 
 Beceri, bölge ve araç profili Servis Yönetimi’nde, rol [Yönetim Merkezi’nde](yonetim.md) tutulur. Yetki belgesi [HR’daki özlük kaydından](hr.md#ozluk), eğitim kanıtı [LMS’ten](lms.md#kanit) kontrol edilir. Bu uygulamalar yoksa Servis Yönetimi belge referansını tutar. İzin takviminden yalnız müsaitlik bilgisi gelir.
 
-[Otomasyon hizmeti](../platform/hizmetler.md) kategoriye göre atama kurallarını uygular. Planlama ajanı takvim önerir, randevuyu planlamacı kesinleştirir. Teknisyenin o saatte eğitimde veya izinde olup olmadığı [ortak takvimden](../platform/hizmetler.md#takvim) görünür, nedeni yazmaz. Randevular [AI Calendar’da](ai-calendar.md) da yer alır. İki planlamacı aynı teknisyeni aynı saate atayamaz. Bayi salı sabahını teyit ettiğinde randevu hatırlatması bilgilendirme olarak gider. Şablona kampanya eklenirse tanıtım izni ve kayıt kontrolleri devreye girer.
+[Otomasyon hizmeti](../platform/hizmetler.md) kategoriye göre atama kurallarını uygular. Planlama ajanı takvim önerir, randevuyu planlamacı kesinleştirir. Teknisyenin o saatte eğitimde veya izinde olup olmadığı [ortak takvimden](../platform/hizmetler.md#takvim) görünür, nedeni yazmaz. Randevular [AI Calendar’da](ai-calendar.md) da yer alır. İki planlamacı aynı teknisyeni aynı saate atayamaz. Bayi çarşamba sabahını teyit ettiğinde randevu hatırlatması bilgilendirme olarak gider. Şablona kampanya eklenirse tanıtım izni ve kayıt kontrolleri devreye girer.
 
 <a id="garanti"></a>
 

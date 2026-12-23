@@ -22,7 +22,7 @@ Zeynep [kendi hesabıyla](login.md) giriş yapıyor. Antalya mağazasını, term
 
 M2’nin ceviz ve yeşil modelleri yan yana duruyor. Ceviz modelinin barkodunu okuttuğunuzda **M2 · Ceviz** satırı açılır. Adet kısayoluyla miktarı dörde çıkarabilirsiniz. Dörtlü ambalajın barkodunu okuttuğunuzda ise birim ve miktar birlikte gelir.
 
-<img src="gorseller/pos-barkod.svg" width="800" alt="Tek ürün barkodu bir adet M2 ceviz, ambalaj barkodu dört adet içeren bir koli getiriyor. İki farklı okuma örneği.">
+<img src="gorseller/pos-barkod.svg" width="800" alt="Tek ürün barkodu bir adet M2 ceviz, ambalaj barkodu iki adet içeren bir koli getiriyor. İki farklı okuma örneği.">
 
 Barkod alanı bir sonraki ürün için hazır kalır. Ürünü dokunarak da seçebilir, müşteri başka bir modele bakmaya döndüğünde sepeti bekletip sıradaki satışa geçebilirsiniz. Ürün, varyant, barkod ve fiyat bilgileri Ticari Çekirdek’ten gelir.
 

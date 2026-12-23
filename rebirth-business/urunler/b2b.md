@@ -24,9 +24,9 @@ Satıcı, bayinin hangi ayrıntıları göreceğini seçer. Aylin net fiyatı ve
 <a id="sepet"></a>
 ## Sepetteki 100 sandalyenin kaçı hemen gelir?
 
-<img src="gorseller/b2b-sepet.svg" width="800" alt="Dörderli 25 kolinin 20’si hazır. Son beş koli için 18 Aralık tahmini var. Aylin kısmi sevke izin verdi.">
+<img src="gorseller/b2b-sepet.svg" width="800" alt="İkişerli 50 kolinin 40’ı hazır. Son 10 koli için 28 Aralık tahmini var. Aylin kısmi sevke izin verdi.">
 
-Aylin önceki siparişini ya da kayıtlı şablonunu açıp miktarı değiştirir. Koli katını ve asgari miktarı satırda görür. Son 20 sandalye beklenen mal kabulüne bağlıdır. **Tahmin · 18 Aralık** ifadesi, o gün teslim taahhüdü verildiği anlamına gelmez.
+Aylin önceki siparişini ya da kayıtlı şablonunu açıp miktarı değiştirir. Koli katını ve asgari miktarı satırda görür. Son 20 sandalye beklenen mal kabulüne bağlıdır. **Tahmin · 28 Aralık** ifadesi, o gün teslim taahhüdü verildiği anlamına gelmez.
 
 Stok, rezervasyon ve teslim tahmini Ticari Çekirdek’ten gelir. Satıcı uygun miktarı tam olarak gösterebilir, **Var / Az / Siparişle** olarak özetleyebilir veya gizleyebilir.
 

@@ -2,38 +2,63 @@
 <rect x="0" y="0" width="880" height="410" fill="#191b21" rx="19" stroke="none"/>
 <rect x="26" y="23" width="5" height="17" fill="#7fe3c3" rx="2" stroke="none"/>
 <text x="42" y="37" font-size="15" font-weight="700" fill="#7fe3c3" text-anchor="start">TEKRAR SİPARİŞ   /   EKİN BAYİ</text>
-<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">M2 ceviz    ·    100 adet</text>
+<text x="852" y="37" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="end">M2 sandalye    ·    100 adet</text>
 <text x="26" y="83" font-size="26" font-weight="700" fill="#fafbfd" text-anchor="start">Bugün kaç sandalye karşılanabilir?</text>
 <text x="27" y="131" font-size="18" font-weight="700" fill="#7fe3c3" text-anchor="start">80 adet   ·   Şimdi karşılanabilir</text>
 <text x="850" y="131" font-size="17" font-weight="700" fill="#ffd183" text-anchor="end">20 adet   ·   Mal kabulüne bağlı</text>
-<rect x="28" y="157" width="29" height="55" fill="#7fe3c3" rx="5" stroke="none"/>
-<rect x="61" y="157" width="29" height="55" fill="#7fe3c3" rx="5" stroke="none"/>
-<rect x="94" y="157" width="29" height="55" fill="#7fe3c3" rx="5" stroke="none"/>
-<rect x="127" y="157" width="29" height="55" fill="#7fe3c3" rx="5" stroke="none"/>
-<rect x="160" y="157" width="29" height="55" fill="#7fe3c3" rx="5" stroke="none"/>
-<rect x="193" y="157" width="29" height="55" fill="#7fe3c3" rx="5" stroke="none"/>
-<rect x="226" y="157" width="29" height="55" fill="#7fe3c3" rx="5" stroke="none"/>
-<rect x="259" y="157" width="29" height="55" fill="#7fe3c3" rx="5" stroke="none"/>
-<rect x="292" y="157" width="29" height="55" fill="#7fe3c3" rx="5" stroke="none"/>
-<rect x="325" y="157" width="29" height="55" fill="#7fe3c3" rx="5" stroke="none"/>
-<rect x="358" y="157" width="29" height="55" fill="#7fe3c3" rx="5" stroke="none"/>
-<rect x="391" y="157" width="29" height="55" fill="#7fe3c3" rx="5" stroke="none"/>
-<rect x="424" y="157" width="29" height="55" fill="#7fe3c3" rx="5" stroke="none"/>
-<rect x="457" y="157" width="29" height="55" fill="#7fe3c3" rx="5" stroke="none"/>
-<rect x="490" y="157" width="29" height="55" fill="#7fe3c3" rx="5" stroke="none"/>
-<rect x="523" y="157" width="29" height="55" fill="#7fe3c3" rx="5" stroke="none"/>
-<rect x="556" y="157" width="29" height="55" fill="#7fe3c3" rx="5" stroke="none"/>
-<rect x="589" y="157" width="29" height="55" fill="#7fe3c3" rx="5" stroke="none"/>
-<rect x="622" y="157" width="29" height="55" fill="#7fe3c3" rx="5" stroke="none"/>
-<rect x="655" y="157" width="29" height="55" fill="#7fe3c3" rx="5" stroke="none"/>
-<rect x="688" y="157" width="29" height="55" fill="#ffd183" rx="5" stroke="none"/>
-<rect x="721" y="157" width="29" height="55" fill="#ffd183" rx="5" stroke="none"/>
-<rect x="754" y="157" width="29" height="55" fill="#ffd183" rx="5" stroke="none"/>
-<rect x="787" y="157" width="29" height="55" fill="#ffd183" rx="5" stroke="none"/>
-<rect x="820" y="157" width="29" height="55" fill="#ffd183" rx="5" stroke="none"/>
-<text x="27" y="246" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Her bölüm bir koli   /   4 adet</text>
+<rect x="28.0" y="157" width="13" height="55" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="44.4" y="157" width="13" height="55" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="60.9" y="157" width="13" height="55" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="77.3" y="157" width="13" height="55" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="93.8" y="157" width="13" height="55" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="110.2" y="157" width="13" height="55" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="126.7" y="157" width="13" height="55" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="143.1" y="157" width="13" height="55" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="159.6" y="157" width="13" height="55" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="176.0" y="157" width="13" height="55" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="192.5" y="157" width="13" height="55" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="208.9" y="157" width="13" height="55" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="225.4" y="157" width="13" height="55" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="241.8" y="157" width="13" height="55" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="258.3" y="157" width="13" height="55" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="274.8" y="157" width="13" height="55" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="291.2" y="157" width="13" height="55" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="307.6" y="157" width="13" height="55" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="324.1" y="157" width="13" height="55" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="340.6" y="157" width="13" height="55" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="357.0" y="157" width="13" height="55" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="373.4" y="157" width="13" height="55" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="389.9" y="157" width="13" height="55" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="406.3" y="157" width="13" height="55" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="422.8" y="157" width="13" height="55" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="439.2" y="157" width="13" height="55" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="455.7" y="157" width="13" height="55" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="472.1" y="157" width="13" height="55" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="488.6" y="157" width="13" height="55" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="505.0" y="157" width="13" height="55" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="521.5" y="157" width="13" height="55" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="537.9" y="157" width="13" height="55" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="554.4" y="157" width="13" height="55" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="570.9" y="157" width="13" height="55" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="587.3" y="157" width="13" height="55" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="603.8" y="157" width="13" height="55" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="620.2" y="157" width="13" height="55" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="636.6" y="157" width="13" height="55" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="653.1" y="157" width="13" height="55" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="669.5" y="157" width="13" height="55" fill="#7fe3c3" rx="4" stroke="none"/>
+<rect x="686.0" y="157" width="13" height="55" fill="#ffd183" rx="4" stroke="none"/>
+<rect x="702.4" y="157" width="13" height="55" fill="#ffd183" rx="4" stroke="none"/>
+<rect x="718.9" y="157" width="13" height="55" fill="#ffd183" rx="4" stroke="none"/>
+<rect x="735.4" y="157" width="13" height="55" fill="#ffd183" rx="4" stroke="none"/>
+<rect x="751.8" y="157" width="13" height="55" fill="#ffd183" rx="4" stroke="none"/>
+<rect x="768.2" y="157" width="13" height="55" fill="#ffd183" rx="4" stroke="none"/>
+<rect x="784.7" y="157" width="13" height="55" fill="#ffd183" rx="4" stroke="none"/>
+<rect x="801.1" y="157" width="13" height="55" fill="#ffd183" rx="4" stroke="none"/>
+<rect x="817.6" y="157" width="13" height="55" fill="#ffd183" rx="4" stroke="none"/>
+<rect x="834.0" y="157" width="13" height="55" fill="#ffd183" rx="4" stroke="none"/>
+<text x="27" y="246" font-size="15" font-weight="400" fill="#b8bfcc" text-anchor="start">Her bölüm bir koli   /   2 adet</text>
 <rect x="643" y="224" width="178" height="30" fill="#382e24" rx="15" stroke="none"/>
-<text x="656" y="244" font-size="14" font-weight="700" fill="#ffd183" text-anchor="start">Tahmin  ·  18 Aralık</text>
+<text x="656" y="244" font-size="14" font-weight="700" fill="#ffd183" text-anchor="start">Tahmin  ·  28 Aralık</text>
 <rect x="26" y="284" width="828" height="95" fill="#252830" rx="10" stroke="none"/>
 <rect x="47" y="316" width="30" height="30" fill="#7fe3c3" rx="6" stroke="none"/>
 <path d="M53 330l7 7 12-14" fill="none" stroke="#191b21" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
