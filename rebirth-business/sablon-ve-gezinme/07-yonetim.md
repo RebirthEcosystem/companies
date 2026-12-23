@@ -64,7 +64,7 @@ Sıra yukarıdan aşağıdır: **kurumda boş hak varken Store önerilmez**, ger
 | Konu | Yönetim Merkezi | Store | Bağlantılarım | Lisans Merkezi |
 |---|---|---|---|---|
 | Kip | Tek yüzey, solda gezinme; Tezgâh'ta pencere | Tek yüzey, solda gezinme | Tek yüzey, liste + ayrıntı | Tek yüzey, solda gezinme |
-| Hub'da | Evet, "Kurum" bölümünde; yalnız yönetim yetkisi olana | Evet, aynı bölümde | Hayır | Hayır |
+| Hub'da | Evet, "Kurum" bölümünde; yalnız yönetim yetkisi olana | Evet, kendi satırında (06 §7) | Hayır | Hayır |
 | Nereden açılır | Hub · Erişim Gezgini bağlantıları · Hesap › Şirketlerim · komut | Hub · "Satın alma yetkilisinden iste" · aramadaki Edinilebilir | Hesap (kişisel) · Yönetim Merkezi › Bağlantılar (şirket) · komut | Store ve Yönetim Merkezi'ndeki "Hakkın kaynağını gör" · kendi adresi |
 | Çalışma bağlamı | **Çalışma şirketi.** Şirket ağacında birden çok şirkete ait öğe "Ortak" yazar | Kurum (müşteri) | Kişi ya da şirket; başlıkta yazar | Kurum |
 | Kapalı ağda | Tam | **Çizilmez** (K DS) | Dış bağlantı bölümleri çizilmez | Çizilmez; hak düğümün imzalı belgesinden okunur (K) |

@@ -100,13 +100,13 @@ Kendi uygulama giriş kapısı olmayan bileşenler (Kişi ve Kuruluş, ortak dos
 |---|---|---|---|---|---|---|---|---|
 | Home | Katman 3 | Evet (Ö) | Evet; Hub'ın ilk satırı (ChatGPT) | Ürün kimliği Home'a değil, ürünün başlangıcına götürür (kurallar E, P5) | day · Y · Rh (K, DS 03); widget kartları (K, Companies) | Görüntüleme kapsamı (K) | — | Herkes; isteğe bağlı (K) |
 | Hub | Katman 3 | Hayır | — | Üst çubuk erişim 5 (K) | Açılır katman (K, DS) | Çalışma şirketini değiştirmez (K) | Açıldığı ekran | Herkes |
-| Store | Katman 3 | Evet (Ö) | Evet (Ö) | Lisans engelinden "Edin" (Ö) | day · Y · St (K) | Kurum | — | Şirket sahibi, BT yöneticisi |
+| Store | Katman 3 | Evet (Ö) | Evet; kendi satırında (06 §7) | Lisans engelinden "Edin" (Ö) | day · Y · St (K) | Kurum | — | Şirket sahibi, BT yöneticisi |
 | Tezgâh | Katman 3; çalışma ortamı, uygulama değil (kurallar P6) | Evet (Ö) | Hayır; Hub'da "Çalışma alanına dön" (ChatGPT) | ERP açılınca; içinde başka uygulamaların pencereleri (U5) | T (K) | Çalışma şirketi (K) | — | Yoğun veri girişi yapan kullanıcı |
 | Yönetim Merkezi | Katman 3 | Evet (karar 4) | Evet (karar 4) | Tezgâh'ta pencere (karar 4); Erişim Gezgini bağlantıları (K, Companies) | Y; Tezgâh'ta T (Ö) | Şirket | Açıldığı ekran | BT yöneticisi, şirket yöneticisi |
 | Bağlantılarım | Katman 3 | Evet; iki kapı (07 §5) | Hayır | Kişisel bölüm Hesap'tan, şirket bölümü Yönetim Merkezi'nden (K) | Tek yüzey, liste ve ayrıntı | Kişi / şirket | Açıldığı ekran | Kullanıcı; BT yöneticisi |
-| İşlerim | Katman 3 | Evet (Ö) | Hayır; erişim 8 (karar 5) | Home "Bekleyen işlerim", Tezgâh "Bekleyenler", bildirim (K, Companies) | Y; telefonda C (Ö) | Görüntüleme kapsamı (K) | Kaynak kayıttaki karardan sonra İşlerim (Ö) | Herkes |
+| İşlerim | Katman 3 | Evet (Ö) | Hayır; erişim 8 (karar 5) | Üst çubuk; Home "Bekleyen işlerim"; ERP rayında `İŞ`; bildirim | Y; telefonda C (Ö) | Görüntüleme kapsamı (K) | Kaynak kayıttaki karardan sonra İşlerim (Ö) | Herkes |
 | Toplu karar ekranı | Katman 3 | Hayır | Hayır | İşlerim, Home kartı, uygulama kuyruğu (K, Companies) | Y (Ö) | Tek şirket (K) | Açıldığı liste | Onaycı |
-| AI Asistan | Katman 3 | Hayır | Hayır; erişim 3 (karar 1) | Her ekran | İpucu, panel, geniş çalışma alanı (K, DS 06; karar 1) | Ekranın kaydı ve yetkisi (K) | Açıldığı ekran; "Meridian'da devam et" (karar 1) | Herkes |
+| AI Asistan | Katman 3 | Hayır | Hayır; erişim 3 (karar 1) | Ortak çubuğu taşıyan ekranlar (istisnalar 13 §5) | İpucu, panel, geniş çalışma alanı (K, DS 06; karar 1) | Ekranın kaydı ve yetkisi (K) | Açıldığı ekran; "Meridian'da devam et" (karar 1) | Herkes |
 
 ### Katman 4a
 

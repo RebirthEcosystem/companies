@@ -21,7 +21,8 @@
 | Görüntüleme kapsamı, şirket süzgeci | Sade | Birden çok şirket |
 | Hub › Raporlar ve Analiz | Sade | En az bir rapora yetki |
 | Hub › Entegrasyon, Çıktı, İletişim merkezleri | Sade | Yetenek, yetki ve bağlantı profili (12 §2.2) |
-| AI Asistan düğmesi | Sade | Kullanılabilir ve izinli model |
+| Hub › Store satırı | Sade | Store'u görebilen kişi (07 §4.1); kapalı ağda çizilmez. Edinilebilir adlar ticari yetkiyle |
+| AI Asistan düğmesi | Sade | Kullanılabilir ve izinli model (kapalı ağda yerel model); 13 §5'teki yüzlerde hiç yoktur |
 | İşlerim › Vekâlet, Üzerime al | Sade | Vekâlet · birden çok kişiye düşen iş |
 | Hesap › Müşteri değiştir | Sade | İki kurumsal müşteride üyelik |
 | AI Calendar › Ekip | Standart | Yönetici ya da planlamacı yetkisi |

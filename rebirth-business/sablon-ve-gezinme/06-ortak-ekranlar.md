@@ -1,4 +1,6 @@
-# Ortak ekranlar gezinmesi · Taslak 3
+# Ortak ekranlar gezinmesi · Taslak 3.1
+
+Taslak 3.1 (23 Aralık): Hub yeniden gruplandı (§7), üst çubuğun istisnaları yazıldı (§1), açılış ekranının sayımı düzeltildi (§2.1), kaydın şirketi ve paket simgesi netleşti (§4, §9.2, §10.1).
 
 Taslak 3 (23 Aralık): dış inceleme ve Mustafa'nın onayları işlendi (karar kartının içi, devret, bilgi iste, yokluğumda, bahsedilenler, duyuru, yardım, gizlilik ve verilerim, Home kartları). **M** işareti: Mustafa'nın 23 Aralık'ta onayladığı yeni davranış.
 
@@ -24,7 +26,7 @@ Kaynakları okurken birbirini tutmayan yerler çıktı. **S2** onaylandı (Musta
 
 | # | Konu | Çelişki ya da boşluk | Bu belgede geçerli olan |
 |---|---|---|---|
-| **S1** | **Bekleyenler'in anlamı** | Kurallar İ ve ERP belgesi: Bekleyenler alanın, **yetkim dahilindeki bütün** operasyonel kuyruğudur. Companies tersini söylüyor: `sozluk.md` "Operasyon kuyrukları burada değil, Kayıtlar ve İzleme bölümlerindedir"; `tezgah.md`, `islerim.md`, `deneyim.md` ve README Bekleyenler'i "bu alanda **size atanan** görevler" diye anlatıyor | **Kurallar İ geçerli** (Mustafa 21 Aralık'ta mevcut kararların geçerli olduğunu bildirdi; bu çelişki kendisine ayrıca gösterildi). Kuyruğun başında **Bana atanan** süzgeci durur; Companies'teki ihtiyaç kaybolmaz. Gerekçe: tahsilat ekibi 500 kalemlik kuyruğu çalışır, kime atandığı sonraki sorudur. Companies metni sonraki turda uyarlanır; tersi istenirse ERP belgesinin alan panelleri değişir |
+| **S1** | **Bekleyenler'in anlamı** | Kurallar İ ve ERP belgesi: Bekleyenler alanın, **yetkim dahilindeki bütün** operasyonel kuyruğudur. Companies tersini söylüyor: `sozluk.md` "Operasyon kuyrukları burada değil, Kayıtlar ve İzleme bölümlerindedir"; `tezgah.md`, `islerim.md`, `deneyim.md` ve README Bekleyenler'i "bu alanda **size atanan** görevler" diye anlatıyor | **Kurallar İ geçerli** (Mustafa 21 Aralık'ta mevcut kararların geçerli olduğunu bildirdi; bu çelişki kendisine ayrıca gösterildi). Kuyruğun başında **Bana atanan** süzgeci durur; Companies'teki ihtiyaç kaybolmaz. Gerekçe: tahsilat ekibi 500 kalemlik kuyruğu çalışır, kime atandığı sonraki sorudur. Companies metni 23 Aralık'ta uyarlandı |
 | **S2** | **İlk açılış ekranı** (Mustafa) | `home.md` "Açılış ekranını siz seçin" diyor; kullanıcı hiç seçmediyse ne açılacağı yazılı değil | Tek uygulaması olan kullanıcı **o uygulamanın başlangıcında**, birden çok uygulaması olan **Home'da** açılır. Akış bölüm 2.1'de |
 | S3 | `G` sonra `H` Tezgâh'ta | Tezgâh listelerinde arama kutusu hep odaktadır ve panelde harf yazmak süzgece geçer (DS 02, PR). `G` tuşu bu durumda aramaya yazılır; E4'teki kısayol ERP'nin çoğu ekranında **çalışmaz** | `G H` tek yüzeyli uygulamalarda ve kokpitte kalır. Tezgâh'ın güvenilir yolu komut aramasında kısa kod: `Ctrl K` · `ho` · `Enter` (Home), `Ctrl K` · `is` · `Enter` (İşlerim, K v5 §8) |
 | S4 | `Alt M` | DS 1.2 ekosistem genelinde Meridian düğmesine (bugünkü AI Asistan) öneriyor; prototipte "Menüde süz"e atanmış | `Alt M` **AI Asistan'ındır.** Menüde süzmenin ayrı tuşa ihtiyacı yok; açık panelde harf yazmak zaten süzer |
@@ -39,7 +41,16 @@ Kaynakları okurken birbirini tutmayan yerler çıktı. **S2** onaylandı (Musta
 
 ## 1. Ortak üst çubuk (masaüstü ve tablet)
 
-Bütün ürünlerde aynı sırada, soldan sağa. Başka sıra, başka ad kullanılmaz.
+Ortak üst çubuğu taşıyan bütün ürünlerde aynı sırada, soldan sağa. Başka sıra, başka ad kullanılmaz.
+
+**Taşımayanlar:**
+
+| Yüz | Üst çubuğu |
+|---|---|
+| **AI Mail · AI Contacts · AI Identity** | Kendi çubuğu (01 P11). Yalnız **Uygulamalar, Bildirimler ve Rebirth Hesabı** eklenir (11 §2). Ortak AI Asistan, İşlerim ve çalışma bağlamı çipi **konmaz**. AI Calendar ve AI Files ise ortak çubuğu taşır |
+| Kasa, istasyon, saha, sınav, Login, Status, Node Admin, dış portallar | Kendi düzeni (00 §4) |
+
+AI Asistan'ın bulunmadığı yerlerin tam listesi 13 §5'tedir.
 
 | Sıra | Öğe | İhtiyaç | Diğer yollar | Neden burada | Ayrıntı |
 |---|---|---|---|---|---|
@@ -91,13 +102,13 @@ Oturum açılınca sırayla bakılır; ilk uyan geçerlidir.
 |---|---|---|
 | 1 | Doğrudan bir hedefe geldim (kayıt bağlantısı, bildirim, uygulama adresi) ve yetkim var | O hedef (K `login.md`) |
 | 2 | Açılış tercihim var **ve hâlâ erişebiliyorum** | Tercihim (Hesap › Tercihler). Erişim kalkmışsa alttaki sıraya geçilir |
-| 3 | Kullanabildiğim **iki ya da daha çok** uygulama var | Home |
-| 4 | Kullanabildiğim **bir** uygulama var | O uygulamanın başlangıcı |
+| 3 | Bana atanmış **iki ya da daha çok** uygulama var | Home |
+| 4 | Bana atanmış **bir** uygulama var | O uygulamanın başlangıcı |
 | 5 | Uygulamam yok, yönetim yetkim var (ör. BT yöneticisi) | Yönetim Merkezi |
 | 6 | Uygulamam ve yönetim yetkim yok, satın alma yetkim var | Store |
-| 7 | Hiçbiri yok | Bekleyen davetim varsa o; yoksa "Erişim iste" |
+| 7 | Hiçbiri yok | Bekleyen davetim varsa o; yoksa Home (AI Calendar ve AI Files orada) ve "Erişim iste" |
 
-- **Sayılan:** oturum açan kişinin kullanmaya yetkili olduğu iş ve bireysel uygulamalar. **Sayılmayan:** Home, Hub, Store, ortak hizmetler, yönetim ekranları; kurumun edindiği ama kişiye atanmamış uygulamalar.
+- **Sayılan:** oturum açan kişinin kullanmaya yetkili olduğu iş ve bireysel uygulamalar. **Sayılmayan:** her hesapla gelen **AI Calendar, AI Files** ile **Raporlar ve Analiz** (sayılsaydı hiç kimsenin "tek uygulaması" olmazdı); Home, Hub, Store, ortak hizmetler, yönetim ekranları; kurumun edindiği ama kişiye atanmamış uygulamalar.
 - **Yeni uygulama açılış ekranını değiştirmez.** İlk açılışta bulunan sonuç kişinin tercihi olarak saklanır; ikinci uygulama gelince Home bir kez **önerilir**, kendiliğinden geçilmez (T3a ile aynı ilke).
 - POS kasası, üretim istasyonu ve dış portallar kendi girişini korur.
 
@@ -138,7 +149,7 @@ Boş grup yazılmaz. Bulunduğum ürünün komutları önce gelir; öteki uygula
 
 ## 4. Çalışma bağlamı
 
-Çip iki bilgiyi ayrı taşır (E, kural 7; K `sirket-yapisi…`): **çalışma şirketi** (yeni işlem kimin adına) ve **görüntüleme kapsamı** (hangi şirketlerin kayıtlarını görüyorum).
+Çip iki bilgiyi ayrı taşır (E, kural 7; K `sirket-yapisi…`): **çalışma şirketi** (yeni işlem kimin adına) ve **görüntüleme kapsamı** (hangi şirketlerin kayıtlarını görüyorum). Şirket adının yanında kurumun **paket simgesi** durur; aynı kurumun bütün şirketlerinde aynıdır, tekil ve özel pakette çizilmez.
 
 | Kullanıcının durumu | Çip |
 |---|---|
@@ -288,23 +299,29 @@ Ayrı uygulama değildir, bildirimin bir türüdür. Yetkili kişi Bildirimler'd
 |---|---|---|---|---|
 | 1 | **Home** | Tek satır | Günümün tamamına dönmek | Kurallar E, 5 |
 | 2 | **Çalışma alanına dön** | Yalnız Tezgâh'ta açık pencere varsa: "4 pencere" | Yarım işe dönmek | Tezgâh uygulama değildir (P6) |
-| 3 | **Uygulamalarım** | Edinilmiş **ve** yetkili olduğum uygulamalar: simge, ad, tek gerçek durum ("9 talep açık"). **Rebirth AI Calendar** herkeste, **Raporlar ve Analiz** rapor görmeye yetkili kişide buradadır (15) | Geçmek | Hub'ın asıl işi |
-| 4 | **Kurum** | Store · Yönetim Merkezi · Entegrasyon Merkezi · Çıktı Merkezi · İletişim Merkezi; düğüm yöneticisine **Sistem Yönetim Paneli** (dış bağlantı işaretiyle) | Edinmek, yönetmek, bakmak | Seyrek. Her satır yalnız yetkili olana çizilir; işletme büyüklüğüne bakılmaz (12 §2.2) |
-| 5 | **Edinilebilir** | Kurumda olmayanlar, tek satır "Store'da gör" | Var olduğunu bilmek | Yalnız ticari kapsamı görmeye yetkili kişiye (Y); reklam dili yok (K DS) |
+| 3 | **Uygulamalarım**, iki başlık altında | Edinilmiş **ve** yetkili olduğum uygulamalar: simge, ad, tek gerçek durum ("9 talep açık") | Geçmek | Hub'ın asıl işi |
+| 3a | · **İş uygulamaları** | ERP, CRM, Destek Masası ve edinilen öteki iş uygulamaları (WORK, HR ve Meridian dahil). Sonunda, rapor görmeye yetkili kişide, **Raporlar ve Analiz** (15 §2) | İşimi açmak | Günün ağırlığı burada; büyük kart |
+| 3b | · **AI uygulamaları** | AI Mail · AI Calendar · AI Files · AI Contacts · AI Identity. AI Calendar ve AI Files herkestedir | Posta, takvim, dosya | Her işin yanında kullanılır; daha derli toplu kart |
+| 4 | **Kurum** | Yönetim Merkezi · Entegrasyon Merkezi · Çıktı Merkezi · İletişim Merkezi; düğüm yöneticisine **Sistem Yönetim Paneli** (dış bağlantı işaretiyle) | Yönetmek, bakmak | Seyrek. Her satır yalnız yetkili olana çizilir; işletme büyüklüğüne bakılmaz (12 §2.2) |
+| 5 | **Store** | İnce, tek satır: **Store'u aç**. Yanında kurumda olmayan uygulamaların adları (**Edinilebilir**) | Edinmek, istemek | Yönetim işi değildir. Satır Store'u görebilen herkese (07 §4.1), edinilebilir adlar yalnız ticari kapsamı görmeye yetkili kişiye çizilir (Y); reklam dili yok (K DS) |
 
 | Konu | Kural |
 |---|---|
 | Uygulama sırası | Herkeste aynı başlangıç sırası; kullanıcı sürükleyip değiştirebilir. Kullanıma göre kendiliğinden yer değiştirmez: el alışkanlığı bozulur |
-| Durum satırı | Tek gerçek bilgi; bilinmiyorsa boş (K DS). İşlerim'in sayısını tekrarlamaz |
+| Durum satırı | Tek gerçek bilgi; bilinmiyorsa boş (K DS). İşlerim'in sayısını tekrarlamaz. Durumu olmayan kartın adı ve simgesi ötekilerle aynı hizada durur |
+| Ad | Tam yazar, kesilmez (01 P15); sığmazsa ikinci satıra iner |
+| Açık uygulama ve klavye odağı | İki ayrı işarettir. Açık olan kartta **Açık** da yazar |
+| Çalışma alanına dön | Simgesi pencereleri anlatır; harf kullanılmaz |
+| Boş grup | Başlığıyla birlikte çizilmez |
 | Seçince | Uygulama aynı sekmede açılır; Tezgâh'taki işler rafta kalır. `Ctrl` ile tıklama ya da sağ tık › **Yeni sekmede aç** |
 | Sağ tık | Aç · Yeni sekmede aç · Sıradan çıkar / geri al |
 | Klavye | Ok tuşları, `Enter`, `Esc`. Varsayılan kısayol yok (K DS); uygulama adını `Ctrl K`'ye yazmak daha hızlıdır |
-| Kapalı ağ | Yalnız düğümde kurulu uygulamalar; Store görünmez (K DS) |
+| Kapalı ağ | Yalnız düğümde kurulu uygulamalar; Store satırı çizilmez (K DS) |
 | Telefon | Hesap sayfasından açılan tam ekran liste; "Çalışma alanına dön" yoktur |
 
 **Hub'da olmayanlar:** İşlerim, Bildirimler, Hesap (kendi erişimleri var) · Bağlantılarım (Hesap ve Yönetim Merkezi'nden) · şirket seçimi (K) · Tezgâh kutucuğu (P6) · **toplam bekleyen iş**.
 
-**Sade profil:** Tek uygulaması olan işletme sahibinin Hub'ında Home, o uygulama ve Store görünür; yetkili olduğu merkezler de Kurum'da durur. Hub'ı hiç açmadan da çalışır (K DS).
+**Sade profil:** Tek iş uygulaması olan işletme sahibinin Hub'ında Home, o uygulama, AI Calendar, AI Files ve Store satırı görünür; yetkili olduğu merkezler de Kurum'da durur. Hub'ı hiç açmadan da çalışır (K DS).
 
 ---
 
@@ -400,7 +417,7 @@ Tezgâh Hub'da kutucuk değildir, menüsü de yoktur (P6): **rayı açan ürün 
 
 | Yer | Öğe | Kaynak |
 |---|---|---|
-| Başlık | Uygulama · kayıt · kaydın şirketi · kaydedilmedi işareti (nokta **ve** sözcük) | K |
+| Başlık | Uygulama · kayıt · kaydın şirketi · kaydedilmedi işareti (kehribar nokta **ve** sözcük). Kaydın şirketi çalışma şirketinden farklıysa kısa kod yerine **açık adı** yazar | K |
 | Başlık sağı | Küçült · Büyüt · Kapat | K |
 | Başlık menüsü (sağ tık) | Sola / sağa hizala · Yan yana döşe · Izgara · Yeni sekmede aç · Kapat · Ötekileri kapat | K PR / Ö |
 | Kaydedilmemiş belgeyi kapatmak | Sorar: Taslak olarak sakla · Değişikliği bırak · Vazgeç | K ilke, Ö metin |
@@ -447,7 +464,7 @@ Yalnız kişisel olan burada durur (A1). Sıra her üründe aynıdır.
 
 | Sıra | Satır | İhtiyaç | Diğer yollar | Neden burada |
 |---|---|---|---|---|
-| 1 | Kimlik: ad, adres, hesap türü (kişisel / kurumun yönettiği) · çalışma şirketinin **paket simgesi** (M) | Hangi hesapla girdiğimi bilmek | — | K DS |
+| 1 | Kimlik: ad, adres, hesap türü (kişisel / kurumun yönettiği) · kurumun adı ve **paket simgesi** (M; standart ERP serisinde) | Hangi hesapla girdiğimi bilmek | — | K DS |
 | 2 | **Çalışma şirketini değiştir** | Başka şirkete geçmek | Üst çubuk çipi; `cs` | K. Birden çok şirket varsa |
 | 3 | **Müşteri değiştir** | Öteki kurumsal müşterime geçmek | — | Yalnız iki müşteride üyeyse; Login'e götürür (bölüm 4) |
 | 4 | **Rebirth Hesabı** | Güvenlik, cihaz, izin, üyelik | Komut | K; sayfayı açar |
@@ -564,7 +581,7 @@ Kâğıt üzerinde yürütüldü; kullanıcı testi değildir.
 
 | Kullanıcı | Senaryo | Yol | Sonuç |
 |---|---|---|---|
-| İlk kez kullanan işletme sahibi | Giriş yapıp ilk teklifini hazırlamak | Login → tek uygulaması ERP → ERP başlangıcı (S2) → iş hedefi | Tamamlanır; Home, Hub ve şirket seçimiyle karşılaşmaz. S2 tersine karar verilirse iki başlangıç ekranı görür |
+| İlk kez kullanan işletme sahibi | Giriş yapıp ilk teklifini hazırlamak | Login → tek uygulaması ERP → ERP başlangıcı (S2) → iş hedefi | Tamamlanır; Home, Hub ve şirket seçimiyle karşılaşmaz. |
 | Deneyimli operasyon çalışanı | Gün içinde 30 iş kapatıp Tezgâh'a dönmek | `Ctrl K` `is` → `↑ ↓` `Enter` → karar → sıradaki iş → Hub'a dokunmadan `Alt 1` | Hızlı. **Bulgu:** `G H` burada çalışmıyor (S3) |
 | Kurumsal yönetici | Üç şirketin onaylarını görüp birini toplu karara bağlamak | İşlerim › şirket süzgeci → seçim → Birlikte incele | Ulaşılır; farklı şirketler aynı kararda birleşmez. Yetki yönetimi Hub › Yönetim Merkezi |
 | Yapay zekâya iş devreden | "Gecikenleri bul, yanıtları hazırla ama gönderme" | `Alt M` → istek → paneli kapat → İşlerim › Bana atanan → incele | Menü bilmeden tamamlanır; "gönderme" sınırı iş boyunca görünür |

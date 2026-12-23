@@ -27,6 +27,7 @@ Bütün kataloğu baştan sona okuman gerekmez. **Görünüm Ekosistem'den, ür�
 - **Ürün davranışı.** Katalogda olmayan özellik eklenmez. Eksik ya da çelişki görürsen soru olarak yaz, öteki ekranlara devam et.
 - **Onaylanan ortak parçalar:** üst çubuk, Hub, hesap menüsü, karar kartı, pencere başlığı, durum işaretleri ve ortak yeteneklerin ekranları Ekosistem'deki hâliyle kullanılır. Yaratıcılık ürünün kendi alanındadır.
 - **Hangi şirket?** Açık kaydın şirketi çalışma şirketinden farklıysa şirketin adı kayıtta açıkça yazar; yalnız renge ya da koda bırakılmaz.
+- **Ekranların günü 23 Aralık 2026 Çarşamba'dır.** AI Calendar 24 Aralık Perşembe'yi gösterir.
 - **Rakamlar tutar.** Toplamlar doğrudur; aynı kayıt her ekranda aynı durumda ve tutardadır.
 - **Onayı insan verir.** Yapay zekâ önerisi, dayanağı ve onaylayan kişi ayırt edilir.
 - Ekranlar **düzenlenebilir tasarımdır**; yapay zekâyla üretilmiş resim değildir. Metinler Türkçedir ve okunur.
@@ -88,7 +89,7 @@ Her ürün için ürünü en iyi anlatan anı seç. Aşağıdakiler katalogdan �
 
 Entegrasyon Merkezi, Veri Entegrasyon Stüdyosu, Bağlantılarım, İletişim Merkezi, Bildirim Merkezi ve Hesap en sona kalır; birer ekran yeter.
 
-**Bu çalışmada çizilmeyenler:** Login, Lisans Merkezi, Satış ve Yayın Noktaları, Sistem Yönetim Paneli (Node Admin), Merkez Paneli, Sistem Sağlığı ve Rebirth Status.
+**Bu çalışmada çizilmeyenler:** Login (ayrı bir çalışmada tasarlanıyor), Lisans Merkezi, Satış ve Yayın Noktaları, Sistem Yönetim Paneli (Node Admin), Merkez Paneli, Sistem Sağlığı ve Rebirth Status.
 
 ## 7. Teslim
 
