@@ -2,7 +2,7 @@
 
 **Bir kez giriş yapın. Yetkiniz olan her yerde çalışın.**
 
-23 Aralık 2026 · [Rebirth Business](../README.md) · [Sistem çekirdeği](../platform/cekirdek.md)
+24 Aralık 2026 · [Rebirth Business](../README.md) · [Sistem çekirdeği](../platform/cekirdek.md)
 
 Rebirth Login, web’de, masaüstünde ve mobilde Rebirth uygulamalarına ortak giriş sağlar. Bir uygulamayı, bildirimi veya size gönderilen bir kayıt bağlantısını açtığınızda oturumunuzu kontrol eder. Oturumunuz geçerliyse ve hedef belliyse yeniden parola girmeden, şirket seçmeden veya [Home](home.md) üzerinden geçmeden doğrudan işinize ulaşırsınız.
 
@@ -16,7 +16,7 @@ Oturumun süresi dolmuşsa Ece önce kimliğini doğrular ve kaldığı yerden t
 
 ## Yalnızca gerekli seçimleri yapın
 
-Bir uygulamayı doğrudan açtığınızda Login o uygulamada çalışmak için gereken bilgileri kullanır. Tek geçerli seçenek varsa sizi seçim ekranında bekletmez. Varsayılan şirketiniz erişim hakkı vermez. [Lisans Merkezi](../platform/lisans-sistemi.md)’nde onayı bekleyen veya reddedilen şirketler seçilemez. Geçici kullanım izni olan şirketlerde [kapsamı genişleten işlemler](../platform/lisans-denetimi.md#islem-siniflari) kapalıdır. Birden fazla seçenek varsa yalnızca karar vermeniz gerekenleri gösterir.
+Bir uygulamayı doğrudan açtığınızda Login o uygulamada çalışmak için gereken bilgileri kullanır. Tek geçerli seçenek varsa sizi seçim ekranında bekletmez. Varsayılan şirketiniz erişim hakkı vermez. [Lisans Merkezi](../platform/lisans-sistemi.md)’nde onayı bekleyen veya reddedilen şirketler seçilemez. Geçici kullanım izni olan şirketlerde [kapsamı genişleten işlemler](../platform/lisans-denetimi.md#islem-siniflari) kapalıdır. Birden fazla seçenek varsa yalnızca karar vermeniz gerekenleri gösterir. Varsayılanınız, yoksa son kullandığınız seçili gelir; `Enter` ile geçersiniz.
 
 <img src="gorseller/login-baglam.svg" width="720" alt="ERP’de şube ve dönem, POS’ta terminal ve vardiya, CMS’te site ve ortam seçilir. Kişisel AI Mail doğrudan gelen kutusunu açar.">
 
@@ -38,7 +38,11 @@ Kasadaki görevli oturumunu kapatır. Sıradaki görevli kendi hesabıyla giriş
 
 <img src="gorseller/login-cihaz.svg" width="720" alt="Paylaşılan bilgisayarda önceki oturum kapandıktan sonra yeni görevli kendi hesabını doğruluyor.">
 
-Girişte kullanabileceğiniz doğrulama yöntemleri cihaza ve kurumunuzun güvenlik kurallarına göre değişir. Kurumunuz [kurumsal giriş](yonetim.md#kurumsal-giris) kullanıyorsa şirket hesabınızla girersiniz. Yeni bir cihazda veya ek doğrulama gerektiren bir işlemde kimliğinizi yeniden doğrulamanız istenebilir. Açık oturumlarınızı [Rebirth Hesabı](hesap.md) panelinde inceleyebilir ve artık kullanmadığınız cihazdaki oturumu kapatabilirsiniz.
+Girişte kullanabileceğiniz doğrulama yöntemleri cihaza ve kurumunuzun güvenlik kurallarına göre değişir. Kurumunuz [kurumsal giriş](yonetim.md#kurumsal-giris) kullanıyorsa ayrı bir düğme aramazsınız: e-postanızı yazıp **Devam** dediğinizde Login adresin alan adını tanır, sizi şirketinizin giriş sayfasına götürür ve doğrulanınca geri getirir. Yalnız alan adına bakar, o adreste hesap olup olmadığını söylemez. Yeni bir cihazda veya ek doğrulama gerektiren bir işlemde kimliğinizi yeniden doğrulamanız istenebilir. Açık oturumlarınızı [Rebirth Hesabı](hesap.md) panelinde inceleyebilir ve artık kullanmadığınız cihazdaki oturumu kapatabilirsiniz.
+
+## Giriş ekranı size uyar
+
+Girişin sahnesini, ışığını, sesini ve açılış hikâyesini ekrandaki ayarlardan seçersiniz. Seçiminiz bu cihazda kalır. Hareket girişi bekletmez: sahne sürerken yazabilirsiniz. Cihazınızda hareket azaltma açıksa hareketsiz sahne gelir.
 
 ## Yeni bir cihazdan giriş
 
@@ -55,7 +59,7 @@ Login şüpheli bir giriş algıladığında [olay altyapısı](../platform/olay
 
 **İki ayrı kurumsal müşteride üyeyseniz** müşteriyi Login’de seçersiniz. Home, İşlerim, Bildirim, arama ve yapay zekâ bağlamı müşteriler arasında birleşmez. Login, diğer müşteride bekleyen işinizin sayısını da göstermez.
 
-Buluta bağlı kullanımda Rebirth Bulutu kimliğinizi doğrular. Şirketin erişim kurallarını kendi düğümü veya Rebirth’ün o şirket için barındırdığı düğüm uygular. Kısıtlı ağda kurumun bağlantı politikası geçerlidir. Kapalı ağda yerel hesapla, buluta bağlanmadan oturum açarsınız.
+Buluta bağlı kullanımda Rebirth Bulutu kimliğinizi doğrular. Şirketin erişim kurallarını kendi düğümü veya Rebirth’ün o şirket için barındırdığı düğüm uygular. Kısıtlı ağda kurumun bağlantı politikası geçerlidir. Kapalı ağda yerel hesapla, buluta bağlanmadan oturum açarsınız. İnternetteki bir sayfayı açan **Hizmet durumu** orada görünmez.
 
 [Rebirth AI Identity](ai-identity.md) için de ortak Login kullanılır. Oturum açmanız veya hesabınızı kurtarmanız kasanın kilidini açmaz. Kasa erişimi ve kurtarma adımları AI Identity tarafından ayrıca yönetilir.
 

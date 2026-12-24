@@ -517,7 +517,10 @@ Menüsü ve ortak çubuğu yoktur. **Tek kart**, adım adım (K DS). Yalnız ger
 
 - **Hedef, kimlik ve erişim doğrulanmadan söylenmez** (Y). Önce yalnız "Devam etmek için giriş yapın" yazar. Doğrulama ve kayıt erişimi tamamsa sonraki adımlarda "T-826 teklifi açılacak" yazabilir. Yetki yoksa kaydın adı, numarası ve varlığı açıklanmaz: "Bu bağlantıyı açamıyorsunuz. Gönderen kişiye danışın".
 - **Hata hangi bilginin yanlış olduğunu söylemez;** hesabın var olup olmadığı anlaşılmaz.
-- Alt satırda her adımda: **Giriş yapamıyorum** · Dil · **Hizmet durumu** (Status).
+- Alt satırda her adımda: **Giriş yapamıyorum** · Dil · **Hizmet durumu** (Status). Kapalı ağda Hizmet durumu çizilmez.
+- **Kurumsal girişin ayrı düğmesi yoktur** (K); e-postanın alan adından tanınır, hesabın var olup olmadığı belli edilmez.
+- **Seçim adımlarında** kişinin varsayılanı, yoksa son kullandığı seçili gelir (erişimi sürüyorsa); `Enter` ile geçilir (K).
+- **Görünüm ayarları** (sahne, ışık, ses, açılış hikâyesi) cihaza aittir (K); "menü ve ortak çubuk yok" kuralının dışındadır.
 - **Hesabını kurtarmak AI Identity kasasını açmaz** (K); kurtarma bitince ekranda yazar.
 - **Yeniden doğrulama** aynı kartın küçük hâlidir ve çalışılan ekranın üstünde açılır; vazgeçilirse yarım iş kaybolmaz.
 - **Paylaşılan bilgisayar ve kasa:** "Bu cihaz paylaşılıyor" seçiliyse hesap hatırlanmaz; oturum kapanınca önceki kişinin pencereleri, **önbelleği, belge önizlemeleri, aramaları ve taslakları** sonraki kişiye görünmez (K; kapsam ChatGPT). Sunucuya kaydedilmiş taslak kişinin kendi oturumunda durur.
