@@ -70,11 +70,48 @@ Sayılar paketin bugünkü sürümüne aittir. Paket sonradan değişirse mevcut
 
 Hakkın kaynağı Lisans Merkezi’dir. Hakkın düğümler arasındaki dağılımı da oradadır. [Yönetim Merkezi](../urunler/yonetim.md) düğüme düşen payı ve kişiye atamayı, [Store](../urunler/store.md) edinme ve talepleri gösterir.
 
+<a id="kurulum"></a>
+
+## Kurulumu ve geçişi kim yapar?
+
+Kurulumu **KontrolSoft veya Rebirth iş ortağı** yapar. Hangisiyle çalışırsanız çalışın adımlar aynıdır; işin sorumlusu sözleşmenizde adıyla yazar.
+
+| Adım | Ne yapılır? | Karar kimde? |
+|---|---|---|
+| **1. Tanıma** | Hangi uygulamalarla başlayacağınız, mevcut ERP’nizde neyin kalacağı ve verilerin nerede duracağı belirlenir. | Sizde |
+| **2. Kurulum** | Düğüm etkinleştirilir; şirketler, kullanıcılar, yedekleme ve [bağlantı profili](sistem-sagligi.md) ayarlanır. | Sistem sahibinizde |
+| **3. Prova** | Eski kayıtlarınız [Geçiş Asistanı](../urunler/veri-entegrasyon-studyosu.md) ile denenir. Gerçek kayda tek satır yazılmaz; eksikler ve mükerrerler listelenir. | Eksikleri siz ve kurulumu yapan ekip birlikte giderir |
+| **4. Geçiş** | Kesme tarihi ve açılış bakiyeleri kontrol edilir, aktarım başlatılır. | Aktarımı sizin yetkiliniz başlatır |
+| **5. İlk günler** | Ekip ilk işlemlerde yanınızda olur; açık kalan işler kapanınca destek hizmetine geçilir. | Teslimi siz onaylarsınız |
+
+Kurulumu yapan ekip düğümünüzde kalıcı hesap açmaz. İş ortağınızı sonradan değiştirirseniz lisansınız, verileriniz ve sistem sahipliğiniz [olduğu gibi kalır](merkez-paneli.md).
+
+<a id="destek"></a>
+
 ## Destek hizmetini ayrıca seçin
 
 **Premium, Business ve Enterprise** KontrolSoft’tan aldığınız özel destek hizmetinin seviyeleridir. Destek Masası ise kendi müşterilerinize ve ekiplerinize hizmet verdiğiniz uygulamadır.
 
 <img src="gorseller/lisans-destek.svg" width="880" alt="Uygulama hakları düğüme tahsis edilir. Özel destek seviyesi sözleşmede kalır.">
+
+**Her kurulumda bulunanlar.** Özel destek almasanız da sürüm ve güvenlik güncellemelerini alır, kullanım belgelerine ve [Rebirth Status](status.md) sayfasına ulaşır, iş günlerinde destek talebi açarsınız. Güvenlik güncellemesi hiçbir seviyeye özel değildir.
+
+| | Premium | Business | Enterprise |
+|---|---|---|---|
+| **Kime uygun?** | Tek yerde çalışan işletme | Mağazası, bayisi veya üretimi olan işletme | Çok şirketli ya da kesintiye dayanamayan kurum |
+| **Destek saatleri** | İş günleri 09.00–18.00 | Her gün 08.00–22.00 | Her gün 08.00–22.00; kritik sorunda 7 gün 24 saat |
+| **Kritik sorunda ilk yanıt** | 4 saat | 1 saat | 30 dakika |
+| **Öteki taleplerde ilk yanıt** | 1 iş günü | 4 saat | 2 saat |
+| **Nasıl ulaşırsınız?** | Talep ve telefon | Talep ve öncelikli telefon hattı | Kurumunuzu tanıyan ekip |
+| **Uzaktan oturum** | Var | Var | Var |
+| **Sistem gözden geçirmesi** | Yılda bir | Üç ayda bir | Her ay |
+| **Büyük güncellemeler** | Yazılı yönlendirme | Birlikte planlanır | Önce deneme ortamında prova edilir |
+| **Adı belli sorumlu** | — | Müşteri sorumlusu | Müşteri ve teknik sorumlu |
+| **Yerinde destek** | Ayrıca istenir | Ayrıca istenir | Sözleşmedeki gün kadar dahil |
+
+**Kritik sorun** işin durmasıdır: kasanın satış yapamaması, üretimin bildirilememesi, düğümün açılmaması gibi. Süreler ilk yanıt içindir ve seçtiğiniz seviyenin destek saatlerinde işler; sorunun çözüm süresi değildir. Kesin koşullar sözleşmenizde yazar.
+
+**Destek, erişim izni değildir.** Uzaktan oturum yalnız sistem sahibinizin onayladığı kapsamda ve sürede açılır. Kısıtlı profilde ve kapalı ağda uzaktan oturum yoktur; destek telefonla ya da yerinde verilir. İlk muhatabınızın KontrolSoft mu, iş ortağınız mı olduğu da sözleşmede yazar.
 
 Örneğin destek seviyenizi değiştirirken ERP edisyonunuzu koruyabilirsiniz. Hizmet seviyesi sözleşmede veya sözleşme ekinde tutulur. İmzalı lisans belgesine eklenmez ve müşteri düğümüne gönderilmez. Fiyatlandırma [Store](../urunler/store.md) ve muhasebe süreçlerinde yürütülür. Çatı fiyat tutmaz.
 

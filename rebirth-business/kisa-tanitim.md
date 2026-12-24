@@ -74,7 +74,7 @@ Bulut hesabıyla girişte kimliği Rebirth Login doğrular. Kurumsal kayıtlarda
 Çatı, KontrolSoft’un üretici ve hizmet sağlayıcı olarak müşteri ilişkilerini, ticari hakları ve sürüm dağıtımını yönettiği katmandır. Bireysel uygulamalar Çatı’nın parçası değildir.
 
 - **Müşteri ve Rebirth iş ortağı (bayi)** hizmet alan kurumu ve ona satış ya da destek sağlayan iş ortağını tanımlar. Bu “bayi”, iş uygulamalarındaki müşterinin kendi bayisinden ayrı bir kavramdır.
-- **Sözleşme, paket ve lisans** anlaşma koşullarını ve kurumun ürün, yetenek, kapasite ve tüketim haklarını belirler. Ticari hak değiştirilemeyen bir hak defterinde, kaynağıyla birlikte tutulur. Özel destek seviyesi lisans hakkı değil, sözleşmedeki hizmet koşuludur. Yeni şirket açılması da Lisans Merkezi’nde değerlendirilir.
+- **Sözleşme, paket ve lisans** anlaşma koşullarını ve kurumun ürün, yetenek, kapasite ve tüketim haklarını belirler. Ticari hak değiştirilemeyen bir hak defterinde, kaynağıyla birlikte tutulur. Özel destek seviyesi lisans hakkı değil, sözleşmedeki hizmet koşuludur: Premium, Business ve Enterprise ([içerikleri](platform/lisans-sistemi.md#destek)). Kurulumu KontrolSoft veya Rebirth iş ortağı [aynı adımlarla](platform/lisans-sistemi.md#kurulum) yapar. Yeni şirket açılması da Lisans Merkezi’nde değerlendirilir.
 - **Düğüm kaydı ve sürüm kanalı** müşterinin hangi kurulumunun hangi güncelleme akışını izleyeceğini belirler.
 - **Merkez Paneli** KontrolSoft ekibinin müşteri, lisans, sürüm ve destek işlemlerini yürüttüğü alandır. **Rebirth Status** genel hizmet durumunu oturum açmadan gösterir.
 - **Sistem Yönetim Paneli (Node Admin)** müşterinin kendi düğümündedir. Kurulum, bakım, yedekleme ve teknik müdahale izinlerini müşterinin yetkili ekibi yönetir.
