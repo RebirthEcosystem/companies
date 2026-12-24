@@ -58,6 +58,7 @@ Bu turda Atlas’ı karşılaştırma için oku. **Companies için verilen düze
 - **ERP zorunlu kapı değildir.** Cari, ürün, stok, fiyat, teklif ve sipariş Ticari Çekirdek’tedir. “ERP’de açılır” yazmadan önce işin ERP edisyonu olmayan müşteride nasıl yürüdüğünü kontrol et.
 - **Ekran ayrıntısı.** Menü, düğme, kısayol ve görünme koşulları [şablon ve gezinme](sablon-ve-gezinme/README.md) klasöründedir. Ürün sayfası müşterinin ne kazandığını anlatır.
 - **Adlar.** Marka ve ürün adları hiçbir dilde çevrilmez: Rebirth AI Files Türkçede de AI Files’tır. Ekran metinleri yerelleştirilir.
+- **Kodda adlar İngilizcedir.** Değişken, fonksiyon, alan, durum değeri, uç adresi, sınıf, `id` ve kaynak kod dosyası adı İngilizce yazılır. Ekran metni ve bu kataloğun dili bundan etkilenmez.
 - **Bir yetenek bir kez yazılır.** Fatura, takvim, rapor, dosya, onay, çıktı veya ileti gibi bir ihtiyacı anlatmadan önce ekosistemde sahibine bak. Form, ödeme, varlık, adres, müşteri alanı, yorum, ek alan ve etiket [Ortak yetenekler](platform/ortak-yetenekler.md) sayfasındadır. Ürün kendi işine uygun ekranı sunar, yeteneğin ve kaydın ikinci kopyasını kurmaz.
 - **Pazaryeri ve kargo adları.** Tek listesi [Entegrasyon Merkezi](urunler/entegrasyon.md#saglayicilar) sayfasındadır. Yeni ad yalnız orada eklenir veya çıkarılır; Orbit ve Lojistik birkaç örnekle ona bağlanır. Senaryolarda gerçek marka yerine “A mağazası”, “taşıyıcı B” kullan.
 - **Kapalı ağ.** İşi dış dünyayla olan özellik kapalı ağda sunulmaz ve bu açıkça yazılır; dolambaçlı yol üretme. Kendi sunucusunda çalışmak kapalı ağ değildir.
