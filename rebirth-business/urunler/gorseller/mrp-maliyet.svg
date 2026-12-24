@@ -11,21 +11,21 @@
 <circle cx="520" cy="130" r="6" fill="#d0afff" stroke="none" stroke-width="1"/>
 <text x="536" y="135" font-size="16" font-weight="400" fill="#fafbfd" text-anchor="start">Genel üretim gideri</text>
 <text x="27" y="198" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Planlanan</text>
-<rect x="176" y="172" width="320.0" height="40" fill="#90c5ff" rx="5" stroke="none"/>
-<text x="337.0" y="198" font-size="15" font-weight="700" fill="#191b21" text-anchor="middle">2.000</text>
-<rect x="498.0" y="172" width="110.7" height="40" fill="#7fe3c3" rx="5" stroke="none"/>
-<text x="554.35" y="198" font-size="15" font-weight="700" fill="#191b21" text-anchor="middle">700</text>
-<rect x="610.7" y="172" width="78.5" height="40" fill="#d0afff" rx="5" stroke="none"/>
-<text x="650.95" y="198" font-size="15" font-weight="700" fill="#191b21" text-anchor="middle">500</text>
-<text x="849" y="198" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="end">3.200 TL</text>
+<rect x="176" y="172" width="402.2" height="40" fill="#90c5ff" rx="5" stroke="none"/>
+<text x="377.1" y="198" font-size="15" font-weight="700" fill="#191b21" text-anchor="middle">4.650</text>
+<rect x="580.2" y="172" width="60.5" height="40" fill="#7fe3c3" rx="5" stroke="none"/>
+<text x="610.5" y="198" font-size="15" font-weight="700" fill="#191b21" text-anchor="middle">700</text>
+<rect x="642.7" y="172" width="43.2" height="40" fill="#d0afff" rx="5" stroke="none"/>
+<text x="664.3" y="198" font-size="15" font-weight="700" fill="#191b21" text-anchor="middle">500</text>
+<text x="849" y="198" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="end">5.850 TL</text>
 <text x="27" y="266" font-size="16" font-weight="700" fill="#fafbfd" text-anchor="start">Gerçekleşen</text>
-<rect x="176" y="240" width="320.0" height="40" fill="#90c5ff" rx="5" stroke="none"/>
-<text x="337.0" y="266" font-size="15" font-weight="700" fill="#191b21" text-anchor="middle">2.000</text>
-<rect x="498.0" y="240" width="126.80000000000001" height="40" fill="#7fe3c3" rx="5" stroke="none"/>
-<text x="562.4" y="266" font-size="15" font-weight="700" fill="#191b21" text-anchor="middle">800</text>
-<rect x="626.8" y="240" width="86.55" height="40" fill="#d0afff" rx="5" stroke="none"/>
-<text x="671.0749999999999" y="266" font-size="15" font-weight="700" fill="#191b21" text-anchor="middle">550</text>
-<text x="849" y="266" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="end">3.350 TL</text>
+<rect x="176" y="240" width="402.2" height="40" fill="#90c5ff" rx="5" stroke="none"/>
+<text x="377.1" y="266" font-size="15" font-weight="700" fill="#191b21" text-anchor="middle">4.650</text>
+<rect x="580.2" y="240" width="69.2" height="40" fill="#7fe3c3" rx="5" stroke="none"/>
+<text x="614.8" y="266" font-size="15" font-weight="700" fill="#191b21" text-anchor="middle">800</text>
+<rect x="651.4" y="240" width="47.6" height="40" fill="#d0afff" rx="5" stroke="none"/>
+<text x="675.2" y="266" font-size="15" font-weight="700" fill="#191b21" text-anchor="middle">550</text>
+<text x="849" y="266" font-size="18" font-weight="700" fill="#fafbfd" text-anchor="end">6.000 TL</text>
 <path d="M26 309H854" fill="none" stroke="#3b404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
 <text x="28" y="347" font-size="17" font-weight="700" fill="#fafbfd" text-anchor="start">Fire   /   Profil kesimi</text>
 <text x="844" y="347" font-size="16" font-weight="700" fill="#ffd183" text-anchor="end">Şirket eşiğini aşan 2 m onay bekliyor</text>

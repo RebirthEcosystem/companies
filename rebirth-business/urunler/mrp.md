@@ -110,7 +110,7 @@ Fason boya, üretim iş emrindeki bir operasyondur. B-17 partisinin gidiş irsal
 
 ## Sandalye başına 150 TL fark nereden geldi?
 
-İş emri kapandığında maliyet kartı gerçekleşen kayıtlardan dolar. Reçeteye göre planlanan tutarı yanına aldığınızda ilk madde maliyetinin değişmediğini görürsünüz. Sandalye başına direkt işçilik 100 TL, genel üretim gideri payı 50 TL artmış. Birim maliyet 3.200 TL’den 3.350 TL’ye çıkmış.
+İş emri kapandığında maliyet kartı gerçekleşen kayıtlardan dolar. Reçeteye göre planlanan tutarı yanına aldığınızda ilk madde maliyetinin değişmediğini görürsünüz. Sandalye başına direkt işçilik 100 TL, genel üretim gideri payı 50 TL artmış. Birim maliyet 5.850 TL’den 6.000 TL’ye çıkmış.
 
 <img src="gorseller/mrp-maliyet.svg" width="800" alt="Birim maliyetin malzeme, işçilik ve genel üretim gideri payları karşılaştırılıyor. Profil kesimindeki 6 metre firenin 2 metresi şirket sınırını aşıyor.">
 
