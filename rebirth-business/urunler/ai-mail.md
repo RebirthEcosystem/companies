@@ -4,7 +4,7 @@
 
 Rebirth AI Mail, kişisel ve kurumsal posta kutularınızı bir araya getirir. Size verilen sözleri, beklenen yanıtları, yaklaşan ödemeleri ve riskleri yazışmalardan çıkarır. Rutin işleri hangi hesabınızda hangi ajana bırakacağınıza siz karar verirsiniz. Günün sonunda hangi işin tamamlandığını, nerede bir yanıt beklendiğini ve hangi kararın hâlâ size ait olduğunu görürsünüz.
 
-23 Aralık 2026 · [Rebirth Business](../README.md) · Temel uygulamalar
+26 Aralık 2026 · [Rebirth Business](../README.md) · Temel uygulamalar
 
 ## Sabah ilk bakış
 
@@ -148,9 +148,9 @@ Birden çok ajan çalışırken aynı işin aynı sürümü ikinci kez uygulanma
 
 ## Gönderimden önce ne değişti?
 
-Ajanın yazdığı dış iletiyi veya yorumlayarak seçtiği alıcıları siz onaylarsınız. [Toplu karar ekranında](../platform/karar-ve-onay.md#toplu-karar-ekranı) her alıcıya hangi metnin ve eklerin gideceğini görürsünüz. Ödeme sözü, teslim tarihi veya başka bir bağlayıcı taahhüt içeren yanıt ilgili yetkiliye gider. İlk temas, güvenlik ve hukuki kararlar insan incelemesinde kalır.
+Ajanın yazdığı dış iletiyi veya yorumlayarak seçtiği alıcıları başlangıçta siz onaylarsınız. Rutin bir işi ajana tamamen bırakmak sizin kararınızdır. [Toplu karar ekranında](../platform/karar-ve-onay.md#toplu-karar-ekranı) her alıcıya hangi metnin ve eklerin gideceğini görürsünüz. Ödeme sözü, teslim tarihi veya başka bir bağlayıcı taahhüt içeren yanıt ilgili yetkiliye gider. İlk temas, güvenlik ve hukuki kararlar insan incelemesinde kalır.
 
-Murat İnşaat’a gönderilecek 125.000 TL’lik hatırlatmayı onayladınız. Gönderimden önce bağlı [ERP](erp.md) kaydına 25.000 TL tahsilat işlendi. Önceki onay geçerliliğini yitirir. Yeni tutarı ve dayanağını incelersiniz. Borç kapanmışsa hatırlatmaya gerek kalmaz.
+Murat İnşaat’ın 125.000 TL’lik ödeme sözünü teyit eden yanıtı onayladınız. Gönderimden önce bağlı [ERP](erp.md) kaydına 25.000 TL tahsilat işlendi. Önceki onay geçerliliğini yitirir. Yeni tutarı ve dayanağını incelersiniz. Borç kapanmışsa yanıta gerek kalmaz.
 
 <img src="gorseller/mail-onay-degisikligi.svg" width="720" alt="Kısmi ödeme sonrası bakiye 125.000 TL’den 100.000 TL’ye indi. Güncel ileti yeniden onay bekliyor.">
 

@@ -2,7 +2,7 @@
 
 **Yapay zekâyla işine hâkim ol.**
 
-23 Aralık 2026
+26 Aralık 2026
 
 Rebirth Meridian, kişisel ve kurumsal hafızanızı oluşturduğunuz, bilgilerinizi ilişkilendirdiğiniz ve yapay zekâ ajanlarıyla birlikte çalıştığınız akıllı çalışma alanıdır. Kendi notlarınızı Rebirth’teki güncel iş kayıtlarıyla buluşturur, farklı görüşleri aynı masada tartışır ve aldığınız kararların sonuçlarını takip edersiniz.
 
@@ -76,7 +76,7 @@ Son sözü siz söylersiniz. Meridian, seçtiğiniz yolu, dayanaklarını ve aç
 
 ### Şimdi sormak ve düzenli çalıştırmak
 
-“Ödeme sözü veren müşterileri göster” dediğinizde ajan sizin yetkileriniz içinde çalışır ve önerisinin dayandığı yazışmayı gösterir. “Her pazartesi bu incelemeyi tekrarla” dediğinizde şirketi, çalıştıran kimliği ve onay koşullarını Meridian’da tanımlarsınız. İşi ortak zamanlayıcı çalıştırır; Rebirth Otomasyon ürününü almanız gerekmez. Akış siz çevrimdışıyken de çalışabilir. Ajanın seçtiği alıcılara dış ileti gönderilmesi insan onayı bekler.
+“Ödeme sözü veren müşterileri göster” dediğinizde ajan sizin yetkileriniz içinde çalışır ve önerisinin dayandığı yazışmayı gösterir. “Her pazartesi bu incelemeyi tekrarla” dediğinizde şirketi, çalıştıran kimliği ve onay koşullarını Meridian’da tanımlarsınız. İşi ortak zamanlayıcı çalıştırır; Rebirth Otomasyon ürününü almanız gerekmez. Akış siz çevrimdışıyken de çalışabilir. Ajanın seçtiği alıcılara dış ileti gönderilmesi başlangıçta insan onayı bekler; yetkili kişi bu adımı ajana bırakabilir.
 
 ## Kararı işe, sonucu hafızaya aktarın
 

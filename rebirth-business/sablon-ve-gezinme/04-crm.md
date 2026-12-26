@@ -95,7 +95,7 @@ Sıra (ERP ile aynı): birincil · dönüşümler · gönder · Daha fazla · İ
 | Kayıt | Birincil | Dönüşümler | Gönder | Daha fazla |
 |---|---|---|---|---|
 | Fırsat taslağı | Kesinleştir (tutar aralığı, aşama, kapanış dönemi) | Mevcut fırsatla birleştir · **Ele** (neden zorunlu, M) | — | Kaynak yazışmayı aç · Sil |
-| Fırsat | Aşamayı ilerlet (kanıt ister; kanıtsızsa gerekçe) | **Teklif hazırla** (Ticari Çekirdek teklifi; cari gerekiyorsa açılmasını önerir) · Kapat | Teklifi gönder (İletişim Merkezi; ajan yazdıysa insan onayı) | **Ertele** (yeniden değerlendirme tarihi zorunlu; fırsat açık kalır, ilgili dönem tahmininden çıkar) · Ekip ekle · Sahibini değiştir · Görüşme kaydet · Göreve dönüştür (WORK) · Geçmiş |
+| Fırsat | Aşamayı ilerlet (kanıt ister; kanıtsızsa gerekçe) | **Teklif hazırla** (Ticari Çekirdek teklifi; cari gerekiyorsa açılmasını önerir) · Kapat | Teklifi gönder (İletişim Merkezi; ajan yazdıysa başlangıçta insan onayı, İ4) | **Ertele** (yeniden değerlendirme tarihi zorunlu; fırsat açık kalır, ilgili dönem tahmininden çıkar) · Ekip ekle · Sahibini değiştir · Görüşme kaydet · Göreve dönüştür (WORK) · Geçmiş |
 | Hesap | Hesap planını düzenle (roller, tarihli) | Fırsat aç | — | Cari kartı (Y1) · Talepler (Destek Masası, yetkiyle) · Kişi ve Kuruluş kartı |
 | Tahmin (temsilci) | Taahhüdü gönder | — | — | Önceki sürümle karşılaştır |
 | Tahmin (müdür) | Düzeltme gir (taahhüdü değiştirmez) | — | — | Sürümler |
@@ -149,7 +149,7 @@ Telefonda fırsat kartının eylemleri: Ara · E-posta · Not · Aşama. Tahmin 
 | İlk kez kullanan işletme sahibi | İlk fırsatı açıp teklif göndermek | Bugün'deki CRM hedefleri: ilk müşterini ekle · ilk fırsatını oluştur · ilk görüşmeni kaydet · ilk teklifini hazırla (T2a; Home aynı ilerlemeyi gösterir) | Tamamlanır. Cari yoksa teklif cari açmayı önerir; tahmin, tescil ve grup görünmez |
 | Deneyimli operasyon çalışanı | Haftada 60 fırsat güncellemek | Pano + `Shift →` + `N` | Hızlı; aşama kanıt sorusu klavyeyle yanıtlanabilmeli (test edilecek) |
 | Kurumsal yönetici | Ekip tahmini, temsilci devri, grup görünümü | Tahmin · Grup görünümü · devir Yönetim Merkezi'nde (`crm.md#devir`) | Ulaşılır; devir CRM'de değil Yönetim Merkezi'nde (A3) |
-| Yapay zekâya iş devreden | "Bu hafta hareketsiz kalan fırsatlarım için takip e-postası hazırla" | AI Asistan → taslaklar → insan onayıyla gönderim | Menü bilmeden başlar; gönderim insan onaylı |
+| Yapay zekâya iş devreden | "Bu hafta hareketsiz kalan fırsatlarım için takip e-postası hazırla" | AI Asistan → taslaklar → onayla gönderim; yetki verildiyse kendiliğinden (İ4) | Menü bilmeden başlar; gönderimin sınırını işletme çizer |
 
 ## 13. Kapanan sorular
 

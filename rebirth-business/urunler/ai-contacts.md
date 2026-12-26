@@ -4,7 +4,7 @@
 
 Rebirth AI Contacts, telefon rehberinizi kişisel ve profesyonel ilişki hafızanıza dönüştürür. Adını unuttuğunuz birini birlikte yaptığınız işten bulur, son konuşmanızda kimin ne söz verdiğini görür, bir sonraki görüşmeye hazırlanırsınız. İsterseniz üç tedarikçiden fiyat toplama işini de asistana devredersiniz. Kimlerle, hangi koşullarda iletişim kuracağına siz karar verirsiniz.
 
-23 Aralık 2026 · [Rebirth Business](../README.md) · Katman 4a · Temel uygulamalar
+26 Aralık 2026 · [Rebirth Business](../README.md) · Katman 4a · Temel uygulamalar
 
 ## Adı aklınızdan çıktıysa işi tarif edin
 
@@ -155,7 +155,7 @@ Dış asistan varsayılan olarak yalnızca izinli bilgiyi okur. Düzeltme önere
 
 <img src="gorseller/contacts-teklif.svg" width="800" alt="Üç yanıttan yalnız biri koşulları karşılıyor. Nakliye bilgisi eksik ve belirsiz yanıtlar açık kalıyor.">
 
-Asistan kendini tanıtır ve kimin adına yazdığını açıklar. Özel kişilere hazırlanan mesajı siz gönderirsiniz. İşletmelere giden yapay zekâ metni ve ajanın seçtiği alıcılar için insan onayı gerekir. [Toplu karar ekranında](../platform/karar-ve-onay.md) üç talebi birlikte inceleyebilirsiniz. Yetki, alıcı veya koşullar değişirse yeniden onay istenir. Karşı taraf görüşmeyi reddederse iletişim durur. Beklenmeyen ödeme veya taahhüt talebi size döner.
+Asistan kendini tanıtır ve kimin adına yazdığını açıklar. Özel kişilere hazırlanan mesajı siz gönderirsiniz. İşletmelere giden yapay zekâ metni ve ajanın seçtiği alıcılar başlangıçta onayınızı bekler. Belirli bir iş için asistana onaysız gönderme yetkisi verebilir, bu yetkiyi istediğiniz an geri alabilirsiniz. [Toplu karar ekranında](../platform/karar-ve-onay.md) üç talebi birlikte inceleyebilirsiniz. Yetki, alıcı veya koşullar değişirse yeniden onay istenir. Karşı taraf görüşmeyi reddederse iletişim durur. Beklenmeyen ödeme veya taahhüt talebi size döner.
 
 “Bakarız” yanıtı açık kalır. Nakliye hariç fiyatla nakliye dahil teklif ayrı görünür. Sonuçta hangi yanıtın hangi koşulu karşıladığını kaynağından kontrol edersiniz. [Otomasyon hizmeti](../platform/hizmetler.md) onayı izler. Tasarruf özetinde ölçülen süre ile tahmini kazanım ayrı gösterilir.
 

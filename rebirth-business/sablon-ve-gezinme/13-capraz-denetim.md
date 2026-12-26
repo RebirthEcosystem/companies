@@ -2,7 +2,7 @@
 
 Taslak 3 (23 Aralık): telefon tablosu, kısa kodlar, yollar ve açık kalanlar yeni kararlarla eşitlendi. Bölüm 1 ve 9 22 Aralık'ın kaydıdır, değiştirilmedi.
 
-22 Aralık 2026 · Tur 8; ChatGPT değerlendirmesi işlendi, sonuçlar bölüm 9'da. 00, 01 ve 03–12 birlikte okundu (02 tarihseldir); birbirini tutmayan yerler ilgili belgede **düzeltildi**. Bu belge neyin değiştiğini, neyin denetlendiğini ve neyin açık kaldığını yazar. Prototip işi [14](14-prototip-briefi.md)'tedir.
+26 Aralık 2026 · Tur 8; ChatGPT değerlendirmesi işlendi, sonuçlar bölüm 9'da. 00, 01 ve 03–12 birlikte okundu (02 tarihseldir); birbirini tutmayan yerler ilgili belgede **düzeltildi**. Bu belge neyin değiştiğini, neyin denetlendiğini ve neyin açık kaldığını yazar. Prototip işi [14](14-prototip-briefi.md)'tedir.
 
 **Sınır:** Denetim kâğıt üzerindedir. Kullanıcı testi, gerçek klavye ve tarayıcı sınaması yapılmadı.
 
@@ -112,7 +112,7 @@ Her yol ekran ekran yürütüldü. "Boşluk" bulunanlar düzeltildi.
 | Kayda uygulanan işlem kaydın şirketinde yapılır | Evet (06 §4) |
 | Uygulama değiştirmek çalışma şirketini değiştirmez | Evet |
 | Toplu işlem tek şirkette | Evet (06, 08, 09) |
-| Ajan yetki veremez, kendi önerisini onaylayamaz, dışarı kendiliğinden göndermez | Evet; ortak kural oldu (**İ4**). Önceden yetkilendirilmiş kural otomatik çalışabilir; ajanın yazdığı ya da alıcısını seçtiği dış ileti insan onayı bekler |
+| Ajan yetki veremez, kendi önerisini onaylayamaz, dışarı kendiliğinden göndermez | Evet; ortak kural oldu (**İ4**). Önceden yetkilendirilmiş kural otomatik çalışabilir; ajanın yazdığı ya da alıcısını seçtiği dış ileti başlangıçta insan onayı bekler, işletme bu yetkiyi ajana verebilir (26 Aralık) |
 | Yönetmek okumak değildir | Evet (07, 11 §6.4, 12 §2.3) |
 | Fiyatı görmek ayrı yetkidir | Evet (07 §4.1); Pazarlama ve POS'taki fiyat bundan farklıdır, satış fiyatıdır |
 

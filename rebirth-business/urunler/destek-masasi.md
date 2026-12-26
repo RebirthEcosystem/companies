@@ -2,7 +2,7 @@
 
 **Talebi, görüşme geçmişini ve ilgili ticari kayıtları aynı ekranda görün.**
 
-23 Aralık 2026
+26 Aralık 2026
 
 Rebirth Destek Masası, müşterilerinize, bayilerinize ve çalışanlarınıza verdiğiniz desteği tek merkezden yönetmenizi sağlar. Farklı kanallardan gelen mesajları bir arada görür, her talebi doğru ekibe atar ve ilk temastan çözümün doğrulanmasına kadar takip edersiniz.
 
@@ -74,7 +74,7 @@ Tedarikçinize veya başka bir birime talebin içinden **Dışarıya sor** ile y
 
 [Rebirth AI Asistan](../platform/rebirth-ai.md) görüşmeyi özetler, ilgili bilgi bankası makalelerini bulur ve çözüm önerileri sunar. Örnekte temsilci, gelen fotoğrafı M2 menteşe kontrolü makalesiyle birlikte değerlendirir. Makaleyi müşteriye açabilir ya da yalnız ekibinize gösterebilirsiniz. Ajan, yerinde inceleme için bayiden uygun gün isteyen bir yanıt hazırlar. Bu incelemeyi [Meridian](meridian.md) içinde ilgili ürün sayfasıyla birlikte sürdürebilirsiniz.
 
-**Ajanın hazırladığı yanıtta gönderim kararı temsilcidedir.** Tutar, teslim tarihi veya ödeme sözü içeren bir taahhüt için ilgili karar yetkisi gerekir. [Önceden yetkilendirilmiş bir alındı bildirimi](iletisim.md) ise tanımlı kural ve şablonla otomatik gönderilebilir.
+**Ajanın hazırladığı yanıtta gönderim kararı başlangıçta temsilcidedir.** İşletme, belirlediği talep türlerinde yanıtı ajana bırakabilir; “şikâyet varsa temsilciye getir” gibi koşullar ekler. Tutar, teslim tarihi veya ödeme sözü içeren bir taahhüt için ilgili karar yetkisi gerekir. [Önceden yetkilendirilmiş bir alındı bildirimi](iletisim.md) ise tanımlı kural ve şablonla otomatik gönderilebilir.
 
 Taslağı inceleyin, düzenleyin ve ilgili şirketin yetkili hesabından yanıtlayın. Kanalın izin verdiği ölçüde görüşmeyi aynı hat üzerinden sürdürün. Başka kanaldan devam ettiğinizde de yanıtı ilgili taleple ilişkilendirin.
 

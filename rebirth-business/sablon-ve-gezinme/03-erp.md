@@ -234,7 +234,7 @@ Eylem çubuğunun sırası her kayıtta aynıdır (Ö): **birincil eylem** · **
 | Teklif | Kaydet · Onaya gönder | Siparişe çevir · Yeni sürüm | Gönder (İletişim Merkezi) · **Çıktı al** | Kopyala · İptal · Geçmiş |
 | Satış siparişi | Kesinleştir | Sevk et · Faturala | Sipariş teyidi gönder | Rezervasyonları gör · Kısmi kapat · İptal |
 | Satış faturası | Kesinleştir | İade al · **İptal ya da düzeltme** (ülke paketinin izin verdiği yolla) · Kur farkı faturası (dövizliyse) · **Fiyat farkı faturası** · **Vade farkı faturası** (M; ayrı işlemlerdir, hesap ülke paketinden) | e-Belge gönder · **Çıktı al** | Tahsil et · **Ödeme bağlantısı gönder** ([17 §2](17-ortak-yetenekler.md#y2)) · **Tekrarla** (bir kez ya da tarihli taslak, M) · e-Belge geçmişi (sekme) |
-| Alış siparişi | Kesinleştir | Mal kabul · Alış faturası | Tedarikçiye gönder | Fark denetimi (ERP 07) |
+| Alış siparişi | Kesinleştir | Mal kabul · Alış faturası | Tedarikçiye gönder (onaydan ayrı adım; gönderilmeyen sipariş beklenen stokta "sipariş gönderilmedi" notu taşır, M 26 Aralık) | Fark denetimi (ERP 07) |
 | Satın alma talebi | Onaya gönder | **Teklif iste** · Siparişe çevir | Tedarikçiye gönder | Kaynağını gör |
 | Tedarikçi teklifi | **Karşılaştır** (aynı talebin teklifleri yan yana) | Siparişe çevir | — | Reddet (nedenli) |
 | Mal kabul · Alış faturası | Kesinleştir | **İade et** | Çıktı al | Kabulü düzelt (yanlış girişin düzeltmesidir, iade değildir) |

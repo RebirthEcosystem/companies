@@ -1,6 +1,6 @@
 # Örnek veri kartı
 
-23 Aralık 2026 · [Rebirth Business](README.md) · [Sözlük](sozluk.md) · [Katalog çalışma rehberi](readme_for_agents.md)
+26 Aralık 2026 · [Rebirth Business](README.md) · [Sözlük](sozluk.md) · [Katalog çalışma rehberi](readme_for_agents.md)
 
 **Katalog örnekleri aynı şirketler, kişiler, ürünler ve kayıtlar üzerinden anlatılır.** Bu kart onların tek tanımıdır. Bir sayfada yeni örnek gerekiyorsa önce buraya bakın; aynı kayıt numarası her sayfada aynı kaydı göstermeli.
 
@@ -21,7 +21,8 @@
 | Ekin Bayi | Mobilya A.Ş.'nin bayisi | B2B, Lojistik, Destek, Servis, MRP |
 | Atlas Yapı | Mobilya A.Ş.'nin kurumsal müşterisi, kendi onay eşiği var | B2B, Kişi ve Kuruluş |
 | Deniz Otelcilik | Otel müşterisi; restoran, lobi ve teras projeleri | CRM, Karar ve Onay, Tezgâh, WORK |
-| Murat İnşaat | Ödeme sözü veren müşteri | AI Mail, ERP, Otomasyon |
+| Murat İnşaat | Ödeme sözü veren müşteri; sözünün tarihi (25 Aralık) geçmeden hatırlatma gitmez | AI Mail, ERP, Otomasyon |
+| Ardıç Restoran | Vadesi 10 Kasım’da dolan 125.000 TL açık bakiyesi, sözü ve itirazı olmayan müşteri; `muhasebe@ardicrestoran.example` | Otomasyon |
 
 ## Farklı sektörler
 
@@ -128,6 +129,7 @@ Ekranların günü 23 Aralık 2026 Çarşamba’dır; 23 Aralık’tan önceki v
 | G-204 | S-100'ün ilk gönderisi, 50 adet, 23 Aralık. K1 16.15'te Hakan Er'e teslim edildi; K2'nin son okutması 14.40. Sorunun talebi #2186. | Lojistik, Destek Masası |
 | S-091, S-094 | M2'nin dağıtım merkezinde ayrılmış 35 adedi: S-091 Atlas Yapı 20 adet (18 Aralık), S-094 İnşaat A.Ş. 15 adet (21 Aralık). | ERP |
 | SA-2026-00398 | Onaylı satın alma; dağıtım merkezinin beklenen 50 adet M2'si, tahmini mal kabulü 28 Aralık. Onay bekleyen SA-2026-00421 ayrı kayıttır ve beklenen stoka girmez. | ERP |
+| SA-2026-00421 | Tedarikçi A’dan 50 adet M2, birim 6.000 TL, toplam 300.000 TL + KDV; teslim yeri ana depo; onay bekliyor. | Bildirim, ERP |
 | S-184 | Antalya mağazasında satılan T4 masa siparişi, 2.000 TL kaporayla. | POS |
 | Satış 184 | Kasa 02'de dört M2 ceviz: 40.000 TL, %8 indirimle 36.800 TL. Masa kaporasıyla müşteri bugün 38.800 TL öder. | POS |
 | S-240 | Sitede dört M2 ceviz: 4 × 9.500 = 38.000 TL. | E-Ticaret |
@@ -137,7 +139,7 @@ Ekranların günü 23 Aralık 2026 Çarşamba’dır; 23 Aralık’tan önceki v
 | F-3187 | S-100’ün ilk sevkiyatının (İR-01, 50 adet) faturası; 50 × 8.000 = 400.000 TL. 23 Aralık 14.30’da kesilir, vadesi 22 Ocak 2027. e-Fatura’nın teslim bilgisi 14.32’den sonra bekler. | ERP |
 | F-3050 | Atlas Yapı’ya Türk lirası fatura: 4 M2 (40.000 TL) + 20 H-20 (1.000 USD) + 10 m K-7 (300 EUR); örnek kurlar 40 ve 45; toplam 93.500 TL = 2.337,50 USD. Cari dolar takipli; ödeme kuru 42 → 4.675 TL kur farkı. Vadesi 11 Aralık; 23 Aralık’ta 12 gün gecikmiş ve açık. | ERP |
 | F-3054 | Kasımda satılan 12 adet M2; 12 × 8.000 = 96.000 TL. Maliyet fişi M-262, K-14 yüzünden 72.000 TL’yi yanlış hesaba yazar. Aynı kuralla işlenen öteki fişler: M-266 (6 adet, 36.000 TL) ve M-274 (2 adet, 12.000 TL). | ERP |
-| SA-2026-00371 | Tedarikçi A’dan 50 adet M2, birim 6.000 TL, 30 Kasım. Mal kabulü MK-0187’de 48 adet gelir (14 Aralık, irsaliye Tİ-0871); alış faturası TA-2026-0412 50 adet, 300.000 TL’dir. 2 adet, 12.000 TL fark. | ERP |
+| SA-2026-00371 | Tedarikçi A’dan 50 adet M2, birim 6.000 TL, 30 Kasım. Mal kabulü MK-0187’de 48 adet gelir (14 Aralık, irsaliye Tİ-0871); alış faturası TA-2026-0412 50 adet, 300.000 TL’dir. 2 adet, 12.000 TL fark. Tutarlar KDV hariçtir. | ERP |
 | F-1048 | 28 Aralık'ta kesilip 15 Ocak'ta tahsil edilen fatura. | ERP |
 | F-2048 | Murat İnşaat'ın ödeme sözüne bağlı fatura; 125.000 TL, 25.000 TL tahsilattan sonra 100.000 TL açık; vadesi 9 Aralık. | AI Mail, Otomasyon |
 | F-1712 | Deniz Otelcilik'in 14 Ekim 2026 tarihli satış faturası; 6 adet M2 ceviz × 9.200 TL = 55.200 TL. Müşterinin son ödediği birim fiyat. | Tezgâh |

@@ -32,7 +32,7 @@ Kitleyi tarihli bir sorgu olarak saklarsınız. Ürün grubu, kanal, satış, ia
 
 <img src="gorseller/pazarlama-asistan.svg" width="800" alt="Asistan önerisini M2 satışı ve son 12 ayın kayıtlarıyla açıklıyor. Yeniden alışveriş zamanı tahmin, alıcılar ve mesaj insan incelemesinde.">
 
-Yeterli veri yoksa yeniden alışveriş zamanı veya müşteri kaybı riski gösterilmez. Asistan yalnızca erişebildiğiniz kişileri önerir. Alışverişlerden sağlık, inanç veya yaşam durumu çıkarımı yapmaz. Ajan alıcıları yorumlayarak seçtiğinde veya müşteriye gidecek metni yazdığında insan onayı gerekir. Ajan kendi önerdiği gönderimi onaylayamaz.
+Yeterli veri yoksa yeniden alışveriş zamanı veya müşteri kaybı riski gösterilmez. Asistan yalnızca erişebildiğiniz kişileri önerir. Alışverişlerden sağlık, inanç veya yaşam durumu çıkarımı yapmaz. Ajan alıcıları yorumlayarak seçtiğinde veya müşteriye gidecek metni yazdığında gönderim başlangıçta insan onayı bekler. İşletme isterse belirlediği sınır içinde bu işi ajana bırakır. Ajan kendi önerdiği gönderimi onaylayamaz.
 
 ### Mesajdaki %10 nereden geliyor?
 

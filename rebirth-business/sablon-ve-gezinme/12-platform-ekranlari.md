@@ -2,7 +2,7 @@
 
 Taslak 3 (23 Aralık): dış inceleme ve Mustafa'nın onayları işlendi. **M** 23 Aralık'ta onaylanan yeni davranıştır.
 
-23 Aralık 2026 · Tur 7; ChatGPT değerlendirmesi ve Mustafa'nın iki kararı işlendi, sonuçlar bölüm 18'de. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.7'ye, [ortak ekranlara](06-ortak-ekranlar.md) ve [yönetim ailesine](07-yonetim.md) dayanır; onlarda yazılan burada yinelenmez.
+26 Aralık 2026 · Tur 7; ChatGPT değerlendirmesi ve Mustafa'nın iki kararı işlendi, sonuçlar bölüm 18'de. Çalışma belgesi; bu klasör dışında hiçbir depoya aktarılmaz. [Ortak kurallar](01-ortak-gezinme-kurallari.md) Sürüm 1.7'ye, [ortak ekranlara](06-ortak-ekranlar.md) ve [yönetim ailesine](07-yonetim.md) dayanır; onlarda yazılan burada yinelenmez.
 
 **Kapsam:** [Otomasyon](#otomasyon) · [Entegrasyon Merkezi](#entegrasyon) · [Veri Entegrasyon Stüdyosu](#studyo) · [Çıktı Merkezi](#cikti) · [İletişim Merkezi](#iletisim) · [Satış ve Yayın Noktaları](#noktalar) · [Sistem Sağlığı](#saglik) · [Node Admin](#node) · [Merkez Paneli ve Lisans Merkezi](#merkez) · [Login](#login) · [Rebirth Status](#status). Bir ekranı yapan yalnız bölüm 1–2'yi ve o ekranın bölümünü okur.
 
@@ -141,7 +141,7 @@ Form ile tasarımcı **aynı akışın iki görünümüdür**; formla kurulan ta
 - **Onay adımının** süresi ve vekili ayarındadır; süre dolması **onay sayılmaz** (K).
 - **Bekle** bitince koşullar yeniden kontrol edilir. **Olmazsa** yalnız kesin başarısızlıkta çalışır; yanıt gelmemesi başarısızlık değildir, **Belirsiz** ayrı yazar ve ödeme ile e-belgede yeniden denenmez.
 - Adımın **tekrar politikası** ayarında okunur; onu işlemin sahibi uygulama belirler, akışı kuran gevşetemez (K).
-- Dış gönderim adımında üç soru kutusu durur: ne, kime, ne zaman. Ajan alıcı seçiyor ya da metin yazıyorsa **insan onayı adımı kaldırılamaz** (K).
+- Dış gönderim adımında üç soru kutusu durur: ne, kime, ne zaman. Ajan alıcı seçiyor ya da metin yazıyorsa insan onayı adımı **hazır gelir**; yetkili yönetici kaldırabilir ya da koşula bağlayabilir, kaldırmadan önce sonucu görür (M, 26 Aralık; İ4).
 
 ### 3.4 Kayıt eylemleri
 
@@ -582,7 +582,7 @@ Kâğıt üzerinde yürütüldü.
 | İlk kez kullanan işletme sahibi | Eski programdan ürünlerini taşımak | Ürünler listesinde İçe aktar; dört adım. **Risk:** geçmiş hareketleri de taşımak isterse Geçiş Asistanı'na geçmesi gerekir; 1. adım bunu sormalı |
 | Deneyimli operasyon çalışanı | Günde 60 irsaliye basmak | `Alt P` · `Enter`; tasarım ekranını hiç görmez |
 | Kurumsal yönetici | "Kargo bağlantısı kesik" uyarısı | Uyarı yetkiyse Bağlantılarım'a, teknikse Entegrasyon Merkezi'ne gider. **Risk:** nedeni uyarı belirlemeli; kullanıcı seçmemeli |
-| Yapay zekâya iş devreden | Ajanlı destek akışı kurmak | Tasarımcıda onay adımı kaldırılamaz; taslak yanıt temsilcide |
+| Yapay zekâya iş devreden | Ajanlı destek akışı kurmak | Tasarımcıda onay adımı hazır gelir, yetkili yönetici kaldırabilir (İ4); taslak yanıt başlangıçta temsilcide |
 
 ## 17. En sık işlemler (R2)
 

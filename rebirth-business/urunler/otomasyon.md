@@ -2,7 +2,7 @@
 
 **İş akışlarınızı kod yazmadan kurun.**
 
-23 Aralık 2026
+26 Aralık 2026
 
 **Rebirth Otomasyon, kaynak ile hedef arasındaki işleyişi yönetir.** Akışı başlatan olayı veya zamanı seçer, hangi koşulda hangi uygulamanın ne yapacağını belirlersiniz. Görsel tasarımcıda uygulama işlemlerini, yapay zekâ ajanlarını ve insan onaylarını birbirine bağlar, her adımın sonucunu izlersiniz.
 
@@ -85,30 +85,30 @@ Bir [AI Mail](ai-mail.md#gelen-e-postadan-iş-kaydına) iletisinde “siparişi 
 
 ## Hangi gönderim otomatik yapılır?
 
-Akışı kurarken üç soruyu yanıtlayın. **Ne gönderilecek? Kime? Ne zaman?** Önceden onaylanmış bir şablon kullansanız bile alıcıyı seçmek için ajan müşteri yazışmalarını yorumluyorsa gönderim insan kararı bekler.
+Akışı kurarken üç soruyu yanıtlayın. **Ne gönderilecek? Kime? Ne zaman?** Önceden onaylanmış bir şablon kullansanız bile alıcıyı seçmek için ajan müşteri yazışmalarını yorumluyorsa gönderim başlangıçta insan kararı bekler. Bu adımı ajana tamamen bırakmak veya bir koşula bağlamak işletmenin kararıdır.
 
 | Örnek | Gönderim kararı |
 |---|---|
 | Kargo çıkışı kaydedilince sipariş sahibine onaylı takip mesajı | Önceden yetkilendirilmiş kural otomatik gönderebilir. |
 | Vadesi 15 günden fazla geçmiş, açık bakiyesi 10.000 TL üzerinde, itirazı olmayan ve son 7 günde hatırlatma almayan müşterilere onaylı şablon | Alıcı, içerik ve zaman kesin kurallarla belirlenmişse ve şirket izin verdiyse otomatik gönderilebilir. |
-| Ajan ödeme sözlerini ve yazışmaları yorumlayarak alıcı öneriyor | Yetkili kişi alıcıları ve gönderilecek iletileri birlikte inceler. |
-| Alıcılar belli, yanıtı ajan yazıyor | Dış gönderim insan onayı bekler. Ticari veya mali taahhüt için ilgili karar yetkisi de gerekir. |
+| Ajan ödeme sözlerini ve yazışmaları yorumlayarak alıcı öneriyor | Başlangıçta yetkili kişi alıcıları ve gönderilecek iletileri birlikte inceler. |
+| Alıcılar belli, yanıtı ajan yazıyor | Dış gönderim başlangıçta insan onayı bekler. İşletme bu yetkiyi ajana verebilir; ticari veya mali taahhüt için ajanın ilgili işlem izni de gerekir. |
 
 ## Toplu karar ekranı
 
 Otomasyon, tahsilat akışındaki önerileri [ortak toplu karar ekranına](../platform/karar-ve-onay.md#toplu-karar-ekranı) getirir. Satın alma taleplerini ERP’de incelerken de aynı ekranı kullanabilirsiniz.
 
-Pazartesi sabahı ajan 248 müşterinin açık bakiyelerini ve yazışmalarını inceler. **37 müşteriye hatırlatma önerir.** Ödeme sözü bulunan 12 müşteriyi bekletir, açık itirazı olan 8 müşteriyi incelemeye ayırır. Kalan 191 müşteri için işlem gerekmez.
+Pazartesi sabahı ajan 248 müşterinin açık bakiyelerini ve yazışmalarını inceler. **37 müşteriye hatırlatma önerir.** Ödeme sözü bulunan 12 müşteriyi bekletir; 25 Aralık’ta ödeyeceğini yazan Murat İnşaat bunlardan biridir. Açık itirazı olan 8 müşteriyi incelemeye ayırır. Kalan 191 müşteri için işlem gerekmez.
 
-<img src="gorseller/otomasyon-toplu-karar.svg" width="720" alt="248 müşteriden 37’si için toplam 1.284.500 TL açık bakiye var. Antalya Mobilya ve Murat İnşaat seçili. İkisinin toplamı 173.000 TL.">
+<img src="gorseller/otomasyon-toplu-karar.svg" width="720" alt="248 müşteriden 37’si için toplam 1.284.500 TL açık bakiye var. Antalya Mobilya ve Ardıç Restoran seçili. İkisinin toplamı 173.000 TL.">
 
 **Önerinin nedenini açın.** Deniz Ticaret’in itirazına bağlı kaydı, Akdeniz Gıda’nın ödeme sözü verdiği e-postayı veya bir müşterinin son tahsilatını inceleyin. İstisnaları bekletebilir, seçimden müşteri çıkarabilir veya incelemeyi erteleyebilirsiniz.
 
 ### İki müşteriyi seçin, iki ayrı iletiyi görün
 
-Antalya Mobilya ve Murat İnşaat’ı seçtiğinizde 37 önerinin içinden yalnızca bu iki gönderim önizlemeye gelir. Gönderen şirket ve hesabı, alıcı adreslerini, şablon sürümünü, ekleri ve her müşteriye özel metni kontrol edin.
+Antalya Mobilya ve Ardıç Restoran’ı seçtiğinizde 37 önerinin içinden yalnızca bu iki gönderim önizlemeye gelir. Gönderen şirket ve hesabı, alıcı adreslerini, şablon sürümünü, ekleri ve her müşteriye özel metni kontrol edin.
 
-<img src="gorseller/otomasyon-toplu-onay.svg" width="720" alt="Mobilya A.Ş. finans hesabından Antalya Mobilya’ya 48.000 TL ve Murat İnşaat’a 125.000 TL için iki ayrı hatırlatma hazırlanıyor.">
+<img src="gorseller/otomasyon-toplu-onay.svg" width="720" alt="Mobilya A.Ş. finans hesabından Antalya Mobilya’ya 48.000 TL ve Ardıç Restoran’a 125.000 TL için iki ayrı hatırlatma hazırlanıyor.">
 
 **2 iletiyi onayla** komutu yalnızca gördüğünüz iki gönderimi kapsar. Diğer 35 öneri için izin vermez. Her müşteriye kendi iletisi gider. Bu karar bir sonraki pazartesiye taşınmaz.
 

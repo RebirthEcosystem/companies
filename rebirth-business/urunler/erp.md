@@ -2,7 +2,7 @@
 
 **Her rakamın nasıl oluştuğunu görün. İşlemin izini sürün, aynı yerden harekete geçin.**
 
-23 Aralık 2026 · [Rebirth Business](../README.md) · [Tezgâh](../platform/tezgah.md) · [Satıştan tahsilata](#belge-akisi) · [Dövizli işlemler](#doviz) · [Raporlama](#analiz)
+26 Aralık 2026 · [Rebirth Business](../README.md) · [Tezgâh](../platform/tezgah.md) · [Satıştan tahsilata](#belge-akisi) · [Dövizli işlemler](#doviz) · [Raporlama](#analiz)
 
 Rebirth ERP, işletmenizin satıştan tahsilata ve satın almadan ödemeye uzanan işlerini aynı ticari kayıtlar üzerinden yürütmenizi sağlar. Bir bayi siparişinin ne kadarını teslim ettiğinizi, hangi satırları faturaladığınızı ve hangi alacakların açık kaldığını aynı işlemden izlersiniz. Ürün, fiyat, cari hesap, stok ve finans bilgilerine ihtiyaç duyduğunuz yerde ulaşır, genel muhasebe ve elektronik belge süreçlerini bu kayıtlarla birlikte yönetirsiniz.
 
@@ -110,7 +110,7 @@ Müşteriniz faturayı kartla ödemek isterse faturadan **ödeme bağlantısı**
 
 ## 07 · Sipariş ettiğim, teslim aldığım ve faturalanan miktarlar aynı mı?
 
-Satın alma talebinden tedarikçi tekliflerine geçer, fiyat ve teslim koşullarını karşılaştırarak siparişi oluşturursunuz. M2 için beklenen 50 sandalyenin 48’i geldi, tedarikçi 50’sini faturaladı. **Eşleşme masası**, tanımlı toleransı aşan iki adetlik farkı sipariş, mal kabulü ve alış faturasıyla birlikte gösterir. Eksik teslimatı takip eder veya tedarikçiden düzeltme istersiniz.
+Satın alma talebinden tedarikçi tekliflerine geçer, fiyat ve teslim koşullarını karşılaştırarak siparişi oluşturursunuz. **Siparişin onaylanması tedarikçiye gönderildiği anlamına gelmez;** gönderim ayrı adımdır. Onaylanıp henüz gönderilmemiş sipariş, beklenen miktarda “sipariş gönderilmedi” notuyla görünür. M2 için beklenen 50 sandalyenin 48’i geldi, tedarikçi 50’sini faturaladı. **Eşleşme masası**, tanımlı toleransı aşan iki adetlik farkı sipariş, mal kabulü ve alış faturasıyla birlikte gösterir. Eksik teslimatı takip eder veya tedarikçiden düzeltme istersiniz.
 
 <img src="gorseller/erp-07-eslesme.svg" width="840" alt="50 sipariş ve 50 fatura karşısında 48 kabul. İkinci kabulde 2 adet daha gelir. Eşleşmeden sonra ödeme açık borca bağlanır.">
 

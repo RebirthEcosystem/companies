@@ -60,7 +60,7 @@ Taşıyıcı paletleri teslim aldığında [İletişim Merkezi](iletisim.md) ön
 
 Her olayın kaynağı ve güncelleme zamanı görünür. Yinelenen bildirim yeni hareket oluşturmaz. Gecikmiş bir aktarma kaydı, teslim edilen koliyi yeniden yolda göstermez.
 
-**İstisna masası** hareketsiz, adresi hatalı, hasarlı veya teslim edilemeyen gönderileri sorumlu kişinin [İşlerim](../platform/islerim.md) listesine taşır. [AI Asistan](../platform/ai-asistan.md) “72 saattir hareket görmeyen 12 gönderinin 9’u aynı aktarma merkezinde” dediğinde bu dokuz kaydı açabilirsiniz. Müşteriye gidecek yorum içeren açıklamayı insan onaylar.
+**İstisna masası** hareketsiz, adresi hatalı, hasarlı veya teslim edilemeyen gönderileri sorumlu kişinin [İşlerim](../platform/islerim.md) listesine taşır. [AI Asistan](../platform/ai-asistan.md) “72 saattir hareket görmeyen 12 gönderinin 9’u aynı aktarma merkezinde” dediğinde bu dokuz kaydı açabilirsiniz. Müşteriye gidecek yorum içeren açıklama başlangıçta insan onayı bekler.
 
 ### Palet ulaştı, içindeki on sandalye geri döndü
 

@@ -38,7 +38,7 @@ Her aşamada aranan kanıtı şirketiniz belirler. Karar vericiyle görüşme i�
 
 ### Teklif hangi hesaptan gitti?
 
-T-880’i CRM fırsatından gönderdiğinizde [İletişim Merkezi](iletisim.md) Mobilya A.Ş.’nin yetkilendirdiği hesabı kullanır. Gönderimden önce kişinin ilgili kanaldaki izin ve ret durumu kontrol edilir. Metni ajan yazdıysa insan onayı gerekir.
+T-880’i CRM fırsatından gönderdiğinizde [İletişim Merkezi](iletisim.md) Mobilya A.Ş.’nin yetkilendirdiği hesabı kullanır. Gönderimden önce kişinin ilgili kanaldaki izin ve ret durumu kontrol edilir. Metni ajan yazdıysa gönderim başlangıçta insan onayı bekler; yetkili yönetici bu işi ajana bırakabilir.
 
 [Bağlantılarım’da](baglantilarim.md) ortak mesajlaşma hattını kapatmadan CRM’in gönderme iznini kaldırabilirsiniz. Bu hattan gönderme izni, destek görüşmelerini okuma hakkı vermez. Yeni koleksiyonu bir kitleye duyurmak istediğinizde [Pazarlama ve Sadakat’i](pazarlama-sadakat.md) kullanırsınız.
 

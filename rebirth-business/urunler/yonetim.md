@@ -2,7 +2,7 @@
 
 **Hangi şirkette, kim, nerede, hangi işlemi yapabilir?**
 
-23 Aralık 2026 · [Rebirth Business](../README.md) · [Ortak çalışma deneyimi](../platform/deneyim.md)
+26 Aralık 2026 · [Rebirth Business](../README.md) · [Ortak çalışma deneyimi](../platform/deneyim.md)
 
 Rebirth Yönetim Merkezi, şirketinizin organizasyonunu, uygulamalarını ve erişim kurallarını tek panelde yönetmenizi sağlar. Şirket sahibi, BT yöneticisi ve görev verdiğiniz yöneticiler aynı paneli kendi yetkileriyle kullanır. Örneğin bir şube yöneticisi ekibine kullanıcı ekleyebilirken şirketin güvenlik politikalarını yalnızca bu konuda yetkili yönetici değiştirebilir.
 
@@ -101,7 +101,9 @@ Hizmet kimliğini, izinleri ve iş devrini Yönetim Merkezi’nde yönetirsiniz.
 
 ### Ajanın yetkisini inceleyin
 
-Bir ajanın hangi şirket adına, hangi uygulamada ve hangi sınırlar içinde çalıştığını inceleyin. Örneğin tahsilat hizmeti bakiyeleri okuyabilir ve öneri hazırlayabilir. Alıcıları kendisi değerlendirdiyse [toplu gönderim](../platform/karar-ve-onay.md#toplu-karar-ekranı) insan kararı bekler. Özerklik düzeyini yükseltmek eksik bir izni tamamlamaz.
+Bir ajanın hangi şirket adına, hangi uygulamada ve hangi sınırlar içinde çalıştığını inceleyin. Örneğin tahsilat hizmeti bakiyeleri okuyabilir ve öneri hazırlayabilir. Alıcıları kendisi değerlendirdiyse [toplu gönderim](../platform/karar-ve-onay.md#toplu-karar-ekranı) başlangıçta insan kararı bekler.
+
+**İzin ile sınır ayrıdır.** İzin, ajanın en fazla ne yapabileceğidir. Sınır, o iznin içinde neyi kendi başına yapacağını, neyde onay bekleyeceğini söyler. Ajanın ne kadar özgür olacağına işletmenin sahibi veya yetki verdiği yönetici karar verir. Dışarı giden veya para içeren iş onayla başlar; yönetici bu işi ajana tamamen bırakabilir veya “şu durumda bana sor” diye koşul ekler. Özerklik düzeyini yükseltmek eksik bir izni tamamlamaz, grubun kilitlediği işi açmaz ve yasanın istediği onayı kaldırmaz.
 
 Sizin adınıza çalışan bir ajanın yetki kaydında kendi işlem hakkınızı, kurum politikasını ve ajana devrettiğiniz izinleri birlikte görürsünüz. Şirket, şube, hesap ve kayıt kapsamını, geçerlilik süresini, tutar ve işlem limitlerini kontrol edebilirsiniz. Özerklik seviyesi, ayrıca gereken onay ve yetkiyi geri aldığınızda ne olacağı ayrı ayrı gösterilir. En dar sınır geçerlidir. Ajan sizin yetkinizi aşamaz.
 

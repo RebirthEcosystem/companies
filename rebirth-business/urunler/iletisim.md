@@ -2,7 +2,7 @@
 
 **E-posta, SMS ve mobil bildirimlerinizi gönderimden teslimata kadar izleyin.**
 
-23 Aralık 2026
+26 Aralık 2026
 
 Rebirth İletişim Merkezi, tüm Rebirth uygulamalarının e-posta, SMS ve mobil bildirimlerini seçtiğiniz sağlayıcılar üzerinden gönderir. Şirketinizin gönderen kimliklerini, şablonlarını ve kullanım kotalarını tek yerden yönetirsiniz. Hangi iletinin teslim edildiğini, hangisinin beklediğini ve nerede müdahale gerektiğini görürsünüz.
 
@@ -70,7 +70,7 @@ Gönderen kimliğinizin yanında **Doğrulandı**, **Bekliyor** veya **Bozuldu**
 
 Kargo kaydı oluştuğunda sipariş sahibine takip numarasını ileten kuralı düşünün. Alıcı, gönderici hesap, zaman ve onaylı şablon önceden belirlenmişse yetkili kural gönderimi otomatik başlatabilir.
 
-Aynı şablonun kime gönderileceğine ajan yazışmaları yorumlayarak karar veriyorsa alıcılar önce [toplu karar ekranında](../platform/karar-ve-onay.md#toplu-karar-ekranı) incelenir. Ajan dış iletiyi yazdığında da insan onayı gerekir. İletişim Merkezi, yalnızca onay kapsamındaki iletileri yetkili hesaptan gönderir. Alıcı değiştirildiğinde veya eklendiğinde, içerik, ek, hesap, dayanak ya da yetki değiştiğinde eski onay kullanılamaz. Toplu kampanyada yalnızca alıcı çıkarıldığında kalan kişiler için onay geçerlidir.
+Aynı şablonun kime gönderileceğine ajan yazışmaları yorumlayarak karar veriyorsa alıcılar önce [toplu karar ekranında](../platform/karar-ve-onay.md#toplu-karar-ekranı) incelenir. Ajanın yazdığı dış ileti de başlangıçta insan onayı bekler. Yetkili yönetici bu işleri ajana tamamen bırakabilir; o zaman ajan kendi izni ve sınırı içinde gönderir, her ileti [İşlem Zinciri’ne](../platform/denetim.md) yazılır. İletişim Merkezi, yalnızca verilen onayın veya yetkinin kapsadığı iletileri yetkili hesaptan gönderir. Alıcı değiştirildiğinde veya eklendiğinde, içerik, ek, hesap, dayanak ya da yetki değiştiğinde eski onay kullanılamaz. Toplu kampanyada yalnızca alıcı çıkarıldığında kalan kişiler için onay geçerlidir.
 
 ## Teslimat geçmişi
 

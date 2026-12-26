@@ -26,7 +26,7 @@ Tedarikçi 18 Aralık’taki teslimatı 21 Aralık’a çekiyor. Profil satırı
 
 **“Eldeki profili önce Ekin Bayi’ye verirsem?”** Önceliği taslakta değiştirin. Deniz Otelcilik’in teslimi iki gün kayıyor. Henüz atölyede iş sırası değişmedi. Malzemeyi başka bir işe ayırmadan önce hangi müşteriye yeniden tarih vermeniz gerekeceğini biliyorsunuz.
 
-[AI Asistan](../platform/ai-asistan.md) gecikmenin nedenini bu kayıtlardan açıklar. Alternatif planı ve bayiye gönderilecek gecikme mesajını taslak olarak hazırlayabilir. Tarih, kapasite ve maliyet hesaplarını MRP yapar. Ajan kendi planını yayımlayamaz. Dışarıya gidecek mesajı yetkili kişi [İletişim Merkezi’nde](iletisim.md) onaylar.
+[AI Asistan](../platform/ai-asistan.md) gecikmenin nedenini bu kayıtlardan açıklar. Alternatif planı ve bayiye gönderilecek gecikme mesajını taslak olarak hazırlayabilir. Tarih, kapasite ve maliyet hesaplarını MRP yapar. Ajan kendi planını yayımlayamaz. Dışarıya gidecek mesaj başlangıçta yetkili kişinin [İletişim Merkezi’ndeki](iletisim.md) onayını bekler.
 
 ### Kesime şimdi başlayabilir miyiz?
 
